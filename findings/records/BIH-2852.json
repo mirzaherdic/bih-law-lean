@@ -3,7 +3,7 @@
   "title": "Control of the efficacy of veterinary medicines and monitoring of residues (state Zakon o veterinarstvu u BiH): only the Office and the competent bodies (čl. 52 st. 2), or also the national veterinary institutes (čl. 57 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a national veterinary institute (NVI) is to control the efficacy of a medicine (čl. 51 tač. 15) or run the monitoring of residues (tač. 51, 52). Čl. 57 st. 1 lets it, on a concession or an authorisation; čl. 52 st. 2 reserves the same three activities exclusively ('isključivo') for the Office and the competent bodies and forbids a concession for them. Priority: one act, one date; čl. 57 is special as to the person, čl. 52 st. 2 as to the activity, and neither names the other. Doubts: (1) čl. 57 says 'u skladu s ovim zakonom', which may bring in čl. 52 st. 2, but then its mention of tač. 15, 51 and 52 has no effect; (2) a 'given authorisation' (ovlaštenje) may be told apart from a concession; 'isključivo' excludes that too.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2852",
+    "theorem": "BihLaw.Findings.Bih2852.not_genuine"
+  },
+  "rejected_reason": "The law leaves the institutes a way to do the three activities that respects the reservation, proved in Lean (MH-2012): BihLaw.Findings.Bih2852.not_genuine. Čl. 57 st. 1 gives an institute three titles: conditions met, a concession 'ili datih ovlaštenja', all 'u skladu s ovim zakonom'. For the activities in both lists (čl. 51 tač. 15, 51, 52) čl. 52 st. 2 shuts out the concession. What is left is a given power, and čl. 77 st. 3 says how it is given: the ministry or Brčko 'može prenijeti svoja ovlaštenja na rukovodioca NVI kojem je nadređen'. The institute then does the authority's work on the authority's power; 'isključivo' keeps out everybody who acts in their own right, an institute without such a power included (institute_alone_barred). This is an inference, no clause: čl. 52 st. 2 names neither čl. 57 nor čl. 77. If 'isključivo' barred delegated work too, the two lists compared whole would cross and the conflict would be genuine (conflict_if_no_delegation); compared activity by activity, as separate numbered facts, čl. 57 would be the narrower rule and prevail even then (settled_activity_by_activity)."
 }

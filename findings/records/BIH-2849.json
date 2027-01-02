@@ -34,7 +34,19 @@
       "quote": "Listu V. A II. koja se odnosi na biljne pasoše za određene zaštićene zone"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a small producer, not bound to register, carries plants of Lista V. A II into a protected zone without a passport. Lista V. A consists of V. A I and V. A II (čl. 8 st. 1 tač. e), so čl. 40 st. 1 allows it; čl. 39 st. 1 allows such carriage only with a passport valid for the zone, and čl. 85 st. 1 tač. d fines breach of čl. 39 st. 1. Čl. 40 st. 1 sets aside čl. 38 st. 1 only and does not name čl. 39. Priority: one act; čl. 40 is special as to the carrier, čl. 39 as to the zone. Doubt: because čl. 40 names only čl. 38 st. 1, which is on Lista V. A I, the exception may be confined to that list; but then its words 's Liste V. A' are wider than their effect.",
+  "explanation": "Who: a hobby grower or another small producer who grows only for their own use and need not register. Witness: they carry a few young trees of Lista V. A II to their own garden in a protected zone, with no passport. Čl. 40 st. 1 lets small producers carry goods of Lista V. A without a passport, and by čl. 8 st. 1 tač. e that list contains V. A I and V. A II; čl. 39 st. 1 allows goods of V. A II into a protected zone only with a passport valid for the zone, and čl. 85 st. 1 tač. d fines the breach. Priority: one act; čl. 40 is special as to the carrier, čl. 39 as to the goods and the zone, and neither names the other. Open term: the exemption of čl. 23 holds only where there is no danger that harmful organisms spread; the theorem supposes there is none. Proved once (MH-2012). The reading it rests on: 's Liste V. A' means both parts, as čl. 8 defines it. Čl. 40 names čl. 38 st. 1 as the rule it sets aside, and that rule is on V. A I only; this may mean that čl. 39 is left untouched, and then nothing collides (no_collision_if_confined). The words 'V. A' would still have a use on that reading, since čl. 42 st. 1 asks a passport of all goods of V. A, also outside the zones. Nor does anything collide if čl. 40, headed 'Izuzeci', is an exception of čl. 39 too (no_collision_if_exception). No words of the law decide between the three. Left out: sale on the local market (čl. 40 st. 2), carriage through or out of the zone (čl. 39 st. 2, an exception). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2849",
+    "theorem": "BihLaw.Findings.Bih2849.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "opasnosti od širenja štetnih organizama",
+      "article": "čl. 23 st. 1",
+      "decided_by": "the phytosanitary inspector and the Uprava, under court review",
+      "why": "the law gives no measure of the danger"
+    }
+  ]
 }

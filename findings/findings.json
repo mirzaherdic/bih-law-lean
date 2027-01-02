@@ -154114,14 +154114,26 @@
         "quote": "Listu V. A II. koja se odnosi na biljne pasoše za određene zaštićene zone"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a small producer, not bound to register, carries plants of Lista V. A II into a protected zone without a passport. Lista V. A consists of V. A I and V. A II (čl. 8 st. 1 tač. e), so čl. 40 st. 1 allows it; čl. 39 st. 1 allows such carriage only with a passport valid for the zone, and čl. 85 st. 1 tač. d fines breach of čl. 39 st. 1. Čl. 40 st. 1 sets aside čl. 38 st. 1 only and does not name čl. 39. Priority: one act; čl. 40 is special as to the carrier, čl. 39 as to the zone. Doubt: because čl. 40 names only čl. 38 st. 1, which is on Lista V. A I, the exception may be confined to that list; but then its words 's Liste V. A' are wider than their effect.",
+    "explanation": "Who: a hobby grower or another small producer who grows only for their own use and need not register. Witness: they carry a few young trees of Lista V. A II to their own garden in a protected zone, with no passport. Čl. 40 st. 1 lets small producers carry goods of Lista V. A without a passport, and by čl. 8 st. 1 tač. e that list contains V. A I and V. A II; čl. 39 st. 1 allows goods of V. A II into a protected zone only with a passport valid for the zone, and čl. 85 st. 1 tač. d fines the breach. Priority: one act; čl. 40 is special as to the carrier, čl. 39 as to the goods and the zone, and neither names the other. Open term: the exemption of čl. 23 holds only where there is no danger that harmful organisms spread; the theorem supposes there is none. Proved once (MH-2012). The reading it rests on: 's Liste V. A' means both parts, as čl. 8 defines it. Čl. 40 names čl. 38 st. 1 as the rule it sets aside, and that rule is on V. A I only; this may mean that čl. 39 is left untouched, and then nothing collides (no_collision_if_confined). The words 'V. A' would still have a use on that reading, since čl. 42 st. 1 asks a passport of all goods of V. A, also outside the zones. Nor does anything collide if čl. 40, headed 'Izuzeci', is an exception of čl. 39 too (no_collision_if_exception). No words of the law decide between the three. Left out: sale on the local market (čl. 40 st. 2), carriage through or out of the zone (čl. 39 st. 2, an exception). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2849",
+      "theorem": "BihLaw.Findings.Bih2849.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "opasnosti od širenja štetnih organizama",
+        "article": "čl. 23 st. 1",
+        "decided_by": "the phytosanitary inspector and the Uprava, under court review",
+        "why": "the law gives no measure of the danger"
+      }
+    ]
   },
   {
     "id": "BIH-2850",
     "title": "Fine on a registered legal person that does not report a harmful organism (state Zakon o zaštiti zdravlja bilja): 4.000 to 80.000 KM (čl. 84 st. 1 tač. h), or 2.500 KM on the spot (čl. 85 st. 1 tač. a)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "intra_act",
     "status": "candidate",
     "severity": "medium",
@@ -154163,9 +154175,13 @@
         "quote": "Vlasnici moraju odmah obavijestiti nadležnog inspektora koji je dužan obavijestiti nadležne organe o svim novim i iznenadnim pojavama štetnih organizama s listi I. A i II. A."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a nursery, a legal person entered in the register and owner of the plants, does not tell the inspector of a sudden outbreak of an organism of Lista I. A. It breaks čl. 22 st. 1 tač. e and čl. 6 st. 2 by one silence. The fine is at least 4.000 KM by čl. 84 and exactly 2.500 KM by čl. 85: no amount meets both. Priority: one act, no rule for choosing. Doubts: (1) čl. 22 may be the special rule for persons in the register, čl. 85 left to other owners; (2) the fine on the spot may be only a simpler way of collecting; but čl. 85 says 'kažnjava se', not that the inspector may choose. The amounts for the responsible person differ as well (čl. 84 st. 2: from 1.500 KM; čl. 85 st. 2: 850 KM).",
+    "explanation": "Who: the inspector and the court fining a company that is bound to be in the register and owns the plants. Witness: a nursery does not tell the inspector of a sudden outbreak of an organism of Lista I. A. One silence breaks čl. 22 st. 1 tač. e (fined from 4.000 to 80.000 KM, čl. 84) and čl. 6 st. 2 (fined 2.500 KM on the spot, čl. 85). No amount is both, so the kind is now duty_conflict. Priority: one act; čl. 84 with 22 is narrower by the person, čl. 85 with 6 by the organism (new and sudden outbreaks of listed organisms), and neither names the other. Proved once (MH-2012). Readings it rests on, all inferences: (1) The fine on the spot is a penalty of its own and not a way of collecting the other: čl. 85 fixes its own amount for its own list, no provision is named in both lists, and čl. 81 tač. 17 has the inspector fix such fines 'za slučajeve određene ovim zakonom'. (2) One misdemeanour: the same person, omission and outbreak, one duty stated twice, so čl. 21 of the state Zakon o prekršajima has nothing to join. If either is wrong, each amount binds only its own fine and nothing collides (no_collision_if_each_binds_its_own). (3) Registered persons stay under čl. 6: čl. 22 lists their duties 'između ostalog' (no_collision_if_registered_left_out is the other reading). (4) 'Pojava štetnih organizama' in čl. 22 is a class and compared whole; if only listed organisms were compared, čl. 84 would be special and prevail (settled_if_listed_alone). The witness has no mitigating circumstances. The amounts for the responsible person differ as well (čl. 84 st. 2: from 1.500 KM; čl. 85 st. 2: 850 KM). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2850",
+      "theorem": "BihLaw.Findings.Bih2850.conflict"
+    }
   },
   {
     "id": "BIH-2851",
@@ -154212,7 +154228,7 @@
     "title": "Control of the efficacy of veterinary medicines and monitoring of residues (state Zakon o veterinarstvu u BiH): only the Office and the competent bodies (čl. 52 st. 2), or also the national veterinary institutes (čl. 57 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -154245,14 +154261,19 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a national veterinary institute (NVI) is to control the efficacy of a medicine (čl. 51 tač. 15) or run the monitoring of residues (tač. 51, 52). Čl. 57 st. 1 lets it, on a concession or an authorisation; čl. 52 st. 2 reserves the same three activities exclusively ('isključivo') for the Office and the competent bodies and forbids a concession for them. Priority: one act, one date; čl. 57 is special as to the person, čl. 52 st. 2 as to the activity, and neither names the other. Doubts: (1) čl. 57 says 'u skladu s ovim zakonom', which may bring in čl. 52 st. 2, but then its mention of tač. 15, 51 and 52 has no effect; (2) a 'given authorisation' (ovlaštenje) may be told apart from a concession; 'isključivo' excludes that too.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2852",
+      "theorem": "BihLaw.Findings.Bih2852.not_genuine"
+    },
+    "rejected_reason": "The law leaves the institutes a way to do the three activities that respects the reservation, proved in Lean (MH-2012): BihLaw.Findings.Bih2852.not_genuine. Čl. 57 st. 1 gives an institute three titles: conditions met, a concession 'ili datih ovlaštenja', all 'u skladu s ovim zakonom'. For the activities in both lists (čl. 51 tač. 15, 51, 52) čl. 52 st. 2 shuts out the concession. What is left is a given power, and čl. 77 st. 3 says how it is given: the ministry or Brčko 'može prenijeti svoja ovlaštenja na rukovodioca NVI kojem je nadređen'. The institute then does the authority's work on the authority's power; 'isključivo' keeps out everybody who acts in their own right, an institute without such a power included (institute_alone_barred). This is an inference, no clause: čl. 52 st. 2 names neither čl. 57 nor čl. 77. If 'isključivo' barred delegated work too, the two lists compared whole would cross and the conflict would be genuine (conflict_if_no_delegation); compared activity by activity, as separate numbered facts, čl. 57 would be the narrower rule and prevail even then (settled_activity_by_activity)."
   },
   {
     "id": "BIH-2853",
     "title": "Fine on a legal person for untreated carcasses and waste (state Zakon o veterinarstvu u BiH): 4.350 to 87.000 KM (čl. 93 st. 1 tač. 34), or 2.600 KM on the spot (čl. 94 st. 1 tač. c)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154294,7 +154315,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a farm, a legal person, throws carcasses into a pit instead of having them processed. It breaks čl. 43 st. 1 and, since the prescribed way of treating carcasses is that of čl. 43, čl. 9 tač. h too. The fine is at least 4.350 KM by čl. 93 and exactly 2.600 KM by čl. 94: no amount meets both. Čl. 9 also overlaps with čl. 11 (tač. e and čl. 11 st. 1 tač. d, food safety; čl. 93 st. 1 tač. 5). Priority: one act, no rule for choosing. Doubts: (1) čl. 43 may be the special rule and čl. 9 the general duty of prevention; (2) the fine on the spot may be only a simpler way of collecting, but čl. 94 says 'će se kazniti', not that the inspector may choose, and čl. 94 st. 4 ties it to the kind of offence.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2853",
+      "theorem": "BihLaw.Findings.Bih2853.settled"
+    },
+    "rejected_reason": "The special rule prevails, proved in Lean (MH-2012): BihLaw.Findings.Bih2853.settled. Both articles bind every legal person. The prescribed way of treating carcasses and waste (čl. 9 tač. h, 'na propisan način') takes in the place čl. 43 st. 1 prescribes, so every breach of čl. 43 st. 1 is a breach of čl. 9 tač. h. The reverse does not hold: čl. 9 tač. h also covers waste water, dung and urine, and carcasses brought to the right plant but treated against the further rules (čl. 43 st. 8). Čl. 93 st. 1 tač. 34 is therefore strictly narrower than čl. 94 st. 1 tač. c, in one act with no clause on priority, also when carcasses are compared alone (settled_carcasses_alone); the law itself calls the measures of čl. 9 'opće'. The fine is from 4.350 to 87.000 KM. The fine on the spot is read as a penalty of its own and not as a way of collecting, as in BIH-2850: čl. 94 has its own amount and list, and st. 4 ties it to the kind of misdemeanour. These are inferences. Only if čl. 9 tač. h, for carcasses and waste, said no more than čl. 43 st. 1 would the conditions be equal and the conflict genuine (conflict_if_same_rule)."
   },
   {
     "id": "BIH-2854",
@@ -154339,9 +154365,18 @@
         "article": "čl. 3 tač. 5",
         "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
         "quote": "Za divljač se smatraju i divlji sisari i ptice"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 34/02",
+        "article": "čl. 3 tač. 8",
+        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+        "quote": "gajena divljač su divlji kopneni sisari, gmizavci i ptice, koji se drže i kolju kao domaće životinje"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). A hen, a parrot or a pheasant has two legs, is no mammal, fish, reptile or crustacean and is not cold-blooded: by tač. 63 it is not a 'životinja'. By tač. 66 with tač. 17 and tač. 5 domestic birds and game birds are 'životinje'. What hangs on it: the duty to report a disease speaks of 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), and so do the certificate (čl. 16 st. 6) and the duties fined by čl. 93 and 94; avian influenza is the plain case. Doubt: singular and plural can be read as one term, defined by tač. 66, with tač. 63 a badly translated list ('četveronožno' for vertebrate); a court would reach birds in that way, but by leaving tač. 63 aside.",
+    "explanation": "A budgerigar, a pet hen or a pheasant has two legs, is no mammal, fish, reptile or crustacean and is not cold-blooded: by tač. 63 it is not a 'životinja'. By tač. 66 with tač. 17 (domestic birds kept for company), tač. 5 (game birds) or tač. 8 (farmed game birds) it is one of the 'životinje'. What hangs on it: the duty to report a disease speaks of 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), and so does the certificate (čl. 16 st. 6); avian influenza is the plain case. Proved once (MH-2012), for a pet bird (defect) and a game bird (defect_game). The reading it rests on: singular and plural are one term and the list of tač. 63 is complete. The law uses them as one: čl. 12 st. 1 has the 'imalac životinje' of tač. 14 ('imaoci životinja') report that 'je životinja oboljela', and čl. 16 st. 6 to 8 passes from 'Životinja u prometu' to 'zdravstveno stanje životinja'. No defect if they are two terms (twoTerms_satisfiable) or if tač. 63 only gives examples, completed by tač. 66 (openList_satisfiable); a court would probably reach birds in the second way, since 'četveronožno' looks like a mistranslation of 'vertebrate', but 'označava' with a closed list a to d says otherwise. The other kinds of tač. 66 and 'druge životinje' are treated as covering only what is an animal already. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
     "found_in": "MH-1664",
     "found_at": "2026-12-25",
     "defect": {
@@ -154353,6 +154388,10 @@
       "failure": "unsatisfiable",
       "why": "Čl. 3 fixes both terms for the whole law ('Pojedinačni termini u ovom zakonu imaju sljedeća značenja'). For a domestic hen tač. 63 says no (two legs, warm-blooded, no mammal, fish, reptile or crustacean) and tač. 66 with tač. 17 says yes; no meaning of the term agrees with both.",
       "reading": "'Životinja' and 'životinje' are read as the singular and plural of one term, and the list of tač. 63 as complete ('označava', with a closed list a to d). If they are two terms, or tač. 66 completes tač. 63, there is no defect."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2854",
+      "theorem": "BihLaw.Findings.Bih2854.defect"
     }
   },
   {

@@ -41,9 +41,18 @@
       "article": "čl. 3 tač. 5",
       "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
       "quote": "Za divljač se smatraju i divlji sisari i ptice"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 3 tač. 8",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "gajena divljač su divlji kopneni sisari, gmizavci i ptice, koji se drže i kolju kao domaće životinje"
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). A hen, a parrot or a pheasant has two legs, is no mammal, fish, reptile or crustacean and is not cold-blooded: by tač. 63 it is not a 'životinja'. By tač. 66 with tač. 17 and tač. 5 domestic birds and game birds are 'životinje'. What hangs on it: the duty to report a disease speaks of 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), and so do the certificate (čl. 16 st. 6) and the duties fined by čl. 93 and 94; avian influenza is the plain case. Doubt: singular and plural can be read as one term, defined by tač. 66, with tač. 63 a badly translated list ('četveronožno' for vertebrate); a court would reach birds in that way, but by leaving tač. 63 aside.",
+  "explanation": "A budgerigar, a pet hen or a pheasant has two legs, is no mammal, fish, reptile or crustacean and is not cold-blooded: by tač. 63 it is not a 'životinja'. By tač. 66 with tač. 17 (domestic birds kept for company), tač. 5 (game birds) or tač. 8 (farmed game birds) it is one of the 'životinje'. What hangs on it: the duty to report a disease speaks of 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), and so does the certificate (čl. 16 st. 6); avian influenza is the plain case. Proved once (MH-2012), for a pet bird (defect) and a game bird (defect_game). The reading it rests on: singular and plural are one term and the list of tač. 63 is complete. The law uses them as one: čl. 12 st. 1 has the 'imalac životinje' of tač. 14 ('imaoci životinja') report that 'je životinja oboljela', and čl. 16 st. 6 to 8 passes from 'Životinja u prometu' to 'zdravstveno stanje životinja'. No defect if they are two terms (twoTerms_satisfiable) or if tač. 63 only gives examples, completed by tač. 66 (openList_satisfiable); a court would probably reach birds in the second way, since 'četveronožno' looks like a mistranslation of 'vertebrate', but 'označava' with a closed list a to d says otherwise. The other kinds of tač. 66 and 'druge životinje' are treated as covering only what is an animal already. Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
   "found_at": "2026-12-25",
   "defect": {
@@ -55,5 +64,9 @@
     "failure": "unsatisfiable",
     "why": "Čl. 3 fixes both terms for the whole law ('Pojedinačni termini u ovom zakonu imaju sljedeća značenja'). For a domestic hen tač. 63 says no (two legs, warm-blooded, no mammal, fish, reptile or crustacean) and tač. 66 with tač. 17 says yes; no meaning of the term agrees with both.",
     "reading": "'Životinja' and 'životinje' are read as the singular and plural of one term, and the list of tač. 63 as complete ('označava', with a closed list a to d). If they are two terms, or tač. 66 completes tač. 63, there is no defect."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2854",
+    "theorem": "BihLaw.Findings.Bih2854.defect"
   }
 }

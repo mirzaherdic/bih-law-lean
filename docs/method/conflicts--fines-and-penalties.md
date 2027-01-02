@@ -50,6 +50,15 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Onemogući ili pokuša onemogućiti' names two acts** (BIH-3723, 3724, rejected): trying is the misdemeanour itself, complete when done, so FBiH Zakon o prekršajima čl. 2 st. 7
   ('Pokušaj … nije kažnjiv') does not meet it. The Krivični zakon words such offences the same way (čl. 360 st. 1). A rule that punishes the attempt *of* another misdemeanour is not covered. Prove the other reading as a control.
 
+## A fixed fine on the spot beside a range for the same act
+
+State Zakon o zaštiti zdravlja bilja čl. 84, 85 and Zakon o veterinarstvu u BiH čl. 93, 94. Decided in MH-2012 (BIH-2850, proved once; BIH-2853, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **The fine on the spot is a penalty of its own, no way of collecting the range**, where its article fixes the amount and has its own list, and no provision is named in both lists. Check the two lists first. An article that lets the inspector collect a fine of
+  the other list on the spot gives a choice, and nothing collides.
+- **Then the same-rule test and specialis**, as under "Two fine ranges for one act": compare the duties each list refers to. A duty called general ('opće mjere … na propisan način') takes in the article that prescribes the way, so the fine for that article
+  is the special one and prevails (BIH-2853). Two duties that cross by person and by object leave the finding (BIH-2850).
+
 ## The limits of the state misdemeanour law
 
 The state Zakon o prekršajima (41/07 to 65/20) limits the fines of state acts (čl. 19), protective measures (čl. 20) and limitation (čl. 22), but has no clause like čl. 113 st. 2 above. Used in MH-1478:

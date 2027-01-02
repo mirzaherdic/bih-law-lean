@@ -1,7 +1,7 @@
 {
   "id": "BIH-2850",
   "title": "Fine on a registered legal person that does not report a harmful organism (state Zakon o zaštiti zdravlja bilja): 4.000 to 80.000 KM (čl. 84 st. 1 tač. h), or 2.500 KM on the spot (čl. 85 st. 1 tač. a)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "intra_act",
   "status": "candidate",
   "severity": "medium",
@@ -43,7 +43,11 @@
       "quote": "Vlasnici moraju odmah obavijestiti nadležnog inspektora koji je dužan obavijestiti nadležne organe o svim novim i iznenadnim pojavama štetnih organizama s listi I. A i II. A."
     }
   ],
-  "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a nursery, a legal person entered in the register and owner of the plants, does not tell the inspector of a sudden outbreak of an organism of Lista I. A. It breaks čl. 22 st. 1 tač. e and čl. 6 st. 2 by one silence. The fine is at least 4.000 KM by čl. 84 and exactly 2.500 KM by čl. 85: no amount meets both. Priority: one act, no rule for choosing. Doubts: (1) čl. 22 may be the special rule for persons in the register, čl. 85 left to other owners; (2) the fine on the spot may be only a simpler way of collecting; but čl. 85 says 'kažnjava se', not that the inspector may choose. The amounts for the responsible person differ as well (čl. 84 st. 2: from 1.500 KM; čl. 85 st. 2: 850 KM).",
+  "explanation": "Who: the inspector and the court fining a company that is bound to be in the register and owns the plants. Witness: a nursery does not tell the inspector of a sudden outbreak of an organism of Lista I. A. One silence breaks čl. 22 st. 1 tač. e (fined from 4.000 to 80.000 KM, čl. 84) and čl. 6 st. 2 (fined 2.500 KM on the spot, čl. 85). No amount is both, so the kind is now duty_conflict. Priority: one act; čl. 84 with 22 is narrower by the person, čl. 85 with 6 by the organism (new and sudden outbreaks of listed organisms), and neither names the other. Proved once (MH-2012). Readings it rests on, all inferences: (1) The fine on the spot is a penalty of its own and not a way of collecting the other: čl. 85 fixes its own amount for its own list, no provision is named in both lists, and čl. 81 tač. 17 has the inspector fix such fines 'za slučajeve određene ovim zakonom'. (2) One misdemeanour: the same person, omission and outbreak, one duty stated twice, so čl. 21 of the state Zakon o prekršajima has nothing to join. If either is wrong, each amount binds only its own fine and nothing collides (no_collision_if_each_binds_its_own). (3) Registered persons stay under čl. 6: čl. 22 lists their duties 'između ostalog' (no_collision_if_registered_left_out is the other reading). (4) 'Pojava štetnih organizama' in čl. 22 is a class and compared whole; if only listed organisms were compared, čl. 84 would be special and prevail (settled_if_listed_alone). The witness has no mitigating circumstances. The amounts for the responsible person differ as well (čl. 84 st. 2: from 1.500 KM; čl. 85 st. 2: 850 KM). Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2850",
+    "theorem": "BihLaw.Findings.Bih2850.conflict"
+  }
 }
