@@ -1,6 +1,6 @@
 {
   "id": "BIH-2711",
-  "title": "Bedroom of 14 m2 or less for children with behavioural problems in organised housing in the community: at most two beds, organised housing included (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 5 tač. a) vs up to three beds allowed in any bedroom of organised housing (čl. 48 st. 6 tač. d)",
+  "title": "Bedroom of 15 m2 or less for children with behavioural problems in organised housing in the community: at most two beds, organised housing included (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 5 tač. a) vs up to three beds allowed in any bedroom of organised housing (čl. 48 st. 6 tač. d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
   "severity": "low",
@@ -33,8 +33,12 @@
       "quote": "spavaonice u kojima borave djeca s problemima u ponašanju mogu biti opremljene s najviše tri ležaja ukoliko su iste veće od 15 m2;"
     }
   ],
-  "explanation": "Addressee: a federal institution that houses children with behavioural problems in a flat in the community. St. 5 item a allows at most two beds and expressly includes the bedrooms of organised housing. St. 6 item d allows up to three beds in the bedrooms of organised housing, whoever lives there and whatever the size; for children with behavioural problems item a of the same paragraph allows three only above 15 m2. Witness: a bedroom of 14 m2 in such a flat with three beds. St. 6 is an exception, but it names st. 2 (residents of different sexes) and not st. 5, probably a slip. Doubts: (1) read as an exception to st. 5, st. 6 item d would prevail over st. 5 item a as a whole; against that stands st. 5 item a, which regulates exactly this housing, and st. 6 item a, which regulates exactly these children, so each rule is the more special in one respect; (2) in 14 m2 three beds also miss the 5 m2 per child of st. 4 item a, so the permission may have little use there; the clash over the number of beds does not depend on it. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "explanation": "Addressee: a federal institution that houses children with behavioural problems in a flat in the community. St. 5 item a allows at most two beds and expressly includes the bedrooms of organised housing. St. 6 item d allows up to three beds in the bedrooms of organised housing, whoever lives there and whatever the size; for children with behavioural problems item a of the same paragraph allows three only above 15 m2. Witness: a bedroom of 15 m2 in such a flat with three beds, for children with support of degree I or II. St. 6 is an exception, but it names st. 2 (residents of different sexes) and not st. 5, probably a slip. Doubts: (1) read as an exception to st. 5, st. 6 item d would prevail over st. 5 item a as a whole; against that stands st. 5 item a, which regulates exactly this housing, and st. 6 item a, which regulates exactly these children, so each rule is the more special in one respect; (2) below 15 m2 three children also miss the 5 m2 each of st. 4 item a; at exactly 15 m2 they have it, and st. 6 item a ('veće od 15 m2') does not yet apply, so there the clash is over the number of beds alone. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Proved once in MH-3078 (BihLaw.Findings.Bih2711.conflict). The conditions of the two items cross, so neither is the special rule. Three other readings are proved as controls, and no words of čl. 48 decide against them: item d as an exception of st. 5 as a whole (no_conflict_if_exception), which leaves the words of st. 5 item a on organised housing without any case (exception_empties_housing_words); st. 5 item a compared by those words alone, which makes it the narrower rule (settled_if_housing_words_alone); and item d as a ceiling only, since for other residents three beds are fewer than st. 5 allows (no_conflict_if_ceiling).",
   "status": "candidate",
   "found_in": "MH-1610",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2711",
+    "theorem": "BihLaw.Findings.Bih2711.conflict"
+  }
 }

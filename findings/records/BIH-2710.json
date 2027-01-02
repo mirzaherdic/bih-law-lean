@@ -42,8 +42,26 @@
       "quote": "kada to nije moguće osigurati u njegovoj porodici zbog iznenadnih kriznih događaja"
     }
   ],
-  "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Proved once in MH-3078 (BihLaw.Findings.Bih2710.conflict; the law is the norm to apply, law_prevails), if the centre's case is a sudden crisis and the institution finds the danger: both are open terms. Čl. 38 of the law gives persons sent by the guardianship authority priority among requests and lifts no ground of refusal. Where the institution lacks space or staff (item b) the two clash without the second open term (collide_without_open_danger). Doubt (1) remains the main objection: with čl. 41 st. 4 read as silently subject to čl. 37 nothing collides (no_conflict_if_subject_to_law), but no word of it says so.",
   "status": "candidate",
   "found_in": "MH-1610",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2710",
+    "theorem": "BihLaw.Findings.Bih2710.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zbog iznenadnih kriznih događaja",
+      "article": "čl. 41 st. 2",
+      "decided_by": "the centre for social work or municipal service that sends the person",
+      "why": "the rulebook does not say which events are a sudden crisis"
+    },
+    {
+      "term": "može ugroziti zdravstveno stanje i bezbjednost drugih korisnika",
+      "article": "čl. 37 st. 1 tač. c",
+      "decided_by": "the federal institution, on objection its director (čl. 37 st. 3, 4)",
+      "why": "a forecast about the person's behaviour or illness, for which the law gives no test"
+    }
+  ]
 }

@@ -334,3 +334,10 @@ Decided in MH-1975 on the FBiH Zakon o vodama. All are inferences: say so, and p
 One article has an authority issue a mark for every thing, another lets it be issued only on certain documents (FBiH veterinary medicines law čl. 39, 40a; MH-1992, BIH-2804, rejected): first look for a power of the same authority that brings
 the document about (čl. 32 st. 2, 'koje odredi Ministarstvo'). If using it keeps both, nothing collides. An inference: prove the duty without that power as a control.
 So too 'nemaju obvezu pohađanja … po ovom Programu edukacija' (FBiH training programme for foster carers, point 27.2; MH-3080, BIH-2727, rejected): a waiver of a duty 'under this act' leaves the law's own duty alone.
+
+## An exception that raises one limit beside another limit; what a service does not include
+
+Decided in MH-3078 on the FBiH rulebook on institutions of social protection (96/23), both rejected. Inferences: say so, and prove the other reading as a control.
+
+- **'Izuzetno … mogu biti opremljene s najviše pet ležajeva ukoliko su veće od 20 m2'** (čl. 48 st. 6; BIH-2712) lifts the limit on beds and leaves the floor area for each resident. Check the free permission too: it was the narrower rule of the same act, so settled.
+- **'Podrška … ne uključuje noćnu podršku'** (čl. 43 st. 4; BIH-2713) says what a service contains. It is no ban on the staff another article asks for.

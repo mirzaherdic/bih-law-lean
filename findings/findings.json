@@ -148233,10 +148233,14 @@
         "quote": "predlaže upravnom odboru unutrašnju organizaciju i sistematizaciju, osnove planova rada i razvoja i druge opšte akte;"
       }
     ],
-    "explanation": "Addressee: the governing board of a federal institution of social protection that adopts its act on internal organisation and job systematisation. The law asks for prior consent (of the Government) only for the basic act, the rules (čl. 5 st. 1, 3); every other general act is sent to the ministries for information 'bez obaveze pribavljanja prethodne saglasnosti'. Čl. 60 st. 2 item b counts the internal organisation and systematisation among the general acts ('i druge opšte akte'), and the board adopts them (čl. 44 st. 1 item b). The rulebook of the minister makes the ministry's prior consent a condition of adoption. Witness: the board adopts the systematisation without asking and sends it to the ministry: allowed by the law, forbidden by the rulebook. Doubts: (1) an institution that asks for the consent breaks neither text, so the clash is between the law's freedom from the consent and the rulebook's prohibition to adopt without it; (2) čl. 5 st. 5 ends with 'u skladu s odredbama ovoga zakona', but no other article of the law asks for the ministry's consent to this act; (3) the enabling clause, čl. 6 st. 5, covers standards of space, equipment and staff, not the adoption of general acts. The law has the higher rank, which does not settle the pair (subordinate illegality). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "explanation": "Addressee: the governing board of a federal institution of social protection that adopts its act on internal organisation and job systematisation. The law asks for prior consent (of the Government) only for the basic act, the rules (čl. 5 st. 1, 3); every other general act is sent to the ministries for information 'bez obaveze pribavljanja prethodne saglasnosti'. Čl. 60 st. 2 item b counts the internal organisation and systematisation among the general acts ('i druge opšte akte'), and the board adopts them (čl. 44 st. 1 item b). The rulebook of the minister makes the ministry's prior consent a condition of adoption. Witness: the board adopts the systematisation without asking and sends it to the ministry: allowed by the law, forbidden by the rulebook. Doubts: (1) an institution that asks for the consent breaks neither text, so the clash is between the law's freedom from the consent and the rulebook's prohibition to adopt without it; (2) čl. 5 st. 5 ends with 'u skladu s odredbama ovoga zakona', but no other article of the law asks for the ministry's consent to this act; (3) the enabling clause, čl. 6 st. 5, covers standards of space, equipment and staff, not the adoption of general acts. The law has the higher rank, which does not settle the pair (subordinate illegality). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Proved once in MH-3078 (BihLaw.Findings.Bih2709.conflict; the law is the norm to apply, law_prevails). The result rests on reading 'bez obaveze pribavljanja prethodne saglasnosti' as a freedom from any duty of prior consent: it names no paragraph that it lifts. Read as saying only that čl. 5 itself asks for no consent, nothing collides (no_conflict_if_only_silent), but the words would then add nothing to čl. 5 st. 3, which asks for consent to the rules alone.",
     "status": "candidate",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2709",
+      "theorem": "BihLaw.Findings.Bih2709.conflict"
+    }
   },
   {
     "id": "BIH-2710",
@@ -148282,14 +148286,32 @@
         "quote": "kada to nije moguće osigurati u njegovoj porodici zbog iznenadnih kriznih događaja"
       }
     ],
-    "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "explanation": "Addressee: a federal institution of social protection. The rulebook orders it to give occasional placement, with priority and without delay, to a person sent by a centre for social work because of a sudden crisis in the family, and names no exception. The law orders it to refuse admission to a person whose aggressive behaviour or illness may endanger the other residents; occasional placement is one of the forms of the service the law governs (čl. 6 st. 2 item c), so čl. 37 applies to it. Witness: an adult with a mental disorder, one of the institution's users under čl. 13, whose family can no longer keep them after an attack, is sent by the centre; the behaviour may endanger others. The same clash arises for a person outside the institution's categories and where the institution lacks the space or staff (items a and b); and čl. 37 st. 2 lets it refuse when the sending body has not paid for over three months, which the rulebook does not. Doubts: (1) the rulebook may be read as silently subject to the law's grounds of refusal; čl. 41 does not say so; (2) 'može ugroziti' is assessed by the institution. The higher rank of the law does not settle the pair. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Proved once in MH-3078 (BihLaw.Findings.Bih2710.conflict; the law is the norm to apply, law_prevails), if the centre's case is a sudden crisis and the institution finds the danger: both are open terms. Čl. 38 of the law gives persons sent by the guardianship authority priority among requests and lifts no ground of refusal. Where the institution lacks space or staff (item b) the two clash without the second open term (collide_without_open_danger). Doubt (1) remains the main objection: with čl. 41 st. 4 read as silently subject to čl. 37 nothing collides (no_conflict_if_subject_to_law), but no word of it says so.",
     "status": "candidate",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2710",
+      "theorem": "BihLaw.Findings.Bih2710.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zbog iznenadnih kriznih događaja",
+        "article": "čl. 41 st. 2",
+        "decided_by": "the centre for social work or municipal service that sends the person",
+        "why": "the rulebook does not say which events are a sudden crisis"
+      },
+      {
+        "term": "može ugroziti zdravstveno stanje i bezbjednost drugih korisnika",
+        "article": "čl. 37 st. 1 tač. c",
+        "decided_by": "the federal institution, on objection its director (čl. 37 st. 3, 4)",
+        "why": "a forecast about the person's behaviour or illness, for which the law gives no test"
+      }
+    ]
   },
   {
     "id": "BIH-2711",
-    "title": "Bedroom of 14 m2 or less for children with behavioural problems in organised housing in the community: at most two beds, organised housing included (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 5 tač. a) vs up to three beds allowed in any bedroom of organised housing (čl. 48 st. 6 tač. d)",
+    "title": "Bedroom of 15 m2 or less for children with behavioural problems in organised housing in the community: at most two beds, organised housing included (FBiH Pravilnik o minimalnim standardima u ustanovama socijalne zaštite čl. 48 st. 5 tač. a) vs up to three beds allowed in any bedroom of organised housing (čl. 48 st. 6 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
     "severity": "low",
@@ -148322,10 +148344,14 @@
         "quote": "spavaonice u kojima borave djeca s problemima u ponašanju mogu biti opremljene s najviše tri ležaja ukoliko su iste veće od 15 m2;"
       }
     ],
-    "explanation": "Addressee: a federal institution that houses children with behavioural problems in a flat in the community. St. 5 item a allows at most two beds and expressly includes the bedrooms of organised housing. St. 6 item d allows up to three beds in the bedrooms of organised housing, whoever lives there and whatever the size; for children with behavioural problems item a of the same paragraph allows three only above 15 m2. Witness: a bedroom of 14 m2 in such a flat with three beds. St. 6 is an exception, but it names st. 2 (residents of different sexes) and not st. 5, probably a slip. Doubts: (1) read as an exception to st. 5, st. 6 item d would prevail over st. 5 item a as a whole; against that stands st. 5 item a, which regulates exactly this housing, and st. 6 item a, which regulates exactly these children, so each rule is the more special in one respect; (2) in 14 m2 three beds also miss the 5 m2 per child of st. 4 item a, so the permission may have little use there; the clash over the number of beds does not depend on it. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "explanation": "Addressee: a federal institution that houses children with behavioural problems in a flat in the community. St. 5 item a allows at most two beds and expressly includes the bedrooms of organised housing. St. 6 item d allows up to three beds in the bedrooms of organised housing, whoever lives there and whatever the size; for children with behavioural problems item a of the same paragraph allows three only above 15 m2. Witness: a bedroom of 15 m2 in such a flat with three beds, for children with support of degree I or II. St. 6 is an exception, but it names st. 2 (residents of different sexes) and not st. 5, probably a slip. Doubts: (1) read as an exception to st. 5, st. 6 item d would prevail over st. 5 item a as a whole; against that stands st. 5 item a, which regulates exactly this housing, and st. 6 item a, which regulates exactly these children, so each rule is the more special in one respect; (2) below 15 m2 three children also miss the 5 m2 each of st. 4 item a; at exactly 15 m2 they have it, and st. 6 item a ('veće od 15 m2') does not yet apply, so there the clash is over the number of beds alone. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Proved once in MH-3078 (BihLaw.Findings.Bih2711.conflict). The conditions of the two items cross, so neither is the special rule. Three other readings are proved as controls, and no words of čl. 48 decide against them: item d as an exception of st. 5 as a whole (no_conflict_if_exception), which leaves the words of st. 5 item a on organised housing without any case (exception_empties_housing_words); st. 5 item a compared by those words alone, which makes it the narrower rule (settled_if_housing_words_alone); and item d as a ceiling only, since for other residents three beds are fewer than st. 5 allows (no_conflict_if_ceiling).",
     "status": "candidate",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2711",
+      "theorem": "BihLaw.Findings.Bih2711.conflict"
+    }
   },
   {
     "id": "BIH-2712",
@@ -148362,10 +148388,15 @@
         "quote": "Federalne ustanove socijalne zaštite dužne su svakom pojedinom smještenom korisniku osigurati poseban ležaj i čistu posteljinu."
       }
     ],
-    "explanation": "Addressee: a federal institution that places children with disabilities. Čl. 48 st. 6 item b allows five beds in their bedroom if it is larger than 20 m2; with one bed for each child (čl. 57 st. 5) that is five children. St. 4 item b requires at least 6 m2 for each of them, 30 m2 for five. Every bedroom above 20 and below 30 m2 with five beds in use is allowed by the one and forbidden by the other. The other thresholds of st. 6 have the same defect: six beds above 25 m2 for degrees I and II (item c) against 5 m2 each, 30 m2 (st. 4 item a); three beds above 15 m2 for children with behavioural problems of degree III or IV (item a) against 18 m2. Doubts: (1) the two may be read as cumulative, the size in st. 6 being only a further condition for more beds; then the thresholds of 20 and 25 m2 never decide anything, since five or six residents always need 30 m2; (2) 'mogu biti opremljene' speaks of beds and st. 4 of residents, so an empty bed avoids the clash; (3) st. 6 calls itself an exception to st. 2, not to st. 4 or 5. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
-    "status": "candidate",
+    "explanation": "Addressee: a federal institution that places children with disabilities. Čl. 48 st. 6 item b allows five beds in their bedroom if it is larger than 20 m2; with one bed for each child (čl. 57 st. 5) that is five children. St. 4 item b requires at least 6 m2 for each of them, 30 m2 for five. Every bedroom above 20 and below 30 m2 with five beds in use is allowed by the one and forbidden by the other. The other thresholds of st. 6 have the same defect: six beds above 25 m2 for degrees I and II (item c) against 5 m2 each, 30 m2 (st. 4 item a); three beds above 15 m2 for children with behavioural problems of degree III or IV (item a) against 18 m2. Doubts: (1) the two may be read as cumulative, the size in st. 6 being only a further condition for more beds; then the thresholds of 20 and 25 m2 never decide anything, since five or six residents always need 30 m2; (2) 'mogu biti opremljene' speaks of beds and st. 4 of residents, so an empty bed avoids the clash; (3) st. 6 calls itself an exception to st. 2, not to st. 4 or 5. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Decided in MH-3078: rejected, doubt (1) holds; see the reason.",
+    "status": "rejected",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2712",
+      "theorem": "BihLaw.Findings.Bih2712.not_genuine"
+    },
+    "rejected_reason": "No genuine conflict (BihLaw.Findings.Bih2712.not_genuine; MH-3078). Čl. 48 st. 6 item b raises the number of beds of st. 5 item b from four to five; it lifts that limit alone and says nothing on the floor area for each resident, so st. 4 item b stays: five children need 30 m2, and a bedroom of 21 m2 may have five beds with three children (beds_used). The same holds for items a and c. An inference from what the paragraphs are about, not a clause. Read instead as a free permission to place five children above 20 m2, item b would collide with st. 4 (collide_if_free), but it is the narrower rule of the same act and would prevail (settled_if_free). That the figure of 20 m2 then rarely decides is a weakness of the drafting, not a conflict."
   },
   {
     "id": "BIH-2713",
@@ -148402,10 +148433,15 @@
         "quote": "Podrška korisnicima u samostalnom življenju (III stepen podrške) | Asistent u organizovanom stanovanju | 1 na dvije stambene jedinice"
       }
     ],
-    "explanation": "Addressee: a federal institution that runs organised housing in the community for old and infirm persons. The table of čl. 96 st. 1 covers all four degrees of support, for degree III one assistant for two flats, and st. 2 then requires at least one assistant in the night shift in every flat, with no distinction by degree. Čl. 43 st. 4 says that support of degree III is given for at most 12 hours a day and does not include night support. Witness: a flat whose residents all need degree III; the night shift runs from 19.00 to 07.00 (čl. 33). For degree IV (a few hours a day or a week, čl. 43 st. 5) it is the same. The corresponding tables for adults with disabilities (čl. 93, 94) place the night rule after degree I only, which suggests that st. 2 was meant so here too. Doubts: (1) čl. 43 st. 4 may only describe what the resident's degree entitles them to, and an assistant present at night for safety would then breach nothing; čl. 77 st. 4 allows more staff than the standard; (2) čl. 96 st. 2 may be the special rule for old people. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
-    "status": "candidate",
+    "explanation": "Addressee: a federal institution that runs organised housing in the community for old and infirm persons. The table of čl. 96 st. 1 covers all four degrees of support, for degree III one assistant for two flats, and st. 2 then requires at least one assistant in the night shift in every flat, with no distinction by degree. Čl. 43 st. 4 says that support of degree III is given for at most 12 hours a day and does not include night support. Witness: a flat whose residents all need degree III; the night shift runs from 19.00 to 07.00 (čl. 33). For degree IV (a few hours a day or a week, čl. 43 st. 5) it is the same. The corresponding tables for adults with disabilities (čl. 93, 94) place the night rule after degree I only, which suggests that st. 2 was meant so here too. Doubts: (1) čl. 43 st. 4 may only describe what the resident's degree entitles them to, and an assistant present at night for safety would then breach nothing; čl. 77 st. 4 allows more staff than the standard; (2) čl. 96 st. 2 may be the special rule for old people. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md). Decided in MH-3078: rejected, doubt (1) holds; see the reason.",
+    "status": "rejected",
     "found_in": "MH-1610",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2713",
+      "theorem": "BihLaw.Findings.Bih2713.not_genuine"
+    },
+    "rejected_reason": "No collision (BihLaw.Findings.Bih2713.not_genuine; MH-3078). Čl. 43 st. 4 says what a resident with support of degree III receives: 'ne uključuje noćnu podršku' leaves night support out of that service and forbids nobody's presence. Čl. 96 st. 2 is about the staff of the flat, whatever the residents' degree. An assistant there at night and up to 12 hours of support a day honour both. Grounds: services in organised housing are given 'tokom 24 sata dnevno' (čl. 42 st. 1), an institution may have more staff than the standards (čl. 77 st. 4), and the table of čl. 96 st. 1 lists degrees III and IV while st. 2 makes no distinction. An inference, not a clause. Against it: čl. 43 st. 3 counts a night worker's presence as part of the support of degree II, and čl. 93 and 94 put the night rule after degree I only. Read as a ban on any worker at night, čl. 43 st. 4 would collide with čl. 96 st. 2 and the conflict would be genuine (genuine_if_ban)."
   },
   {
     "id": "BIH-2714",
