@@ -99,7 +99,7 @@ ACTS = {
         "sha256": "d85176e1f740942cec6b342e339a1c5ef349505a04ebf29ec24d67d037ecd07c",
         "issue": "9/14", "date": "2014-06-27", "masthead": "27. lipnja 2014. NARODNE NOVINE Str. 671 - Broj 9",
         "start": ("ZAKON", "o prosvjetnoj inspekciji"), "expected": 38, "amendments": ["10/26"],
-        "divisions": ["izuze-tu"], "compounds": ["odgojno-obrazovnim", "odgojno-obrazovnih"],
+        "divisions": ["izuze-tu"], "compounds": ["odgojno-obrazovnim", "odgojno-obrazovnih", "odgojno-obrazovnoj"],
         "splits": [("čl. 15", "(2) Ako se naredba")], "joins": ["- članak 30. stavak (2) ovoga Zakona,"],
     },
     "zakon-o-znanstvenoistrazivackoj-djelatnosti": {

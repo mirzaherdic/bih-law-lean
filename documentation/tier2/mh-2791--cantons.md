@@ -98,7 +98,7 @@ Pedagogical standards for preschool, primary and secondary schools: MH-3010. Ame
 | `canton-srednjobosanski/zakon-o-srednjoj-skoli` | 11/01, 17/04, 15/12 | 458 | 7 / 4 / 4 | `joint_compliance`, `amendment_regression` |
 | `canton-srednjobosanski/zakon-o-visokom-obrazovanju` | 4/13 | 791 | 3 / 0 / 1 | `joint_compliance` |
 
-Amendment regression: MH-3024. Rest of the searches: MH-3026. No law on research, inspection or textbooks was found (MH-3012); bylaws: school standards, textbook standard and redundancy criteria ingested in MH-3190, norms MH-3506 (done; search MH-3645), MH-3507 (136 and 151 norms; search MH-3646); higher and adult education bylaws ingested in MH-3192, norms MH-3513 to MH-3516; school rulebooks in MH-3191, norms MH-3517–MH-3520. čl. 6–12 and 92–99 of the primary school law are missing (11/01, pages 466 and 482); the search is parked in MH-851. Candidates: MH-3030, MH-3031.
+Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-3026. No law on research, inspection or textbooks was found (MH-3012); bylaws: school standards, textbook standard and redundancy criteria ingested in MH-3190, norms MH-3506 (done; search MH-3645), MH-3507 (136 and 151 norms; search MH-3646); higher and adult education bylaws ingested in MH-3192, norms MH-3513 to MH-3516; school rulebooks in MH-3191, norms MH-3517–MH-3520. čl. 6–12 and 92–99 of the primary school law are missing (11/01, pages 466 and 482); the search is parked in MH-851. Candidates: MH-3030, MH-3031.
 
 ### Hercegovačko-neretvanski kanton
 
@@ -112,7 +112,7 @@ Amendment regression: MH-3024. Rest of the searches: MH-3026. No law on research
 | `canton-hercegovacko-neretvanski/zakon-o-srednjoskolskom-odgoju-i-obrazovanju` | 8/00, 4/04, 5/04, 8/06 | 445 | 2 / 1 / 1 | `joint_compliance` |
 | `canton-hercegovacko-neretvanski/zakon-o-visokom-obrazovanju-u-hercegovacko-neretvanskom-kantonu` | 4/12 | 628 | 3 / 1 / 0 | `joint_compliance` |
 
-Amendment regression: MH-3024. Rest of the searches: MH-3026. The amending acts 4/04, 5/04, 8/06 of the secondary school law were not found (MH-779), so some of its points have no norm. Law on student work 1/25: text unavailable; no law on research or textbooks was found (MH-3012). Higher education bylaws: ingested by MH-3193; norms: MH-3508 (427); search: MH-3647.
+Amendment regression: MH-3024 (done, no candidate). Rest of the searches: MH-3026. The amending acts 4/04, 5/04, 8/06 of the secondary school law were not found (MH-779), so some of its points have no norm. Law on student work 1/25: text unavailable; no law on research or textbooks was found (MH-3012). Higher education bylaws: ingested by MH-3193; norms: MH-3508 (427); search: MH-3647.
 
 ### Županija Zapadnohercegovačka
 
@@ -129,7 +129,7 @@ Amendment regression: MH-3024. Rest of the searches: MH-3026. The amending acts 
 | `canton-zapadnohercegovacki/zakon-o-ustanovama` | 7/98, 21/12, 2/21 | 196 | 2 / 0 / 2 | `gap`, `amendment_regression` |
 | `canton-zapadnohercegovacki/zakon-o-visokom-obrazovanju` | 10/09 | 796 | 7 / 0 / 1 | `joint_compliance` |
 
-Amendment regression: MH-3024. Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503 to MH-3505). Both school laws lack an act of 2024 (13/24, 17/24): MH-3499.
+Amendment regression: MH-3024 (done, BIH-4283). Rest of the searches: MH-3026. Law on research 7/98 and its rulebooks: ingested by MH-3186; norms: MH-3496 (done: 132, 51 and 65 norms; search MH-3644). Bylaws: MH-3187, MH-3188 (done: 3 acts; norms MH-3497), MH-3498 (done: 8 acts; norms MH-3652 to 3654, rest MH-3655), MH-3189 (norms MH-3503 to MH-3505). Both school laws lack an act of 2024 (13/24, 17/24): MH-3499.
 
 ### Kanton Sarajevo
 
@@ -164,4 +164,4 @@ Since MH-3009 (2026-12-29) the corpus also holds the norms for higher education 
 | `canton-10/zakon-o-visokom-obrazovanju` | 9/09 | 827 | 1 / 7 / 1 | `joint_compliance` |
 | `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | 5/99 | 132 | 0 / 2 / 2 | none |
 
-Amendment regression: MH-3024. Rest of the searches: MH-3026. No law on textbooks was found (MH-3012); the minister's rules: MH-3194 (standards, workload, class size ingested; norms **extracted** (MH-3509), search MH-3648, candidates BIH-4114 to 4118; staff qualifications MH-3510, norms MH-3656; MH-3511), MH-3195 (fourteen ingested; norms MH-3521 to MH-3524), MH-3196 (adult and higher education, exams ingested; norms MH-3526, MH-3527). Candidates: MH-3027, MH-3028, MH-3029.
+Amendment regression: MH-3024 (done, BIH-4279 to 4282). Rest of the searches: MH-3026. No law on textbooks was found (MH-3012); the minister's rules: MH-3194 (standards, workload, class size ingested; norms **extracted** (MH-3509), search MH-3648, candidates BIH-4114 to 4118; staff qualifications MH-3510, norms MH-3656; MH-3511), MH-3195 (fourteen ingested; norms MH-3521 to MH-3524), MH-3196 (adult and higher education, exams ingested; norms MH-3526, MH-3527). Candidates: MH-3027, MH-3028, MH-3029.

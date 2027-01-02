@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4281",
+  "status": "candidate",
+  "found_in": "MH-3024",
+  "found_at": "2027-01-02",
+  "severity": "medium",
+  "kind": "duty_conflict",
+  "scope": "amendment",
+  "title": "Pupil who moves home within Kanton 10: the school of the new area must enrol the pupil (Zakon o osnovnom školstvu čl. 42 st. 3) vs it may not enrol a pupil without the 'prevodnica' of the former school (čl. 95 st. 1 tač. 6), which since 12/08 that school issues after it is told of the enrolment (čl. 44 st. 2)",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 42 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Kada učenik promijeni mjesto stanovanja, škola na čije se upisno područje učenik doselio, dužna je upisati učenika."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 95 st. 1 tač. 6",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "ako upiše učenika bez prevodnice, koju popunjava škola iz koje je došao."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 95 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "kaznit će se za prekršaj ravnatelj škole ili druga odgovorna osoba"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 44 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf",
+      "quote": "Osnovna škola iz koje učenik odlazi izdaje svjedodžbu prijevodnicu i ispisuje učenika u roku sedam dana od dana primitka obavijesti o upisu učenika u drugu osnovnu školu"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 42 st. 7",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Učeniku koji prelazi u drugu školu izdaje se svjedodžba \"prijelaznica\" temeljem koje nova škola učenika upisuje u svoj Registar i Matičnu knjigu učenika."
+    }
+  ],
+  "explanation": "An amendment regression: 12/08 replaced čl. 44 (until then the ban on expulsion) with the rule on transfers and did not adapt čl. 42 and 95. Addressee: the school of the new area and its director. The duty of čl. 42 st. 3 is to enrol; čl. 95 st. 1 tač. 6 punishes enrolling without the certificate the former school fills in; čl. 44 st. 2 has the former school issue it and strike the pupil off within seven days of receiving notice that the pupil is enrolled elsewhere. Witness: a pupil moves home; the new school has no certificate, because no enrolment has been notified; enrolling breaks čl. 95, not enrolling breaks čl. 42 st. 3. Priority: one act; čl. 44 is later, and čl. 95 is the penal side of the same transfer; no clause orders them. Doubts: (1) 'obavijest o upisu' may be read as notice that the new school will take the pupil, sent before the entry in its books, which removes the circle; (2) čl. 42 st. 7 may separate enrolment from entry in the Register and Matična knjiga, so that only the entry needs the certificate; čl. 95 tač. 6 speaks of enrolling; (3) nothing forbids the former school to issue the certificate earlier, though nothing obliges it to; (4) 'prevodnica', 'prijevodnica' and 'prijelaznica' are read as one document. Text: 12/04 with 12/08 applied (corpus meta.json)."
+}

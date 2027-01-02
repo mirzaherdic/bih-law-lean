@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4283",
+  "status": "candidate",
+  "found_in": "MH-3024",
+  "found_at": "2027-01-02",
+  "severity": "medium",
+  "kind": "permission_conflict",
+  "scope": "amendment",
+  "title": "Employee of a secondary school in Županija Zapadnohercegovačka who wants to move to another secondary school without a competition: may do so by a decision of the Ministry (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 79 st. 1) vs since 11/24 a secondary school hires without a competition only in listed cases, where the move is one within the same school (Zakon o odgoju i obrazovanju u srednjoj školi čl. 86 st. 1, 4, čl. 88)",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 79 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf",
+      "quote": "Zaposlenici primljeni na neodređeno vrijeme u osnovnim i srednjim školama Županije mogu prijeći iz jedne škole u drugu na slobodno radno mjesto za koje je potreban isti smjer i stupanj stručne spreme na razini Županije."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 86 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "Radni odnos u srednjoj školi zasniva se, u pravilu, ugovorom o radu na temelju javnog natječaja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 86 st. 4",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "Radni odnos zasnovan na način propisan stavkom (3) ovog članka može se zasnovati pod sljedećim uvjetima:"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 86 st. 4 tač. d",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "na temelju odobrenja Ministarstva kojim zaposlenici škola na neodređeno vrijeme prelaze s jednog radnog mjesta na drugo radno mjesto u istoj školi"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 88 st. 1",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "Zaposlenik škole koji je zasnovao radni odnos na neodređeno vrijeme može prijeći s jednog radnog mjesta na drugo radno mjesto ukoliko ispunjava uvijete za to radno mjesto."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u srednjoj školi",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 20/17, 11/24",
+      "article": "čl. 87 st. 4",
+      "url": "https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf",
+      "quote": "Mogu prijeći u drugu školu u skladu s člankom 88. ovog Zakona."
+    }
+  ],
+  "explanation": "An amendment regression across two sister laws: in 20/17 both had the same article on moving from one school to another (primary čl. 79, secondary čl. 88), each for the staff of primary and secondary schools. 11/24 replaced the secondary one with moves between posts in the same school and narrowed čl. 86 st. 4 tač. d to match; primary čl. 79 stayed, and secondary čl. 87 st. 4 and 5 still send unassigned staff to čl. 88 to 'move to another school'. Addressees: the employee, the Ministry that decides the request and the secondary school that would take the employee on. Witness: a teacher employed for an indefinite period in gymnasium A, with a full load, asks by 30 June to move to a free post of the same kind in gymnasium B, for which no unassigned employee is recorded. Control: unassigned staff can be hired without a competition under čl. 86 st. 4 tač. b, and a move into a primary school stays open (primary čl. 77 st. 4 tač. d). Priority: laws of one rank and one legislature; secondary čl. 86 and 88 are later (11/24) and special for secondary schools, primary čl. 79 names the staff of secondary schools expressly. Doubts: (1) the primary law governs primary schools (čl. 1), so its čl. 79 may be read as covering only moves into them; (2) 'u pravilu' in čl. 86 st. 1; (3) lex posterior may settle it in favour of the secondary law, but čl. 87 st. 4 and 5 show that moving between schools was not plainly abolished. Text: 20/17 with 11/24 applied (corpus meta.json)."
+}

@@ -2,13 +2,14 @@
 """The text of an act before its amendments, for the forward form of amendment.py: six cantonal constitutions (MH-2878), the
 FBiH (MH-2835), state, RS and Brčko (MH-2836) criminal codes, criminal procedure, juvenile and execution of sanctions laws, the
 misdemeanour laws of the FBiH, RS and Brčko with three cantonal laws on public order and assembly (MH-2842), the education acts
-of Tuzlanski and Zeničko-dobojski kanton (MH-3022), and fourteen FBiH and Kanton Sarajevo acts on social protection, families,
+of Tuzlanski and Zeničko-dobojski kanton (MH-3022) and of Kanton 10, Hercegovačko-neretvanski, Srednjobosanski and
+Zapadnohercegovački kanton (MH-3024, keys: BY_COMMAND), and fourteen FBiH and Kanton Sarajevo acts on social protection, families,
 disability and veterans (MH-3065; keys: SOCIAL):
 
   python3 scripts/lint/constitution_base.py k10|bpk|zdk|usk|tk|ks|fbih-kz|fbih-zkp|fbih-zdm|fbih-ziks|state-kz|rs-kz|rs-zkp|rs-zdm|
                                             rs-ziks|brcko-kz|brcko-zkp|fbih-zop|rs-zop|brcko-zop|k10-zjrm|tk-zjrm|hnk-zjo|
                                             tk-istrazivaci|tk-organizacije|tk-nauka|tk-odrasli|tk-osnovna|tk-predskolski|tk-srednja|tk-untz|
-                                            tk-visoko|zdk-unze|zdk-nauka|zdk-odrasli|zdk-visoko OUT_DIR
+                                            tk-visoko|zdk-unze|zdk-nauka|zdk-odrasli|zdk-visoko|<key of BY_COMMAND> OUT_DIR
 
 amendment.py ACT_PATH rebuilds the text before by undoing the edits, which these acts do not allow: some edits do not record the
 text they replaced. Their ingest recipes hold the first text anyway, so this runs the recipe up to the point where it applies the
@@ -121,6 +122,28 @@ BUILD = {   # how the recipe builds the act, where it is not procurement.build_a
     "hnk-zjo": lambda recipe: recipe.build("no", False, False),
     **{key: run_main(key) for key in LAWS if key in SOCIAL},
 }
+K10, HNK, SBK, ZZH = "canton-10/", "canton-hercegovacko-neretvanski/", "canton-srednjobosanski/", "canton-zapadnohercegovacki/"
+BY_COMMAND = {   # recipe, act, the recipe's arguments; each recipe passes its first text and the edit list to amend.apply
+    "k10-recognition": ("hbz_education_other", K10 + "zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava", "--only"),
+    "k10-primary": ("hbz_education", K10 + "zakon-o-osnovnom-skolstvu", "--only"),
+    "k10-inspection": ("hbz_education_other", K10 + "zakon-o-prosvjetnoj-inspekciji", "--only"),
+    "k10-secondary": ("hbz_education", K10 + "zakon-o-srednjem-skolstvu", "--only"),
+    "hnk-primary": ("hnk_primary_school", HNK + "zakon-o-osnovnom-odgoju-i-obrazovanju", ""),
+    "hnk-inspection": ("hnk_education_other", HNK + "zakon-o-prosvjetnoj-inspekciji", ""),
+    "sbk-teachers": ("sbk_teacher_assessment", SBK + "pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-"
+                     "profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu", ""),
+    "sbk-pupils": ("sbk_primary_pupil_assessment", SBK + "pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-"
+                   "osnovnoj-skoli", ""),
+    "sbk-adults": ("sbk_education_acts", SBK + "zakon-o-obrazovanju-odraslih-osoba", ""),
+    "sbk-primary": ("sbk_primary_school", SBK + "zakon-o-osnovnoj-skoli", ""),
+    "sbk-preschool": ("sbk_education_acts", SBK + "zakon-o-predskolskom-odgoju-i-obrazovanju", ""),
+    "sbk-secondary": ("sbk_secondary_school", SBK + "zakon-o-srednjoj-skoli", ""),
+    "zzh-primary": ("zzh_education", ZZH + "zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli", "--only"),
+    "zzh-secondary": ("zzh_education", ZZH + "zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli", "--only"),
+    "zzh-textbooks": ("zzh_textbooks", ZZH + "zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-"
+                      "zapadnohercegovackoj", ""),
+    "zzh-institutions": ("zzh_institutions", ZZH + "zakon-o-ustanovama", ""),
+}
 EDUCATION = {
     "tk-istrazivaci": ("tk_research_bylaws", "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca"),
     "tk-organizacije": ("tk_research_bylaws", "canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-naucnoistrazivackih-organizacija-"
@@ -154,6 +177,7 @@ def education_first_text(rel: str):
 BUILD.update({key: education_first_text(rel) for key, (_, rel) in EDUCATION.items()})
 LAWS.update(EDUCATION)
 RECIPES.update(LAWS)
+RECIPES.update({key: entry[:2] for key, entry in BY_COMMAND.items()})
 
 
 class Reached(Exception):
@@ -185,6 +209,33 @@ def law_before(key: str, recipe, rel: str) -> tuple[list[dict], list[dict]]:
     raise SystemExit(f"{rel}: the recipe applied no edits")
 
 
+def before_by_command(key: str) -> tuple[list[dict], list[dict]]:
+    """Runs the recipe's own command up to the act's edit list. hnk_education_other and sbk_education_acts build other acts first;
+    articles.jsonl and meta.json of those are put back as they were."""
+    name, rel, only = BY_COMMAND[key]
+    recipe = importlib.import_module(name)
+    edits = json.loads((ROOT / "scripts" / "corpus" / "amendments" / (rel.replace("/", "-") + ".json")).read_text(encoding="utf8"))
+    corpus = ROOT / "corpus" / rel.split("/")[0]
+    stored = {p: p.read_bytes() for kind in ("articles.jsonl", "meta.json") for p in corpus.glob(f"*/{kind}")}
+    saved = amend.apply, sys.argv
+
+    def stop_at_edits(articles, todo):
+        if todo == edits:
+            raise Reached(copy.deepcopy(articles))
+        return saved[0](articles, todo)
+    amend.apply, sys.argv = stop_at_edits, [name, *([only, rel.split("/")[1]] if only else [])]
+    try:
+        recipe.main()
+    except Reached as r:
+        return r.args[0], edits
+    finally:
+        amend.apply, sys.argv = saved
+        for p, data in stored.items():
+            if p.read_bytes() != data:
+                p.write_bytes(data)
+    raise SystemExit(f"{rel}: the recipe applied no edits")
+
+
 def write(out: Path, base: list[dict], edits: list[dict]) -> None:
     out.mkdir(parents=True, exist_ok=True)
     (out / "base.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in base), encoding="utf8")
@@ -208,6 +259,8 @@ def before_and_edits(key: str) -> tuple[list[dict], list[dict]]:
     recipe = importlib.import_module(RECIPES[key][0])
     if key in LAWS:
         return law_before(key, recipe, RECIPES[key][1])
+    if key in BY_COMMAND:
+        return before_by_command(key)
     if key in ("k10", "bpk"):               # their first text and edits are in git (scripts/corpus/transcribed/): nothing to fetch
         act = recipe.ACTS[key]
         path = ROOT / "scripts" / "corpus" / "amendments" / (RECIPES[key][1].replace("/", "-") + ".json")
@@ -249,7 +302,7 @@ def main() -> int:
     if words[0] != words[1]:
         raise SystemExit(f"{key}: the edits applied to the first text do not give corpus/")
     write(out, base, edits)
-    if key in LAWS or key == rel:
+    if key in LAWS or key in BY_COMMAND or key == rel:
         write_steps(out, rel, base, edits)
     print(f"{rel}: {len(base)} entries before, {len(edits)} edits; applied they give corpus/ word for word")
     return 0

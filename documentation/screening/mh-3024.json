@@ -1,0 +1,401 @@
+{
+ "issue": "MH-3024",
+ "kind": "sweep",
+ "title": "Education acts of Srednjobosanski, Hercegovačko-neretvanski, Zapadnohercegovački kanton and Kanton 10: amendment regression",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava",
+   "fingerprint": "532b0553c29d2e1f1ccc31353730b4ecc76e8e388849e45a5392a7e5c9cfdb86",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-osnovnom-skolstvu",
+   "fingerprint": "0c1f492a07f9fa2051a2861f0f9ed100fb666ecf760f86f10ff7682b3c602c2e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-prosvjetnoj-inspekciji",
+   "fingerprint": "cdad2bdc0c8b6e5dc0bf49b9c79a96d4cf8045b57a1d16be18caa74e2c71b45d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-srednjem-skolstvu",
+   "fingerprint": "7e6a1671441713c6aadf8c0a8b42672e832423dccdd20834e7cd13c37a87dfc5",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+   "fingerprint": "10269ebbfae42d481aa3b7e7839c73422974c454e879a3a78ac57f05862ac407",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+   "fingerprint": "e6f740572253f9aab4b4d93882e7be88dce502c4904879c2a1df3620d1c3d9b0",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+   "fingerprint": "b2d0c66832ab732468b57eacc063e8792fbce74f93f957225a214cfd197641a9",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli",
+   "fingerprint": "f33308203e1d3904888e372f85c38307ecad87e3b8ff8f4d7faca2386b306e8d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba",
+   "fingerprint": "7c44a05519a9cfdf6b4691dafeb794a2d4784310661daa4ab57e1887f49685d6",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-osnovnoj-skoli",
+   "fingerprint": "a325667bf93f0476ffecdfcf19a10bb8124dabb15ba8b7ea6794bd151b46eb36",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+   "fingerprint": "c872fd76dc35fc455ed8f8144117db06c27c52479501f8b323ddf4ac0d020197",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-srednjobosanski/zakon-o-srednjoj-skoli",
+   "fingerprint": "db805f5997d10ba35ec1645cd3cf8f9d0f3fa11ab9aa3a41340638840813680f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+   "fingerprint": "4bba102ed61899aea173227ef7eaadebc040bc5e5526191d981e59111b765ea8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+   "fingerprint": "7d030ee60730e17716e31113dd1455bdce765eab68bbfc2595ff7d6b57545e2e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj",
+   "fingerprint": "8148e89eba95bf6c595639a1964c2513692f7bae72494c863776867f481fb133",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-ustanovama",
+   "fingerprint": "4c4a1dfe29fe510c787ac87c27175ce8dcb4dc1c7588818690b3c0f5741f3b6f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-srednjem-skolstvu",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli"
+    ],
+    "provisions": [
+     "K10 primary čl. 42, 44, 84, 95",
+     "K10 secondary čl. 60",
+     "ŽZH primary čl. 79",
+     "ŽZH secondary čl. 86–88"
+    ],
+    "findings": [
+     "BIH-4279",
+     "BIH-4280",
+     "BIH-4281",
+     "BIH-4283"
+    ],
+    "related": [
+     "BIH-0785",
+     "BIH-0787"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ],
+    "note": "Only what an amendment left behind, read by hand against the rest of its act, the sister law and the state framework law."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-10/zakon-o-osnovnom-skolstvu"
+    ],
+    "provisions": [
+     "K10 primary čl. 45, 47"
+    ],
+    "findings": [
+     "BIH-4282"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ],
+    "note": "Only the duties an amendment touched."
+   },
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "deferred",
+    "issue": "MH-3026",
+    "provisions": [
+     "every provision of the 16 acts"
+    ],
+    "note": "Only what an amendment left behind was searched here (amendment_regression). The rest of the searches of these four cantons is MH-3026; earlier records keep their own coverage.",
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ]
+   }
+  ],
+  "amendment_regression": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava",
+     "canton-10/zakon-o-osnovnom-skolstvu",
+     "canton-10/zakon-o-prosvjetnoj-inspekciji",
+     "canton-10/zakon-o-srednjem-skolstvu",
+     "canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+     "canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli",
+     "canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba",
+     "canton-srednjobosanski/zakon-o-osnovnoj-skoli",
+     "canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "canton-srednjobosanski/zakon-o-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj",
+     "canton-zapadnohercegovacki/zakon-o-ustanovama"
+    ],
+    "whole_act": true,
+    "command": [
+     "python3 scripts/lint/constitution_base.py k10-recognition OUT/k10-recognition",
+     "python3 scripts/lint/amendment.py --base OUT/k10-recognition/base.jsonl --meta corpus/canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava/meta.json --edits OUT/k10-recognition/edits.json --rel canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava",
+     "python3 scripts/lint/constitution_base.py k10-primary OUT/k10-primary",
+     "python3 scripts/lint/amendment.py --base OUT/k10-primary/base.jsonl --meta corpus/canton-10/zakon-o-osnovnom-skolstvu/meta.json --edits OUT/k10-primary/edits.json --rel canton-10/zakon-o-osnovnom-skolstvu",
+     "python3 scripts/lint/constitution_base.py k10-inspection OUT/k10-inspection",
+     "python3 scripts/lint/amendment.py --base OUT/k10-inspection/base.jsonl --meta corpus/canton-10/zakon-o-prosvjetnoj-inspekciji/meta.json --edits OUT/k10-inspection/edits.json --rel canton-10/zakon-o-prosvjetnoj-inspekciji",
+     "python3 scripts/lint/constitution_base.py k10-secondary OUT/k10-secondary",
+     "python3 scripts/lint/amendment.py --base OUT/k10-secondary/base.jsonl --meta corpus/canton-10/zakon-o-srednjem-skolstvu/meta.json --edits OUT/k10-secondary/edits.json --rel canton-10/zakon-o-srednjem-skolstvu",
+     "python3 scripts/lint/constitution_base.py hnk-primary OUT/hnk-primary",
+     "python3 scripts/lint/amendment.py --base OUT/hnk-primary/base.jsonl --meta corpus/canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju/meta.json --edits OUT/hnk-primary/edits.json --rel canton-hercegovacko-neretvanski/zakon-o-osnovnom-odgoju-i-obrazovanju",
+     "python3 scripts/lint/constitution_base.py hnk-inspection OUT/hnk-inspection",
+     "python3 scripts/lint/amendment.py --base OUT/hnk-inspection/base.jsonl --meta corpus/canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji/meta.json --edits OUT/hnk-inspection/edits.json --rel canton-hercegovacko-neretvanski/zakon-o-prosvjetnoj-inspekciji",
+     "python3 scripts/lint/constitution_base.py sbk-teachers OUT/sbk-teachers",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-teachers/base.jsonl --meta corpus/canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu/meta.json --edits OUT/sbk-teachers/edits.json --rel canton-srednjobosanski/pravilnik-o-ocjenjivanju-napredovanju-i-stjecanju-statusa-ucitelja-nastavnika-profesora-i-strucnih-saradnika-u-osnovnim-i-srednjim-skolama-u-srednjobosanskom-kantonu",
+     "python3 scripts/lint/constitution_base.py sbk-pupils OUT/sbk-pupils",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-pupils/base.jsonl --meta corpus/canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli/meta.json --edits OUT/sbk-pupils/edits.json --rel canton-srednjobosanski/pravilnik-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli",
+     "python3 scripts/lint/constitution_base.py sbk-adults OUT/sbk-adults",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-adults/base.jsonl --meta corpus/canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba/meta.json --edits OUT/sbk-adults/edits.json --rel canton-srednjobosanski/zakon-o-obrazovanju-odraslih-osoba",
+     "python3 scripts/lint/constitution_base.py sbk-primary OUT/sbk-primary",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-primary/base.jsonl --meta corpus/canton-srednjobosanski/zakon-o-osnovnoj-skoli/meta.json --edits OUT/sbk-primary/edits.json --rel canton-srednjobosanski/zakon-o-osnovnoj-skoli",
+     "python3 scripts/lint/constitution_base.py sbk-preschool OUT/sbk-preschool",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-preschool/base.jsonl --meta corpus/canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju/meta.json --edits OUT/sbk-preschool/edits.json --rel canton-srednjobosanski/zakon-o-predskolskom-odgoju-i-obrazovanju",
+     "python3 scripts/lint/constitution_base.py sbk-secondary OUT/sbk-secondary",
+     "python3 scripts/lint/amendment.py --base OUT/sbk-secondary/base.jsonl --meta corpus/canton-srednjobosanski/zakon-o-srednjoj-skoli/meta.json --edits OUT/sbk-secondary/edits.json --rel canton-srednjobosanski/zakon-o-srednjoj-skoli",
+     "python3 scripts/lint/constitution_base.py zzh-primary OUT/zzh-primary",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-primary/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli/meta.json --edits OUT/zzh-primary/edits.json --rel canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli",
+     "python3 scripts/lint/constitution_base.py zzh-secondary OUT/zzh-secondary",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-secondary/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli/meta.json --edits OUT/zzh-secondary/edits.json --rel canton-zapadnohercegovacki/zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli",
+     "python3 scripts/lint/constitution_base.py zzh-textbooks OUT/zzh-textbooks",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-textbooks/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj/meta.json --edits OUT/zzh-textbooks/edits.json --rel canton-zapadnohercegovacki/zakon-o-udzbenicima-i-drugim-nastavnim-sredstvima-za-osnovne-i-srednje-skole-u-zupaniji-zapadnohercegovackoj",
+     "python3 scripts/lint/constitution_base.py zzh-institutions OUT/zzh-institutions",
+     "python3 scripts/lint/amendment.py --base OUT/zzh-institutions/base.jsonl --meta corpus/canton-zapadnohercegovacki/zakon-o-ustanovama/meta.json --edits OUT/zzh-institutions/edits.json --rel canton-zapadnohercegovacki/zakon-o-ustanovama"
+    ],
+    "provisions": [
+     "every edit of each act's amend.py edit list, and the references of the act"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3024-amendment-regression.md"
+    ],
+    "replaces": [
+     "MH-882",
+     "MH-1737"
+    ],
+    "note": "Forward from the first text of each ingest recipe (461 edits), whole and per amending act. New: HNK primary čl. 118, HNK inspection čl. 36 (articles repealed), SBK adults čl. 14 st. 8 (shifted paragraph), all wrong numbers. Every edit was then read by hand against the rest of its act, as the tool follows neither renumbered articles nor a case an amendment left behind: the five candidates of that reading are under semantic and impossible_duty. čl. 6–12 and 92–99 of the SBK primary school law are missing from the source."
+   }
+  ]
+ }
+}

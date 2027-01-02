@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1352** · Rejected: **887**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1357** · Rejected: **887**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -44480,6 +44480,93 @@ As written the period to correct is for the official who acts 'u namjeri da prik
 
 - **Canton Posavski**, Zakon o prijavi i postupku provjere podataka o imovini nositelja javnih funkcija u Županiji Posavskoj, čl. 21 st. 1 (Narodne novine Županije Posavske 10/26) [source](https://www.zupanijaposavska.ba/)
   > Nositelj javne funkcije koji ne prijavi imovinu ili poklon Uredu ili daje lažne podatke o imovini ili poklonu, u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno, u suprotnom krši obveze utvrđene ovim Zakonom
+
+### BIH-4279 · Board of a public primary school in Kanton 10: members from staff, founder, local community and parents 'po principu ravnopravne zastupljenosti predstavnika navedenih struktura' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3) vs five members since 12/08, two for the staff, two for the founder and one for the parents, none for the local community (Zakon o osnovnom školstvu čl. 84 st. 1, 4)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+An amendment regression: in 12/04 the board had nine members, a third each from staff, founder and parents; 12/08 cut it to five (2, 2, 1) and left čl. 84 st. 2, which repeats the framework's four groups and its principle of equal representation. Addressees: the founder, who appoints the board (čl. 84 st. 6), and those who choose the members. Witness: a primary school founded by the canton; its board has two members from staff, two chosen by the founder and one parent, and no seat left for the local community. The same shape as the certified BIH-0785 and BIH-0787 (Županija Zapadnohercegovačka). Priority: two legal orders, no clause ordering them; the framework law binds the cantons by its own words (čl. 1 st. 16). Doubts: (1) st. 4 says the founder chooses two members, not that they come from the founder's ranks, so one of them might represent the local community (st. 5 speaks of 'Član školskog odbora iz reda osnivača'); on that reading each group has a seat and only the two staff members exceed the others, within the one-member margin of MH-489; (2) a school founded by a municipality; (3) 'ravnopravna zastupljenost' is read as in MH-489; (4) the clash of st. 2 with st. 4 inside the cantonal act is the same question and is not recorded apart. Text: 12/04 with 12/08 applied (corpus meta.json; no official consolidated text).
+
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 51 st. 3 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 84 st. 1 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Školski odbor broji 5 članova
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 84 st. 4 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Dva člana školskog odbora biraju se iz reda učitelja i stručnih suradnika, dva člana bira osnivač po proceduri koja je predviđena zakonskim propisima, a jednog člana biraju roditelji iz reda roditelja učenika
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 1 st. 16 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom
+
+### BIH-4280 · Board of a public secondary school in Kanton 10: members from staff, founder, local community and parents 'po principu ravnopravne zastupljenosti predstavnika navedenih struktura' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3) vs five members since 12/08, two for the staff, two for the founder and one for the parents, none for the local community (Zakon o srednjem školstvu čl. 60 st. 1, 4)
+
+Severity: medium · Kind: duty conflict · Scope: entity vs state
+
+An amendment regression: in 12/04 the board had nine members, a third each from staff, founder and parents; 12/08 cut it to five (2, 2, 1) and left čl. 60 st. 2, which repeats the framework's four groups and its principle of equal representation. Addressees: the founder, who appoints the board (čl. 60 st. 6), and those who choose the members. Witness: a gymnasium founded by the canton; its board has two members from staff, two chosen by the founder and one parent, and no seat left for the local community. The same shape as the certified BIH-0785 and BIH-0787 (Županija Zapadnohercegovačka). Priority: two legal orders, no clause ordering them; the framework law binds the cantons by its own words (čl. 1 st. 16). Doubts: (1) st. 4 says the founder chooses two members, not that they come from the founder's ranks, so one of them might represent the local community (st. 5 speaks of 'Član školskog odbora iz reda osnivača'); on that reading each group has a seat and only the two staff members exceed the others, within the one-member margin of MH-489; (2) a school founded by a municipality; (3) 'ravnopravna zastupljenost' is read as in MH-489; (4) the clash of st. 2 with st. 4 inside the cantonal act is the same question and is not recorded apart. (5) For institutions of vocational education 63/08 čl. 16 st. 2 may displace the framework rule (BIH-0353, BIH-0787), so the claim is limited to other secondary schools. Text: 12/04 with 12/08 applied (corpus meta.json; no official consolidated text).
+
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 51 st. 3 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura.
+- **Canton 10**, Zakon o srednjem školstvu, čl. 60 st. 1 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Školski odbor broji 5 članova
+- **Canton 10**, Zakon o srednjem školstvu, čl. 60 st. 4 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Dva člana školskog odbora biraju se iz reda učitelja i stručnih suradnika, dva člana bira osnivač po proceduri koja je predviđena zakonskim propisima, jednog člana biraju roditelji iz reda roditelja učenika
+- **BiH (state)**, Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini, čl. 1 st. 16 (Službeni glasnik BiH 18/03) [source](https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf)
+  > obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom
+
+### BIH-4281 · Pupil who moves home within Kanton 10: the school of the new area must enrol the pupil (Zakon o osnovnom školstvu čl. 42 st. 3) vs it may not enrol a pupil without the 'prevodnica' of the former school (čl. 95 st. 1 tač. 6), which since 12/08 that school issues after it is told of the enrolment (čl. 44 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: amendment
+
+An amendment regression: 12/08 replaced čl. 44 (until then the ban on expulsion) with the rule on transfers and did not adapt čl. 42 and 95. Addressee: the school of the new area and its director. The duty of čl. 42 st. 3 is to enrol; čl. 95 st. 1 tač. 6 punishes enrolling without the certificate the former school fills in; čl. 44 st. 2 has the former school issue it and strike the pupil off within seven days of receiving notice that the pupil is enrolled elsewhere. Witness: a pupil moves home; the new school has no certificate, because no enrolment has been notified; enrolling breaks čl. 95, not enrolling breaks čl. 42 st. 3. Priority: one act; čl. 44 is later, and čl. 95 is the penal side of the same transfer; no clause orders them. Doubts: (1) 'obavijest o upisu' may be read as notice that the new school will take the pupil, sent before the entry in its books, which removes the circle; (2) čl. 42 st. 7 may separate enrolment from entry in the Register and Matična knjiga, so that only the entry needs the certificate; čl. 95 tač. 6 speaks of enrolling; (3) nothing forbids the former school to issue the certificate earlier, though nothing obliges it to; (4) 'prevodnica', 'prijevodnica' and 'prijelaznica' are read as one document. Text: 12/04 with 12/08 applied (corpus meta.json).
+
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 42 st. 3 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Kada učenik promijeni mjesto stanovanja, škola na čije se upisno područje učenik doselio, dužna je upisati učenika.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 95 st. 1 tač. 6 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > ako upiše učenika bez prevodnice, koju popunjava škola iz koje je došao.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 95 st. 1 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > kaznit će se za prekršaj ravnatelj škole ili druga odgovorna osoba
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 44 st. 2 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Osnovna škola iz koje učenik odlazi izdaje svjedodžbu prijevodnicu i ispisuje učenika u roku sedam dana od dana primitka obavijesti o upisu učenika u drugu osnovnu školu
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 42 st. 7 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Učeniku koji prelazi u drugu školu izdaje se svjedodžba "prijelaznica" temeljem koje nova škola učenika upisuje u svoj Registar i Matičnu knjigu učenika.
+
+### BIH-4282 · General success of a first-grade pupil in Kanton 10: the class teacher must determine it (Zakon o osnovnom školstvu čl. 47 st. 4) from the mean of marks (čl. 47 st. 2, 3), though since 12/08 first-graders get descriptive grades only (čl. 45 st. 1)
+
+Severity: medium · Kind: impossible duty · Scope: amendment
+
+An amendment regression: until 12/08 all subjects were marked with numbers; 12/08 čl. 10 made the first grade descriptive and left čl. 47, which still gives the first-grade teacher the general success. Addressee: the class teacher. The rulebook on assessment (čl. 12 st. 4) also has first-graders graded descriptively and states no general success for them. Doubts: (1) čl. 47 st. 1 covers a pupil 'koji je ocijenjen iz svih nastavnih predmeta', which may be read as graded with marks, so that no general success is due in the first grade; st. 4 names that grade all the same; (2) a teacher may give a descriptive general success, but st. 1 lists the levels and st. 2 ties them to the mean; (3) the second grade is not affected: it ends with numerical marks. Text: 12/04 with 12/08 applied (corpus meta.json).
+
+- Duty: Zakon o osnovnom školstvu, čl. 47 st. 4
+- Situation in its scope: A first-grade pupil at the end of the school year, graded descriptively in every subject as čl. 45 st. 1 orders.
+- Why it cannot be met: General success is one of the levels of čl. 47 st. 1, fixed by a mean mark (st. 2) that is the arithmetic mean of the marks in the subjects (st. 3). A first-grade pupil has no numerical marks (čl. 45 st. 1), so there is no mean and no level to determine, while čl. 47 st. 4 and čl. 45 st. 3 ask for one and name the first grade.
+
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 47 st. 4 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Opći uspjeh učenika od prvog do četvrtog razreda utvrđuje razredni učitelj.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 47 st. 3 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Srednja ocjena utvrđuje se kao aritmetička sredina pozitivnih ocjena iz svakog nastavnog predmeta.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 47 st. 2 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Učenik koji nema negativnih ocjena, postigao je opći uspjeh:
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 45 st. 1 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf)
+  > Ocjene iz nastavnog predmeta utvrđuju opisno u prvom razredu, a brojčano od drugog polugodišta II. razreda do IX. razreda.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 45 st. 3 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Na kraju nastavne godine utvrđuje se opći uspjeh učenika.
+
+### BIH-4283 · Employee of a secondary school in Županija Zapadnohercegovačka who wants to move to another secondary school without a competition: may do so by a decision of the Ministry (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 79 st. 1) vs since 11/24 a secondary school hires without a competition only in listed cases, where the move is one within the same school (Zakon o odgoju i obrazovanju u srednjoj školi čl. 86 st. 1, 4, čl. 88)
+
+Severity: medium · Kind: permission conflict · Scope: amendment
+
+An amendment regression across two sister laws: in 20/17 both had the same article on moving from one school to another (primary čl. 79, secondary čl. 88), each for the staff of primary and secondary schools. 11/24 replaced the secondary one with moves between posts in the same school and narrowed čl. 86 st. 4 tač. d to match; primary čl. 79 stayed, and secondary čl. 87 st. 4 and 5 still send unassigned staff to čl. 88 to 'move to another school'. Addressees: the employee, the Ministry that decides the request and the secondary school that would take the employee on. Witness: a teacher employed for an indefinite period in gymnasium A, with a full load, asks by 30 June to move to a free post of the same kind in gymnasium B, for which no unassigned employee is recorded. Control: unassigned staff can be hired without a competition under čl. 86 st. 4 tač. b, and a move into a primary school stays open (primary čl. 77 st. 4 tač. d). Priority: laws of one rank and one legislature; secondary čl. 86 and 88 are later (11/24) and special for secondary schools, primary čl. 79 names the staff of secondary schools expressly. Doubts: (1) the primary law governs primary schools (čl. 1), so its čl. 79 may be read as covering only moves into them; (2) 'u pravilu' in čl. 86 st. 1; (3) lex posterior may settle it in favour of the secondary law, but čl. 87 st. 4 and 5 show that moving between schools was not plainly abolished. Text: 20/17 with 11/24 applied (corpus meta.json).
+
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u osnovnoj školi, čl. 79 st. 1 (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-osnovnoj-skoli.pdf)
+  > Zaposlenici primljeni na neodređeno vrijeme u osnovnim i srednjim školama Županije mogu prijeći iz jedne škole u drugu na slobodno radno mjesto za koje je potreban isti smjer i stupanj stručne spreme na razini Županije.
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u srednjoj školi, čl. 86 st. 1 (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf)
+  > Radni odnos u srednjoj školi zasniva se, u pravilu, ugovorom o radu na temelju javnog natječaja.
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u srednjoj školi, čl. 86 st. 4 (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf)
+  > Radni odnos zasnovan na način propisan stavkom (3) ovog članka može se zasnovati pod sljedećim uvjetima:
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u srednjoj školi, čl. 86 st. 4 tač. d (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf)
+  > na temelju odobrenja Ministarstva kojim zaposlenici škola na neodređeno vrijeme prelaze s jednog radnog mjesta na drugo radno mjesto u istoj školi
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u srednjoj školi, čl. 88 st. 1 (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2024/08/Zakon-o-izmjenama-i-dopunama-Zakona-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf)
+  > Zaposlenik škole koji je zasnovao radni odnos na neodređeno vrijeme može prijeći s jednog radnog mjesta na drugo radno mjesto ukoliko ispunjava uvijete za to radno mjesto.
+- **Canton Zapadnohercegovački**, Zakon o odgoju i obrazovanju u srednjoj školi, čl. 87 st. 4 (Narodne novine Županije Zapadnohercegovačke 20/17, 11/24) [source](https://mozkszzh.gov.ba/wp-content/uploads/2023/11/Zakon-o-odgoju-i-obrazovanju-u-srednjoj-skoli.pdf)
+  > Mogu prijeći u drugu školu u skladu s člankom 88. ovog Zakona.
 
 ### BIH-4284 · Demobilised veteran with an allowance for care by another person: it is not counted in the income when the right to the subsistence allowance is proved (FBiH Zakon o pravima demobiliziranih branilaca čl. 21 st. 2) vs a monthly benefit under federal or cantonal rules that brings the income over 50 % of the lowest pension ends that right (čl. 26 st. 1 item b)
 

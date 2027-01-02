@@ -1,0 +1,63 @@
+{
+  "id": "BIH-4282",
+  "status": "candidate",
+  "found_in": "MH-3024",
+  "found_at": "2027-01-02",
+  "severity": "medium",
+  "kind": "impossible_duty",
+  "scope": "amendment",
+  "title": "General success of a first-grade pupil in Kanton 10: the class teacher must determine it (Zakon o osnovnom školstvu čl. 47 st. 4) from the mean of marks (čl. 47 st. 2, 3), though since 12/08 first-graders get descriptive grades only (čl. 45 st. 1)",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 47 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Opći uspjeh učenika od prvog do četvrtog razreda utvrđuje razredni učitelj."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 47 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Srednja ocjena utvrđuje se kao aritmetička sredina pozitivnih ocjena iz svakog nastavnog predmeta."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 47 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Učenik koji nema negativnih ocjena, postigao je opći uspjeh:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 45 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf",
+      "quote": "Ocjene iz nastavnog predmeta utvrđuju opisno u prvom razredu, a brojčano od drugog polugodišta II. razreda do IX. razreda."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o osnovnom školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 45 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf",
+      "quote": "Na kraju nastavne godine utvrđuje se opći uspjeh učenika."
+    }
+  ],
+  "defect": {
+    "duty_norm": 1,
+    "situation": "A first-grade pupil at the end of the school year, graded descriptively in every subject as čl. 45 st. 1 orders.",
+    "why_impossible": "General success is one of the levels of čl. 47 st. 1, fixed by a mean mark (st. 2) that is the arithmetic mean of the marks in the subjects (st. 3). A first-grade pupil has no numerical marks (čl. 45 st. 1), so there is no mean and no level to determine, while čl. 47 st. 4 and čl. 45 st. 3 ask for one and name the first grade."
+  },
+  "explanation": "An amendment regression: until 12/08 all subjects were marked with numbers; 12/08 čl. 10 made the first grade descriptive and left čl. 47, which still gives the first-grade teacher the general success. Addressee: the class teacher. The rulebook on assessment (čl. 12 st. 4) also has first-graders graded descriptively and states no general success for them. Doubts: (1) čl. 47 st. 1 covers a pupil 'koji je ocijenjen iz svih nastavnih predmeta', which may be read as graded with marks, so that no general success is due in the first grade; st. 4 names that grade all the same; (2) a teacher may give a descriptive general success, but st. 1 lists the levels and st. 2 ties them to the mean; (3) the second grade is not affected: it ends with numerical marks. Text: 12/04 with 12/08 applied (corpus meta.json)."
+}

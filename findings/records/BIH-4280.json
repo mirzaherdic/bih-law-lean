@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4280",
+  "status": "candidate",
+  "found_in": "MH-3024",
+  "found_at": "2027-01-02",
+  "severity": "medium",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "title": "Board of a public secondary school in Kanton 10: members from staff, founder, local community and parents 'po principu ravnopravne zastupljenosti predstavnika navedenih struktura' (Okvirni zakon o osnovnom i srednjem obrazovanju čl. 51 st. 3) vs five members since 12/08, two for the staff, two for the founder and one for the parents, none for the local community (Zakon o srednjem školstvu čl. 60 st. 1, 4)",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 51 st. 3",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "Članovi školskog odbora biraju se iz reda osoblja škole, osnivača škole, lokalne zajednice i roditelja, u skladu sa zakonom propisanom procedurom, a po principu ravnopravne zastupljenosti predstavnika navedenih struktura."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 60 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf",
+      "quote": "Školski odbor broji 5 članova"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o srednjem školstvu",
+      "gazette": "Narodne novine Hercegbosanske županije 12/04, 12/08",
+      "article": "čl. 60 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2008/NN_12_2008.pdf",
+      "quote": "Dva člana školskog odbora biraju se iz reda učitelja i stručnih suradnika, dva člana bira osnivač po proceduri koja je predviđena zakonskim propisima, jednog člana biraju roditelji iz reda roditelja učenika"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 18/03",
+      "article": "čl. 1 st. 16",
+      "url": "https://aposo.gov.ba/sadrzaj/uploads/Okvirni-zakon-o-osnovnom-i-srednjem-obrazovanju-u-Bosni-i-Hercegovini.pdf",
+      "quote": "obavezni su primjenjivati i poštivati principe i norme utvrđene ovim zakonom"
+    }
+  ],
+  "explanation": "An amendment regression: in 12/04 the board had nine members, a third each from staff, founder and parents; 12/08 cut it to five (2, 2, 1) and left čl. 60 st. 2, which repeats the framework's four groups and its principle of equal representation. Addressees: the founder, who appoints the board (čl. 60 st. 6), and those who choose the members. Witness: a gymnasium founded by the canton; its board has two members from staff, two chosen by the founder and one parent, and no seat left for the local community. The same shape as the certified BIH-0785 and BIH-0787 (Županija Zapadnohercegovačka). Priority: two legal orders, no clause ordering them; the framework law binds the cantons by its own words (čl. 1 st. 16). Doubts: (1) st. 4 says the founder chooses two members, not that they come from the founder's ranks, so one of them might represent the local community (st. 5 speaks of 'Član školskog odbora iz reda osnivača'); on that reading each group has a seat and only the two staff members exceed the others, within the one-member margin of MH-489; (2) a school founded by a municipality; (3) 'ravnopravna zastupljenost' is read as in MH-489; (4) the clash of st. 2 with st. 4 inside the cantonal act is the same question and is not recorded apart. (5) For institutions of vocational education 63/08 čl. 16 st. 2 may displace the framework rule (BIH-0353, BIH-0787), so the claim is limited to other secondary schools. Text: 12/04 with 12/08 applied (corpus meta.json; no official consolidated text)."
+}

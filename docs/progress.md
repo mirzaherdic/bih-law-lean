@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3024 · Amendment regression run on 16 education acts of SBK, HNK, ŽZH and Kanton 10 (461 edits, first texts from the ingest recipes, 16 new keys in scripts/lint/constitution_base.py): three new wrong numbers from the tool, more by hand; five candidates BIH-4279 to 4283, certify MH-3703.
 - 2027-01-02 · MH-3246 · FBiH bylaws on parent carers 6/22 and 8/22 found on the Ministry's site with the gazette pages of the law 75/21; sources recorded, ingest filed as MH-3734
 - 2027-01-02 · MH-3225 · Extracted the norms of the social security agreement with Austria (148 norms, 38 articles) and its implementing protocol (57 norms, 18 articles); coverage complete (122 paragraphs, 15 items linked); the disputed day of entry into force is no value
 - 2027-01-02 · MH-3264 · Norms of the Brčko law on employment and rights during unemployment (1/23 to 38/26): 353 norms, every paragraph and list item linked or reviewed.
