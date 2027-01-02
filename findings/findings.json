@@ -225497,5 +225497,910 @@
     "explanation": "Who: the Agency and its employee. Situation: a senior associate for the management of confiscated property is moved to another post, for instance one in charge of the Agency's store (rulebook 91/20 čl. 18 st. 3), where they still take over and keep confiscated property. The law has a card issued to all employees who do such work (čl. 7 st. 3) and leaves only its content and look to a rulebook (st. 4). The rulebook lists four posts ('i to') and has the card given back on a move to a post for which none is issued. The employee cannot both have the card and have given it back; rulebook 91/20 čl. 5 st. 3 tač. 1 has the official who takes property over show it. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the list may only say which posts do this work under the Agency's organisation, so that no other post does; the Agency's rulebook on organisation is not in the corpus and the situation depends on it; (2) the effect is small. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
     "found_in": "MH-2953",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4228",
+    "title": "Prisoner sentenced to up to one year who has worked six months: no annual rest (House rules of the prison in Sarajevo čl. 61 st. 12) vs a right to at least 18 working days (FBiH law on the execution of sanctions čl. 79 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 61 st. 12",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Osobe osuđene na kaznu zatvora do jedne godine nemaju pravo na godišnji odmor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 79 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Osuđeni koji su proveli na redovnom radu ukupno šest mjeseci, uključujući i vrijeme provedeno na liječenju, osim u slučaju namjernog samopovređivanja, imaju pravo na neprekidni odmor najmanje 18, a najviše do 30 radnih dana tokom jedne godine."
+      }
+    ],
+    "explanation": "Who: a prisoner serving up to one year, and the prison. Witness: a prisoner sentenced to ten months works regularly for six months. The law gives a right to an uninterrupted rest of 18 to 30 working days to everyone with six months of regular work in all; it does not ask how long the sentence is. The house rules take the right from everyone sentenced to up to one year. Čl. 79 st. 3 leaves to the house rules the 'visina i način korištenja' of the rest: its length within the limits of st. 1 and how it is used, not whether there is one. Inference: 'neprekidni odmor' of the law and 'godišnji odmor' of the house rules are one rest; čl. 79 st. 3 itself calls it 'godišnji odmor', and čl. 61 st. 2 of the house rules repeats the law's words. Doubt: if 'visina' let the house rules set nothing for short sentences, nothing would collide; not taken, because st. 1 has a minimum. Inside the house rules st. 2 and 12 meet in the same way; that is the same question and is not recorded twice. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4229",
+    "title": "Prisoner who stopped work without a good reason for more than three days: the six months for the annual rest start again (House rules of the prison in Sarajevo čl. 61 st. 8) vs six months of work in all (FBiH law on the execution of sanctions čl. 79 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 61 st. 8",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Ako je osuđena osoba neopravdano prekidala rad (bjekstvo, disciplinski kažnjavanje, odbijanje da radi i sl.) u kumulativnom trajanju dužine od tri dana, rokovi za godišnji odmor računaju se od dana kada je posljednji put ponovo počela rad."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 79 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Osuđeni koji su proveli na redovnom radu ukupno šest mjeseci, uključujući i vrijeme provedeno na liječenju, osim u slučaju namjernog samopovređivanja, imaju pravo na neprekidni odmor najmanje 18, a najviše do 30 radnih dana tokom jedne godine."
+      }
+    ],
+    "explanation": "Who: a working prisoner, and the prison that decides on the rest. Witness: a prisoner works four months, refuses to work for five days, then works three months more. They have spent seven months on regular work in all, so the law gives the rest. Under the house rules the period runs from the day work was last resumed, so only three months count and there is no right yet. Inference: 'ukupno' adds up periods of work and makes breaks harmless; the law names one exception, self-injury, and that only for time in treatment. Čl. 61 st. 7 of the house rules rewrites the six months as uninterrupted work. Doubts: (1) 'na redovnom radu' could be read as work without unjustified breaks, and then the house rules would only spell it out; not taken, because 'ukupno' would say nothing; (2) čl. 79 st. 3 leaves the way of using the rest to the house rules, not the condition for the right. 'U kumulativnom trajanju dužine od tri dana' is read as more than three days, as in st. 7 ('duže od tri dana'); the witness has five. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4230",
+    "title": "Pay of a prisoner during the annual rest: what the prisoner was paid in the last three months (House rules of the prison in Sarajevo čl. 61 st. 5) vs the pay they would have earned by working (FBiH law on the execution of sanctions čl. 79 st. 2 with Zakon o radu čl. 52 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 61 st. 5",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Za vrijeme godišnjeg odmora osuđene osobe primaju naknadu u visini naknade za rad, koje su primale u posljednja tri mjeseca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 79 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Naknada za odmor osuđenim osobama utvrđuje se po propisima o radnim odnosima."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o radu",
+        "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+        "article": "čl. 52 st. 3",
+        "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+        "quote": "Radnik za vrijeme korištenja godišnjeg odmora ima pravo na naknadu plaće , u visini plaće koju bi ostvario da je radio."
+      }
+    ],
+    "explanation": "Who: the prison, which works out the pay for the rest. Witness: a prisoner is moved to better paid work two weeks before the rest. The law sends the pay to the labour rules, and those give the pay the worker would have earned by working: the new, higher one. The house rules give what was received in the last three months, mostly the old one. Inference: čl. 79 st. 2 takes over the measure of the labour law with 'plaća' read as the prisoner's 'naknada za rad'. Doubts: (1) 'propisi o radnim odnosima' may include collective agreements and work rulebooks with an average as the basis; čl. 52 st. 3 leaves them no such room in its words; (2) where pay did not change the two amounts are equal, so the case is narrow; (3) paying the higher amount would honour both only if the house rules were a minimum, which 'u visini' does not say. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4231",
+    "title": "Prisoner writes to a family member who is also in prison: forbidden (House rules of the prison in Sarajevo čl. 49 st. 3) vs letters with the family without limit (FBiH law on the execution of sanctions čl. 86)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 49 st. 3",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Dopisivanje sa drugim osuđenim licima je zabranjeno."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 86",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Osuđene osobe imaju pravo dopisivati se sa članovima svoje porodice bez ograničenja."
+      }
+    ],
+    "explanation": "Who: a prisoner whose family member is serving a sentence. Witness: two siblings serve sentences in different prisons; one writes to the other. The house rules forbid letters to other convicted persons and make no exception for family; the law gives letters with family members without limit. Čl. 100 st. 1 lets the house rules regulate 'dopisivanje' and names limits for parcels, visits and privileges, not for letters. Čl. 49 st. 1 and čl. 102 of the house rules themselves give letters with the (close) family without limit. Doubt: inside the house rules čl. 49 st. 1 and čl. 102 could be read as an exception to the ban of st. 3; the ban stands after them and names none, and the conditions cross (family, convicted). With that reading nothing collides: prove it as a control. European Convention čl. 8 points the same way and is not needed. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4232",
+    "title": "Letters to a prisoner from a court or another authority: opened and checked for money and drugs (House rules of the prison in Sarajevo čl. 51 st. 2) vs received without limit and control (FBiH law on the execution of sanctions čl. 85 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 51 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Osuđene osobe imaju pravo da primaju pisma i pismene podneske od nadležnih organa i organizacija i da upućuju im podneske u cilju zaštite svojih prava i zakonom zaštićenih interesa."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 51 st. 2",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Pisma se zatvaraju i otvaraju u prisustvu osuđene osobe i vrši se samo kontrola sadržaja pisma (mogućnost slanja i primanja novca, droge i sl.) ali ne i sadržaj teksta u pismu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 85 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Osuđene osobe imaju pravo primati pismena od organa vlasti i drugih institucija i upućivati im podneske u svrhu zaštite svojih prava i zakonom zaštićenih interesa, bez ograničenja i kontrole."
+      }
+    ],
+    "explanation": "Who: the prison staff who hand out the post. Witness: a court's letter to a prisoner arrives. Under the house rules it is opened before the prisoner and its contents are checked for money, drugs and the like; the law has such letters received without control. Inference: 'pisma' of st. 2 includes the letters of st. 1, which is the only paragraph before it and speaks of 'pisma … od nadležnih organa'. 'Kontrole' in the law has no limit, so a check for objects is a control too. Doubts: (1) čl. 101 st. 1 of the house rules repeats the law word for word; it could be read as the special rule that takes the letters of authorities out of čl. 51, but čl. 51 speaks of those very letters; (2) if 'kontrola' in the law meant only reading, a check for objects would be no control. Prove both as controls. St. 3 (submissions go through the treatment sector and the director) is not part of the claim: handing over is not yet a control. The house rules of Zenica have no such clash: their čl. 64 excludes control, and čl. 68 is the general rule. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4233",
+    "title": "Prisoner who resists and breaks the house rules without endangering anyone: guards may use firearms (House rules of the prison in Sarajevo čl. 80 st. 1) vs only in five listed cases and as the last means (FBiH law on the execution of sanctions čl. 145 st. 1, 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 80 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Pripadnici Službe osiguranja mogu upotrijebiti fizičku snagu prema osuđenim osobama, gumena palica, hemijska sredstva i vatreno oružje, radi savladavanja otpora osuđenih osoba koja narušavaju odredbe Pravilnika o kućnom redu KPZ PT Sarajevo, zakona i drugih propisa donesenih u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 145 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Pri vršenju službenih poslova iz člana 144. ovog zakona stražari mogu upotrijebiti vatreno oružje samo ako drugačije ne mogu:\n1) da zaštite život ljudi;\n2) da odbiju neposredni napad kojim se ugrožava njihov život ili život službenih osoba;\n3) da odbiju napad na objekat koji osiguravaju;\n4) da spriječe bjekstvo osuđene osobe iz ustanove za izvršenje kazne zatvora zatvorenog tipa ili iz posebnog odjeljenja zatvorenog tipa;\n5) da spriječe bjekstvo osuđene osobe koju sprovode ili osiguravaju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 145 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "stražari mogu upotrijebiti vatreno oružje samo ako upotrebom fizičke snage, gumene palice ili drugih sredstava prinude predviđenih propisima ne mogu osigurati izvršenje službenog zadatka"
+      }
+    ],
+    "explanation": "Who: a prison guard. Witness: a prisoner holds on to the bed and will not leave the dormitory at the time the house rules set; nobody is attacked and nobody escapes. The house rules list firearms among the means for overcoming such resistance; the law allows them only in five cases, none of which is resistance as such, and only when milder means fail. Inference: 'radi savladavanja otpora' is the whole condition of the house rules and holds for each means they list. Doubts: (1) st. 2 sends 'bliže odredbe' on means of force to the Minister's rulebook on the guard service, which is not in the corpus; if that reference brought in the law's conditions, nothing would collide; but it only adds detail; (2) the sentence is badly built ('gumena palica' in the nominative), yet firearms are named. For physical force and the baton the law's čl. 144 itself names resistance to lawful conduct, so the claim is limited to firearms. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4234",
+    "title": "Serious disciplinary breach outside items 1 to 8 (gambling, an untidy bed): solitary confinement allowed (House rules of the prison in Sarajevo čl. 74 st. 2 b) vs only for items 1 to 8 (FBiH law on the execution of sanctions čl. 96 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 74 st. 2",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Za teške disciplinske prekršaje mogu se izreći disciplinske kazne:\na) Novčana kazna,\nb) Upućivanje u samicu do dvadeset dana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 4",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Disciplinska kazna upućivanja u samicu može se izreći samo za disciplinske prekršaje iz stava 4. tač. 1. do 8. člana 93. ovog zakona."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 93 st. 4 tač. 16",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "međusobna preprodaja ili trampa bilo kakvih stvari, krađa, kockanje, igranje nedozvoljenih igara"
+      }
+    ],
+    "explanation": "Who: the disciplinary commission. Witness: a prisoner gambles, a serious breach under item 16. The house rules let the commission send them to solitary confinement for up to twenty days; the law allows that penalty only for items 1 to 8. Čl. 71 of the house rules takes the serious breaches from čl. 93 of the law, so item 16 is one of them. Doubt: čl. 74 st. 2 repeats čl. 96 st. 2 of the law and leaves out its st. 4; it can be read as an incomplete copy beside which the law's limit goes on applying. Then nothing collides; prove it as a control. Against it: the house rules list the penalties as their own rule, name no limit and do not refer to the law here. In the law itself st. 4 is the special rule to st. 2; that does not carry over between two acts of different rank. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4235",
+    "title": "Prisoner who leaves the bed unmade or keeps money: a light breach, at most a public reprimand (House rules of the prison in Sarajevo čl. 72 st. 1 b, h, 74 st. 1) vs a serious breach punishable with a fine (FBiH law on the execution of sanctions čl. 93 st. 4 tač. 6, 13, 96 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 72 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "b) Neprijavljivanje i držanje kod sebe novca"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 72 st. 1 tač. h",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Nepravljenje kreveta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 74 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Za lake disciplinske prekršaje mogu se izreći disciplinske kazne:\na) Ukor,\nb) Javni ukor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 93 st. 4 tač. 6",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "posjedovanje kod sebe nedozvoljenih predmeta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 93 st. 4 tač. 13",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "neuredno održavanje prostorija za boravak, posteljine, odjeće i obuće"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
+      }
+    ],
+    "explanation": "Who: the disciplinary commission. Witness: a prisoner leaves the bed unmade. The law lists untidy keeping of bedding among the serious breaches, for which the commission may impose a fine; the house rules list an unmade bed among the light ones, for which only a reprimand or a public reprimand may be imposed. Money is the second case: čl. 60 st. 3 of the house rules forbids keeping it, so it is an object a prisoner may not have (item 6). Inference: the penalties listed for light breaches are the only ones for them, so the house rules forbid the fine the law allows. Čl. 93 st. 5 leaves the light breaches to the house rules; it does not let them move a breach st. 4 lists as serious. Doubts: (1) 'mogu se izreći' leaves the penalty to the commission, which can avoid the clash by a reprimand only if the law lets a serious breach be met so, and čl. 96 st. 2 does not; (2) st. 5 may be read as letting the house rules treat slight cases of a listed breach as light ('nepravljenje kreveta' as less than 'neuredno održavanje posteljine'). Prove that as a control. The Zenica rules have the same question. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4236",
+    "title": "Prisoner who keeps the dormitory or the bed untidy: a light breach (House rules of the prison in Zenica čl. 94 tač. 3), so at most a public reprimand (FBiH law on the execution of sanctions čl. 96 st. 1) vs a serious breach punishable with a fine (čl. 93 st. 4 tač. 13, 96 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 94",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "3. neurednost spavaonice i kreveta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Za lake disciplinske prekršaje mogu se izreći kazne:\n1) ukor;\n2) javni ukor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 93 st. 4 tač. 13",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "neuredno održavanje prostorija za boravak, posteljine, odjeće i obuće"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
+      }
+    ],
+    "explanation": "Who: the disciplinary council of the prison. Witness: a prisoner keeps the dormitory and the bed untidy. The house rules list this among the light breaches, and for those the law allows only a reprimand or a public reprimand; the law itself lists it among the serious ones, for which a fine may be imposed. The house rules have no list of penalties of their own and refer to the law (čl. 95, 100), so the clash runs through čl. 96 of the law: the same conduct is under st. 1 by the house rules and under st. 2 by the law. Čl. 93 st. 5 leaves the light breaches to the house rules; it does not let them move a breach st. 4 lists as serious. Doubt: st. 5 may be read as letting the house rules treat slight cases as light; prove that as a control. Items 2 (hygiene) and 9 (being where it is not allowed) come close to items 13 and 15 of the law and are less exact matches. Twin: the same question in the Sarajevo rules, another prison. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4237",
+    "title": "Prisoner judged a danger to safety after a serious breach: an officer puts them apart in a special room until the disciplinary procedure opens (House rules of the prison in Sarajevo čl. 76 st. 1, 4) vs separation only where a law provides it, by the director with the Ministry's consent (FBiH law on the execution of sanctions čl. 15 st. 2, 99 st. 1, 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 76 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Osuđena osoba koja je počinila teški disciplinski prekršaj, a ovlaštena službena osoba procjeni da bi osuđena osoba svojim boravkom u kolektivu ugrozila sigurnost zavoda, ta osoba se izdvaja u posebnu prostoriju, do pokretanja disciplinskog postupka."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 76 st. 4",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Ako osuđena osoba poslije redovnog radnog vremena, nedjeljom ili u neradne dane izvrši težu povredu ovog pravilnika dežurni zavoda može je izdvojiti u posebnu prostoriju zavoda i odmah o tome obavijestiti direktora zavoda."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 15 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Kada to zahtijeva zdravstveno stanje osuđene osobe ili kad je to predviđeno zakonom može se odrediti da osuđena osoba izdržava kaznu odvojeno od ostalih."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Prema osuđenim osobama koje zbog svojih postupaka predstavljaju ozbiljnu opasnost za sigurnost osoba i imovine ustanove, može se odrediti mjera usamljenja u trajanju do jedne šestine izrečene kazne, s tim da usamljenje ne može neprekidno trajati duže od tri mjeseca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 6",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Rješenje u slučaju iz stava 1. ovog člana donosi rukovodilac ustanove uz saglasnost Federalnog ministarstva, a rješenje iz st. 3. i 4. ovog člana donosi rukovodilac ustanove."
+      }
+    ],
+    "explanation": "Who: an officer or the officer on duty. Witness: after a fight the officer judges that the prisoner would endanger the safety of the prison and puts them alone in a special room; the Ministry has not been asked. The house rules allow this. The law lets a prisoner serve apart from the others only for health or where a law provides it, and for a danger to safety it provides isolation, by a ruling of the director with the Ministry's consent and with an appeal. The only other separation it knows is solitary confinement, a penalty the commission imposes after hearing the prisoner (čl. 96, 97). Inference: being kept in the special room is serving 'odvojeno od ostalih'; st. 3 counts the days into the penalty, so the house rules treat it as solitary confinement already served. Doubts: (1) a few hours until the procedure opens may be keeping order (čl. 11 st. 1, 134 st. 2) and not a way of serving the sentence; but the text names no maximum; (2) in an emergency the Ministry cannot be asked first, and the law has no rule for that. Prove the first as a control. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4238",
+    "title": "Prisoner who endangers safety: 30 to 90 days apart in special rooms by decision of the treatment sector (House rules of the prison in Zenica čl. 173) vs isolation only by the director with the Ministry's consent (FBiH law on the execution of sanctions čl. 15 st. 2, 99 st. 1, 6)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 173 st. 1",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Osuđene osobe koje kontinuirano narušavaju bezbjednost Zavoda i ugrožavaju sigurnost drugih osuđenih osoba i imovine mogu se izdvojiti iz kolektiva u posebne prostorije radi pojačanog individualnog tretmana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 173 st. 2",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Sektor za poslove odgoja-tretmana uz konsultacije sa Sektorom za poslove osiguranja donosi odluku o određivanju i prekidu mjere pojačanog individualnog tretmana"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 173 st. 3",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Izdvajanja iz kolektiva ne može biti kraće od 30 niti duže od 90 dana."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 15 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Kada to zahtijeva zdravstveno stanje osuđene osobe ili kad je to predviđeno zakonom može se odrediti da osuđena osoba izdržava kaznu odvojeno od ostalih."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Prema osuđenim osobama koje zbog svojih postupaka predstavljaju ozbiljnu opasnost za sigurnost osoba i imovine ustanove, može se odrediti mjera usamljenja u trajanju do jedne šestine izrečene kazne, s tim da usamljenje ne može neprekidno trajati duže od tri mjeseca."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 6",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Rješenje u slučaju iz stava 1. ovog člana donosi rukovodilac ustanove uz saglasnost Federalnog ministarstva, a rješenje iz st. 3. i 4. ovog člana donosi rukovodilac ustanove."
+      }
+    ],
+    "explanation": "Who: the treatment sector of the prison. Witness: a prisoner who keeps endangering other prisoners is put apart for 60 days by decision of the sector; the director has not ruled and the Ministry has not consented. The house rules allow it. The law knows one measure for prisoners who seriously endanger persons and property by their conduct: isolation, by a ruling of the director with the Ministry's consent, with a daily check by a doctor and an appeal to the Minister (čl. 99 st. 5 to 7), and it lets a prisoner serve apart only for health or where a law provides it. The house rules have that measure too (čl. 129 to 134), and beside it this one on nearly the same ground without its safeguards. Inference: 'izdvojiti iz kolektiva u posebne prostorije' is serving 'odvojeno od ostalih'. Doubts: (1) the prisoners concerned may be together in a department of their own, and čl. 174 st. 1 lets them attend classes and sport; then it is a special group and not isolation, and čl. 15 st. 2 would reach it only if 'od ostalih' means the other prisoners in general; (2) čl. 13 allows classification and treatment fitted to the person. Prove the reading as a mere group as a control. Čl. 174 st. 2 (two hours outdoors at least) is a minimum and collides with nothing. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4239",
+    "title": "New prisoner with a beard or long hair: hair cut and face shaved on admission (House rules of the prison in Sarajevo čl. 8 st. 2) vs to be let keep a normal beard and hair (FBiH law on the execution of sanctions čl. 41 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 8 st. 2",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Odmah po upućivanju u prijemnu prostoriju osuđena osoba će se ošišati, obrijati, okupati i presvući u propisanu odjeću i obuću"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 41 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Iz zdravstvenih razloga, a u cilju očuvanja samopoštovanja, osuđenim osobama treba omogućiti njegovanje normalne brade i kose, a muškarcima redovito brijanje."
+      }
+    ],
+    "explanation": "Who: the staff of the reception department. Witness: a prisoner arrives with a tidy beard and wants to keep it. The house rules have every new prisoner's hair cut and face shaved at once, without exception; the law has prisoners let keep a normal beard and hair, for the sake of self-respect. Čl. 39 st. 1 of the house rules itself assumes that prisoners wear a beard and longer hair. Inference: 'obrijati' takes the beard off, so it cannot be kept. Doubts: (1) 'treba omogućiti' is softer than a plain duty; the law uses 'treba' for duties on conditions in prison in the same chapter; (2) 'će se ošišati, obrijati' may mean that it is made possible on arrival, as hygiene, and not forced; (3) 'iz zdravstvenih razloga' in the law may also carry a shave for health, but the house rules ask for no such reason. Prove (2) as a control. The Zenica rules are not the same: čl. 9 st. 1 has no haircut, and čl. 53 st. 3 allows a beard for health or religious reasons. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4240",
+    "title": "Prisoner who refuses a prescribed medicine: must take it (House rules of the prison in Sarajevo čl. 31 st. 1) vs no medical intervention without consent (FBiH law on the execution of sanctions čl. 50; FBiH law on patients' rights čl. 19 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 31 st. 1",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "Osuđene osobe se dužne da se pridržavaju uputa ljekara i radnika za zdravstvenu zaštitu i da uzimaju propisanu terapiju."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 50",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Medicinska intervencija nad osuđenom osobom, kad za to postoje medicinske indikacije neće se primjenjivati bez njegova pristanka, osim u slučajevima predviđenim propisima iz oblasti zdravstva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima, obavezama i odgovornostima pacijenata",
+        "gazette": "Službene novine Federacije BiH 40/10",
+        "article": "čl. 19 st. 1",
+        "url": "https://uip-zzh.com/files/zakoni/2305/40-10.pdf",
+        "quote": "Pacijent ima pravo da predloženu medicinsku mjeru odbije, izuzev u slučaju kada se njome spašava ili održava njegov život ili bi se nepreduzimanjem iste ugrozio život ili zdravlje drugih ljudi."
+      }
+    ],
+    "explanation": "Who: a sick prisoner. Witness: the prison doctor prescribes tablets for a chronic, not infectious and not life-threatening condition; the prisoner is of sound mind and declines them. The house rules make taking the therapy a duty, and a breach of the house rules is a disciplinary offence (law čl. 93 st. 1, 2). The law on execution forbids medical treatment without the prisoner's consent, and the patients' law gives every patient the right to refuse a proposed measure save two cases, neither of which is present. Inference: a duty to take the medicine leaves no room for the refusal these laws allow. Doubts: (1) čl. 50 speaks to the medical staff, not the prisoner; the patients' law speaks to the patient, so the claim does not rest on čl. 50 alone; (2) 'propisanu terapiju' may mean a therapy the prisoner has accepted, a duty to follow it properly; then nothing collides. Prove it as a control. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4241",
+    "title": "Prisoner who returned late and is suspected of an offence, indictment rejected within a year: benefits outside the prison not considered for 12 months vs considered once the indictment is rejected (House rules of the prison in Sarajevo čl. 95 st. 1 b, items 1 and 2)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 95 st. 1 tač. b",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "1) Osuđena osoba koja se ne vrati na vrijeme u zavod, a ista bude osumnjičena da je počinila novo krivično djelo od strane nadležnih organa prilikom korištenja vanzavodskih pogodnosti, ne može biti razmatrana za ponovo korištenje vanzavodskih pogodnosti u narednih 12 mjeseci od dana povratka u zavod"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 95 st. 1 tač. b",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "2) Osuđena osoba koja se ne vrati na vrijeme u zavod, a ista bude osumnjičena da je počinila novo krivično djelo od strane nadležnih organa prilikom korištenja vanzavodskih pogodnosti, ne može biti razmatrana za ponovno korištenje istih najmanje do okončanja istrage, odnosno do potvrđivanja ili odbijanja optužnice. … U slučaju da optužnica bude odbijena, takvoj osuđenoj osobi vanzavodske pogodnosti će se razmatrati po odbijanju optužnice"
+      }
+    ],
+    "explanation": "Who: the services of the prison that consider benefits. Witness: a prisoner comes back late and is suspected of an offence committed outside; the court rejects the indictment five months after the return. Item 1 forbids considering them for benefits for 12 months from the return; item 2, with the same conditions word for word, has the benefits considered upon the rejection. In the fifth month no conduct honours both. Cause: a slip. Item 2 was meant for the person who returns on time; the Zenica rules have it so (čl. 167 st. 1 b, 'koja se vrati na vrijeme'). Inference: 'po odbijanju' means from the rejection on, not at any time after it. Doubt: two bans with different ends are two floors, and waiting for the longer keeps both (docs/method/conflicts.md, 'Two waiting times'); only the last sentence of item 2, which has the benefits considered, goes beyond that. If 'po odbijanju' only ends the special ban, nothing collides: prove it as a control. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4242",
+    "title": "Prisoner who returns on time but is suspected of an offence committed outside: the suspension of benefits is announced, but no item says for how long (House rules of the prison in Sarajevo čl. 95 st. 1 b)",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 95 st. 1 tač. b",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "sumnja u činjenju istih izražena od policijskih organa … će se obustaviti korištenje vanzavodskih pogodnosti na slijedeći način"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+        "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+        "article": "čl. 95 st. 1 tač. b",
+        "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+        "quote": "2) Osuđena osoba koja se ne vrati na vrijeme u zavod, a ista bude osumnjičena da je počinila novo krivično djelo od strane nadležnih organa prilikom korištenja vanzavodskih pogodnosti, ne može biti razmatrana za ponovno korištenje istih najmanje do okončanja istrage, odnosno do potvrđivanja ili odbijanja optužnice. … U slučaju da optužnica bude odbijena, takvoj osuđenoj osobi vanzavodske pogodnosti će se razmatrati po odbijanju optužnice"
+      }
+    ],
+    "explanation": "Who: a prisoner who came back on time, and the prison. The lead-in of čl. 95 says that the use of benefits outside the prison is suspended 'na slijedeći način' for persons who misused them, and names suspicion of a new offence as one misuse. Items 1 to 4 all ask for a late return, items 5 to 7 for drugs, forbidden objects or alcohol. The person who returns on time and is suspected is in none. Cause: item 2 says 'koja se ne vrati na vrijeme' by mistake; the Zenica rules (čl. 167 st. 1 b) have 'koja se vrati na vrijeme'. Doubt: the services can refuse a benefit under the general criteria (čl. 82, 88, 91 st. 2), but that is the ordinary decision, not the suspension the article announces. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02",
+    "defect": {
+      "domain": "suspension of benefits used outside the prison for persons who misused them, suspicion of a new offence included",
+      "domain_norm": 1,
+      "situation": "a prisoner returns on time, without drugs, alcohol or forbidden objects, and the police suspect them of an offence committed during the benefit",
+      "searched": [
+        "House rules of Sarajevo čl. 82 to 98 (items 1 to 7 of čl. 95; čl. 96 on the decision after the period; čl. 98 on limits with a disciplinary penalty)",
+        "FBiH law on the execution of sanctions čl. 89 to 92",
+        "FBiH law on the execution of sanctions čl. 93 to 97"
+      ],
+      "not_discretion": "Čl. 95 itself says that the use 'will be suspended in the following way' and then fixes a period for each case; it leaves none to the services. Čl. 96 applies only after the period of one of the items. Čl. 98 needs a serious breach and a penalty. The law leaves the conditions of benefits to the house rules (čl. 91 st. 1) and has no rule of its own."
+    }
+  },
+  {
+    "id": "BIH-4243",
+    "title": "Treatment and repair of a prisoner's teeth: the prisoner pays (House rules of the prison in Zenica čl. 45 st. 2) vs the prison bears the costs of treatment (FBiH law on the execution of sanctions čl. 45 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 45 st. 2",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Troškove izrade zubne proteze, liječenja i popravke zuba snosi osuđena osoba."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 45 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Troškove liječenja snosi ustanova, osim ako se utvrdi da se osuđeni namjerno ozlijedio."
+      }
+    ],
+    "explanation": "Who: the prison and a prisoner with a decayed tooth. Witness: a tooth decays during the sentence and is treated in the prison's dental clinic. The house rules charge the prisoner; the law has the prison bear the costs of treatment, with one exception, deliberate self-injury. Inference: treating a tooth is 'liječenje'; the house rules use that word themselves, and their čl. 43 st. 1 counts dental care as part of health care. The claim is limited to treatment: a denture or work for looks (st. 3) may be no treatment. Doubts: (1) čl. 45 st. 1 of the house rules names 'liječenje usne šupljine i vađenje zuba', which may be free, and st. 2 may mean only what goes beyond it; its words 'liječenja i popravke zuba' do not say so; (2) čl. 6 of the law lets a prisoner pay 'drugih troškova, u skladu sa zakonom', but names no law for this one. Čl. 100 st. 1 leaves the house rules the way health care is used, not who pays. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4244",
+    "title": "Prisoner who misuses the telephone: the educator bans the telephone for a time they choose (House rules of the prison in Zenica čl. 67 st. 12) vs disciplinary penalties only from a closed list and only by the commission (FBiH law on the execution of sanctions čl. 96 st. 1, 2, 97 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 67 st. 12",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Zloupotreba telefona i telefonske govornice sankcioniše se zabranom korištenja telefona na vrijeme koje odredi odgajatelj."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 97 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Disciplinski postupak i izricanje disciplinskih kazni vrši komisija koju imenuje rukovodilac ustanove."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Za lake disciplinske prekršaje mogu se izreći kazne:\n1) ukor;\n2) javni ukor."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 96 st. 2",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
+      }
+    ],
+    "explanation": "Who: the educator of a prisoner. Witness: a prisoner lends their telephone slot to another; the educator bans them from the telephone for two months. The house rules order that sanction; the law has every disciplinary penalty imposed by the commission, after the prisoner could defend themselves, and lists four penalties, none of them a ban on the telephone. Inference: 'sankcioniše se' makes the ban a penalty for a breach of the house rules, which is a disciplinary offence (law čl. 93 st. 1, 2). Doubts: (1) the law does not mention the telephone, and the ban may be a rule on how it is used (čl. 54, 100) or a limit on a privilege, not a penalty; then nothing collides: prove it as a control; (2) čl. 54 of the law has contact with the family made possible, which letters and visits still give. The Sarajevo rules make the same conduct a disciplinary breach (čl. 50 st. 13). Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4245",
+    "title": "Appeal of a prisoner against isolation: to the Federal Ministry of Justice (House rules of the prison in Zenica čl. 133 st. 1) vs to the federal minister (FBiH law on the execution of sanctions čl. 99 st. 7)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 133 st. 1",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Osuđena osoba ima pravo u roku od 15 dana od dana prijema rješenja izjaviti žalbu Federalnom ministarstvu pravde."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 7",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Protiv rješenja iz stava 1. ovoga člana osuđena osoba ima pravo žalbe federalnom ministru, u roku od 15 dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 99 st. 6",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Rješenje u slučaju iz stava 1. ovog člana donosi rukovodilac ustanove uz saglasnost Federalnog ministarstva, a rješenje iz st. 3. i 4. ovog člana donosi rukovodilac ustanove."
+      }
+    ],
+    "explanation": "Who: the prison, which sends the appeal on, and the body that decides it. Witness: a prisoner appeals against a ruling on isolation. Under the house rules the Ministry decides; it is the body that gave the consent without which the ruling could not be made (čl. 132 of the house rules, čl. 99 st. 6 of the law). Under the law the Minister decides. The law keeps the two apart on purpose: the same split is in čl. 61 st. 2 and 3, where the Ministry decides and the appeal goes to the Minister. Doubt: the Minister heads and acts for the Ministry, so an appeal 'to the Ministry' may be one to the Minister; then nothing collides and the pair is only loose wording. Prove it as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4246",
+    "title": "Prisoner who took part in a riot but was not at fault for the damage: owes it jointly regardless of fault (House rules of the prison in Zenica čl. 145 st. 2) vs damage collected only if caused on purpose or by gross negligence (FBiH law on the execution of sanctions čl. 77 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 145 st. 2",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Osuđene osobe koje su učestvovale u pobuni dužne su da nastalu štetu snose solidarno, ako se ne može utvrditi pojedinačna osobna odgovornost osuđene osobe, bez obzira na krivicu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 77 st. 1",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "Rukovodilac ustanove može donijeti rješenje da se od naknade za rad osuđene osobe, kao i novca koji je osuđenoj osobi oduzet prilikom dolaska u ustanovu ili mu je poslan, naplati šteta koju je osuđena osoba namjerno ili grubom nepažnjom prouzrokovala za vrijeme izdržavanja kazne zatvora"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 154 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Ko drugome prouzrokuje štetu dužan je naknaditi je, ukoliko ne dokaže da je šteta nastala bez njegove krivice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+        "article": "čl. 154 st. 3",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Za štetu bez obzira na krivicu odgovara se i u drugim slučajevima predviđenim zakonom."
+      }
+    ],
+    "explanation": "Who: the director, who collects damage by a ruling. Witness: a prisoner joins a riot, and proves that they stood in the yard while others burned a workshop; who set the fire cannot be found; the share asked is under 300 KM. The house rules make them owe the damage jointly 'bez obzira na krivicu', and čl. 149 has the director collect it. The law lets the director collect only damage the prisoner caused on purpose or by gross negligence; the law on obligations frees whoever proves they are not at fault and allows liability without fault only where a law provides it. Inference: čl. 77 st. 1 names the cases in which the director may rule, so he may not rule in others. Doubts: (1) taking part in a riot is itself intended and may be the fault for all its damage; the witness must then lack any part in the damage, which 'bez obzira na krivicu' does not ask; (2) the law on obligations čl. 206 st. 4 makes persons linked with each other liable jointly when it is unknown which of them caused the damage: that settles who caused it, not fault. Prove liability under čl. 206 as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4247",
+    "title": "Reward leave of a prisoner in group A: seven days a year (House rules of the prison in Zenica čl. 162) vs at most six days a year (FBiH law on the execution of sanctions čl. 89 st. 1 c)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 162",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "- nagradni dopust u trajanju od 7 dana u toku godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+        "article": "čl. 89 st. 1 tač. c",
+        "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+        "quote": "dopust do šest dana u toku jedne godine izdržavanja kazne zatvora. Nakon svakih dva mjeseca provedenih na izdržavanju kazne zatvora osuđenom se može odobriti do jedan dan dopusta"
+      }
+    ],
+    "explanation": "Who: the director, who grants leave. Witness: a prisoner in group A gets seven days of reward leave in one year of the sentence. The house rules allow it; the law allows leave of up to six days a year, one day for every two months served. Inference: 'nagradni dopust' is the 'dopust' of item c: both are leave outside the prison for good conduct, counted per year, and the house rules list no other leave of that kind; 'do' sets a limit that forbids more. Doubt: čl. 91 st. 2 lets the prison give 'druge pogodnosti' laid down in the house rules for good conduct and work. If a seventh day of leave is such another privilege, nothing collides; against it, čl. 91 st. 2 opens the list to other kinds of privileges, and a limit in days would mean nothing if the house rules could add days of the same kind. Prove it as a control. The Sarajevo rules keep to six days (čl. 85). Čl. 162 also gives a 'vikend' of four days a month, which can be met by four times 24 hours (item a); not part of the claim. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4248",
+    "title": "Juvenile aged 17 sentenced to juvenile prison: served in a department of the prison for adults in Zenica (House rules of the prison in Zenica čl. 193) vs in a separate prison for juveniles without contact with one for adults (FBiH law on juveniles in criminal proceedings čl. 176 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 193",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Kazna maloljetničkog zatvora se izvršava u Odjeljenju maloljetničkog zatvora za maloljetnike u sklopu Kazneno-popravnog zavoda zatvorenog tipa Zenica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o zaštiti i postupanju sa djecom i maloljetnicima u krivičnom postupku",
+        "gazette": "Službene novine Federacije BiH 7/14, 74/20",
+        "article": "čl. 176 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/4.html",
+        "quote": "Kazna maloljetničkog zatvora izvršava se u posebnom kazneno-popravnom zavodu za maloljetnike koji ne može imati dodira sa kazneno-popravnim zavodom u kojem odrasle osobe izdržavaju kaznu zatvora."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 113 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Prema osobi koja je navršila 16 godina, kazna maloljetničkog zatvora izvršava se u posebnim kazneno-popravnim ustanovama za maloljetnike."
+      }
+    ],
+    "explanation": "Who: the prison in Zenica and a juvenile aged 17. The house rules have juvenile prison served in a department that is part of the closed prison for adults; the law on juveniles asks for a separate prison that has no contact with one for adults, and the criminal code for a separate institution. The department rests on čl. 232 st. 1 of the law on execution (1998), which gives way to the later law on juveniles: that applies other laws only where it does not provide otherwise (čl. 11, 179 st. 2; MH-1317). The code now lets persons of 18 to 23 serve in a separate department, so the witness is under 18. Doubts: (1) the Government's decree 11/18 čl. 2 (2018) has juvenile prison served in a department of the prison in Orašje and čl. 5 orders the transfer from Zenica; later and of higher rank than the house rules, it may have left čl. 193 without cases, so date the witness with care (the house rules were signed before the decree; the day of their consent is not known), and note that the prison still publishes čl. 193 as in force; (2) čl. 194 of the house rules sends the execution to the law on juveniles, but čl. 193 fixes the place. The decree itself is searched in MH-2968. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4249",
+    "title": "Parcel sent by post without the sender's name and with forbidden objects: must be returned to the sender (House rules of the prison in Zenica čl. 74 st. 5)",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+        "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+        "article": "čl. 74 st. 5",
+        "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+        "quote": "Ako je paket osuđenoj osobi stigao poštom, a podaci pošiljaoca nisu navedeni i nažnačeni na paket te kada sadrži nedozvoljene predmete, isti se vraća pošiljaocu o trošku osuđene osobe"
+      }
+    ],
+    "explanation": "Who: the guard in the parcel office. Witness: a parcel arrives by post with no sender's name or address on it and a forbidden object in it; the prisoner does not know who sent it. The rule orders the parcel returned to the sender, in exactly the case in which the sender is not stated. Doubts: (1) 'te kada sadrži' may begin a second, separate case (forbidden objects, sender known); the first case alone is then still one in which the sender is not stated; (2) the post may know the sender from its own records, or the parcel can be handed back to the post, which returns it or treats it as undeliverable; if that counts as 'vraća pošiljaocu', the duty can be met; (3) the method rejects a duty towards a recipient described by a relation where there is none (docs/method/defects.md, BIH-2023); here the rule names the missing data as its own condition, which is the difference. Prove (2) as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give)). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+    "found_in": "MH-2960",
+    "found_at": "2027-01-02",
+    "defect": {
+      "duty_norm": 1,
+      "situation": "a parcel arrives by post without any data on the sender and with a forbidden object in it, and nobody in the prison knows who sent it",
+      "why_impossible": "the sender to whom it must be returned is not stated on the parcel, which is the very condition of the rule, and no provision of the house rules gives another way to find out"
+    }
   }
 ]

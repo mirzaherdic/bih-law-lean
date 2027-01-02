@@ -1,0 +1,42 @@
+{
+  "id": "BIH-4242",
+  "title": "Prisoner who returns on time but is suspected of an offence committed outside: the suspension of benefits is announced, but no item says for how long (House rules of the prison in Sarajevo čl. 95 st. 1 b)",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 95 st. 1 tač. b",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "sumnja u činjenju istih izražena od policijskih organa … će se obustaviti korištenje vanzavodskih pogodnosti na slijedeći način"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 95 st. 1 tač. b",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "2) Osuđena osoba koja se ne vrati na vrijeme u zavod, a ista bude osumnjičena da je počinila novo krivično djelo od strane nadležnih organa prilikom korištenja vanzavodskih pogodnosti, ne može biti razmatrana za ponovno korištenje istih najmanje do okončanja istrage, odnosno do potvrđivanja ili odbijanja optužnice. … U slučaju da optužnica bude odbijena, takvoj osuđenoj osobi vanzavodske pogodnosti će se razmatrati po odbijanju optužnice"
+    }
+  ],
+  "explanation": "Who: a prisoner who came back on time, and the prison. The lead-in of čl. 95 says that the use of benefits outside the prison is suspended 'na slijedeći način' for persons who misused them, and names suspicion of a new offence as one misuse. Items 1 to 4 all ask for a late return, items 5 to 7 for drugs, forbidden objects or alcohol. The person who returns on time and is suspected is in none. Cause: item 2 says 'koja se ne vrati na vrijeme' by mistake; the Zenica rules (čl. 167 st. 1 b) have 'koja se vrati na vrijeme'. Doubt: the services can refuse a benefit under the general criteria (čl. 82, 88, 91 st. 2), but that is the ordinary decision, not the suspension the article announces. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "suspension of benefits used outside the prison for persons who misused them, suspicion of a new offence included",
+    "domain_norm": 1,
+    "situation": "a prisoner returns on time, without drugs, alcohol or forbidden objects, and the police suspect them of an offence committed during the benefit",
+    "searched": [
+      "House rules of Sarajevo čl. 82 to 98 (items 1 to 7 of čl. 95; čl. 96 on the decision after the period; čl. 98 on limits with a disciplinary penalty)",
+      "FBiH law on the execution of sanctions čl. 89 to 92",
+      "FBiH law on the execution of sanctions čl. 93 to 97"
+    ],
+    "not_discretion": "Čl. 95 itself says that the use 'will be suspended in the following way' and then fixes a period for each case; it leaves none to the services. Čl. 96 applies only after the period of one of the items. Čl. 98 needs a serious breach and a penalty. The law leaves the conditions of benefits to the house rules (čl. 91 st. 1) and has no rule of its own."
+  }
+}

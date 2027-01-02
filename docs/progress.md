@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2960 · House rules of the prisons in Sarajevo and Zenica searched against the FBiH law on execution and the acts above it: 22 candidates (BIH-4228 to 4249), three schedules without a hit, every lead decided in documentation/leads/mh-2960-prison-house-rules.md; certify batches filed
 - 2027-01-02 · MH-2842 · Searched the amendments of the FBiH, RS and Brčko misdemeanour laws and of eight cantonal public order and assembly laws for defects they caused. No new candidate: two wrong references of FBiH 19/25 were known, the rest is settled or recorded (documentation/leads/mh-2842-amendment-regression.md). The forward lint now takes these acts.
 - 2027-01-02 · MH-2857 · FBiH health records law 37/12 and its two rulebooks searched within themselves, against FBiH health law and the state data protection and personal number laws: candidates BIH-4168 to 4172 (certify issue MH-3668), record and leads, amendment regression of both rulebooks clean.
 - 2027-01-02 · MH-3506 · Extracted the norms of the Srednjobosanski kanton textbook standard (142), criteria on redundant teachers (99) and preschool standards (60; the source text breaks off in čl. 16); every paragraph and item read. Leads in documentation/leads/mh-3506-sbk-school-standards.md; the candidate search is MH-3645.

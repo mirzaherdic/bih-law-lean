@@ -6,7 +6,7 @@ Part of `corpus/notes/fbih.md`, which names the other parts. Sources: `corpus/so
 
 Acts: `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo` (October 2024, S below), `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica` (December 2017, Ze below)
 
-- **Norms** (MH-2959, `scripts/corpus/fbih_prison_house_rules_norms.py`): S 412, Ze 578, every paragraph and item linked. Not searched yet (MH-2960). L is the law on execution, `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine`; 7/14 the law on juveniles.
+- **Norms** (MH-2959, `scripts/corpus/fbih_prison_house_rules_norms.py`): S 412, Ze 578, every paragraph and item linked. Searched in MH-2960: candidates BIH-4228 to BIH-4249 (S 13, Ze 9), three schedules; every lead below has its outcome in `documentation/leads/mh-2960-prison-house-rules.md`. L is the law on execution, `fbih/zakon-o-izvrsenju-krivicnih-sankcija-u-federaciji-bosne-i-hercegovine`; 7/14 the law on juveniles.
 - **Reading them.** Both use the addressees and value keys of L's norms, and the same words in S and Ze where the text is the same. `refs` hold only what the text cites, so L's matching article is found by the key or the subject, not by `refs`.
   Values printed oddly are explained in the norm: S čl. 36 st. 1 (`hours_per_day`, neither a minimum nor a maximum), S čl. 50 st. 13, S čl. 95 item 2, Ze čl. 9 st. 4, 73 st. 4 and 203.
 - **What they are.** Internal acts of a prison's director with the Minister's consent (L čl. 100 st. 2), not in the gazette. Each binds its own prison, so a difference between S and Ze is **no conflict**; it only shows a question to ask of L.
@@ -15,7 +15,7 @@ Acts: `fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-
 - **Dates.** S in force on 4. 10. 2024, after L 39/24. Ze in force on the day of the Minister's consent, which is not printed; signed 7. 12. 2017, before 39/24.
 - **Citing.** S numbers its paragraphs; čl. 11, 54 and 105 have an unnumbered one more, čl. 58 two (5). Ze numbers none: cite by position.
 - **Missing texts both rest on**: the Minister's rulebook 15/99 on clothing, food, discipline and solitary confinement, and each prison's rulebook on classification.
-- **Leads, not findings** (read at ingest, not searched). Sarajevo:
+- **Leads as read at ingest**, all decided in MH-2960. Sarajevo became BIH-4228 to 4235, 4237 and 4239 to 4242 (čl. 8, 31 st. 1, 49, 51, 61 st. 5, 8 and 12, 72, 74, 76, 80, 95); Zenica BIH-4236, 4238 and 4243 to 4249 (čl. 45, 67 st. 12, 74 st. 5, 94 item 3, 133, 145, 162, 173, 193). The rest was dropped. Sarajevo:
   - čl. 61 st. 12: no annual rest for sentences of up to one year; L 79 st. 1 gives 18 to 30 working days to everyone after six months of regular work. St. 8 restarts the period after three days of unjustified interruption; L has no such rule. St. 3 and 4 add days: may the total pass 30?
   - čl. 98: with a serious breach, parcels, visits and privileges may be limited for up to three months. L 96 st. 2 has two penalties only, a fine and solitary confinement, and L 87, 88 give visits and parcels from the family as rights; but L 100 st. 1 lets house rules set 'ograničenja na prijem pošiljki, posjeta i korištenje pogodnosti'.
   - čl. 49 st. 3: writing to other convicted persons is forbidden, with no exception for a relative in prison; L 86: with the family without limit. St. 1 allows others only after an assessment. European Convention čl. 8.

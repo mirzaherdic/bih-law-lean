@@ -1,0 +1,27 @@
+{
+  "id": "BIH-4249",
+  "title": "Parcel sent by post without the sender's name and with forbidden objects: must be returned to the sender (House rules of the prison in Zenica čl. 74 st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+      "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+      "article": "čl. 74 st. 5",
+      "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+      "quote": "Ako je paket osuđenoj osobi stigao poštom, a podaci pošiljaoca nisu navedeni i nažnačeni na paket te kada sadrži nedozvoljene predmete, isti se vraća pošiljaocu o trošku osuđene osobe"
+    }
+  ],
+  "explanation": "Who: the guard in the parcel office. Witness: a parcel arrives by post with no sender's name or address on it and a forbidden object in it; the prisoner does not know who sent it. The rule orders the parcel returned to the sender, in exactly the case in which the sender is not stated. Doubts: (1) 'te kada sadrži' may begin a second, separate case (forbidden objects, sender known); the first case alone is then still one in which the sender is not stated; (2) the post may know the sender from its own records, or the parcel can be handed back to the post, which returns it or treats it as undeliverable; if that counts as 'vraća pošiljaocu', the duty can be met; (3) the method rejects a duty towards a recipient described by a relation where there is none (docs/method/defects.md, BIH-2023); here the rule names the missing data as its own condition, which is the difference. Prove (2) as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give)). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a parcel arrives by post without any data on the sender and with a forbidden object in it, and nobody in the prison knows who sent it",
+    "why_impossible": "the sender to whom it must be returned is not stated on the parcel, which is the very condition of the rule, and no provision of the house rules gives another way to find out"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4245",
+  "title": "Appeal of a prisoner against isolation: to the Federal Ministry of Justice (House rules of the prison in Zenica čl. 133 st. 1) vs to the federal minister (FBiH law on the execution of sanctions čl. 99 st. 7)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+      "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+      "article": "čl. 133 st. 1",
+      "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+      "quote": "Osuđena osoba ima pravo u roku od 15 dana od dana prijema rješenja izjaviti žalbu Federalnom ministarstvu pravde."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 99 st. 7",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Protiv rješenja iz stava 1. ovoga člana osuđena osoba ima pravo žalbe federalnom ministru, u roku od 15 dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 99 st. 6",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Rješenje u slučaju iz stava 1. ovog člana donosi rukovodilac ustanove uz saglasnost Federalnog ministarstva, a rješenje iz st. 3. i 4. ovog člana donosi rukovodilac ustanove."
+    }
+  ],
+  "explanation": "Who: the prison, which sends the appeal on, and the body that decides it. Witness: a prisoner appeals against a ruling on isolation. Under the house rules the Ministry decides; it is the body that gave the consent without which the ruling could not be made (čl. 132 of the house rules, čl. 99 st. 6 of the law). Under the law the Minister decides. The law keeps the two apart on purpose: the same split is in čl. 61 st. 2 and 3, where the Ministry decides and the appeal goes to the Minister. Doubt: the Minister heads and acts for the Ministry, so an appeal 'to the Ministry' may be one to the Minister; then nothing collides and the pair is only loose wording. Prove it as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

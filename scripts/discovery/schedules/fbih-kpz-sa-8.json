@@ -1,0 +1,83 @@
+{
+ "act_dir": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+ "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+ "version": "the text of 4. 10. 2024",
+ "id": "fbih-kpz-sa-8",
+ "module": "FbihKpzSa8",
+ "title": "House rules of the prison in Sarajevo čl. 8 st. 1: longest stay in the reception department, by the length of the sentence",
+ "situation": {
+  "name": "ReceptionSa",
+  "doc": "A person received into the prison, by the length of the sentence in years."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 8 st. 1",
+    "quote": "Osuđene osobe, čija je kazna zatvora do jedne godine, zadržaće se u prijemnom odjeljenju do 15 dana"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "StaySa",
+  "doc": "longest stay in the reception department",
+  "values": [
+   {
+    "ctor": "d15",
+    "label": "do 15 dana"
+   },
+   {
+    "ctor": "d30",
+    "label": "najduže 30 dana"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every prison sentence",
+  "evidence": {
+   "article": "čl. 4 st. 1",
+   "quote": "Prijem osuđenih osoba se vrši na osnovu uputnog akta suda."
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 8 st. 1 clause 1",
+   "norm": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo#cl-8-1",
+   "when": [
+    [
+     "le",
+     "length",
+     1
+    ]
+   ],
+   "out": "d15",
+   "evidence": "Osuđene osobe, čija je kazna zatvora do jedne godine, zadržaće se u prijemnom odjeljenju do 15 dana"
+  },
+  {
+   "cite": "čl. 8 st. 1 clause 2",
+   "norm": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo#cl-8-1.2",
+   "when": [
+    [
+     "gt",
+     "length",
+     1
+    ]
+   ],
+   "out": "d30",
+   "evidence": "osuđene osobe čija je kazna zatvora duža od jedne godine zadržaće se u prijemnom odjeljenju najduže 30 dana"
+  }
+ ],
+ "readings": [
+  "Lengths are counted in whole years; a sentence of a year and some months behaves like the next whole year above the threshold."
+ ],
+ "outside": [],
+ "variants": [],
+ "known": []
+}

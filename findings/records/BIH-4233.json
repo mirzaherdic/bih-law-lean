@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4233",
+  "title": "Prisoner who resists and breaks the house rules without endangering anyone: guards may use firearms (House rules of the prison in Sarajevo čl. 80 st. 1) vs only in five listed cases and as the last means (FBiH law on the execution of sanctions čl. 145 st. 1, 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 80 st. 1",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Pripadnici Službe osiguranja mogu upotrijebiti fizičku snagu prema osuđenim osobama, gumena palica, hemijska sredstva i vatreno oružje, radi savladavanja otpora osuđenih osoba koja narušavaju odredbe Pravilnika o kućnom redu KPZ PT Sarajevo, zakona i drugih propisa donesenih u skladu sa zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 145 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Pri vršenju službenih poslova iz člana 144. ovog zakona stražari mogu upotrijebiti vatreno oružje samo ako drugačije ne mogu:\n1) da zaštite život ljudi;\n2) da odbiju neposredni napad kojim se ugrožava njihov život ili život službenih osoba;\n3) da odbiju napad na objekat koji osiguravaju;\n4) da spriječe bjekstvo osuđene osobe iz ustanove za izvršenje kazne zatvora zatvorenog tipa ili iz posebnog odjeljenja zatvorenog tipa;\n5) da spriječe bjekstvo osuđene osobe koju sprovode ili osiguravaju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 145 st. 2",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "stražari mogu upotrijebiti vatreno oružje samo ako upotrebom fizičke snage, gumene palice ili drugih sredstava prinude predviđenih propisima ne mogu osigurati izvršenje službenog zadatka"
+    }
+  ],
+  "explanation": "Who: a prison guard. Witness: a prisoner holds on to the bed and will not leave the dormitory at the time the house rules set; nobody is attacked and nobody escapes. The house rules list firearms among the means for overcoming such resistance; the law allows them only in five cases, none of which is resistance as such, and only when milder means fail. Inference: 'radi savladavanja otpora' is the whole condition of the house rules and holds for each means they list. Doubts: (1) st. 2 sends 'bliže odredbe' on means of force to the Minister's rulebook on the guard service, which is not in the corpus; if that reference brought in the law's conditions, nothing would collide; but it only adds detail; (2) the sentence is badly built ('gumena palica' in the nominative), yet firearms are named. For physical force and the baton the law's čl. 144 itself names resistance to lawful conduct, so the claim is limited to firearms. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

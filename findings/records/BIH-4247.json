@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4247",
+  "title": "Reward leave of a prisoner in group A: seven days a year (House rules of the prison in Zenica čl. 162) vs at most six days a year (FBiH law on the execution of sanctions čl. 89 st. 1 c)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+      "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+      "article": "čl. 162",
+      "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+      "quote": "- nagradni dopust u trajanju od 7 dana u toku godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 89 st. 1 tač. c",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "dopust do šest dana u toku jedne godine izdržavanja kazne zatvora. Nakon svakih dva mjeseca provedenih na izdržavanju kazne zatvora osuđenom se može odobriti do jedan dan dopusta"
+    }
+  ],
+  "explanation": "Who: the director, who grants leave. Witness: a prisoner in group A gets seven days of reward leave in one year of the sentence. The house rules allow it; the law allows leave of up to six days a year, one day for every two months served. Inference: 'nagradni dopust' is the 'dopust' of item c: both are leave outside the prison for good conduct, counted per year, and the house rules list no other leave of that kind; 'do' sets a limit that forbids more. Doubt: čl. 91 st. 2 lets the prison give 'druge pogodnosti' laid down in the house rules for good conduct and work. If a seventh day of leave is such another privilege, nothing collides; against it, čl. 91 st. 2 opens the list to other kinds of privileges, and a limit in days would mean nothing if the house rules could add days of the same kind. Prove it as a control. The Sarajevo rules keep to six days (čl. 85). Čl. 162 also gives a 'vikend' of four days a month, which can be met by four times 24 hours (item a); not part of the claim. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4235",
+  "title": "Prisoner who leaves the bed unmade or keeps money: a light breach, at most a public reprimand (House rules of the prison in Sarajevo čl. 72 st. 1 b, h, 74 st. 1) vs a serious breach punishable with a fine (FBiH law on the execution of sanctions čl. 93 st. 4 tač. 6, 13, 96 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 72 st. 1",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "b) Neprijavljivanje i držanje kod sebe novca"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 72 st. 1 tač. h",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Nepravljenje kreveta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 74 st. 1",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Za lake disciplinske prekršaje mogu se izreći disciplinske kazne:\na) Ukor,\nb) Javni ukor."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 93 st. 4 tač. 6",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "posjedovanje kod sebe nedozvoljenih predmeta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 93 st. 4 tač. 13",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "neuredno održavanje prostorija za boravak, posteljine, odjeće i obuće"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 96 st. 2",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
+    }
+  ],
+  "explanation": "Who: the disciplinary commission. Witness: a prisoner leaves the bed unmade. The law lists untidy keeping of bedding among the serious breaches, for which the commission may impose a fine; the house rules list an unmade bed among the light ones, for which only a reprimand or a public reprimand may be imposed. Money is the second case: čl. 60 st. 3 of the house rules forbids keeping it, so it is an object a prisoner may not have (item 6). Inference: the penalties listed for light breaches are the only ones for them, so the house rules forbid the fine the law allows. Čl. 93 st. 5 leaves the light breaches to the house rules; it does not let them move a breach st. 4 lists as serious. Doubts: (1) 'mogu se izreći' leaves the penalty to the commission, which can avoid the clash by a reprimand only if the law lets a serious breach be met so, and čl. 96 st. 2 does not; (2) st. 5 may be read as letting the house rules treat slight cases of a listed breach as light ('nepravljenje kreveta' as less than 'neuredno održavanje posteljine'). Prove that as a control. The Zenica rules have the same question. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

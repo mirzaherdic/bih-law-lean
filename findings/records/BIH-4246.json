@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4246",
+  "title": "Prisoner who took part in a riot but was not at fault for the damage: owes it jointly regardless of fault (House rules of the prison in Zenica čl. 145 st. 2) vs damage collected only if caused on purpose or by gross negligence (FBiH law on the execution of sanctions čl. 77 st. 1)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica",
+      "gazette": "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017",
+      "article": "čl. 145 st. 2",
+      "url": "https://kpzzt.gov.ba/wp-content/uploads/2024/10/Pravilnik-o-kucnom-redu-vazeci.pdf",
+      "quote": "Osuđene osobe koje su učestvovale u pobuni dužne su da nastalu štetu snose solidarno, ako se ne može utvrditi pojedinačna osobna odgovornost osuđene osobe, bez obzira na krivicu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 77 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Rukovodilac ustanove može donijeti rješenje da se od naknade za rad osuđene osobe, kao i novca koji je osuđenoj osobi oduzet prilikom dolaska u ustanovu ili mu je poslan, naplati šteta koju je osuđena osoba namjerno ili grubom nepažnjom prouzrokovala za vrijeme izdržavanja kazne zatvora"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 154 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Ko drugome prouzrokuje štetu dužan je naknaditi je, ukoliko ne dokaže da je šteta nastala bez njegove krivice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni list RBiH 2/92, 13/93, 13/94; Službene novine Federacije BiH 29/03, 42/11",
+      "article": "čl. 154 st. 3",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Za štetu bez obzira na krivicu odgovara se i u drugim slučajevima predviđenim zakonom."
+    }
+  ],
+  "explanation": "Who: the director, who collects damage by a ruling. Witness: a prisoner joins a riot, and proves that they stood in the yard while others burned a workshop; who set the fire cannot be found; the share asked is under 300 KM. The house rules make them owe the damage jointly 'bez obzira na krivicu', and čl. 149 has the director collect it. The law lets the director collect only damage the prisoner caused on purpose or by gross negligence; the law on obligations frees whoever proves they are not at fault and allows liability without fault only where a law provides it. Inference: čl. 77 st. 1 names the cases in which the director may rule, so he may not rule in others. Doubts: (1) taking part in a riot is itself intended and may be the fault for all its damage; the witness must then lack any part in the damage, which 'bez obzira na krivicu' does not ask; (2) the law on obligations čl. 206 st. 4 makes persons linked with each other liable jointly when it is unknown which of them caused the damage: that settles who caused it, not fault. Prove liability under čl. 206 as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

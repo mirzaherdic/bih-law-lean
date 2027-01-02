@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4237",
+  "title": "Prisoner judged a danger to safety after a serious breach: an officer puts them apart in a special room until the disciplinary procedure opens (House rules of the prison in Sarajevo čl. 76 st. 1, 4) vs separation only where a law provides it, by the director with the Ministry's consent (FBiH law on the execution of sanctions čl. 15 st. 2, 99 st. 1, 6)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 76 st. 1",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Osuđena osoba koja je počinila teški disciplinski prekršaj, a ovlaštena službena osoba procjeni da bi osuđena osoba svojim boravkom u kolektivu ugrozila sigurnost zavoda, ta osoba se izdvaja u posebnu prostoriju, do pokretanja disciplinskog postupka."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 76 st. 4",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Ako osuđena osoba poslije redovnog radnog vremena, nedjeljom ili u neradne dane izvrši težu povredu ovog pravilnika dežurni zavoda može je izdvojiti u posebnu prostoriju zavoda i odmah o tome obavijestiti direktora zavoda."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 15 st. 2",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Kada to zahtijeva zdravstveno stanje osuđene osobe ili kad je to predviđeno zakonom može se odrediti da osuđena osoba izdržava kaznu odvojeno od ostalih."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 99 st. 1",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Prema osuđenim osobama koje zbog svojih postupaka predstavljaju ozbiljnu opasnost za sigurnost osoba i imovine ustanove, može se odrediti mjera usamljenja u trajanju do jedne šestine izrečene kazne, s tim da usamljenje ne može neprekidno trajati duže od tri mjeseca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 99 st. 6",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Rješenje u slučaju iz stava 1. ovog člana donosi rukovodilac ustanove uz saglasnost Federalnog ministarstva, a rješenje iz st. 3. i 4. ovog člana donosi rukovodilac ustanove."
+    }
+  ],
+  "explanation": "Who: an officer or the officer on duty. Witness: after a fight the officer judges that the prisoner would endanger the safety of the prison and puts them alone in a special room; the Ministry has not been asked. The house rules allow this. The law lets a prisoner serve apart from the others only for health or where a law provides it, and for a danger to safety it provides isolation, by a ruling of the director with the Ministry's consent and with an appeal. The only other separation it knows is solitary confinement, a penalty the commission imposes after hearing the prisoner (čl. 96, 97). Inference: being kept in the special room is serving 'odvojeno od ostalih'; st. 3 counts the days into the penalty, so the house rules treat it as solitary confinement already served. Doubts: (1) a few hours until the procedure opens may be keeping order (čl. 11 st. 1, 134 st. 2) and not a way of serving the sentence; but the text names no maximum; (2) in an emergency the Ministry cannot be asked first, and the law has no rule for that. Prove the first as a control. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

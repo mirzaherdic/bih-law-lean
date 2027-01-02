@@ -10956,6 +10956,100 @@
       "known": []
     },
     {
+      "id": "fbih-kpz-sa-8",
+      "title": "House rules of the prison in Sarajevo čl. 8 st. 1: longest stay in the reception department, by the length of the sentence",
+      "module": "BihLaw.Discovery.FbihKpzSa8",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kpz-sa-89",
+      "title": "House rules of the prison in Sarajevo čl. 89 st. 1: part of the sentence to be served before the first benefit outside the prison, by the sentence, the offence and the person",
+      "module": "BihLaw.Discovery.FbihKpzSa89",
+      "rules": 2,
+      "features": [
+        {
+          "field": "listed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 89 st. 1 tač. a 1"
+        },
+        {
+          "field": "risk",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 89 st. 1 tač. a 3"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 89 st. 2",
+          "status": "unsupported",
+          "why": "'ostalim osuđenim osobama': a residual rule without a condition of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
+      "id": "fbih-kpz-ze-149",
+      "title": "House rules of the prison in Zenica čl. 149: who decides on damage a prisoner does not agree to pay, by its amount",
+      "module": "BihLaw.Discovery.FbihKpzZe149",
+      "rules": 2,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "fbih-kz-125",
       "title": "FBiH Krivični zakon čl. 125 st. 1 and 2: time to the deletion of a prison sentence, by its length",
       "module": "BihLaw.Discovery.FbihKz125",

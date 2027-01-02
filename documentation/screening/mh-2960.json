@@ -1,0 +1,352 @@
+{
+ "issue": "MH-2960",
+ "kind": "sweep",
+ "title": "House rules of the prisons in Sarajevo and Zenica against the FBiH law on the execution of sanctions and the acts above it",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+   "fingerprint": "418d948e3a33b86d2eafadf8c510390dee4b74c72d745cc255b8868f4bfa6069",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica",
+   "fingerprint": "fdf01aa301661ee3ce99201e8f46e06c02547b7a8b42b89543b6ec3d4be77488",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 1–110"
+    ],
+    "note": "Read whole against the law on execution first, then the criminal code, the juvenile law, the Constitution and the European Convention. Pairs the law leaves to house rules are dropped with the reason in the leads file.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4228",
+     "BIH-4229",
+     "BIH-4230",
+     "BIH-4231",
+     "BIH-4232",
+     "BIH-4233",
+     "BIH-4234",
+     "BIH-4235",
+     "BIH-4237",
+     "BIH-4239",
+     "BIH-4240",
+     "BIH-4241"
+    ]
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Ze čl. 1–211"
+    ],
+    "note": "The same reading.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4236",
+     "BIH-4238",
+     "BIH-4243",
+     "BIH-4244",
+     "BIH-4245",
+     "BIH-4246",
+     "BIH-4247",
+     "BIH-4248"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 89 st. 1"
+    ],
+    "note": "Part of the sentence before the first privilege, with the listed offences and the risk as yes/no features: no overlap. Gaps not searched: st. 2 covers 'the others' without a condition of its own.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md",
+     "scripts/discovery/schedules/fbih-kpz-sa-89.json",
+     "documentation/discovery/mh-394-results.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kpz-sa-89"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "S čl. 61, 72, 82–87, 95 and the other lists of cases"
+    ],
+    "note": "Periods that run from open events, added days, open terms and single values, and comparisons with another act. All read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Ze čl. 94, 159–168 and the other lists of cases"
+    ],
+    "note": "Periods that run from open events, added days, open terms and single values, and comparisons with another act. All read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 8 st. 1"
+    ],
+    "note": "Longest stay in reception by the length of the sentence: no overlap, no gap.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md",
+     "scripts/discovery/schedules/fbih-kpz-sa-8.json",
+     "documentation/discovery/mh-394-results.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kpz-sa-8"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 89 st. 1"
+    ],
+    "note": "Part of the sentence before the first privilege, with the listed offences and the risk as yes/no features: no overlap. Gaps not searched: st. 2 covers 'the others' without a condition of its own.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md",
+     "scripts/discovery/schedules/fbih-kpz-sa-89.json",
+     "documentation/discovery/mh-394-results.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kpz-sa-89"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ze čl. 149"
+    ],
+    "note": "Who decides on damage, by its amount: no overlap, no gap.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md",
+     "scripts/discovery/schedules/fbih-kpz-ze-149.json",
+     "documentation/discovery/mh-394-results.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only fbih-kpz-ze-149"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "S čl. 61, 74, 95 and the other amounts and periods"
+    ],
+    "note": "Periods that run from open events, added days, open terms and single values, and comparisons with another act. All read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "Ze čl. 87–89, 162, 163, 167 and the other amounts and periods"
+    ],
+    "note": "Periods that run from open events, added days, open terms and single values, and comparisons with another act. All read by hand.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–110",
+     "Ze čl. 1–211"
+    ],
+    "note": "No conditions that can never hold together. The rules that repeat another one still apply; the broken references leave a rule that works.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 1–110"
+    ],
+    "note": "Every duty can be met.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   },
+   {
+    "state": "found",
+    "provisions": [
+     "Ze čl. 74 st. 5"
+    ],
+    "note": "A parcel without the name of the sender must be returned to the sender. Rest of the act read: none.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4249"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "all definitions and short names of both acts"
+    ],
+    "note": "Five definitions, no circle, no term with two meanings in one act.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo corpus/fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "S čl. 95"
+    ],
+    "note": "The case of a prisoner who returns on time but is suspected of an offence. Rest of the act read: none within an express domain.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4242"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Ze čl. 1–211"
+    ],
+    "note": "No situation of an express domain without an outcome; silence is not counted.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "S čl. 109, 110",
+     "Ze čl. 2, 200–211",
+     "L čl. 8, 137 (39/24)"
+    ],
+    "note": "39/24 changed no provision compared here, so the older rules of Zenica meet the same text of the law. The transitional rules were read.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No duties on parts of one whole: no quotas, shares or composition rules.",
+    "acts": [
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+     "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-zatvorenog-tipa-zenica"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2960-prison-house-rules.md"
+    ]
+   }
+  ]
+ }
+}

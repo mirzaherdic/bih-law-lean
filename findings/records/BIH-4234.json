@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4234",
+  "title": "Serious disciplinary breach outside items 1 to 8 (gambling, an untidy bed): solitary confinement allowed (House rules of the prison in Sarajevo čl. 74 st. 2 b) vs only for items 1 to 8 (FBiH law on the execution of sanctions čl. 96 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 74 st. 2",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Za teške disciplinske prekršaje mogu se izreći disciplinske kazne:\na) Novčana kazna,\nb) Upućivanje u samicu do dvadeset dana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 96 st. 4",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Disciplinska kazna upućivanja u samicu može se izreći samo za disciplinske prekršaje iz stava 4. tač. 1. do 8. člana 93. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 93 st. 4 tač. 16",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "međusobna preprodaja ili trampa bilo kakvih stvari, krađa, kockanje, igranje nedozvoljenih igara"
+    }
+  ],
+  "explanation": "Who: the disciplinary commission. Witness: a prisoner gambles, a serious breach under item 16. The house rules let the commission send them to solitary confinement for up to twenty days; the law allows that penalty only for items 1 to 8. Čl. 71 of the house rules takes the serious breaches from čl. 93 of the law, so item 16 is one of them. Doubt: čl. 74 st. 2 repeats čl. 96 st. 2 of the law and leaves out its st. 4; it can be read as an incomplete copy beside which the law's limit goes on applying. Then nothing collides; prove it as a control. Against it: the house rules list the penalties as their own rule, name no limit and do not refer to the law here. In the law itself st. 4 is the special rule to st. 2; that does not carry over between two acts of different rank. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

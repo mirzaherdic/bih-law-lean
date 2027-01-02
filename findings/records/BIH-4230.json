@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4230",
+  "title": "Pay of a prisoner during the annual rest: what the prisoner was paid in the last three months (House rules of the prison in Sarajevo čl. 61 st. 5) vs the pay they would have earned by working (FBiH law on the execution of sanctions čl. 79 st. 2 with Zakon o radu čl. 52 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+      "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+      "article": "čl. 61 st. 5",
+      "url": "https://kpzptsa.gov.ba/file/pravilnik/4",
+      "quote": "Za vrijeme godišnjeg odmora osuđene osobe primaju naknadu u visini naknade za rad, koje su primale u posljednja tri mjeseca."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih sankcija u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 44/98, 42/99 (ispr.), 12/09, 42/11, 39/24",
+      "article": "čl. 79 st. 2",
+      "url": "https://web.archive.org/web/20240913005857id_/https://mup.ks.gov.ba/sites/mup.ks.gov.ba/files/2023-05/ziks_44-98.pdf",
+      "quote": "Naknada za odmor osuđenim osobama utvrđuje se po propisima o radnim odnosima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Službene novine Federacije BiH 26/16, 89/18, 23/20 (odluka Ustavnog suda FBiH), 44/22, 39/24",
+      "article": "čl. 52 st. 3",
+      "url": "https://parlamentfbih.gov.ba/dom_naroda/bos/parlament/propisi/usvojeni_p_14_18/Zakon%20o%20radu_bos.pdf",
+      "quote": "Radnik za vrijeme korištenja godišnjeg odmora ima pravo na naknadu plaće , u visini plaće koju bi ostvario da je radio."
+    }
+  ],
+  "explanation": "Who: the prison, which works out the pay for the rest. Witness: a prisoner is moved to better paid work two weeks before the rest. The law sends the pay to the labour rules, and those give the pay the worker would have earned by working: the new, higher one. The house rules give what was received in the last three months, mostly the old one. Inference: čl. 79 st. 2 takes over the measure of the labour law with 'plaća' read as the prisoner's 'naknada za rad'. Doubts: (1) 'propisi o radnim odnosima' may include collective agreements and work rulebooks with an average as the basis; čl. 52 st. 3 leaves them no such room in its words; (2) where pay did not change the two amounts are equal, so the case is narrow; (3) paying the higher amount would honour both only if the house rules were a minimum, which 'u visini' does not say. Text: the house rules of 4. 10. 2024 from the prison's site (an internal act, not in the gazette); the law with its amendments up to 39/24 applied in this project, no official consolidated text. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "found_in": "MH-2960",
+  "found_at": "2027-01-02"
+}

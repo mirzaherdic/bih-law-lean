@@ -1,0 +1,155 @@
+{
+ "act_dir": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo",
+ "act": "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo",
+ "jurisdiction": "fbih",
+ "rank": "bylaw",
+ "gazette": "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024",
+ "version": "the text of 4. 10. 2024",
+ "id": "fbih-kpz-sa-89",
+ "module": "FbihKpzSa89",
+ "title": "House rules of the prison in Sarajevo čl. 89 st. 1: part of the sentence to be served before the first benefit outside the prison, by the sentence, the offence and the person",
+ "situation": {
+  "name": "FirstBenefitSa",
+  "doc": "A prisoner who asks for a benefit used outside the prison, by the length of the sentence in years, the offence and the person."
+ },
+ "measures": [
+  {
+   "field": "length",
+   "name": "trajanje kazne zatvora",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 89 st. 1 tač. b",
+    "quote": "Nakon izdržane jedne trećine izrečene kazne zatvora sljedećim osuđenim osobama osuđenim na kaznu zatvora od 5 do 10 godina koje nisu počinile krivična djela iz tačke a), alineja 1) i 2) i koje nisu višestruki povratnici, alkoholičari i ovisnici o drogama"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "listed",
+   "kind": "bool",
+   "name": "krivično djelo iz tačke a) alineja 1)",
+   "evidence": {
+    "article": "čl. 89 st. 1 tač. a 1",
+    "quote": "za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+   }
+  },
+  {
+   "field": "risk",
+   "kind": "bool",
+   "name": "alkoholičar, ovisnik o drogama ili višestruki povratnik",
+   "evidence": {
+    "article": "čl. 89 st. 1 tač. a 3",
+    "quote": "Alkoholičarima, ovisnicima o drogama i višestrukim povratnicima"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "PartSa",
+  "doc": "the part of the sentence before which no benefit is granted",
+  "values": [
+   {
+    "ctor": "half",
+    "label": "jedne polovine"
+   },
+   {
+    "ctor": "third",
+    "label": "jedne trećine"
+   }
+  ]
+ },
+ "domain": null,
+ "no_domain_why": "čl. 89 st. 2 is a residual rule ('ostalim osuđenim osobama', after a quarter) and takes every case st. 1 leaves",
+ "rules": [
+  {
+   "cite": "čl. 89 st. 1 tač. a",
+   "norm": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo#cl-89-1-ta",
+   "given": [
+    [
+     "listed",
+     true,
+     "za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma"
+    ]
+   ],
+   "when": [
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "half",
+   "evidence": "Nakon izdržane jedne polovine izrečene kazne zatvora sljedećim osuđenim osobama:\n1) Osobama osuđenim na kaznu zatvora do 10 godina za krivično djelo genocida, zločina protiv čovječnosti, ratnog zločina, terorizma",
+   "or": [
+    {
+     "given": [],
+     "when": [
+      [
+       "gt",
+       "length",
+       10
+      ]
+     ],
+     "evidence": "2) Svim osobama osuđenim na kaznu zatvora dužu od 10 godina, bez obzira na vrstu krivičnog djela"
+    },
+    {
+     "given": [
+      [
+       "risk",
+       true,
+       "Alkoholičarima, ovisnicima o drogama i višestrukim povratnicima"
+      ]
+     ],
+     "when": [],
+     "evidence": "3) Alkoholičarima, ovisnicima o drogama i višestrukim povratnicima"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 89 st. 1 tač. b",
+   "norm": "fbih/pravilnik-o-kucnom-redu-kazneno-popravnog-zavoda-poluotvorenog-tipa-sarajevo#cl-89-1-tb",
+   "given": [
+    [
+     "listed",
+     false,
+     "koje nisu počinile krivična djela iz tačke a), alineja 1) i 2)"
+    ],
+    [
+     "risk",
+     false,
+     "koje nisu višestruki povratnici, alkoholičari i ovisnici o drogama"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "length",
+     5
+    ],
+    [
+     "le",
+     "length",
+     10
+    ]
+   ],
+   "out": "third",
+   "evidence": "Nakon izdržane jedne trećine izrečene kazne zatvora sljedećim osuđenim osobama osuđenim na kaznu zatvora od 5 do 10 godina koje nisu počinile krivična djela iz tačke a), alineja 1) i 2) i koje nisu višestruki povratnici, alkoholičari i ovisnici o drogama"
+  }
+ ],
+ "readings": [
+  "'od 5 do 10 godina' includes both ends; tač. a 1) says 'do 10', 2) 'dužu od 10'.",
+  "'alineja 1) i 2)': 2) names a length and no offence, so only the offences of 1) are meant.",
+  "'i' in the list of persons (alcoholics, addicts, repeat offenders) joins kinds of persons, as 'ili' in čl. 90 st. 1 c of the law.",
+  "Tač. a) is one rule with three alternatives, its items 1) to 3): the outcome stands in their common lead-in ('Nakon izdržane jedne polovine …')."
+ ],
+ "outside": [
+  {
+   "article": "čl. 89 st. 2",
+   "quote": "Nakon izdržane jedne četvrtine izrečene kazne zatvora ostalim osuđenim osobama.",
+   "status": "unsupported",
+   "why": "'ostalim osuđenim osobama': a residual rule without a condition of its own"
+  }
+ ],
+ "variants": [],
+ "known": []
+}
