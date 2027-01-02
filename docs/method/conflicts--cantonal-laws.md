@@ -100,6 +100,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **The same chapter after a cross-check** (rights of 60/23 in Srednjobosanski kanton; MH-3962, BIH-4349, 4354, 4355, 4356, 4364, proved twice): the findings stay `candidate`s. Both proofs rest on the reading that the chapter governs the federal
   rights, and a separate cantonal right removes the collision. Look whether the canton's law refuses its rights to whoever meets the conditions 'prema drugim propisima' (there čl. 122 st. 1): that speaks for the separate right.
+  The amounts of the same chapter (MH-3772, BIH-4350 to 4353, proved once) have the same answer. Where a law prints old sums that follow another benefit (čl. 138), compare the sums times one index, say from which index
+  they meet, and look whether the benefit they follow was itself set anew (the veterans' care supplement in 2022). Prove as a control the Ministry that sets each amount freely.
 - **The same words where the federal law has the canton prescribe the right** ('propisat će kantoni', war honours law čl. 3, 4, against ten years of residence in Kanton Sarajevo; MH-3953, BIH-4403, proved twice): the cantonal law may regulate the federal right
   itself, or only add to it, and the prescribing may include conditions. No clause decides. Prove the readings as controls; the finding stays a `candidate`.
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in

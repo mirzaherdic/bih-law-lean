@@ -45,6 +45,8 @@ administrative procedure (by words); state discrimination law (čl. 2, 5, 6), ge
 | BIH-4380 | čl. 24 st. 1, čl. 24 st. 2, čl. 25 st. 1 | — |
 | BIH-4381 | čl. 2 st. 3, čl. 2 st. 6 | Zakon o pravima branilac… čl. 2 st. 2, Zakon o pravima branilac… čl. 2 st. 5 |
 
+Proved once in MH-3772: BIH-4350 to 4353 (amounts). They stay candidates: the shared question of BIH-4354 (the federal benefit or a separate cantonal one) and the index of čl. 138 are open, with each reading as a control.
+
 Proved once in MH-3779: BIH-4378 to 4381. For 4378 (property or claim), 4379 (right or payment) and 4380 (*lex specialis* within the act) both readings are proved; they stay candidates. Proved twice in MH-3981: BIH-4381 certified, the other three stay candidates.
 
 ## Leads of the issue and how they ended
