@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3960 · Cross-check of BIH-4435, 4436, 4437 and 4444 (Kanton 10 cash aid to an unemployed mother): all four proved a second time; BIH-4435 and 4444 certified; BIH-4436 (equal treatment in the agreements) and BIH-4437 (the decision's own list of papers) stay candidates.
 - 2027-01-02 · MH-3950 · Cross-check certifies BIH-2700 (care allowance degree of a wholly helpless war invalid); BIH-2691 (war invalid through illness) proved twice, stays a candidate
 - 2027-01-02 · MH-3959 · Cross-check certifies BIH-4313, 4314 (if the agreement regulates the same right: open term), 4315 and 4317 (Posavina Canton family law on maternity benefit); BIH-4316 proved twice, stays a candidate (labour law čl. 1, and whether the cap is on leave or pay)
 - 2027-01-02 · MH-3958 · Cross-check: BIH-4438 (Kanton 10 support for parents, no formal decision) and BIH-4440 (the same support, no enforcement) certified; each rests on an open term.

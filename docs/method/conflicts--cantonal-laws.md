@@ -22,6 +22,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, proved once): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
   st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.
+- **The same aid in Kanton 10** (decision 6/23; MH-3960): a preamble that cites both čl. 10 st. 3 and 45 does not make it an additional right where another benefit of the act (a one-off 300 KM) explains st. 3 (BIH-4435, certified).
+  **A condition of BiH citizenship against čl. 9 st. 2** (BIH-4436, proved twice): every agreement in the corpus equates the other state's citizens with those of BiH (čl. 4), so where the agreement covers 'isto pravo' it may also make her a citizen for
+  the canton's condition. Prove that as a control; without words that decide, the finding stays a `candidate`. **A closed list of cases ('samo') whose own list of papers names a further case** (BIH-4437, proved twice): the same.
 
 - **A federal right whose conditions are left to the canton** ('Uvjeti i postupak … uređuju se propisom kantona', FBiH 36/99 čl. 26 st. 3; MH-3776, BIH-4370, proved once): grant the canton all its ordinary conditions (income, no double right) in the federal
   norm's `scope`, and ask only whether one of them replaces the need the federal law itself names. An inference: prove as a control that nothing collides if any condition may be added; the finding stays a `candidate`.

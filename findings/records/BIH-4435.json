@@ -3,7 +3,7 @@
   "title": "Unemployed mother in Kanton 10 who, like the child's father, has lived there for less than three years: no cash aid (decision 6/23 čl. 3 st. 1 b, st. 2) vs the federal right needs citizenship and residence in the Federation only, under the conditions of the federal law (FBiH law on support to families with children čl. 9 st. 1, čl. 10 st. 2, čl. 18)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "high",
   "norms": [
     {
@@ -79,7 +79,7 @@
       "quote": "Sredstva za ostvarivanje prava iz člana 10. stav (1) tačka b) obezbjeđuju se u budžetima kantona."
     }
   ],
-  "explanation": "Addressee: the social work centre or municipal service, which decides in both acts. Witness: a citizen registered with the employment service who moved with the child's father from Mostar to Livno a year before the claim. The law has the aid recognised at the canton's expense; the decision has it refused. One right or two: the text points both ways. The preamble of the decision (Narodne novine HBŽ 6/23, pp. 486, 487, read in the whole issue; not in the corpus text) rests it on federal 'članka 10. stavka 3. i članka 45.', so both on the cantons' power to add rights and on their duty to align their rules with the federal law. Read here: the monthly aid is the federal right, and the additional one is the one-off 300 KM for the newborn's equipment, which the federal law does not know. Grounds: čl. 1 'bliže uređuje' the right; same name, 55 % of the lowest pay, 12 months, 60 days to claim, grounds of ending and deciding body; the canton must pay the federal right (čl. 29 st. 2), and the decision mentions no second monthly aid. This is an inference, no clause; if the monthly aid is an additional right, nothing collides (no_collision_if_additional), and she would claim the federal aid directly on the law. Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 st. 2 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Priority: a law and a bylaw of two legal orders, and no clause by which either gives way; that the law is higher names the norm to apply but does not settle the pair. The same question in other cantons: BIH-4313, 4329, 4475; shape of BIH-2125. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
+  "explanation": "Addressee: the social work centre or municipal service, which decides in both acts. Witness: a citizen registered with the employment service who moved with the child's father from Mostar to Livno a year before the claim. The law has the aid recognised at the canton's expense; the decision has it refused. One right or two: the text points both ways. The preamble of the decision (Narodne novine HBŽ 6/23, pp. 486, 487, read in the whole issue; not in the corpus text) rests it on federal 'članka 10. stavka 3. i članka 45.', so both on the cantons' power to add rights and on their duty to align their rules with the federal law. Read here: the monthly aid is the federal right, and the additional one is the one-off 300 KM for the newborn's equipment, which the federal law does not know. Grounds: čl. 1 'bliže uređuje' the right; same name, 55 % of the lowest pay, 12 months, 60 days to claim, grounds of ending and deciding body; the canton must pay the federal right (čl. 29 st. 2), and the decision mentions no second monthly aid. This is an inference, no clause; if the monthly aid is an additional right, nothing collides (no_collision_if_additional), and she would claim the federal aid directly on the law. Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 st. 2 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Priority: a law and a bylaw of two legal orders, and no clause by which either gives way; that the law is higher names the norm to apply but does not settle the pair. The same question in other cantons: BIH-4313, 4329, 4475; shape of BIH-2125. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; 52/22 with 58/24 applied in the corpus, no official consolidation. Cross-checked blind in MH-3960 (BihLaw.Findings.Bih4435CrossCheck.conflict : GenuineConflict, built and committed before the first module and this explanation were opened). Both prove the same conflict on the same conditions: an unemployed mother, a citizen with residence in the Federation, neither parent with three years in the canton. Differences, none of which changes the result: (a) the second asks for both limbs of federal čl. 18 (registered or in schooling, and not employed in the tax records), the first for any one; both witnesses meet both; (b) the second writes the twelve months of čl. 20 st. 4 and the days from which each act applies into the conditions; (c) the first writes the decision as 'the aid only if', the second as a duty to refuse where neither parent qualifies. Both read the monthly aid as the federal right; the second did so without knowing the preamble. The preamble does not change that: čl. 10 st. 3 is explained by the one-off 300 KM, and čl. 45 orders alignment with the federal law. Both prove as controls that nothing collides if the aid is a further right of the canton or if čl. 22 st. 2 lets in cantonal conditions.",
   "found_in": "MH-3306",
   "found_at": "2027-01-02",
   "related": [
@@ -90,6 +90,11 @@
   ],
   "lean": {
     "module": "BihLaw.Findings.Bih4435",
-    "theorem": "BihLaw.Findings.Bih4435.conflict"
+    "theorem": "BihLaw.Findings.Bih4435.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4435CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4435CrossCheck.conflict",
+      "issue": "MH-3960"
+    }
   }
 }
