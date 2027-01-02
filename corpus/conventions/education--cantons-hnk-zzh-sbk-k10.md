@@ -90,6 +90,11 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   Group sizes and staff of the preschool standards are an `obligation` per row, with the post names of MH-435. Value keys: `functions` / `functions_min`, `mass_kg_max_grades_<a>_<b>`,
   `paper_weight_g_per_m2_min` / `_max`, `dpi_min`, `volumes_max`, `teaching_years_max`, `deadline_working_days`, `household_members` / `_min`, `lessons_missing_min` / `_max`,
   `lessons_above`, `lessons_max`, `area_m2_per_child_min`, `volume_m3_per_child_min`, `carer_count`, `defectologist_count`, `in_force_days_after_adoption`. Leads: `documentation/leads/mh-3506-sbk-school-standards.md`.
+- Standards of primary and secondary schools of Srednjobosanski kanton (MH-3507: 8/05, Croatian; 15/02, Bosnian; text in `scripts/corpus/sbk_primary_secondary_standards_norms.txt`) follow
+  the BPK primary standards (MH-3182): one norm per row of a class-size, staffing or teaching-norm table, one per table of a 40-hour week. Secondary sizes '30 (24-36)' are `count`, `count_min`,
+  `count_max`, with a condition that the table does not name the figures. Citation by printed number: the notes on the acts. Further addressees: `pupils' home (učenički dom)`, `trade union
+  representative (predsjednik; …)`. Value keys: `hours_per_week_subtotal` (lessons, preparation and marking together), `hours_total`, `hours_<task>`, `management_count`, `staff_count_per_class`
+  (a post the text does not name), `<post>_count_per_group`, `classes_above`, `groups_above`, `classes_min_per_kind`, `books_min`, `journals_min`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
   law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary

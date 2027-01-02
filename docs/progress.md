@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3507 · Extracted the norms of the Srednjobosanski kanton standards of primary schools (8/05, 136) and secondary schools (15/02, 151), every paragraph covered; leads on hours, class sizes and references; candidate search filed as MH-3646
 - 2027-01-02 · MH-3027 · Kanton 10 school laws against the framework laws: BIH-0862, 0863, 0864, 0865 proved once. BIH-0864 holds only on one of two open readings (12/08 took out 'jednu godinu', the enrolment rulebook 5/05 keeps it): the other is proved to leave no conflict.
 - 2027-01-02 · MH-3028 · Kanton 10 higher education law against the framework law: BIH-0867, 0869, 0870 and 0874 proved once, each with the reading not taken as a control; cross-check MH-3694
 - 2027-01-02 · MH-2964 · Searched the RS house rules for prison sentences (58/20) and for the correctional home for juveniles (31/12) against their parent laws, the RS Constitution and the ECHR: 24 candidates (BIH-4204 to BIH-4227), one schedule (rs-kucni-red-52), certify issues MH-3677 to MH-3681.

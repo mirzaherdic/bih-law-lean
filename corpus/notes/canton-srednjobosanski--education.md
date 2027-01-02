@@ -133,6 +133,12 @@ Acts: `canton-srednjobosanski/pravilnik-o-udzbenickom-standardu`, `canton-srednj
   it does not contradict the law 10/17 (its čl. 79 st. 2); read nothing from it without that law beside it.
 - **Two meanings of redundancy** in the criteria: 'tehnološki višak' has no lessons left at all (čl. 3), while 'prekobrojan' is the one with the fewest points (čl. 13 st. 1).
 - **Right of priority** has three grounds (čl. 6 st. 2): redundant, left without part of a full norm, or permanently employed on an incomplete norm; čl. 5 st. 3 ranks the last two.
+- **Citing the primary and secondary standards (MH-3507)**: in čl. V, VI and XII of the primary and čl. I, IV and V of the secondary standards the printed headings '1.', '2.' … hide
+  paragraphs, and `st. N` is the printed number (as in MH-3184): `čl. VI st. 1` of the primary rulebook is the director's first group of tasks, its third paragraph. A hidden paragraph,
+  such as the tables of teaching norms, is cited `čl. V` / `čl. IV`. Each such norm has a condition that gives the position.
+- **Primary standards**: paragraph 3 of the introduction (no norm, `preambula` has no id) applies all criteria in full only to new buildings and newly verified schools, the others reach them
+  gradually; the norms of čl. I to III and of the tables of čl. IV carry it. Paragraph 2 there secures access and an adapted toilet for pupils and staff with disabilities.
+- **Hours**: every table of a 40-hour week adds up, the director's and assistant's of the secondary standards only with the rows the scan cut off. Leads: `documentation/leads/mh-3507-sbk-school-standards.md`.
 
 ## Higher education and adult education bylaws (MH-3192)
 
