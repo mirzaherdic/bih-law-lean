@@ -148,3 +148,9 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   worker; apotekarski radnik)` where both are meant, `pharmaceutical inspector (farmaceutski inspektor)`, `specialised shop`, `galenic laboratory`, and for the Chambers' bodies `chamber (assembly; …)`, `chamber
   (executive board; …)`, `chamber (court of honour; …)`, `chamber member (član Komore)`. Items in Cyrillic letters and dash items are norms on their paragraph ("(item а) …", "(item 3) …"). Further keys: `hours_per_day_min`,
   `hours_per_week_max`, `period_months_min`. Inspectors' measures 'ovlašćen je i dužan' are obligations.
+
+- Cantonal rulebooks on sick pay, rehabilitation, waiting lists and control of devices (MH-3392, Kanton Sarajevo; `scripts/corpus/ks_health_rulebooks_norms.txt`) use the MH-3391 addressees. The refund of sick pay goes to the `employer (poslodavac /
+  obveznik uplate doprinosa)`; the ministry's control body is `cantonal ministry of health (Commission for control; Komisija)`, a contracted shop `supplier of medical devices (ugovorni isporučilac)`, a veteran with device rights `disabled war veteran (RVI /
+  RVI paraplegičar)`. An annex of clinical criteria has one `obligation` of the health care institution per examination and time limit; its conditions are the indications, alternatives that end in ", or". 'Odmah' is `deadline_from`
+  "immediately (odmah)", with no number; 'do 30 dana, a najduže do 45 dana' is `deadline_days` with `deadline_days_max`. Further keys: `percent_above`, `period_months_above`, `period_days_above`, `reference_period_months`, `notice_days`,
+  `document_age_days_max`, `delivery_days_max`, `repair_days_max`, `days_after_adoption`, `days_after_publication`.

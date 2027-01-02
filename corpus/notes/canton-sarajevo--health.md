@@ -46,3 +46,34 @@ Leads for the candidate search (MH-3393), not findings:
 - čl. 18 st. (5) b) cites 58/12 by the title of the rulebook on adverse reactions to medicines; the state rulebook on adverse events
   with medical devices (`state/pravilnik-o-pracenju-nezeljenih-pojava-vezanih-za-medicinska-sredstva`) is also in 58/12.
 - čl. 71 cites 13/04, 38/07, 29/08 and 40/14 for the earlier decree, čl. 72 and 73 only the last three.
+
+## Rulebooks on sick pay, rehabilitation, waiting lists and control of devices, decision on treatment elsewhere: norms (MH-3392)
+
+Written by `scripts/corpus/ks_health_rulebooks_norms.py` from `ks_health_rulebooks_norms.txt`. How they are to be read:
+
+- **Control of devices 53/18 is not the current text.** 41/19 amended it and has no free copy, so every norm carries a condition that says so. A finding
+  that rests on it needs 41/19. It covers devices for disabled war veterans only. Čl. 7 is cited by its printed numbers, st. 4 to 9.
+- **Sick pay 25/20 is partial** (`norms_partial`): only what differs from 42/24 or is not in it. Every norm carries its repeal from 1. 11. 2024
+  and the cases it still governs (42/24 čl. 13).
+- **Waiting lists 36/22.** Čl. 4 st. (5), čl. 5 and čl. 8 st. (5) are the wording of 40/22, from 7. 10. 2022. `Prilog 1` is cited by point (`Prilog 1 tač. 1.1`), its
+  point 4 as `Prilog 1`. In tač. 1.4 the limit 'MR dijagnostika do 24 sata' is printed inside the first item under 'odmah' and is read as the heading of the next items.
+
+Leads for the candidate search (MH-3393), not findings. 'The Law' is the FBiH Zakon o zdravstvenom osiguranju (`fbih/zakon-o-zdravstvenom-osiguranju`):
+
+- Waiting lists, Prilog 1 tač. 3.1 allows nuclear medicine 'najduže do 45 dana'; čl. 1, čl. 3 st. (1) and the annex's title set 30 days.
+- Waiting lists, čl. 4 st. (3) and čl. 5 refund services of an institution without a contract; the Law čl. 40 lets the institute pay such institutions only for emergencies.
+  Čl. 4 st. (5) treats the services as urgent.
+- Sick pay 42/24 čl. 6 st. (1) caps the refund at 80% without naming the 100% cases of čl. 5 st. (3); the Law čl. 47 st. 2 sets 100% for them and čl. 56 st. 3 and 4 charges the
+  compensation after 42 days to the institute. The Law čl. 47 st. 3 lets the institute's board set the highest amount.
+- Sick pay 42/24 čl. 8 makes the refund depend on paid contributions; the Law čl. 56 st. 4 obliges the institute to refund within 45 days and names no such condition.
+- Sick pay 42/24 čl. 11 counts the 45 days from a claim that is in order ('urednog zahtjeva'), the Law čl. 56 st. 4 from receipt of the claim.
+- Sick pay 42/24 čl. 5 st. (1) and čl. 7 st. (1): the minimum pay is a floor for the employer, while the institute refunds no more than what was paid the month before.
+- Sick pay 25/20 čl. 8 st. 2 and 4 cap compensation at the lowest pay or the lowest pension; the Law čl. 47 st. 1 sets 80% and the minimum pay as the floor. Čl. 8 st. 3 refers to itself.
+- Rehabilitation čl. 2 st. (3) says rehabilitation is inpatient; čl. 3 regulates outpatient rehabilitation. Čl. 3 st. (3) is an exception from itself.
+- Rehabilitation čl. 9 brings the rulebook into force eight days after adoption (24. 12. 2020), long before its publication (12. 8. 2021); sick pay 25/20 čl. 16 st. 1 does the same.
+- Decision 52/24 čl. 4 st. (1) only permits the institution to notify within five days, but čl. 4 st. (3) and čl. 5 st. (4) make payment depend on the consent that the notice is to obtain.
+- Decision 52/24 čl. 5 names no time limit for payment.
+- Control 53/18 čl. 22 st. (3): item p has repairs in the warranty period done within 15 days at the supplier's expense, item q allows repairs only after it expires.
+- Control 53/18 čl. 9 st. (9) counts the 30 days for delivery from the order, čl. 22 st. (3) item n from receipt of the certified certificate.
+- Control 53/18 čl. 16 st. (2) obliges the ministry to terminate after a repeated breach, čl. 16 st. (6) gives it a right to terminate, čl. 25 st. (1) grades the measures.
+- Control 53/18 čl. 15 st. (6) item b cites st. (5) item a, which does not exist.
