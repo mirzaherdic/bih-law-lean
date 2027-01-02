@@ -46,6 +46,10 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
 - **A register a law orders by name and whose content it leaves to a minister** (FBiH foster care law čl. 51 st. 1, 4, rulebook 35/18; MH-3665, BIH-4160, 4161, 4163, proved once): for a special category not named in the law, čl. 11 st. 2 tač. b, g and h
   (with st. 3) are three `OpenTerm`s, and no words decide. Prove the law as sufficient as a control. Also read whether the register as a whole is a processing already begun (čl. 116 st. 2): prove the conflict for a day after 8. 3. 2027 too. The personal number needs no open term: a power to
   prescribe the content is not 'izričito' (BIH-4162).
+- **A law that names the personal number for a form, and a bylaw that enters it in another book** (Kanton Sarajevo, log of officials' declarations; MH-3688, BIH-4257, proved once): number law čl. 18 st. 1 is read record by record. An inference: prove as controls
+  the number in the form as enough, and the log as a record of papers and not of citizens. Without words that decide, the finding stays a `candidate`, also after a cross-check.
+- **See whether an amendment deleted the clause on 'svaka obrada'** (Kanton Sarajevo čl. 17 st. 3, deleted by 12/22; MH-3688, BIH-4256, proved once): a clause that is left and speaks of one processing ('isključivo u svrhu provjere', čl. 19 st. 2) does not reach the order to
+  publish. An inference: prove it as reaching that order as a control.
 - **A cantonal law that closes a procedure to the public against the FBiH access law** (Zenica-Doboj čl. 8 st. 10, 32/01 čl. 4, 5; MH-3690, BIH-4260, proved once): the exemptions and the public interest of čl. 5 are `OpenTerm`s, and the conflict needs only that the two findings are not both made.
   Čl. 4 and 25 st. 3 act across legal orders like *lex superior* and do not settle. Inferences: prove as controls the words as a ban on publication only, the test of čl. 5 as left to the body, and the clause as reconciling. Take a witness who asks for a fact of the procedure, not for
   the property.

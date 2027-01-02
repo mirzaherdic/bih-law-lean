@@ -153,8 +153,10 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     what breaks its rules (a ban, a fine for holding it without a notice) and adds the compliance where it means it ('koja se održava u skladu s odredbama ovog Zakona'). Then the words name what the law governs and set no condition
     (BIH-0419 read 'u skladu sa odredbama ovog Zakona' so too). An inference: prove the condition as a control.
   - **A term defined in the glossary and again, for fewer persons, at the head of its own article** ('poklon', Una-Sana law on officials' property; MH-3535, BIH-4016, rejected): look whether the next paragraphs give rules on the
-    term for persons the second text leaves out. Then it is a short form, no closed definition. An inference: prove the closed reading as a control. Without such a rule the failure stays (BIH-4015; BIH-4039, where
+    term for persons the second text leaves out. Then it is a short form, no closed definition. An inference: prove the closed reading as a control. Without such a rule the failure stays (BIH-4015; BIH-4039, 4254, where
     each text also covers something the other leaves out; proved once).
+  - **A definition built on a term that is itself defined twice** ('protokolarni poklon' on 'poklon', Kanton Sarajevo; MH-3688, BIH-4255, proved once): give the inner term one meaning at a time and prove the failure for each, or the theorem
+    only repeats the other finding. Where the second text names no scope ('smatraju se', without 'u smislu ovog zakona'), prove as a control that nothing fails if it speaks for its own article.
   - **A term defined in the glossary and again, from another class and with its own 'osim', at the head of its chapter** ('ribolovne vode', FBiH freshwater fishing law čl. 2, 3; MH-1990, BIH-2768, proved once): equal definitions fail, exceptions leave one
     meaning. Prove both; without words that decide, the finding stays a `candidate`, also after a cross-check.
   - **A glossary an amendment wrote again beside an older definition in the term's own article** ('trofej', 'vrhunski trofej', FBiH hunting law čl. 2, 64, 67; MH-1989, BIH-2763, 2764, proved once): that the later paragraphs fit one of them better is a sign,

@@ -43,15 +43,25 @@
       "quote": "podaci moraju biti primjereni, relevantni i ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju"
     }
   ],
-  "explanation": "The Office publishes the data of čl. 8 and 17, and those include the name of each close relative (also a child or a parent, čl. 4 tač. d) with the relative's savings, debts and property. Only the personal number is kept back (čl. 17 st. 1 tač. c). Under the state law only what the purpose needs may be published (čl. 3 of the cantonal law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). Where publishing a parent's name beside his or her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Necessity is an open term, decided by the controller and on supervision by the Agency under court review: if publication is found necessary, nothing collides. Doubts: (1) the legislature may have judged the publication necessary; but a special law may restrict čl. 7 only as far as that is necessary and proportionate (čl. 25 st. 1), so the same question returns; (2) čl. 20 st. 3 speaks of publishing where the official's property is; it says how those data are shown, and a court may read it as the whole of what is published; (3) čl. 19 st. 2 has the Office process data in accordance with the data protection law, 'isključivo u svrhu provjere'; it concerns checks, but a court may read it as making čl. 20 st. 4 give way. Dates: čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun, so the witness is a declaration of an official who took office after the state law began to apply in October 2025 (čl. 120). Čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same question as BIH-4040 (Tuzla): decide them alike. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
+  "explanation": "Proved once in MH-3688 (BihLaw.Findings.Bih4256.conflict), on two open terms. A member of the cantonal assembly takes office in February 2027 and declares, separately, the savings of a mother who lives on her own. The Office publishes the data of čl. 8 and 17, and those include the name of each close relative (also a child, čl. 4 tač. d) with the relative's savings, debts and property; only the personal number is kept back (čl. 17 st. 1 tač. c). Under the state law the Office may publish only what the purpose needs (čl. 3 of the cantonal law: transparency, integrity of the office, prevention of corruption and unlawful enrichment). If naming the mother beside her savings is not necessary for that, because the Office can check the data without it, publishing breaks the state law and holding back breaks the cantonal one. Nothing collides if the publication is necessary (no_collision_if_necessary), nor if the cantonal law is a restriction of čl. 7 that čl. 25 st. 1 admits (no_collision_if_restriction); both are judgments for the Agency and the courts. Doubts: (1) a clause that gives way to the data protection law. In the laws of Tuzla (BIH-4040) and Posavina (BIH-4264) 'svaka obrada' of data from the register is done in accordance with that law, and this keeps BIH-4264 a candidate after its cross-check. Kanton Sarajevo had the same words in čl. 17 st. 3 of 18/19; 12/22 čl. 6 deleted them. Čl. 19 st. 2 is left: the Office may obtain and process data in accordance with the data protection law, 'isključivo u svrhu provjere' of the declaration. By its words it is about checking, not about the publication čl. 20 orders, so it is read as no such clause; an inference. If it reached čl. 20 st. 4, the pair would be settled for the state law (settled_if_checking_clause_orders). The decree (čl. 3 st. 3) publishes 'u skladu sa Zakonom', the cantonal one, and its čl. 15 st. 3 is on protecting the data. (2) Čl. 20 st. 3 speaks of publishing where the official's property is; were that all that has to be published, nothing would collide (no_collision_if_places_only), but st. 4 names all data of čl. 8 and 17. (3) The legislature may have judged the publication necessary; that is the question of čl. 25 st. 1. Dates: čl. 116 st. 2 gives controllers until 8. 3. 2027 for processing already begun (no_collision_in_transition). The Register is from 2019, so its publication as a whole might be called begun; the witness is therefore a publication of April 2027, after that time. Čl. 116 st. 1 tells lawmakers to align other laws and does not suspend čl. 7. Same question as BIH-4040, decided alike on necessity and restriction. Found in MH-2997 (documentation/leads/mh-2997-sarajevo-officials-property.md).",
   "found_in": "MH-2997",
   "found_at": "2027-01-02",
   "open_terms": [
     {
-      "term": "neophodno u odnosu na svrhe",
+      "term": "ograničeni na ono što je neophodno u odnosu na svrhe za koje se obrađuju",
       "article": "čl. 7 st. 1 tač. c",
-      "decided_by": "the controller, and the Agency for Personal Data Protection on supervision, under court review",
-      "why": "the law gives no test for what a purpose makes necessary"
+      "decided_by": "the Office as controller, on supervision the Agency for personal data protection, under court review",
+      "why": "the law gives no measure of necessity; the Office can check the data without publishing them, but the cantonal law also names transparency as a purpose"
+    },
+    {
+      "term": "neophodnu i proporcionalnu mjeru u demokratskom društvu",
+      "article": "čl. 25 st. 1",
+      "decided_by": "the Agency for personal data protection and the courts",
+      "why": "a judgment on necessity and proportionality; the law only lists the aims"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4256",
+    "theorem": "BihLaw.Findings.Bih4256.conflict"
+  }
 }
