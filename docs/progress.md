@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3939 · Cross-check: BIH-4104, 4105, 4106 and 4107 (higher education accreditation and founding, Kanton Sarajevo) proved a second time and certified; BIH-4107 if representing the applicant is a conflict of interest
 - 2027-01-02 · MH-3934 · Cross-check of BIH-3287, 3288, 3290 (FBiH private practice rulebook against the health care law): BIH-3288 certified; BIH-3287 and 3290 proved twice and left candidates, since the texts leave open a reading that removes the collision.
 - 2027-01-02 · MH-3938 · Cross-check of BIH-3996 and BIH-3997 (Kanton Sarajevo social protection law): both proved a second time, both stay candidates on readings the text leaves open
 - 2027-01-02 · MH-3794 · Proved BIH-4482 (members of the Army of the Republic of BiH left out of the ŽZH veterans' law) and BIH-4483 (war honours left out) once; rejected BIH-4484 (priority in employment only once) as BIH-4396: the canton closes only its own priority.
