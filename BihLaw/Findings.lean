@@ -5499,6 +5499,8 @@ import BihLaw.Findings.Bih4114
 import BihLaw.Findings.Bih4115
 import BihLaw.Findings.Bih4117
 import BihLaw.Findings.Bih4118
+import BihLaw.Findings.Bih4119
+import BihLaw.Findings.Bih4120
 import BihLaw.Findings.Bih4189
 import BihLaw.Findings.Bih4189CrossCheck
 import BihLaw.Findings.Bih4190

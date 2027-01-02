@@ -52,6 +52,8 @@ Built by `scripts/corpus/brcko_social_protection.py` from the Assembly's registe
 - **Later amendments**: the folders list none. The District's gazette has no free act lists to check that against, and its pages were not read, so the days of publication are not known.
 - **Not ingested**: the child protection law as it stood until 30 April 2026 (18/20, '11B18-20 …', with the five acts to 8/25). All of it is in the same folder, if a finding needs that period.
 - **Bosnian file of 20/20**: it prints 'ČLAN 19' over twelve articles besides čl. 19. The Serbian edition prints their numbers. The Croatian page answered 503.
+- **Original text of 1/03 and the amendments 4/04, 19/07, 2/08, 21/18, 32/19: unavailable** (searched again on 2027-01-02 for the date of čl. 84, BIH-4119, MH-3657). The register's Bosnian and Serbian folders hold only 20/20 and 27/25, the Croatian
+  page answered 404; paragraf.ba has no page at the two addresses tried (404), advokat-prnjavorac.com refused the request (406; the search result shows the text of 20/20 with 27/25); three web searches found no other copy.
 - **Implementing acts** the three laws call for (Government and Department of Health) were not looked for: the register holds laws only, and bdcentral.net does not answer from the runner (MH-3012).
 - The register answers 503 at times, also between two requests: the recipe repeats a request a few times.
 
