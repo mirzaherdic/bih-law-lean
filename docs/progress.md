@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3741 · BIH-4306, 4307, 4308, 4309 and 4310 (Posavina Canton: who is refused maintenance help, and which income counts) proved once; BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate
 - 2027-01-02 · MH-3739 · Certify (Unsko-sanski kanton, benefits for mothers and veterans): BIH-4294, 4295, 4296, 4302 and 4304 proved once in Lean, each with its open readings as controls; all stay candidates for a cross-check
 - 2027-01-02 · MH-3717 · Cross-check: BIH-3976 and BIH-3978 certified; BIH-3980 proved twice, stays a candidate (whose offences čl. 135 st. 5 means, and when the employment must end, are open).
 - 2027-01-02 · MH-3696 · Proved BIH-4273 to 4276 once (commissions of exactly three in place of a school board, Posavski and Zapadnohercegovački kanton, vs 40 % of each sex), as BIH-4045 and 4046; rejected BIH-4277 (a repeated fail means the grade after the remedial exam); cross-check MH-4075

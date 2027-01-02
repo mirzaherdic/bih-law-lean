@@ -28,6 +28,8 @@ Decided in MH-3744: BIH-4318, 4319, 4321, 4322 and 4323 proved once, each with t
 
 Already recorded: BIH-4133 (SP čl. 152 tač. 2).
 
+Decided in MH-3741: BIH-4306 to 4310 proved once, with the reading of FSP čl. 19 st. 2 used for BIH-2125 to 2127. BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate whatever a cross-check proves.
+
 BIH-4313 to 4317 were formalized and proved once in MH-3743; the same benefit as the federal one (reasons: `BihLaw/Findings/Bih4313.lean`).
 
 ## Read and not recorded: SP

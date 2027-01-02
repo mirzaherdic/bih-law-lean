@@ -83,6 +83,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A group the canton struck from its own list of exemptions** (the parent of a baby who refuses a job, Kanton 10 čl. 28; MH-3972, BIH-4412, certified): read the list as first adopted. The deletion shows that a general reference to the federal
   conditions does not bring the group back.
 
+- **'Žena za vrijeme trudnoće, porođaja i poslije porođaja, u skladu sa propisima o radu'** (36/99 čl. 23 item 3) against a canton that exempts a pregnant woman only after 12 weeks (Posavina; MH-3741, BIH-4308, proved once): the whole pregnancy, or only the
+  time in which maternity leave can run. No words decide. Prove both; the finding stays a `candidate`. The same law's other bars (car, second house, gift, nursing a relative, compensation for bodily damage: BIH-4306, 4307, 4309, 4310) follow BIH-2125, 4412 and 4369.
+
 - **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
   ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
 

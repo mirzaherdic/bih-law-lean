@@ -1,6 +1,6 @@
 {
   "id": "BIH-4310",
-  "title": "Income counted for maintenance help in Posavina Canton: compensation for bodily damage that arose after the age of 18, and the receipts of war victims (Zakon o socijalnoj zaštiti čl. 19) vs compensation for damage to the body is never counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "title": "Income counted for maintenance help in Posavina Canton: compensation for bodily damage that arose after the age of 18, a war invalid's personal disability allowance included (Zakon o socijalnoj zaštiti čl. 19) vs compensation for damage to the body is never counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
@@ -43,10 +43,16 @@
       "quote": "Propisom kantona utvrđuju se iznosi stalne novčane pomoći i novčane naknade za pomoć i njegu, kao i prihodi koji se uzimaju u obzir"
     }
   ],
-  "explanation": "Who: a person who was injured at 30 and receives compensation for bodily damage, or a war invalid with a personal disability benefit. The canton's list of income left out covers bodily damage only if it arose before the age of 18, and st. 1 tač. 3 counts the receipts of military and civilian war victims; the federal law forbids counting compensation for damage to the body, without an age. Doubts: (1) a compensation under pension or labour rules may not be a listed kind of income in st. 1 at all, but st. 3 presupposes that it is; the war victims' case does not depend on this; (2) federal čl. 27 st. 1 lets the canton say which income counts, but st. 3 limits exactly that. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
+  "explanation": "Who: a person who was injured at 30 and receives compensation for bodily damage, or a war invalid with a personal disability benefit. The canton's list of income left out covers bodily damage only if it arose before the age of 18, and st. 1 tač. 3 counts the receipts of military and civilian war victims; the federal law forbids counting compensation for damage to the body, without an age. Doubts: (1) a compensation under pension or labour rules may not be a listed kind of income in st. 1 at all, but st. 3 presupposes that it is; the war victims' case does not depend on this; (2) federal čl. 27 st. 1 lets the canton say which income counts, but st. 3 limits exactly that. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text. Proved in MH-3741 (Bih4310.conflict : GenuineConflict) for the main case, the personal disability allowance of a war invalid wounded at 30. St. 1 item 3 counts it, and st. 3 leaves out compensation for bodily damage only where the damage arose before 18. By the veterans' law it follows the percentage of 'oštećenje organizma' (čl. 8 item 1, 9, 12), so federal čl. 27 st. 3 has it left out, as in BIH-4369. In the sixth group it is 163.80 KM on the base of 910 KM printed in that law, above the 70 KM regarded as enough for a person living alone, so counting it takes the help away. The condition of age is deliberate: 7/09 čl. 3 added it and 13/19 čl. 2 kept it. Doubt (1) concerns only other compensation for bodily damage: it collides if st. 1 reaches it, as st. 3 presupposes (conflict_other_compensation); if st. 1 is a closed list that does not, it is not counted and nothing collides (no_collision_if_not_listed). Doubt (2): st. 3 limits in words what st. 1 leaves to the canton ('u smislu stava 1. ovog člana'); if the canton were free all the same, nothing would collide (no_collision_if_canton_free). Damage before 18 is left out by both laws (no_collision_before_eighteen). That the help is the federal permanent allowance is an inference from čl. 167 of the cantonal law and federal čl. 27 st. 1 (BihLaw/Findings/Bih4306.lean); as a further right of the canton it would be outside federal čl. 27. Priority: the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal čl. 8), which names the norm to apply but does not settle a pair of two legal orders.",
   "found_in": "MH-3279",
   "found_at": "2027-01-02",
   "related": [
-    "BIH-2130"
-  ]
+    "BIH-2130",
+    "BIH-4369",
+    "BIH-4384"
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4310",
+    "theorem": "BihLaw.Findings.Bih4310.conflict"
+  }
 }
