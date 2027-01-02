@@ -3,7 +3,7 @@
   "title": "Content of the registers of drivers and vehicles: prescribed by a rulebook of the Agency (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 10 st. 3) vs fixed by a rulebook of the Council of Ministers (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27, 33)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "The data kept on each driver are to be prescribed. The law on road traffic, in the text of 48/10 (likewise čl. 252a st. 1), has the Agency prescribe the content of the Central Register, which is the record of all drivers and vehicles (čl. 9). The registers of driving licences and of registered vehicles that the Agency keeps have their content fixed by the Council of Ministers, in a rulebook of 2015. Between the laws the matter is settled: the rule of 48/10 is later than čl. 23 st. 1 tač. b of the law on the Agency (56/08) and special. So the Council's rulebook regulates, for these two registers, what the later law gave to the Agency: a rulebook of the Agency with other content could not be applied beside it. Priority: a bylaw against a law. Doubts, which are serious: (1) the Central Register may be another register than the two of the rulebook, built from them; then both acts can stand. The law describes it by the same content, all drivers and all vehicles; (2) the Agency proposed the Council's rulebook, and may prescribe closer details beside it. No rulebook of the Agency on the Central Register was found in the corpus. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
   "found_in": "MH-1721",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3037",
+    "theorem": "BihLaw.Findings.Bih3037.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-2863 (BihLaw.Findings.Bih3037.not_genuine : ¬ GenuineConflict). The Central Register of the road traffic law is another register than the two of rulebook 55/15, so the two rules have different subjects. The law keeps them apart itself: the institutions that already keep central records are to set up the Central Register (čl. 10 st. 1), and the bodies that keep the records send it data (st. 2); the keeping of the record of driving licences is regulated apart, by the minister (čl. 187 st. 3), and registered vehicles are recorded 'u skladu s odgovarajućim zakonom o centralnoj evidenciji i razmjeni podataka' (čl. 207 st. 1), the law that the law on the Agency replaced (its čl. 25 st. 1) and under which the Council made the rulebook. The rulebook names the record of driving licences and that of registered vehicles and does not mention the Central Register. This is an inference from the words, not a clause. For the other reading: čl. 9 tač. 9 describes the Central Register by the same content ('evidencija o svim vozačima i vozilima'), and the rulebook gives the execution of the road traffic law as a purpose of both records (čl. 26, 32). It is proved as a control (conflict_if_one_register): the Council's rulebook would then regulate what the law gives to the Agency. No rulebook of the Agency on the Central Register was found in the corpus; that nobody adopted it would be a failure to carry out the law, not a conflict."
 }

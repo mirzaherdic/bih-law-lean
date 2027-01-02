@@ -2,7 +2,7 @@
   "id": "BIH-3172",
   "found_in": "MH-1793",
   "found_at": "2026-12-26",
-  "status": "candidate",
+  "status": "rejected",
   "title": "Submitter aged 65 in the record of a discrimination case: form 1 has a group '51 - 65' that takes them in (Pravilnik 51/23 Obrazac 1) vs the record and the annual report count them under '65 i stariji' (čl. 7 tač. 2, Obrazac 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
@@ -45,5 +45,10 @@
       "quote": "koji sadrži statističke podatke dobijene obradom pojedinačnih evidencijskih listova"
     }
   ],
-  "explanation": "Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1)."
+  "explanation": "Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3172",
+    "theorem": "BihLaw.Findings.Bih3172.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-2863 (BihLaw.Findings.Bih3172.not_genuine : ¬ GenuineConflict). No permission stands against the duty. Form 1 is a sheet 'koji se popunjava' for every case (čl. 2 tač. b) and the institutions are 'obavezne' to report by the forms (čl. 9): it asks for a group the submitter belongs to and nowhere gives a choice between two groups. A person of 65 belongs to '65 i stariji' on the sheet too, and ticking that box honours the sheet, čl. 7 tač. 2 and form 2 at once; at every other age the groups are the same (part_only_at_65). This is an inference: no sentence says which of the two printed groups is to be ticked at 65. The reading not taken, the printed group '51 - 65' as a leave to tick it, is proved as a control (conflict_if_free_choice). What remains is a drafting slip with an effect on the statistics: a sheet marked '51 - 65' does not say whether the person is counted under 51-64 or under 65 and over."
 }

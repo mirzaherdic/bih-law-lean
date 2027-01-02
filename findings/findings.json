@@ -165074,16 +165074,20 @@
         "quote": "putnih isprava"
       }
     ],
-    "explanation": "The price of a passport issued within 72 hours is to be changed. The travel documents law gives it to the Ministry of Civil Affairs; the law on the Agency gives the price of identification documents, and travel documents are among them, to the Council of Ministers on the Agency's proposal. One price has one setter. Priority is not settled: the rule on the Ministry (33/08, 2008) is special and slightly older, that of the law on the Agency (56/08, in force since 22. 7. 2008) later and general, with no clause. The ordinary price is a different pair, certified as BIH-1725, which leaves this one out. Practice follows the Ministry: its instruction 86/14 (čl. 4) keeps the ordinary price and adds 200 KM in the country. Doubts: (1) the instruction calls the 200 KM a compensation for the additional costs of the issuing authority; if that is no price of the document, the two powers have different subjects; (2) čl. 28 st. 4 of the travel documents law, written by 60/13, gives the price to the Council while čl. 19 st. 5 was left standing by the same amendment, which touched čl. 19; this speaks for the special rule. Text of the travel documents law: 4/97 with its amendments applied in the corpus; paragraphs counted by position. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
+    "explanation": "The price of a passport issued within 72 hours is to be changed. The travel documents law gives it to the Ministry of Civil Affairs; the law on the Agency gives the price of identification documents, and travel documents are among them, to the Council of Ministers on the Agency's proposal. One price has one setter. Priority is not settled: the rule on the Ministry (33/08, 2008) is special and slightly older, that of the law on the Agency (56/08, in force since 22. 7. 2008) later and general, with no clause. The ordinary price is a different pair, certified as BIH-1725, which leaves this one out. Practice follows the Ministry: its instruction 86/14 (čl. 4) keeps the ordinary price and adds 200 KM in the country. Doubts: (1) the instruction calls the 200 KM a compensation for the additional costs of the issuing authority; if that is no price of the document, the two powers have different subjects; (2) čl. 28 st. 4 of the travel documents law, written by 60/13, gives the price to the Council while čl. 19 st. 5 was left standing by the same amendment, which touched čl. 19; this speaks for the special rule. Text of the travel documents law: 4/97 with its amendments applied in the corpus; paragraphs counted by position. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md). Formalized in MH-2863 (BihLaw.Findings.Bih3036.conflict, GenuineConflict), witness: the price of a passport issued within 72 hours. Dates: čl. 19 st. 5 was written by 33/08 čl. 13 (published 22. 4. 2008, in force 30. 4. 2008); the law on the Agency is in force since 22. 7. 2008. Specialis points to the Ministry, posterior to the Council. This differs from BIH-3035, where the later law names the very record the special rule is about: the law on the Agency names travel documents (čl. 8 st. 2 tač. d), but not those issued within a shorter time, so the Ministry's rule is the narrower one also against the Council's rule for travel documents alone (conflict_travel_documents_alone). The proof rests on two readings. (a) 'Cijenu' in čl. 19 st. 5 is the price the applicant pays for the document so issued, the word čl. 4 st. 3 uses too. If it is only the amount added for the quicker procedure, the Council sets the price and the Ministry the addition, and nothing collides (no_collision_if_addition_only). For that reading: the Ministry's instruction 86/14 čl. 4 is built that way, the addition goes to the account of the issuing authority, and čl. 4 st. 3 speaks of prices and services 'iz stava (2)', the income of the Agency. Against it: čl. 19 st. 5 gives the Ministry 'cijenu' without such a limit, and the instruction itself also lays down the price of a document issued in urgent cases (čl. 4 st. 1). No words decide. (b) The Ministry's rule keeps the date of 33/08: 60/13 čl. 8 only renumbered the paragraph. Had 60/13 enacted it anew, it would be special and later and would prevail (settled_if_enacted_anew). Within the travel documents law čl. 19 st. 5 is special against čl. 28 st. 4 and prevails (settled_within_travel_law), so that paragraph does not take the price from the Ministry. 33/08 čl. 13, 20, 22 and 60/13 čl. 8, 12, 15 were read again in the Agency's copies.",
     "found_in": "MH-1721",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3036",
+      "theorem": "BihLaw.Findings.Bih3036.conflict"
+    }
   },
   {
     "id": "BIH-3037",
     "title": "Content of the registers of drivers and vehicles: prescribed by a rulebook of the Agency (state Zakon o osnovama sigurnosti saobraćaja na putevima čl. 10 st. 3) vs fixed by a rulebook of the Council of Ministers (state Pravilnik o sadržaju i načinu vođenja evidencija čl. 27, 33)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -165116,7 +165120,12 @@
     ],
     "explanation": "The data kept on each driver are to be prescribed. The law on road traffic, in the text of 48/10 (likewise čl. 252a st. 1), has the Agency prescribe the content of the Central Register, which is the record of all drivers and vehicles (čl. 9). The registers of driving licences and of registered vehicles that the Agency keeps have their content fixed by the Council of Ministers, in a rulebook of 2015. Between the laws the matter is settled: the rule of 48/10 is later than čl. 23 st. 1 tač. b of the law on the Agency (56/08) and special. So the Council's rulebook regulates, for these two registers, what the later law gave to the Agency: a rulebook of the Agency with other content could not be applied beside it. Priority: a bylaw against a law. Doubts, which are serious: (1) the Central Register may be another register than the two of the rulebook, built from them; then both acts can stand. The law describes it by the same content, all drivers and all vehicles; (2) the Agency proposed the Council's rulebook, and may prescribe closer details beside it. No rulebook of the Agency on the Central Register was found in the corpus. Found in MH-1721 (documentation/leads/mh-1721-identification-documents-agency.md).",
     "found_in": "MH-1721",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3037",
+      "theorem": "BihLaw.Findings.Bih3037.not_genuine"
+    },
+    "rejected_reason": "Decided in MH-2863 (BihLaw.Findings.Bih3037.not_genuine : ¬ GenuineConflict). The Central Register of the road traffic law is another register than the two of rulebook 55/15, so the two rules have different subjects. The law keeps them apart itself: the institutions that already keep central records are to set up the Central Register (čl. 10 st. 1), and the bodies that keep the records send it data (st. 2); the keeping of the record of driving licences is regulated apart, by the minister (čl. 187 st. 3), and registered vehicles are recorded 'u skladu s odgovarajućim zakonom o centralnoj evidenciji i razmjeni podataka' (čl. 207 st. 1), the law that the law on the Agency replaced (its čl. 25 st. 1) and under which the Council made the rulebook. The rulebook names the record of driving licences and that of registered vehicles and does not mention the Central Register. This is an inference from the words, not a clause. For the other reading: čl. 9 tač. 9 describes the Central Register by the same content ('evidencija o svim vozačima i vozilima'), and the rulebook gives the execution of the road traffic law as a purpose of both records (čl. 26, 32). It is proved as a control (conflict_if_one_register): the Council's rulebook would then regulate what the law gives to the Agency. No rulebook of the Agency on the Central Register was found in the corpus; that nobody adopted it would be a failure to carry out the law, not a conflict."
   },
   {
     "id": "BIH-3038",
@@ -171894,7 +171903,7 @@
     "id": "BIH-3172",
     "found_in": "MH-1793",
     "found_at": "2026-12-26",
-    "status": "candidate",
+    "status": "rejected",
     "title": "Submitter aged 65 in the record of a discrimination case: form 1 has a group '51 - 65' that takes them in (Pravilnik 51/23 Obrazac 1) vs the record and the annual report count them under '65 i stariji' (čl. 7 tač. 2, Obrazac 2)",
     "kind": "permission_conflict",
     "scope": "intra_act",
@@ -171937,7 +171946,12 @@
         "quote": "koji sadrži statističke podatke dobijene obradom pojedinačnih evidencijskih listova"
       }
     ],
-    "explanation": "Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1)."
+    "explanation": "Who: an institution that fills in form 1 (the record sheet) for a submitter aged 65. The sheet prints the groups '51 - 65' and '65 i stariji'; both take in a person of 65, so the sheet allows the box '51 - 65'. Čl. 7 tač. 2, which lays down what the record contains, and table 2.2 of form 2 end the group at 64, so there a person of 65 belongs only under '65 i stariji'. The annual report is made from the sheets (čl. 2 tač. c): a sheet marked '51 - 65' does not say whether the person goes into the column 51-64 or into '65 i stariji'. Neither provision is later, higher or narrower; the forms are part of the rulebook (čl. 9). Doubts: (1) the institution can honour both by always ticking '65 i stariji', so the clash is between a permission and a duty, not between two duties; (2) '51 - 65' may be read as a printing slip for 51-64, which čl. 7 and form 2 would correct; (3) form 1 is an image in the gazette, transcribed by hand; (4) institutions with their own databases need not use the forms (čl. 10 st. 1).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3172",
+      "theorem": "BihLaw.Findings.Bih3172.not_genuine"
+    },
+    "rejected_reason": "Decided in MH-2863 (BihLaw.Findings.Bih3172.not_genuine : ¬ GenuineConflict). No permission stands against the duty. Form 1 is a sheet 'koji se popunjava' for every case (čl. 2 tač. b) and the institutions are 'obavezne' to report by the forms (čl. 9): it asks for a group the submitter belongs to and nowhere gives a choice between two groups. A person of 65 belongs to '65 i stariji' on the sheet too, and ticking that box honours the sheet, čl. 7 tač. 2 and form 2 at once; at every other age the groups are the same (part_only_at_65). This is an inference: no sentence says which of the two printed groups is to be ticked at 65. The reading not taken, the printed group '51 - 65' as a leave to tick it, is proved as a control (conflict_if_free_choice). What remains is a drafting slip with an effect on the statistics: a sheet marked '51 - 65' does not say whether the person is counted under 51-64 or under 65 and over."
   },
   {
     "id": "BIH-3173",

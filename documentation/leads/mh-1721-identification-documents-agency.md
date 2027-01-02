@@ -24,8 +24,8 @@ Sarajevo; none of these copies is a gazette page. The data protection law gives 
 | BIH-3033 | content čl. 27 tač. d vs data protection law čl. 57a st. 1, 11 st. 1 | duty_conflict, fingerprints of drivers; lead |
 | BIH-3034 | content čl. 27 tač. a, 33 tač. aa vs number law čl. 18 st. 1 | duty_conflict, personal number of drivers and owners |
 | BIH-3035 | misdemeanour law čl. 37 st. 6 vs Agency law čl. 23 st. 1 tač. b, 20 st. 1 tač. g | duty_conflict, who regulates the misdemeanour record |
-| BIH-3036 | travel documents law čl. 19 st. 5 vs Agency law čl. 4 st. 3 | duty_conflict, price of urgent issue |
-| BIH-3037 | road traffic law čl. 10 st. 3 vs content čl. 27, 33 | duty_conflict, who fixes the content of the registers of drivers and vehicles |
+| BIH-3036 | travel documents law čl. 19 st. 5 vs Agency law čl. 4 st. 3 | duty_conflict, price of urgent issue; proved once in MH-2863 |
+| BIH-3037 | road traffic law čl. 10 st. 3 vs content čl. 27, 33 | duty_conflict, who fixes the content of the registers of drivers and vehicles; rejected in MH-2863: the Central Register is another register |
 
 **MH-2862**: BIH-3027, 3029, 3030 and 3034 proved once (still candidates, a blind cross-check follows); BIH-3028 rejected, because the Council's decision and the director's rulebook can both be adopted. For
 BIH-3029 the example moved from registered vehicles to identity card data: road traffic law čl. 244 st. 3 opens the records on vehicles and drivers to 'državni organi'. For BIH-3034 no law prescribing the number was
@@ -56,7 +56,7 @@ found; searched: the laws in corpus/, and copies (no gazette pages) of the RS la
 
 | Pair | Result |
 |---|---|
-| Road traffic law čl. 10 st. 3 vs Agency law čl. 23 st. 1 tač. b | 48/10 is later and special: settled. What is left is BIH-3037 |
+| Road traffic law čl. 10 st. 3 vs Agency law čl. 23 st. 1 tač. b | 48/10 is later and special: settled. What was left, BIH-3037, is rejected (MH-2863) |
 | Residence law čl. 14b vs Agency law čl. 9 st. 3 | 58/15 is later and special; residence data are left out of BIH-3029 and 3030 |
 | Misdemeanour law čl. 39 st. 2, 3 vs content čl. 43 | st. 3 allows an interest based on law; content čl. 43 refers to čl. 9 of the Agency law, whose grounds are legal ones |
 | Misdemeanour law čl. 37 vs content čl. 39 | the rulebook takes the data 'as prescribed by the laws on misdemeanours'; the clash is between the two powers (BIH-3035) |

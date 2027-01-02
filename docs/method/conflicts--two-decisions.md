@@ -48,3 +48,12 @@ Decided in MH-2006 on the FBiH nature protection law (BIH-2830, 2835, rejected).
 
 - **'Može nastaviti s izvođenjem radova' when no ruling comes in time** is the exception to the act's duty to break the works off: only works that were broken off can go on. Check that the steps the duty starts fit into the time limit for silence.
 - **'Potrebno je dobiti dozvolu' of one body is a requirement, no freedom**: a fine for not asking another body collides with it only if the first permit is enough. Look for a provision on the second permit.
+
+## Who sets the price, who fixes the content, which box is ticked
+
+Decided in MH-2863. All are inferences: say so, and prove the other reading as a control.
+
+- **An earlier rule on one case of a document against a later law on the price of all documents** (urgent passport, Zakon o putnim ispravama čl. 19 st. 5 against the law on the Agency čl. 4 st. 3; BIH-3036, proved once): compare also for that
+  document alone. Where the later law does not name the case itself, the earlier rule stays the narrower one and the conflict genuine, unlike BIH-3035. Prove as a control that nothing collides if the earlier rule only sets an amount on top.
+- **A register fed by other records is not those records** (Central Register of drivers and vehicles, BIH-3037, rejected): see whether the law has the keepers of the records send it data and regulates the records elsewhere.
+- **Overlapping groups printed on a form that has to be filled in** (age 65 in '51 - 65' and '65 i stariji'; BIH-3172, rejected): a duty to fill in, no leave to choose. If one box honours the form and the article, nothing collides.
