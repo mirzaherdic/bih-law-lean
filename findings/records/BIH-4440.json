@@ -3,7 +3,7 @@
   "title": "Support of 1.200 KM for parents in Kanton 10, paid to a bank account: no subject of enforcement (Uredba 5/26 čl. 10 st. 2) vs enforcement may be carried out on all funds on the debtor's accounts unless a law says otherwise (FBiH Zakon o izvršnom postupku čl. 166 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "certified",
   "severity": "medium",
   "norms": [
     {
@@ -34,12 +34,17 @@
       "quote": "Izuzeta su od izvršenja primanja po osnovu socijalne i humanitarne pomoći, primanja po osnovu dodatka na djecu i primanja po osnovu stipendije i pomoći učenicima i studentima."
     }
   ],
-  "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the bank account of a mother with a well paid job, to which the support was paid. The enforcement law allows it on all funds on the account 'osim ako zakonom nije drukčije određeno' (čl. 166 st. 1); the decree says the paid support cannot be its subject. The conflict stands only if the court finds that the support is NOT 'socijalna pomoć': čl. 138a (added by 19/25), which the search had not seen, exempts social aid, child allowance, and scholarships and aid to pupils and students. For social aid: the support is financed as 'Beneficije za socijalnu zaštitu' (čl. 10 st. 1). Against: it is paid whatever the parents earn, while the cantonal law on social care (čl. 3, 14) is for people without enough means. If it is social aid, both texts exempt it and nothing collides (no_collision_if_social_aid). It is no child allowance, which is a separate right. Čl. 137 and 138 do not name it. Priority: two legal orders and ranks. 'Zakonom' is taken not to cover a decree of a cantonal Government; if it did, the decree would prevail and the pair be settled (settled_if_decree_counts_as_law).",
+  "explanation": "Found in MH-3306, proved once in MH-3764. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the bank account of a mother with a well paid job, to which the support was paid. The enforcement law allows it on all funds on the account 'osim ako zakonom nije drukčije određeno' (čl. 166 st. 1); the decree says the paid support cannot be its subject. The conflict stands only if the court finds that the support is NOT 'socijalna pomoć': čl. 138a (added by 19/25), which the search had not seen, exempts social aid, child allowance, and scholarships and aid to pupils and students. For social aid: the support is financed as 'Beneficije za socijalnu zaštitu' (čl. 10 st. 1). Against: it is paid whatever the parents earn, while the cantonal law on social care (čl. 3, 14) is for people without enough means. If it is social aid, both texts exempt it and nothing collides (no_collision_if_social_aid). It is no child allowance, which is a separate right. Čl. 137 and 138 do not name it. Priority: two legal orders and ranks. 'Zakonom' is taken not to cover a decree of a cantonal Government; if it did, the decree would prevail and the pair be settled (settled_if_decree_counts_as_law). Cross-checked in MH-3958: a second formalization proves the same conflict under the same hypothesis (Bih4440CrossCheck.conflict). It was not wholly blind: before writing it the session had read the line on this finding in docs/method/conflicts--enforcement.md, which says that social aid was written as an open term and an exception of čl. 166 st. 1; the first module and this explanation were not opened. Compared: the same open term, the same exemptions (čl. 138a, 137 st. 1) and the same ban without exceptions. Differences, none of which changes the result: the second module writes the account and the money claim as conditions, which the first has in its situation type; it counts the sum taken, up to the claim (čl. 140 st. 1), where the first has enforcement or none; and it writes the clause 'osim ako zakonom nije drukčije određeno' into the norm, which gives way to any source of the rank of a law and to any other law that exempts the money. No such law was found in the cantonal law on social care or the federal laws on social protection and on support for families with children. Both read čl. 138a as also protecting money already on the account, which is against the conflict; if it reached only claims not yet paid, the conflict would need no hypothesis (conflict_if_only_claims). Cases with an enforcement order given before 19/25 entered into force stay under the older text (19/25 čl. 19) and were not examined.",
   "found_in": "MH-3306",
   "found_at": "2027-01-02",
   "lean": {
     "module": "BihLaw.Findings.Bih4440",
-    "theorem": "BihLaw.Findings.Bih4440.conflict"
+    "theorem": "BihLaw.Findings.Bih4440.conflict",
+    "cross_check": {
+      "module": "BihLaw.Findings.Bih4440CrossCheck",
+      "theorem": "BihLaw.Findings.Bih4440CrossCheck.conflict",
+      "issue": "MH-3958"
+    }
   },
   "open_terms": [
     {
