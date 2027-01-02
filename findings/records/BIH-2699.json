@@ -3,7 +3,7 @@
   "title": "War invalid by illness whose illness worsened soon after the final decision: may ask for a new percentage only after four years (FBiH Zakon o pravima branilaca čl. 49 st. 1) vs rights through a worsening lapse three years after it (čl. 35 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: an invalid through an illness of the heart, with a final decision of 1. 3. 2020, whose illness worsened on 1. 6. 2020. Čl. 49 st. 1 lets them ask for a new percentage only from 1. 3. 2024. Čl. 35 st. 1 makes the right gained through the worsening lapse on 1. 6. 2023. Whenever the worsening falls in the first year after the decision, the request is allowed only when the right is already lost: the body must take it up under one article and refuse it under the other. For wounds (two years) the times fit. Priority: one act; čl. 49 st. 1 covers every change, čl. 35 st. 1 also first claims: the conditions cross. Doubts: (1) čl. 35 st. 1 may concern only the first recognition of a right, čl. 49 the change of its extent; then nothing collides. For the reading taken: čl. 35 names 'pogoršanja oboljenja' beside the illness itself; (2) a worsening goes on, and its day may be set late; (3) the damages listed in čl. 49 st. 2 need no waiting time, so the witness must be another change. Text: the law is consolidated by the project from 33/04 and every change to 6/26, not an official consolidated text. Record: documentation/leads/mh-1608-veterans-law.md.",
   "found_in": "MH-1608",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No situation falls under both, proved in Lean (MH-3075): BihLaw.Findings.Bih2699.not_genuine. Čl. 35 st. 1 is on rights 'koja se stiču po osnovu rane, povrede, oboljenja, odnosno pogoršanja oboljenja'. Those four words are the grounds on which čl. 3 and 4 give the status, and čl. 35 st. 2 uses them for the 'zahtjev za priznavanje svojstva' of a peacetime invalid: the worsening there is an older illness that the service made worse. Čl. 49 speaks of 'promjene koje utiču na prava utvrđena konačnim rješenjem' and has times of its own. So čl. 35 governs the first claim and čl. 49 the percentage of a right already settled (apart). This is an inference from the words, no clause. If čl. 35 covered later changes too, the two would collide (collide_if_every_right_lapses), but čl. 49 st. 1 would be the narrower rule of the same act and prevail (settled_if_every_right_lapses). The reading not taken, proved as a control: the lapse as a ban whose condition is that three years have passed since the change; then the conditions cross and the conflict is genuine (genuine_if_ban_after_three_years)."
 }

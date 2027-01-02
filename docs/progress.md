@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3075 · FBiH veterans' law: BIH-2691 and BIH-2700 proved once; BIH-2698, BIH-2699 and BIH-2706 rejected with theorems
 - 2027-01-02 · MH-3313 · Certify BIH-3994 to 3997: 3994 and 3995 rejected with theorems (the federal exception reaches the cantonal fine; refugees' social aid is a state-funded right of its own), 3996 and 3997 proved once; state rulebook 43/17 ingested (30 articles)
 - 2027-01-02 · MH-3566 · Extracted 611 norms of six Zeničko-dobojski kanton rulebooks on discipline (14/26, two), enrolment (3/19, 7/26) and inclusion (10/18, two) of pupils; every paragraph and list item covered; leads in documentation/leads/mh-3566-zdk-pupils.md; candidate search filed as MH-3872.
 - 2027-01-02 · MH-3531 · BIH-4009 (ŽZH school employees found guilty of a listed offence) and BIH-4010 (heads and boards of social care institutions in Kanton Sarajevo) proved once against the FBiH Krivični zakon čl. 117 to 121; a loss or bar a body must carry out because of the conviction alone is a legal consequence; cross-check to be filed

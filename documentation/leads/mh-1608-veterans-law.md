@@ -66,3 +66,8 @@ MH-3077: BIH-2701 proved once, on the reading that čl. 47 st. 1 binds the Insti
 - **Family of a group I invalid who did not use the care allowance and died of another cause**: čl. 21 st. 4 and 5 and 21a st. 1 leave them out. No gap: a condition not met is no right; a harsh result, not a missing rule.
 - **Times counted from the entry into force in inserted articles** (čl. 28a st. 3, 55b st. 3): they run from the amending act, an artefact of consolidation.
 - **Čl. 3 st. 5 and 82/09 čl. 7 st. 3**: for MH-1656. **Early retirement 41/13**: for MH-1682.
+
+## Certified or rejected (MH-3075)
+
+- **Proved once**: BIH-2691 (main doubt: čl. 9 st. 3 confined to claims that rest on a wound) and BIH-2700. **Rejected**: BIH-2698 (čl. 9 st. 5 is the narrower rule), BIH-2699 (čl. 35 is on first claims), BIH-2706 (60/23 is the later law and the conditions cross).
+- **For BIH-2589**, the twin of BIH-2706: čl. 33 st. 2 covers every other regulation, so compared whole it is not narrower than 13/25 čl. 19 st. 2 either. Check that law's own conditions before deciding.
