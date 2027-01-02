@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2866",
+ "source": {
+  "title": "1a4a3fe54f1e6c8c",
+  "explanation": "6c0981c3e40a417e"
+ },
+ "text": {
+  "title": "Rok za žalbu protiv odluke Veterinarske komore: 15 dana (FBiH Zakon o veterinarstvu čl. 117) ili osam dana (državni Zakon o veterinarstvu u BiH čl. 89 st. 1)",
+  "explanation": "Dokazano u MH-2016 (BihLaw.Findings.Bih2866.conflict, GenuineConflict). Ko: organ koji odlučuje o žalbi protiv Veterinarske komore Federacije i veterinar koji se žali. Primjer: Komora oduzme licencu, a veterinar se žali desetog dana od prijema odluke. Po zakonu FBiH žalba je blagovremena i o njoj se mora odlučiti, a po državnom zakonu je neblagovremena. Zakoni su u sukobu upravo za žalbe podnesene od devetog do petnaestog dana protiv akata o licencama ili reklamiranju (čl. 115 st. 1 tač. 8 i 14; collide_iff). Licence su među javnim ovlaštenjima komore i po državnom zakonu (čl. 58 st. 3 tač. a); čl. 58 st. 6 daje pravo na žalbu bez vlastitog roka. Ograničenja: žalba u roku od osam dana zadovoljava oba zakona (no_collision_within_eight), pa sukob pogađa organ koji odlučuje; za druge akte Komore čl. 117 ne propisuje rok (no_collision_other_acts). Prednost: državni zakon 34/02 je kasniji, ali ne stavlja van snage 46/00 (čl. 102 navodi druge zakone); čl. 98 st. 2 odnosi se na podzakonske akte; čl. 99 nalaže entitetima da u roku od godinu dana usklade 46/00, što obavezuje one koji donose zakon i nije odredba na osnovu koje 46/00 ustupa (nije pronađen nijedan zakon FBiH koji to čini). Dva su pravna poretka, pa nijedno pravilo ne rješava ovaj par (unsettled_of_order_ne). Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md)."
+ }
+}

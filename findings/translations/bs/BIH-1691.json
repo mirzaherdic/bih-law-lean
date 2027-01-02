@@ -1,0 +1,25 @@
+{
+ "id": "BIH-1691",
+ "source": {
+  "title": "40a966cae15f0c98",
+  "explanation": "2e607222655ec7f5",
+  "defect.domain.0": "efa9fd2ba9b77a74",
+  "defect.situation.0": "ca120acdbe0b1c29",
+  "defect.searched.0": "96d93f0e68ad47bc",
+  "defect.searched.1": "29dcdcc6bfbad2d8",
+  "defect.searched.2": "67a79b4dd676eebe",
+  "defect.searched.3": "9049ceeade0a62ad",
+  "defect.not_discretion.0": "1b030ef96554d269"
+ },
+ "text": {
+  "title": "Kategorija vozačke dozvole za teretno vozilo od tačno 7.500 kg: potkategorija C1 završava ispod 7.500 kg, a kategorija C počinje iznad te mase (državni Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 6 i 13)",
+  "explanation": "Teretna vozila se često proizvode s najvećom dozvoljenom masom od tačno 7.500 kg. Takvo teretno vozilo ne spada u C1 ('manja od 7.500 kg'), ne spada u C ('veća od'), a ne spada ni u B (do 3.500 kg). Čl. 172 st. 1 tada zahtijeva dozvolu one kategorije koju zakon ne imenuje. Dvojba: praksa ga može tretirati kao C1, a imalac dozvole C kategorije može zaključivati od većeg ka manjem; tekst ne daje ni jedno ni drugo. Tekst: neslužbeni prečišćeni tekst Parlamentarne skupštine (juli 2026). Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "defect.domain.0": "razvrstavanje motornih vozila u kategorije vozačke dozvole",
+  "defect.situation.0": "vozač s vozačkom dozvolom C1 kategorije treba upravljati teretnim vozilom čija najveća dozvoljena masa iznosi tačno 7.500 kg",
+  "defect.searched.0": "čl. 185 st. 1–22 (sve kategorije i potkategorije te prava imalaca dozvole)",
+  "defect.searched.1": "čl. 184, 184a, 186 i 172 (uslovi za vozačku dozvolu i pravo na upravljanje vozilom)",
+  "defect.searched.2": "čl. 9 (definicije vrsta vozila)",
+  "defect.searched.3": "akti iz corpus/state i corpus/fbih koji navode 3.500 kg: to čini samo ovaj zakon; ministarski pravilnik o vozačkim dozvolama nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Kategorije su propisane zakonom, a čl. 172 st. 1 zahtijeva dozvolu koju čini 'odgovarajuća kategorija'; nijedna odredba ne dozvoljava nadležnom organu da izabere ili stvori kategoriju, niti za ova vozila postoji preostala kategorija."
+ }
+}

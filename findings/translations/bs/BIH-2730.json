@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2730",
+ "source": {
+  "title": "afc8421eba23bd83",
+  "explanation": "8fa983944b232ae8",
+  "rejected_reason": "a3397c65eb1a17dd"
+ },
+ "text": {
+  "title": "Dodatna obuka za 2026: navedeno pet modula (program obuke FBiH za 2026, tačka 13.1) naspram toga da par edukatora realizuje tri (tačka 20.4)",
+  "explanation": "Koga se tiče: para edukatora angažovanog za grupu, Ministarstva koje odobrava njihov plan i plaća po nastavnoj jedinici (tačke 4.4, 22.3) i polaznika, čije se prisustvo od 70 % (tačka 24.1) računa na tri ili na pet modula. Prema tački 13.1, dodatna obuka održava se kroz module koje ta tačka navodi, a) do e), njih pet; prema tački 20.4, par realizuje tri. Par koji održi svih pet prekoračuje tačku 20.4; par koji održi tri izostavlja dva iz tačke 13.1, a ništa ne kaže koja. Dvojbe za sesiju potvrđivanja: (1) sama tačka 13.1 navodi 'tri' iznad spiska od pet, pa je taj broj najvjerovatnije ostao kada su moduli dodavani; ako se na oba mjesta čita kao omaška, obavezno je pet modula i ništa nije u sukobu; (2) 'tri modula' u tački 20.4 može biti najmanji broj, koji je ispunjen održavanjem pet; (3) spisak može biti fond iz kojeg se biraju tri. Vrijeme: program se primjenjuje od 25. 2. 2026 do 28. 2. 2027 (tačka 28.1) i sve to vrijeme je važeće pravo. Program za 2025 (pročitan na skeniranom primjerku, nije unesen u korpus) ima iste riječi u tački 20.4, ali njegova tačka 13.1 navodi tri modula, pa se tu brojevi slažu; program za 2027 nije bio objavljen na dan 2026-12-25.",
+  "rejected_reason": "Nema sukoba, dokazano u Lean-u (MH-3070): BihLaw.Findings.Bih2730.not_genuine. Tačke 13.1 i 20.4 obje kažu tri ('sljedeća tri modula', 'tri modula dodatnih edukacija utvrđenih ovim Programom edukacija'). Spisak od pet ne slaže se s brojem koji je naveden iznad njega unutar tačke 13.1, a ne s tačkom 20.4, koja upućuje na module koje program utvrđuje. Ako je mjerodavan broj, obje traže tri; ako je mjerodavan spisak, a broj je ostao iz 2025 (taj program navodi tri), obje traže pet. Razlikuju se samo ako je ista riječ omaška u jednoj tački, a obavezuje u drugoj (collision_if_read_apart), za što tekst ne daje nikakvu osnovu. Ovo je zaključivanje. Ono što preostaje jeste redakcijska omaška u tački 13.1, zabilježena u napomenama uz akt u korpusu."
+ }
+}

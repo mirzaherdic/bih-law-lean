@@ -1,0 +1,11 @@
+{
+ "id": "BIH-4013",
+ "source": {
+  "title": "adabba4bc25a627e",
+  "explanation": "d143e5e7a711fdbd"
+ },
+ "text": {
+  "title": "Unsko-sanska prijava imovine na elektronskom obrascu: treba biti omogućena u skladu sa zakonom o elektronskom potpisu (zakon čl. 17a st. 1) naspram obrazaca koji se svojeručno potpisuju i predaju lično ili šalju preporučenom poštom (uredba o Registru čl. 8 st. 5)",
+  "explanation": "Dokazan jednom u MH-3535 (BihLaw.Findings.Bih4013.conflict). Nakon što Ured omogući elektronsko podnošenje, funkcioner može podnijeti izjavu na elektronskom obrascu s elektronskim potpisom. Uredba iz 2022, koja nije izmijenjena nakon što je zakonom 20/24 uveden čl. 17a (na snazi od 3. augusta 2024), i dalje zahtijeva da svaki obrazac bude svojeručno potpisan i dostavljen lično ili preporučenom poštom. Funkcioner koji izjavu podnese samo elektronski koristi ono što zakon dozvoljava, a krši uredbu. Zakon je višeg ranga, što određuje koju normu treba primijeniti, ali uredba po ovom pitanju ostaje nezakonita. Dvojbe: (1) sukob nastaje tek nakon što postoje 'tehničke pretpostavke' i Ured otvori tu mogućnost; da li je to učinio, nije pronađeno u corpus/ (no_collision_before_opening); (2) elektronski potpis može se smatrati svojeručnim (državni zakon o njemu nije u corpus/), ali dva načina dostave iz uredbe svejedno isključuju elektronsko podnošenje (collide_even_if_equal_signature); (3) funkcioner može učiniti oboje, pa je sukob između dozvole i obaveze (no_collision_if_paper_too); (4) uredba se može tumačiti tako da govori samo o obrascima na papiru, i tada ništa nije u sukobu (no_collision_if_paper_only); stav za obrasce kaže 'moraju biti' bez tog ograničenja. Internetski obrazac iz zakona (čl. 16 st. 2, 4) nije korišten: 'preuzimaju od Ureda' može značiti obrazac koji se preuzme, odštampa i potpiše."
+ }
+}

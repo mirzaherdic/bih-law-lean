@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1843",
+ "source": {
+  "title": "eef0f3ad419f4bb7",
+  "explanation": "0ea8d6707bc02435",
+  "rejected_reason": "1542fe982327bb4a"
+ },
+ "text": {
+  "title": "Uvid člana porodice u upis srodnika u matičnoj knjizi: dozvoljen (FBiH Zakon o matičnim knjigama čl. 67 st. 1, 64 st. 1) naspram uvida samo u podatke o licu koje uvid traži (FBiH Uputstvo o načinu vođenja matičnih knjiga tač. 173 st. 2)",
+  "explanation": "Odbačen u MH-1345 (v. rejected_reason). Razmatrani slučaj: unuk traži da izvrši uvid u upis svoje bake u matičnoj knjizi rođenih. Zakon dozvoljava uvid licima iz čl. 64 st. 1, među kojima su uža i šira porodica, u skladu sa zakonom o zaštiti podataka. Zakon o zaštiti podataka i FBiH zakon o slobodi pristupa informacijama nisu u korpusu i nisu pročitani; ono što oni dozvoljavaju jeste parametar teorema. Tekst: uputstvo je 51/13 sa 55/13, 82/13 i 6/15, a zakon 37/12 sa 80/14, i oboje su primijenjeni u korpusu (nema službenog prečišćenog teksta); tačke uputstva navode se kao čl. N, a stavovi prema rednom mjestu. Pronađeno u MH-1026 (documentation/leads/mh-1026-registers-instruction-travel-price.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1345): BihLaw.Findings.Bih1843.not_genuine. Kandidat je izostavio drugu polovinu tač. 173 st. 2: nakon podataka o licu koje uvid traži, 'druga lica uvid u knjige i spise mogu vršiti u skladu sa Zakonom o zaštiti ličnih podataka i Zakonom o slobodi pristupa informacijama'. Naspram 'lice koje traži uvid', druga lica su ona koja traže podatke koji se ne odnose na njih, uključujući i porodicu; čl. 67 st. 2 zakona propisuje da se i uvid porodice vrši u skladu sa zakonom o zaštiti podataka, pa uputstvo ne zabranjuje ono što zakon dozvoljava. Ostatak uputstva to potvrđuje: tač. 173 st. 1 u vezi sa 151 st. 2 daje pravo istom krugu lica, tač. 174 sadrži pravilo o prepisivanju podataka koji 'se ne odnose na lice koje vrši uvid', tač. 172 propisuje da se uvid vrši prema čl. 67, a u suprotnom bi stranac mogao izvršiti uvid pod uslovima pod kojima unuk to ne bi mogao. Odbacivanje počiva na ovom tumačenju: da porodica vidi samo vlastite podatke, ovaj par bio bi sukob (conflict_if_own_data_only); isto vrijedi ako bi zakon o slobodi pristupa informacijama bio dodatni uslov za pravo porodice, a zahtjev taj uslov ne bi ispunio (conflict_if_second_law_is_a_condition)."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "BIH-1860",
+ "source": {
+  "title": "d9e8e99fa62a9bf7",
+  "explanation": "9a29cefa38b90546",
+  "defect.domain.0": "82437482cec33cb9",
+  "defect.situation.0": "460eac9ab98bfc69",
+  "defect.searched.0": "bf0269b1d7ceda2f",
+  "defect.searched.1": "e773446051b24319",
+  "defect.searched.2": "063005945aae93e7",
+  "defect.not_discretion.0": "fc1ba8be1a20f309"
+ },
+ "text": {
+  "title": "Tužbe podnesene u 30 dana nakon što je Zakon o upravnim sporovima stupio na snagu 2005: stari zakon prestao je važiti danom stupanja na snagu (čl. 77), a novi se primjenjivao tek 30 dana kasnije (čl. 78)",
+  "explanation": "Zakon je objavljen 16. 2. 2005 (9/05), stupio je na snagu osmog dana nakon toga, a počeo se primjenjivati 30 dana kasnije (čl. 78). Raniji zakon (2/98, 8/00) prestao je važiti danom stupanja na snagu (čl. 77). Za tužbu podnesenu između ta dva dana, npr. 7. 3. 2005, nije bilo nijednog zakona u primjeni: koji sud, koji rok, koji postupak. Dvojbe: (1) prema čl. 75 st. 3 i 4 postupak u predmetima pred Vrhovnim sudom nastavlja se 'prema odredbama ovog Zakona' od stupanja na snagu, što ukazuje na to da su se neki njegovi dijelovi trebali primjenjivati odmah; (2) sud bi u praksi primijenio jedan od ta dva zakona kako bi očuvao ustavnu zaštitu. Težina je niska: zatvoren period od 30 dana. Tekst: corpus/fbih/zakon-o-upravnim-sporovima; datum objave iz spiska akata. Zapis: documentation/leads/mh-1045-administrative-disputes.md. Razmotreno u MH-1356: ostaje kandidat, jer za prazninu ne postoji predikat dokaza (docs/method/defects.md), a tekst je ne opovrgava. (a) O tužbi podnesenoj u tih 30 dana i još neriješenoj 26. 3. 2005 moglo se odlučiti prema novom zakonu, jer čl. 75 i 76 izdvajaju samo tužbe i pravne lijekove podnesene prije stupanja na snagu; ono što nijedan tekst ne uređuje jeste šta je sud ili organ morao učiniti unutar samih tih 30 dana, npr. po zahtjevu za odgodu izvršenja, za što čl. 17 st. 2 daje tri dana. (b) Čl. 75 st. 3 i 4 nalažu da se radnje preduzmu od stupanja na snagu, pa su se morali primjenjivati odmah, ali se odnose samo na ranije tužbe. (c) Tumačenje prema kojem odgođena primjena zadržava raniji zakon u primjeni do tada zatvorilo bi prazninu, ali čl. 77 stavlja taj zakon van snage 'danom stupanja na snagu'. Kasniji zakon o sudovima (12. 7. 2005) ne obuhvata taj period.",
+  "defect.domain.0": "odlučivanje sudova o zakonitosti upravnih akata u upravnim sporovima u Federaciji (čl. 1)",
+  "defect.situation.0": "stranka podnosi tužbu protiv konačnog upravnog akta 7. 3. 2005, nakon stupanja zakona na snagu (osmog dana nakon 16. 2. 2005), a prije prvog dana njegove primjene (30 dana kasnije)",
+  "defect.searched.0": "Zakon o upravnim sporovima čl. 1–78, svaka odredba; čl. 75 i 76 obuhvataju samo tužbe i pravne lijekove podnesene prije stupanja na snagu; čl. 55 upućuje na zakon o parničnom postupku samo u postupcima po ovom zakonu",
+  "defect.searched.1": "Zakon o upravnom postupku čl. 208, 222, 303–305: otvara mogućnost upravnog spora, ali ga ne uređuje",
+  "defect.searched.2": "Ustav čl. IV.C.3, IX.9: postupak pred sudovima uređuje se federalnim zakonima; raniji zakoni primjenjuju se dok Federacija ne donese vlastite, što je učinila 1998",
+  "defect.not_discretion.0": "Nijedna norma ne prepušta sudu izbor mjerodavnog zakona; čl. 77 i 78 određuju oba dana, a nijedno supsidijarno pravilo ne zadržava raniji zakon u primjeni dok se novi ne počne primjenjivati."
+ }
+}

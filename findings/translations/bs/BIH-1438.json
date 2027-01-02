@@ -1,0 +1,31 @@
+{
+ "id": "BIH-1438",
+ "source": {
+  "title": "15b13beee2b04636",
+  "explanation": "f9d1147c1ccb0166",
+  "defect.domain.0": "cc990227a8e1f3ef",
+  "defect.situation.0": "92106856015f8c72",
+  "defect.searched.0": "ef1817793d2cdde0",
+  "defect.searched.1": "8576ed671283d676",
+  "defect.searched.2": "f8762e50347a6d31",
+  "defect.searched.3": "581a8b69682692b6",
+  "defect.searched.4": "0daf7ff101e65dd5",
+  "defect.searched.5": "4f76a0396a8a0186",
+  "defect.searched.6": "69bf3a43516cb38a",
+  "defect.not_discretion.0": "097632db7cd55d20"
+ },
+ "text": {
+  "title": "Plaća zadržana policijskom službeniku Kantona 10 suspendovanom samo zbog dodatne sigurnosne provjere koja se završi bez sigurnosne smetnje: puna plaća vraća se samo kada se utvrdi da službenik nije odgovoran za težu povredu službene dužnosti ili krivično djelo (K10 Zakon o policijskim službenicima čl. 117 st. 2), a nijedna odredba ne obuhvata sigurnosnu provjeru (čl. 116 st. 3 i 5)",
+  "explanation": "Vrsta `gap`: samo kandidat. Nađeno u MH-900, pri čitanju čl. 116 uporedo s državnim zakonom o tajnim podacima. Izričito područje primjene: čl. 116 daje tri osnova za suspenziju: krivični postupak ili pritvor, disciplinski postupak ili sumnju na težu povredu i, kao posljednju rečeničnu cjelinu st. 3, dodatnu sigurnosnu provjeru koja je u toku. Čl. 117 st. 1 umanjuje plaću na 85% kod svake suspenzije iz policijskog organa. St. 2 vraća ostatak samo 'ako se utvrdi' da službenik nije odgovoran za težu povredu niti za krivično djelo. Situacija bez pravila: dodatna provjera pokrenuta je samo zbog sumnje na sigurnosnu smetnju (državni zakon čl. 57 st. 1, treći osnov), bez krivičnog ili disciplinskog postupka; ona se završi tako da smetnja nije utvrđena i suspenzija se ukida (čl. 116 st. 11). Niko ne odlučuje o odgovornosti, pa uslov iz st. 2 nikada nije utvrđen, a nijedna odredba ne kaže da li se zadržanih 15% isplaćuje. Državni zakon licu za koje je otklonjena sumnja na smetnju daje 'sva prava utvrđena Zakonom', ali tek nakon sudskog postupka (čl. 45 st. 4) i ne spominjući plaću. Dvojbe: (1) st. 2 može se tumačiti široko, jer službenik protiv kojeg ništa nije utvrđeno tim prije nije odgovoran; (2) šutnja može značiti da se 15% gubi, što je ishod, a ne praznina; (3) suspenzija je u ovom slučaju fakultativna ('može'), a prvi oblik, samo od obavljanja poslova, ne umanjuje plaću.",
+  "defect.domain.0": "plaća policijskog službenika suspendovanog iz policijskog organa: čl. 117 uređuje je za svaku suspenziju iz čl. 116, čiji st. 3 ima dodatnu sigurnosnu provjeru kao zaseban osnov",
+  "defect.situation.0": "Službenik koji ima dozvolu za pristup tajnim podacima suspendovan je iz policijskog organa jer je pokrenuta dodatna sigurnosna provjera zbog sumnje na sigurnosnu smetnju; nema krivičnog ni disciplinskog postupka. Službenik prima 85% plaće. Provjera se završi, smetnja nije utvrđena, suspenzija se ukida. Službenik traži zadržanih 15%.",
+  "defect.searched.0": "ZPS čl. 116 st. 5 i 11 (okončanje suspenzije i raspoređivanje na radno mjesto: ništa o plaći; st. 11 također u verziji kojom ga je zamijenio 10/26, pročitano u MH-1686)",
+  "defect.searched.1": "čl. 117 st. 1 (85%), st. 2 (puna plaća kada službenik nije odgovoran za težu povredu ili krivično djelo)",
+  "defect.searched.2": "čl. 95–97 (zakon o plaćama, zakon o radu)",
+  "defect.searched.3": "čl. 80, 124 (smetnja je utvrđena: prestanak potrebe za radom službenika)",
+  "defect.searched.4": "Zakon o plaćama u policiji čl. 13–29 (dodaci: nijedan za suspenziju)",
+  "defect.searched.5": "Državni zakon o tajnim podacima čl. 31 st. 5, 45 st. 4 (sva prava 'utvrđena Zakonom' nakon sudskog postupka), 57 (dodatna provjera: ništa o plaći)",
+  "defect.searched.6": "nije u corpus/ i nije pročitano: Kolektivni ugovor i podzakonski akti uz ZPS",
+  "defect.not_discretion.0": "Čl. 117 daje službeniku prava ('ima pravo') s utvrđenim iznosima i utvrđenim uslovom. Nijedna odredba ne dopušta policijskom komesaru ili ministru da biraju da li se zadržani dio isplaćuje nakon sigurnosne provjere."
+ }
+}

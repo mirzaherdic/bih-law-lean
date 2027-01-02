@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1784",
+ "source": {
+  "title": "5dc09f046d2b7f9b",
+  "explanation": "4884b0a71d62d480",
+  "rejected_reason": "1c67d23c5bdeffa2"
+ },
+ "text": {
+  "title": "Optuženi koji ne pristupi na ročište čiji je datum određen prekršajnim nalogom prije isteka roka za podnošenje zahtjeva za sudsko odlučivanje: nalog postaje pravosnažan na dan ročišta (FBiH Zakon o prekršajima čl. 66 tač. 1 u vezi sa čl. 55 st. 6) naspram osam dana od dostavljanja za podnošenje zahtjeva za sudsko odlučivanje (čl. 55 st. 1 tač. 12, čl. 58 st. 1)",
+  "explanation": "Ko: lice kojem je dostavljen nalog kojim se zakazuje ročište. Primjer: nalog je izdat 0. dana i zakazuje ročište za 9. dan; pošta ga dostavlja 5. dana, pa rok za podnošenje zahtjeva za sudsko odlučivanje teče do 13. dana. Lice ne pristupi 9. dana, a zahtjev za sudsko odlučivanje podnese 11. dana. Prema čl. 66 nalog je postao pravosnažan 9. dana; prema čl. 55 i 58 zahtjev podnesen 11. dana je blagovremen i nalog nije pravosnažan. Ročište se računa od izdavanja, a zahtjev od dostavljanja, i upravo to omogućava preklapanje. Dvojbe za sesiju potvrđivanja: (1) čl. 66 može se tumačiti tako da obuhvata samo lice koje je već podnijelo zahtjev za sudsko odlučivanje, jer bez zahtjeva nema o čemu raspravljati; tada se te dvije norme nikada ne susreću; (2) čl. 66 može se tumačiti kao posebno pravilo za naloge kojima se zakazuje ročište; njegove završne riječi 'u skladu sa članom 58.' umjesto toga upućuju nazad na opće pravilo. Pronađeno u MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "rejected_reason": "Riješeno primjenom pravila lex specialis unutar akta, dokazano u Leanu (MH-1286): BihLaw.Findings.Bih1784.not_genuine (settled, more_specific). Pravila se zaista sukobljavaju kada se nalog dostavi kasno (collide: izdat 0. dana, ročište 9. dana, dostavljen 5. dana, zahtjev 11. dana). Međutim, rok od osam dana važi za svaki dostavljeni nalog, dok čl. 66 tač. 1 uređuje samo naloge za koje je zakazano ročište, a optuženi nije pristupio; ta je odredba strogo uža i ima prednost. Čl. 59 st. 1 to potvrđuje: ko želi da sud odluči mora blagovremeno podnijeti zahtjev i uz to pristupiti na dan određen nalogom. Povrat u prijašnje stanje prema čl. 93 obuhvata optuženog kojem dostavljanje nije izvršeno i koji je imao opravdane razloge. Ako se čl. 66 tumači tako da zahtijeva više (već podnesen zahtjev ili istekao rok zbog riječi 'u skladu sa članom 58.'), rezultat je isti (not_genuine_on_any_reading), a u drugom slučaju ništa nije u sukobu (no_collision_if_time_must_end)."
+ }
+}

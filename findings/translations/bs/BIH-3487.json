@@ -1,0 +1,23 @@
+{
+ "id": "BIH-3487",
+ "source": {
+  "title": "8829cfb6d3609699",
+  "explanation": "b8f3b7fab5ba7063",
+  "open_terms.0.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.0.why": "0d5265930cddb079",
+  "open_terms.1.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.1.why": "dfc815fa01f357c7",
+  "open_terms.2.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.2.why": "319ba9b66592ad27"
+ },
+ "text": {
+  "title": "Krivični zakonik RS: službeno lice koje muči osumnjičenog da bi dobilo iskaz: od jedne do deset godina (čl. 149 st. 3 u vezi sa st. 2) naspram od jedne do osam godina za iznuđivanje iskaza uz teško nasilje (čl. 328 st. 2)",
+  "explanation": "Ko: policijski službenik koji teško pretuče osumnjičenog, nanoseći mu veliki bol, da bi dobio priznanje. Kao mučenje od strane službenog lica (čl. 149 st. 3 u vezi sa st. 2) to se kažnjava sa od jedne do deset godina, a kao iznuđivanje iskaza uz teško nasilje (čl. 328 st. 2) sa od jedne do osam. Devet godina jedna odredba dozvoljava, a druga zabranjuje. Formalizirano u MH-2465 (BihLaw.Findings.Bih3487.conflict). Nalaz počiva na otvorenim pojmovima: sud u slučaju iz primjera nalazi da je bol veliki i da je nasilje teško; to da svaki član ima i vlastiti slučaj pretpostavlja da neko premlaćivanje naneseno kao kazna uzrokuje veliki bol i da je neka osuda zasnovana na priznanju dobijenom prevarom naročito teška posljedica. Uslovi se ukrštaju: čl. 149 obuhvata i bol nanesen radi kažnjavanja, zastrašivanja ili diskriminacije, a čl. 328 st. 2 iskaz dobijen bez bola koji ima vrlo teške posljedice. Dvojbe: (1) kada se porede alternativa po alternativa, alternativa o teškom nasilju ukršta se sa čl. 149 samo ako nasilje koje nikoga ne boli može biti teško, kao kada se dom osumnjičenog demolira pred njegovim očima (conflict_by_limb); ako bi teško nasilje uvijek uzrokovalo veliki bol, ta alternativa bila bi posebna i njen niži maksimum imao bi prednost (settled_if_violence_is_pain). (2) Glavni prigovor: čl. 328 nalazi se u glavi o službenoj dužnosti i možda štiti i pribavljanje dokaza; tada radnja predstavlja dva krivična djela, prema čl. 56 st. 1 za svako se utvrđuje kazna i ništa nije u sukobu (no_collision_if_two). Prihvaćeno tumačenje je da se radi o jednom krivičnom djelu opisanom dvaput: isto službeno lice, isto nasilje i ista žrtva te isti cilj, iskaz, koji oba člana navode. Rasponi kazne tumače se kao u BIH-0096: dozvola sudu da bira unutar raspona i obaveza da ostane unutar njega (čl. 52 st. 1); kada bi to bile samo dvije obaveze, rasponi koji se preklapaju ne bi bili u sukobu. Kazna je iznad gornje granice, koju ublažavanje kazne (čl. 53, 54) nikada ne podiže. Tekst: corpus/rs/krivicni-zakonik-republike-srpske (64/17 do 78/26; nema službenog prečišćenog teksta). Pronađeno u MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Nezavisna provjera (MH-2547, BihLaw.Findings.Bih3487CrossCheck.conflict, izgrađena i pohranjena prije nego što je prvi modul otvoren): potvrđen. Obje dokazuju sukob za isti slučaj (policijski službenik pretuče osumnjičenog da bi dobio priznanje) sa istom kaznom (devet godina), istim uslovima oba člana i istim otvorenim pojmovima. Svaki primjer potpada pod uslove drugog modula. Razlike, od kojih nijedna ne otklanja sukob: (1) za slučajeve zbog kojih se uslovi ukrštaju, prva koristi premlaćivanje kao kaznu i priznanje dobijeno prevarom koje ima teške posljedice, a druga premlaćivanje kao kaznu i premlaćivanje radi druge izjave (povlačenja pritužbe: čl. 328 st. 1 'neku drugu izjavu', koju čl. 149 st. 2 ne navodi); tako drugoj nije potreban treći otvoreni pojam i ona samo pretpostavlja veliki bol i teško nasilje za jedno te isto premlaćivanje. (2) Prva ima nasilje kao zasebnu činjenicu pored 'teško nasilje'; druga ima samo otvoreni pojam. (3) Druga upisuje službeno lice u službi u uslove, a prva u činjeničnu situaciju. (4) Kontrolne provjere o specijalnosti i o dva krivična djela postoje samo u prvoj. Dodano pri poređenju: sukob ostaje i kada se oba člana svedu na alternativu koju primjer ispunjava (conflict_by_limb_both_sides), jer se velika patnja može uzrokovati bez nasilja, kao kada se osumnjičenom danima ne dozvoljava da spava; to sužava dvojbu (1). Dvojba (2) ostaje: sama glava ne odlučuje o tome postoje li dva krivična djela.",
+  "open_terms.0.decided_by": "krivični sud",
+  "open_terms.0.why": "zakonik ne određuje mjerilo bola ili patnje",
+  "open_terms.1.decided_by": "krivični sud",
+  "open_terms.1.why": "zakonik ne kaže kada je nasilje teško",
+  "open_terms.2.decided_by": "krivični sud",
+  "open_terms.2.why": "zakonik ne kaže koje su posljedice naročito teške"
+ }
+}

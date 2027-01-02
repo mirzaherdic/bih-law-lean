@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2788",
+ "source": {
+  "title": "8210db9e7ad66463",
+  "explanation": "ed75079d33974e30",
+  "defect.condition.0": "a707106cfcaf1ed5",
+  "defect.why_unsatisfiable.0": "62d3ebb462bdf9c5"
+ },
+ "text": {
+  "title": "Municija za vazdušno oružje kategorije D u Zeničko-dobojskom kantonu: može se nabavljati na osnovu potvrde o prijavi (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 11a st. 2), koju zakon za takvo oružje ne predviđa",
+  "explanation": "Ko: vlasnik vazdušne puške male snage koji kupuje dijabole i trgovac. Čl. 11a st. 2 dopušta da se municija nabavlja na osnovu potvrde o prijavi. Policija tu potvrdu izdaje za prijavljeno oružje iz čl. 16 st. 1: kategoriju C, elektrošokere i sprejeve. Vazdušno oružje kategorije D nije među njima, a čl. 6b st. 1 tač. d kaže da ga nije potrebno prijavljivati. Stoga polovina st. 2 koja se odnosi na vazdušno oružje kategorije D nema nijedan slučaj primjene, a ako se tumači kao jedini način za kupovinu dijabola, zatvorila bi put koji želi otvoriti. Tvrdnja je ograničena na tu polovinu; za kategoriju C pravilo funkcioniše. Dvojbe: policijska stanica mogla bi izdati potvrdu vlasniku koji oružje prijavi na vlastitu inicijativu, iako nijedna odredba za to ne daje osnov; vazdušno oružje koje spada u obje kategorije (nalaz o istom pitanju u vezi s čl. 6a) imalo bi potvrdu kao oružje kategorije C: izraz 'iz kategorije D' treba tumačiti kao oružje koje nije u kategoriji C. Čl. 6 st. 2 kaže da municija za vazdušno oružje nije oružje.",
+  "defect.condition.0": "vazdušno oružje iz kategorije D može se nabavljati na osnovu potvrde o prijavi",
+  "defect.why_unsatisfiable.0": "potvrda o prijavi izdaje se samo za oružje iz čl. 16 st. 1 (kategorija C, elektrošokeri, sprejevi); vazdušno oružje kategorije D nije među njima i nije ga potrebno prijavljivati (čl. 6b st. 1 tač. d)"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3802",
+ "source": {
+  "title": "7e227457dd5028b8",
+  "explanation": "9c8495c36a6b44b1",
+  "rejected_reason": "13d1721ab2ed4eb2",
+  "defect.condition.0": "7d73c8139f38a3a4",
+  "defect.why_unsatisfiable.0": "39e649d4164d634e"
+ },
+ "text": {
+  "title": "Drugi javni skupovi u Republici Srpskoj čiji je cilj ostvarivanje finansijske dobiti: na njih se primjenjuju pravila o javnim priredbama (RS Zakon o javnom okupljanju čl. 30 st. 6), iako su ti skupovi po definiciji oni koji nemaju za cilj prihod (čl. 30 st. 1)",
+  "explanation": "St. 1 definiše 'drugi javni skupovi' kao skupove koji nemaju za cilj prihod. St. 2 iz njih izdvaja one za koje je potrebno vanredno obezbjeđenje, a to su i dalje 'druge javne skupove'. St. 6 primjenjuje pravila o javnim priredbama na skupove iz st. 2 'ako im je cilj ostvarivanje finansijske koristi'. Skup ne može istovremeno i nemati i imati taj cilj, pa se st. 6 ne primjenjuje ni na jedan. Posljedica: humanitarni koncert s naplatom izvan registrovane djelatnosti, za koji se čini da je st. 6 napisan, nije ni javna priredba (čl. 23 st. 1 traži registrovanu djelatnost) ni drugi javni skup. Dvojba: norma je mrtva samo ako je 'finansijska korist' uvijek 'prihod'. Dobit koja nije prihod (otpisan dug, ušteđeni troškovi, pokloni trećem licu) ostavila bi joj malu primjenu; a 'izuzetno od stava 1' u st. 2 može se tumačiti kao da odstupa od cijelog st. 1, uključujući i njegovu definiciju. Sesija potvrđivanja mora riješiti oba tumačenja. Tekst: tekst 118/08 koji je usvojila Narodna skupština; stranica službenog glasila nije pročitana. Pronađeno u MH-2360 (documentation/leads/mh-2360-assembly-defamation-citizenship.md).",
+  "rejected_reason": "Nije mrtva norma, dokazano u Leanu (MH-2658): BihLaw.Findings.Bih3802.live (¬ DeadRule). Čl. 30 koristi dvije riječi: st. 1 definiše druge javne skupove kao one koji nemaju za cilj 'ostvarivanje prihoda', što je riječ koju čl. 23 st. 1 koristi za ono što ostvaruje registrovana djelatnost, a st. 6 traži cilj 'ostvarivanje finansijske koristi', što je šire i ne kaže čije. Humanitarni skup koji zahtijeva vanredno obezbjeđenje, na kojem organizator ništa ne zarađuje, a prikupljaju se pokloni za bolesno dijete, nema za cilj prihod, a ima za cilj finansijsku korist: ispunjava svaki uslov iz st. 6. Akt ne definiše nijednu od tih riječi; to što se one razlikuju unutar jednog člana i to što st. 6 inače ne bi ništa propisivao predstavljaju osnov, pa je ovo zaključak izveden posredno. Drugo tumačenje vodi do istog: 'izuzetno od stava 1' u st. 2 može odstupati i od riječi o prihodu (live_if_whole_exception). Norma bi bila mrtva samo kada bi svaka finansijska korist bila prihod i kada bi st. 2 zadržao cijelu definiciju (dead_if_same_meaning). Ono što ostaje jeste loša nomotehnika.",
+  "defect.condition.0": "ako im je cilj ostvarivanje finansijske koristi",
+  "defect.why_unsatisfiable.0": "norma obuhvata samo skupove iz st. 2, koji su 'drugi javni skupovi', a st. 1 ih definiše kao skupove koji nemaju za cilj prihod"
+ }
+}

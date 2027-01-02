@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2167",
+ "source": {
+  "title": "f25b647447559d13",
+  "explanation": "e3369529c683a2ab",
+  "defect.situation.0": "3f6ae0a462fb0530",
+  "defect.why_impossible.0": "f73ed2c73cddf381"
+ },
+ "text": {
+  "title": "Jedinstvena kazna dugotrajnog zatvora za krivična djela u sticaju: teža od svake utvrđene kazne, ali najviše 45 godina (FBiH Krivični zakon čl. 54 st. 2 tač. a): nemoguća kada je za jedno od djela utvrđeno 45 godina, što je najduža kazna (čl. 43b st. 1)",
+  "explanation": "Ko: sud koji jednoj osobi izriče kaznu za više krivičnih djela, od kojih je najmanje za jedno utvrđen dugotrajni zatvor. Od 42/10 jedinstvena kazna mora biti veća od svake utvrđene kazne i ne smije preći 45 godina; ranije se izricala samo kazna dugotrajnog zatvora. Kada je za jedno djelo utvrđeno 45 godina, a za drugo bilo koja kazna, ništa ne može istovremeno biti iznad 45 i najviše 45. Slučaj je rijedak: potrebna je najduža od svih kazni. Ispod 45 godina, uz pet godina zatvora, jedna godina više uvijek je dovoljna (`below_max_possible`). Isti oblik kao BIH-2166 kod tačke b). Dokazano u MH-1604; produženo krivično djelo (čl. 55) i samostalna kazna za krivično djelo učinjeno za vrijeme izdržavanja kazne (čl. 56 st. 2) izostavljeni su iz obaveze. Dvojbe: (1) sud će izreći 45 godina (`absorption_possible`), ali tekst kaže 'mora biti veća'; (2) dugotrajni zatvor smije biti propisan samo uz drugu kaznu (čl. 43b st. 2), ali ništa ne sprečava sud da utvrdi 45 godina tamo gdje je propisan, kao za čl. 166 st. 2. Tekst: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Zapis: documentation/leads/mh-1305-criminal-law-general-part.md. Nezavisna provjera (MH-1943, `BihLaw.Findings.Bih2167CrossCheck.defect`): drugi modul, napisan bez prvog, dokazuje istu nemoguću obavezu na istom primjeru (45 godina i pet godina zatvora) s istim uslovima (više krivičnih djela, najmanje jedna kazna dugotrajnog zatvora, svaka u svojim granicama) i istim uslovom usklađenosti, te pokazuje da ona vrijedi uz bilo koju drugu kaznu (`impossible_with_45`). Razlike, od kojih nijedna ne uklanja primjer: izuzetak iz čl. 56 st. 2 postoji samo u prvom; da se za krivična djela sudi zajedno izričito je navedeno samo u drugom; drugi obični zatvor računa kao ponašanje koje nije usklađeno, a prvi ga izostavlja iz ponašanja.",
+  "defect.situation.0": "Jednoj osobi sudi se za dva krivična djela; sud utvrđuje 45 godina dugotrajnog zatvora za prvo i pet godina zatvora za drugo.",
+  "defect.why_impossible.0": "jedinstvena kazna mora biti veća od 45 godina da bi bila veća od prve, a ne smije biti veća od 45 godina"
+ }
+}

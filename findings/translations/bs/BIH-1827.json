@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1827",
+ "source": {
+  "title": "5fb4ec196d1af283",
+  "explanation": "a21cbf5888953281",
+  "rejected_reason": "81c62e728042f51f"
+ },
+ "text": {
+  "title": "Najveći broj općinskih vijećnika u Hercegovačko-neretvanskom kantonu: 30 (Ustav HNK čl. 69) naspram najviše 31 u općini s više od 20.000 upisanih birača (Izborni zakon BiH čl. 13.2 tač. 3)",
+  "explanation": "Pronađeno u MH-1329 (documentation/leads/mh-1329-hnk-constitution-government.md). Adresat: općinsko vijeće koje svojim statutom utvrđuje broj vijećnika. Primjer: općina s više od 20.000 upisanih birača utvrdi 31 vijećnika: unutar raspona iz državnog zakona, a iznad gornje granice iz kantonalnog Ustava. Svaki broj od 25 do 30 poštuje oboje, pa je riječ o paru dozvole i zabrane. Prednost: različiti pravni poreci. Dvojbe: (1) raspon iz državnog propisa može se tumačiti kao vanjski okvir unutar kojeg kantonalno pravilo može biti strože; tada ništa nije u sukobu; (2) da li neka općina u kantonu osim Mostara ima više od 20.000 upisanih birača, nije u korpusu; Grad Mostar ima vlastito pravilo (35 vijećnika, čl. 19.2 Izbornog zakona i čl. V.A tač. 4 kantonalnog Ustava) i nije primjer. Tekst: kantonalni Ustav čitan je u prekucanom primjerku Skupštine, s amandmanima primijenjenim u korpusu, a ne u službenom glasilu; Amandmani XIII do XVIII su od 2. 8. 2021. i broj službenog glasila u kojem su objavljeni nije potvrđen.",
+  "rejected_reason": "Dokazano u Leanu (MH-1332): BihLaw.Findings.Bih1827.not_genuine (i compatible). Državni raspon ne dozvoljava svaki broj u njemu. Čl. 13.2 kaže koliki je broj vijećnika ('je sljedeći: između … i …'): obaveza da se ostane unutar granica, bez ijedne riječi o izboru ('može') i bez navođenja ko utvrđuje broj. Čl. 13.3 ima iste riječi za kantonalne skupštine, čiji broj utvrđuje kanton (30 zastupnika, Ustav HNK čl. 22); kada bi se tumačio kao dozvola svakog broja, bio bi u sukobu sa svakim takvim pravilom. Dakle, obje odredbe su obaveze, i 25 do 30 vijećnika ispunjava obje iznad 20.000 upisanih birača; u manjim razredima gornja granica od 30 se ne dostiže. Samo po tumačenju da je riječ o dozvoli, 31 bi bio i dozvoljen i zabranjen (collides_if_permission)."
+ }
+}

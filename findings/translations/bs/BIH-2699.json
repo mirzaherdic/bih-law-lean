@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2699",
+ "source": {
+  "title": "8bfce98f7fd35464",
+  "explanation": "959db3c381486e5d",
+  "rejected_reason": "1e7dab6a80d71aad"
+ },
+ "text": {
+  "title": "Ratni vojni invalid po osnovu bolesti kome se bolest pogorša ubrzo nakon konačnog rješenja: novi procenat može tražiti tek nakon četiri godine (FBiH Zakon o pravima branilaca čl. 49 st. 1) naspram gašenja prava po osnovu pogoršanja tri godine nakon pogoršanja (čl. 35 st. 1)",
+  "explanation": "Ko: invalid po osnovu bolesti srca, s konačnim rješenjem od 1. 3. 2020, čija se bolest pogoršala 1. 6. 2020. Čl. 49 st. 1 dozvoljava mu da novi procenat traži tek od 1. 3. 2024. Prema čl. 35 st. 1, pravo stečeno pogoršanjem gasi se 1. 6. 2023. Kad god pogoršanje nastupi u prvoj godini nakon rješenja, zahtjev je dozvoljen tek kad je pravo već izgubljeno: organ ga po jednom članu mora uzeti u rad, a po drugom ga mora odbiti. Kod rana (dvije godine) rokovi se uklapaju. Prednost: unutar jednog akta; čl. 49 st. 1 obuhvata svaku promjenu, čl. 35 st. 1 obuhvata i prve zahtjeve: uslovi se ukrštaju. Dvojbe: (1) čl. 35 st. 1 možda se odnosi samo na prvo priznavanje prava, a čl. 49 na promjenu njegovog obima; tada ništa nije u sukobu. U prilog prihvaćenom tumačenju: čl. 35 navodi 'pogoršanja oboljenja' uz samu bolest; (2) pogoršanje traje, a dan njegovog nastanka može se utvrditi kasno; (3) za oštećenja navedena u čl. 49 st. 2 nije potreban rok čekanja, pa primjer mora biti neka druga promjena. Tekst: zakon je u okviru projekta prečišćen na osnovu 33/04 i svih izmjena do 6/26, to nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1608-veterans-law.md.",
+  "rejected_reason": "Nijedna situacija ne potpada pod oboje, dokazano u Leanu (MH-3075): BihLaw.Findings.Bih2699.not_genuine. Čl. 35 st. 1 odnosi se na prava 'koja se stiču po osnovu rane, povrede, oboljenja, odnosno pogoršanja oboljenja'. Te četiri riječi su osnovi po kojima čl. 3 i 4 daju status, a čl. 35 st. 2 koristi ih za 'zahtjev za priznavanje svojstva' mirnodopskog invalida: pogoršanje je tu ranije oboljenje koje je služba pogoršala. Čl. 49 govori o 'promjene koje utiču na prava utvrđena konačnim rješenjem' i ima vlastite rokove. Dakle, čl. 35 uređuje prvi zahtjev, a čl. 49 procenat već utvrđenog prava (odvojeno). Ovo je zaključak izveden iz riječi, a ne iz neke odredbe. Ako bi čl. 35 obuhvatao i kasnije promjene, ta dva člana bi bila u sukobu (collide_if_every_right_lapses), ali bi čl. 49 st. 1 bio uže pravilo istog akta i imao bi prednost (settled_if_every_right_lapses). Tumačenje koje nije prihvaćeno, dokazano kao kontrola: prestanak prava kao zabrana čiji je uslov da su protekle tri godine od promjene; tada se uslovi ukrštaju i sukob je stvaran (genuine_if_ban_after_three_years)."
+ }
+}

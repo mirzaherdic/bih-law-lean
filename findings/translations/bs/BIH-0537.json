@@ -1,0 +1,23 @@
+{
+ "id": "BIH-0537",
+ "source": {
+  "title": "0f51f68f0394133b",
+  "explanation": "f8cf400820949b78",
+  "defect.domain.0": "a0a64bbdd0f131a4",
+  "defect.situation.0": "a505873e55c71838",
+  "defect.searched.0": "93ec15f1b67ea422",
+  "defect.searched.1": "a2c333988f4bdb9f",
+  "defect.searched.2": "6a136d24bc18a0e7",
+  "defect.not_discretion.0": "493150e62514e6de"
+ },
+ "text": {
+  "title": "Broj dnevnih obroka za predškolski program od 9, 10 ili 11 sati: spisak određuje obroke za programe od 4 do 8 sati i za programe 'preko 11 sati', a nijedan za programe od 9 do 11 sati (USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje čl. XIV st. 7, kako ga je izmijenio 26/22)",
+  "explanation": "Samo kandidat, nije formaliziran. Pronađen čitanjem za MH-548 tačka 2 (podzakonski akt USK o predškolskom odgoju čitan zajedno s definicijama programa iz zakona): spisak obroka iz čl. XIV st. 7 je ljestvica trajanja programa u punim satima ('4-satni', '5-satni i 6-satni', '7-satni i 8-satni', 'preko 11 sati'); njegova trijaža ga nije grupisala (brojevi su napisani kao '4-satni', što provjera brojanih jedinica ne čita), pa raspored nije napisan i praznina je utvrđena čitanjem teksta. Programi od 9, 10 i 11 sati nemaju određen broj obroka; za programe kraće od 4 sata praznina se ne tvrdi (moguće je da se misli na kratki program bez obroka). Adresati: dječiji vrtići u Kantonu i Ministarstvo, koje odobrava njihove programe. Šta sesija za pregled mora odvagati: (1) Akt o izmjeni 26/22 promijenio je 'preko 10' u 'preko 11' i time proširio rupu koja je već postojala (od 9 do 10 sati u 27/18); vjerovatna je omaška umjesto 'od 9' ili nedostajući red, ali tekst glasi onako kako je odštampan. (2) Program traje cijeli broj sati na način na koji ih spisak broji; za program od 8,5 sati rupa je šira. (3) Cjelodnevni program po zakonu doseže 9 sati (Zakon o predškolskom odgoju i obrazovanju čl. 5 st. 5), tako da zakonit program upada u rupu. (4) Praznina nema dokazni predikat: nalaz ostaje kandidat. Tekst: 27/18 s ručno primijenjenim 31/21, 26/22 i 25/25 (MH-435; nije službeni prečišćeni tekst).",
+  "defect.domain.0": "svaki program dječijeg vrtića koji provodi redovne i posebne programe: st. 7 djeci iz svakog programa određuje broj dnevnih obroka 's obzirom na trajanje programa'; sam podzakonski akt računa s boravkom od 10 sati (st. 5), a Zakon o predškolskom odgoju i obrazovanju 5/26 čl. 5 st. 5 definira cjelodnevni program kao program koji traje od 6 do 9 sati",
+  "defect.situation.0": "Dječiji vrtić u Unsko-sanskom kantonu provodi cjelodnevni program od 9 sati (najduži cjelodnevni program po zakonu, čl. 5 st. 5) ili boravak od 10 sati, kakav predviđa st. 5 istog poglavlja. St. 7 određuje 3 obroka za program od 7 ili 8 sati i 4 obroka za program 'preko 11 sati'; ne određuje broj obroka za 9, 10 ili 11 sati, pa standardi ne kažu koliko obroka dnevno dobijaju ta djeca.",
+  "defect.searched.0": "cijeli podzakonski akt (čl. I–XVII i završne odredbe; 27/18 s primijenjenim 31/21, 26/22 i 25/25), posebno čl. XIV st. 3–8 (ishrana: poseban pravilnik o ishrani iz st. 3, 2/3 energetskih potreba za boravak od 10 sati iz st. 5), čl. VII st. 2 (poludnevni, cjelodnevni i kombinirani boravak, bez navedenih sati) i čl. X (kadar prema obliku boravka)",
+  "defect.searched.1": "tekst iz službenog glasila za 27/18 ('• preko 10 sati programa 4 obroka.') i za akt o izmjeni 26/22 tač. IX ('u stavu (7), tačka 4, broj „10“ mijenja se brojem „11“'), pročitan u PDF-ovima oba broja: praznina je u 27/18 bila od 9 do 10 sati, a u 26/22 postala je od 9 do 11 sati",
+  "defect.searched.2": "Zakon o predškolskom odgoju i obrazovanju (5/26) čl. 5 st. 5–6 (cjelodnevni program od 6 do 9 sati, poludnevni od 4 do 6 sati) i čl. 96 st. 2 (podzakonski akt ostaje u primjeni do donošenja novih standarda)",
+  "defect.not_discretion.0": "St. 7 sam utvrđuje broj obroka prema trajanju programa ('djeci se svakoga dana osigurava') i dječijem vrtiću ne ostavlja izbor; nijedno rezidualno pravilo ne obuhvata sate između 8 i 'preko 11'. Pravilnik o ishrani iz st. 3 uređuje sastav obroka, a ne njihov broj, a st. 5 određuje udio energetskih potreba, a ne broj obroka."
+ }
+}

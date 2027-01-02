@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2858",
+ "source": {
+  "title": "849d49f2feedd758",
+  "explanation": "ab8d64bfb081a065"
+ },
+ "text": {
+  "title": "Klanje bez veterinarskog pregleda: dozvoljeno za ovce, koze i perad za vlastito domaćinstvo i u slučaju nužde (FBiH Zakon o veterinarstvu čl. 73 st. 1, čl. 72 st. 1), zabranjeno (državni Zakon o zaštiti i dobrobiti životinja čl. 17 st. 5)",
+  "explanation": "Nalaz je utvrđen u MH-1664, dokazan jednom u MH-2014. Situacija: domaćinstvo kod kuće kolje zdravu ovcu za vlastite potrebe ili se povrijeđena krava prinudno kolje u klaonici; životinja je omamljena, ali prije toga nije izvršen veterinarski pregled. Zakon FBiH oba slučaja izuzima od pregleda (čl. 73 st. 1; čl. 72 st. 1); čl. 17 st. 5 državnog zakona propisuje da se životinja ne može zaklati bez njega i ne predviđa nikakav izuzetak. Riječ je o dva pravna poretka i nijedna od te dvije odredbe ne ustupa pred drugim zakonima, tako da nijedno pravilo o prednosti ne rješava ovaj par; to što je državni zakon kasniji, a zakon FBiH nije s njim usklađen, govori koji bi tekst trebao ustupiti, a ne da su oni saglasni. Tumačenja na kojima nalaz počiva (oba su izvedena zaključivanjem): (1) 'ako nije izvršen veterinarski pregled … i ako nije omamljena' zabranjuje klanje kada nedostaje bilo jedno od toga dvoga. Omamljivanje je ionako obavezno (čl. 16 st. 1, čl. 17 st. 1 tač. d), pa kada bi bilo zabranjeno samo klanje pri kojem nedostaje oboje, st. 5 bi zahtijevao pregled samo tamo gdje se primjenjuje izuzetak od omamljivanja; ipak, riječi dopuštaju i takvo tumačenje, a tada ništa nije u sukobu (no_collision_if_only_both_missing). (2) Kada je riječ o domaćinstvu, st. 5 obuhvata i klanje izvan klaonice: riječima 'U klaonici' počinje st. 1, a st. 5 ih ne ponavlja. Kada bi se cijeli član odnosio na klaonice, klanje u domaćinstvu ne bi bilo s njim u sukobu (no_collision_household_if_slaughterhouse_only), a prinudno klanje u klaonici i dalje bi bilo (conflict_emergency). U praksi veterinarska uputnica iz čl. 74 st. 2 zakona FBiH može biti izdata uz pregled; zakon to ne propisuje."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1579",
+ "source": {
+  "title": "66ac841baec60617",
+  "explanation": "1e0051f488f99770",
+  "rejected_reason": "22e59a194d75092e"
+ },
+ "text": {
+  "title": "Ko određuje koeficijente za plaću federalnog pravobranioca i zamjenika: Vlada Federacije rješenjem (Zakon o Federalnom pravobranilaštvu čl. 41 st. 2) naspram samog zakona o plaćama FBiH, 7,60 i 7,00 (Zakon o plaćama i naknadama u organima vlasti Federacije BiH čl. 9 st. 1)",
+  "explanation": "Nađeno u MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md). Adresat: Vlada Federacije, koja prema zakonu o pravobranilaštvu utvrđuje koeficijente vlastitim rješenjem, i onaj ko obračunava plaću. Primjer: Vlada odluči da koeficijent za federalnog pravobranioca bude 8,00; zakon o plaćama kaže 7,60. Prednost: isti pravni poredak. Zakon o plaćama iz 2010. godine kasniji je od čl. 41 (posljednji put izmijenjen sa 61/06) i izričito uređuje plaću pravobranioca (čl. 1, 9), pa lex posterior upućuje na njega; zakon o pravobranilaštvu je posebni zakon o toj instituciji. Čl. 69 zakona o plaćama navodi zakone čije odredbe o plaćama prestaju da se primjenjuju (dužnosnici, državni službenici, namještenici, sudska policija) i ne navodi zakon o pravobranilaštvu, zbog čega je ovaj par evidentiran. Dvojbe: (1) lex posterior, pri čemu su oba zakona posebna po ovom pitanju, vjerovatno rješava sukob: to prvo odlučiti; (2) rješenje Vlade koje ponavlja 7,60 i 7,00 u skladu je s oba zakona.",
+  "rejected_reason": "Riješeno pravilom lex posterior, dokazano u Leanu (MH-1086): BihLaw.Findings.Bih1579.settled i not_genuine. Ova dva zakona jesu u sukobu kada Vlada odluči o drugom iznosu (collide: 8,00 naspram 7,60; rješenje koje ponavlja tabelu u skladu je s oba, no_collision_if_same). Međutim, oba su zakoni Federacije, a zakon o plaćama (45/10, na snazi 30. 7. 2010) kasniji je od čl. 41 st. 2 zakona o pravobranilaštvu (dodan sa 61/06, na snazi 17. 10. 2006), koji nijedan kasniji akt nije izmijenio. Zakon o pravobranilaštvu nije posebni zakon u odnosu na njega: zakon o plaćama navodi pravobranioca u svom predmetu (čl. 1) i daje federalnom pravobraniocu i zamjenicima vlastite redove u tabeli (čl. 9 st. 1), pa uređuje upravo ovaj slučaj. To što čl. 69 zakona o plaćama ne navodi zakon o pravobranilaštvu među odredbama koje prestaju da se primjenjuju nije od značaja: za lex posterior nije potrebno izričito stavljanje van snage, a spisak ne kaže da je potpun. Odbacivanje se zasniva na tumačenju tabele kao pravila za svako radno mjesto koje navodi; samo ako je cijela tabela jedno opće pravilo, specialis i posterior upućivali bi u suprotnim smjerovima (unsettled_if_one_general_rule)."
+ }
+}

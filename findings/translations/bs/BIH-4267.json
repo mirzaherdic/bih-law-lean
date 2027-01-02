@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4267",
+ "source": {
+  "title": "9db70d5e64037d15",
+  "explanation": "6169686db54c1b1b",
+  "defect.condition.0": "e95f738036a973c5",
+  "defect.why_unsatisfiable.0": "e31af11f9a0123f8"
+ },
+ "text": {
+  "title": "Petnaest dana za ispravku prijave u Županiji Posavskoj (zakon o imovini funkcionera čl. 21 st. 1): rok dat funkcioneru koji je prešutio ili krivotvorio podatke s namjerom da ih prikrije, ako je pogreška bila slučajna",
+  "explanation": "Prema tekstu kako glasi, rok za ispravku pripada funkcioneru koji postupa 'u namjeri da prikrije podatke' i kod kojeg je do pogreške došlo 'slučajno'. Niko nije oboje, pa tako niko nikada ne dobija rok od 15 dana, iako rečenica očito želi poštedjeti poštene greške. Dvojbe, od kojih zavisi nalaz: (1) namjera se možda odnosi samo na 'daje lažne podatke'; tada pravilo ostaje živo za funkcionera koji je slučajno propustio nešto prijaviti. Protiv toga: riječi o namjeri stoje iza zareza i navode i imovinu i poklon, kao i dvije alternative prije njih; (2) sud može rečenicu tumačiti kao dva pravila (novčana kazna za namjeru, rok za slučajnost), na što upućuje njena svrha; (3) čl. 18 st. 3 daje 15 dana od obavijesti Ureda za ispravku materijalnih grešaka i nepotpunih prijava, pa u praksi slučajna pogreška tu ima izlaz. Uredba za neispravne prijave upućuje na ovaj član (čl. 13 st. 3). Zakon se primjenjuje od 1. 1. 2027 (čl. 27); verzija 10/26 kako je objavljena, do 15/26 nije pronađena nijedna izmjena. Pronađeno u MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "defect.condition.0": "u namjeri da prikrije podatke o imovini i poklonu, ima rok od 15 dana da ispravi svoju prijavu ako je došlo do pogreške slučajno",
+  "defect.why_unsatisfiable.0": "rok je dat funkcioneru koji nije prijavio podatke ili je dao lažne podatke, s namjerom prikrivanja, pod uslovom da je do te pogreške došlo slučajno; isto propuštanje ili isti lažni unos ne može biti i namjeran i slučajan"
+ }
+}

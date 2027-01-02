@@ -1,0 +1,15 @@
+{
+ "id": "BIH-0626",
+ "source": {
+  "title": "b7710da529716c4f",
+  "explanation": "6611425fef4eb535",
+  "defect.condition.0": "081eb52506e3bb36",
+  "defect.why_unsatisfiable.0": "2798c5b73d27c407"
+ },
+ "text": {
+  "title": "Prekršaj fizičkog lica koje 'vrši sječu šume suprotno odredbama člana 6. stav 7.' (FBiH Uredba o šumama čl. 56 tač. 3): nakon prenumeracije čl. 6 izmjenom 26/10, st. 7 je žalba protiv rješenja i nikakva sječa ne može biti suprotna njemu",
+  "explanation": "Pronađeno u MH-706. Pandan nalaza BIH-0625 za fizičko lice: čl. 56 tačka 3 propisuje novčanu kaznu od 200 do 1.500 KM za fizičko lice za sječu suprotnu čl. 6 st. 7, a taj stav je, otkako je 26/10 čl. 2 prenumerisao čl. 6 st. 3-7 u 4-8, žalba protiv rješenja (BIH-0624); pravilo o sječi ('Stabla u šumi mogu se sjeći tek poslije izvršene doznake, izrade projekta za izvođenje i obavještavanja …') sada je st. 8. Čitana onako kako je napisana, tačka 3 nema nijedan slučaj primjene; čitana onako kako je zamišljena ('stav 8.'), ona kažnjava sječu prije doznake, projekta i obavještavanja. Tačka 2 istog člana ('vrši sječu bez prethodno izdatog rješenja i doznake (član 6. stav 4.)') opisuje radnju riječima, pa njeno zastarjelo upućivanje ništa ne mijenja i nije evidentirano. Težina niska. Tekst: corpus/fbih/uredba-o-sumama (83/09 s ručno primijenjenim 26/10, 38/10, 60/11). Formalizirano u MH-713 (BihLaw.Findings.Bih0626), isti model kao BIH-0625, za fizičko lice: nikakva sječa nije suprotna čl. 6 st. 7, pa tačka 3 ne važi ni u jednoj situaciji (DeadRule); čitana sa 'stav 8.', ona je primjenjiva (repaired_live). Nezavisna provjera provedena u MH-718 (BihLaw.Findings.Bih0626CrossCheck.defect : DeadRule), napisana na osnovu tvrdnje i čl. 6 i 56 bez prvog modula, na modelu nezavisne provjere za BIH-0625, za fizičko lice. Uslovi (fizičko lice; sječa suprotna čl. 6 st. 7), tumačenje i kontrola ('stav 8.', st8_reading_live) slažu se s prvim modulom, a nezavisna provjera dokazuje da je i tumačenje s otvorenom žalbom mrtvo (defect_appeal). Oba modula napominju da se tačka 2 istog člana poziva na čl. 6 st. 4 prema njegovom broju iz 83/09, ali svoj prekršaj definiše riječima, pa je ona primjenjiva i nije predmet ovog nalaza. Razlike su iste kao za BIH-0625, nijedna ne utiče na rezultat. Nijedna sesija nije pročitala ispravku 33/10 (nenaslovljena 'ISPRAVKU' u popisu akata od 7. 6. 2010, tekst nije slobodno dostupan; corpus/sources/fbih.md, MH-699); 38/10 i 60/11 navode Uredbu bez nje, dakle njome nije izmijenjena nijedna odredba, ali nije poznato da li je ispravila štampani tekst 26/10.",
+  "defect.condition.0": "vrši sječu šume suprotno odredbama člana 6. stav 7.",
+  "defect.why_unsatisfiable.0": "Čl. 6 st. 7 (prema prenumeraciji iz 26/10 čl. 2) daje pravo žalbe protiv rješenja; on ne govori ništa o sječi, pa nikakva sječa koju izvrši fizičko lice nije 'suprotno odredbama člana 6. stav 7.' i prekršaj iz tačke 3 nikada se ne može počiniti. Pravilo o sječi na koje je upućivao u 83/09 sada je st. 8."
+ }
+}

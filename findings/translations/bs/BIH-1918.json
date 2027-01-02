@@ -1,0 +1,15 @@
+{
+ "id": "BIH-1918",
+ "source": {
+  "title": "019089556d3ae950",
+  "explanation": "4b8a3257b4ad25d5",
+  "open_terms.0.decided_by": "00df685f9c30495a",
+  "open_terms.0.why": "48a9ba2e8b97e4ab"
+ },
+ "text": {
+  "title": "Podnesak koji je poštom stigao pogrešnom organu u Zapadnohercegovačkom kantonu: vraća se pošiljaocu (Pravilnik o uredskom poslovanju čl. 43 st. 1) naspram bez odlaganja se dostavlja nadležnom organu (FBiH Zakon o upravnom postupku čl. 65 st. 4)",
+  "explanation": "Ko: organ kantona, grada ili općine koji u svojoj pošti nađe podnesak u upravnoj stvari naslovljen na drugi organ. Prema pravilniku, podnesak se označava i vraća pošiljaocu, ili se dostavlja naslovljenom ako to ne iziskuje značajne troškove; prema zakonu, odmah se dostavlja nadležnom organu, ako je taj organ poznat, a stranka se o tome obavještava. Primjer: općina poštom primi žalbu s kutijama nacrta naslovljenu na nadležno kantonalno ministarstvo. Ako su troškovi daljnjeg dostavljanja značajni, pravilnik ostavlja samo vraćanje, a zakon samo daljnje dostavljanje. Prednost: kantonalni pravilnik naspram federalnog zakona; nijedna odredba ne rješava sukob ovog para. Otvoreni pojam: na organu je da ocijeni da li su troškovi 'značajni'; jedno pismo rijetko će dostići taj prag. Ako troškovi nisu značajni, dostavljanjem nadležnom naslovljenom poštuju se oba propisa (theorem no_collision_when_cheap). Tumačenje: 'vratiti će se … ili ako to ne iziskuje značajne troškove … dostavit će se' može se čitati i kao slobodan izbor vraćanja; pravilnik je tada u sukobu sa zakonom bez obzira na visinu troškova i bez otvorenog pojma, kao dozvola naspram obaveze (theorem choice_conflict). Zakon govori o podnesku za čiji prijem organ nije nadležan, a pravilnik o podnesku naslovljenom na drugo lice; podnesak naslovljen na nadležni organ, a dostavljen trećem, jeste i jedno i drugo. Zapis: documentation/leads/mh-1385-office-work-rulebooks.md. Nezavisna provjera (MH-1741): drugi modul, napisan bez prvog, dokazuje isti sukob na istom otvorenom pojmu, uz iste uslove: naslovljen na drugoga, prispio poštom, podnesak u upravnoj stvari, organ koji ga je primio nije nadležan, a nadležni je poznat. On čl. 43 st. 1 tumači na isti način (vraćanje je uvijek moguće, a daljnje dostavljanje samo bez značajnih troškova) i dokazuje istu kontrolu. Razlike, od kojih nijedna ne otklanja sukob: on izričito navodi da je riječ o organu kojeg obavezuju oba akta; izostavlja oznaku 'Pogrešno dostavljeno' i obavještenje stranci, a oboje se može učiniti šta god se dogodilo s pismom. Dodaje slučaj koji prvi ne dokazuje: ako je pismo naslovljeno na organ koji nije nadležni, pravilnik poznaje samo pošiljaoca i naslovljenog, a zakon samo nadležni organ, pa su ta dva propisa u sukobu bez obzira na visinu troškova i bez otvorenog pojma (theorem conflict_other_addressee).",
+  "open_terms.0.decided_by": "organ koji je primio pošiljku, pod nadzorom kantonalne upravne inspekcije",
+  "open_terms.0.why": "pravilnik ne navodi ni iznos ni kriterije"
+ }
+}

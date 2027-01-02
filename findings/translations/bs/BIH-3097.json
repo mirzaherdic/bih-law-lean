@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3097",
+ "source": {
+  "title": "f18d5b68ec3140a4",
+  "explanation": "0a09729a8093c324",
+  "rejected_reason": "d0877996cfa55264"
+ },
+ "text": {
+  "title": "Novčana kazna za odgovornu osobu imaoca arhivske građe koji je pravno lice, Bosansko-podrinjski kanton: 1.400–2.000, 800–1.400 ili 800–1.000 KM (Zakon o arhivskoj građi čl. 42) naspram 100–1.000 KM za iste radnje (čl. 43 st. 2)",
+  "explanation": "Trag iz MH-2111, o kojem je odlučeno u MH-2133. Čl. 42 propisuje novčanu kaznu za odgovornu osobu stvaraoca ili imaoca registraturne i arhivske građe za radnje navedene u tri grupe (1.400–2.000, 800–1.400, 800–1.000 KM); čl. 43 st. 2 propisuje za odgovornu osobu u pravnom licu novčanu kaznu od 100–1.000 KM za iste radnje. Kada je stvaralac pravno lice, obje odredbe obuhvataju njegovu odgovornu osobu, a za radnje iz čl. 42 st. 1 nijedan iznos kazne ne nalazi se u oba raspona. Radi se o jednom prekršaju, jer čl. 43 st. 2 kažnjava upravo radnje iz čl. 42.",
+  "rejected_reason": "Riješeno pravilom lex specialis, dokazano u Lean-u (MH-2133): BihLaw.Findings.Bih3097.settled (i not_genuine). Za radnje iz čl. 42 st. 1 rasponi se ne dodiruju (u sukobu su), ali čl. 43 st. 2 je posebno pravilo: čl. 42 obuhvata odgovornu osobu svakog stvaraoca ili imaoca, a čl. 43 st. 2 iste radnje koje učini odgovorna osoba kod onog među njima koji je pravno lice. Među stvaraocima iz čl. 2 ima i organa koji nisu pravna lica (općinske službe za upravu, koje su dio općine), pa je čl. 43 st. 2 strogo uži (moreSpecific), a čl. 42 zadržava vlastite slučajeve. Odbacivanje počiva na tome da takvi stvaraoci postoje: kada bi svaki stvaralac koji ima odgovornu osobu bio pravno lice, dvije odredbe imale bi iste uslove i par bi predstavljao stvarni sukob (genuine_if_all_legal_persons)."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-4283",
+ "source": {
+  "title": "5e7a1a4ea2075138",
+  "explanation": "7fcb5c13055541da",
+  "rejected_reason": "bebcb851faeaa116"
+ },
+ "text": {
+  "title": "Zaposlenik srednje škole u Županiji Zapadnohercegovačkoj koji želi prijeći u drugu srednju školu bez natječaja: može to učiniti rješenjem Ministarstva (Zakon o odgoju i obrazovanju u osnovnoj školi čl. 79 st. 1) naspram toga da srednja škola zapošljava bez natječaja samo u navedenim slučajevima, u kojima je prelazak onaj unutar iste škole (Zakon o odgoju i obrazovanju u srednjoj školi čl. 86 st. 1, 4)",
+  "explanation": "Zabilježeno u MH-3024 na tekstu u kojem je čl. 88 zakona o srednjoj školi bio zamijenjen pravilom o prelascima između radnih mjesta u jednoj školi, onako kako je odštampan 11/24 čl. 15. Ispravka u 13/24 (25. 6. 2024, tačka 457) kaže da je novi tekst čl. 88a i da čl. 88 iz 20/17 ostaje (MH-3499): dakle, zakon o srednjoj školi i dalje dozvoljava prelaske iz jedne škole u drugu rješenjem Ministarstva, riječima čl. 79 zakona o osnovnoj školi, a čl. 87 st. 4 i 5 upućuju na pravilo koje je na snazi. Ostaje to da je 11/24 suzio čl. 86 st. 4 tač. d (zapošljavanje bez natječaja) na prelaske u istoj školi, tako da spisak više ne navodi prelazak iz čl. 88. Ispitani primjer: nastavnik zaposlen na neodređeno vrijeme u gimnaziji A, kojem Ministarstvo dozvoljava prelazak na slobodno radno mjesto iste vrste u gimnaziji B. Tekst: 20/17 uz primijenjene 11/24, 13/24 i, za zakon o osnovnoj školi, 17/24 (korpus meta.json).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-3499): BihLaw.Findings.Bih4283.not_genuine (settled, more_specific). Kandidat se zasnivao na čl. 88 onako kako ga je 11/24 pogrešno odštampao; ispravka 13/24 čini taj tekst čl. 88a i ostavlja čl. 88 (prelazak u drugu školu rješenjem Ministarstva) na snazi. Čl. 88 je strogo uži od čl. 86, koji obuhvata svako primanje zaposlenika u radni odnos, unutar istog akta, pa ima prednost i zakon o srednjoj školi ne zabranjuje ono što čl. 79 zakona o osnovnoj školi dozvoljava. To da je čl. 88 posebno pravilo iako čl. 86 st. 4 više ne navodi taj prelazak zaključak je izveden iz njegovog teksta, potkrijepljen čl. 87 st. 4 i 5; to nije izričita odredba. Bez čl. 88 sukob bi bio stvaran (conflict_without_cl88)."
+ }
+}

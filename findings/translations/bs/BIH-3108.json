@@ -1,0 +1,23 @@
+{
+ "id": "BIH-3108",
+ "source": {
+  "title": "798ba032d8106323",
+  "explanation": "6170f2645cc61591",
+  "defect.domain.0": "a8b14b6ce28bb889",
+  "defect.situation.0": "06b53eb3fa1a527c",
+  "defect.searched.0": "b582ec22182f272f",
+  "defect.searched.1": "6ec6b4c792b6ca44",
+  "defect.searched.2": "9d61e40950fbb99e",
+  "defect.not_discretion.0": "df3d0e061602938f"
+ },
+ "text": {
+  "title": "Koliko često se u polugodištu u Srednjobosanskom kantonu može provjeravati nastavni predmet u osnovnoj školi za koji nisu propisane pisane provjere: brojevi postoje samo za predmete sa 35, 70, 105 ili više od 105 sati godišnje (pravilnik o ocjenjivanju učenika osnovne škole 5/10, 7/16, 7/20, čl. 23 st. 3)",
+  "explanation": "Pronađeno u MH-2144 (documentation/leads/mh-2144-sbk-primary-pupil-assessment.md). Isto pravilo kao u BIH-3101 (MH-2137) u kantonalnom pravilniku za srednje škole. Brojevi odgovaraju onima za jedan, dva i tri sata sedmično u 35 nastavnih sedmica (zakon čl. 20 st. 2). U završnom razredu sadržaj se obrađuje u 33 sedmice, pa jedan, dva i tri sata sedmično iznose 33, 66 i 99 sati, a nijedna tačka ih ne obuhvata. Dvojbe: (1) moguće je da se pod tim brojevima misli na jedan, dva i tri sata sedmično; tada je završni razred obuhvaćen po analogiji, a preostaje samo sat i po iz čl. 21 st. 2. (2) Norma je dozvola: izvan navedenog popisa broj može biti slobodan ili takvo provjeravanje nije dozvoljeno. Tekst ne daje odgovor na to koje od toga vrijedi. (3) Za mlađe učenike st. 4 dozvoljava češće provjeravanje, bez navođenja broja. (4) Nastavni planovi i programi (čl. 13 st. 1) nisu u korpusu i moguće je da oni određuju broj. Tekst: pravilnik u hrvatskom izdanju iz primjerka broja 5/10 kojim raspolaže Ministarstvo (nijednu stranicu službenog glasila broj 5/10 nije bilo moguće pročitati), s tim da je projekt primijenio 7/16 i 7/20 iz službenog glasila; zakon u bosanskom izdanju broja 11/01, s tim da je projekt primijenio 17/04, što nije službeni prečišćeni tekst. Čl. 6–12 i 92–99 zakona nedostaju u izvoru, pa nije isključeno da se u njima nalazi neko pravilo.",
+  "defect.domain.0": "koliko često se u jednom polugodištu može provjeravati nastavni predmet za koji nastavnim planom i programom nisu propisani pisani oblici provjeravanja, prema njegovom broju sati godišnje",
+  "defect.situation.0": "nastavni predmet sa dva sata sedmično u završnom razredu: 33 nastavne sedmice (zakon čl. 20 st. 3), 66 sati godišnje; također nastavni predmet sa sat i po sedmično, koji poznaje čl. 21 st. 2, odnosno 52 ili 53 sata u 35 sedmica",
+  "defect.searched.0": "pravilnik čl. 1 do 38 (svi), posebno čl. 10, 13, 21, 22, 23, 24, 26, 27",
+  "defect.searched.1": "Zakon o osnovnoj školi čl. 15, 16, 20 do 25, 43 do 49 (čl. 6 do 12 i 92 do 99 nedostaju u izvoru)",
+  "defect.searched.2": "Okvirni zakon o osnovnom i srednjem obrazovanju čl. 34, 47",
+  "defect.not_discretion.0": "Odredba veže broj za broj sati godišnje i nabraja slučajeve uz 'i to'; nastavniku ili školi ne ostavlja nikakav izbor broja, a nema pravilo za brojeve između navedenih. Čl. 10 i 21 određuju najmanje brojeve, a ne koliko često je provjeravanje dozvoljeno; čl. 13 st. 2 nastavniku prepušta oblike, elemente i kriterije, ali ne i broj."
+ }
+}

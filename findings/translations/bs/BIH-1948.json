@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1948",
+ "source": {
+  "title": "cc26a9e5d61416c1",
+  "explanation": "6c296bc8f05717f3",
+  "rejected_reason": "24aa8dbad9a234a4"
+ },
+ "text": {
+  "title": "Elektronska matična knjiga: upis prepisan 'u istovjetnom tekstu' (pravilnik FBiH o elektronskoj matičnoj knjizi, osnovni tekst 31/22 čl. 38 st. 1) naspram pohrane latiničnim pismom (čl. 92), za upis izvršen ćirilicom",
+  "explanation": "Rođenje je upisano u matičnu knjigu u papirnom obliku na srpskom jeziku ćirilicom, jednim od službenih pisama Federacije (zakon o matičnim knjigama čl. 38; obrasci se štampaju i u toj verziji). Matičar mora prepisati upis u elektronsku matičnu knjigu 'u istovjetnom tekstu', ali se podaci pohranjuju samo latiničnim pismom. Dvojbe: (1) 'istovjetan tekst' može značiti isti sadržaj, a transliteracija ga čuva; (2) čl. 92 možda samo osigurava slova evropskih jezika, kako upućuje njegova zagrada, u kojoj se navodi grčki, a ne isključuje ćirilicu. Tekst: pravilnik je samo 31/22; dopune iz 103/24 nisu u korpusu i mogu ovo promijeniti; zakon o matičnim knjigama je 37/12 sa 80/14. Pronađeno u MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "rejected_reason": "Odbačeno u MH-1403; dokazano u Leanu prema tumačenju koje je prihvaćeno: BihLaw.Findings.Bih1948.not_genuine. Ono što čl. 38 st. 1 zahtijeva da bude istovjetno jesu podaci: čl. 2 st. 1 tač. al verifikacijom naziva provjeru 'istovjetnosti i vjerodostojnosti podataka', čl. 37 st. 4 nepodudaranje objašnjava kao 'različiti podaci', a prema čl. 89 st. 1 izvodi iz istih podataka štampaju se ćirilicom i latinicom, pa pismo nije dio podataka. Ćirilični upis prepisan latiničnim slovima zadovoljava čl. 38 i čl. 92, čak i ako čl. 92 dozvoljava samo latinično pismo. Ovo tumačenje je interpretacija, a ne dokaz, i počiva na 31/22 bez dopuna iz 103/24. Tumačenje koje nije prihvaćeno: 'istovjetan tekst' obuhvata i pismo, što je stvarni sukob za ćirilični upis (genuine_if_script_counts)."
+ }
+}

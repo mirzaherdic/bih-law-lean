@@ -29,6 +29,14 @@ A batch session should never run here; if one does, report `not_deployed` with t
   searchable and filterable (jurisdiction, domain, type, status, scope), with provisions, quotes, sources, proof
   links, snapshot date and a legal-review disclaimer. `scripts/site/build.py` builds it; `.github/workflows/pages.yml`
   deploys it on every push to `main`; `scripts/site/test_site.py` (CI) checks that it prints exactly the findings.
+  It is in two languages from the same data (MH-2644): English at the root, Bosnian at
+  https://mirzaherdic.github.io/bih-law-lean/bs/. The words of the page are in `scripts/site/text.py`; the Bosnian text
+  of the findings is in `findings/translations/bs/`, one file per finding, with a fingerprint of the English it was made
+  from. When the English changes, that part is stale: the Bosnian page then says the translation is pending and never
+  shows English in its place. `python3 scripts/site/translate.py --changed` renews a branch's findings (the delivery
+  skill runs it), `--all` every missing or stale one; `python3 scripts/site/translations.py --json` is the coverage
+  report. Translations are machine-made and checked mechanically (numbers, articles, quotes, leftover English); no
+  lawyer has reviewed them, and the page says so.
   The domain is the main one of each cited act's `domains.json` (`corpus/README.md`; checked by
   `scripts/corpus/legal_domains.py check`, MH-955).
 - `findings/findings.json`: the machine-readable findings, generated from one file per finding in `findings/records/`

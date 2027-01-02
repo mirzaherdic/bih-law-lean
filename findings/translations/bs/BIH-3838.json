@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3838",
+ "source": {
+  "title": "efe515169928a9ff",
+  "explanation": "b2652754b2a08481",
+  "rejected_reason": "6678340c43c0634e"
+ },
+ "text": {
+  "title": "Neto dobit od investicione imovine samostalnog preduzetnika u RS-u: dodaje se na poresku osnovicu iz poslovne djelatnosti i oporezuje po stopi od 10% (Zakon o porezu na dohodak čl. 40 st. 3, čl. 4 st. 2), a ujedno je kapitalni dobitak koji se oporezuje po stopi od 13% (čl. 4 st. 3)",
+  "explanation": "Situacija: preduzetnik prodaje udjele koje drži kao investiciju i ostvaruje dobit od 20.000 KM. Čl. 40 st. 3 dodaje dobit na osnovicu djelatnosti, koja se oporezuje po stopi od 10% (2.000 KM); čl. 4 st. 3 oporezuje kapitalne dobitke (čl. 3 st. 1 t. 5, čl. 36 st. 1 t. 4) po stopi od 13% (2.600 KM). Dok 119/21 čl. 1 nije izmijenio čl. 4, stopa je bila jedna, 10%, i osnovica nije bila od značaja. Dvojbe: (1) čl. 40 st. 3 je uže pravilo o osnovici, a čl. 4 kasnije pravilo o stopama; ako se čitaju zajedno, dobit bi se mogla dodati na osnovicu poslovne djelatnosti i ipak oporezovati po stopi od 13%, ali čl. 4 st. 2 ima jednu stopu za dohodak od djelatnosti; (2) čl. 40 st. 3 ne govori ništa o stopi, pa sukob počiva na tome da se riječi 'dodaje se na poresku osnovicu iz poslovne djelatnosti' tumače tako da vode do stope za tu osnovicu. Nađeno u MH-77 (documentation/leads/mh-77-tax.md).",
+  "rejected_reason": "Riješeno putem lex specialis unutar akta, dokazano u Leanu (MH-2580): BihLaw.Findings.Bih3838.settled, not_genuine. Čl. 40 st. 3 govori o jednoj vrsti kapitalnog dobitka (od investicione imovine) jedne vrste poreskog obveznika (s osnovicom iz poslovne djelatnosti) i određuje gdje se on oporezuje: u toj osnovici, po stopi iz čl. 4 st. 2 (10 %). Čl. 4 st. 3 sadrži stopu za kapitalne dobitke uopće (13 %); svaki slučaj iz prve odredbe jeste slučaj iz druge, a obrnuto ne vrijedi. Kad bi se dobit ipak oporezivala po stopi od 13 %, njeno dodavanje na osnovicu poslovne djelatnosti ne bi imalo nikakvog učinka, dok čl. 4 st. 3 i dalje obuhvata dobitke od nepokretnosti i dobitke svih koji nemaju poslovnu djelatnost. To je zaključak izveden iz strukture akta, a ne iz neke izričite odredbe. 119/21, kojim je stopa podijeljena, ostavio je čl. 40 kakav je bio; odredbe jednog akta ne rangiraju se prema svojim datumima. Tumačenja koja nisu prihvaćena: ako se porede samo dvije stope, bez čl. 40 st. 3 kao pravila koje uvodi dobit, uslovi se ukrštaju i sukob je stvaran (conflict_if_rates_alone), ali se time izostavljaju riječi koje izdvajaju tu dobit; ako je čl. 40 st. 3 pravilo samo o osnovici i ne govori ništa o stopi, ništa nije u sukobu."
+ }
+}

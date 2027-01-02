@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2931",
+ "source": {
+  "title": "1f327b861990b23c",
+  "explanation": "fbeb948eb361f888",
+  "defect.condition.0": "e25b6eb5562baa9b",
+  "defect.why_unsatisfiable.0": "fef7abf7a7f5b4d0"
+ },
+ "text": {
+  "title": "Novčana kazna za neprijavljivanje nabavke municije u propisanom roku u Bosansko-podrinjskom kantonu: takva obaveza ni rok nisu propisani (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. e, čl. 76 st. 1 tač. e, čl. 24)",
+  "explanation": "Ko: vlasnik koji kupuje municiju i policija. Drugi dio tač. e u čl. 74 i 76 propisuje novčanu kaznu za kupca koji 'u propisanom roku ne prijavi nabavku municije' i poziva se na čl. 24. Čl. 24 ne propisuje ni obavezu prijavljivanja ni rok; jedina prijava je prijava trgovca (čl. 60 st. 2), za koju je propisana posebna novčana kazna (čl. 76 st. 1 tač. aa). Prema tome, niko ne može propustiti propisani rok. Tvrdnja je ograničena na taj dio; prvi dio (municija bez isprave) funkcioniše. Dvojbe: takav rok mogao bi biti propisan podzakonskim aktom (čl. 70 st. 1 predviđa vođenje evidencije 'prijavi nabavke municije'), iako se nijedan od podzakonskih akata koje zahtijeva čl. 78 ne odnosi na to, a za obavezu čije je kršenje zaprijećeno novčanom kaznom potreban je zakonski osnov; ova tačka možda je ostatak ranijeg teksta koji je sadržavao tu obavezu. Sarajevski zakon propisuje tu obavezu i rok od osam dana (čl. 25 st. 2).",
+  "defect.condition.0": "у прописаном року не пријави набавку муниције",
+  "defect.why_unsatisfiable.0": "Ni čl. 24, na koji se poziva, ni ostatak akta ne propisuju rok u kojem kupac mora prijaviti nabavku municije, pa se nijedna nabavka ne može prijaviti izvan tog roka."
+ }
+}

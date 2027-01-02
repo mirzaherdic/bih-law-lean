@@ -1,0 +1,25 @@
+{
+ "id": "BIH-4505",
+ "source": {
+  "title": "6ab7ccae41bee96f",
+  "explanation": "e818acdd63895cf5",
+  "defect.domain.0": "d18d09797dbc923c",
+  "defect.situation.0": "116c02ce560067d4",
+  "defect.searched.0": "13a9e500ef8b2753",
+  "defect.searched.1": "92f9e23fddf6adcd",
+  "defect.searched.2": "fef003e116fd89c9",
+  "defect.searched.3": "c19bd62a932fc16c",
+  "defect.not_discretion.0": "daa788ddaccdac08"
+ },
+ "text": {
+  "title": "Dijete na inzulinu jednom ili dva puta dnevno, koje nije na intenziviranoj terapiji, Kanton Sarajevo: uredba priznaje trake za mjerenje šećera u krvi 'u skladu s Listom' (Uredba 22/20 čl. 54 st. 1), ali određuje količine samo za osobe starije od 18 godina (čl. 54 st. 2 a, Lista E 5 red 4), a senzor je predviđen samo za intenziviranu terapiju (čl. 57 st. 1)",
+  "explanation": "Lista istom djetetu daje sam aparat za mjerenje (E 5 red 3 ima rok upotrebe za dobne skupine mlađe od 18 godina), ali mu ne daje trake za taj aparat. Lista od 2020. ograničava trake na osobe starije od 18 godina, a čl. 54 st. 2 od 48/22 i 21/23 određuje količine samo za njih. Raspored ks-ums-54 (BihLaw.Discovery.KsUms54) nalazi prazninu za svakog osiguranika koji nije stariji od 18 godina i nije na intenziviranoj terapiji, bilo kojeg tipa, i ni za koga drugog; gdje se trake i senzor susreću, čl. 57 st. 2 je posebno pravilo. Dvojbe: (1) čl. 54 st. 1 može se tumačiti kao pravo svakog osiguranika na inzulinu, pri čemu Lista tada šuti samo o količini, koju upisuje ljekar; (2) u praksi su djeca s dijabetesom tipa 1 na intenziviranoj terapiji i dobijaju senzor, pa slučaj može biti rijedak; (3) ako se tumači strogo, Lista djeci uskraćuje trake, i slučaj je tada sukob čl. 54 st. 1 s Listom. Zapis: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "defect.domain.0": "obim, uslovi i način na koji osigurane osobe kantona ostvaruju prava na medicinska pomagala na teret obaveznog zdravstvenog osiguranja",
+  "defect.situation.0": "dijete od deset godina s dijabetesom koje uzima inzulin jednom dnevno, nije na intenziviranoj terapiji i ima aparat za mjerenje: ništa ne kaže koliko traka dijete dobija niti da ih ne dobija nijednu",
+  "defect.searched.0": "Uredba 22/20 čl. 1 do 7 i 53 do 58, s izmjenama zaključno s 39/26",
+  "defect.searched.1": "Lista E grupa 5, svaki red i napomene (red 4: samo stariji od 18 godina, bez roka u kolonama za djecu)",
+  "defect.searched.2": "FBiH Zakon o zdravstvenom osiguranju čl. 33 (obim se utvrđuje kantonalnim propisima)",
+  "defect.searched.3": "Odluka FBiH o osnovnom paketu zdravstvenih prava (njen prilog s pomagalima nije u korpusu)",
+  "defect.not_discretion.0": "Čl. 54 st. 1 govori o pravu koje se odobrava, a količinu prepušta Listi, koja za djecu šuti. Čl. 7 dozvoljava direktoru da, u okviru raspoloživih sredstava, odobri pomagala koja uredba ne predviđa; trake su predviđene. Nijedno supsidijarno pravilo ne određuje količinu."
+ }
+}

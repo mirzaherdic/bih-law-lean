@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3607",
+ "source": {
+  "title": "ad2fc30064f523ec",
+  "explanation": "15d58d3d59a440ec",
+  "rejected_reason": "f84e3503e90ad60c"
+ },
+ "text": {
+  "title": "Plaća sudije suda u Brčkom nakon disciplinske mjere: može se umanjiti do 50 posto na period do godinu dana (Zakon o VSTV čl. 58 st. 1 tač. c) naspram toga da se ne može umanjiti tokom mandata (Zakon o sudovima Brčko distrikta čl. 72 st. 3)",
+  "explanation": "Ko: sudija suda u Brčkom za kojeg je utvrđeno da je odgovoran za disciplinski prekršaj i onaj ko isplaćuje plaću. Primjer: disciplinska komisija Vijeća umanji plaću za 30 posto na period od šest mjeseci. Državni zakon dozvoljava to umanjenje; zakon Distrikta zabranjuje svako umanjenje tokom mandata i ne predviđa nikakav izuzetak. Čl. 58 izmijenjen je sa 63/23 (2023), nakon donošenja zakona Distrikta. Čl. 81 st. 1 državnog zakona (obustava isplate plaće nakon prvostepene osuđujuće presude) dolazi u sukob s istom zabranom. Prednost: zakoni Distrikta moraju biti u skladu sa zakonima BiH (Statut čl. 1 st. 4). Nadjačavanje: čl. 93 državnog zakona stavlja van snage odredbe zakona entitetâ i Distrikta koje s njim nisu u skladu i riješio bi sukob ovog para odredaba u korist državnog zakona; međutim, zakon o sudovima je kasniji (2007), a čl. 93 govori o zakonima koji su na snazi i koje treba uskladiti, pa je otvoreno da li on doseže do kasnijeg zakona. Dvojba: čl. 72 st. 3 može se tumačiti kao garancija u odnosu na zakonodavca i Vladu, a ne u odnosu na disciplinsku mjeru; njegov tekst ne pravi takvu razliku. Sličan slučaj: BIH-1817 (ustav jednog kantona naspram Ustava Federacije). Tekst državnog zakona: neslužbeni prečišćeni tekst Parlamentarne skupštine (vidjeti njegov meta.json). Zapis: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "rejected_reason": "Nema sukoba, dokazano u MH-2439: BihLaw.Findings.Bih3607.not_genuine. Sam zakon o sudovima pod naslovom 'Primjena drugih propisa' (čl. 38 st. 1) kaže da je 'disciplinska odgovornost sudija' propisana državnim zakonom o Vijeću, a i pritužbe upućuje tamo (čl. 68 st. 1). Njegov čl. 72 st. 3 tumači se zajedno s tim upućivanjem: on ne doseže do disciplinske mjere Vijeća, a zadržava zabranu svakog drugog umanjenja plaće (general_cut_banned). Ovo je zaključak izveden iz naslova i teksta čl. 38, a ne klauzula 'osim ako'; pretraga kojom je pronađen kandidat nije uzela u obzir taj član. Bez tog upućivanja sukob bi bio stvaran (conflict_without_reference). Na BIH-1817 ovo ne utječe: ustav tog kantona nema nijedne riječi o disciplini."
+ }
+}

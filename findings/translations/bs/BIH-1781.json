@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1781",
+ "source": {
+  "title": "3d91d7a809de200e",
+  "explanation": "91329d91f58f7e5c",
+  "rejected_reason": "77ed8f64f81c8d48",
+  "defect.situation.0": "3d2d25c0e02904de",
+  "defect.why_impossible.0": "5679f08bb431a441"
+ },
+ "text": {
+  "title": "Prekršajni nalog mora sadržavati datum dostave 'kao što je određeno u članu 56. stav (3)' (FBiH Zakon o prekršajima čl. 55 st. 1 tač. 5): kod dostave poštom taj datum je nepoznat u trenutku izdavanja naloga, a st. 3 više ne postoji",
+  "explanation": "Čl. 56 st. 3 ranije je utvrđivao datum dostave putem pretpostavke (Ustavni sud BiH utvrdio je da njegovi dijelovi nisu u skladu s Ustavom, U-18/22), a 19/25 ga je uklonio. Nalog i dalje mora navesti datum dostave. Kada se dostavlja poštom, datum zavisi od toga kada primalac primi pismo, pa ga organ koji izdaje nalog ne može upisati u nalog koji šalje. Dvojbe: (1) datum se može upisati na primjerak koji zadržava organ, ili pri dostavi; (2) kod lične dostave obaveza se može ispuniti. Tekst: 63/14 s 19/25 iz Vladinog registra. Pronađeno u MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "rejected_reason": "Obaveza se može ispuniti, što je dokazano u Leanu (MH-1286): BihLaw.Findings.Bih1781.not_defect (¬ ImpossibleDuty). Kandidat je dostavu poštom uzeo kao zadanu, ali čl. 56 st. 2 dopušta organu da svaki nalog dostavi lično ili poštom. Ako se uruči lično, nalog može navesti taj dan, čak i ako datum mora stajati u njemu kada napusti organ. Obaveza koja isključuje jedan od dva načina otvorena adresatu nije nemoguća. Da je pošta jedini način, to tumačenje bi je učinilo nemogućom (impossible_if_only_post); ako se datum može upisati pri dostavi, na izvornik koji zadržava organ (čl. 56 st. 1), i pošta je dovoljna (post_does_if_entered_on_delivery). Upućivanje na uklonjeni čl. 56 st. 3 ostaje evidentirano kao LINT-00164.",
+  "defect.situation.0": "nalog izdat nakon stupanja na snagu 19/25 i dostavljen licu poštom",
+  "defect.why_impossible.0": "datum dostave poštom poznat je tek nakon što je nalog izdat i poslan, a pravilo koje je datum unaprijed utvrđivalo (čl. 56 st. 3) više ne postoji"
+ }
+}

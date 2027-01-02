@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2142",
+ "source": {
+  "title": "d4ab93b5ca4f5aef",
+  "explanation": "27c02341dcf83426",
+  "rejected_reason": "9c49aa79bc75f580"
+ },
+ "text": {
+  "title": "Osumnjičeni ili srodnik koji odbije predati računar ili telefon: može biti kažnjen prema čl. 79 st. 5 (FBiH Zakon o krivičnom postupku čl. 65 st. 2) naspram toga da se mjere iz čl. 79 st. 5 ne smiju primijeniti prema osumnjičenom, optuženom ni osobama oslobođenim dužnosti svjedočenja (čl. 79 st. 9)",
+  "explanation": "Ko: sud. Primjer: pri pretresanju stana osumnjičenog (čl. 65 st. 1 osumnjičenog navodi na prvom mjestu) osumnjičeni odbije predati telefon. Čl. 65 st. 2 dozvoljava sudu da kazni 'osoba koja odbije njihovu predaju', dakle svakog korisnika uređaja; čl. 79 st. 9 zabranjuje istu mjeru prema osumnjičenom, optuženom i osobama oslobođenim dužnosti svjedočenja. Dvojbe: (1) čl. 65 st. 2 upućuje na 'odredba člana 79. stav (5)', a to upućivanje može se tumačiti tako da preuzima čl. 79 zajedno s izuzetkom iz st. 9, što je vjerovatno tumačenje; (2) prema drugom tumačenju, čl. 65 st. 2 je posebno pravilo za uređaje pronađene pri pretresanju. Tekst ne kaže koje je od toga dvoga. Pronađeno u MH-1298 (documentation/screening/mh-1298.json).",
+  "rejected_reason": "Čl. 65 st. 2 preuzima izuzeće iz čl. 79 st. 9, što je dokazano u Leanu (MH-1590): BihLaw.Findings.Bih2142.not_genuine, pri čemu je st. 9 izuzetak od ovlaštenja za kažnjavanje. Čl. 65 st. 2 nema vlastitu kaznu; on upućuje na 'odredba člana 79. stav (5)', pa je ono što se izriče 'mjera iz st. 5', a st. 9 određuje prema kome se te mjere ne mogu koristiti, bez obzira na to koji član do njih dovodi. St. 5 formulisan je jednako široko ('Osoba koja ih odbije predati'), pa riječ 'osoba' u čl. 65 ne pokazuje želju da se obuhvati osumnjičeni, a st. 9 navodi i st. 6, podatke u računaru, dakle uređaji su uzeti u obzir. Prema drugim korisnicima ovlaštenje ostaje (other_user_punishable). Čl. 65 st. 2 bio bi u sukobu sa st. 9 samo kao samostalno ovlaštenje pored čl. 79 (conflict_if_own_power), a nijedna njegova riječ to ne kaže. Obaveza osumnjičenog da objasni kako se uređaj koristi je drugi par (BIH-2143)."
+ }
+}

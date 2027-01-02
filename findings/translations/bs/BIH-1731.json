@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1731",
+ "source": {
+  "title": "18b5cc5876a58328",
+  "explanation": "ce768a1c25fb3b0d",
+  "rejected_reason": "15db4e39c95179fb"
+ },
+ "text": {
+  "title": "Korištenje putne isprave druge osobe na granici: novčana kazna od 300–500 KM (državni Zakon o putnim ispravama čl. 25b st. 1 tač. 1) naspram 100–500 KM (državni Zakon o graničnoj kontroli čl. 80 st. 3)",
+  "explanation": "Osoba pokušava preći granicu s pasošem srodnika. Zakon o graničnoj kontroli kažnjava prelazak bez važeće isprave 'izdate na njegovo ime' i dopušta novčanu kaznu od 150 KM; Zakon o putnim ispravama ne dopušta manje od 300 KM. Područja primjene se ukrštaju: pasoš druge osobe može se koristiti i drugdje, a ne samo na granici, a osoba može preći granicu i bez ikakvog pasoša. Zakon o graničnoj kontroli je kasniji (7/25), pa bi mu posterior išao u prilog, ali ranije pravilo je preciznije za ovu radnju. Dvojbe: (1) novčana kazna od 300–500 KM zadovoljava oba pravila (kao u BIH-1688); (2) moguće je da se radi o dva odvojena prekršaja, za koje se zajedno izriče novčana kazna; MH-1161 to ispituje; (3) ako se područja primjene samo ukrštaju, posterior sam po sebi može riješiti ovaj par u korist kasnijeg zakona, o čemu formalizacija mora odlučiti. Tekst: 4/97 s izmjenama i dopunama primijenjenim u korpusu (nema službenog prečišćenog teksta); stavovi se broje prema položaju. Pronađeno u MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1270): BihLaw.Findings.Bih1731.not_genuine (i no_collision, honours_all). Dvije novčane kazne kažnjavaju kršenja različitih pravila: Zakon o putnim ispravama zabranjuje korištenje isprave izdate drugoj osobi, gdje god se ona koristila (čl. 8 st. 1), a Zakon o graničnoj kontroli zabranjuje prelazak granice bez vlastite važeće isprave (čl. 9 st. 2). Svako od njih može se prekršiti a da se ne prekrši drugo (each_without_the_other). Ko prelazi granicu s pasošem srodnika, jednom radnjom čini dva prekršaja, a prema državnom Zakonu o prekršajima čl. 21 za svaki se utvrđuje novčana kazna u njegovom vlastitom rasponu i izriče se jedna jedinstvena: utvrđenih 300 KM i 150 KM, uz izrečenih 400 KM, poštuje sve odredbe (docs/method/conflicts.md, 'Dvije tačke koje kažnjavaju povrede različitih pravila'). Ako bi sud smatrao da se radi o jednom prekršaju, iznos od 150 KM bi ih razdvajao, ali se uslovi ukrštaju, pa lex specialis ne daje odgovor i prednost ima kasniji Zakon o graničnoj kontroli (settled_if_one, not_genuine_if_one). Nema stvarnog sukoba ni po jednom od dva tumačenja."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "BIH-1566",
+ "source": {
+  "title": "a46f927500cc3646",
+  "explanation": "1548745cd97daeff"
+ },
+ "text": {
+  "title": "Broj zastupnika u Skupštini Zapadnohercegovačkog kantona: 23 (Ustav Županije Zapadnohercegovačke čl. 19) naspram 25 do 30 u kantonu sa 75,000 do 200,000 registrovanih birača (Izborni zakon BiH čl. 13.3 tač. 2)",
+  "explanation": "Pronađeno u MH-1075 (documentation/leads/mh-1075-zzh-constitution-appointments.md); dokazano jednom u MH-1084. Adresat: organi koji raspisuju i provode izbor Skupštine. Kantonalni Ustav utvrđuje 23 zastupnika bez obzira na broj birača; državni zakon zahtijeva 25 do 30 kada kanton ima 75,000 registrovanih birača. Broj birača provjeren je 2026-12-24 u servisu rezultata Centralne izborne komisije (www.izbori.ba/api_2018): 72,947 na općim izborima 2018. godine i 74,553 na onima iz 2022. godine, tako da su se obje odredbe mogle ispuniti; 75,939 na lokalnim izborima 2024. godine, kao zbir četiri općine (Posušje 15,081, Grude 13,842, Široki Brijeg 23,890, Ljubuški 23,126), što je primjer. Za opće izbore 4. 10. 2026 mediji navode 76,815 registrovanih birača i 23 mandata (posusje.net i ljportal.com, preliminarni rezultati); vlastiti podatak Komisije za 2026. godinu nije se mogao pročitati. Ispod 75,000 birača 23 mandata ispunjavaju obje odredbe (no_collision_below). Izborni zakon ne kaže na koji se dan birači broje; sukob iz teorema postoji za svaki broj u tom rasponu (collide_in_band). Prednost: različiti pravni poreci, nijedna odredba ne ustupa. Tekst kantonalnog Ustava: tekst iz 1996. godine sa njegova 52 amandmana primijenjena u korpusu (nema službenog prečišćenog teksta). Nezavisna provjera u MH-1432 (BihLaw.Findings.Bih1566CrossCheck.conflict): ponovo dokazano za svaki broj registrovanih birača od 75,000 do 200,000 (conflict_iff: tačno tu), sa 80,000 kao primjerom. Uslovi su isti u oba modula: nikakvi za čl. 19, raspon sa obje granice za čl. 13.3 tač. 2, uključujući 25 i 30. Jedina razlika je primjer: prvi modul uzima birački spisak iz 2024. godine (75,939), koji nezavisna provjera nije imala, jer korpus ne sadrži nijedan brojčani podatak; ona nije ponovo tražila te podatke. Da li slučaj postoji na određenim izborima jeste činjenica, broj birača, a ne pitanje tumačenja; ispod 75,000 oba modula dokazuju da ništa nije u sukobu. Potvrđen u MH-1432."
+ }
+}

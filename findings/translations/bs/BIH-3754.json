@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3754",
+ "source": {
+  "title": "d276b47527f6a085",
+  "explanation": "1e929030bd35d087",
+  "rejected_reason": "3435dfb4831cbbef"
+ },
+ "text": {
+  "title": "Posljednji dan do kojeg kantonalna skupština treba izabrati svoje delegate u Dom naroda Federacije kada su rezultati potvrđeni u mjesecu od 31 dan: 31. dan nakon potvrđivanja, jedan mjesec (Izborni zakon BiH čl. 10.13 st. 1) naspram 30. dana (Ustav Federacije BiH čl. IV.A.10 kako je utvrđen Amandmanom CXIII)",
+  "explanation": "Nađeno u MH-2357 (documentation/leads/mh-2357-constitutions.md). Adresat: kantonalna skupština i Centralna izborna komisija, koja preraspodjeljuje mjesta skupštine koja kasni (čl. 10.13 st. 2, 10.16). Primjer: rezultati potvrđeni 30. oktobra. Jedan mjesec ističe 30. novembra, 31. dan; trideset dana ističe 29. novembra. Skupština koja izbor izvrši 30. novembra postupila je u roku prema zakonu, a sa zakašnjenjem prema Ustavu, i njena se mjesta prema prvom trebaju preraspodijeliti, a prema drugom ne.  Izborom do 30. dana zadovoljavaju se oba propisa, tako da je sukob u posljedici 31. dana. Dvojba: 'mjesec dana' možda se neprecizno koristi za trideset dana; čl. 9.12b istog zakona propisuje 30 dana za Dom naroda BiH. Kantonalna skupština koja do tada još nije sazvana mora se prvo sazvati. Sesija potvrđivanja (MH-2476): odbačen.",
+  "rejected_reason": "Nema sukoba, što je dokazano u Leanu (MH-2476): BihLaw.Findings.Bih3754.not_genuine. Obje odredbe su obaveze da se izbor izvrši do posljednjeg dana, a izborom do ranijeg dana poštuju se obje; rok za izvršenje obaveze nije dozvola da se on iskoristi u cijelosti naspram kraćeg roka (kao u BIH-0845 i BIH-2554). To vrijedi bez obzira na to šta 'mjesec dana' znači. Tumači se kao kalendarski mjesec: izborni zakon u susjednim rokovima piše '30 dana' (čl. 5.32, 9.12b, 9.13), a 'mjesec dana' samo u čl. 10.13 i 11.15, pa su za rezultate potvrđene 30. oktobra posljednji dani 30. i 29. novembar (last_days). Ni posljedica izbora izvršenog 31. dana nije u sukobu: Amandman CXIII sam ne preraspodjeljuje mjesta, nego predviđa da se zakonom utvrdi način na koji se to čini ('Zakonom će se precizirati način preraspodjele'). Ako se tumači kao naredba da se izvrši preraspodjela, bio bi u sukobu s čl. 10.13 st. 2 a contrario (conflict_if_constitution_reallots), i to samo uz kalendarski mjesec (no_conflict_if_month_is_thirty_days). Ono što preostaje jeste da zakon ne propisuje posljedicu za 31. dan: nepotpuno provođenje amandmana."
+ }
+}

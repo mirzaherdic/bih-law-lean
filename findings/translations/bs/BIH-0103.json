@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0103",
+ "source": {
+  "title": "e4f74940cc6753d3",
+  "explanation": "90945d7ee07e411a",
+  "rejected_reason": "d46cc8d50734fc5c"
+ },
+ "text": {
+  "title": "Poslovna politika banke: nadzorni odbor utvrđuje njen prijedlog i dostavlja ga skupštini na konačno usvajanje (ZoB čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3) naspram toga da je donosi nadzorni odbor (Odluka o sistemu internog upravljanja čl. 71 st. 1)",
+  "explanation": "Nadzorni odbor banke donosi godišnju poslovnu politiku i ne iznosi je pred skupštinu. Prema odluci Agencije o upravljanju (čl. 71, s naslovom 'Usvajanje poslovne politike banke'), upravo tako se poslovna politika usvaja; prema zakonu nadzorni odbor samo utvrđuje prijedlog i dostavlja ga skupštini 'na konačno usvajanje' (čl. 55 tač. d; skupština o tome odlučuje prema čl. 45 st. 1 tač. s i ne može prenijeti svoje nadležnosti, st. 3), pa politici nedostaje konačno usvajanje. Izmjenama 22/25 u čl. 55 promijenjena je samo tač. m; odluka (39/21, izmijenjena 35/25) donesena je nakon teksta kojem proturječi. Dvojba: ako se 'donosi' tumači kao 'usvaja njen prijedlog', dva teksta mogu se čitati zajedno. Podzakonski akt naspram zakona: neriješeno. Tekst: Zakon o bankama kako je ponovo sastavljen u corpus/ (27/17, na koji su 22/25 i 59/26 primijenjeni putem scripts/corpus/banking.py; nema službenog prečišćenog teksta). Odbačen u MH-332: vidjeti rejected_reason (riječ 'donosi' u odluci ne isključuje dostavljanje skupštini; ako se učini i jedno i drugo, poštuju se oba teksta).",
+  "rejected_reason": "Dokazano u Leanu (MH-332): BihLaw.Findings.Bih0103.compatible. Ako se čl. 71 st. 1 odluke ('Nadzorni odbor banke donosi poslovnu politiku banke, prethodno procjenjujući da li ista omogućava provođenje poslovne strategije banke') tumači kao konačno usvajanje od strane nadzornog odbora, on bi bio u sukobu s čl. 55 tač. d zakona (literal_collides, literal_genuine bilježe to tumačenje). Međutim, odluka ne govori ništa o skupštini: ona zahtijeva da odbor usvoji politiku nakon što je procijeni u odnosu na strategiju, ne naziva taj akt konačnim niti isključuje dostavljanje koje zakon zahtijeva, propisuje 'minimalni zahtjevi' (čl. 1 st. 1) i pitanja koja uređuju drugi propisi prepušta tim propisima (čl. 1 st. 5). Odbor koji procijeni i usvoji politiku te je dostavi skupštini, koja je usvaja 'na konačno usvajanje' (čl. 55 tač. d, čl. 45 st. 1 tač. s, st. 3), poštuje oba teksta u svakoj situaciji. Formulacije se razlikuju ('donosi' naspram 'utvrđuje prijedlog'); norme nisu u sukobu."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "BIH-0372",
+ "source": {
+  "title": "4da99018985ede67",
+  "explanation": "f9963aed6d4e8ee4",
+  "rejected_reason": "98a148a363dd4dcb",
+  "defect.condition.0": "cea72f7f017448df",
+  "defect.why_unsatisfiable.0": "26248a83590f66ab"
+ },
+ "text": {
+  "title": "Ustanove sa sjedištem izvan Distrikta koje su u njemu organizirale studij prije stupanja na snagu Zakona o visokom obrazovanju: obaveza podnošenja zahtjeva za dozvolu (Brčko Zakon o visokom obrazovanju čl. 161 st. 1) čiju primjenu st. 4 isključuje za ustanove koje su organizirale studij prije zakona 30/09",
+  "explanation": "Sačinjeno kao odbačeno (trag 3 iz mh-144-education.md, Brčko Zakon o visokom obrazovanju čl. 68–164). Adresat: visokoškolske ustanove sa sjedištem izvan Distrikta (u entitetima) koje su organizovale studij u Distriktu. Šta kažu odredbe: st. 1 obavezuje takvu ustanovu, ako je organizovala studij 'prije stupanja na snagu Zakona o visokom obrazovanju', da podnese zahtjev za licencu Distrikta (postupak iz čl. 36, st. 2). St. 4 kaže da se 'Stav 1 ovog člana neće se primjenjivati' na one koje su organizovale studij prije nego što je zakon 30/09 stupio na snagu (24. oktobra 2009). Prema st. 5, te ustanove podnose dokaz da su njihove matične ustanove licencirane, na osnovu čega se upisuju u registar Distrikta. Čitan zajedno sa st. 3, koji zakon 30/09 imenuje kao 'Zakon o visokom obrazovanju', st. 4 uklanja svaki slučaj koji obuhvata st. 1. Tekst: prečišćeni tekst ne označava kojom su izmjenom uneseni st. 4–5. Tekst: službeni prečišćeni tekst koji je utvrdila Zakonodavna komisija Skupštine (Službeni glasnik Brčko distrikta BiH 21/24), a koji objedinjuje izvorni zakon (na snazi od 24. oktobra 2009) i izmjene i dopune koje su na snazi od 17. jula 2018, 8. maja 2020. i 20. decembra 2022 (čl. 164), sa zakonom o izmjenama i dopunama 4/26 ručno unesenim u korpusu (čl. 12 tač. d, čl. 13 tač. d, čl. 14 st. 1 tač. e, čl. 35 st. 5, novi čl. 35a), kako je zabilježeno u meta.json. U corpus/ nema nijednog provedbenog podzakonskog akta ovog zakona.",
+  "rejected_reason": "Nije mrtvo pravilo i nema sukoba (nije dokazano; odbačeno tekstualnim obrazloženjem). Uslovi iz st. 1 mogu biti ispunjeni: ustanova sa sjedištem u entitetu koja je organizirala studij u Brčkom prije oktobra 2009. ispunjava ih. Slučaj uklanja samo izuzetak iz st. 4, a docs/method.md ('Nedostaci koji nisu sukobi', deadRule_exceptions) kaže da pravilo koje isprazne samo izuzeci nije mrtvo pravilo. Ni st. 1 i st. 4 nisu u sukobu: st. 4 izričito isključuje primjenu st. 1 ('Stav 1 ovog člana neće se primjenjivati'). St. 5 nameće drugačiju obavezu (dostaviti dokaz o dozvoli matične ustanove), koju izuzete ustanove mogu ispuniti. Prema drugom tumačenju, da je 'Zakon o visokom obrazovanju' u st. 1 zakon kako je izmijenjen 2018–2022, st. 1 i dalje obuhvata ustanove koje su počele s radom između 2009. i izmjene, i opet ništa nije u sukobu. Vjerovatni historijat (st. 4–5 dodani izmjenom kako bi zamijenili obavezu iz st. 1 za najstarije ustanove) najviše je nomotehničko pitanje za scripts/lint.",
+  "defect.condition.0": "prije stupanja na snagu Zakona o visokom obrazovanju",
+  "defect.why_unsatisfiable.0": "Ako je 'Zakon o visokom obrazovanju' u st. 1 zakon 30/09 (st. 3 ga tako naziva), svaka ustanova koju st. 1 obavezuje jeste ustanova koju st. 4 izuzima, pa st. 1 nikada ne nameće svoju obavezu."
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3826",
+ "source": {
+  "title": "a8714832b2f62964",
+  "explanation": "b16c6846bb2f9524",
+  "defect.situation.0": "dbbf5334c254fd2d",
+  "defect.why_impossible.0": "6ea9ba324aa794f1"
+ },
+ "text": {
+  "title": "Zdravstvena ustanova treba predložiti produženje 15 dana prije isteka prisilnog smještaja (FBiH Zakon o zaštiti osoba sa duševnim smetnjama čl. 34 st. 1), dok sud može odrediti bilo koje trajanje do šest mjeseci (čl. 33 st. 1): kod trajanja kraćeg od 15 dana taj dan pada prije rješenja",
+  "explanation": "Pronađeno u MH-2456 (documentation/leads/mh-2456-mental-disorders.md). Ovo je oblik koji BIH-3685 ima u samom posebnom zakonu: zakon određuje najduže trajanje, a ne određuje najkraće, pa je rješenje na deset dana zakonito, a 15. dan prije njegovog isteka pada prije rješenja. Dvojbe: (1) '15 dana prije isteka' može se tumačiti kao 'čim to utvrdi' kada nije preostalo 15 dana; (2) trajanja kraća od 15 dana možda su rijetka. Dokazan jednom u MH-3123 (BihLaw.Findings.Bih3826.defect, ImpossibleDuty). Nalaz vrijedi za svaki smještaj kraći od 15 dana, bez obzira na to koliko se rano utvrdi potreba (short_term_impossible), a za duži smještaj onda kada se potreba utvrdi tek u njegovih posljednjih 15 dana (late_impossible). Nijedno drugo pravilo ne daje drugi rok: čl. 35 govori o tome kako se donosi novo rješenje, a 30 dana iz zakona o vanparničnom postupku (čl. 55) ustupa pred ovim članom (BIH-3685). Privremeni smještaj koji određuje krivični sud (Zakon o krivičnom postupku čl. 410 st. 3) traje fiksnih šest mjeseci i ovdje nije riječ o njemu. Nalaz zavisi od tumačenja, koje predstavlja izveden zaključak: čl. 34 st. 1 navodi jedan rok i nijedan drugi slučaj. Ako se odredba tumači kao obaveza samo kada je preostalo 15 dana, kao 'čim to utvrdi' kada nije preostalo toliko, ili kao 'u posljednjih 15 dana', obavezu je uvijek moguće ispuniti (onlyWithTimeLeft_meetable, promptlyIfLate_meetable, window_meetable). Prva dva tumačenja daju razumnija pravila, ali ona nisu propisana. U prilog trećem govori odredba o novčanoj kazni (čl. 54 st. 1 tač. 9), u kojoj stoji 'u roku od 30 dana prije isteka'; protiv njega govori to što u čl. 34 nema riječi 'u roku', a sud mora ponovo raspraviti stvar prije isteka (čl. 35). Ista obaveza u zakonu RS-a potvrđena je na osnovu istog tumačenja (BIH-3963). Nijedan član ne kaže šta slijedi iz zakašnjelog prijedloga, pa u praksi sud o njemu ipak može odlučiti.",
+  "defect.situation.0": "sud odredi smještaj na deset dana, a ustanova nakon pet od tih dana utvrdi da osoba mora ostati duže",
+  "defect.why_impossible.0": "15. dan prije isteka smještaja od deset dana pada pet dana prije nego što je smještaj određen, pa se na taj dan ne može podnijeti nikakav prijedlog"
+ }
+}

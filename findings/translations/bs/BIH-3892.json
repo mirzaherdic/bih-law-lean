@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3892",
+ "source": {
+  "title": "e1dde16c502fcf12",
+  "explanation": "9009e6550d6fc2e4",
+  "rejected_reason": "9e7a55ad6b741219"
+ },
+ "text": {
+  "title": "Plata radnika Brčko distrikta iznad 1.000 KM mjesečno: izvršenje bez ograničenja na dijelu iznad 1.000 KM (Zakon o izvršnom postupku čl. 157 st. 2) naspram najviše jedne polovine ili jedne trećine plate (Zakon o radu čl. 97 st. 3)",
+  "explanation": "Ko: sud i poslodavac koji provode izvršenje običnog potraživanja na plati radnika. Primjer: 2.000 KM. Po zakonu o izvršenju može se uzeti trećina prvih 1.000 KM i cijeli ostatak, 1.333 KM; po zakonu o radu najviše trećina plate, 666 KM. Prednost: zakon o izvršenju je iz 2013 (39/13), a zakon o radu iz 2019 (34/19). Pravilo iz zakona o izvršenju obuhvata i penzije i druga primanja, a pravilo iz zakona o radu i plate do 1.000 KM. Dvojbe: (1) čl. 97 st. 2 upućuje prinudno izvršenje na plati na propise o izvršenju, pa st. 3 može biti sažetak koji ustupa. (2) U suprotnom smjeru, čl. 1 st. 1 zakona o izvršenju ustupa kada poseban zakon određuje drugačije, a zakon o radu je kasniji, pa se ovaj par može riješiti u korist čl. 97 st. 3. Dva upućivanja pokazuju jedno na drugo, zbog čega se par zadržava. (3) Nije pročitano koja je izmjena dala čl. 157 st. 2 njegov sadašnji tekst (47/17, 2/21 ili 19/26); datum poslije 2019 preokrenuo bi vremenski redoslijed. Pronađeno u MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "rejected_reason": "Riješeno u korist zakona o radu, dokazano u Leanu (MH-2615): BihLaw.Findings.Bih3892.not_genuine (settled). Tekstovi jesu u sukobu (collision: 1.333 KM naspram 666 KM od plate od 2.000 KM). Čl. 157 st. 2 od riječi do riječi odgovara tekstu zakona o izvršenju kako je usvojen (39/13, na snazi 5. 12. 2013; 47/17 i 2/21 ne diraju ga), a čl. 97 tekstu zakona o radu kako je usvojen (34/19, na snazi 1. 1. 2020), pa je zakon o radu kasniji. Uslovi se ukrštaju (penzije; plate do 1.000 KM), pa lex specialis ne određuje nikakav redoslijed i kasniji zakon ima prednost: najviše polovina ili trećina plate radnika. Čl. 1 st. 1 zakona o izvršenju, koji ustupa posebnom zakonu, upućuje u istom smjeru (settled_with_clause). Ovo je zaključak, a ne klauzula: čl. 97 st. 2 upućuje na propise o izvršenju u pogledu načina provođenja izvršenja, a ne u pogledu njegovog ograničenja, koje određuje st. 3 istog člana; a zakon o izvršenju, kao jedno pravilo za sva primanja, nije poseban zakon o platama kojem ustupa čl. 1 zakona o radu. Kada bi bilo koja od tih odredbi bila klauzula po kojoj čl. 97 st. 3 ustupa, sukob bi bio stvaran (conflict_if_st2_gives_way, conflict_if_each_gives_way)."
+ }
+}

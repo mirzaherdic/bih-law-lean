@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3218",
+ "source": {
+  "title": "a5d3122a5d56c36e",
+  "explanation": "6e6ab84091018108",
+  "rejected_reason": "04af032d647cd9b6"
+ },
+ "text": {
+  "title": "Gubici iznad dozvoljenog normativa: navedeni među količinama oslobođenim od akcize (Pravilnik o primjeni Zakona o akcizama čl. 30 st. 1 tač. f), iako isti pravilnik obračunava akcizu upravo na gubitke iznad normativa (čl. 24 st. 1 tač. b)",
+  "explanation": "Ko: proizvođači akciznih proizvoda. Primjer: pivara gubi 2 % svog flaširanog piva u skladištu naspram normativa od 0,50 %. Na 1,50 % iznad normativa čl. 24 nalaže obračun akcize, dok čl. 30 nalaže da se ista količina evidentira među količinama koje su 'neoporezive'. Ono što se htjelo reći jeste gubitak do visine normativa. Pravilo je okrenuto naopako, ali pravilnik nema izričitu odredbu o svrsi, pa je evidentirano kao dvije obaveze u pogledu evidencije jedne količine (oporezovana / neoporezovana), a ne kao inverted_rule. Prednost: jedan akt, isti uslov, među njima nema reda prednosti. Dvojbe: (1) čl. 30 odnosi se samo na evidencije; proizvođač bi tu mogao upisati količinu i ipak platiti, čime bi obje odredbe bile ispoštovane, a onda je ovo redakcijska greška bez sukoba; (2) zakon (čl. 22 st. 1 tač. f) jasno određuje da se višak oporezuje. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2211): BihLaw.Findings.Bih3218.not_genuine. Čl. 30 nalazi se u poglavlju o evidencijama i traži od proizvođača da ima podatke o određenim količinama; čl. 24 st. 1 tač. b nalaže obračun akcize na gubitak iznad normativa. Proizvođač koji višak gubitka unese među te podatke i na njega obračuna akcizu ne krši nijednu od tih odredaba (both_met). To što čl. 30 navedene količine naziva 'neoporezive' ne oslobađa ih akcize: Upravni odbor usvojio ga je na osnovu čl. 26 st. 2 zakona (sadržaj evidencija), oslobađanja su navedena u čl. 30 zakona i imaju vlastitu tačku (tač. a), a sama tač. f upućuje na čl. 24. Sukob bi postojao samo kada bi tač. f bila pravilo da se višak ne oporezuje, i to tada s čl. 22 st. 1 tač. f zakona (conflict_with_law_if_classified). Ono što preostaje jeste redakcijski propust, 'veći od normativa' umjesto 'do normativa'. On se ne uklapa ni u jednu vrstu nedostatka: inverted_rule zahtijeva izričitu odredbu o svrsi, koju pravilnik nema. Obrazac akcizne prijave nije u corpus/ i nije pročitan."
+ }
+}

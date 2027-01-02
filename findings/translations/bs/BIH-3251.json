@@ -1,0 +1,23 @@
+{
+ "id": "BIH-3251",
+ "source": {
+  "title": "8c7d8f490b41a31f",
+  "explanation": "f1ccd8be8fc61a3e",
+  "defect.domain.0": "6201b1cbf354bed9",
+  "defect.situation.0": "cb97e494009b03f5",
+  "defect.searched.0": "be12e106cf6cbf29",
+  "defect.searched.1": "cdcd5ed06a645c6b",
+  "defect.searched.2": "35ae0e19c259caef",
+  "defect.not_discretion.0": "7d35b00d6a018167"
+ },
+ "text": {
+  "title": "Lista viška u policiji Srednjobosanskog kantona: kriteriji daju bodove samo za ocjene 'naročito uspješan', 'uspješan' i 'zadovoljava' (kolektivni ugovor za policiju 7/25 Kriterijumi, 1 d), pa policijski službenik ocijenjen ocjenom 'dobar', 'vrlo dobar' ili 'odličan' (Zakon o policijskim službenicima čl. 81 st. 1) nema bodova ni po jednom pravilu",
+  "explanation": "Pronađeno u MH-2225. Prilog kolektivnog ugovora određuje bodove po kojima se rangiraju radnici koji predstavljaju višak, među ostalim i za ocjenu u posljednje dvije godine. Njegova skala od tri ocjene nije skala iz zakona o policijskim službenicima. Samo se ocjena 'zadovoljava' nalazi u obje, a u zakonu je to najniža prolazna ocjena. Primjer: dva policijska službenika jednaka u svemu ostalom, jedan ocijenjen ocjenom 'odličan' u obje godine, drugi ocjenom 'zadovoljava': drugi dobija pet bodova, a prvi po slovu teksta nijedan, iako ima bolju ocjenu. Blizanac nalaza BIH-2453. Vrijeme: kolektivni ugovor primjenjuje se od 1 May 2025 (čl. 80) jednu godinu i još 90 dana (čl. 74), a na osnovu produženja u 8/26 ponovo od 1 August 2026 do 31 July 2027 (godina prema hrvatskom izdanju; u bosanskom je odštampana 2026). Dvojbe: (1) nijedan član kolektivnog ugovora ne upućuje na prilog, pa je ovdje slabije nego u BIH-2453 utemeljeno da bodovi o bilo čemu odlučuju; samo njegov naslov govori čemu služe. (2) Ocjene se mogu upariti po smislu, ali tri prolazne ocjene iznad ocjene 'zadovoljava' stoje naspram dvije u kriterijima. (3) Skala je možda preuzeta iz pravila za državne službenike; čl. 2 kolektivnog ugovora njih ostavlja drugom ugovoru. (4) Podzakonski akt Vlade o višku (zakon čl. 68 st. 5) možda sadrži pravilo; nema ga u corpus/. Zapis: documentation/leads/mh-2225-sbk-police-allowances-agreement.md.",
+  "defect.domain.0": "radnici koji predstavljaju višak rangiraju se po bodovima, među ostalim i za 'ocjena zaposlenika u posljednje dvije godine'",
+  "defect.situation.0": "policijski službenik čije su ocjene u posljednje dvije godine 'dobar', 'vrlo dobar' ili 'odličan' prema zakonu o policijskim službenicima",
+  "defect.searched.0": "kolektivni ugovor 7/25 čl. 1-80 i prilog Kriterijumi: nema drugog pravila o bodovima niti o pretvaranju jedne skale u drugu",
+  "defect.searched.1": "zakon o policijskim službenicima čl. 68 (višak) i 81 (ocjenjivanje): nijedan ne spominje bodove",
+  "defect.searched.2": "sporazum o produženju 8/26: nema pravila o tome",
+  "defect.not_discretion.0": "prilog daje utvrđen broj bodova za svaku ocjenu i nikome ne ostavlja izbor za drugu ocjenu; ocjena službenika izražava se jednom od pet ocjena iz zakona"
+ }
+}

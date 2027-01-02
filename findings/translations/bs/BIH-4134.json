@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4134",
+ "source": {
+  "title": "c2645f3654ce2945",
+  "explanation": "90b60f0468cfe23b",
+  "defect.situation.0": "761fee3a4024fb08",
+  "defect.why_impossible.0": "8e4f281abaacda1d"
+ },
+ "text": {
+  "title": "Javni skup u Kantonu 10 prijavljen manje od 24 sata prije početka: policija ga mora zabraniti kao neblagovremeno prijavljen, rješenjem donesenim najmanje 24 sata ranije (Zakon o javnim priredbama čl. 8 st. 1 tač. a u vezi sa čl. 8 st. 2)",
+  "explanation": "Ko: policijski organ koji zaprima prijavu. Primjer: uoči dana održavanja organizator prijavljuje koncert s ulaznicama koji počinje dvanaest sati kasnije; policija za njega nije znala. Prijava je neblagovremena (rok je pet dana ranije), pa čl. 8 st. 1 tač. a nalaže zabranu ('će rješenjem zabraniti'); čl. 8 st. 2 određuje posljednji sat za to rješenje, 24 sata prije početka, a on je već bio prošao kada je prijava stigla. Čl. 14 st. 1 tač. e ovlašćuje službenike da zaustave priredbu koja nije blagovremeno prijavljena, pa mogućnost postupanja ostaje; to je ovlaštenje službenika na licu mjesta, a ne rješenje koje nalaže st. 1. Dvojba je ista kao kod BIH-3801, koji je dokazan dvaput i zbog nje ostaje kandidat: je li taj sat posljednji trenutak obaveze koja i dalje postoji ili granica ovlaštenja za zabranu, nakon koje naredba iz st. 1 ne traži ništa? Po drugom tumačenju obavezu je uvijek moguće ispuniti. U prilog prvom: obje rečenice su naredbe, zakon ne kaže šta slijedi kada taj sat prođe, a osnov je upravo kašnjenje, pa zabrana nikada ne bi obuhvatila prijave koje najviše kasne. U prilog drugom: taj sat štiti organizatora, koji mora imati mogućnost da izjavi žalbu i otkaže priredbu. Ko odluči o BIH-3801, odlučuje i o ovome; zaseban dokaz ponovio bi istu dvojbu, pa se ne traži sesija potvrđivanja. Osnov neprovedenih mjera sigurnosti djelimično ima isti oblik: naredba za njih ostavlja najmanje 24 sata (čl. 7 st. 2), pa se za odbijanje može saznati nakon posljednjeg sata; ovdje je to navedeno, ali se ne tvrdi. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); sheme pretrage ne obuhvataju ovaj par, jer je taj sat ishod, a ne uslov.",
+  "defect.situation.0": "javna priredba prijavljena je dvanaest sati prije svog početka, dakle nije blagovremeno prijavljena",
+  "defect.why_impossible.0": "rješenje kojim se ona zabranjuje mora se donijeti najmanje 24 sata prije početka, a taj trenutak je već bio prošao kada je prijava stigla"
+ }
+}

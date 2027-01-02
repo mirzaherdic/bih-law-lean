@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2465",
+ "source": {
+  "title": "8c14cb8935322614",
+  "explanation": "faada9bfa1ce2306",
+  "rejected_reason": "31e73dffce27786a"
+ },
+ "text": {
+  "title": "Službenici Uprave za indirektno oporezivanje: novčana kazna u disciplinskom postupku obustavlja se za cijelo izrečeno vrijeme, do šest mjeseci (pravilnik čl. 80, čl. 36 st. 2 tač. a) naspram zastare izvršenja dva mjeseca nakon konačnosti odluke (Zakon o Upravi za indirektno oporezivanje čl. 62 st. 5)",
+  "explanation": "Pronađeno u MH-1848 (documentation/leads/mh-1848-indirect-taxation-disciplinary-rulebook.md). Adresat: Uprava, koja obustavlja novčanu kaznu. Primjer: novčana kazna od 20% mjesečne plaće u trajanju od šest mjeseci postaje konačna. Prema pravilniku ona se obustavlja tokom šest mjeseci; prema zakonu njeno izvršenje zastarijeva nakon dva, pa obustave od trećeg do šestog mjeseca nemaju osnov. Pravilnik ponavlja dva mjeseca u čl. 77, tako da isti sukob postoji i unutar njega. BIH-2455 je par unutar zakona (koja se novčana kazna može izreći); ovaj se odnosi na obavezu da se ona izvrši. Dvojbe: (1) rok zastare možda se odnosi na započinjanje izvršenja, tako da se kazna čije je izvršenje blagovremeno započeto izvršava do kraja; nijedan tekst to ne kaže; (2) sam zakon dozvoljava novčanu kaznu u trajanju do šest mjeseci (čl. 60 st. 2 tač. a), što govori u prilog tom tumačenju; (3) novčana kazna u trajanju do dva mjeseca može se izvršiti u cijelosti. MH-1847 je odbacio BIH-2455 na osnovu tumačenja iz dvojbe (1): čl. 62 koristi 'zastarijeva' za blagovremeno započinjanje, a 'mora se okončati' za blagovremeno okončanje, i st. 5 sadrži prvi izraz; o ovom paru odlučuje MH-1850.",
+  "rejected_reason": "Pravilnik ne nalaže nijednu obustavu koju zakon zabranjuje, što je dokazano u Leanu (MH-1850): BihLaw.Findings.Bih2465.not_genuine. Njegov čl. 77 ponavlja čl. 62 st. 5 zakona za svaku mjeru i time ograničava čl. 80 (napisan kao izuzetak). Dva mjeseca znače isto u oba akta, prema bilo kojem tumačenju: ako izvršenje u tom roku mora samo započeti, kazna čije je izvršenje blagovremeno započeto izvršava se do kraja prema oba; ako nakon isteka tog roka ne smije uslijediti nijedna obustava, oba je zaustavljaju. Bez čl. 77 par bi bio u sukobu prema drugom tumačenju (collide_without_77). Ono što preostaje, novčana kazna u trajanju do šest mjeseci čije izvršenje može biti zastarjelo nakon dva, nalazi se unutar zakona: BIH-2455 (odbačen u MH-1847: čl. 62 st. 5 ograničava započinjanje izvršenja). Da čl. 77 ograničava čl. 80 proizlazi iz njegovih općih riječi i mjesta; nijedna odredba to ne kaže."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3765",
+ "source": {
+  "title": "16574f1b599525c4",
+  "explanation": "aa672db01e527bf8",
+  "rejected_reason": "f296e444cc2a9a0b"
+ },
+ "text": {
+  "title": "Prijevremeni izbor Narodne skupštine nakon što bude raspuštena ili skrati svoj mandat: može se održati do 90 dana kasnije (Izborni zakon BiH čl. 14.3 st. 2) naspram mora se održati u roku od 60 dana od odluke (Ustav Republike Srpske čl. 72 st. 5)",
+  "explanation": "Odbačeno u MH-2480 (vidjeti rejected_reason). Razmatrani slučaj: Skupština skraćuje svoj mandat s trenutnim dejstvom, a Komisija zakazuje izbore za 80. dan. Izbori održani između 30. i 60. dana poštuju oba teksta. Prednost: dva pravna poretka i nijedna klauzula kojom bi bilo koji od tekstova ustupio. Ustav BiH čl. III st. 3 tač. b nalaže da se entiteti pridržavaju tog ustava i odluka institucija BiH, što u najboljem slučaju imenuje normu koju treba primijeniti. Tekst: tehnički prečišćeni tekst izbornog zakona iz maja 2024. i prečišćeni tekst Ustava koji je utvrdila Narodna skupština. Nađeno u MH-2358 (documentation/leads/mh-2358-rs-constitution.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2480): BihLaw.Findings.Bih3765.not_genuine (no_collision). Oba teksta naređuju da se izbori održe do određenog posljednjeg dana; kada mandat prestaje samom odlukom, izbori raspisani u prvih 30 dana i održani između 30. i 60. dana poštuju oba teksta, uključujući i rok iz državnog zakona od 30 do 90 dana nakon raspisivanja. 'Bit će održani u roku od 90 dana' jeste rok za izvršenje obaveze, a ne dozvola da se on iskoristi u cijelosti nasuprot kraćem roku (kao BIH-1700, i BIH-2295 za ovaj isti stav). To je izveden zaključak: čl. 14.3 st. 1 i 6 dopuštaju Komisiji da odredi dan i rokove, ali ne kažu da je kraći posljednji dan ne obavezuje. Ako se ta odredba tumači kao sloboda Komisije, ta dva teksta bila bi u sukobu (conflict_if_permission). Jedan slučaj ostaje otvoren: ako bi Skupština mogla odlučiti da njen mandat prestaje više od 30 dana kasnije, a Komisija mogla raspisati izbore tek po prestanku mandata, nijedan dan ne bi zadovoljio oba teksta (conflict_if_end_deferred). Tekstovi ne navode nijednu od te dvije pretpostavke; čl. 72 st. 6 i 9 Ustava vezuju prestanak ostalih mandata za samo skraćenje."
+ }
+}

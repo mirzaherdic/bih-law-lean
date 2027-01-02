@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2644 · Website: the findings register in English and Bosnian (https://mirzaherdic.github.io/bih-law-lean/bs/) from the same data, with a language switch that keeps search, filters and the finding; Bosnian text of all findings in findings/translations/bs/ (machine translated, mechanically checked, not lawyer-reviewed), renewed by scripts/site/translate.py --changed in the delivery skill
 - 2027-01-02 · MH-3791 · West Herzegovina social protection law: BIH-4469 and BIH-4470 proved once (cross-check MH-3970); BIH-4473 left open until the FBiH law on professional rehabilitation is ingested (MH-3969)
 - 2027-01-02 · MH-3777 · Srednjobosanski kanton, social protection law: BIH-4371, 4372 (ages by sex), 4376 (pay compensation of a father) and 4377 (half-time work in the second year) proved once; 4371 and 4372 rest on the open terms of čl. 5 of the state discrimination law, 4376 and 4377 on readings the text leaves open. Cross-check filed.
 - 2027-01-02 · MH-3776 · Srednjobosanski kanton, permanent and care allowance: BIH-4367 to BIH-4370 proved once (property given away, social work services, war invalids' benefits as income, help on the way to work); cross-check filed

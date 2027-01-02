@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2560",
+ "source": {
+  "title": "c68bf9ec39f8dd9e",
+  "explanation": "f4b55fe843d63b87",
+  "defect.situation.0": "21660b9232a9dd04",
+  "defect.why_impossible.0": "46c74bc949d389b4"
+ },
+ "text": {
+  "title": "Dobrovoljno penzijsko osiguranje odobreno više od sedam dana nakon zahtjeva: prijava, uz koju je priloženo rješenje, mora se podnijeti u roku od sedam dana od dana koji je određen rješenjem, a to je dan zahtjeva (FBiH pravilnik o prijavama za upis u jedinstveni sistem doprinosa čl. 6 st. 2, 10 st. 2; zakon o penzijskom osiguranju čl. 21 st. 1)",
+  "explanation": "Formalizirano i dokazano u MH-1897 (BihLaw.Findings.Bih2560.defect : ImpossibleDuty); obavezu je nemoguće ispuniti upravo onda kada je rješenje izdato više od sedam dana nakon zahtjeva (impossible_iff). Prihvaćeno tumačenje: 'dan koji je određen rješenjem' je dan koji rješenje određuje za osiguranje. Tamo gdje pravilnik misli na dan rješenja, to i kaže ('od dana otpreme rješenja', čl. 11 st. 2; 'od dana pravosnažnosti rješenja', čl. 12 st. 2 i 13a st. 2). Prema drugom tumačenju iz dvojbe (1) obavezu je uvijek moguće ispuniti (meetable_if_from_decision). Čl. 8 (15 dana za ispravku nepotpunih podataka) pretpostavlja da je prijava već podnesena i ne produžava rok. Formalizirano je samo penzijsko osiguranje; penzioneri i zdravstveno osiguranje koje se plaća iz vlastitih sredstava izvan su modula. Ko: osoba koja pristupa dobrovoljnom penzijskom osiguranju. Rješenje određuje početak osiguranja na dan zahtjeva jer ga zakon tako utvrđuje (čl. 21 st. 1). Sedam dana iz čl. 6 st. 2 teče od tog dana, a uz prijavu mora biti priloženo rješenje (čl. 10 st. 2 tačka 2). Zavod ima 30 ili 60 dana da odluči (Zakon o upravnom postupku čl. 216 st. 1 i 2), tako da u redovnom slučaju rok istekne prije nego što rješenje postoji. Isti rok ne funkcionira ni za penzionere: penzija za koju je zahtjev podnesen kasno priznaje se od tri mjeseca prije zahtjeva (čl. 106 st. 2), a zavod koji prijavljuje penzionera jedan je od uplatilaca koje navodi čl. 6 st. 2; tu čl. 11 st. 2 daje provediv rok (evidentirano zasebno kao sukob). Dvojbe: (1) 'dan koji je određen rješenjem' može se tumačiti kao dan koji rješenje određuje za podnošenje, ili kao dan dostave rješenja; tada je obavezu moguće ispuniti; (2) dobrovoljni uplatilac se ne kažnjava novčanom kaznom (zakon o jedinstvenom sistemu čl. 31 st. 2), tako da se posljedica odnosi na početak osiguranja i evidenciju; (3) praksa zavoda u donošenju rješenja nije pregledana. Tekst: 73/09 sa četrnaest izmjena i dopuna unesenih ručno, iz primjeraka Porezne uprave, a ne sa stranica službenog glasila. Datoteka s tragovima: documentation/leads/mh-1555-contributions-applications.md.",
+  "defect.situation.0": "Osoba 1. juna podnosi zahtjev za dobrovoljno penzijsko osiguranje. Penzijski zavod ga odobrava rješenjem od 25. juna, s osiguranjem od 1. juna, dana zahtjeva.",
+  "defect.why_impossible.0": "Sedam dana teče od 1. juna, dana koji određuje rješenje, i ističe 8. juna. Uz prijavu mora biti priloženo rješenje (čl. 10 st. 2 tačka 2), koje se izdaje tek 25. juna, tako da nijedna prijava podnesena u roku ne može biti potpuna."
+ }
+}

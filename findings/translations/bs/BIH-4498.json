@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4498",
+ "source": {
+  "title": "93260d2d7f58d594",
+  "explanation": "493b124447887e77",
+  "defect.situation.0": "729675cb0c92f34f",
+  "defect.why_impossible.0": "ab4b687b04dc91f8"
+ },
+ "text": {
+  "title": "Pomagala koja će pacijentu u Kantonu Sarajevo trebati nakon izlaska iz bolnice: ljekar ih mora predložiti najmanje sedam dana prije otpusta (Uredba 22/20 čl. 10 st. 8), što boravak kraći od sedam dana nikada ne omogućava",
+  "explanation": "Obaveza nema izuzetak za kratke boravke. Čl. 10 st. 3 zasebno traži da se pomagala potrebna tokom liječenja zatraže 'u najkraćem mogućem roku', dakle uredba je poznavala fleksibilan rok, a ovdje ga nije upotrijebila. Dvojbe: (1) obaveza se može tumačiti tako da obuhvata samo boravke u kojima postoji sedmi dan prije otpusta, ili planirane otpuste; tekst to ne kaže; (2) kod planiranog prijema ljekar bi mogao dati prijedlog prije prijema, ali obaveza je na ljekaru bolnice za osobu 'na bolničkom liječenju'; hitan prijem zatvara i taj put. Isti oblik kao BIH-3826. Zapis: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "defect.situation.0": "osoba primljena kao hitan slučaj sa slomljenom nogom operisana je i otpuštena četvrti dan, a kod kuće su joj potrebne štake",
+  "defect.why_impossible.0": "sedmi dan prije otpusta četvrtog dana boravka pada prije prijema, kada bolnički ljekar nije imao pacijenta za kojeg bi predložio pomagala"
+ }
+}

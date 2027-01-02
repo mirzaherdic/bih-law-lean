@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3158",
+ "source": {
+  "title": "323f7ff98b85f2bd",
+  "explanation": "4c2b16e668580e03",
+  "rejected_reason": "de8ef24e93608a6a"
+ },
+ "text": {
+  "title": "Prvi izvještaj javnog funkcionera o prihodima i imovini: podaci na dan izbora ili imenovanja (državni Zakon o sprečavanju sukoba interesa čl. 16 st. 1) naspram tačnih i potpunih podataka na dan podnošenja (čl. 16 st. 3)",
+  "explanation": "Adresat: novoizabrani ili novoimenovani javni funkcioner. Primjer: imenovan je 1. marta, 10. marta proda automobil, a izvještaj podnese 25. marta, u roku od 30 dana. St. 1 traži stanje na dan imenovanja (s automobilom), a st. 3 tačne i potpune podatke na dan podnošenja (bez njega). Za netačne podatke može se izreći novčana kazna (čl. 35 st. 6). Prednost: isti akt, isti datum; st. 3 je formulisan za svaki izvještaj, a st. 1 za prvi, pa st. 1 može biti posebno pravilo za prvi izvještaj, čime bi se riješio sukob ovog para odredaba. Dvojbe: (1) 'na dan podnošenja izvještaja' može se odnositi samo na tržišnu vrijednost: tada se imovina uzima prema stanju na dan imenovanja, a vrednuje na dan podnošenja, i moguće je ispoštovati oboje; (2) izvještaj koji prikazuje oba stanja mogao bi zadovoljiti oba stava. Nizak: dana između imenovanja i podnošenja je malo. Pronađeno u MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2178): BihLaw.Findings.Bih3158.not_genuine (no_collision). 'Na dan podnošenja izvještaja' u st. 3 stoji uz tržišnu vrijednost i određuje datum cijene, a ne imovine: imovina na dan imenovanja (st. 1), procijenjena po cijeni na dan podnošenja (st. 3), zadovoljava oboje. Godišnji izvještaj je 'za prethodnu godinu' (st. 4 tač. a), pa dan podnošenja ne može biti dan čiju imovinu prikazuje svaki izvještaj. Kada bi se te riječi odnosile na datum svih podataka, ta dva pravila bi bila u sukobu za automobil prodat u međuvremenu (collide_if_all_data), ali st. 1 govori samo o prvom izvještaju, a st. 3 o svakom izvještaju, pa bi st. 1 imao prednost kao posebno pravilo (settled_if_all_data). Ovo je zaključak izveden posredno: zarez ispred 'na dan' ostavlja drugo tumačenje otvorenim. Samo kada bi st. 3 određivao datum svih podataka i kada bi se poredio samo u odnosu na prvi izvještaj, sukob bi bio stvaran (genuine_if_first_report_alone)."
+ }
+}

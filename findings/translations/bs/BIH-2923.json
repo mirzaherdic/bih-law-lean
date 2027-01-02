@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2923",
+ "source": {
+  "title": "634b432f38f5e63f",
+  "explanation": "d1e6f3f64938e0fe",
+  "rejected_reason": "137eba63c5500d81"
+ },
+ "text": {
+  "title": "Nesigurno držanje oružja od strane vlasnika u Kantonu Sarajevo: novčana kazna od 500 do 1.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1 tač. a) naspram od 1.000 do 2.000 KM (čl. 77 st. 1 tač. l, čl. 43 st. 1)",
+  "explanation": "Ko: prekršajni sud i vlasnik koji nema metalni ormar i drži pištolj u nezaključanoj ladici. On ne ispunjava uslove za sigurno držanje (tač. a) i drži oružje suprotno čl. 43 st. 1 (tač. l). Primjer: novčana kazna od 1.500 KM, koju čl. 77 dopušta, a koja je iznad gornje granice iz čl. 76 (rasponi se dodiruju samo na 1.000 KM, što je dvojba iz BIH-0096). Čl. 77 st. 2 nalaže i oduzimanje, dok ga čl. 76 st. 2 za tač. a ne nalaže. Glavna dvojba: jedno pravilo ili dva. Čl. 11 st. 5 tač. c je uslov za odobrenje, koji navodi podnosilac zahtjeva, a čl. 43 trajna obaveza; ako su to dva pravila, postoje dva prekršaja i ništa nije u sukobu (kontrola). U prilog jednom pravilu: ono što se mora ispuniti po obje odredbe jeste isto sigurno držanje, a podzakonski akt iz čl. 21 st. 7 opisuje ga za obje. Specialis ne određuje njihov međusobni odnos: osoba može nemati ormar, a oružje držati kod trgovca, dok vlasnik koji ima ormar može ostaviti oružje izvan njega.",
+  "rejected_reason": "Dva pravila, dakle dva prekršaja, svaki sa svojom novčanom kaznom; dokazano u Leanu (MH-2045): BihLaw.Findings.Bih2923.not_genuine. Svaka tačka imenuje svoje pravilo: čl. 76 st. 1 tač. a uslov iz čl. 11 st. 5 tač. c, koji se odnosi na posjedovanje spremišta, a čl. 77 st. 1 tač. l obavezu iz čl. 43, koja se odnosi na to šta se radi s oružjem. Svako se može prekršiti zasebno: vlasnik s ormarom koji ostavi pištolj izvan njega (only_keeping), vlasnik bez ormara čije se oružje nalazi kod trgovca (only_storage). Tačke koje kažnjavaju povrede različitih pravila predstavljaju dva prekršaja, makar i jednom radnjom (docs/method/conflicts--fines-and-penalties.md, 'Dva raspona novčane kazne za jednu radnju'); za svaki se utvrđuje novčana kazna (FBiH Zakon o prekršajima čl. 24 st. 1) i svaki raspon ograničava svoju kaznu (no_collision). Ovo je zaključak izveden iz navedenih članova: nijedna odredba izričito ne kaže koliko ima prekršaja. Tumačenje koje nije prihvaćeno, dokazano kao kontrola: ako je riječ o jednom prekršaju, uslovi se ukrštaju i sukob je stvaran (genuine_if_one), osim ako tač. a obuhvata samo vlasnika koji oružje drži kod sebe, kada je ona uže pravilo i ima prednost (settled_if_one_and_at_home). Podzakonski akt o spremištu (čl. 21 st. 7) nije u korpusu; spremište se tumači kao ono iz čl. 43 st. 1."
+ }
+}

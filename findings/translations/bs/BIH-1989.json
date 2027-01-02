@@ -1,0 +1,19 @@
+{
+ "id": "BIH-1989",
+ "source": {
+  "title": "d053b249c7bbb591",
+  "explanation": "f4ad8f59456b4c35",
+  "rejected_reason": "f804a7de8bd30749",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "9cd293e9aeb54628",
+  "defect.reading.0": "f61fade58387640d"
+ },
+ "text": {
+  "title": "'Namjenski prihodi' dvaput definisani u zakonu o budžetima FBiH: prihodi čija je namjena utvrđena posebnim propisima (čl. 2 tač. 40) naspram tih prihoda i još donacija, primitaka od prodaje imovine Federacije i namjenskih primitaka od zaduživanja (čl. 47 st. 1)",
+  "explanation": "Pronađeno u MH-1082. Donacija čija je namjena utvrđena samo ugovorom donatora, ili novac od prodaje zgrade Federacije čije korištenje nije uređeno nijednim propisom, namjenski je prihod prema čl. 47 st. 1, a nije prema čl. 2 tač. 40. Ovaj pojam određuje osnovicu rezerve (čl. 26 st. 4, 60 st. 2), šta se prenosi u narednu godinu (čl. 48) i kako se to troši (čl. 49). I čl. 2 tač. 15 donaciju naziva 'namjenski prihod'. Dvojbe: (1) čl. 47 st. 1 može biti šire pravilo za vlastito poglavlje koje ima prednost nad općom definicijom; (2) čl. 2 tač. 12 prilive od nefinansijske imovine i zaduživanja ubraja u primitke ('primici'), koje čl. 60 st. 2 ionako izostavlja, pa su za rezervu bitne samo donacije.",
+  "rejected_reason": "Akt dvije odredbe čita zajedno, što je dokazano u Leanu (MH-1429): BihLaw.Findings.Bih1989.together_satisfiable (i together_determined). Pojam nema značenja samo ako je svaka od njih zatvorena definicija (exclusive_unsatisfiable: donacija čiju namjenu utvrđuje samo ugovor donatora). Akt čl. 2 tač. 40 ne tretira kao zatvorenu definiciju: tač. 15 istog pojmovnika svaku donaciju naziva 'namjenski prihod'; čl. 47 st. 1 ponavlja sadržaj tač. 40 i dodaje daljnje prihode riječima 'kao i', što je forma proširenja; a jedan zakon o izmjenama, 25a/22 (čl. 1 i 27), obje je odredbe napisao u njihovoj sadašnjoj formulaciji. Pojam obuhvata ono što navodi bilo koja od dvije odredbe. To što čl. 49 st. 2 navodi 'donacije' uz 'namjenski prihodi' ne mijenja ovo: taj spisak ima i druge stavke koje se preklapaju.",
+  "defect.failure.0": "unsatisfiable",
+  "defect.why.0": "Donacija data za svrhu koju utvrđuje samo ugovor donatora obuhvaćena je riječima 'kao i donacije' iz čl. 47 st. 1, a nijedan poseban propis ne utvrđuje njeno korištenje i namjenu, kako to zahtijeva čl. 2 tač. 40; nijedno značenje pojma u pogledu nje nije u skladu s obje definicije",
+  "defect.reading.0": "Svaka se tumači kao potpuna definicija pojma za cijeli zakon ('su'). Ako se čl. 47 st. 1 tumači kao proširenje čl. 2 tač. 40, ili kao definicija samo za poglavlje o izvršavanju, pojam na svakom mjestu ima jedno značenje i nema nedostatka."
+ }
+}

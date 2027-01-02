@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1708",
+ "source": {
+  "title": "d92a990070aa33ce",
+  "explanation": "ad16f23a0c6d1d55",
+  "rejected_reason": "8c70f6b5a42123ca"
+ },
+ "text": {
+  "title": "Stranac s boravkom radi spajanja porodice: prednost kod radnih dozvola (državni Zakon o strancima čl. 64 st. 5) naspram rada dozvoljenog samo na osnovu radne dozvole na osnovu koje je boravak odobren (čl. 67 st. 2)",
+  "explanation": "Bračni partner stranca s privremenim boravkom živi u BiH po osnovu spajanja porodice i dobija radnu dozvolu uz prednost iz čl. 64 st. 5. Boravak tom bračnom partneru nije odobren na osnovu te dozvole, pa čl. 67 st. 2 zabranjuje rad na osnovu nje. Promjena osnova boravka je ograničena: čl. 48 st. 5 produžava boravak samo po istom osnovu, čl. 50 st. 7 dozvoljava podnošenje posebnog zahtjeva nakon tri godine, a čl. 67 st. 6 uskraćuje boravak po osnovu radne dozvole strancu koji je ušao bez nje, dok se nalazi u BiH. Dvojbe: (1) čl. 67 može se tumačiti tako da uređuje samo strance koji borave po osnovu radne dozvole, iako st. 2 kaže 'Stranac'; (2) čl. 64 st. 5 govori o izdavanju dozvole, a ne o radu, pa bi njegova svrha tada riješila pitanje za ovu grupu; (3) članovi porodice nosilaca plave karte imaju vlastito pravilo (čl. 50 st. 8, 9). Tekst: tekst iz korpusa. Pronađeno u MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "rejected_reason": "Nema stvarnog sukoba ni po jednom tumačenju, što je dokazano u Leanu (MH-1262): BihLaw.Findings.Bih1708.not_genuine. Čl. 64 st. 5 određuje redoslijed podnosilaca zahtjeva za dozvole iz kvote; on govori o izdavanju, a ne o radu, i nije u sukobu ni s čim (no_collision_issuing). Strancu koji dobije dozvolu i dalje je potreban boravak po osnovu nje (čl. 67 st. 1 i 2), za šta čl. 50 st. 7 otvara mogućnost podnošenja posebnog zahtjeva nakon tri godine; tamo gdje zakon dozvoljava članovima porodice da rade na osnovu svog boravka, on to i kaže (čl. 50 st. 8 i 9, čl. 78 st. 1 tač. c). Ako bi se sama dozvola tumačila tako da dozvoljava rad (čl. 6 tač. f), pravila bi bila u sukobu (collide_working), ali čl. 64 st. 5 među svim nosiocima dozvola obuhvata samo strance na spajanju porodice i predstavlja posebno pravilo (settled_working). Ako čl. 67 obavezuje samo strance koji borave po osnovu dozvole, on se ne odnosi na ove strance. To što prednost pomaže malom broju prije isteka tri godine jeste slabost pravila, a ne protivrječnost."
+ }
+}

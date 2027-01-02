@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1917",
+ "source": {
+  "title": "c18654cfafb318fc",
+  "explanation": "696060cb22e2722b",
+  "rejected_reason": "a306ce06a211865a"
+ },
+ "text": {
+  "title": "Kada se u Zapadnohercegovačkom kantonu podnesak poslan elektronskim putem smatra predatim: kada je zabilježen na serveru za prijem (Pravilnik o uredskom poslovanju čl. 34 st. 3) naspram kada je organ poslao potvrdu o prijemu (FBiH Zakon o upravnom postupku čl. 64 st. 2)",
+  "explanation": "Ko: organ kantona koji prima elektronski podnesak u upravnoj stvari. Pravilnik uzima trenutak zapisa na serveru, a zakon (61/22) trenutak kada je organ poslao potvrdu. Primjer: podnesak potpisan i poslan po posebnim propisima zabilježen je u 22:00 sata 31. marta, a potvrđen 1. aprila: po pravilniku je predat 31. marta, po zakonu 1. aprila, a rok za rješavanje (čl. 216) teče od različitog dana. Pravilnik (1/21) je stariji od 61/22 i nije usklađen. Prednost: kantonalni pravilnik naspram federalnog zakona; zakon je kasniji, ali pripada drugom poretku. Federalni pravilnik čl. 14 st. 1 sadrži oba trenutka, a njegova posljednja rečenica zadržava trenutak iz zakona za podneske poslane po posebnim propisima. Dvojbe: (1) pravilnik kaže 'podnijetim', a zakon 'dostavljenim', što se može tumačiti kao dvije činjenice, predaja i dostava; (2) za očuvanje roka sam čl. 64 st. 6 zakona uzima trenutak prijema u sistemu, pa je razlika u rokovima koji obavezuju organ; (3) e-mail poslan mimo posebnih propisa potpada samo pod pravilnik. Zapis: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1397): BihLaw.Findings.Bih1917.no_genuine (i compatible). Pravilnik određuje kada se elektronski podnesak predaje ('smatra se podnijetim': zabilježen na serveru), a zakon kada se dostavlja ('smatra se dostavljenim': potvrda je poslana). To su dvije činjenice. Sam zakon ih razdvaja: prema čl. 64 st. 6 elektronski podnesci mogu se predati ('predati se') u bilo koje doba i blagovremeni su ako ih je sistem primio prije isteka roka, bez obzira na to kada potvrda bude poslana, a to je trenutak iz pravilnika. Federalni pravilnik o uredskom poslovanju (96/19, 91/23) čl. 14 st. 1 navodi oba trenutka jedan uz drugi, istim dvjema riječima. Dakle, organ može zabilježiti oba i poštovati oba. Kada bi se 'dostavljen' u čl. 64 st. 2 tumačilo kao predat, to dvoje bi bilo u sukobu (one_fact_genuine); tekst čl. 64 st. 6 podržava bezazleno tumačenje."
+ }
+}

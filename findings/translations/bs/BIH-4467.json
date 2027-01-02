@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4467",
+ "source": {
+  "title": "88dc9afc92c615f0",
+  "explanation": "78b6859c610ed19c",
+  "defect.condition.0": "7d79bd8d701ca8f4",
+  "defect.why_unsatisfiable.0": "0a85b0677b3a52e1"
+ },
+ "text": {
+  "title": "Isplate korisnicima prava civilnih žrtava rata 'sa prebivalištem u inozemstvu', Zapadnohercegovački kanton: vrši ih ministarstvo (Zakon o socijalnoj zaštiti čl. 156 st. 2), ali korisnik po definiciji ima prebivalište u kantonu (čl. 132 st. 1)",
+  "explanation": "Čl. 132 za potrebe poglavlja definira 'korisnik' kao državljanina BiH sa prebivalištem u kantonu; čl. 156 st. 2 vrši isplatu 'korisnicima sa prebivalištem u inozemstvu'. Prebivalište je jedno mjesto, pa niko ne može biti oboje. Nijedna druga odredba poglavlja ne daje ta prava osobama koje žive u inozemstvu. Glavna dvojba: ograda 'ako ovim Zakonom nije drukčije uređeno' mogla bi čl. 156 st. 2 učiniti upravo tim drukčijim pravilom, ili je 'korisnik' tu možda upotrijebljen u uobičajenom smislu (neko ko nastavlja primati naknadu nakon preseljenja); u tom slučaju pravilo ima slučajeve primjene. Čl. 156 st. 2 kaže ko plaća, a ne ko ima pravo, pa je slab izvor za takvo pravo. Ako sesija potvrđivanja prihvati šire značenje, odbaciti uz ¬ DeadRule.",
+  "defect.condition.0": "korisnicima sa prebivalištem u inozemstvu",
+  "defect.why_unsatisfiable.0": "'Korisnik' je osoba sa prebivalištem u kantonu (čl. 132 st. 1), a osoba ima jedno prebivalište; prebivalište u inozemstvu to isključuje."
+ }
+}

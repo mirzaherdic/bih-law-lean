@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2921",
+ "source": {
+  "title": "bfc81229c7dd733f",
+  "explanation": "e39dbba271407468"
+ },
+ "text": {
+  "title": "Novčana kazna za poduzetnika u Bosansko-podrinjskom kantonu za jedan prekršaj u vezi s oružjem: od 10.000 do 15.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1) naspram od 2.000 do 3.000 KM (čl. 76 st. 2)",
+  "explanation": "Dokazano u MH-2045 (BihLaw.Findings.Bih2921.conflict), jednako kao kod BIH-2920, iste konstrukcije u zakonu drugog kantona. Ko: policija ili sud za prekršaje i poduzetnik, fizičko lice (čl. 5 tač. b item 13). Primjer: poduzetnik s registriranim obrtom uz to posreduje u prodaji oružja bez odobrenja iz čl. 63 st. 1. Bez olakšavajućih okolnosti čl. 76 st. 1 propisuje najmanje 10.000 KM, a čl. 76 st. 2 najviše 3.000 KM za taj jedan prekršaj, pa nijedna novčana kazna ne zadovoljava oboje. St. 1 kažnjava prekršaj iz čl. 63 st. 1 (tač. cc); st. 2 kažnjava 'odgovorno lice u pravnom licu i poduzetnik' za 'prekršaje iz stava (1)', dakle iste te prekršaje. Kod pravnog lica ova dva stava pogađaju dva lica; poduzetnik je jedno lice, pa je to jedan prekršaj opisan dvaput (docs/method/conflicts--fines-and-penalties.md, 'Dva raspona novčane kazne za jednu radnju'). Prednost: unutar jednog akta, bez klauzule. Lica se ukrštaju (samo st. 1 ima pravno lice, samo st. 2 njegovo odgovorno lice), a kada se upoređuju lice po lice, uslovi su isti (genuine_if_persons_apart). Dvojbe, svaka s kontrolom: (1) st. 2 bi mogao značiti odgovorno lice u pravnom licu i kod poduzetnika; tada ništa nije u sukobu (no_collision_if_employee), ali tekst ima 'poduzetnik' u nominativu, a akt piše 'kod poduzetnika' (čl. 21 st. 1 tač. b, naslov čl. 41) tamo gdje to misli; (2) 'i' bi moglo nalagati drugu novčanu kaznu uz prvu, ili bi mogla postojati dva prekršaja; tada ništa nije u sukobu (no_collision_if_two_fines), ali bi jedno lice bilo dvaput kažnjeno za jednu radnju; (3) kada bi samo st. 2 bio podijeljen po licima, njegovo pravilo o poduzetniku bilo bi posebno i niži raspon bi imao prednost (settled_if_only_second_divided); metoda dijeli ili obje strane ili nijednu; (4) ublažena novčana kazna (FBiH Zakon o prekršajima čl. 19) može zadovoljiti oboje (no_collision_if_mitigated). Čl. 77 ima istu konstrukciju: 5.000 do 10.000 KM (st. 1) naspram 1.000 do 3.000 KM (st. 2)."
+ }
+}

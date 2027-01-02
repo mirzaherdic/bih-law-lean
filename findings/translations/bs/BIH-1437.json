@@ -1,0 +1,31 @@
+{
+ "id": "BIH-1437",
+ "source": {
+  "title": "c80e4fae73f0c04b",
+  "explanation": "8664310a30fd16b0",
+  "defect.domain.0": "081b66098c5047cf",
+  "defect.situation.0": "3e8eb021678df75b",
+  "defect.searched.0": "f9fe3915db95be63",
+  "defect.searched.1": "566565cb170c92ef",
+  "defect.searched.2": "67025022562fc42c",
+  "defect.searched.3": "f27357035c4144ef",
+  "defect.searched.4": "324805577ad8917e",
+  "defect.searched.5": "0fabfce27796e809",
+  "defect.searched.6": "1f9c50dd4c351319",
+  "defect.not_discretion.0": "b28f112ca09e8601"
+ },
+ "text": {
+  "title": "Godišnja nagrada za rezultate rada zaposlenika u organima državne službe Kantona 10: zaposlenik ima pravo na nju (K10 Zakon o plaćama i naknadama korisnika Proračuna čl. 26 st. 1 tač. n), ali pravilo o tome ko je dobija, za šta i u kojem iznosu obuhvata samo državne službenike i namještenike (čl. 40 st. 2)",
+  "explanation": "Vrsta `praznina`: samo kandidat. Pronađeno u MH-900. Izričito područje primjene: čl. 26 st. 1 navodi tri grupe, državne službenike, namještenike i zaposlenike, i svim trima daje nagradu za rezultate rada. Čl. 40, koji određuje uslove i iznose, navodi sve tri grupe za jubilarnu nagradu (st. 1), ali samo državne službenike i namještenike za nagradu za rezultate (st. 2: 30% i 20% prema ocjeni). Situacija bez pravila: zaposlenik u kantonalnom organu, na primjer čistač (čl. 23 razred VI), čiji su rezultati u protekloj godini bili dobri: pravo postoji na osnovu čl. 26, a nijedna odredba ne kaže kada ono nastaje niti koliko se isplaćuje. Dvojbe: (1) čl. 26 st. 1 n) može se tumačiti tako da imenuje vrste naknada, svaku za grupe koje navodi njen vlastiti član, i tada su zaposlenici namjerno izostavljeni; (2) kolektivni ugovor (čl. 26 st. 2), koji nije u corpus/, možda zaposlenicima daje takvu nagradu; (3) pravila o ocjenjivanju iz zakona o državnim službenicima obuhvataju državne službenike i namještenike, što može objasniti zašto se st. 2 tu zaustavlja.",
+  "defect.domain.0": "prava na naknade državnih službenika, namještenika i zaposlenika u kantonalnim organima državne službe (čl. 26 st. 1), među njima za sve tri grupe nagrada za rezultate rada (tač. n)",
+  "defect.situation.0": "Zaposlenik razreda VI (čl. 23) u kantonalnom organu imao je dobre rezultate u protekloj godini i traži nagradu za rezultate rada koju daje čl. 26 st. 1 n). Rukovodilac organa mora odlučiti, a nijedna odredba ne kaže pod kojim uslovom nagrada pripada zaposleniku niti u kojem iznosu.",
+  "defect.searched.0": "Zakon o proračunu čl. 40 st. 1 (jubilarna nagrada, za sve tri grupe), st. 2 (nagrada za rezultate, samo za državne službenike i namještenike)",
+  "defect.searched.1": "čl. 26 st. 2 (druge posebne naknade prema zakonu o državnim službenicima i kolektivnom ugovoru: nije ova)",
+  "defect.searched.2": "čl. 24, 25, 27–39 (dodaci i ostale naknade)",
+  "defect.searched.3": "čl. 41–44, 48 (pripravnici, volonteri, obračun, pravilnik, osoblje škola)",
+  "defect.searched.4": "ZDS čl. 46, 98 (ocjenjivanje državnih službenika i namještenika)",
+  "defect.searched.5": "Zakon o radu čl. 75 (dio plaće po osnovu radnog učinka, na osnovu kolektivnog ugovora ili pravilnika: drugo pravo)",
+  "defect.searched.6": "nije u corpus/ i nije pročitano: kolektivni ugovor",
+  "defect.not_discretion.0": "Čl. 26 propisuje pravo ('ima pravo'), a čl. 40 određuje uslove i iznose u fiksnim procentima za dvije grupe koje imenuje. Nijedna odredba ne prepušta nagradu zaposlenika odluci rukovodioca organa ili Vlade."
+ }
+}

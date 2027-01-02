@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2865",
+ "source": {
+  "title": "94093a1e877a941e",
+  "explanation": "7a524e676cf56624",
+  "rejected_reason": "b74ef6b76b75058f"
+ },
+ "text": {
+  "title": "Troškovi preventivne vakcinacije i dijagnostičkih pretraga životinja: posjednik ih snosi zajedno s drugima (FBiH Zakon o veterinarstvu čl. 120, čl. 12 st. 3), posjednik ih ne snosi (državni Zakon o veterinarstvu u BiH čl. 49 st. 3 u vezi sa čl. 45)",
+  "explanation": "Situacija: dijagnostička pretraga ili vakcinacija goveda propisana za tu godinu. Prema zakonu FBiH posjednik plaća dio troškova, osim ako godišnji akt ne propisuje drugačije ili se trošak ne plaća iz budžeta ili drugog izvora; prema državnom zakonu poslovi iz čl. 45, među njima dijagnostičke pretrage iz tač. 1, izuzeti su iz onoga što posjednik mora platiti i finansiraju se iz budžeta. Odbačeno u MH-2016: finansiranjem iz budžeta, koje zakon FBiH dopušta, poštuju se oba zakona (vidjeti razlog). Ne tvrdi se da je praksa naplate od posjednika zakonita: ako trošak poslova iz čl. 45 nije stavljen na teret budžeta, državni zakon može biti prekršen. Otvorena pitanja koja ne mijenjaju rezultat, jer bi svako od njih samo suzilo državno pravilo: zagrada u čl. 49 st. 3 koja se nigdje ne zatvara ('osim propisanih, koje garantira Ured …'), te da li čl. 45 tač. 1 obuhvata samu vakcinaciju ili samo njeno praćenje. Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
+  "rejected_reason": "Nema sukoba: organi vlasti mogu u svakom slučaju poštovati oba zakona, što je dokazano u Leanu (MH-2016: BihLaw.Findings.Bih2865.not_genuine za čl. 120, not_genuine_remainder za čl. 12 st. 3). Udio prema zakonu FBiH odnosi se samo na troškove koji se ne plaćaju na drugi način: čl. 12 st. 3 'ukoliko se ti troškovi ne podmiruju iz budžeta Federacije, kantona ili iz drugih izvora', čl. 120 'osim ako je naredbom iz člana 12. stav 2. ovog zakona drugačije određeno', a prema čl. 12 st. 2 taj godišnji akt određuje kako se mjere finansiraju. Državni zakon traži da budžet plaća poslove iz čl. 45 (čl. 48 st. 1, čl. 49 st. 3). Ako godišnji akt stavi trošak na teret budžeta i budžet ga plati, oba zakona su ispoštovana (budget_keeps_all); organ koji to ne učini krši državni zakon, a zakon FBiH ga na to nije obavezivao. Ovo je zaključak izveden iz dvije ograde, pri čemu se godišnji akt tumači kao dio postupanja organa vlasti. Kontrola: ako se finansiranje uzme kao zadato, a čl. 49 st. 3 tumači kao zabrana naplate, oni bi bili u sukobu (conflict_if_financing_given); ako čl. 49 st. 3 samo izuzima ove troškove iz obaveze koju sam propisuje, ni tada ne bi (no_collision_if_only_not_owed)."
+ }
+}

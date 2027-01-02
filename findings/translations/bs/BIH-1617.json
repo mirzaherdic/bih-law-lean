@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1617",
+ "source": {
+  "title": "e77faf03eb95c782",
+  "explanation": "ad3888b7733fdd75",
+  "rejected_reason": "dc2199b66685a27e"
+ },
+ "text": {
+  "title": "Program mjera za unapređenje stanja u prostoru, donesen povodom izvještaja, u Bosansko-podrinjskom kantonu: na četiri godine (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 23 st. 5) naspram na godinu dana (BPK Zakon o prostornom uređenju i građenju čl. 54 st. 1)",
+  "explanation": "Pronađeno u MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Oba programa imaju isti naziv, isti osnov (izvještaj o stanju u prostoru) i isti sadržaj (potrebu izrade novih ili izmjene i dopune postojećih planskih dokumenata). Situacija: skupština kantona ima pred sobom izvještaj i mora odrediti period za koji se program donosi: četiri godine prema uredbi, godinu dana prema kantonalnom aktu. Dvojbe: (1) čl. 23 st. 5 provodi čl. 11 zakona FBiH, a čl. 12 tog zakona govori samo o programu Federacije koji donosi Parlament, pa je moguće da uredba ne obuhvata kantonalni program, iako njen čl. 1 obuhvata planiranje na svim nivoima; (2) mogla bi se donijeti oba programa, i četverogodišnji i onaj za kraći period.",
+  "rejected_reason": "Dvije odredbe odnose se na različite programe, što je dokazano u Leanu (MH-1173): BihLaw.Findings.Bih1617.not_genuine (i no_common_case). Čl. 23 st. 5 Uredbe napisan je 'u skladu sa članom 11.' zakona FBiH i koristi njegove definirane pojmove: 'Izvještaj' iz čl. 11 st. 2 je izvještaj koji se sačinjava nakon donošenja Prostornog plana Federacije, a četverogodišnji program koji se donosi povodom njega je program iz čl. 12 st. 1, koji Parlament donosi za Federaciju, s istim sadržajem (čl. 12 st. 2); oba se finansiraju iz budžeta Federacije i objavljuju u njenom službenom glasilu (čl. 13 st. 3–4). Kantonalni program zasniva se na godišnjem izvještaju kantonalnog ministarstva ili općinske službe (čl. 53), a donosi ga skupština kantona ili općinsko vijeće. Čl. 1 Uredbe obuhvata planske dokumente na svim nivoima, ali zakon program ne navodi među njima (čl. 6 st. 2); on spominje 'Program mjera kantona' (čl. 15 st. 1), ali ne određuje period za koji se donosi niti ga vezuje za izvještaj iz čl. 11. Uredba ne imenuje organ koji donosi program, pa se može zastupati i šire područje primjene; čak i tada mogu se ispoštovati obje odredbe, jer svako pravilo nalaže program za određeni period i nijedno ne zabranjuje drugi (not_genuine_if_reaches_cantons). One bi bile u sukobu samo ako bi se Uredba odnosila na kantone i ujedno propisivala četverogodišnji program kao jedini (conflict_if_reaches_and_only); ovo drugo ne stoji u tekstu."
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1303",
+ "source": {
+  "title": "3ffbae1619074051",
+  "explanation": "14a36c482d350bea",
+  "rejected_reason": "4e4c2f970f4e6347",
+  "defect.situation.0": "7ca3de01203f376e",
+  "defect.why_impossible.0": "0725b813ec5991c8"
+ },
+ "text": {
+  "title": "Vlada Zapadnohercegovačkog kantona treba donijeti podzakonski akt o konkursu za rukovodioce samostalnih uprava 'u roku od 30 dana od dana stupanja na snagu ovog Zakona' (ŽZH Zakon o državnim službenicima čl. 16a st. 3, umetnut sa 8/13): čitano unutar akta, tih 30 dana isteklo je 18. decembra 2008, više od četiri godine prije nego što je obaveza postojala (7. maja 2013)",
+  "explanation": "Odbačen u MH-989 (vidjeti rejected_reason); kandidat kako je zabilježen: Pronađeno u MH-947. Isti oblik kao BIH-0517 i BIH-0430. 8/13 (objavljen 29. 4. 2013, na snazi 7. 5. 2013) upisao je čl. 16a u zakon iz 2008. Riječi koje akt o izmjenama upiše u neki akt govore kao vlastiti tekst tog akta, pa je 'ovog Zakona' Zakon o državnim službenicima, na snazi 18. 11. 2008 (objavljen 10. 11. 2008, čl. 88: osmi dan); njegovih 30 dana isteklo je 18. 12. 2008. Datumi i umetanje potiču iz datoteke meta.json tog akta i iz normi (MH-869). Dvojba: zakonodavac je očigledno mislio na 30 dana od stupanja na snagu 8/13, i ekstrakcija normi to tako čita; ako sesija koja potvrđuje nalaze prihvati to tumačenje, nalaz otpada. St. 4 istog člana sadrži iste riječi ('Danom stupanja na snagu ovog Zakona') za rukovodioce koji su već na funkciji, bez roka koji bi se mogao propustiti; nije zabilježen zasebno. Da li je podzakonski akt donesen nije provjereno.",
+  "rejected_reason": "Obavezu je moguće ispuniti, dokazano u Leanu (MH-989): BihLaw.Findings.Bih1303.meetable. Kandidat nije uzeo u obzir završni član samog zakona o izmjenama 8/13, zabilježen u napomenama datoteke meta.json tog akta. 8/13 čl. 17 st. 1: 'Vlada Županije i županijska tijela uprave koji su ovim Zakonom ovlašteni za donošenje podzakonskih propisa, dužni su te propise donijeti odnosno postojeće uskladiti u roku od tri mjeseca od dana stupanja na snagu ovog Zakona.' Tu je 'ovaj Zakon' 8/13, na snazi 7. 5. 2013, a podzakonski akt iz čl. 16a st. 3 jeste onaj na čije donošenje on ovlašćuje Vladu, pa je zakon koji je propisao obavezu za nju dao rok do 7. 8. 2013. BIH-0861 odbačen je po istom osnovu. Računato od stupanja na snagu 8/13, i rok od 30 dana može se ispoštovati (amendingLaw_meetable). Odbacivanje počiva na tome da čl. 17 st. 1 obuhvata ovaj podzakonski akt iako čl. 16a st. 3 ima vlastiti rok; prema samom roku od 30 dana računatom od 2008, nijedan dan ne zadovoljava (own_period_impossible).",
+  "defect.situation.0": "Vlada 7. maja 2013, kada se čl. 16a počeo primjenjivati, a podzakonski akt o konkursu još nije donesen",
+  "defect.why_impossible.0": "'stupanja na snagu ovog Zakona', čitano kao vlastite riječi akta, jeste 18. novembar 2008 (16/08 od 10. novembra 2008, čl. 88), pa je tih 30 dana isteklo 18. decembra 2008; obaveza postoji tek otkako je 8/13 stupio na snagu 7. maja 2013, pa ništa učinjeno nakon njenog nastanka ne ispunjava rok"
+ }
+}

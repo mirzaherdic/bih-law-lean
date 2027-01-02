@@ -1,0 +1,25 @@
+{
+ "id": "BIH-3600",
+ "source": {
+  "title": "9073a60637f4be8a",
+  "explanation": "ab5593b977f772ef",
+  "defect.domain.0": "db40af7f3802f998",
+  "defect.situation.0": "7a293514bf4cbbe0",
+  "defect.searched.0": "0e3c395eead8e29d",
+  "defect.searched.1": "566bcd6581027e9c",
+  "defect.searched.2": "669a5d5522319d6d",
+  "defect.searched.3": "6db8a0cc8057846a",
+  "defect.not_discretion.0": "6525edd8a48759ff"
+ },
+ "text": {
+  "title": "Ko plaća doprinose poduzetnika ili samozaposlenog lica koje obavlja profesionalnu djelatnost: nijedna odredba ne imenuje platioca (Zakon o doprinosima RS: čl. 17 imenuje samo onoga ko isplaćuje prihod; čl. 18 i 19 imenuju druge obveznike, a ne one iz čl. 3 st. 1 tač. 6 ili čl. 6 tač. 7 i 8)",
+  "explanation": "Ko: pekar ili advokat koji samostalno obavlja djelatnost. Njihova osnovica je udio prosječne plaće (čl. 11), koji se duguje bez obzira na to da li im iko išta isplaćuje (čl. 24 st. 4), tako da nema isplate prihoda koji je osnovica doprinosa niti 'isplatilac' iz čl. 17. Čl. 18 navodi obveznike koji plaćaju lično, uključujući poljoprivrednike i one koji iznajmljuju sobe, a izostavlja čl. 3 st. 1 tač. 6 i dvije tačke koje je dodao 110/24 (čl. 6 tač. 7 i 8). Čl. 19 imenuje druge platioce za druga lica. Obaveze prijavljivanja i plaćanja padaju na platioca (čl. 23, 24), tako da ih prema tekstu niko nema. Dvojba: samozaposleno lice može se tumačiti kao onaj ko isplaćuje prihod samom sebi, što je zasigurno praksa; a čl. 49 st. 2 zakona o poreskom postupku propisuje da poreski obveznik izmiruje obavezu osim ako je za to odgovornim određeno drugo lice, što može biti supsidijarno pravilo ako je 'poreski obveznik' u toj odredbi obveznik doprinosa (čl. 2 tač. 1 i 5 ubrajaju doprinose u poreze). Ako se to pravilo primjenjuje, ovo nije praznina. Tekst: izmijenjeni tekst u corpus/, a ne službeni prečišćeni tekst. Pronađeno u MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "defect.domain.0": "sistem obaveznih doprinosa (čl. 1), s poglavljem o tome ko ih plaća (IV, čl. 17 do 20)",
+  "defect.situation.0": "samozaposleno lice (čl. 3 st. 1 tač. 6) koje nema poslodavca niti ikoga ko isplaćuje prihod na koji se doprinos obračunava: nijedna odredba zakona ne imenuje platioca",
+  "defect.searched.0": "Zakon o doprinosima čl. 3 do 6, 11, 17 do 20, 23 do 27",
+  "defect.searched.1": "Zakon o penzijskom i invalidskom osiguranju čl. 154, 156 i Zakon o obaveznom zdravstvenom osiguranju čl. 103 st. 2, koji upućuju nazad na zakon o doprinosima",
+  "defect.searched.2": "Zakon o poreskom postupku čl. 2, 37, 41, 49",
+  "defect.searched.3": "Zakon o porezu na dohodak čl. 59, 61 (st. 3: fizičko lice koje vrši isplatu drugom licu jeste platilac samo ako obavlja samostalnu djelatnost)",
+  "defect.not_discretion.0": "Nijedan organ ne može birati platioca: čl. 27 ostavlja ministru samo uslove i način obračunavanja, prijavljivanja i plaćanja. Vlastita lista zakona u čl. 18 pokazuje da mu je namjera imenovati one koji plaćaju lično. Moguće supsidijarno pravilo, čl. 49 st. 2 zakona o poreskom postupku, navedeno je u objašnjenju kao dvojba od koje zavisi ovaj kandidat."
+ }
+}

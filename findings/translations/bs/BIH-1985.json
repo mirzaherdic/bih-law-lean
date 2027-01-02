@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1985",
+ "source": {
+  "title": "a1b13d294285d07c",
+  "explanation": "26f34471229839d0",
+  "rejected_reason": "8690d64fceac2f01",
+  "defect.situation.0": "737869eda383bc67",
+  "defect.why_impossible.0": "ae486ba8f63c73c7"
+ },
+ "text": {
+  "title": "Izmjene i dopune budžeta u FBiH: Vlada ih mora predložiti 15 dana prije isteka privremene obustave izvršavanja rashoda (FBiH zakon o budžetima čl. 37 st. 2), ali obustava može trajati bilo koliko do 45 dana, dakle i 15 dana ili kraće (čl. 36 st. 1)",
+  "explanation": "Pronađeno u MH-1082. Obaveza nastaje kada se, dok obustava traje, budžet ne može uravnotežiti (čl. 37 st. 1). Njen rok računa se unazad od kraja obustave, a čl. 36 st. 1 određuje samo najduže trajanje. Kod obustave od deset dana rok pada pet dana prije nego što je obustava počela. Isto se dešava kod obustave od 45 dana kada se neuravnoteženost pokaže tek u njenih posljednjih 15 dana. Pandan u Zapadnohercegovačkom kantonu je BIH-1581, čiji tekst sadrži riječ 'najkasnije'. Dvojbe: (1) u izrazu 'u roku 15 dana prije isteka' nema riječi 'najkasnije' i on se može tumačiti kao 'u posljednjih 15 dana prije kraja'; tada je obavezu moguće ispuniti; (2) Vlada bira trajanje i može izbjeći tu situaciju; (3) čl. 37 st. 4 dozvoljava joj da produži obustavu, ali samo tokom postupka izmjena i dopuna budžeta.",
+  "rejected_reason": "Obavezu je moguće ispuniti prema tumačenju na koje upućuje tekst, što je dokazano u Leanu (MH-1429): BihLaw.Findings.Bih1985.not_defect (¬ ImpossibleDuty). Izraz 'U roku 15 dana prije isteka roka' označava period od 15 dana i smješta ga prije kraja: prijedlog se podnosi u posljednjih 15 dana obustave, a prijedlog podnesen posljednjeg dana tog perioda uvijek je u skladu s odredbom. Kandidat je taj izraz protumačio kao posljednji dan za postupanje, 15 dana prije kraja; samo tada je obavezu nemoguće ispuniti kod kratke obustave (impossible_as_last_day). Razlozi za prvo tumačenje: u čl. 37 st. 2 nema riječi 'najkasnije', na kojoj počiva tumačenje o posljednjem danu kod pandana u Zapadnohercegovačkom kantonu (BIH-1581); st. 1 vezuje obavezu za neuravnoteženost utvrđenu u bilo kojem trenutku tokom obustave, a st. 4 dozvoljava Vladi da produži obustavu dok Parlament razmatra izmjene i dopune budžeta; i od dva moguća tumačenja prednost se daje onom po kojem se može postupiti. Protiv toga: odluka Agencije za bankarstvo o saglasnostima za upravu banaka (90/17, čl. 7 st. 17, čl. 8 st. 6) koristi izraz 'u roku od 45 dana prije isteka mandata' za ono što izgleda kao posljednji dan za postupanje, tako da sama ta formulacija nije odlučujuća.",
+  "defect.situation.0": "Vlada obustavi izvršavanje rashoda na deset dana i tokom tih dana se pokaže da se budžet ne može uravnotežiti",
+  "defect.why_impossible.0": "ako se rok tumači kao posljednji dan za postupanje, prijedlog se mora podnijeti 15 dana prije kraja obustave, a to je pet dana prije nego što je počela obustava od deset dana; nijedan prijedlog podnesen nakon nastanka obaveze ne može ispuniti taj rok"
+ }
+}

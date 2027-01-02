@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3795",
+ "source": {
+  "title": "d71119f6c0c8eccf",
+  "explanation": "13d3225c0d292fad",
+  "rejected_reason": "07b241534cdd1459",
+  "defect.condition.0": "43776e8b98699e8c",
+  "defect.why_unsatisfiable.0": "47c11cdbd1a9a66c"
+ },
+ "text": {
+  "title": "Međunarodni stečaj u RS: nadležnost nad dužnikom koji ima organizacioni dio u Republici Srpskoj kada sud nije već nadležan prema čl. 255 st. 1 (Zakon o stečaju čl. 256 st. 1), iako dužnik s registrovanim organizacionim dijelom u njoj uvijek potpada pod čl. 255 st. 1, 2",
+  "explanation": "Ko: dužnik s prekograničnim poslovanjem i njegovi povjerioci. Čl. 255 st. 1 daje isključivu nadležnost nad dužnikom čija je poslovna djelatnost u Republici Srpskoj; st. 2 smješta djelatnost tamo gdje je registrovan njegov organizacioni dio. Čl. 256 st. 1 daje drugu, užu nadležnost kada sud nije nadležan prema čl. 255 st. 1, a dužnik ima organizacioni dio u Republici Srpskoj. Registrovani organizacioni dio u njoj smješta djelatnost u nju, pa prvi uslov nije ispunjen kad god je ispunjen drugi. To je važno: postupak iz čl. 255 obuhvata cjelokupnu imovinu u zemlji i inostranstvu (st. 4), a postupak iz čl. 256 st. 1 samo imovinu u Republici Srpskoj (st. 5). Vjerovatno 'organizacioni dio' u čl. 255 stoji umjesto središta poslovne djelatnosti (čl. 15 tač. 27 i 29 koriste 'središte poslovnog djelovanja'). Dvojbe: (1) organizacioni dio koji nije registrovan prepušten je čl. 256 st. 1, ako se takav dio uopće smatra organizacionim dijelom; (2) kod dužnika s više dijelova sud može tražiti jedno glavno mjesto djelatnosti, i tada pravilo ima slučajeve primjene; (3) čl. 255 st. 5 zasebno uređuje dužnika sa sjedištem u inostranstvu i dijelom ovdje. Zakoni FBiH i Brčkog imaju isti tekst i vlastite nalaze (BIH-3690, 3694); oni se ne porede s ovim zakonom. Zapis: documentation/leads/mh-2354-insolvency.md.",
+  "rejected_reason": "Dokazano u Leanu (MH-2478): BihLaw.Findings.Bih3795.live (¬ DeadRule): pravilo ima slučajeve primjene. Vlastite definicije zakona kažu šta su te dvije nadležnosti: isključiva je za dužnika čije je središte poslovnog djelovanja ('središte poslovnog djelovanja') ovdje (čl. 15 tač. 27), a posebna za dužnika koji ovdje ima imovinu ili poslovnu jedinicu (tač. 28). Čl. 255 st. 2 smješta poslovnu djelatnost na jedno mjesto ('u mjestu'), pa je društvo s registrovanim središtem u Zagrebu i registrovanom podružnicom u Banjoj Luci izvan čl. 255 st. 1, a unutar čl. 256 st. 1. Čl. 256 st. 6 pretpostavlja upravo takvog dužnika: postupak otvoren u državi u kojoj on ima organizacioni dio i domaći postupci prema st. 1, to jest za dio ovdje. Tvrdnja uzima da svaki registrovani dio privlači cjelokupnu poslovnu djelatnost u Republiku Srpsku; prema tom tumačenju dužnik čiji su svi dijelovi registrovani nikada ne ispunjava uslove (dead_if_any_registered_part), ali ih dio koji nije registrovan ipak ispunjava (live_if_unregistered), a čl. 256 st. 1 ne traži registraciju. Ono što preostaje jeste loša nomotehnika: 'organizacioni dio' u čl. 255 stoji umjesto središta, a u čl. 256 st. 1 umjesto jedinice. Zakoni FBiH i Brčkog imaju isti tekst i o njima je jednako odlučeno (BIH-3690, 3694).",
+  "defect.condition.0": "Ako Sud Republike Srpske nije nadležan prema odredbi člana 255. stav 1. ovog zakona",
+  "defect.why_unsatisfiable.0": "pravilo također traži da dužnik ima organizacioni dio u Republici Srpskoj; prema čl. 255 st. 2 njegova je poslovna djelatnost tada u njoj, pa je sud nadležan prema čl. 255 st. 1"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2557",
+ "source": {
+  "title": "14a54b58bd0725c7",
+  "explanation": "1f8130c52cfed036",
+  "rejected_reason": "39632317d64cd09c"
+ },
+ "text": {
+  "title": "Promjena podataka o osiguraniku koji nije zaposlenik: prijava na dan nastanka promjene (pravilnik FBiH o prijavama za upis u jedinstveni sistem doprinosa čl. 17 st. 2) naspram u roku od sedam dana od nastanka (zakon FBiH o jedinstvenom sistemu čl. 14 st. 2)",
+  "explanation": "Situacija: prezime penzionera promijeni se 1. juna, a zavod za penzijsko osiguranje podnese prijavu promjene 4. juna. Zakon određuje isti dan samo za promjene u osiguranju zaposlenika (čl. 14 st. 1); za svaku drugu prijavu iz čl. 12 i 13, uključujući prijavu promjene, rok je sedam dana (st. 2). Član 17 pravilnika govori o svakom osiguraniku i traži da se prijava podnese na dan promjene. Propis 48/16 čl. 4 zamijenio je riječi 'u roku od sedam dana od dana' riječima 'sa danom' za sve, dok je 86/15 skratio rok u zakonu samo za zaposlenike. Koga opterećuje: zavode za penzijsko osiguranje i zavode za zapošljavanje, centre za socijalni rad, osobe koje se same osiguravaju (kažnjavaju se novčanom kaznom za zakašnjelu prijavu, zakon čl. 31 st. 1 tač. 3). Zakon je viši akt i ima prednost. Dvojbe: (1) zakon dopušta ministru da uredi postupak i 'rokove dostavljanja ličnih podataka' (čl. 16), za šta se može tvrditi da obuhvata i ovo; ali čl. 14 sam utvrđuje rok, a pravilnik kojim se provodi zakon ne može ga promijeniti; (2) izraz 'podatke u radno-pravnom statusu' može upućivati na to da čl. 17 ima u vidu samo zaposlenike, ali se u njemu navode i lični podaci, a definicija osiguranika je opća. Tekst: 73/09 s ručno unesenih četrnaest izmjena, iz primjeraka Porezne uprave, a ne sa stranica službenog glasila. Datoteka s tragovima: documentation/leads/mh-1555-contributions-applications.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1898): BihLaw.Findings.Bih2557.not_genuine (no_collision). Oba člana obavezuju obveznika da prijavu promjene podnese najkasnije do određenog dana; podnošenjem prijave na dan promjene poštuju se oba u svakoj situaciji. Rok za izvršenje obaveze nije dozvola da se on iskoristi u cijelosti nasuprot kraćem roku (BIH-0133, BIH-0845, BIH-1700). Zakon ne kaže da obveznik smije čekati do sedmog dana, a njegov čl. 16 prepušta ministru 'rokove dostavljanja ličnih podataka', koji su među podacima iz čl. 17 st. 1 pravilnika. Kada bi tih sedam dana bilo vrijeme koje zakon daje na raspolaganje, ta dva propisa bila bi u sukobu (conflict_if_permission). Da li ministar smije skratiti rok pitanje je dosega ovlaštenja, o kojem ovaj dokaz ne odlučuje."
+ }
+}

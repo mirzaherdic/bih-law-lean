@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1940",
+ "source": {
+  "title": "b9cc5b09225a22f5",
+  "explanation": "b39d1fba7666b5be",
+  "rejected_reason": "dabdd4861dc589fd",
+  "defect.situation.0": "53cfaabf093b4aa2",
+  "defect.why_impossible.0": "d75e836f8b85772e"
+ },
+ "text": {
+  "title": "Apatrid koji traži naturalizaciju mora priložiti dokaz o izbjegličkom statusu (pravilnik o državljanstvu FBiH 85/16 čl. 27 st. 1 tač. e), iako osnov obuhvata i apatride koji nisu izbjeglice (FBiH Zakon o državljanstvu čl. 11 st. 1)",
+  "explanation": "Apatrid koji nikada nije imao izbjeglički status živi u Bosni i Hercegovini pet godina s odobrenim boravkom i podnosi zahtjev na osnovu čl. 11 zakona. Zakon navodi dvije grupe kao alternative ('u statusu lica bez državljanstva ili izbjeglice'). Pravilnik se odnosi na obje grupe i obavezuje podnosioca zahtjeva da priloži sve navedene dokaze, među njima i dokaz o izbjegličkom statusu, bez 'odnosno' ili 'ako'. St. 3 istog člana razlikuje te dvije grupe, pa pravilniku je poznato da apatrid ne mora biti izbjeglica. St. 4 ponavlja spisak za maloljetno dijete, koje čl. 11 st. 2 prima i samo s odobrenim boravkom. Dvojba: tačka se može tumačiti kao da je namijenjena samo izbjeglicama; tekst to ne kaže, a nijedna tačka ne traži od apatrida dokaz o tome da je bez državljanstva. Tekst: pravilnik je 85/16 s 38/22 i 26/25; zakon o državljanstvu je 34/16 (nije pronađen nijedan akt o izmjeni). Pronađeno u MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "rejected_reason": "Svaki podnosilac zahtjeva može ispuniti obavezu, što je dokazano u Leanu (MH-1401): BihLaw.Findings.Bih1940.not_impossible (¬ ImpossibleDuty), uz tumačenje da se svaka statusna isprava sa spiska traži od grupe na koju se odnosi. Tekst podržava to tumačenje. Tač. d i e su isprave dviju grupa navedenih u uvodnom dijelu: potvrda o identitetu izdaje se strancima s boravkom iz humanitarnih razloga koji nemaju putnu ispravu, među njima i apatridima (zakon o strancima čl. 58 st. 2 tač. c i st. 9), a izbjeglički karton priznatim izbjeglicama (zakon o azilu čl. 71 st. 1, 73); instrukcija FBiH o evidencijama razvrstava ih na isti način (tačka 85). Kada bi se tražile od svih, te dvije isprave isključile bi redovnog pripadnika obiju grupa (cumulative_shuts_out_both). St. 3 vezuje svaki status za njegovu grupu, a u st. 5 dijete ima 'status izbjeglice ili odobren boravak'. Uz kumulativno tumačenje obavezu bi bilo nemoguće ispuniti (impossible_if_cumulative); tač. e ne sadrži 'osim ako', ali uvodni dio ne kaže da svaki podnosilac zahtjeva prilaže svaku ispravu, a podzakonski akt se tumači u skladu sa svojim zakonom kada je to moguće.",
+  "defect.situation.0": "apatrid bez izbjegličkog statusa, s pet godina neprekidnog boravka u Bosni i Hercegovini, podnosi zahtjev za naturalizaciju na osnovu čl. 11 st. 1 zakona",
+  "defect.why_impossible.0": "organ izdaje dokaz o izbjegličkom statusu samo licu koje ima taj status; podnosilac zahtjeva ga nikada nije imao, pa se dokaz ne može pribaviti, dok zakon kao osnov priznaje i sam status lica bez državljanstva"
+ }
+}

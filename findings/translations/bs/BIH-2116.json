@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2116",
+ "source": {
+  "title": "9ea40b4fb0aeb225",
+  "explanation": "914d0be3d2ac55d2",
+  "rejected_reason": "4582b5659fac7f89",
+  "open_terms.0.decided_by": "d319c0fd48a1e4b4",
+  "open_terms.0.why": "b46732dfbd53d070"
+ },
+ "text": {
+  "title": "Dokumentacija podnesena Agenciji za lijekove radi dobijanja dozvole za stavljanje lijeka u promet: može se objaviti kada je to opravdano javnim interesom (državni Zakon o slobodi pristupa informacijama čl. 20 st. 1, u vezi s čl. 19 st. 4 tač. d) naspram toga da je službena tajna, osim sažetka, uputstva i podataka o pakovanju (državni Zakon o lijekovima i medicinskim sredstvima čl. 35 st. 2)",
+  "explanation": "Pronađeno u MH-1278. Adresat: Agencija za lijekove i medicinska sredstva, državna institucija. Situacija: udruženje pacijenata traži rezultate ispitivanja podnesene uz zahtjev; oni ukazuju na opasnost po zdravlje, a njihovo otkrivanje štetilo bi komercijalnim interesima proizvođača. Komercijalni interesi su izuzetak po zakonu o slobodi pristupa informacijama (čl. 19 st. 4 tač. d); čl. 20 st. 1 dozvoljava instituciji da uprkos tome objavi informaciju, a st. 2 navodi opasnost po zdravlje kao osnov. Čl. 35 st. 2 zakona o lijekovima određuje da je dokumentacija službena tajna, uz tri izuzetka koji ne obuhvataju ispitivanja, a čl. 13 st. 4 određuje da je povreda tajnosti povreda službene dužnosti. Prednost: isti rang; zakon o slobodi pristupa informacijama je kasniji (2023) i opći, a zakon o lijekovima poseban (2008). Dvojbe: (1) lex specialis može prevagnuti u korist zakona o lijekovima; (2) 'službena tajna' može se tumačiti kao tajni podaci, koje čl. 2 st. 2 isključuje iz primjene akta; međutim, zakon o tajnim podacima klasificira podatke oznakom i stepenom tajnosti, a čl. 16 st. 3 zakona o lijekovima za službene tajne upućuje na 'propisima o slobodi pristupa informacijama'; (3) dozvola predstavlja diskreciono ovlaštenje, tako da agencija koja odbije zahtjev ne krši nijedan od ta dva zakona. Odlučeno u MH-1557: vidjeti rejected_reason.",
+  "rejected_reason": "Riješeno primjenom lex posterior, dokazano u Leanu (MH-1557): BihLaw.Findings.Bih2116.settled, uz not_genuine. Dvije norme, onako kako su formulirane, jesu u sukobu (collide), ali je zakon o slobodi pristupa informacijama iz 2023. kasniji zakon istog pravnog poretka i ranga, a službena tajna iz zakona o lijekovima (čl. 35 st. 2, iz 2008) nije uže pravilo: ono zabranjuje i otkrivanje koje niko nije zatražio i otkrivanje koje nije opravdano nikakvim javnim interesom, dok čl. 20 st. 1 zahtijeva zahtjev, utvrđen izuzetak i pretežniji javni interes. Ako čl. 20 st. 1 otklanja samo izuzetak 'propisan ovim zakonom', on ne daje nikakvu dozvolu kada drugi zakon zabranjuje otkrivanje i ništa nije u sukobu (not_genuine_if_own_exceptions_only). Isto vrijedi ako se 'službena tajna' tumači kao tajni podaci, koje čl. 2 st. 2 isključuje iz primjene akta. Od toga koje je od ovih tumačenja ispravno zavisi da li se informacija smije objaviti; to je pitanje tumačenja. Sukob bi bio stvaran samo ako se pravilo o tajnosti uzme kao posebno s obzirom na svoj predmet i poredi samo među zahtjevima na koje se odnosi čl. 20 st. 1 (conflict_if_compared_by_subject); time se uslovi iz čl. 20 st. 1 upisuju u drugi zakon. Linija je ista kao u BIH-1764 i BIH-2112.",
+  "open_terms.0.decided_by": "institucija koja odlučuje o zahtjevu, uz preispitivanje od strane vijeća za žalbe i suda",
+  "open_terms.0.why": "čl. 20 st. 2 navodi okolnosti koje treba odvagnuti, a ne mjerilo"
+ }
+}

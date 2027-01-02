@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3421",
+ "source": {
+  "title": "89ccd896d452e1ae",
+  "explanation": "3aa9b8320499e2d6",
+  "rejected_reason": "da525a2b9cc199b6"
+ },
+ "text": {
+  "title": "Osiguranje za carinski dug koje ne osigurava plaćanje: carinski organ može ga odbiti (Zakon o carinskoj politici BiH čl. 219 st. 3) naspram mora ga odbiti (čl. 221 st. 3)",
+  "explanation": "Ko: carinski organ. Primjer: dužnik nudi drugi oblik osiguranja dozvoljen provedbenom odlukom (čl. 221 st. 1), a organ utvrdi da on ne osigurava ni sigurnu naplatu na vrijeme ni plaćanje na isti način kao depozit ili garancija. Čl. 219 st. 3: organ može odbiti predloženi oblik, pa ga može i prihvatiti. Čl. 221 st. 3: organ će ga odbiti. Uslovi su različito formulisani, ali su u primjeru oba ispunjena; nijedan ne obuhvata drugi, a unutar jednog akta nema lex posterior. Čl. 220 st. 2 ponavlja 'može odbiti' za oblik koji ne omogućava pravilno provođenje postupka. Dvojba: čl. 221 nosi naslov 'Drugi oblici osiguranja' i možda je posebno pravilo za oblike koji nisu oblici iz čl. 217, dok čl. 219 (s naslovom 'Jemac') ostaje za jemce; tada on ima prednost u primjeru. Također, 'može odbiti' možda samo daje ovlaštenje, koje obaveza iz čl. 221 zatim veže, a ne dozvolu da se osiguranje prihvati. Tekst: 58/15 kako je objavljen, bez izmjena; primjenjuje se od 1. 8. 2022 (čl. 279 st. 1). Pronađeno u MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2411): BihLaw.Findings.Bih3421.not_genuine (čl. 219 st. 3) i not_genuine_220 (čl. 220 st. 2). 'Može odbiti' dozvoljava odbijanje i ne daje dozvolu da se prihvati ono za šta drugi član nalaže da se odbije, pa se odbijanjem poštuju sve te odredbe. Za oblike koji nisu depozit ili garancija dozvola za prihvatanje nalazi se u čl. 221 st. 2, samo ako je plaćanje osigurano na isti način, a st. 3 nalaže odbijanje ako nije. Rezultat je isti ako čl. 221 st. 3 obuhvata svaki oblik osiguranja (not_genuine_any_form), pa nije potrebno odlučiti je li čl. 221 posebno pravilo. Ovo je zaključak izveden iz riječi akta, a ne izričita odredba. Kada bi se čl. 219 st. 3 tumačio kao izbor da se odbije ili prihvati, bio bi u sukobu s čl. 221 st. 3 i sukob bi bio stvaran (conflict_if_choice)."
+ }
+}

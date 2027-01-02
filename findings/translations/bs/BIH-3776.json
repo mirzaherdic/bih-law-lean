@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3776",
+ "source": {
+  "title": "ccf6056b5593b045",
+  "explanation": "65ed80e9c265d482",
+  "rejected_reason": "a4a66b7cf057cc65",
+  "defect.situation.0": "e1f0a3cfbb45911b",
+  "defect.why_impossible.0": "b351908df8cfe7c2"
+ },
+ "text": {
+  "title": "Nova Vlada nakon raspuštanja Narodne skupštine Republike Srpske: mora biti izabrana u roku od najviše 50 dana (Ustav Republike Srpske čl. 94 st. 10), iako Skupština koja je bira može zakonito biti izabrana tek 60. dana (čl. 72 st. 5, 93 st. 2)",
+  "explanation": "Adresat: predsjednik i poslanici. Primjer: Skupština skraćuje svoj mandat, čime prestaje i mandat Vlade (čl. 72 st. 6); izbor nove Skupštine održava se 60. dana. Predsjednik mora predložiti kandidata u roku od 10 dana, a Vlada mora biti izabrana u roku od 40 dana od prijedloga, dakle najkasnije do 50. dana. Nju može izabrati samo većina svih poslanika (čl. 93 st. 2), a između prestanka stare Skupštine i izbora njih nema. Tu situaciju sam akt imenuje ('zbog raspuštanja ili skraćivanja mandata'), a izbor 60. dana je zakonit. Državni izborni zakon to još više otežava: najmanje 30 dana između raspisivanja i izbora (čl. 14.3 st. 3), a ukupno do 90 dana (st. 2). Dvojbe: (1) može se smatrati da stara Skupština zasjeda dok se nova ne sastane; tekst takvo pravilo daje za Vladu (čl. 94 st. 9), a za Skupštinu ga ne daje; (2) prijevremeni izbor, dovoljno rano da se nova Skupština sastane do 50. dana, otklanja problem; tvrdnja se odnosi na zakonit slučaj u kojem je izbor kasnije; (3) predsjednik bi mogao čekati i kasno dati prijedlog, čime se krši prvi rok umjesto drugog. Trag: documentation/leads/mh-2358-rs-constitution.md.",
+  "rejected_reason": "Nema nemoguće obaveze, dokazano u Leanu (MH-2657): BihLaw.Findings.Bih3776.not_impossible (¬ ImpossibleDuty). Rok od 60 dana iz čl. 72 st. 5 je posljednji dan za izbor, a ne pravo da se do tada čeka nasuprot kraćem roku istog Ustava (kao BIH-3765, BIH-1700, BIH-2295). Ako se izbor raspiše 1. dana i održi 31. dana (Izborni zakon čl. 14.3 st. 3), uz potvrđene rezultate i zasjedanje nove Skupštine 45. dana, izbor omogućava da Vlada bude izabrana 50. dana. I rok od 30 dana za rezultate (čl. 5.32 st. 1) je posljednji dan, a rokovi za prigovore i žalbe (čl. 6.2, 6.3, 6.6, 6.9) mogu isteći u roku od dvije sedmice, ne računajući ponovno brojanje. To je tijesno. Uz izbor na 50. dan ili nakon njega obavezu nije moguće ispuniti (impossible_if_held_on_last_day, impossible_from_day_fifty), ali njegov datum se bira, a svaka obaveza s rokom ostaje neispunjena kada se ono što mora prethoditi učini prekasno. Ovo je zaključak izveden posrednim putem: čl. 72 i 94 ne upućuju jedan na drugi. Dva druga tumačenja učinila bi obavezu nemogućom: da rezultati uvijek traju 30 dana (impossible_if_results_take_thirty) i da se prijedlog može dati samo Skupštini koja zasjeda (čl. 80 st. 1 tač. 2; impossible_if_proposal_needs_assembly). Prvo nije u zakonu; protiv drugog govori to što sam čl. 94 st. 10 počinje računati deset dana kada mandat prestane 'zbog raspuštanja', pa računa s prijedlogom dok Skupštine nema.",
+  "defect.situation.0": "Skupština je skratila svoj mandat, čime je tog dana prestao mandat Vlade, a izbor nove Skupštine zakonito se održava 60. dana nakon odluke.",
+  "defect.why_impossible.0": "Vlada mora biti izabrana najkasnije do 50. dana (10 dana za prijedlog i 40 za izbor), većinom svih poslanika; od prestanka stare Skupštine do izbora 60. dana nema poslanika koji bi mogli glasati."
+ }
+}

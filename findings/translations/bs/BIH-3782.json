@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3782",
+ "source": {
+  "title": "2ea6d4169fa44385",
+  "explanation": "8cf44c473f581ae8",
+  "rejected_reason": "3c54026bafd24f0d"
+ },
+ "text": {
+  "title": "Član općinske izborne komisije odsutan duže vrijeme iz opravdanog razloga u izbornom periodu: zamjenjuje se nakon javnog oglasa (Izborni zakon BiH čl. 2.16 st. 2 u vezi s čl. 2.12 st. 5) naspram zamjene imenovane bez tog postupka u roku od sedam dana (čl. 2.15 st. 2, 3)",
+  "explanation": "Adresat: općinsko vijeće. Primjer: mjesec dana prije izbora član komisije oboli i bit će bolestan osam sedmica. Prema čl. 2.16 st. 2, 3 bolest je opravdan razlog, a zamjena se imenuje prema čl. 2.12 st. 5, putem javnog oglasa. Prema čl. 2.15 član 'spriječen obavljati funkciju' zamjenjuje se u izbornom periodu bez tog postupka, u roku od sedam dana, dok se redovni član ne vrati. Uslovi se ukrštaju: čl. 2.16 obuhvata svaki period, a čl. 2.15 st. 2 svaki razlog. Dvojbe: (1) sedam dana teče od prestanka mandata prethodnog člana, a bolesni član zadržava mandat; međutim, prema st. 3 zamjena obavlja funkciju dok se redovni član ne vrati, što odgovara samo odsustvu; (2) rečenica o izbornom periodu, dodana kasnije, može se tumačiti kao posebno pravilo za sva upražnjena mjesta u tom periodu; (3) vijeće bi moglo provesti javni oglas u roku od sedam dana, ali prema čl. 2.15 ono imenuje 'bez provođenja postupka'. Tekst državnog zakona: tehnički prečišćeni tekst iz maja 2024. (za internu upotrebu; korpus meta.json). Pronađeno u MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "rejected_reason": "Obje se norme mogu ispoštovati (BihLaw.Findings.Bih3782.not_genuine). Čl. 2.15 st. 3 kaže kako se one uklapaju: zamjena imenovana bez postupka obavlja funkciju dok se redovni član ne vrati, ili 'do izbora novog člana po postupku propisanom članom 2.12 stav (5)'. Dakle, vijeće imenuje zamjenu u roku od sedam dana i provodi javni oglas iz čl. 2.16 st. 2, a član izabran na osnovu tog oglasa preuzima funkciju za ostatak odsustva; čl. 2.16 st. 2 ne određuje rok i ne zabranjuje zamjenu u međuvremenu. Sukob bi postojao samo kada ta odredba ne bi dopuštala nikakvu drugu zamjenu (kontrola: conflict_if_notice_only). Ako sedam dana nikada ne počne teći, jer odsutni član zadržava mandat, čl. 2.15 st. 2 ne zahtijeva ništa."
+ }
+}

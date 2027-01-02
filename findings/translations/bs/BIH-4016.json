@@ -1,0 +1,19 @@
+{
+ "id": "BIH-4016",
+ "source": {
+  "title": "69df677c53895fa8",
+  "explanation": "a00835ca3c27179e",
+  "rejected_reason": "f56643ed950c8c81",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "526f1a3ab973ee03",
+  "defect.reading.0": "938ae261771e315e"
+ },
+ "text": {
+  "title": "'Poklon u smislu ovog Zakona' definisan dva puta u unsko-sanskom zakonu o prijavljivanju imovine dužnosnika: korist data nosiocu javne funkcije ili drugom licu iz čl. 1 (čl. 4 tač. k) i korist data nosiocu javne funkcije (čl. 13 st. 1)",
+  "explanation": "Akt dva puta definiše poklon za cijeli svoj tekst, s različitim primaocima. Od toga zavisi da li se korist data srodniku ili rukovodećem državnom službeniku mora prijaviti i predati (čl. 13 st. 4, čl. 15). Dvojbe: (1) čl. 13 st. 4 obavezuje i rukovodećeg državnog službenika, a st. 1 govori o 'poslova svog radnog mjesta', pa je st. 1 nedovoljno precizno formulisan i sud ga može tumačiti zajedno s čl. 4 tač. k; (2) čl. 13 st. 8 proširuje pravila o primanju na lica koja prime poklon 'u korist nosioca javne funkcije', što obuhvata dio ovih slučajeva, ali ne i korist koju srodnik zadrži; (3) čl. 4 tač. k isključuje poklone od bliskih srodnika i poklone do 200 KM, što čl. 13 st. 1 ne navodi; čl. 13 st. 2 ima isto ograničenje, pa ovo nije korišteno.",
+  "rejected_reason": "Dokazano u Leanu (MH-3535): BihLaw.Findings.Bih4016.description_satisfiable (i description_determined). Prema tumačenju kandidata, po kojem je čl. 13 st. 1 druga potpuna definicija, pojam nema značenje (kontrolni dokaz: full_unsatisfiable). Međutim, akt čl. 13 st. 1 ne tumači tako: st. 2, 4, 5 i 6 istog člana uređuju 'poklon' koji dobije rukovodeći državni službenik, koji nije 'nosilac javne funkcije' (čl. 1 st. 1, čl. 4 tač. e, n), a i sam st. 1 govori o 'obavljanjem poslova svog radnog mjesta'. Kada bi st. 1 bio zatvorena definicija, ta pravila ne bi imala nijedan poklon na koji bi se mogla primijeniti kod državnog službenika (full_empties_civil_servant_rules). Dakle, st. 1 ukratko ponavlja čl. 4 tač. k, a čl. 4 tač. k određuje ko prima poklon. To je zaključak izveden iz člana, a ne izričita odredba; isti osnov kao u BIH-0419. Akt ne kaže šta srodnik mora učiniti s poklonom koji zadrži za sebe; to nije pitanje definicije.",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Oba stava kažu šta je poklon 'u smislu ovog Zakona'. Besplatno putovanje u vrijednosti od 1,000 KM dato supružniku koji živi s dužnosnikom, u vezi s funkcijom, jeste poklon prema čl. 4 tač. k ('drugom licu iz člana 1.': čl. 1 st. 3 navodi srodnike iz domaćinstva), a nije prema čl. 13 st. 1, koji kao onoga ko ga dobija navodi samo nosioca javne funkcije.",
+  "defect.reading.0": "Svaka se odredba tumači kao potpuna definicija ('u smislu ovog Zakona smatra se'), a 'drugo lice iz člana 1.' obuhvata srodnike iz čl. 1 st. 3. Kada bi čl. 13 st. 1 bio skraćeni oblik čl. 4 tač. k, ostalo bi jedno značenje; akt to ne kaže."
+ }
+}

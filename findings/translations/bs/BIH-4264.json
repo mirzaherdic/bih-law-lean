@@ -1,0 +1,19 @@
+{
+ "id": "BIH-4264",
+ "source": {
+  "title": "c7e0dd3145ef836e",
+  "explanation": "31ae9dd9702f4499",
+  "open_terms.0.decided_by": "235fb75920a39ee1",
+  "open_terms.0.why": "367b2a0198a83f82",
+  "open_terms.1.decided_by": "52e6bd332d3259e9",
+  "open_terms.1.why": "09e11fe466430c46"
+ },
+ "text": {
+  "title": "Objavljivanje na internetu svih prijavljenih podataka o imovini bliskih srodnika dužnosnika, s njihovim imenima (posavski zakon o imovini dužnosnika čl. 20 st. 4 u vezi s čl. 8 i 17) naspram ograničenja ličnih podataka na ono što je nužno za svrhu (državni Zakon o zaštiti ličnih podataka čl. 7 st. 1 tač. c)",
+  "explanation": "Dokazan jednom u MH-3691 (BihLaw.Findings.Bih4264.conflict), uz dva otvorena pojma. Općinski vijećnik stupa na dužnost u februaru 2027. i posebno prijavljuje ušteđevinu majke koja živi sama. Podaci iz čl. 8 i 17 objavljuju se na internetskoj stranici, a oni obuhvataju ime svakog bliskog srodnika (pa i djeteta, čl. 4 tač. d) te srodnikovu ušteđevinu, dugove i imovinu; ne objavljuje se samo matični broj (čl. 17 st. 1 tač. c). Zakon Zeničko-dobojskog kantona, nasuprot tome, izostavlja imovinu srodnika (čl. 22 st. 2). Prema državnom zakonu, Ured smije objaviti samo ono što je potrebno za svrhu (čl. 3 kantonalnog zakona: transparentnost, integritet funkcije, sprečavanje korupcije i nezakonitog bogaćenja). Ako navođenje majke uz njenu ušteđevinu nije nužno za to, jer Ured može provjeriti podatke i bez toga, objavljivanjem se krši državni zakon, a neobjavljivanjem kantonalni. Ništa nije u sukobu ako je objavljivanje nužno (no_collision_if_necessary), a ni ako je kantonalni zakon ograničenje čl. 7 koje dopušta čl. 25 st. 1 (no_collision_if_restriction); oboje su ocjene koje pripadaju Agenciji i sudovima. Dvojbe: (1) glavna: prema čl. 17 st. 3 kantonalnog zakona, 'svaka obrada osobnih podataka iz Registra' vrši se u skladu s državnim zakonom o zaštiti ličnih podataka, a objavljivanje je obrada. Ako te riječi čine da čl. 20 st. 4 mora ustupiti, sukob ovog para normi je riješen (settled_if_processing_clause_orders), a vlastiti podaci dužnosnika i dalje bi se objavljivali; ako one samo ponavljaju da državni zakon obavezuje, sukob ostaje. Nijedna odredba to ne rješava. (2) Čl. 20 st. 3 govori o objavljivanju mjesta na kojem se nalazi imovina dužnosnika; kada bi to bilo sve što se mora objaviti, ništa ne bi bilo u sukobu (no_collision_if_places_only), ali st. 4 navodi sve podatke iz čl. 8 i 17. (3) Moguće je da je zakonodavac ocijenio da je objavljivanje nužno; to je pitanje iz čl. 25 st. 1. Datumi: obrada počinje 2027, nakon što se državni zakon počeo primjenjivati u oktobru 2025. (čl. 120), pa rok iz čl. 116 st. 2 za već započetu obradu ne pomaže; čl. 116 st. 1 nalaže zakonodavcima da usklade druge zakone i ne suspendira čl. 7. Isti obrazac kao u BIH-4040 (Tuzlanski kanton) i BIH-4256 (Kanton Sarajevo). Zakon se primjenjuje od 1. 1. 2027 (čl. 27); verzija 10/26 kako je objavljena, nije pronađena nijedna izmjena zaključno sa 15/26. Pronađeno u MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "open_terms.0.decided_by": "Ured kao kontrolor podataka, u nadzoru Agencija za zaštitu ličnih podataka, uz sudsko preispitivanje",
+  "open_terms.0.why": "zakon ne daje mjerilo nužnosti; Ured može provjeriti podatke bez njihovog objavljivanja, ali kantonalni zakon kao svrhu navodi i transparentnost",
+  "open_terms.1.decided_by": "Agencija za zaštitu ličnih podataka i sudovi",
+  "open_terms.1.why": "ocjena o nužnosti i proporcionalnosti; zakon samo nabraja ciljeve"
+ }
+}

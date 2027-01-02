@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3086",
+ "source": {
+  "title": "7e9bc78289a27cce",
+  "explanation": "6249881ad29803e9",
+  "defect.condition.0": "a9e8879af15b41bd",
+  "defect.why_unsatisfiable.0": "51517fa026dce4cb"
+ },
+ "text": {
+  "title": "Posebni uslovi zaštite od požara koje utvrđuje ministarstvo unutrašnjih poslova 'u postupku izdavanja lokacijske dozvole' (čl. 36 zakona o zaštiti od požara Srednjobosanskog kantona): kantonalni zakon o prostornom uređenju iz 2014 ne poznaje lokacijsku dozvolu, nego samo urbanističku saglasnost i lokacijsku informaciju",
+  "explanation": "Utvrđeno u MH-1732 (documentation/leads/mh-1732-sbk-fire-protection.md). Jedno preduzeće želi izgraditi skladište benzina u kantonu. Ministarstvo unutrašnjih poslova utvrđuje posebne uslove samo u postupku za 'lokacijsku dozvolu' prema posebnom zakonu. Zakon o prostornom uređenju 11/14 predviđa dva akta prije građevinske dozvole, urbanističku saglasnost i lokacijsku informaciju, a ni on, ni zakon o građenju 10/14, niti ijedan propis FBiH u korpusu ne koristi taj pojam. Dvojbe: (1) sud može stari izraz tumačiti kao saglasnost, koja prema čl. 69 st. 1 tač. c zakona 11/14 obuhvata saglasnosti propisane drugim propisima; (2) raniji kantonalni zakon o prostornom uređenju nije pročitan, pa nije poznato je li to pravilo ikada imalo slučaj primjene.",
+  "defect.condition.0": "U postupku izdavanja lokacijske dozvole prema posebnom zakonu",
+  "defect.why_unsatisfiable.0": "zakon o prostornom uređenju 11/14 predviđa samo urbanističku saglasnost i lokacijsku informaciju (čl. 67), a zakon o građenju 10/14 samo građevinsku i upotrebnu dozvolu, tako da se takav postupak ne može pokrenuti"
+ }
+}

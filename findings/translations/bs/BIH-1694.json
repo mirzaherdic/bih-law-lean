@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1694",
+ "source": {
+  "title": "94423273a1cf35b9",
+  "explanation": "098a71b65143245c",
+  "rejected_reason": "e4a5a8b19427f584",
+  "defect.situation.0": "de5933e842ee64d8",
+  "defect.why_impossible.0": "a6429ef3ef107a81"
+ },
+ "text": {
+  "title": "Zamjena lične karte zbog isteka roka važenja: zahtjev se mora podnijeti najkasnije 15 dana prije dana isteka (državni Zakon o ličnoj karti čl. 15 st. 1), a taj datum je već prošao kada razlog nastane (čl. 13 tač. 1)",
+  "explanation": "Obaveza iz čl. 15 st. 1 primjenjuje se 'u okolnostima predviđenim u članu 13. tačka 1', to jest kada rok važenja 'je istekao', ali se traži da se zahtjev podnese 15 dana prije isteka. Prema samom tekstu, imalac ima tu obavezu tek kada je više ne može ispuniti. Dvojba: tumačen prema svojoj svrsi, čl. 15 st. 1 obavezuje imaoca lične karte kojoj uskoro ističe rok, a čl. 15 st. 5 propisuje posljedicu propuštanja tog datuma (karta prestaje važiti danom isteka); to tumačenje otklanja nedostatak. Tekst: tekst zakona iz korpusa; stavovi se broje prema položaju. Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "rejected_reason": "Obaveza se može ispuniti, dokazano u Leanu (MH-1249): BihLaw.Findings.Bih1694.not_defect (¬ ImpossibleDuty). Kandidat je uputu na čl. 13 tač. 1 tumačio tako da obavezuje imaoca tek kada rok istekne. Čl. 15 st. 5 isključuje to tumačenje: onome ko ne postupi 'u skladu sa članom 15. stav 1.' karta prestaje važiti s danom isteka, pa propust, a s njim i obaveza, prethodi isteku; i sam st. 1 govori o 'sadašnja' karti. Uputa samo označava na koji se od šest osnova za zamjenu rok odnosi. Imalac karte s ograničenim rokom (najmanje dvije godine, čl. 17 i čl. 29 st. 3) može podnijeti zahtjev bilo kojeg dana od njenog izdavanja do petnaestog dana prije isteka; onaj ko propusti taj dan, propustio je rok. Samo bi prema doslovnom tumačenju obaveza bila nemoguća (impossible_if_already_expired).",
+  "defect.situation.0": "rok važenja lične karte državljanina istekao je jučer, pa razlog iz čl. 13 tač. 1 postoji prvi put",
+  "defect.why_impossible.0": "zahtjev se morao podnijeti najmanje 15 dana prije isteka, a datum isteka je već prošao kada razlog nastane"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "BIH-3919",
+ "source": {
+  "title": "23be054e3c91d5bb",
+  "explanation": "2bb5b511e121bd4b",
+  "defect.domain.0": "f7f4b94d6be57085",
+  "defect.situation.0": "2e5606e0827192d9",
+  "defect.searched.0": "e857f06622c0a80a",
+  "defect.searched.1": "56f613a14afb606f",
+  "defect.not_discretion.0": "344305689312a962"
+ },
+ "text": {
+  "title": "Društvo iz RS koje stiče vlastite dionice od svih dioničara i ima ih tačno 200: koliko ponuda traje i kako se objavljuje propisano je samo za manje od 200 i za više od 200 (Закон о привредним друштвима čl. 218 st. 2)",
+  "explanation": "Adresat: dioničko društvo s tačno 200 dioničara. Ispod 200 posljednji dan je najmanje 30 dana nakon dostavljanja posljednje pisane ponude; iznad 200 ponuda traje 30 dana od objavljivanja u dnevnim novinama. O broju 200 ne govori nijedna od te dvije rečenice, pa nisu propisani ni najkraći rok ni način objavljivanja. Dvojbe: (1) st. 1 i dalje obavezuje društvo da ponudu dostavi svim dioničarima, a st. 2 da odredi posljednji dan, pa se ponuda može dati i otvorena je samo njena dužina trajanja; (2) omaška umjesto '200 i više'; društvo može ostati na sigurnom ako učini oboje; (3) zakon RS o tržištu hartija od vrijednosti, na koji upućuje st. 1, nije u korpusu. Sama obaveza ne prestaje; ozbiljnost je iz tog razloga niska. Ponovo pročitano u MH-2602: tekst ima tu prazninu i nijedna druga odredba čl. 215 do 226 ne propisuje najkraći rok za 200 dioničara. Za ovu vrstu nema predikata dokaza, pa nalaz ostaje kandidat.",
+  "defect.domain.0": "Ponuda svim dioničarima dioničkog društva koje stiče vlastite dionice, za svaki broj dioničara.",
+  "defect.situation.0": "Društvo ima tačno 200 dioničara.",
+  "defect.searched.0": "Закон о привредним друштвима čl. 215 do 226",
+  "defect.searched.1": "Закон о привредним друштвима čl. 272 (vlastita pravila o obavještavanju za skupštinu, bez veze s čl. 218)",
+  "defect.not_discretion.0": "Zakon propisuje rok i oblik obavještavanja za svaki drugi broj dioničara i ne ostavlja društvu izbor između njih; ne kaže da kod broja 200 društvo može birati."
+ }
+}

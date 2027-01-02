@@ -1,0 +1,23 @@
+{
+ "id": "BIH-2708",
+ "source": {
+  "title": "925bc4f938779916",
+  "explanation": "ed24d605b5978b92",
+  "defect.domain.0": "7d0e9374cd6e2b15",
+  "defect.situation.0": "10ec6725462c94dc",
+  "defect.searched.0": "91d2595c2694255b",
+  "defect.searched.1": "bf2f42f245ee48bd",
+  "defect.searched.2": "a26754a01f880500",
+  "defect.not_discretion.0": "cb1c65b75db34917"
+ },
+ "text": {
+  "title": "Ratni vojni invalid čije ukupno oštećenje pada između dvije grupe (na primjer 65 %): ratni vojni invalid od 20 % (FBiH Zakon o pravima branilaca čl. 3), a čl. 10 i 12 imaju grupe i iznose samo za tačno 20, 30 … 100 %",
+  "explanation": "Pandan predmetu BIH-2598 (civilne žrtve rata). Čl. 3 otvara status od 20 %, čl. 10 ima deset grupa, svaku za jedan tačan procenat, a čl. 12 iznos po grupi. Pojedinačna oštećenja u listama iskazana su u deseticama, ali ukupni procenat za više oštećenja jeste najveće oštećenje uvećano za 10 do 30 % za ostala (vojni pravilnik čl. 4) ili za najviše 20 (Lista invaliditeta 63/21 čl. 6), bez pravila da se završava višekratnikom broja deset: 50 % uvećano za 15 iznosi 65 %. Dvojbe: (1) u praksi se ukupni procenti možda uvijek utvrđuju u deseticama; (2) grupa se može tumačiti tako da seže do sljedeće, što je prirodno tumačenje, koje tekst ne navodi. Nizak stepen: redakcijska omaška s gotovim tumačenjem. Izmjene vojnog pravilnika 17/13 i 34/18 nisu pronađene i možda sadrže pravilo o zaokruživanju. Samo kandidat: praznina nema predikat za dokazivanje. Tekst: projekt je sačinio prečišćeni tekst zakona polazeći od 33/04 i unoseći svaku izmjenu do 6/26; to nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1608-veterans-law.md.",
+  "defect.domain.0": "prava svakog ratnog vojnog invalida s oštećenjem organizma od najmanje 20 %",
+  "defect.situation.0": "Invalid s jednim oštećenjem od 50 % i drugima koja ukupni procenat povećavaju za 15 na 65 %: grupa i iznos lične invalidnine.",
+  "defect.searched.0": "zakon o braniocima od 33/04 do 6/26, u cijelosti (čl. 3, 9 do 16, 46, 49)",
+  "defect.searched.1": "vojni pravilnik 41/04 čl. 1 do 19, uz pretragu njegove Liste po riječima radi pravila o zaokruživanju (17/13 i 34/18 nisu pronađeni)",
+  "defect.searched.2": "pravilnik 63/21 čl. 18 i Lista invaliditeta čl. 1 do 12",
+  "defect.not_discretion.0": "Komisija utvrđuje procenat, ali nijedna odredba ne dopušta njoj niti organu da bira grupu: čl. 9 st. 1 i čl. 10 vezuju grupu za procenat, a čl. 12 iznos za grupu."
+ }
+}

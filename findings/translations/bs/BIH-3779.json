@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3779",
+ "source": {
+  "title": "50671568aad6803e",
+  "explanation": "d002929ee995cf94",
+  "rejected_reason": "cc17be8890246af7",
+  "defect.situation.0": "ef01ed20371992ac",
+  "defect.why_impossible.0": "221862603acb698d"
+ },
+ "text": {
+  "title": "Izjava o imovinskom stanju kada mandat prestane smrću: izabrana osoba kažnjava se novčanom kaznom ako se izjava ne podnese u roku od 30 dana od prestanka mandata (Izborni zakon BiH čl. 19.10 tač. b u vezi s čl. 1.10 st. 1 tač. 3), iako čl. 15.8 st. 1 izuzima taj slučaj",
+  "explanation": "Ko: osoba izabrana u bilo koji organ čiji mandat prestane smrću. Kaznena odredba navodi tač. 3 čl. 1.10 st. 1 (smrt) među načinima prestanka mandata nakon kojih izabrana osoba mora podnijeti izjavu u roku od 30 dana. Umrli je ne mogu podnijeti. Čl. 15.8 st. 1, koji propisuje obavezu, izostavlja tač. 3, pa kaznena odredba traži ono što obaveza ne traži; umjesto toga izostavlja tač. 4 (pravosnažna kazna zatvora), koju čl. 15.8 obuhvata. Dvojbe: (1) najvjerovatnije je riječ o grešci u pisanju (3 umjesto 4) i niko neće biti novčano kažnjen; (2) čl. 19.10 može se tumačiti tako da kažnjava samo povrede čl. 15.8, čiji izuzetak tada uklanja ovaj slučaj; uputa u zagradi navodi st. 2, koji ne sadrži nikakvu obavezu izabrane osobe. Tekst državnog zakona: tehnički prečišćeni tekst iz maja 2024. (za internu upotrebu; korpus meta.json). Pronađeno u MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "rejected_reason": "Nema nemoguće obaveze (BihLaw.Findings.Bih3779.not_impossible). Obaveza podnošenja izjave propisana je u čl. 15.8 st. 1, koji izuzima prestanak mandata smrću ('osim tačke 3'). Čl. 19.10 kažnjava povrede ('za povrede') i u zagradi navodi čl. 15.8; ako taj član ništa ne traži, ništa nije ni povrijeđeno. Ovo je zaključak izveden tumačenjem: u zagradi se navodi st. 2, koji ne sadrži nikakvu obavezu izabrane osobe, a čl. 19.10 tač. b navodi tač. 3 bez izuzetka. Ako bi se čitala kao samostalna obaveza, bila bi nemoguća (kontrola: impossible_if_own_duty). Ono što preostaje jeste pogrešan broj u nabrajanju u čl. 19.10 tač. b, bez ikakvog učinka na bilo koga.",
+  "defect.situation.0": "Općinski vijećnik umre tokom mandata; mandat prestaje tog dana na osnovu čl. 1.10 st. 1 tač. 3.",
+  "defect.why_impossible.0": "osoba koja mora podnijeti izjavu u roku od 30 dana od prestanka mandata mrtva je tokom cijelog trajanja tih 30 dana"
+ }
+}

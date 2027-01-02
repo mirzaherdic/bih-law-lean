@@ -1,0 +1,19 @@
+{
+ "id": "BIH-1752",
+ "source": {
+  "title": "8ffa499f76f2ecd4",
+  "explanation": "3f4c6ff30a08e923",
+  "rejected_reason": "d67f78bdd24431d6",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "ac65a88324f96860",
+  "defect.reading.0": "0ef5b8d9593bd953"
+ },
+ "text": {
+  "title": "Državni Zakon o zaštiti tajnih podataka: 'tajni podatak' je samo podatak u četiri oblasti koji je ovlaštena osoba označila (čl. 4 st. 1 tač. a) i, pod naslovom 'Značenje izraza \"tajni podatak\"', svaki podatak čije bi otkrivanje moglo ugroziti integritet Bosne i Hercegovine, bio on označen ili ne, i u drugim oblastima (čl. 8)",
+  "explanation": "Odbačeno u MH-1277 (vidjeti rejected_reason). Razmatrani slučaj: podatak čije bi otkrivanje moglo nanijeti štetu državi, a koji još niko nije označio. Čl. 4 st. 1 tač. a čini označavanje dijelom značenja izraza 'tajni podatak'; čl. 8, naslovljen kao značenje istog izraza, govori samo o šteti. Naslov, 'Tajnim se smatra' i upotreba tog izraza u čl. 24 st. 1 za podatak koji tek treba označiti govore u prilog postojanju dvije definicije; ostatak akta koristi čl. 8 kao test za određivanje tajnosti. Širi popis oblasti u čl. 8 dio je tog testa i ne proširuje četiri oblasti iz čl. 4 i čl. 1. Tekst: neslužbeni prečišćeni tekst Parlamentarne skupštine. Pronađeno u MH-981 (documentation/leads/mh-981-classified-information.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-1277): BihLaw.Findings.Bih1752.test_satisfiable (i test_determined). Prema tumačenju kandidata, po kojem je čl. 8 druga potpuna definicija, izraz nema značenje (definition_unsatisfiable: štetan podatak koji još nije označen). Međutim, akt koristi čl. 8 kao test na osnovu kojeg ovlaštena osoba odlučuje hoće li odrediti tajnost i vezuje početak tajnosti za tu odluku: podatak postaje tajan kroz postupak (čl. 4 st. 1 tač. e 'određuje kao tajan'); ovlaštena osoba procjenjuje štetu i 'Na osnovu ocjene' određuje stepen i označava podatak (čl. 17 st. 2 i 3); službenici predlažu da se podaci odrede kao tajni 'ako to ocijene potrebnim' (čl. 16); podaci iz čl. 8 su podaci sa stepenom tajnosti (čl. 19); obaveza čuvanja tajnosti traje 'sve do skidanja oznake tajnosti' (čl. 11 st. 1), a podatak se tretira kao tajan 'ako je označen stepenom tajnosti' (čl. 24 st. 2). Čl. 4 ostavlja prostor za sam test ('koji je potrebno, u skladu s odredbama Zakona, zaštititi'). Tako tumačeni, čl. 4 i čl. 8 zajedno utvrđuju jedno značenje. Ono što preostaje jeste naslov koji dovodi u zabludu, a ne definicije koje ne mogu opstati.",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Čl. 4 st. 1 tač. a zahtijeva da je ovlaštena osoba označila podatak; čl. 8 st. 1 smatra tajnim svaki podatak čije bi otkrivanje moglo ugroziti integritet Bosne i Hercegovine, bez označavanja. Za štetan podatak koji još nije označen nijedno jedinstveno značenje izraza ne zadovoljava obje odredbe: on je tajan prema čl. 8, a nije tajan prema čl. 4.",
+  "defect.reading.0": "Čl. 8 tumači se kao definicija za cijeli akt, kako kaže njegov naslov 'Značenje izraza \"tajni podatak\"', a ne kao kriterij za odluku o određivanju tajnosti. 'Koji je ovlaštena osoba označila oznakom tajnosti' u čl. 4 tumači se kao uslov sadržan u izrazu."
+ }
+}

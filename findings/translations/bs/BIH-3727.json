@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3727",
+ "source": {
+  "title": "be3b8fd1d7a83b10",
+  "explanation": "7bf7ae2d7b06aba7",
+  "rejected_reason": "87bca72053c511dd"
+ },
+ "text": {
+  "title": "Štrajk u djelatnosti od općeg interesa u RS: strane moraju iznijeti spor pred Agenciju u roku od pet dana (Zakon o mirnom rješavanju radnih sporova čl. 32, 33 st. 1) naspram toga da ga mogu iznijeti pred tijelo za mirenje kada štrajk potraje osam dana (Zakon o štrajku čl. 7 st. 2)",
+  "explanation": "Ko: sindikat i poslodavac u kolektivnom sporu u djelatnosti od općeg interesa. Primjer: radnici bolnice štrajkuju zbog obnove kolektivnog ugovora i štrajk traje već devet dana; niko se nije obratio Agenciji. Zakon o sporovima obavezuje obje strane da predlože mirenje u roku od pet dana od nastanka spora. Zakon o štrajku ostavlja njima na volju ('mogu') da li će pozvati predstavnike ili pristupiti mirenju. Prednost: isti pravni poredak i isti rang. Čl. 7 zakona o štrajku je noviji (23/20 naspram 91/16), a 23/20 je također brisao njegov čl. 14. Ali nijedno pravilo nije uže: čl. 32 obuhvata sporove bez štrajka, čl. 7 obuhvata štrajkove u svim djelatnostima, tako da lex specialis ne pomaže, a lex posterior bi išao u prilog zakonu o štrajku. Dvojbe: (1) 'mogu' možda samo otvara mogućnost i ne daje dopuštenje da se ne pristupi mirenju kada ga drugi zakon nalaže; (2) sam čl. 7 st. 2 upućuje na zakon o sporovima ('u skladu sa zakonom …'), što može uključiti primjenu čl. 32; (3) pet dana obično protekne prije nego što štrajk počne; (4) ako noviji zakon ima prednost, sukob u ovom paru je riješen. Zapis: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "rejected_reason": "Nema stvarnog sukoba ni po jednom tumačenju, što je dokazano u Leanu (MH-2471): BihLaw.Findings.Bih3727.not_genuine i settled_if_literal. Čl. 7 st. 2 zakona o štrajku daje svoje ovlaštenje 'u skladu sa zakonom kojim se uređuje mirno rješavanje radnih sporova', tako da obaveza iz čl. 32 ostaje tamo gdje je taj zakon propisuje (djelatnosti od općeg interesa) i ništa nije u sukobu. Ovo je zaključak izveden iz tog upućivanja; 23/20 je također brisao obavezu mirenja u roku od pet dana koju je propisivao sam zakon o štrajku (čl. 14 zakona 111/08), nakon što je takvu obavezu propisao zakon o sporovima. Čitana doslovno, dva pravila su u sukobu (collide_if_literal), ali čl. 32 nije uži, jer obuhvata sporove bez štrajka, a čl. 7 st. 2 je noviji (23/20 naspram 91/16), tako da zakon o štrajku ima prednost."
+ }
+}

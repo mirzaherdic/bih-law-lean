@@ -1,0 +1,21 @@
+{
+ "id": "BIH-0649",
+ "source": {
+  "title": "b28046b3f0e4be6d",
+  "explanation": "343945ce037645eb",
+  "defect.domain.0": "be5eec04e2d984f5",
+  "defect.situation.0": "38284254be2d71db",
+  "defect.searched.0": "4c4604c493046768",
+  "defect.searched.1": "d6971ef2c55ccca0",
+  "defect.not_discretion.0": "cebfc8bc2fc4a820"
+ },
+ "text": {
+  "title": "Naknada za pregled uvezenih životinja pri istovaru kada je pošiljka teža od 25 tona: oba popisa težina iz čl. 5 završavaju s 'od 10 do 25 t', pa nikakav iznos nije određen (Pravilnik o visini i načinu raspodjele naknada za svjedodžbu, FBiH 55/12, čl. 5)",
+  "explanation": "Samo kandidat, nije formaliziran (praznina nema predikat dokaza). Pronađeno u MH-714 čitanjem (trag iz MH-707; krajevi razreda na 2,5 t, koje mreža pragova nije obuhvatila). Naknada je javni prihod, 20% Federaciji i 80% kantonu (čl. 8 st. 2-3). Adresati: vlasnik životinja, koji mora platiti fakturu u roku od 15 dana (čl. 13), i veterinarski inspektor ili veterinarska organizacija koja obračunava naknadu (čl. 5, 8 st. 3, čl. 10). Šta sjednica za pregled mora odvagati: (1) Tovari s više od 25 t živih životinja u jednom vozilu rijetki su u cestovnom prijevozu, a mogući u željezničkom ili vodnom; slučaj je uzak. (2) Tumačenje po kojem je 'od 10 do 25 t' najviši razred za svaku težu pošiljku predstavlja popravku koju tekst ne vrši. Ozbiljnost je niska. Dodirivanje razreda na 2,5, 5 i 10 t zaseban je duty_conflict kandidat. Tekst: tekst akta 55/12 iz korpusa (nema akta o izmjeni), provjeren u MH-714 prema stranicama službenog glasila iz PDF-a Ministarstva (vet-prav5512a.pdf, akt br. 1213).",
+  "defect.domain.0": "iznosi naknada koje pravilnik određuje (čl. 1: naknada za pregled i kontrolu životinja pri utovaru radi prijevoza u unutrašnjem prometu i ostale naknade iz pravilnika), ovdje naknada koju čl. 5 određuje za uvezene životinje koje kantonalna veterinarska inspekcija pregleda pri istovaru u klaonici ili karantinskom objektu, prema težini pošiljke",
+  "defect.situation.0": "Pošiljka od 30 tona živih goveda uvezenih željeznicom istovara se u klaonici u Federaciji i tamo je pregleda kantonalna veterinarska inspekcija. Čl. 5 tač. a i b određuje cijenu samo za pošiljke 'od 10 do 25 t', 'od 5 do 10 t', 'od 2,5 do 5 t' i 'do 2,5 t'; ništa iznad 25 t, pa nikakva naknada nije određena.",
+  "defect.searched.0": "cijeli pravilnik (55/12, nema akta o izmjeni): čl. 3 (naknade za svjedodžbu po životinji), čl. 5, 6, 7, 8, 9, 10",
+  "defect.searched.1": "stranice službenog glasila za 55/12 (vet-prav5512a.pdf, akt br. 1213, pročitano u MH-714)",
+  "defect.not_discretion.0": "Pravilnik sam utvrđuje svaku naknadu i ne ostavlja inspektoru ni veterinaru nikakvu diskreciju da odredi iznos; nijedno supsidijarno pravilo akta ne određuje cijenu pregleda koji njegovi popisi izostavljaju, a zakoni koje on provodi (Zakon o veterinarstvu 46/00; državni Zakon o veterinarstvu u BiH 34/02) nisu u corpus/ i nisu pročitani, pa nije poznato da li neki od njih utvrđuje rezervni iznos. Pravilnik ne definira pošiljku i ne kaže da se teža pošiljka naplaćuje kao dvije."
+ }
+}

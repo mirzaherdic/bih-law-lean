@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2097",
+ "source": {
+  "title": "27df05953a7a344e",
+  "explanation": "33238e3ee209b90c",
+  "rejected_reason": "451d28b3be8668d0"
+ },
+ "text": {
+  "title": "Punoljetna osoba koja zbog duševne bolesti ili ovisnosti nije sposobna brinuti se o svojim pravima, a ujedno neposredno ugrožava prava ili interese: poslovna sposobnost se oduzima (FBiH Porodični zakon čl. 192 st. 1) naspram ograničava (čl. 192 st. 2)",
+  "explanation": "Osoba s teškom demencijom uopće se ne može brinuti o svojim pravima i, potpisujući sve što se stavi pred nju, neposredno ugrožava svoju imovinu. Stav 1 odgovara (nije sposobna brinuti se o svojim pravima, zbog jednog od navedenih uzroka): poslovna sposobnost se oduzima. Stav 2 također odgovara (neposredno ugrožava svoja prava zbog istog uzroka): poslovna sposobnost se ograničava. Ta dva ishoda međusobno se isključuju (čl. 194 st. 1 i 2 daju staratelju različite obaveze). Nijedna od dviju grupa ne obuhvata drugu: osoba može biti nesposobna, a da ništa ne ugrožava, i može ugrožavati, a da nije nesposobna. Dvojbe: (1) prema uobičajenom tumačenju st. 2 je blaži slučaj, za osobe koje nisu potpuno nesposobne, iako to u njemu ne piše; ako se tako tumači, ništa nije u sukobu; (2) čl. 333 dopušta sudu da, kada utvrdi da postoje razlozi za oduzimanje, 'oduzeti ili ograničiti' poslovnu sposobnost, što izbor prepušta sudu i može se uzeti kao pravilo koje povezuje to dvoje; ali prema čl. 325 st. 1 sud ispituje samo razloge iz st. 1, a st. 1 kaže 'oduzima se'. Tekst: u korpusu je primijenjen tekst 35/05 sa 31/14 i presudom U-22/16 (32/19); ispravka 41/05 nije pročitana. Pronađeno u MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-1518): BihLaw.Findings.Bih2097.not_genuine (no_collision za svaku osobu). Poslovnu sposobnost oduzima ili ograničava samo sud, a čl. 333 kaže šta sud čini kada utvrdi da postoje razlozi za oduzimanje, a to su prema čl. 325 st. 1 razlozi iz čl. 192 st. 1: sud će 'oduzeti ili ograničiti' poslovnu sposobnost. Dakle, čl. 192 st. 1 daje razlog, a čl. 333 izbor između dvije mjere po tom razlogu; za osobu koja ispunjava i uslove iz st. 2 sud ograničava poslovnu sposobnost i poštuje oba stava. Tumačenje koje nije prihvaćeno: čl. 192 st. 1 kao obaveza oduzimanja, uz izostavljanje čl. 333, daje stvaran sukob (genuine_if_333_left_out), ali ono izostavlja riječi propisa napisane upravo za takav nalaz suda. Tumačiti čl. 333 kao 'oduzeti prema st. 1, ograničiti prema st. 2' mijenja njegov uslov, koji navodi samo razloge za oduzimanje. Ispravka 41/05 nije pročitana."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0039",
+ "source": {
+  "title": "47e20e1edc4c42b3",
+  "explanation": "4ccd36c9180a2f30",
+  "rejected_reason": "d3dff82a0381c697"
+ },
+ "text": {
+  "title": "Elektronski podnesci: predati kada organ pošalje potvrdu prijema (čl. 57a st. 3) naspram blagovremeni ako su primljeni u sistemu prije isteka roka (st. 6)",
+  "explanation": "Oba stava dodana su članom 66/18 čl. 6. Žalba poslana elektronskim putem stiže u sistem organa u 23:00 posljednjeg dana roka za žalbu; organ šalje potvrdu prijema sljedećeg jutra. Prema st. 3 u vezi sa čl. 90 st. 1 žalba je predana nakon isteka roka i morala bi biti odbačena kao neblagovremena (čl. 219 st. 2); prema st. 6 ona je blagovremena. Tekst: ručno izrađen prečišćeni tekst zakona RS iz korpusa (stranica službenog glasila 13/02 s primijenjenim 87/07, 50/10 i 66/18, scripts/corpus/rs_zoup.py), a ne službeni prečišćeni tekst; RS ne numeriše stavove, pa je 'st. N' N-ti stav (corpus/README.md). MH-407: korpus sada bilježi ovaj akt na ćirilici, onako kako ga štampa službeno glasilo (stranice 13/02 su ćirilično izdanje), pod naslovom 'Закон о општем управном поступку'; citati normi preslovljeni su slovo po slovo i scripts/check_findings.py ih provjerava prema tom tekstu, dok su riječi citirane u ovom obrazloženju latinična transliteracija koju je korpus sadržavao kada je obrazloženje napisano.",
+  "rejected_reason": "Dokazano u Leanu (MH-272): BihLaw.Findings.Bih0039.settled (Settled st. 6 nad st. 3 po osnovu specialis; collide pokazuje sukob u pogledu toga da li je elektronska žalba predana blagovremeno, a more_specific strogu inkluziju). St. 3 određuje trenutak predaje za svako pitanje koje od njega zavisi (blagovremenost prema čl. 90 st. 1, početak roka za odlučivanje prema čl. 206 st. 1 i druga); st. 6 rečenica 2 odgovara samo na pitanje blagovremenosti, i to prema prijemu u sistemu, pa je on posebno pravilo za to pitanje, a st. 3 zadržava svoje dejstvo u ostalom."
+ }
+}

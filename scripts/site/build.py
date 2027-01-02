@@ -3,8 +3,10 @@
 
     python3 scripts/site/build.py [--out _site] [--snapshot-date YYYY-MM-DD] [--commit SHA]
 
-Writes a static site (no server, no build tool): `index.html` with every finding of findings.json as one card,
-`style.css`, `app.js` (search and filters in the browser), `findings.json` (the data as published) and `.nojekyll`.
+Writes a static site (no server, no build tool) in two languages from the same data: `index.html` in English and
+`bs/index.html` in Bosnian (MH-2644; words of the page in text.py, of the findings in `findings/translations/bs/`, see
+translations.py). Each holds every finding of findings.json as one card. With them go
+`style.css`, `app.js` (search and filters in the browser), `language.js` (the switch keeps filters and the finding), `findings.json` (the data as published) and `.nojekyll`.
 Nothing is added to or taken from the findings: each card is printed from its record, and
 an act's domain is its recorded metadata (scripts/corpus/legal_domains.py, MH-955), and an act without one stops the
 build. scripts/site/test_site.py checks that the page holds exactly the ids of findings.json. The snapshot date and commit
@@ -27,61 +29,64 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts" / "corpus"))
 from check_findings import PROOF_PREDICATE  # noqa: E402
 from legal_domains import Registry  # noqa: E402
+import translations as tr  # noqa: E402
+from text import TEXT  # noqa: E402
 
+SITE = "https://mirzaherdic.github.io/bih-law-lean/"
 REPO = "https://github.com/mirzaherdic/bih-law-lean"
-JURISDICTIONS = {"state": "BiH (state)", "fbih": "Federation of BiH", "rs": "Republika Srpska",
-                 "brcko": "Brčko District"}
-STATUS = {"certified": "Certified", "candidate": "Candidate", "rejected": "Rejected"}
 STATUS_ORDER = ["certified", "candidate", "rejected"]
-KINDS = {
-    "duty_conflict": ("Duty conflict", "two duties no conduct can honour together"),
-    "permission_conflict": ("Permission conflict", "one norm allows what another forbids"),
-    "impossible_duty": ("Impossible duty", "a duty some situation in its scope cannot meet"),
-    "dead_rule": ("Dead rule", "a rule whose conditions can never hold together"),
-    "definition_defect": ("Definition defect", "a definition no meaning satisfies, or several do"),
-    "gap": ("Gap", "a situation of the act's own domain no norm gives an outcome for"),
-    "inverted_rule": ("Inverted rule", "a rule that works against its stated purpose"),
-    "competence": ("Competence", "a body regulating outside its competence"),
-    "other": ("Other", "another defect"),
-}
-SCOPES = {"intra_act": "Within one act", "law_vs_bylaw": "Law vs bylaw", "amendment": "Amendment",
-          "law_vs_law": "Law vs law", "entity_vs_state": "Entity vs state",
-          "cross_jurisdiction": "Across jurisdictions"}
-SCOPE_ORDER = list(SCOPES)
-DEFECT_LABELS = {
-    "gap": [("domain", "Intended domain"), ("domain_norm", "Declared in"), ("situation", "Situation with no outcome"),
-            ("searched", "Provisions read"), ("not_discretion", "Why not silence or a discretion")],
-    "dead_rule": [("condition", "Condition no situation meets"), ("rule_norm", "In"),
-                  ("why_unsatisfiable", "Why")],
-    "impossible_duty": [("duty_norm", "Duty"), ("situation", "Situation in its scope"),
-                        ("why_impossible", "Why it cannot be met")],
-    "definition_defect": [("term", "Term"), ("definition_norms", "Defined in"), ("failure", "Failure"),
-                          ("why", "Why"), ("reading", "Reading it rests on")],
-    "inverted_rule": [("purpose", "Stated purpose"), ("purpose_norm", "In"), ("rule_norm", "Rule"),
-                      ("situation", "Situation"), ("why_inverted", "Why it works against the purpose")],
-}
-
-DISCLAIMER = (
-    "<strong>Not legal advice, and not reviewed by a lawyer.</strong> These findings come from an automated research "
-    "project. <em>Certified</em> means that a Lean theorem proves the conflict (or the defect) on formal versions of "
-    "the cited provisions and that a second formalization, written separately, proves it too; it rests on the "
-    "project's reading of the texts and says nothing about how a court or authority would decide. "
-    "<em>Candidates</em> are unverified leads and <em>rejected</em> findings are shown with the reason. Many texts "
-    "used are unofficial consolidations: check every citation and quote against the official gazette, and have a "
-    "qualified lawyer review a finding before relying on it.")
+LANGUAGES = ("en", "bs")
 
 
 def esc(s) -> str:
     return html.escape(str(s), quote=True)
 
 
-def where(j: str) -> str:
-    return JURISDICTIONS.get(j) or (j.replace("canton:", "Canton ") if j.startswith("canton:") else j)
+def where(j: str, t: dict) -> str:
+    if j in t["jurisdiction"]:
+        return t["jurisdiction"][j]
+    name = j.removeprefix("canton:")
+    if t["lang"] == "bs":
+        return f"{name} kanton" if name.endswith("ki") else f"Kanton {name}"
+    return f"Canton {name}"
 
 
 def jurisdiction_order(j: str) -> tuple:
-    keys = list(JURISDICTIONS)
+    keys = list(TEXT["en"]["jurisdiction"])
     return (keys.index(j) if j in keys else len(keys), j)
+
+
+def citation(s: str, t: dict) -> str:
+    """An article or gazette reference; the few that carry an English note have it in the page's language."""
+    for english, own in t["citation"]:
+        s = s.replace(english, own)
+    return s
+
+
+def localized(f: dict, t: dict, translation: dict | None) -> dict:
+    """The finding with its prose in the page's language. A field without a current translation is None: the Bosnian
+    page then says so and never shows the English (scripts/site/translations.py)."""
+    if t["lang"] == "en":
+        return f
+    have = tr.current(f, translation)
+    f = {**f, "title": have.get("title"), "explanation": have.get("explanation")}
+    if f.get("rejected_reason"):
+        f["rejected_reason"] = have.get("rejected_reason")
+    if f.get("defect"):
+        defect = dict(f["defect"])
+        for name in tr.fields({"title": "", "explanation": "", "defect": defect}):
+            if name.startswith("defect."):
+                _, key, i = name.split(".")
+                if isinstance(f["defect"][key], list):
+                    defect[key] = [have.get(f"defect.{key}.{n}", t["pending"]) if isinstance(v, str) else v
+                                   for n, v in enumerate(f["defect"][key])]
+                else:
+                    defect[key] = have.get(name, t["pending"])
+        f["defect"] = defect
+    if f.get("open_terms"):
+        f["open_terms"] = [{**term, **{k: have.get(f"open_terms.{i}.{k}", t["pending"]) for k in ("decided_by", "why")}}
+                           for i, term in enumerate(f["open_terms"])]
+    return f
 
 
 def git(*args: str) -> str:
@@ -118,31 +123,31 @@ def tree(ref: str, path: str) -> str:
     return f"{REPO}/tree/{ref}/{path}"
 
 
-def norm_ref(f: dict, i: int) -> str:
+def norm_ref(f: dict, i: int, t: dict) -> str:
     n = f["norms"][i - 1]
-    return f"[{i}] {n['act']}, {n['article']}"
+    return f"[{i}] {n['act']}, {citation(n['article'], t)}"
 
 
-def defect_html(f: dict) -> str:
+def defect_html(f: dict, t: dict) -> str:
     defect = f.get("defect")
-    if not defect or f["kind"] not in DEFECT_LABELS:
+    if not defect or f["kind"] not in t["defect"]:
         return ""
     rows = []
-    for key, label in DEFECT_LABELS[f["kind"]]:
+    for key, label in t["defect"][f["kind"]]:
         if key not in defect:
             continue
         v = defect[key]
         if key.endswith("_norm"):
-            v = norm_ref(f, v)
+            v = norm_ref(f, v, t)
         elif key.endswith("_norms"):
-            v = "; ".join(norm_ref(f, i) for i in v)
+            v = "; ".join(norm_ref(f, i, t) for i in v)
         elif isinstance(v, list):
             v = "; ".join(v)
         rows.append(f"<dt>{esc(label)}</dt><dd>{esc(v)}</dd>")
-    return f'<h4>The claim</h4><dl class="defect">{"".join(rows)}</dl>'
+    return f'<h4>{t["claim"]}</h4><dl class="defect">{"".join(rows)}</dl>'
 
 
-def proof_html(f: dict, ref: str) -> str:
+def proof_html(f: dict, ref: str, t: dict) -> str:
     """What has been proved, with links to the Lean modules at the snapshot commit."""
     lean = f.get("lean") or {}
 
@@ -154,102 +159,110 @@ def proof_html(f: dict, ref: str) -> str:
 
     if f["status"] == "rejected":
         if lean.get("module"):
-            return f"Rejection backed by the Lean theorem {link(lean['module'], lean['theorem'])}."
-        return "Rejected by reading (no Lean theorem)."
+            return t["p_rejected_lean"].format(first=link(lean["module"], lean["theorem"]))
+        return t["p_rejected"]
     if f["kind"] not in PROOF_PREDICATE:
-        return "No Lean proof predicate for this kind yet: it can stay a candidate only."
+        return t["p_no_predicate"]
     if not lean.get("module"):
-        return "Not formalized yet."
+        return t["p_none"]
     first = link(lean["module"], lean["theorem"])
     cross = lean.get("cross_check")
     if cross:
-        return (f"Proved by {first}; cross-checked by {link(cross['module'], cross['theorem'])} "
-                f"(written separately, {esc(cross.get('issue', ''))}).")
+        return t["p_cross"].format(first=first, second=link(cross["module"], cross["theorem"]), issue=esc(cross.get("issue", "")))
     if f["status"] == "certified":
-        return f"Proved by {first} (one formalization)."
+        return t["p_one"].format(first=first)
     second = "BihLaw.Findings." + f["id"].replace("BIH-", "Bih") + "CrossCheck"
     if (ROOT / module_path(second)).exists():
-        return (f"Proved once by {first}; the cross-check ({link(second, second)}) did not confirm it as stated, "
-                "see the explanation.")
-    return f"Proved once by {first}; awaiting its independent cross-check."
+        return t["p_unconfirmed"].format(first=first, second=link(second, second))
+    return t["p_waiting"].format(first=first)
 
 
-def status_label(f: dict) -> str:
+def status_label(f: dict, t: dict) -> str:
     if f["status"] == "candidate" and (f.get("lean") or {}).get("module"):
-        return "Candidate · proved once"
-    return STATUS[f["status"]]
+        return t["proved_once"]
+    return t["status"][f["status"]]
 
 
-def norm_html(i: int, n: dict, ref: str, dirs: dict) -> str:
-    src = f'<a href="{esc(n["url"])}" rel="noopener">official source</a>' if n.get("url") else ""
+def norm_html(i: int, n: dict, ref: str, dirs: dict, t: dict) -> str:
+    src = f'<a href="{esc(n["url"])}" rel="noopener">{t["source"]}</a>' if n.get("url") else ""
     d = dirs.get((n["jurisdiction"], n["act"])) or dirs.get((None, n["act"]))
-    text = f'<a href="{esc(tree(ref, d))}">text in the corpus</a>' if d else ""
+    text = f'<a href="{esc(tree(ref, d))}">{t["corpus"]}</a>' if d else ""
     links = " · ".join(x for x in (src, text) if x)
-    return (f'<li><div class="cite"><span class="num">[{i}]</span> <strong>{esc(n["article"])}</strong>, '
-            f'{esc(n["act"])} <span class="muted">({esc(where(n["jurisdiction"]))}, {esc(n["rank"])})</span></div>'
-            f'<div class="gazette muted">{esc(n["gazette"])}{" · " + links if links else ""}</div>'
+    return (f'<li><div class="cite"><span class="num">[{i}]</span> <strong>{esc(citation(n["article"], t))}</strong>, '
+            f'{esc(n["act"])} <span class="muted">({esc(where(n["jurisdiction"], t))}, {esc(t["rank"].get(n["rank"], n["rank"]))})</span></div>'
+            f'<div class="gazette muted">{esc(citation(n["gazette"], t))}{" · " + links if links else ""}</div>'
             f'<blockquote lang="bs">{esc(n["quote"])}</blockquote></li>')
 
 
-def card(f: dict, ref: str, dirs: dict, registry: Registry) -> tuple[str, dict]:
+def card(f: dict, ref: str, dirs: dict, registry: Registry, t: dict = TEXT["en"],
+         translation: dict | None = None) -> tuple[str, dict]:
+    f = localized(f, t, translation)
+
+    def prose(text: str | None) -> str:
+        return esc(text) if text else f'<span class="pending">{t["pending"]}</span>'
+
     juris = sorted({n["jurisdiction"] for n in f["norms"]}, key=jurisdiction_order)
     domains = sorted({registry.main_domain(n) for n in f["norms"]}, key=registry.order.index)
-    kind_name, kind_def = KINDS.get(f["kind"], (f["kind"], ""))
+    kind_name, kind_def = t["kind"].get(f["kind"], (f["kind"], ""))
     facets = {"jurisdiction": juris, "domain": domains, "kind": [f["kind"]], "status": [f["status"]],
               "scope": [f["scope"]]}
     attrs = " ".join(f'data-{k}="{esc("|".join(v))}"' for k, v in facets.items())
-    tags = [f'<span class="badge status-{esc(f["status"])}">{esc(status_label(f))}</span>',
+    tags = [f'<span class="badge status-{esc(f["status"])}">{esc(status_label(f, t))}</span>',
             f'<span class="tag" title="{esc(kind_def)}">{esc(kind_name)}</span>',
-            f'<span class="tag">{esc(SCOPES.get(f["scope"], f["scope"]))}</span>']
-    tags += [f'<span class="tag tag-j">{esc(where(j))}</span>' for j in juris]
-    tags += [f'<span class="tag tag-d">{esc(d)}</span>' for d in domains]
+            f'<span class="tag">{esc(t["scope"].get(f["scope"], f["scope"]))}</span>']
+    tags += [f'<span class="tag tag-j">{esc(where(j, t))}</span>' for j in juris]
+    tags += [f'<span class="tag tag-d">{esc(t["domain"].get(d, d))}</span>' for d in domains]
     acts = sorted({n["act"] for n in f["norms"]})
     by_act: dict = {}
     for n in f["norms"]:
         arts = by_act.setdefault(n["act"], [])
         if n["article"] not in arts:
             arts.append(n["article"])
-    articles = "; ".join(f'{act}: {", ".join(arts)}' for act, arts in by_act.items())
-    reason = (f'<p class="reason"><strong>Why rejected:</strong> {esc(f["rejected_reason"])}</p>'
-              if f["status"] == "rejected" and f.get("rejected_reason") else "")
+    articles = "; ".join(f'{act}: {", ".join(citation(x, t) for x in arts)}' for act, arts in by_act.items())
+    reason = (f'<p class="reason"><strong>{t["why_rejected"]}</strong> {prose(f["rejected_reason"])}</p>'
+              if f["status"] == "rejected" and "rejected_reason" in f else "")
     open_terms = ""
     if f.get("open_terms"):
-        items = "".join(f'<li><q lang="bs">{esc(t["term"])}</q> ({esc(t["article"])}): decided by '
-                        f'{esc(t["decided_by"])}. {esc(t["why"])}</li>' for t in f["open_terms"])
-        open_terms = ("<h4>Open terms</h4><p>The proof rests on these human determinations:</p>"
+        items = "".join(f'<li><q lang="bs">{esc(o["term"])}</q> ({esc(o["article"])}): {t["decided_by"]} '
+                        f'{esc(o["decided_by"])}. {esc(o["why"])}</li>' for o in f["open_terms"])
+        open_terms = (f"<h4>{t['open_terms']}</h4><p>{t['open_intro']}</p>"
                       f"<ul>{items}</ul>")
     review = ""
     if f.get("legal_review"):
         r = f["legal_review"]
-        review = (f'<p class="review"><strong>Legal review:</strong> {esc(r["verdict"])} ({esc(r["reviewer"])}, '
+        review = (f'<p class="review"><strong>{t["review"]}</strong> {esc(t["verdict"].get(r["verdict"], r["verdict"]))} ({esc(r["reviewer"])}, '
                   f'{esc(r["date"])}): {esc(r["note"])}</p>')
-    explanation = f'<h4>Explanation</h4><p class="explanation">{esc(f["explanation"])}</p>'
-    if f.get("explanation_bs"):
-        explanation += f'<p class="explanation" lang="bs">{esc(f["explanation_bs"])}</p>'
-    norms = "".join(norm_html(i, n, ref, dirs) for i, n in enumerate(f["norms"], 1))
+    explanation = f'<h4>{t["explanation"]}</h4><p class="explanation">{prose(f["explanation"])}</p>'
+    norms = "".join(norm_html(i, n, ref, dirs, t) for i, n in enumerate(f["norms"], 1))
     out = (f'<article class="finding" id="{esc(f["id"])}" {attrs} data-found="{esc(f["found_at"])}">'
            f'<header><a class="fid" href="#{esc(f["id"])}">{esc(f["id"])}</a> {" ".join(tags)}</header>'
-           f'<h3>{esc(f["title"])}</h3>'
-           f'<p class="articles"><strong>Provisions:</strong> {esc(articles)}</p>'
-           f'<p class="proof"><strong>Proof:</strong> {proof_html(f, ref)}</p>'
+           f'<h3>{esc(f["title"] or t["pending_title"])}</h3>'
+           f'<p class="articles"><strong>{t["provisions"]}</strong> {esc(articles)}</p>'
+           f'<p class="proof"><strong>{t["proof"]}</strong> {proof_html(f, ref, t)}</p>'
            f'{reason}{review}'
-           f'<details><summary>Quotes, sources and explanation</summary>'
-           f'<h4>Provisions quoted</h4><ol class="norms">{norms}</ol>'
-           f'{defect_html(f)}{explanation}{open_terms}'
-           f'<p class="muted small">Found in {esc(f["found_in"])} on {esc(f["found_at"])} · '
-           f'Acts: {esc("; ".join(acts))}</p>'
+           f'<details><summary>{t["details"]}</summary>'
+           f'<h4>{t["quoted"]}</h4><ol class="norms">{norms}</ol>'
+           f'{defect_html(f, t)}{explanation}{open_terms}'
+           f'<p class="muted small">{t["found"].format(issue=esc(f["found_in"]), date=esc(f["found_at"]), acts=esc("; ".join(acts)))}</p>'
            f'</details></article>')
     return out, facets
 
 
-def options(name: str, label: str, counts: Counter, order: list, names) -> str:
+def options(name: str, label: str, counts: Counter, order: list, names, t: dict) -> str:
     keys = sorted(counts, key=lambda k: (order.index(k) if k in order else len(order), k))
     opts = "".join(f'<option value="{esc(k)}">{esc(names(k))} ({counts[k]})</option>' for k in keys)
     return (f'<label class="filter"><span>{esc(label)}</span><select name="{name}" data-facet="{name}">'
-            f'<option value="">All</option>{opts}</select></label>')
+            f'<option value="">{t["all"]}</option>{opts}</select></label>')
 
 
-def render(findings: list[dict], snapshot: str, commit: str) -> str:
+ICON = ("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect "
+        "width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%2394651f%22/%3E%3C/svg%3E")
+
+
+def render(findings: list[dict], snapshot: str, commit: str, language: str = "en",
+           translated: dict[str, dict] | None = None) -> str:
+    t = TEXT[language]
+    translated = translated or {}
     ref = commit or "main"
     dirs = corpus_dirs()
     registry = Registry()
@@ -257,77 +270,83 @@ def render(findings: list[dict], snapshot: str, commit: str) -> str:
                                             f["id"]))
     cards, counts = [], {k: Counter() for k in ("jurisdiction", "domain", "kind", "status", "scope")}
     for f in order:
-        c, facets = card(f, ref, dirs, registry)
+        c, facets = card(f, ref, dirs, registry, t, translated.get(f["id"]))
         cards.append(c)
         for k, vs in facets.items():
             counts[k].update(vs)
-    st = counts["status"]
+    st, total = counts["status"], len(findings)
     filters = "".join([
-        options("status", "Status", counts["status"], STATUS_ORDER, lambda k: STATUS.get(k, k)),
-        options("jurisdiction", "Jurisdiction", counts["jurisdiction"], list(JURISDICTIONS), where),
-        options("domain", "Domain", counts["domain"], registry.order, lambda k: k),
-        options("kind", "Type", counts["kind"], list(KINDS), lambda k: KINDS.get(k, (k,))[0]),
-        options("scope", "Scope", counts["scope"], SCOPE_ORDER, lambda k: SCOPES.get(k, k)),
+        options("status", t["f_status"], counts["status"], STATUS_ORDER, lambda k: t["status"].get(k, k), t),
+        options("jurisdiction", t["f_jurisdiction"], counts["jurisdiction"], list(t["jurisdiction"]), lambda k: where(k, t), t),
+        options("domain", t["f_domain"], counts["domain"], registry.order, lambda k: t["domain"].get(k, k), t),
+        options("kind", t["f_kind"], counts["kind"], list(t["kind"]), lambda k: t["kind"].get(k, (k,))[0], t),
+        options("scope", t["f_scope"], counts["scope"], list(t["scope"]), lambda k: t["scope"].get(k, k), t),
     ])
-    commit_html = (f' (commit <a href="{esc(REPO)}/commit/{esc(commit)}"><code>{esc(commit[:10])}</code></a>)'
+    commit_html = (f' ({t["commit"]} <a href="{esc(REPO)}/commit/{esc(commit)}"><code>{esc(commit[:10])}</code></a>)'
                    if commit else "")
+    date = f'<time datetime="{esc(snapshot)}">{esc(snapshot)}</time>'
+    summary = t["snapshot"].format(date=date, commit=commit_html, total=total, **{k: st[k] for k in STATUS_ORDER})
+    number = (lambda n: f"{n:,}") if language == "en" else (lambda n: f"{n:,}".replace(",", "."))
+    metrics = "\n".join(f'<div class="metric"><span>{t["m_" + k]}</span><strong>{number(n)}</strong></div>'
+                        for k, n in [("total", total)] + [(k, st[k]) for k in STATUS_ORDER])
+    data = t["assets"] + "findings.json"
+    method = esc(blob(ref, "docs/method.md"))
+    own = f'<span aria-current="true">{t["own_name"]}</span>'
+    other = (f'<a id="other-language" href="{t["to_other"]}" lang="{t["other"]}" hreflang="{t["other"]}">{t["other_name"]}</a>')
+    switch = " | ".join([own, other] if language == "en" else [other, own])
+    alternates = "\n".join(f'<link rel="alternate" hreflang="{code}" href="{SITE}{path}">'
+                           for code, path in (("en", ""), ("bs", "bs/"), ("x-default", "")))
     return f"""<!doctype html>
-<html lang="en">
+<html lang="{t['lang']}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contradictions in the legislation of Bosnia and Herzegovina: findings</title>
-<meta name="description" content="Searchable findings of conflicts and defects in the laws of Bosnia and Herzegovina, its entities, Brčko District and cantons, with the exact provisions, sources and Lean proofs.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%2394651f%22/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<title>{t['title']}</title>
+<meta name="description" content="{esc(t['description'])}">
+{alternates}
+<link rel="icon" href="{ICON}">
+<link rel="stylesheet" href="{t['assets']}style.css">
+<script src="{t['assets']}language.js" data-other="{t['to_other']}"></script>
 </head>
-<body>
-<a class="skip" href="#results">Skip to the findings</a>
+<body data-count-all="{esc(t['count_all'])}" data-count-match="{esc(t['count_match'])}">
+<a class="skip" href="#results">{t['skip']}</a>
 <header class="site">
 <div class="wrap">
-<nav class="site-nav" aria-label="Site navigation"><strong>● bih-law-lean</strong><span><a href="#results">Findings</a><a href="{esc(blob(ref, 'docs/method.md'))}">Method</a><a href="findings.json">JSON</a><a href="{esc(REPO)}">GitHub</a></span></nav>
-<h1>Making law computable.</h1>
-<p class="lede">Conflicts between norms and other defects found in the laws and bylaws of the state, the Federation
-of BiH, Republika Srpska, Brčko District and the cantons, each with the exact provisions, quotes, official sources
-and, where proved, the Lean theorem.</p>
-<section class="metrics" aria-label="Finding statistics">
-<div class="metric"><span>Total findings</span><strong>{len(findings):,}</strong></div>
-<div class="metric"><span>Certified</span><strong>{st['certified']:,}</strong></div>
-<div class="metric"><span>Candidates</span><strong>{st['candidate']:,}</strong></div>
-<div class="metric"><span>Rejected</span><strong>{st['rejected']:,}</strong></div>
+<nav class="site-nav" aria-label="{t['nav']}"><strong>● bih-law-lean</strong><span><a href="#results">{t['nav_findings']}</a><a href="{method}">{t['nav_method']}</a><a href="{data}">JSON</a><a href="{esc(REPO)}">GitHub</a></span>
+<span class="language" role="group" aria-label="{t['switch']}">{switch}</span></nav>
+<h1>{t['h1']}</h1>
+<p class="lede">{t['lede']}</p>
+<section class="metrics" aria-label="{t['stats']}">
+{metrics}
 </section>
-<p class="snapshot">Snapshot of <time datetime="{esc(snapshot)}">{esc(snapshot)}</time>{commit_html}:
-<strong>{len(findings)}</strong> findings, {st['certified']} certified, {st['candidate']} candidates,
-{st['rejected']} rejected. <a href="findings.json" download>Download the data (findings.json)</a> ·
-<a href="{esc(REPO)}">Repository</a> · <a href="{esc(blob(ref, 'docs/method.md'))}">Method</a></p>
-<div class="disclaimer" role="note">{DISCLAIMER}</div>
+<p class="snapshot">{summary} <a href="{data}" download>{t['download']}</a> ·
+<a href="{esc(REPO)}">{t['repository']}</a> · <a href="{method}">{t['nav_method']}</a></p>
+<div class="disclaimer" role="note">{t['disclaimer']}</div>
 </div>
 </header>
 <main class="wrap">
 <form class="controls" id="controls" role="search" onsubmit="return false">
-<label class="search"><span>Search</span>
-<input type="search" name="q" id="q" placeholder="Words, act, article (čl. 12), BIH-0001…" autocomplete="off"></label>
+<label class="search"><span>{t['search']}</span>
+<input type="search" name="q" id="q" placeholder="{esc(t['placeholder'])}" autocomplete="off"></label>
 <div class="filters">{filters}
-<label class="filter"><span>Sort</span><select name="sort" id="sort">
-<option value="status">Status, then id</option><option value="id">Id</option>
-<option value="new">Newest first</option></select></label>
+<label class="filter"><span>{t['sort']}</span><select name="sort" id="sort">
+<option value="status">{t['sort_status']}</option><option value="id">{t['sort_id']}</option>
+<option value="new">{t['sort_new']}</option></select></label>
 </div>
-<div class="bar"><p id="count" aria-live="polite">{len(findings)} of {len(findings)} findings</p>
-<button type="reset" id="reset">Clear filters</button></div>
+<div class="bar"><p id="count" aria-live="polite">{t['count_all'].format(total=total)}</p>
+<button type="reset" id="reset">{t['clear']}</button></div>
 </form>
-<p class="nojs muted">Search and filters need JavaScript; without it every finding is listed below.</p>
-<section id="results" aria-label="Findings" data-total="{len(findings)}">
+<p class="nojs muted">{t['nojs']}</p>
+<section id="results" aria-label="{t['results']}" data-total="{total}">
 {chr(10).join(cards)}
 </section>
-<p id="empty" class="empty" hidden>No finding matches. <button type="button" id="reset2">Clear filters</button></p>
+<p id="empty" class="empty" hidden>{t['empty']} <button type="button" id="reset2">{t['clear']}</button></p>
 </main>
 <footer class="site"><div class="wrap">
-<p>{DISCLAIMER}</p>
-<p>Generated from <code>findings/findings.json</code> by <code>scripts/site/build.py</code>
-on the snapshot of {esc(snapshot)}. Status, type and scope are those of the record; the domain is the
-main legal domain recorded for each cited act (<code>corpus/legal-domains.json</code>). Every finding is listed: nothing is added or left out.</p>
+<p>{t['disclaimer']}</p>
+<p>{t['generated'].format(date=esc(snapshot))}</p>
 </div></footer>
-<script src="app.js"></script>
+<script src="{t['assets']}app.js"></script>
 </body>
 </html>
 """
@@ -336,9 +355,10 @@ main legal domain recorded for each cited act (<code>corpus/legal-domains.json</
 def build(out: Path, snapshot: str, commit: str, findings_path: Path = ROOT / "findings" / "findings.json") -> int:
     raw = findings_path.read_bytes()
     findings = json.loads(raw)
-    out.mkdir(parents=True, exist_ok=True)
+    (out / "bs").mkdir(parents=True, exist_ok=True)
     (out / "index.html").write_text(render(findings, snapshot, commit), encoding="utf-8")
-    for name in ("style.css", "app.js"):
+    (out / "bs" / "index.html").write_text(render(findings, snapshot, commit, "bs", tr.load()), encoding="utf-8")
+    for name in ("style.css", "app.js", "language.js"):
         shutil.copyfile(HERE / "static" / name, out / name)
     (out / "findings.json").write_bytes(raw)
     (out / ".nojekyll").write_text("", encoding="utf-8")

@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2950",
+ "source": {
+  "title": "a693cf28ca43b737",
+  "explanation": "893c687d0b8eb648",
+  "defect.condition.0": "b65276fefb26acb3",
+  "defect.why_unsatisfiable.0": "75bf1da83cc7b877"
+ },
+ "text": {
+  "title": "Repetirajuće dugo vatreno oružje kategorije C u Srednjobosanskom kantonu: 'osim onog navedenog u alinejama 7) ili 9)' kategorije B, a alineja 9) je svo repetirajuće dugocijevno vatreno oružje (Zakon o nabavci, držanju i nošenju oružja i municije čl. 7 tač. c alineja 1, tač. b alineja 9)",
+  "explanation": "Ko: policija i vlasnik koji želi prijaviti repetirajuću pušku kao oružje kategorije C. Alineja 1 kategorije C obuhvata repetirajuće dugo vatreno oružje osim onog navedenog u alinejama 7 ili 9 kategorije B. Alineja 9 kategorije B glasi 'repetirajuće dugocijevno vatreno oružje' bez ikakvog ograničenja, pa izuzetak isključuje sve što ta alineja navodi i nijedno oružje ne potpada pod njega. Učinak je mali: za svako takvo oružje potrebno je odobrenje. Dvojba: alineja 9 mogla bi se tumačiti tako da izostavlja ono što zadržava kategorija C, što je kružno, jer kategorija C zadržava samo ono što alineja 9 ostavlja; tekst alineje 9 nema izuzetak.",
+  "defect.condition.0": "repetirajuće dugocijevno vatreno oružje, osim onog navedenog u alinejama 7) ili 9) tačke b) ovoga člana",
+  "defect.why_unsatisfiable.0": "alineja 9 tač. b je svako repetirajuće dugo vatreno oružje, pa repetirajuće dugo vatreno oružje koje nije u alineji 9 ne postoji"
+ }
+}

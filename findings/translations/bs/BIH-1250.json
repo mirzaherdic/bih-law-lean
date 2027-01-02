@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1250",
+ "source": {
+  "title": "7111013c89a41449",
+  "explanation": "5c9fa8ed038d0100",
+  "rejected_reason": "1f0eba618c2629e7"
+ },
+ "text": {
+  "title": "Šesnaestogodišnjak u Kantonu 10 koji je završio osnovnu školu i više nije učenik: odrasla osoba koja se upiše stječe status polaznika (Zakon o obrazovanju odraslih čl. 19 st. 1 u vezi s čl. 2 st. 2 tač. a) naspram toga da polaznik može biti samo osoba starija od 15 godina bez osnovne škole ili osoba starija od 18 godina (čl. 19 st. 2)",
+  "explanation": "Pronađeno u MH-883 (documentation/leads/mh-883-kanton-10-education.md). Blizanac nalaza BIH-0986 (Zeničko-dobojski) i BIH-1038 (Bosansko-podrinjski), u kojima je tekst gotovo isti. Adresati: pružalac obrazovanja odraslih i osoba koja se upisuje. Čl. 2 st. 2 tač. a u odrasle, pored dvije starosne grupe, ubraja 'druge osobe koje se obrazuju, a da pri tom nemaju status učenika'; čl. 19 st. 1 daje status polaznika svakoj odrasloj osobi koja se upiše; st. 2 dopušta samo dvije starosne grupe, a čl. 39 st. 1 tač. a propisuje novčanu kaznu za pružaoca koji postupi protivno čl. 19. Primjer: osoba od 16 godina sa završenom osnovnom školom, koja nije upisana u srednju školu, prijavljuje se na kurs računara. Dvojbe: (1) čl. 19 st. 2 može se tumačiti kao posebno pravilo koje sužava definiciju u pogledu statusa, tako da treća grupa obuhvata samo osobe u drugim oblicima učenja; (2) 'druge osobe' mogu značiti osobe poput onih iz prve dvije grupe, ali tada taj izraz ne dodaje nikoga. Tekst: corpus/canton-10/zakon-o-obrazovanju-odraslih (1/17, kako je objavljen).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-965): BihLaw.Findings.Bih1250.not_genuine (no_collision), odlučeno i formalizirano kao i kod njegovih blizanaca BIH-0986 (Zeničko-dobojski kanton) i BIH-1038 (Bosansko-podrinjski kanton), pri čemu su 'druge osobe' iz čl. 2 st. 2 tač. a protumačene najšire moguće. Čl. 19 st. 1 navodi šta upis proizvodi: s njim se stječe status (isto i čl. 20 st. 1, 'Status polaznika obrazovanja stječe se upisom u odgovarajući program obrazovanja'). St. 2 navodi ko može biti polaznik. St. 1 nikome ne daje pravo da bude upisan i ne obavezuje nijednog organizatora da izvrši upis; čl. 20 st. 3 uslove prepušta programu, a čl. 8 st. 2 dopušta odraslima da uče po programu samo 'u skladu s ovim Zakonom'. Organizator koji ne upiše šesnaestogodišnjaka poštuje oba stava, a upravo to od njega traži čl. 39 st. 1 tač. a. Primjer kandidata uzeo je upis kao već izvršen (collide_if_enrolled pokazuje sukob koji iz toga slijedi), ali taj upis predstavlja kršenje st. 2. Tumačenje st. 1 kao dozvole da se upiše svaka odrasla osoba također bi dovelo do sukoba (collide_if_permission); njegove riječi to ne kažu."
+ }
+}

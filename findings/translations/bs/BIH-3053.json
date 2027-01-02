@@ -1,0 +1,11 @@
+{
+ "id": "BIH-3053",
+ "source": {
+  "title": "f03e10a8332144de",
+  "explanation": "2ea5d5b08dc59b90"
+ },
+ "text": {
+  "title": "Produženje vize odbijeno dok viza još važi: boravak u periodu vize (državni Zakon o strancima čl. 26 st. 1, 47 st. 2) naspram napuštanja BiH u roku od najviše tri dana od prijema rješenja (pravilnik čl. 20 st. 8)",
+  "explanation": "Stranac podnosi zahtjev za produženje 20 dana prije isteka vize, kako zakon nalaže (prije isteka), i prima odbijanje sedam dana kasnije, kada je do isteka vize preostalo 13 dana. Viza i dalje odobrava boravak u svom periodu (čl. 26 st. 1, 47 st. 2), a odbijanje produženja nije osnov po kojem zakon poništava ili ukida vizu (čl. 39 st. 1); prema pravilniku, u odbijanju se određuje rok za napuštanje od najviše tri dana od njegovog prijema. Čak i strancu čija je viza poništena ili ukinuta može se dati do osam dana (čl. 39 st. 4), a novčana kazna predviđena je samo za boravak duži od onoga koji viza navodi (čl. 135 st. 1 tač. d). Formalizirano u MH-2119, za svako odbijanje primljeno kada je do isteka vize preostalo više od tri dana (teorema collide_if_visa_runs).\n\nDvojba: pravilo se možda odnosi samo na stranca čija je viza do tada istekla i koji ostaje zato što je zahtjev u postupku rješavanja (čl. 36 st. 3). To tumačenje nije prihvaćeno, na osnovu zaključivanja i bez odredbe koja to pitanje rješava: pravilo obuhvata svaku odluku kojom se produženje odbija ili odbacuje, rok računa od njenog prijema, a ne od isteka vize, i ne sadrži rezervu za vizu koja još važi. Prema drugom tumačenju ništa nije u sukobu (no_collision_if_visa_expired)."
+ }
+}

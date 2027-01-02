@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2577",
+ "source": {
+  "title": "327650ff7e15e579",
+  "explanation": "439bb3f772cdc545"
+ },
+ "text": {
+  "title": "Fond za nagrade institucije BiH: planira se u procentu od 2,50 % neto plate cijele institucije (Odluka Vijeća ministara o nagradama čl. 4 st. 1) naspram najviše 2,50 % neto plate zaposlenih koji imaju pravo na nagradu (državni Zakon o plaćama i naknadama u institucijama BiH čl. 27 st. 2), među koje ne spadaju rukovodilac i zamjenik (odluka čl. 6 st. 2)",
+  "explanation": "Pronađeno u MH-1890. Adresat: institucija koja planira fond. Primjer: godišnja neto plata institucije iznosi 1.000.000 KM, od čega je 80.000 KM plata rukovodioca i zamjenika. Odluka nalaže fond od 25.000 KM; zakon dozvoljava najviše 2,50 % od 920.000 KM, što je 23.000 KM. Sama odluka isključuje rukovodioca i zamjenika iz tog kruga (čl. 6 st. 2), pa je njen fond iznad zakonskog ograničenja u svakoj instituciji čiji se rukovodilac plaća iz iste budžetske stavke. Čl. 4 st. 3 ponavlja istu osnovicu za isplaćene nagrade. Prednost: zakon je višeg ranga od odluke donesene radi njegovog provođenja. Dokazano u Leanu (MH-1903; sukob, bez otvorenog pojma), za svaku instituciju koja planira neto platu za rukovodioca ili zamjenika (collide_of_rule); bez takve plate ništa nije u sukobu (no_collision_without_heads). Tumačenja i dvojbe, prva dva s drugim tumačenjem kao kontrolom: (1) 'planira se u procentu od 2,50%' fiksira udio. Ako se čita kao maksimum, ništa nije u sukobu, jer manji fond zadovoljava oboje (no_collision_if_ceiling); čl. 4 st. 3 zaista kaže 'maksimalan iznos', ali za nagrade isplaćene u toku godine, a ne za planirani fond; (2) 'neto plate institucije' može se tumačiti kao plata onih koji imaju pravo na nagradu, budući da čl. 4 st. 1 upućuje na čl. 27 st. 2 zakona (no_collision_if_same_base); njegove riječi imenuju instituciju; (3) iz fonda se prema odluci plaćaju i porezi i doprinosi (čl. 4 st. 2), pa same nagrade mogu ostati ispod ograničenja, ali je ograničenje postavljeno za fond, koji je zasebna budžetska stavka (zakon čl. 27 st. 4). Planirana neto plata uzima se kao godišnja neto plata iz zakona. Tekst: zakon je neslužbeni prečišćeni tekst Parlamenta do 30/25, na koji je projekat primijenio 41/26; odluka je stranica akta iz službenog glasila, na koju je projekat primijenio njene izmjene i dopune."
+ }
+}

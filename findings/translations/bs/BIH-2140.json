@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2140",
+ "source": {
+  "title": "3118e3681d6c39c7",
+  "explanation": "25f508484537942d",
+  "rejected_reason": "d8a173a02ee661b1",
+  "defect.situation.0": "798696e55f34d693",
+  "defect.why_impossible.0": "90f7dd078bce8c19"
+ },
+ "text": {
+  "title": "Promjena za koju korisnik sazna tek kasnije: mora se prijaviti u roku od 15 dana od dana kada je nastala (FBiH zakon 14/09 o socijalnoj zaštiti čl. 24 st. 2)",
+  "explanation": "Ko: korisnik čije pravo zavisi od činjenica koje se tiču drugih lica. Obaveza obuhvata 'svaku promjenu', a rok za nju teče 'od dana nastale promjene', bez ijedne riječi o saznanju za nju. Sam zakon računa s promjenama za koje korisnik ne zna: čl. 25 tačka 2 traži povrat samo ako je lice 'znalo je ili moralo znati za te promjene'. Zakon Kantona Sarajevo, čl. 13a st. 1, propisuje istih 15 dana 'od dana nastale promjene, odnosno saznanja o nastaloj promjeni', čime se nedostatak izbjegava. Ista formulacija kao ovdje, nije zasebno evidentirana: 13/25 čl. 42 i 60/23 čl. 45. Dvojbe za sesiju potvrđivanja: (1) obaveza prijavljivanja može se tumačiti tako da pretpostavlja saznanje, pa se ne odnosi na nepoznatu promjenu; tada je obavezu moguće izvršiti i nalaz treba odbaciti; (2) to da je za prijavu promjene potrebno saznanje o njoj jeste činjenica iz stvarnog svijeta, koju u tekstu pokazuje samo čl. 25 tačka 2. Učinak: mali; povrat ne slijedi (čl. 25), a za prekršaj je potrebna krivnja (Zakon o prekršajima čl. 2 st. 2 i 3). Odredba o novčanoj kazni iz čl. 98a navodi čl. 24 'ovog Zakona', što odgovara ovom članu; čl. 24 zakona iz 1999. odnosi se na ljekarske komisije. Uporediti BIH-1993. Tekst: stranice službenog glasila 14/09 (documentation/leads/mh-1569-own-provisions-14-09.md).",
+  "rejected_reason": "Obavezu je moguće izvršiti u svim slučajevima na koje se odnosi, što je dokazano u Leanu (MH-1575): BihLaw.Findings.Bih2140.not_defect (¬ ImpossibleDuty), prema tumačenju da obaveza prijavljivanja promjene pretpostavlja da je korisnik za nju znao ili morao znati dok je tekao rok od 15 dana. Prijaviti znači prenijeti ono što se zna, a zakon povrat zbog propuštanja veže samo za lice koje 'znalo je ili moralo znati za te promjene' (čl. 25 tačka 2). Doslovne riječi 'svaku promjenu' obuhvataju i nepoznatu promjenu, a čl. 25 tačka 2 može se tumačiti tako da se ona smatra neprijavljenom; ali ni tada nijedna odredba ne čini prijavu nemogućom, nego to čini samo nedostatak saznanja kod lica. BIH-1993 se razlikuje: tamo propisani obrazac mora sadržavati nalaz koji još ne postoji. BIH-0931 odbačen je po istom osnovu: nedostatak saznanja nije nedostatak zakonitog načina da se postupi u skladu s obavezom. Obavezu je nemoguće izvršiti samo ako se ona odnosi na nepoznate promjene i ako se saznanje doda kao uslov za postupanje u skladu s njom (impossible_if_unknown_governed). Formulacija je ipak lošija od one u zakonu Kantona Sarajevo (čl. 13a st. 1: 'odnosno saznanja o nastaloj promjeni'). Isto važi za 13/25 čl. 42 i 60/23 čl. 45, koji rok od 15 dana računaju na isti način.",
+  "defect.situation.0": "Lice prima stalnu novčanu pomoć zato što dijete koje ga je dužno izdržavati nema prihoda. Dijete, koje živi u inostranstvu i nije u kontaktu, zaposli se u martu, čime prestaje osnov iz čl. 22 st. 1 tačka 3. Lice to nije znalo niti je moralo znati, a za to sazna u junu.",
+  "defect.why_impossible.0": "Rok od 15 dana teče od dana kada je promjena nastala i istekao je u martu. Do juna lice nije imalo šta prijaviti jer za promjenu nije znalo; od juna je svaka prijava zakašnjela."
+ }
+}

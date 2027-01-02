@@ -1,0 +1,27 @@
+{
+ "id": "BIH-3599",
+ "source": {
+  "title": "13874aada4d6361b",
+  "explanation": "4b723e2fbfe3d134",
+  "defect.domain.0": "0fb7be136ff7a119",
+  "defect.situation.0": "d89200c982bea9fb",
+  "defect.searched.0": "ddc50002fcf6cb46",
+  "defect.searched.1": "558a0cc13f38709e",
+  "defect.searched.2": "e16c4267cc2cba96",
+  "defect.searched.3": "9c88d292d7ab4e09",
+  "defect.searched.4": "70076ffd38ee4e34",
+  "defect.not_discretion.0": "46939e2b9af72e90"
+ },
+ "text": {
+  "title": "Doprinosi za nezaposleno lice koje prima naknadu po osnovu nezaposlenosti: ono je obveznik, a Zavod za zapošljavanje mora platiti (RS Zakon o doprinosima čl. 4 tač. 2, čl. 19 tač. 9), ali nijedna odredba ne određuje osnovicu, jer je opća osnovica samo prihod na koji se plaća porez na dohodak (čl. 10 st. 1)",
+  "explanation": "Ko: Zavod za zapošljavanje, koji čl. 19 tač. 9 određuje kao uplatioca. Naknada je oslobođena poreza na dohodak (zakon o porezu na dohodak čl. 8 st. 4 tač. 6), pa nije prihod 'na koji se plaća porez na dohodak' i opća osnovica iz čl. 10 st. 1 je ne obuhvata. Posebne osnovice iz čl. 10a do 16v date su drugim obveznicima bez oporezovanog prihoda (penzioneri, čl. 16 st. 2; roditelj četvero djece, čl. 16b), ali ne i za čl. 4 tač. 2. Dakle, zakon imenuje obveznika i uplatioca, a iznos ostavlja bez pravila. Dvojba: čl. 10 st. 1 u vezi s čl. 21 st. 1 može se tumačiti kao da iz njih slijedi određeni ishod (osnovica jednaka ništici, bez doprinosa), ali tada čl. 4 tač. 2 i čl. 19 tač. 9 ne bi imali nikakav učinak; ili se možda misli na samu naknadu. Zakon o zapošljavanju i pravima za vrijeme nezaposlenosti, koji možda određuje osnovicu, nije u corpus/. Tekst: izmijenjeni tekst u corpus/, a ne službeni prečišćeni tekst. Pronađeno u MH-2349 (documentation/leads/mh-2349-rs-contributions.md).",
+  "defect.domain.0": "sistem obaveznih doprinosa (čl. 1), koji obuhvata obveznike koje zakon imenuje i osnovicu za svakog od njih",
+  "defect.situation.0": "nezaposleno lice koje prima naknadu po osnovu nezaposlenosti i nema oporezovanog prihoda: Zavod za zapošljavanje mora platiti doprinose za penzijsko i zdravstveno osiguranje, a nijedna odredba ne kaže na koju osnovicu",
+  "defect.searched.0": "Zakon o doprinosima čl. 1 do 33, posebno osnovice iz čl. 10 do 16v i oslobađanje iz čl. 21",
+  "defect.searched.1": "Zakon o porezu na dohodak čl. 8, 9, 51, 52",
+  "defect.searched.2": "Zakon o penzijskom i invalidskom osiguranju čl. 15, 28, 154",
+  "defect.searched.3": "Zakon o obaveznom zdravstvenom osiguranju čl. 15, 103, koji oba upućuju natrag na zakon o doprinosima",
+  "defect.searched.4": "Zakon o poreskom postupku čl. 2, 3, 26, 27, 49, 50. Zakon o zapošljavanju nije u corpus/",
+  "defect.not_discretion.0": "Nijednom organu nije dat izbor osnovice: čl. 27 dopušta ministru da uredi samo uslove i način obračunavanja, prijavljivanja i plaćanja. Nijedno supsidijarno pravilo to ne obuhvata, jer opća osnovica iz čl. 10 st. 1 isključuje neoporezovani prihod. Nije riječ ni o šutnji o pitanju koje je zakonu strano: sam zakon imenuje to lice kao obveznika, a Zavod kao uplatioca."
+ }
+}

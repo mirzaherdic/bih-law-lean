@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2864",
+ "source": {
+  "title": "303135ff3b09156e",
+  "explanation": "acc7815bc54bc81d"
+ },
+ "text": {
+  "title": "Naknada za zaklanu životinju čije je meso još upotrebljivo: puna tržišna cijena (FBiH Zakon o veterinarstvu čl. 46 st. 1) ili tržišna vrijednost umanjena za upotrebljivi dio (državni Zakon o veterinarstvu u BiH čl. 47 st. 1)",
+  "explanation": "Dokazano u MH-2016 (BihLaw.Findings.Bih2864.conflict, GenuineConflict). Ko: držalac životinje zaklane po naredbi radi suzbijanja zarazne bolesti i organ entiteta koji odlučuje o iznosu (FBiH čl. 46 st. 3, državni čl. 47 st. 4). Primjer: krava vrijedna 3.000 KM zakolje se zbog bolesti s liste A, držalac ju je odmah prijavio i učinio sve što se od njega tražilo, a meso vrijedno 1.000 KM smije se upotrijebiti. Zakon FBiH daje 3.000 KM, državni zakon 2.000 KM; organ ne može dosuditi oboje. Iznosi se razlikuju kad god oba zakona daju pravo i kad je nešto od vrijednosti upotrebljivo (collide_of_usable). Kodirani uslovi: osnovi po kojima se pravo gubi (FBiH čl. 47) i uslovi iz državnog čl. 46 st. 1 i 2 (bolest s liste A ili posebno opasna bolest, prijavljivanje, vakcinacija, druge mjere, bez uvoza ili karantina). Glavna dvojba, koju nikakve riječi ne razrješavaju: FBiH čl. 46 st. 1 utvrđuje iznos po tržišnoj cijeni, a st. 2 nalaže procjenu životinje, ali st. 3 i čl. 47 isto pravo nazivaju 'naknada štete'. Kad bi oba zakona samo nadoknađivala štetu i kad bi se meso ostavljeno držaocu računalo kao primljena vrijednost, bili bi saglasni (no_collision_if_both_mean_the_loss); ako se samo zakon FBiH tumači tako, i dalje su u sukobu kad meso ne ostaje držaocu (conflict_if_only_fbih_means_the_loss). Prednost: državni zakon 34/02 je kasniji, ali ne stavlja van snage 46/00 (čl. 102 navodi druge zakone); čl. 98 st. 2 odnosi se na podzakonske akte; čl. 99 nalaže entitetima da u roku od godinu dana usklade 46/00, što obavezuje one koji donose zakon i nije odredba po kojoj 46/00 ustupa (nije pronađen nijedan zakon FBiH koji to čini). Dva pravna poretka, tako da nijedno pravilo ne rješava ovaj par (unsettled_of_order_ne). Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md)."
+ }
+}

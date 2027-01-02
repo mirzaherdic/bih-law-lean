@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1604",
+ "source": {
+  "title": "32df896a89b7728f",
+  "explanation": "d445fc6526e88114",
+  "rejected_reason": "6b9f953a164f1a3b"
+ },
+ "text": {
+  "title": "Zabrana građenja za prostor regulacionog plana: mora biti dio odluke o provođenju usvojenog plana kada ju je odredila odluka o pristupanju (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 66 st. 3) naspram zabrana važi samo do donošenja plana, a najduže dvije godine (FBiH Zakon o prostornom planiranju i korištenju zemljišta čl. 23 st. 4)",
+  "explanation": "Pronađeno u MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Situacija: vijeće određuje zabranu građenja kada pristupi izradi regulacionog plana, a kasnije usvaja plan s odlukom o njegovom provođenju. Uredba čini zabranu obaveznim dijelom odluke o provođenju, koja utvrđuje uslove građenja prema usvojenom planu (čl. 66 st. 1); prema zakonu, zabrana prestaje da se primjenjuje kada se plan usvoji. Prednost: zakon je viši propis i može imati prednost; tekst uredbe ostaje pogrešan. Dvojbe: (1) čl. 66 st. 3 možda samo želi da se ranija odluka čuva uz dokumente plana, kao što je čl. 68 navodi u dokumentaciji; ali čl. 66 govori o sadržaju odluke o provođenju; (2) zabrana koja je uključena može biti formulisana tako da je već prestala; (3) nacrt odluke o provođenju izrađuje se dok zabrana još traje.",
+  "rejected_reason": "Obje odredbe mogu se ispoštovati, što je dokazano u Leanu (MH-1170): BihLaw.Findings.Bih1604.not_genuine. Čl. 66 st. 3 ne odnosi se samo na dokumentaciju: on govori šta sadrži odluka o provođenju, ta odluka je dio teksta plana (čl. 63), a čl. 68 zabranu navodi među dokumentima zasebno. Ali on kaže samo da odluka sadrži zabranu određenu odlukom o pristupanju, a ne koliko dugo se zabrana primjenjuje; zakon kaže koliko se dugo primjenjuje ('do donošenja planskog dokumenta a najduže u trajanju od dvije godine'), a ne gdje se ponovo navodi. Odluka koja sadrži zabranu čija je primjena prestala onako kako zakon kaže poštuje obje odredbe. Samo kada bi riječ 'sadrži' značila da se zabrana primjenjuje i nakon usvajanja plana, uredba bi bila u sukobu sa zakonom na osnovu kojeg je donesena (conflict_if_ban_continues); riječi to ne kažu. To što je pravilo tada od male koristi nije sukob."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "BIH-3893",
+ "source": {
+  "title": "68c8c32d7d83863e",
+  "explanation": "a4505cea042feab8",
+  "defect.domain.0": "20d5462577dc9521",
+  "defect.situation.0": "a4d869d43981242f",
+  "defect.searched.0": "21eb36e61d8d884c",
+  "defect.searched.1": "9a19e213cc4b2567",
+  "defect.searched.2": "e3699fbc12a45b39",
+  "defect.not_discretion.0": "bcafd3a43ed305a7"
+ },
+ "text": {
+  "title": "Prigovor na platežni dio rješenja o izvršenju na osnovu vjerodostojne isprave pred Sudom BiH: postupak se nastavlja 'kao po prigovoru protiv platnog naloga', a zakon o parničnom postupku tog Suda nema platni nalog (Zakon o izvršnom postupku pred Sudom BiH čl. 48 st. 3)",
+  "explanation": "Ko: dužnik koji prigovara nalogu za plaćanje i Sud. Čl. 48 st. 3 stavlja izvršenje van snage i nastavlja postupak po pravilima o prigovoru protiv platnog naloga ('platni nalog'). Državni zakon o parničnom postupku, koji se inače primjenjuje (čl. 17 st. 1), nema nijednu odredbu o platnim nalozima, pa ništa ne govori da li se prijedlog za izvršenje smatra tužbom, ko odlučuje niti u kojoj formi. Zakon Brčkog to sam kaže: prijedlog se smatra tužbom (čl. 62 st. 4), što služi samo za poređenje. Dvojbe: (1) redovni postupak iz tog zakona može se primijeniti po analogiji ('shodno'), s prijedlogom kao tužbom; nijedan tekst to ne kaže. (2) Zakon o izvršnom postupku (2003) stariji je od zakona o parničnom postupku u korpusu (36/04) i može upućivati na pravila koja su se primjenjivala prije njega. Praznina nema predikat dokaza i ostaje kandidat. Pronađeno u MH-2584 (documentation/leads/mh-2584-enforcement.md).",
+  "defect.domain.0": "postupak po kojem Sud BiH izvršava potraživanja na osnovu izvršnih i vjerodostojnih isprava (čl. 1 st. 1)",
+  "defect.situation.0": "Dužnik blagovremeno i uz obrazloženje prigovara dijelu rješenja kojim se dužniku nalaže da plati potraživanje zasnovano na vjerodostojnoj ispravi.",
+  "defect.searched.0": "Zakon o izvršnom postupku pred Sudom BiH, pročitan u cijelosti: čl. 34 st. 2 i čl. 48 jedina su pravila o nalogu za plaćanje i o prigovoru na njega",
+  "defect.searched.1": "Zakon o parničnom postupku pred Sudom BiH, pretražen po 'platn' i 'vjerodostojn': nema odredbe o platnom nalogu; postupak po tom zakonu počinje tužbom",
+  "defect.searched.2": "čl. 17 st. 1: upućuje na taj isti zakon",
+  "defect.not_discretion.0": "Čl. 48 st. 3 nalaže da se postupak nastavi po određenom skupu pravila i ne ostavlja Sudu nikakav izbor postupka; ta određena pravila ne postoje u zakonu koji se supsidijarno primjenjuje."
+ }
+}

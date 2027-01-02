@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1951",
+ "source": {
+  "title": "8788e091623b183f",
+  "explanation": "6223f8a4c01dc962",
+  "rejected_reason": "d7f7f962f77e0171",
+  "defect.condition.0": "685b03928cd25253",
+  "defect.why_unsatisfiable.0": "dd53a1661f9320e6"
+ },
+ "text": {
+  "title": "Kantonalno ministarstvo odlučuje za osobe iz čl. 47 st. 1 koje u momentu podnošenja zahtjeva imaju prebivalište u Federaciji (FBiH Zakon o državljanstvu čl. 32 st. 1 tač. b), iako čl. 47 st. 1 izuzima svakoga ko nema prebivalište u Republici Srpskoj ('osim ako nemaju')",
+  "explanation": "Čovjek rođen u Banjoj Luci živio je u Zenici 6. aprila 1992. i još uvijek tamo živi. Namjera zakona je da on bude državljanin Federacije, a čl. 32 st. 1 tač. b upućuje njegov zahtjev kantonalnom ministarstvu. Međutim, čl. 47 st. 1 smatra osobe koje su 6. aprila 1992. imale prebivalište u Federaciji njenim državljanima 'osim ako nemaju prebivalište u Republici Srpskoj': ovako kako je odštampan, izuzetak isključuje svakoga ko je ostao u Federaciji i ostavlja samo one koji su preselili u Republiku Srpsku. Tač. b traži osobu iz čl. 47 st. 1 čije je prebivalište u momentu podnošenja zahtjeva u Federaciji. Državljanin može imati jedno prebivalište, pa takva osoba ne postoji. Sigurno se mislilo na 'Osim ako imaju': čl. 47 st. 2 isključuje one koji su se nastanili u Republici Srpskoj. Dvojbe: (1) omaška je očigledna i otklonila bi se tumačenjem; (2) čl. 47 st. 1 ne kaže na koji se dan računa prebivalište u Republici Srpskoj; ako je to dan stupanja na snagu državnog zakona, neko ko je tada imao prebivalište u Republici Srpskoj, a sada ga ima u Federaciji, ispunjava oba uslova; (3) čl. 47 st. 1 navodi da slijedi čl. 38 državnog zakona o državljanstvu, koji nije u korpusu (MH-1405). Tekst: zakon o državljanstvu je 34/16 (nije pronađen nijedan akt o izmjeni). Pronađeno u MH-1404 (documentation/leads/mh-1404-citizenship-law.md).",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-1406): BihLaw.Findings.Bih1951.not_dead. Čl. 32 st. 1 tač. b gleda prebivalište na dan podnošenja zahtjeva; čl. 47 st. 1 ne navodi nijedan dan za prebivalište u Republici Srpskoj ('nemaju'). Ta dva uslova isključuju jedan drugi samo ako i čl. 47 gleda dan podnošenja zahtjeva (dead_if_filing). Ako gleda dan donošenja odluke, neko ko podnese zahtjev u Federaciji, a zatim preseli u Republiku Srpsku, ispunjava oba uslova kako su odštampani; ako gleda 1. januar 1998., ispunjava ih i neko ko je tada tamo živio i u međuvremenu se vratio (not_dead_1998). Državni zakon koji slijedi (22/16 čl. 42 st. 1, ranije čl. 38 st. 1) ima istu omašku, ali dodaje 'u kojem slučaju se smatraju državljanima toga entiteta', što pokazuje da se izuzima upravo prebivalište u drugom entitetu; ako se tako tumači, pravilo ima svoje redovne slučajeve bez obzira na to koji se dan uzme (not_dead_as_meant). Ono što preostaje jeste greška u formulaciji u čl. 47 st. 1 ('nemaju' umjesto 'imaju'), zabilježena u documentation/leads/mh-1404-citizenship-law.md.",
+  "defect.condition.0": "u momentu podnošenja zahtjeva za sticanje državljanstva Federacije imala prebivalište na teritoriji Federacije",
+  "defect.why_unsatisfiable.0": "osoba iz čl. 47 st. 1 je, kako je odštampano, ona koja ima prebivalište u Republici Srpskoj (izuzetak obuhvata sve koji ga nemaju), a državljanin može imati samo jedno prebivalište, pa nijedna istovremeno nema prebivalište u Federaciji"
+ }
+}

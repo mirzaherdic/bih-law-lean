@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3561",
+ "source": {
+  "title": "0b9041c99e3ef765",
+  "explanation": "7cb0cfe775adf4bb",
+  "defect.situation.0": "3f6ae0a462fb0530",
+  "defect.why_impossible.0": "f73ed2c73cddf381"
+ },
+ "text": {
+  "title": "Državni Krivični zakon čl. 53 st. 2 tač. a: jedinstvena kazna dugotrajnog zatvora teža od svake pojedine utvrđene kazne, ali najviše 45 godina: nemoguća kada je za jedno djelo utvrđeno 45 godina, što je najduža kazna (čl. 42b st. 1)",
+  "explanation": "Ko: Sud BiH kada jednoj osobi izriče kaznu za više krivičnih djela, od kojih je za najmanje jedno utvrđen dugotrajni zatvor (genocid, zločini protiv čovječnosti, ratni zločini). Od 8/10 jedinstvena kazna mora biti veća od svake pojedine utvrđene kazne i ne smije preći 45 godina; prije toga izricala se samo kazna dugotrajnog zatvora. Kada je za jedno djelo utvrđeno 45 godina, a za drugo bilo koja kazna, nijedna jedinstvena kazna ne udovoljava tim uslovima. Dokazano u MH-2449 (`defect`: 45 godina i pet godina zatvora). Ispod 45 godina, uz pet godina zatvora, uvijek je dovoljna jedna godina više (`below_max_possible`), pa je slučaj rijedak. Izuzeti iz obaveze: produženo krivično djelo (čl. 54 st. 1) i samostalna kazna (čl. 55 st. 2). Isto pravilo kao u zakonu FBiH (BIH-2167, potvrđen), čiji je modul prilagođen nakon poređenja oba teksta. Dvojbe: (1) sud će izreći 45 godina (`absorption_possible`), ali tekst kaže 'mora biti veća'; (2) dugotrajni zatvor nikada nije jedina propisana kazna (čl. 42b st. 2) i zabranjen je za učinioca mlađeg od 21 godine (st. 3), ali ništa drugo ne sprečava sud da utvrdi 45 godina tamo gdje je ta kazna propisana. Tekst: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03 s primijenjenim izmjenama i dopunama zaključno sa 47/23; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-2345-state-criminal-code.md. Nezavisna provjera (MH-2533, `BihLaw.Findings.Bih3561CrossCheck.defect`): drugi modul, napisan bez prvog, dokazuje istu nemoguću obavezu na istom slučaju (45 godina dugotrajnog zatvora i pet godina zatvora), s istim uslovima (dva ili više krivičnih djela, valjane kazne, najmanje jedna kazna dugotrajnog zatvora), istim izuzecima (čl. 54 st. 1, 55 st. 2) i istim uslovom za postupanje u skladu s obavezom (duže od svake pojedine kazne, od 21 do 45 punih godina). Dodano: 45 godina udovoljava uslovima kad god nijedna utvrđena kazna ne dostiže 45 godina, kakve god bile ostale (`meetable_below_ceiling`), pa je gornja granica cijeli nedostatak. Razlike, od kojih nijedna ne uklanja primjer: drugi modul navodi da se za krivična djela sudi zajedno ili da se uzima ranija kazna (čl. 55 st. 1), što prvi sadrži u svom tipu situacije; postupanje je u njemu kazna bilo koje od dvije vrste koja mora biti dugotrajni zatvor, a u prvom samo godine jedne vrste.",
+  "defect.situation.0": "Jednoj osobi sudi se za dva krivična djela; sud za prvo utvrdi 45 godina dugotrajnog zatvora, a za drugo pet godina zatvora.",
+  "defect.why_impossible.0": "jedinstvena kazna mora biti veća od 45 godina da bi bila veća od prve, a ne smije biti veća od 45 godina"
+ }
+}

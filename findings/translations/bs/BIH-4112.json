@@ -1,0 +1,27 @@
+{
+ "id": "BIH-4112",
+ "source": {
+  "title": "8e84f36c37a98d1e",
+  "explanation": "410e2874bd2340f6",
+  "defect.domain.0": "b003ec45486a63cc",
+  "defect.situation.0": "dab7199ca363e8e0",
+  "defect.searched.0": "0a669b4e655de34f",
+  "defect.searched.1": "123ac60956fbc96e",
+  "defect.searched.2": "e071454c7a662778",
+  "defect.searched.3": "5b021c2c8a235c93",
+  "defect.searched.4": "3aaf91de93384a76",
+  "defect.not_discretion.0": "9052e88d47e3a50c"
+ },
+ "text": {
+  "title": "Akreditacija u Kantonu Sarajevo kada je tačno polovina kriterija ispunjena u potpunosti ili većim dijelom, a druga polovina djelimično: ne primjenjuje se nijedan od tri ishoda iz pravilnika o akreditaciji 48/23 (čl. 24 st. 3, 26 st. 1)",
+  "explanation": "Samo kandidat, nije formalizirano. Pronađeno u MH-3481. Adresati: stručna komisija, zatim Agencija i Ministarstvo, koji biraju između ista tri ishoda (čl. 25 st. 2, 26 st. 1). Kada nijedan kriterij nije neispunjen, neka F budu kriteriji ispunjeni u potpunosti ili većim dijelom, a P oni ispunjeni djelimično. Za akreditaciju je potrebno P = 0, za pismo očekivanja više od polovine u F, a za odbijanje više od polovine u P. Kada je F = P, ne primjenjuje se nijedan ishod. Broj kriterija je paran na obje državne liste, tako da slučaj može nastati: minimalni standardi na koje upućuje čl. 4 st. 2 (100/11 sa 26/19, Prilog) imaju deset grupa sa 34 tačke za ustanove i deset grupa sa 38 tačaka za studijske programe. Primjer: studijski program sa 19 tačaka ispunjenih većim dijelom i 19 ispunjenih djelimično. Čl. 28 st. 1 i 29 st. 1 tač. a ponavljaju iste granice. Državni standardi imaju ista tri ishoda sa istom prazninom, tako da je ništa u njima ne popunjava. Odgovara nalazu BIH-0339 (Brčko). Dvojbe: (1) odbijanje se može tumačiti kao ono što preostaje kada nije postignut nijedan od druga dva ishoda; ali tač. c navodi vlastite osnove. (2) U praksi je uskog dometa. Za praznine ne postoji predikat dokaza, pa nalaz ostaje kandidat. Tekst: pravilnik o akreditaciji čita se onako kako je objavljen u 48/23, na snazi od 17. 11. 2023; izmjene i dopune u 21/25 (29. 5. 2025) nisu se mogle pronaći, pa nalaz vrijedi za period do 29. 5. 2025 i ne tvrdi se da vrijedi za kasnije. Zakon 36/22 izmijenjen je sa 28/25, koji nije dirao navedene članove.",
+  "defect.domain.0": "ishod svakog postupka akreditacije ustanove ili studijskog programa: komisija utvrđuje konačno mišljenje o njemu nakon ocjenjivanja svakog kriterija, a Ministarstvo jedan od tri moguća ishoda",
+  "defect.situation.0": "Studijski program ocjenjuje se prema 38 tačaka državnih kriterija: 19 ispunjenih većim dijelom, 19 ispunjenih djelimično, nijedna neispunjena. Nisu sve ispunjene u potpunosti ili većim dijelom (a), nije ih tako ispunjeno više od polovine (b), nijedan kriterij nije neispunjen i nije više od polovine ispunjeno djelimično (c).",
+  "defect.searched.0": "pravilnik o akreditaciji 48/23, svih 39 članova, posebno čl. 24, 25, 26, 28 i 29",
+  "defect.searched.1": "Kanton Sarajevo, Zakon o visokom obrazovanju čl. 78 do 81: nema pravila o ishodima, čl. 79 st. 3 i 81 st. 3 upućuju na pravilnik i akte Agencije",
+  "defect.searched.2": "državna Odluka o normama 100/11 sa 26/19 i 36/26, Prilog, dio o izvještaju komisije: ista tri ishoda sa istim granicama",
+  "defect.searched.3": "državne odluke o kriterijima 96/16 i 47/17: samo kriteriji, bez ishoda",
+  "defect.searched.4": "Okvirni zakon o visokom obrazovanju čl. 48, 49: nema ishoda",
+  "defect.not_discretion.0": "Čl. 24 st. 3 svaki ishod veže za broj ocjena ('ako', 'ako je', 'ako je najmanje … ili kada'), a čl. 26 st. 1 imenuje tri moguća ishoda. Nijedno pravilo ne obuhvata preostale slučajeve i ništa ne dopušta komisiji ni Ministarstvu da izaberu ishod čiji uvjet nije ispunjen."
+ }
+}

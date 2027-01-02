@@ -1,0 +1,15 @@
+{
+ "id": "BIH-1783",
+ "source": {
+  "title": "07f516d5d3859b5a",
+  "explanation": "24544678a9af15f0",
+  "defect.condition.0": "6c35bad6818d61d5",
+  "defect.why_unsatisfiable.0": "ccf3ac9df3c0a37f"
+ },
+ "text": {
+  "title": "Nema naknade štete kada je novi postupak nakon ponavljanja 'na štetu okrivljenog' obustavljen zbog smrti ili bolesti (FBiH Zakon o prekršajima čl. 107 tač. 1): zakon dozvoljava ponavljanje samo na zahtjev kažnjenog i u njegovu korist",
+  "explanation": "Ispitano u MH-1286 i ostavljeno kao kandidat: da li je pravilo mrtvo zavisi od tumačenja koje tekst ostavlja otvorenim. Za izuzetak je potreban zahtjev za ponavljanje na štetu okrivljenog. Tumačenje (1): zakon o prekršajima u potpunosti uređuje ponavljanje: samo ga kažnjeni može tražiti (čl. 96), a sud udovoljava zahtjevu samo radi izmjene u korist te osobe (čl. 98 st. 4 'samo ako'). Tada izuzetak nema nijedan slučaj primjene. Tumačenje (2): Glava XXIV FBiH Zakona o krivičnom postupku (35/03, čitan s izmjenama zaključno sa 74/20) popunjava ono što čl. 96 do 98 ne uređuju: čl. 18 st. 2 shodno primjenjuje tu glavu 'ukoliko nije drugačije propisano', a čl. 96 govori samo o odlukama kojima se kažnjava. Ta glava dozvoljava ponavljanje na štetu okrivljenog kada je optužba odbijena zbog krivičnog djela tužioca (čl. 342 st. 2, čl. 344 st. 1) i na osnovu novih dokaza kada je postupak obustavljen prije glavnog pretresa (čl. 342 st. 1). Prema ovom tumačenju izuzetak ima slučaj primjene, iako rijedak: osoba je kažnjena pravosnažnom odlukom; na njen zahtjev postupak se ponavlja; ovlašteni organ odustane i sud obustavi postupak (čl. 76 tač. 9), što je obustava 'povodom vanrednog pravnog lijeka' iz čl. 107; pokaže se da je odustanak posljedica krivičnog djela službene osobe tog organa i predmet se ponavlja na štetu te osobe; osoba umre i novi postupak se obustavi (čl. 76 tač. 8). U ranijoj bilješci (MH-1289) zauzet je stav da u slučajevima iz čl. 342 i 344 nije bila izrečena nikakva kazna, tako da se čl. 107 na njih nije mogao odnositi; ovaj slijed pokazuje da oboje može biti ispunjeno. Pravilo čiji su jedini slučajevi primjene rijetki nije mrtvo (docs/method/defects.md). U prilog tumačenju (1): 'samo' u čl. 98 st. 4 obuhvata svaki zahtjev, a čl. 18 st. 3 daje ovom zakonu prednost. U prilog tumačenju (2): sam čl. 107 tač. 1 pretpostavlja takvo ponavljanje, a čl. 18 st. 2 upućuje na tu glavu ne izostavljajući čl. 342 i 344. Ništa nije dokazano u Leanu, jer bi teorem prema bilo kojem od ova dva tumačenja samo ponovio taj izbor. Pitanje bi riješila sudska odluka ili komentar o ponavljanju na štetu okrivljenog u prekršajnom postupku. Pronađeno u MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md).",
+  "defect.condition.0": "povodom zahtjeva za ponavljanje prekršajnog postupka na štetu okrivljenog",
+  "defect.why_unsatisfiable.0": "samo kažnjeni može tražiti ponavljanje (čl. 96), a ono se dozvoljava samo radi izmjene u njegovu korist (čl. 98 st. 4)"
+ }
+}

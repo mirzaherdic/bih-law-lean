@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3419",
+ "source": {
+  "title": "62b3ec250262a423",
+  "explanation": "8e81e82fcc1d9833",
+  "rejected_reason": "1661c48ae240ad4b",
+  "defect.condition.0": "e15e590c72a7dd54",
+  "defect.why_unsatisfiable.0": "a74c005e257ad314"
+ },
+ "text": {
+  "title": "Postupanje s robom u slobodnoj carinskoj prodavnici u suprotnosti s 58/15 čl. 115 st. 3: kažnjava se novčanom kaznom (državni Zakon o carinskim prekršajima čl. 18 st. 1 tač. d), ali taj stav nema pravilo o postupanju s robom",
+  "explanation": "Čl. 18 st. 1 tač. d propisuje novčanu kaznu za onoga ko postupa s robom u slobodnoj carinskoj prodavnici u suprotnosti s čl. 115 st. 3 zakona o carinskoj politici. Taj stav govori samo o tome gdje se takva prodavnica može otvoriti i kako se odobrava njeno otvaranje. On u pogledu robe ništa ne naređuje niti zabranjuje, tako da nijedno postupanje nije u suprotnosti s njim. Riječ 'bescarinsk-' ne nalazi se nigdje drugdje u 58/15, niti u dijelu provedbene odluke 13/19 koji se nalazi u corpus/ (izvod). Dvojbe: (1) mjesto ('tranzit ili odlazak putnika') može podrazumijevati da se roba prodaje samo putnicima u odlasku ili tranzitu, i tada je prodaja drugima u suprotnosti s njim; (2) kao skladište, prodavnica ima obaveze iz čl. 118 i 119, ali njih već kažnjavaju tač. a i b. Pravilo je jedna tačka sa spiska; ostale tačke nisu zahvaćene. Tragovi: documentation/leads/mh-2226-customs-misdemeanours.md.",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-2418): BihLaw.Findings.Bih3419.not_dead. 58/15 čl. 115 st. 3 postavlja dva uslova za slobodnu carinsku prodavnicu: njeno mjesto (dio međunarodnog aerodroma za tranzit ili odlazak) i njeno odobrenje kao carinskog skladišta, koje st. 2 opisuje kao mjesto 'gdje se roba može smjestiti'. Ko smješta ili prodaje robu u slobodnoj carinskoj prodavnici kojoj nedostaje jedan od njih, tamo postupa s robom u suprotnosti s tim stavom, riječima čl. 18 st. 1 tač. d. Takva prodavnica nije izmišljen slučaj: Zakon o porezu na dodatu vrijednost čl. 30 st. 4 govori o slobodnim carinskim prodavnicama u međunarodnim lukama. Ovo je tumačenje izraza 'u suprotnosti s', a ne izričita odredba. Drugo tumačenje, da se postupanjem s robom može prekršiti samo pravilo koje samo naređuje ili zabranjuje neki način postupanja s robom, čini tačku mrtvom (dead_if_only_handling_rules_count); ono se ne prihvata jer ga riječi ne zahtijevaju i jer tačku ostavlja bez primjene. Ono što ostaje jeste nedorečena redakcija: stav nema pravilo o tome kako se roba prodaje u odobrenoj prodavnici, pa tačka to ne obuhvata.",
+  "defect.condition.0": "u suprotnosti s članom 115. stav (3) ZCPBiH",
+  "defect.why_unsatisfiable.0": "58/15 čl. 115 st. 3 uređuje samo mjesto i odobrenje slobodne carinske prodavnice; ne propisuje nikakav način postupanja s robom, tako da nijedno postupanje s robom ne može biti u suprotnosti s njim."
+ }
+}

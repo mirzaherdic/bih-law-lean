@@ -1,0 +1,21 @@
+{
+ "id": "BIH-0536",
+ "source": {
+  "title": "0773128a0f40c13d",
+  "explanation": "e726b6f5702cdabc",
+  "defect.domain.0": "63b9f81d611b747d",
+  "defect.situation.0": "4a70ab3b99f2a878",
+  "defect.searched.0": "5bedfd07b36a54c5",
+  "defect.searched.1": "a52efc1a66c23a64",
+  "defect.not_discretion.0": "5e4d48cdfb0763c0"
+ },
+ "text": {
+  "title": "Površina po postelji za dijete od sedam godina: tač. b daje 4,5 m2 djeci 'od 2 do 6 godina', a tač. c 5,0 m2 odraslima i djeci 'stariju od 7 godina', pa djeca starija od 6 i ne starija od 7 godina ostaju bez propisane površine (FBiH Pravilnik o bližim uvjetima prostora, opreme i kadra … u zdravstvenim ustanovama čl. 145)",
+  "explanation": "Samo kandidat, nije formaliziran. Pronađen pretragom po mreži pragova u okviru MH-548 (Lexifina retrospektivni pregled MH-509, nastavak 6, grupe s brojanim jedinicama koje se ne dotiču nijednog nalaza; trijažna grupa čl. 145/period): shema fbih-pbu-145 zapisuje čl. 145 tač. a–c kao raspone dobi pacijenta ('do 2 godine' najviše 2, 'od 2 do 6 godina' od 2 do 6, 'stariju od 7 godina' iznad 7), a Leanov checkGaps nalazi 7 godina bez propisane površine. Adresati: zdravstvene ustanove koje se osnivaju ili posluju u Federaciji, te Federalno ministarstvo zdravstva i inspektori koji provjeravaju ispunjenost uvjeta. Šta mora odvagnuti sesija pregleda: (1) Samo jedno tumačenje zatvara prazninu: 'od 2 do 6 godina' u navršenim godinama (do sedmog rođendana), zajedno sa 'starije od 7 godina' shvaćenim kao 'od sedmog rođendana'; riječi to ne kažu, a metoda tumači 'stariji od' kao strogo iznad. Vjerovatna namjera je neprekinuta skala (omaška umjesto 'od 2 do 7' ili 'starije od 6'). (2) Težina je mala: ustanova može ispuniti uvjet veće površine (5,0 m2) i postupiti u skladu sa svakim tumačenjem. (3) Preklapanje tač. a i b na tačno 2 godine nije evidentirano: površine su minimalni uvjeti ('bližim uvjetima'), pa postelja sa 4,5 m2 ispunjava obje. (4) Praznina nema dokazni predikat: nalaz ostaje kandidat. Tekst: tekst iz korpusa broj 5/20 s primijenjenim 1/26 (prepisan sa stranica službenog glasila, MH-524; nije službeni prečišćeni tekst).",
+  "defect.domain.0": "svaka postelja u bolesničkoj sobi zdravstvene ustanove ('za svaku bolesničku postelju'), osim postelja iz tač. d–f (odrasli sa zaraznim bolestima, osobe sa smanjenim funkcionalnim sposobnostima, intenzivna njega): tač. a–c razvrstavaju ih prema dobi pacijenta, od novorođenčadi do odraslih",
+  "defect.situation.0": "Zdravstvena ustanova u Federaciji oprema pedijatrijsku bolesničku sobu za djecu uzrasta od šest do sedam godina. Tač. a zahtijeva 4,0 m2 po postelji za novorođenčad i djecu 'do 2 godine', tač. b 4,5 m2 za djecu 'od 2 do 6 godina', tač. c 5,0 m2 za odrasle i djecu 'stariju od 7 godina'. Postelja za dijete od sedam godina (računato u navršenim godinama), ili za dijete starije od šest i ne starije od sedam godina (računato kao neprekinuta dob), ne potpada ni pod jednu od tih tačaka, pa pravilnik za nju ne propisuje površinu.",
+  "defect.searched.0": "poglavlje pravilnika o bolesničkim sobama za stacionarne pacijente oko čl. 145 (Službene novine FBiH 5/20 s primijenjenim 1/26; 1/26 ne mijenja čl. 145) i njegove tač. d–f",
+  "defect.searched.1": "shema za otkrivanje scripts/discovery/schedules/fbih-pbu-145.json (MH-548): tač. a–c na mreži dobi pacijenta u godinama; checkGaps nad svakom posteljom nalazi tačno 7 godina; preklapanje na tačno 2 godine (tač. a i b) nije sukob, jer su površine minimalni uvjeti i 4,5 m2 ispunjava obje, BihLaw/Discovery/FbihPbu145.lean",
+  "defect.not_discretion.0": "Sam član utvrđuje površinu po postelji i ne ostavlja izbor ni ustanovi ni inspektoru; nijedno supsidijarno pravilo ne propisuje površinu za ostale pacijente (tač. d–f navode druge kategorije). Tač. b završava na 6, a tač. c počinje iznad 7, to su dva različita broja, pa praznina ne zavisi od toga da li su 'do' ili 'stariji od' uključivi: riječ je o djetetu od sedam godina u navršenim godinama, odnosno o sedmoj godini života prema neprekinutoj dobi."
+ }
+}

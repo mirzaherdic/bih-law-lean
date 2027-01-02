@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3939",
+ "source": {
+  "title": "b1234ce92feb6bf5",
+  "explanation": "a57e2d400eb9adce",
+  "rejected_reason": "3a0037fe56669d99"
+ },
+ "text": {
+  "title": "Zatvorenik koji se sa pogodnosti izvan zavoda vrati sa zakašnjenjem do 24 sata: bjekstvo (zakon RS o izvršenju sankcija čl. 184 st. 3) naspram bjekstva samo kada je kašnjenje duže od 24 sata (čl. 142 st. 8)",
+  "explanation": "Ko: direktor zavoda i disciplinska komisija. Primjer: zatvorenik se sa vikenda vrati tri sata kasnije bez opravdanog razloga. Čl. 184 st. 3 svaki nepovratak na vrijeme čini bjekstvom: potjernica (st. 6), vrijeme se ne računa u izdržanu kaznu (st. 5), teži prijestup uz gubitak pogodnosti najmanje godinu dana nakon samice (čl. 157 st. 1 tač. 3, 158 st. 8). Čl. 142 st. 8 bjekstvom čini samo neopravdano kašnjenje duže od 24 sata; kraće kašnjenje je zaseban prijestup kašnjenja (čl. 157 st. 1 tač. 12). Zaključivanje, i glavna dvojba: čl. 142 st. 8 ne kaže da kraće kašnjenje nije bjekstvo; to se tumači a contrario iz granice od 24 sata, koja inače ne bi imala nikakvo dejstvo, i iz tač. 12, koja bi inače ponavljala tač. 3. Ako čl. 142 st. 8 samo navodi jedan slučaj bjekstva, a čl. 184 st. 3 ('i') dodaje druge, ništa nije u sukobu. Drugo tumačenje, prema kojem 'na vrijeme' u čl. 184 znači 'unutar 24 sata iz čl. 142', također bi otklonilo sukob, ali tekst čl. 184 to ne kaže. Prednost: jedan akt, nema odredbe o prednosti; čl. 142 uređuje pogodnosti, a čl. 184 bjekstvo. Tekst: 63/18 sa 55/23 i 29/26, kako je primijenjen u ovom projektu; službeni prečišćeni tekst ne postoji. Trag: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "rejected_reason": "Nema stvarnog sukoba ni po jednom od dva tumačenja čl. 142 st. 8, što je dokazano u Leanu (MH-2634). Kako je napisana, ta odredba kaže kada je kašnjenje bjekstvo i ništa o kraćem kašnjenju, a čl. 184 st. 3 ('i') dodaje slučajeve: BihLaw.Findings.Bih3939.not_genuine_as_written. Protumačena a contrario (neopravdano kašnjenje do 24 sata nije bjekstvo), ona jeste u sukobu (collide), ali je tada uže pravilo: čl. 184 st. 3 obuhvata svaki zakašnjeli povratak, pa i duža ili opravdana kašnjenja. Lex specialis unutar akta rješava sukob u korist čl. 142 st. 8: BihLaw.Findings.Bih3939.settled, not_genuine; isto vrijedi i kada se čl. 142 st. 8 poredi kao jedno pravilo za sva neopravdana kašnjenja (settled_whole). Sukob bi bio stvaran samo ako bi se, pored toga, u čl. 184 st. 3 učitala riječ 'neopravdano', koju ta odredba ne sadrži; to je dokazano kao kontrolni slučaj (conflict_if_whole_and_fault_read_in)."
+ }
+}

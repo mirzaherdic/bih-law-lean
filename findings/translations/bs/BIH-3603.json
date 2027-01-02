@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3603",
+ "source": {
+  "title": "1b6ea612bef90293",
+  "explanation": "aabb8a6c6426ce75",
+  "rejected_reason": "ec89d55bc020c7f7"
+ },
+ "text": {
+  "title": "Sporovi male vrijednosti u Osnovnom sudu Brčko distrikta: o njima odlučuje stručni saradnik suda kojem ih predsjednik dodijeli (Zakon o sudovima čl. 50 st. 2) naspram toga da im sudi sudija pojedinac (Zakon o parničnom postupku čl. 13 st. 1)",
+  "explanation": "Na koga se odnosi: Osnovni sud, njegovog predsjednika, stručnog saradnika i stranke u sporu male vrijednosti. Primjer: predsjednik dodijeli spor male vrijednosti stručnom saradniku. Prema zakonu o sudovima, o njemu tada odlučuje stručni saradnik; prema zakonu o parničnom postupku, u svakom prvostepenom predmetu sudi sudija pojedinac, a njegova glava o sporovima male vrijednosti nema pravilo o stručnim saradnicima, pa se primjenjuju njegova opća pravila (čl. 421). Čl. 10 st. 1 zakona o sudovima dopušta da stručni saradnici sude u predmetima kada to zakon propisuje, što čl. 50 st. 2 i čini. Prednost: isti pravni poredak i isti rang. Zakon o parničnom postupku (28/18) kasniji je od 19/07, 39/09 i 31/11; prečišćeni tekst 18/20 ništa ne propisuje. Nije jasno koji je zakon poseban: čl. 50 st. 2 za pitanje ko odlučuje u sporovima male vrijednosti, a čl. 13 za sastav suda u parničnom postupku. Ako je mjerodavno to koji je zakon kasniji, ovaj par je riješen u korist sudije pojedinca. Isto pitanje javlja se u ostavinskim predmetima, koji su vanparnična stvar ('postupak provodi sudija pojedinac', Zakon o nasljeđivanju čl. 205 st. 2, 36/17). Ustavni sud Republike Srpske ukinuo je tamo slično pravilo (U-6/13); to je drugi pravni poredak i ovdje ništa ne rješava. Zapis: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "rejected_reason": "Nema sukoba, dokazano u MH-2439: BihLaw.Findings.Bih3603.not_genuine. Zakon o parničnom postupku propisuje svoja pravila 'ako posebnim zakonom nije drugačije propisano' (čl. 1), a o tome ko odlučuje u sporu male vrijednosti koji je predsjednik dodijelio zakon o sudovima propisuje drugačije (čl. 50 st. 2, u vezi sa čl. 10 st. 1). Ta klauzula zapisana je kao izuzetak od čl. 13 st. 1, koji i dalje uređuje svaki spor male vrijednosti koji nije dodijeljen (judge_if_not_assigned). To da je zakon o sudovima po ovom pitanju 'poseban zakon' predstavlja zaključak izveden posredno: to je opći zakon o sudovima, ali čl. 50 st. 2 govori samo o ovim predmetima. Kada on to ne bi bio, sukob bi bio stvaran, i to sukob ranijeg posebnog pravila s kasnijim općim (conflict_if_not_special_law). Čl. 462 stavlja van snage samo raniji zakon o parničnom postupku. O ostavinskim predmetima po drugom zakonu ovdje se ne odlučuje."
+ }
+}

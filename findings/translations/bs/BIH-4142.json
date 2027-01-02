@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4142",
+ "source": {
+  "title": "c25c16d2520fc4fb",
+  "explanation": "b405019a738a82ea",
+  "defect.situation.0": "a01c2e7b06c0d21b",
+  "defect.why_impossible.0": "f07d9ad3bdf0660d"
+ },
+ "text": {
+  "title": "Mirno okupljanje u Bosansko-podrinjskom kantonu prijavljeno manje od 48 sati prije početka: policija ga mora zabraniti kao neblagovremeno prijavljeno, odlukom donesenom najmanje 48 sati prije (Zakon o javnom okupljanju čl. 16 st. 1 tač. j u vezi s čl. 16 st. 2)",
+  "explanation": "Ko: policijski organ koji prima prijavu. Primjer: organizator prijavi protest dvanaest sati prije njegovog početka; policija za njega prethodno nije znala. Prijava je neblagovremena (rok je pet dana prije, odnosno 72 sata iz posebno opravdanih razloga), pa čl. 16 st. 1 tač. j nalaže zabranu ('ће забранити'); čl. 16 st. 2 određuje krajnji čas za tu odluku, 48 sati prije početka, a on je već bio prošao kada je prijava stigla. BIH-3380, ista naredba naspram slobode okupljanja, izostavlja ove prijave iz svog modela. Čl. 22 tač. e ne popunjava tu prazninu: on dopušta službenim licima da spriječe okupljanje koje nije prijavljeno ili je zabranjeno, a ovo je prijavljeno i nije zabranjeno. Čl. 25 primjenjuje čl. 14 do 23 i redovni rok iz čl. 12 na javne priredbe, s kojima se postupa jednako. Dvojba je ista kao kod BIH-3801, koji je dokazan dvaput i za nju ostaje kandidat: da li je taj čas posljednji trenutak za obavezu koja i dalje postoji, ili granica ovlaštenja za zabranu, nakon koje naredba iz st. 1 ne traži ništa? Prema drugom tumačenju obaveza se uvijek može ispuniti. U prilog prvom: obje rečenice su naredbe, zakon ne kaže šta slijedi kada taj čas prođe, a osnov je sama neblagovremenost, pa zabrana nikada ne bi dosegla najkasnije prijave. U prilog drugom: taj čas štiti organizatora, koji mora imati mogućnost da se žali i da otkaže događaj. Ko god odluči o BIH-3801, odlučuje i o ovome; zaseban dokaz ponovio bi istu dvojbu, pa se ne traži sesija potvrđivanja. Osnov neprovođenja mjera sigurnosti djelimično ima isti oblik: za naredbu iz čl. 14 st. 2 nije određen krajnji čas, pa odbijanje može postati poznato nakon krajnjeg časa; on se ovdje navodi, ali se ne tvrdi da predstavlja nalaz. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); rasporedi pretrage ne obuhvataju ovaj par, jer je taj čas ishod, a ne uslov.",
+  "defect.situation.0": "okupljanje je prijavljeno dvanaest sati prije njegovog početka, pa nije prijavljeno blagovremeno",
+  "defect.why_impossible.0": "odluka kojom se ono zabranjuje mora biti donesena najmanje 48 sati prije početka, a taj trenutak je već bio prošao kada je prijava stigla"
+ }
+}

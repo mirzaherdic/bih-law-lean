@@ -1,0 +1,11 @@
+{
+ "id": "BIH-3229",
+ "source": {
+  "title": "6da2eefbd77734b6",
+  "explanation": "dd742fe642bfdb7d"
+ },
+ "text": {
+  "title": "Hotelski smještaj na službenom putu: ulazni porez ne može se odbiti (Zakon o PDV čl. 32 st. 6 tač. 2) naspram toga da zabrana obuhvata samo smještaj za poslovne zabave (Pravilnik o primjeni Zakona o PDV čl. 63 st. 9)",
+  "explanation": "Koga se tiče: svake firme koja šalje osoblje na službena putovanja. Primjer: firma koja ima samo oporezive isporuke plaća 234 KM za dva noćenja inženjera u hotelu kod gradilišta; PDV sadržan u tom iznosu je 34 KM. Zakon zabranjuje odbitak za izdatke 'za poslovne zabave i smještaj'; pravilnik kaže da smještaj ovdje znači samo smještaj za poslovne zabave, pa se 34 KM može odbiti. Prednost: pravilnik naspram svog zakona; nijedan ne ustupa i rang to ne rješava (docs/method/conflicts.md). Rezultat počiva na jednom tumačenju riječi 'za poslovne zabave i smještaj': dvije vrste izdataka, zabava i smještaj. U prilog tom tumačenju: 'smještaj' stoji kao drugi objekt i ništa ga ne veže za prvi, reprezentacija ima vlastitu tačku (tač. 4), a tač. 1 izričito kaže gdje je poslovna upotreba pošteđena. Protiv njega: jedna tačka spaja to dvoje, a Uprava ih čita kao zabavu sa smještajem koji uz nju ide; prema tom tumačenju pravilnik samo objašnjava zakon i sukoba nema (teorema no_conflict_if_one_expense). Pravilnik ide u korist poreskog obveznika, pa su sporovi rijetki, ali zahtjev se oslanja samo na njega. Tekst pravilnika je prečišćeni tekst koji je projekat sastavio iz primjeraka Uprave; tekst zakona je neslužbeni prečišćeni tekst Skupštine. Nalaz je pronađen u MH-1813, a formalizovan u MH-2213. Nezavisna provjera provedena je u MH-2406: druga formalizacija, izrađena bez prve, odabrala je isto tumačenje na istim osnovama (dva objekta prijedloga 'za'; 'poslovne' se slaže samo sa 'zabave'; tač. 1 izričito pošteđuje poslovnu upotrebu) i dokazuje isti sukob pod istim uslovima (Pravilnik čl. 63 st. 1 tač. a do d, nema druge zabrane iz čl. 32). Ona također napominje da je pravilniku potrebna riječ 'samo' da bi suzio riječ iz zakona, a dokazuje i to da prema drugom tumačenju ništa nije u sukobu (disjoint_if_narrow). Razlike su samo u formi: odbijeni iznos umjesto da ili ne, te dozvola iz pravilnika zapisana za svaku nabavku koja nije za zabavu. Nalaz i dalje počiva na tom tumačenju zakona."
+ }
+}

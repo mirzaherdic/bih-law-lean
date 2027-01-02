@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3979",
+ "source": {
+  "title": "369d943e329e734b",
+  "explanation": "97ea972d1d4a1baf",
+  "rejected_reason": "ad5c81f867f38c86"
+ },
+ "text": {
+  "title": "Individualni plan podrške za dijete s teškoćama u Unsko-sanskom kantonu: izrađuje se najkasnije šest mjeseci nakon upisa u registar (Pedagoški standardi i normativi za osnovno obrazovanje čl. 37 st. 1 tač. c) naspram izdaje se tek nakon najmanje šest mjeseci procjene (čl. 35 st. 3)",
+  "explanation": "Adresat: stručno tijelo koje procjenjuje dijete. Plan mora biti izrađen do kraja šestog mjeseca nakon registracije, a smije se izdati tek nakon šest mjeseci procjene. Primjer: dijete je registrovano 1. marta, a procjena počinje 1. aprila; plan mora biti izrađen do 1. septembra, kada je proteklo pet mjeseci procjene. Ako procjena počne na dan registracije, ta dva pravila ostavljaju samo jedan dan. Dvojbe: (1) 'izrada' i 'izdavanje' mogu biti dva koraka, plan izrađen na vrijeme, a izdat kasnije; tada se oba pravila mogu ispoštovati, iako je plan dovršen prije procjene na kojoj se zasniva; (2) procjena započeta prije registracije izbjegava sukob; čl. 37 st. 1 navodi prvo registraciju (tač. a), a procjenu nakon nje (tač. b). Trag: documentation/leads/mh-3020-usk-education.md.",
+  "rejected_reason": "Dokazano u Leanu (MH-3213): BihLaw.Findings.Bih3979.not_genuine. Dva odvojena razloga. (1) Za izradu plana ('izrada', čl. 37 st. 1 tač. c) postoji najkasniji dan, a za njegovo izdavanje ('izdaju', čl. 35 st. 3) najraniji: plan koji je izrađen na vrijeme i izdat nakon što je proteklo šest mjeseci procjene ispunjava oba pravila. (2) Čak i kao jedna radnja, ta se pravila mogu ispuniti (no_collision_single_act), jer procjena ne počinje nakon upisa u registar: prema aktu Pravilnik o procjeni, praćenju i upućivanju djece s teškoćama ili invaliditetom (Službeni glasnik Unsko-sanskog kantona 13/25), o radu istog tijela, ona počinje kada stručnjak prvi put otkrije rizik, nakon čega obavještava to tijelo (čl. 4), a registar se naziva evidencijom djece 'koja su u procesu procjene' (čl. 30). Dakle, na kraju šestog mjeseca nakon upisa proteklo je najmanje šest mjeseci procjene. Oboje su zaključci izvedeni iz teksta, a ne iz neke izričite odredbe. Za sukob su potrebni jedna radnja i procjena koja počinje nakon upisa (conflict_if_single_act_and_late_start). Pravilnik ponavlja oba pravila (čl. 21 st. 3, čl. 24 st. 1 tač. 3); i tu važe isti razlozi. Uvršten je u korpus nakon što je kandidat pronađen."
+ }
+}

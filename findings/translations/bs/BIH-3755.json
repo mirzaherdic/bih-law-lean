@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3755",
+ "source": {
+  "title": "dddb216e516dc82e",
+  "explanation": "908dff2c4116bb66",
+  "rejected_reason": "13a998edb1c37a74",
+  "defect.condition.0": "d09f382b628d8b73",
+  "defect.why_unsatisfiable.0": "9841f131ddc93642"
+ },
+ "text": {
+  "title": "Ustavno pitanje koje Ustavnom sudu Federacije postavlja Sud za ljudska prava (Zakon o postupku pred Ustavnim sudom FBiH čl. 36, 39 st. 2): odredbe o tom sudu prestale su se primjenjivati (Ustav Federacije BiH čl. IX.11e), a pitanje mogu postaviti samo Vrhovni sud i kantonalni sudovi (čl. IV.C.10 st. 4)",
+  "explanation": "Pronađeno u MH-2357 (documentation/leads/mh-2357-constitutions.md). Samo se za granu 'Суд за људска права' tvrdi da je mrtva; pravilo i dalje važi za druga dva suda. Zakon još uvijek imenuje sud čiji je ustavni osnov prestao tri mjeseca nakon usvajanja amandmana, a čl. 36 zakona ponavlja taj naziv kod sadržaja zahtjeva. Ustav više ne dozvoljava takvom sudu da postavi pitanje. Praktični učinak: nikakav osim zastarjele riječi. Dvojba: uslov nije ispunjiv zbog Ustava, a ne zato što riječi pravila protivrječe jedne drugima; sesija dokazivanja treba odlučiti da li to odgovara uskom značenju mrtvog pravila. Sesija potvrđivanja (MH-2476): odbačeno.",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-2476): BihLaw.Findings.Bih3755.not_dead. Čl. 39 st. 2 je jedno pravilo s jednom posljedicom, a njegova tri suda povezana su veznikom 'или', tako da pitanje Vrhovnog suda ili kantonalnog suda ispunjava njegove uslove. Samo tačka 'Суд за људска права' danas nema nijedan slučaj primjene (item_alone_empty), a njeno brisanje ništa ne mijenja (item_adds_nothing): to je zastarjela riječ, prisutna i u čl. 36, a ne nedostatak pravila. Razlog nije to što tačka nije ispunjiva zbog drugog akta: uslov koji svoj sadržaj preuzima iz drugog akta može pravilo učiniti mrtvim (potvrđeni BIH-0578 i BIH-0881).",
+  "defect.condition.0": "Суд за људска права",
+  "defect.why_unsatisfiable.0": "Za ovu granu potrebno je pitanje koje postavi Sud za ljudska prava Federacije. Ustavne odredbe o tom sudu prestale su se primjenjivati (čl. IX.11e), a čl. IV.C.10 st. 4 dozvoljava samo Vrhovnom sudu i kantonalnom sudu da postave pitanje, tako da od tog suda ne može doći nijedno pitanje."
+ }
+}

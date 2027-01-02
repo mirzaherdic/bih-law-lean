@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2693",
+ "source": {
+  "title": "91a5936f0f1146c9",
+  "explanation": "f1dd30cddbf7bbc6"
+ },
+ "text": {
+  "title": "Supruga bez djece, mlađa od 45 godina, umrlog ratnog vojnog invalida koji je imao dodatak za njegu i pomoć: porodična invalidnina od 43 % osnovice, odnosno 20 % uz penziju (FBiH Zakon o pravima branilaca čl. 21 st. 7) naspram 50 % invalidovog vlastitog primanja (čl. 21a st. 2)",
+  "explanation": "Ko: općinski organ koji utvrđuje porodičnu invalidninu i supruga stara 40 godina, bez djece, sposobna za rad i bez prihoda, čiji je suprug bio invalid s dodatkom za njegu. Čl. 21 st. 7 (70/07) daje joj 43 % od osnovice, bez obzira na uzrok smrti. Čl. 21a st. 2 (29/22), također bez obzira na uzrok, daje joj polovinu njegovog vlastitog primanja: 50 % od osnovice za I grupu, 36,5 % za II grupu, 27,5 % za III grupu, 21,5 % za IV grupu. Ni za jednu grupu iznos nije isti (always_collide). Ako ona ima vlastitu penziju, prva odredba daje 20 % od osnovice, a druga i dalje polovinu njegovog primanja (collide_with_pension). Prednost: riječ je o jednom aktu, pa ih datumi ne rangiraju; čl. 21 st. 7 obuhvata i supruge muškog spola i bračne drugove poginulih boraca, a čl. 21a st. 2 supruge invalida bez dodatka za njegu i supruge s djecom, tako da nijedna odredba nije u cijelosti uža, ni kada se st. 7 svede na svoje riječi o umrlim invalidima (conflict_invalids_part: supruzi muškog spola, supruge koje rade). Dokazan jednom u MH-3076. Dvojbe: (1) ako se porede samo za supruge o kojima govori čl. 21a st. 2, čl. 21 st. 7 je uže pravilo (dodatak za njegu, bez djece, sposobna za rad) i ima prednost (settled_if_compared_for_wives); nikakve riječi ne određuju kako se te dvije odredbe trebaju porediti; (2) čl. 21a st. 2 kaže 'može ostvariti' i može predstavljati ponuđenu mogućnost pored čl. 21: tada ona bira i ništa nije u sukobu (no_conflict_if_choice). Nijedan od ta dva člana to ne kaže. Tekst: zakon je prečišćen u okviru projekta od 33/04 i svih izmjena do 6/26 i nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1608-veterans-law.md."
+ }
+}

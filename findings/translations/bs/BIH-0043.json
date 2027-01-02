@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0043",
+ "source": {
+  "title": "30fadae0c5852ec5",
+  "explanation": "2308843dd06c22a1",
+  "rejected_reason": "625cdbbc72c0b245"
+ },
+ "text": {
+  "title": "Neplaćena novčana kazna radi prisile: prijedlog Poreskoj upravi za prinudnu naplatu (čl. 269 st. 5, 50/10) naspram sudskog izvršenja novčanih obaveza (čl. 260 st. 2) i novčanih kazni koje izvršavaju organi nadležni za novčane kazne (čl. 266 st. 1)",
+  "explanation": "Novčana kazna radi prisile iz čl. 269 izriče se zaključkom i predstavlja novčanu obavezu; odredbe o izvršenju rješenja primjenjuju se na zaključke (čl. 256 st. 5), a novčane obaveze izvršavaju sudovi (čl. 260 st. 2), dok novčane kazne iz ovog akta izvršavaju 'organi nadležni za izvršavanje novčanih kazni' (čl. 266 st. 1), a čl. 269 st. 5 (50/10 čl. 30) upućuje neplaćenu novčanu kaznu radi prisile Poreskoj upravi na prinudnu naplatu. Tekst: ručno pripremljen prečišćeni tekst zakona RS iz korpusa (stranica službenog glasila 13/02 s primijenjenim 87/07, 50/10 i 66/18, scripts/corpus/rs_zoup.py), a ne službeni prečišćeni tekst; RS ne numeriše stavove, pa je 'st. N' N-ti stav (corpus/README.md). MH-407: korpus sada bilježi ovaj akt na ćirilici, onako kako ga štampa službeno glasilo (stranice 13/02 su ćirilično izdanje), pod naslovom 'Закон о општем управном поступку'; citati normi preslovljeni su slovo po slovo i s njim ih upoređuje scripts/check_findings.py, dok su riječi citirane u ovom objašnjenju latinična transliteracija koju je korpus sadržavao u vrijeme kada je ono napisano.",
+  "rejected_reason": "Dokazano u Leanu (MH-272): BihLaw.Findings.Bih0043.settled_260 (riješeno: čl. 269 st. 5 ima prednost nad čl. 260 st. 2 po osnovu specialis) i settled_266 (nad čl. 266 st. 1); collide_260 pokazuje sukob s nadležnošću sudova, a collide_266 sukob s čl. 266 st. 1 uz pretpostavku da organi nadležni za novčane kazne nisu Poreska uprava. Slučajevi su sadržani jedan u drugom: novčana kazna radi prisile iz čl. 269 st. 3 jeste novčana kazna izrečena po ovom aktu (čl. 266 st. 1), koja je novčana obaveza (čl. 260 st. 2), pa je čl. 269 st. 5 strogo uži od obje te odredbe, unutar istog akta; to što je uveden s 50/10 nema nikakvu ulogu (jedan prečišćeni akt). Moguće je i da imenuje upravo onaj organ na koji upućuje čl. 266 st. 1 (zakon RS o izvršavanju novčanih kazni nije u korpusu)."
+ }
+}

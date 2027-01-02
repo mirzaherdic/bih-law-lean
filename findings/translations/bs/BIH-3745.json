@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3745",
+ "source": {
+  "title": "01d1bc16def08e1e",
+  "explanation": "91dc66947967c1ec",
+  "rejected_reason": "54f40ad0122b3663"
+ },
+ "text": {
+  "title": "Stranac primljen u državljanstvo bez odricanja od ranijeg državljanstva jer to nije dozvoljeno ili se ne može razumno tražiti: postaje dvojni državljanin bez bilateralnog sporazuma (Zakon o državljanstvu BiH čl. 9 st. 1 tač. f, čl. 10 st. 1 tač. b) naspram dvojnog državljanstva samo kada postoji sporazum koji je odobrila Parlamentarna skupština (Ustav BiH čl. I st. 7 tač. d)",
+  "explanation": "Adresat: organ koji odlučuje o prijemu u državljanstvo i novi državljanin. Slučaj: stranac čija država ne dozvoljava svojim državljanima da se odreknu državljanstva i nema sporazum s Bosnom i Hercegovinom. Zakon dozvoljava da ta osoba postane državljanin BiH i zadrži drugo državljanstvo; Ustav kaže da državljani BiH mogu imati drugo državljanstvo na osnovu sporazuma, a čl. 4 istog zakona to ponavlja. Od toga da li je to zabrana kada sporazum ne postoji zavisio je ishod slučaja: odluka Ustavnog suda U 9/11 govori protiv toga (vidjeti razlog odbacivanja). Pronađeno u MH-2357 (documentation/leads/mh-2357-constitutions.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2475): BihLaw.Findings.Bih3745.not_genuine. Za sukob je potrebno da čl. I st. 7 tač. d zabranjuje drugo državljanstvo kada sporazum ne postoji. Ustavni sud BiH tumačio ga je drugačije u odluci U 9/11 od 23. septembra 2011. (https://www.ustavnisud.ba/uploads/odluke/_bs/U-9-11-457661.pdf, pročitano za potrebe ovog pitanja, nije u corpus/): tač. d 'nigdje ne propisuje' da se državljani BiH s drugim državljanstvom moraju njega odreći ako ne postoji sporazum (§ 35), a takvi uslovi ne izražavaju volju ustavotvorca (§ 37). Dakle, tač. d dozvoljava dvojno državljanstvo na osnovu sporazuma i ne nalaže nikakvo odricanje kada ga nema, a zakon samo propisuje kada se odricanje ne zahtijeva. Ovo je izvedeni zaključak: Sud je odlučivao o zadržavanju državljanstva BiH (raniji čl. 17 i 39 zakona), prije svega za osobe koje su ga imale od rođenja, a ne o prijemu u državljanstvo. Ako bi se tač. d tumačila doslovno kao zabrana kada sporazum ne postoji, bila bi u sukobu sa zakonom (control conflict_if_ban)."
+ }
+}

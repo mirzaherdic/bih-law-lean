@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3875",
+ "source": {
+  "title": "e1483e401aa669d4",
+  "explanation": "17ac6ef77da789bc",
+  "rejected_reason": "81627842842eac69"
+ },
+ "text": {
+  "title": "Žalba protiv rješenja kojim je izrečena kazna zatvora zajedno s novčanom kaznom do 3.000 KM: sudija pojedinac (RS Zakon o prekršajima čl. 213 st. 2) naspram vijeća od trojice (čl. 213 st. 3)",
+  "explanation": "Ko: drugostepeni sud. Primjer: rješenje kojim je izrečeno 20 dana zatvora i novčana kazna od 500 KM (čl. 39 st. 1 dozvoljava oboje zajedno, čl. 48 st. 2 tač. 3 za više prekršaja). Njime je izrečena novčana kazna do 3.000 KM (st. 2: sudija pojedinac) i zatvor (st. 3: vijeće). Nijedan uslov ne sadrži drugi. Pronađeno pretragom pragova (BihLaw.Discovery.RsPrekrsaji213, genuine_c213_2_c213_3). Dvojba: tumačen prema svojoj svrsi, st. 2 znači rješenja kojima je izrečena samo novčana kazna; čl. 112 st. 1 postavlja sudiju pojedinca kao pravilo, a vijeće kao izuzetak, što također upućuje na vijeće. Tekst: tekstovi Skupštine ručno prečišćeni u corpus/, nisu službeni. Pronađeno u MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "rejected_reason": "Sam akt to rješava, što je dokazano u Leanu (MH-2594): BihLaw.Findings.Bih3875.not_genuine. Prema čl. 112 st. 1 sudija pojedinac sudi u prvom i drugom stepenu 'osim u slučajevima predviđenim ovim zakonom, kada odlučuje vijeće', a prema st. 2 vijeće odlučuje u slučajevima koje zakon propisuje. Čl. 213 st. 3 propisuje vijeće za svako rješenje kojim je izrečen zatvor, pa rješenje sa zatvorom i malom novčanom kaznom izuzima iz čl. 213 st. 2, koji predstavlja slučaj sudije pojedinca i ne kaže da se primjenjuje uprkos tome. Ovo je zaključak izveden posredno: klauzula se nalazi u čl. 112, a ne u čl. 213 st. 2. St. 2 zadržava rješenja kojima je izrečena samo mala novčana kazna (single_keeps_cases). Tumačena bez čl. 112, ta dva stava bila bi u sukobu (conflict_without_112)."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "BIH-1693",
+ "source": {
+  "title": "704afc4b157710ef",
+  "explanation": "701daab56a49d61c",
+  "defect.domain.0": "963d405553808ffb",
+  "defect.situation.0": "7b2fdd8470f5fe96",
+  "defect.searched.0": "96d93f0e68ad47bc",
+  "defect.searched.1": "29dcdcc6bfbad2d8",
+  "defect.searched.2": "67a79b4dd676eebe",
+  "defect.searched.3": "9049ceeade0a62ad",
+  "defect.not_discretion.0": "1b030ef96554d269"
+ },
+ "text": {
+  "title": "Kategorija vozačke dozvole za automobil B kategorije s prikolicom preko 750 kg kada skup vozila prelazi 3.500 kg: izvan BE, C1E i pravila o lakoj prikolici (državni Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 5, 14 i 17)",
+  "explanation": "Automobil najveće dozvoljene mase 2.500 kg (prazan 1.900 kg) vuče kamp-prikolicu od 1.500 kg: zajedno 4.000 kg. Prikolica nije laka (preko 750 kg), pa je B sa st. 17 ne obuhvata; BE završava na 3.500 kg za skup vozila; C1E i CE zahtijevaju vučno vozilo kategorije C1 ili C. Isto važi za prikolicu težu od praznog automobila. Nijedna kategorija ne obuhvata taj skup vozila. Dvojba: ograničenja iz st. 5 mogu se tumačiti kao zabrana težih skupova vozila za sve, što predstavlja ishod; ali st. 5 samo razvrstava vozila, a tehnička ograničenja za vuču nalaze se na drugom mjestu (čl. 81 st. 2). Tekst: nezvanični prečišćeni tekst Parlamentarne skupštine (juli 2026). Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "defect.domain.0": "razvrstavanje motornih vozila i skupova vozila u kategorije vozačke dozvole",
+  "defect.situation.0": "vozač s dozvolom BE kategorije treba vući kamp-prikolicu od 1.500 kg automobilom najveće dozvoljene mase 2.500 kg (1.900 kg prazan), zajedno 4.000 kg",
+  "defect.searched.0": "čl. 185 st. 1–22 (sve kategorije i potkategorije te prava imalaca)",
+  "defect.searched.1": "čl. 184, 184a, 186 i 172 (uslovi za vozačku dozvolu i pravo na upravljanje vozilom)",
+  "defect.searched.2": "čl. 9 (definicije vrsta vozila)",
+  "defect.searched.3": "akti iz corpus/state i corpus/fbih koji navode 3.500 kg: to čini samo ovaj zakon; ministarski pravilnik o vozačkim dozvolama nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Kategorije su propisane zakonom, a čl. 172 st. 1 zahtijeva dozvolu 'odgovarajuća kategorija'; nijedna odredba ne dopušta organu da izabere ili uspostavi kategoriju, a za ova vozila ne postoji preostala (rezidualna) kategorija."
+ }
+}

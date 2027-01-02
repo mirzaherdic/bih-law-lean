@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1513",
+ "source": {
+  "title": "5a7fb0b1df355ec0",
+  "explanation": "01fee6221d2bb478",
+  "rejected_reason": "fa041e662a801c6f"
+ },
+ "text": {
+  "title": "Šta rješenje kantonalnog inspektora u Zapadnohercegovačkom kantonu mora sadržavati o žalbi: uvijek da ona ne odlaže izvršenje (Zakon o inspekcijama čl. 142 st. 2 tač. e) naspram toga da žalba odlaže izvršenje osim ako zakonom nije drugačije određeno (čl. 152 st. 3)",
+  "explanation": "Pronađeno u MH-1036 (documentation/leads/mh-1036-zzh-inspections.md). Adresati: inspektor koji piše rješenje i subjekt koji mora znati da li mora odmah postupiti po njemu. Primjer: inspektor naredi trgovini da otkloni manji nedostatak u roku od 20 dana; nijedna odredba ne isključuje suspenzivno dejstvo. Prema čl. 152 st. 3 blagovremena žalba odlaže izvršenje; prema čl. 142 st. 2 tač. e u dispozitivu mora stajati da ga ne odlaže. Inspektor mora ili napisati nešto neistinito ili izostaviti obavezni element. Dvojbe: (1) tač. e je možda namijenjena samo slučajevima u kojima žalba ne odlaže izvršenje, kako sugerira tač. i ('kad žalba ne odlaže'); njen tekst ne sadrži takav uslov; (2) sama tač. e mogla bi biti ono 'drugačije određeno' iz čl. 152 st. 3, ali tada se st. 3 nikada ne bi primjenjivao, a čl. 141 st. 7 i 141a st. 4, koji navode slučajeve bez odlaganja izvršenja, bili bi nepotrebni. Čl. 142 uređuje sadržaj, a čl. 152 dejstvo, tako da nijedan od njih nije posebna odredba. Tekst: corpus/canton-zapadnohercegovacki/zakon-o-inspekcijama-zupanije-zapadnohercegovacke.",
+  "rejected_reason": "Odbačen u MH-1062, dokazano u BihLaw.Findings.Bih1513 (not_genuine). Čl. 142 st. 2 tač. e govori o tome šta rješenje sadrži, a čl. 152 st. 3 o tome kakvo dejstvo ima žalba; oni se mogu sukobiti samo ako rečenica u dispozitivu proizvodi dejstvo. Ako se tač. e tumači bez uslova, ona svakom rješenju o mjerama oduzima suspenzivno dejstvo žalbe; tada sam ovaj zakon određuje drugačije, a čl. 152 st. 3 ustupa prema vlastitim riječima, 'ako ovim ili posebnim zakonom nije drugačije određeno' (theorem settled; ista klauzula kao u BIH-0455). Ako se tumači zajedno s tač. i ('kad žalba ne odlaže izvršenje rješenja'), ta rečenica pripada samo rješenjima kod kojih suspenzivno dejstvo isključuje neka druga odredba (čl. 141 st. 7, 141a st. 4 i druge), i ta dva pravila nikada ne uređuju istu žalbu (no_collision_whereExcluded). Drugo tumačenje je bolje, jer se prema prvom čl. 152 st. 3 nikada ne bi primjenjivao. Ako se tekst tač. e primjenjuje sam za sebe, unošenje te rečenice u slučaju kada žalba odlaže izvršenje bilo bi neistinito, što je nedostatak u izradi propisa, ali čl. 152 st. 3 ne govori o tome šta rješenje sadrži, pa inspektor može udovoljiti objema odredbama."
+ }
+}

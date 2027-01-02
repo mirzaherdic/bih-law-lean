@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1944",
+ "source": {
+  "title": "1086942be1639511",
+  "explanation": "7d46d389b6aa0baa",
+  "rejected_reason": "b4cfff6d75195f44",
+  "defect.situation.0": "61918a81891f25fc",
+  "defect.why_impossible.0": "50a0d74ad682a8de"
+ },
+ "text": {
+  "title": "Ponovno sticanje državljanstva nakon otpusta: rješenje o njegovom prestanku ne smije biti starije od šest mjeseci (pravilnik o državljanstvu FBiH 85/16 čl. 38 st. 2), iako je podnosiocu zahtjeva prije podnošenja zahtjeva potreban privremeni boravak od godinu dana (FBiH Zakon o državljanstvu čl. 13)",
+  "explanation": "Odbačeno u MH-1402 (vidjeti rejected_reason); kandidat kako je zabilježen: Žena je 2015 otpuštena iz državljanstva, vratila se 2023 i nakon privremenog boravka od godinu dana podnosi zahtjev za njegovo ponovno sticanje. Mora priložiti rješenje kojim joj je državljanstvo prestalo. Odobrenje boravka kao stranac mogla je dobiti tek nakon tog rješenja, pa je ono, kada protekne godina dana, uvijek starije od šest mjeseci; nijedan priloženi dokument, osim izvoda iz matičnih knjiga, ne smije biti stariji. Isto pravilo pogađa i pravosnažno rješenje o usvojenju (čl. 20) ako se zahtjev ne podnese u roku od šest mjeseci. Dvojbe: (1) čl. 38 st. 1 dopušta ovjerenu kopiju, a starost bi se mogla računati od ovjere; st. 2 govori o dokumentaciji, a kopija dokazuje samo da se tekst slaže sa starim rješenjem; (2) moguće je da je ograničenje namijenjeno samo uvjerenjima o promjenjivom činjeničnom stanju; jedini izričito navedeni izuzetak je izuzetak za izvode iz matičnih knjiga; (3) podnosilac zahtjeva sa stalnim boravkom nema godinu čekanja, ali će i tu rješenje u stvarnosti biti staro. Tekst: pravilnik je 85/16 sa 38/22 i 26/25; zakon o državljanstvu je 34/16 (nije pronađen nijedan akt o izmjenama). Pronađeno u MH-1056 (documentation/leads/mh-1056-register-rulebooks.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-1402): BihLaw.Findings.Bih1944.not_defect (¬ ImpossibleDuty). Ograničenje iz čl. 38 st. 2 odnosi se na 'dokumentacija iz stava (1)', a st. 1 kaže da je to original ili ovjereni prijepis. Ovjereni prijepis je zaseban dokument, sačinjen na dan ovjere, pa podnosilac zahtjeva prilaže svjež prijepis starog rješenja i time ispunjava obavezu. I samom pravilniku potrebno je ovo tumačenje: pod istim ograničenjem on traži uvjerenja o završenom školovanju (čl. 24 st. 1 tač. c, putem čl. 29 st. 1 tač. d), koja se izdaju jednom i gotovo su uvijek stara više godina. Obaveza bi bila nemoguća samo ako bi se uzimala starost akta koji se prepisuje (impossible_if_age_of_act), a tekst to ne kaže. Na pravosnažno rješenje o usvojenju (čl. 20), navedeno u kandidatu, odgovor je isti.",
+  "defect.situation.0": "osoba koja je prije više godina otpuštena iz državljanstva podnosi zahtjev za njegovo ponovno sticanje nakon privremenog boravka od godinu dana, kako to zahtijeva čl. 13 zakona",
+  "defect.why_impossible.0": "rješenje kojim je državljanstvo prestalo mora se priložiti (čl. 29 st. 1 tač. c) i ne smije biti starije od šest mjeseci, ali godina boravka kao stranac može početi teći tek nakon tog rješenja, pa je ono na dan podnošenja zahtjeva staro više od godinu dana; rješenje o ranijem otpustu donosi se jednom i ne može se ponovo izdati"
+ }
+}

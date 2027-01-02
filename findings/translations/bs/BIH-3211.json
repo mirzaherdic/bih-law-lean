@@ -1,0 +1,21 @@
+{
+ "id": "BIH-3211",
+ "source": {
+  "title": "d940d886a81ec0e8",
+  "explanation": "2c5e038f477c6430",
+  "defect.domain.0": "30bb76def5232657",
+  "defect.situation.0": "09b6b0f2a3e9b5ce",
+  "defect.searched.0": "e9c3726c23646219",
+  "defect.searched.1": "93758889d2b9bd44",
+  "defect.not_discretion.0": "b492444d214f4428"
+ },
+ "text": {
+  "title": "Prekršaj s osnovicom za sankciju od tačno 1.000 KM: nije ni lakši ('manja od 1.000 KM') ni teži ('veća od 1.000 KM') za nepodnesene prijave i neosnovano ostvarene povrate (Zakon o postupku indirektnog oporezivanja čl. 116 st. 3, čl. 117 st. 3), pa novčana kazna nije propisana",
+  "explanation": "Ko: poreski obveznici i Uprava. Nalaz su dali rasporedi zpio-116-3 i zpio-117-3 (checkGaps: jedna vrijednost, 1.000 KM; isto i kada se računa u feninzima); zpio-115-3 nema prazninu, jer čl. 115 kaže 'do 1.000 KM'. Razred određuje novčanu kaznu (50 % naspram 100 do 150 % osnovice, st. 4 svakog od tih članova), pa za osnovicu od 1.000,00 KM novčana kazna nije propisana. To je MH-1809 ostavio ovom predmetu. Dvojbe: (1) jedan tačan iznos, rijedak u praksi; (2) čl. 115 upućuje na to da se mislilo na lakši razred, a dvojba ide u korist počinioca, ali se sankcija ne smije utvrditi analogijom. Praznina nema predikat dokaza i ostaje kandidat. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "defect.domain.0": "svaki prekršaj iz čl. 116 st. 1 (i čl. 117 st. 1) bez okolnosti iz tač. c: st. 3 ga svrstava u neki razred",
+  "defect.situation.0": "Trgovac nije podnio prijavu za jedan mjesec; porez koji je trebalo prijaviti iznosi 1.000,00 KM; nema prikrivanja ni lažnih dokumenata.",
+  "defect.searched.0": "Zakon o postupku indirektnog oporezivanja čl. 103 do 128, u cijelosti: nema rezidualnog razreda",
+  "defect.searched.1": "rasporedi zpio-115-3, zpio-116-3 i zpio-117-3 (scripts/discovery/schedules/)",
+  "defect.not_discretion.0": "Razred proizlazi isključivo iz iznosa; čl. 111 dozvoljava Upravi da odmjeri novčanu kaznu unutar razreda, a ne da bira razred."
+ }
+}

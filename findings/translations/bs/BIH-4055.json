@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4055",
+ "source": {
+  "title": "0c1b93bd43e1c5b8",
+  "explanation": "2aa8b9eed54cac6c",
+  "open_terms.0.decided_by": "4864559c5487e02e",
+  "open_terms.0.why": "423958a7ba5f96a1"
+ },
+ "text": {
+  "title": "Ročište za oduzimanje imovine protiv optuženog koji je zbog duševne bolesti nesposoban učestvovati, u Republici Srpskoj: održava se u njegovom odsustvu, a sud utvrđuje da je učinio protivpravno djelo (Zakon o oduzimanju imovine čl. 32 st. 5, čl. 33 st. 1) naspram toga da se optuženom ne može suditi u odsustvu (Ustav Republike Srpske čl. 18 st. 3)",
+  "explanation": "Formalizovano i dokazano u MH-3546 (BihLaw.Findings.Bih4055.conflict : GenuineConflict). Ko: sud. Primjer: nakon što je potvrđena optužnica za pranje novca, optuženi je duševno obolio i nalazi se u poznatoj klinici; tužilac traži oduzimanje imovine prema čl. 31; sud utvrdi da to lice nije sposobno učestvovati. Čl. 32 st. 5 nalaže da se ročište održi u njegovom odsustvu, a čl. 33 nalaže da sud na njemu utvrdi da je to lice učinilo protivpravno djelo i njime steklo imovinu te da mu naloži da je preda. Ustav zabranjuje da se optuženom sudi u odsustvu (čl. 18 st. 3) i dopušta da zakon to dozvoli samo za onoga ko nije dostupan sudu (st. 4). Isto pitanje kod obaveznog psihijatrijskog liječenja je BIH-3761. Dvojbe i kako su riješene. (1) Da li lice koje je previše bolesno da bi učestvovalo 'nije dostupan sudu' jeste otvoreni pojam i pretpostavka teoreme, kao u BIH-3761; ako nije dostupno, st. 4 pokriva zakon (no_collision_if_unavailable). (2) Glavna dvojba, teža nego u BIH-3761: krivični postupak miruje, a ovo ročište završava rješenjem o imovini i protivpravnom djelu, a ne presudom, pa to možda uopće nije suđenje ('suditi'); tada ništa nije u sukobu (no_collision_if_guilt_only). Nije prihvaćeno: sud utvrđuje da li je optuženi učinio djelo za koje se optužuje, lice mora imati branioca (čl. 30 st. 4), a žalba slijedi pravila za žalbu protiv presude (čl. 34 st. 2). Ovo je izvođenje zaključka; nijedna odredba to ne rješava. (3) Čl. 30 obuhvata i osumnjičenog; Ustav govori o optuženom, pa je potvrđena optužnica (Zakon o krivičnom postupku čl. 20 tač. b) uslov (no_collision_if_suspect). (4) Obavezna odbrana ublažava povredu, ali ne čini lice prisutnim. Slučaj lica koje se ne može pronaći (čl. 35) potpada pod st. 4 i za njega se sukob ne tvrdi. Prednost: isti pravni poredak; Ustav je iznad zakona (čl. 108 st. 1) i on je norma koju treba primijeniti (constitution_prevails), što ne otklanja nedostatak zakona. Trag: documentation/leads/mh-2890-rs-confiscation-corruption.md.",
+  "open_terms.0.decided_by": "sud koji održava ročište i Ustavni sud Republike Srpske",
+  "open_terms.0.why": "ni Ustav ni zakon ne kažu da li je lice čije je boravište poznato, ali koje je previše bolesno da bi učestvovalo, dostupno sudu"
+ }
+}

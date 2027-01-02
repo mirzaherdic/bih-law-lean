@@ -1,0 +1,11 @@
+{
+ "id": "BIH-2850",
+ "source": {
+  "title": "56724aa84c446705",
+  "explanation": "9efcc0ca17df62ab"
+ },
+ "text": {
+  "title": "Novčana kazna za registrovano pravno lice koje ne prijavi štetni organizam (državni Zakon o zaštiti zdravlja bilja): 4.000 do 80.000 KM (čl. 84 st. 1 tač. h) ili 2.500 KM na licu mjesta (čl. 85 st. 1 tač. a)",
+  "explanation": "Na koga se odnosi: na inspektora i sud koji kažnjavaju privredno društvo koje je obavezno biti u registru i koje je vlasnik biljaka. Primjer: rasadnik ne obavijesti inspektora o iznenadnoj pojavi organizma s Liste I. A. Jednim prešućivanjem krši se čl. 22 st. 1 tač. e (kazna od 4.000 do 80.000 KM, čl. 84) i čl. 6 st. 2 (kazna od 2.500 KM na licu mjesta, čl. 85). Nijedan iznos nije i jedno i drugo, pa je vrsta sada duty_conflict. Prednost: unutar jednog akta; čl. 84 u vezi s čl. 22 uži je po licu, a čl. 85 u vezi s čl. 6 po organizmu (nove i iznenadne pojave organizama s liste), i nijedan ne navodi drugi. Dokazan jednom (MH-2012). Tumačenja na kojima nalaz počiva, sve sami zaključci: (1) Kazna na licu mjesta je samostalna kazna, a ne način naplate one druge: čl. 85 utvrđuje vlastiti iznos za vlastitu listu, nijedna odredba nije navedena na obje liste, a prema čl. 81 tač. 17 inspektor takve kazne izriče 'za slučajeve određene ovim zakonom'. (2) Jedan prekršaj: isto lice, isto propuštanje i ista pojava, jedna obaveza propisana dvaput, tako da čl. 21 državnog Zakona o prekršajima nema šta spojiti. Ako je bilo koje od ovih tumačenja pogrešno, svaki iznos obavezuje samo za vlastitu kaznu i ništa nije u sukobu (no_collision_if_each_binds_its_own). (3) Registrovana lica i dalje podliježu čl. 6: čl. 22 navodi njihove obaveze 'između ostalog' (drugo tumačenje je no_collision_if_registered_left_out). (4) 'Pojava štetnih organizama' u čl. 22 je klasa i poredi se kao cjelina; kada bi se poredili samo organizmi s liste, čl. 84 bio bi lex specialis i imao bi prednost (settled_if_listed_alone). U primjeru nema olakšavajućih okolnosti. Razlikuju se i iznosi za odgovorno lice (čl. 84 st. 2: od 1.500 KM; čl. 85 st. 2: 850 KM). Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md)."
+ }
+}

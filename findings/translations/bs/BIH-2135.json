@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2135",
+ "source": {
+  "title": "06a2d1f2d0fce522",
+  "explanation": "7b75e54a5be0653f",
+  "rejected_reason": "fdf2219efbc630fd",
+  "defect.situation.0": "76670308005bf2e9",
+  "defect.why_impossible.0": "dc2f1ad5c46a1c05"
+ },
+ "text": {
+  "title": "Zahtjev za porodiljska prava i prava u vezi s brigom o djetetu iz čl. 148 do 161 koji se mora podnijeti u roku od 60 dana od rođenja (Zakon o socijalnoj zaštiti Kantona Sarajevo, čl. 167 st. 1): nemoguć za oca čije pravo nastaje tek kasnije, kada majka umre, napusti dijete ili se zaposli (čl. 159 st. 2)",
+  "explanation": "Čl. 167 st. 1 obuhvata sva prava iz čl. 148 do 161 i računa rok od rođenja. Više tih prava nastaje, ili može nastati, nakon isteka 60 dana: pravo oca iz čl. 159 st. 2 (smrt majke, njeno napuštanje djeteta, njeno zaposlenje, 'i u drugim opravdanim slučajevima'), pomoć majci u trajanju od 45 dana nakon smrti djeteta (čl. 159 st. 1) i naknada za rad s polovinom punog radnog vremena dok dijete ne navrši tri godine (čl. 153), koji slijedi nakon godine odsustva (čl. 151). Primjer je otac, jer mu je potreban vlastiti zahtjev. Pomoć traje najduže do godinu dana nakon rođenja (čl. 156 st. 3), pa je slučaj unutar tog perioda. Isti je oblik kao kod potvrđenog BIH-0143. Posljedica i glavna dvojba: st. 2 dopušta da se kod zakašnjelog zahtjeva pravo računa od prvog dana mjeseca u kojem je zahtjev podnesen, tako da se pravo ne gubi, a st. 1 se može tumačiti ne kao obaveza, nego samo kao uslov za isplatu od rođenja; tada nalaz otpada. Ostale dvojbe: (2) da li otac preuzima majčin zahtjev umjesto da podnese vlastiti: zakon o tome ne govori ništa, a gdje želi da se pravo ostvari bez zahtjeva, to i kaže (čl. 153 st. 2, 'bez podnošenja zahtjeva'); (3) zahtjev podnesen unaprijed, za pravo koje još ne postoji, ne računa se kao ispunjenje obaveze. Tekst: prečišćeni tekst 38/14 s izmjenama do 13/25 primijenjenim u korpusu, a ne službeni prečišćeni tekst današnje verzije. Pronađeno u MH-1563 (documentation/leads/mh-1563-ks-social-protection.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-1576): BihLaw.Findings.Bih2135.not_defect (¬ ImpossibleDuty), pri čemu se čl. 167 st. 2 tumači zajedno sa st. 1. St. 2 dopušta zahtjev podnesen nakon isteka 60 dana i kaže šta on donosi: pravo teče od prvog dana mjeseca u kojem je zahtjev podnesen. Nijedna odredba ne odbija zakašnjeli zahtjev niti za njega propisuje novčanu kaznu (čl. 173 i 175 ga ne navode). Dakle, član traži zahtjev, a rok od 60 dana odlučuje samo o tome od kada pravo teče. Otac čije pravo nastane smrću majke tada podnosi zahtjev, i ako ga podnese u mjesecu u kojem mu pravo nastane, ne gubi ništa. Obaveza bi bila nemoguća samo kada bi se st. 1 tumačio sam (impossible_if_alone). Za razliku od BIH-0143, gdje nijedna odredba nije dopuštala zakašnjelu odluku, a iza roka je stajala novčana kazna.",
+  "defect.situation.0": "nezaposlena majka prima dodatnu pomoć; ona umire u petom mjesecu nakon rođenja, a nezaposleni otac želi preuzeti pomoć",
+  "defect.why_impossible.0": "pravo oca nastaje smrću majke (čl. 159 st. 2), oko 150 dana nakon rođenja, dok čl. 167 st. 1 nalaže da se zahtjev za to pravo podnese u roku od 60 dana od rođenja; nijedan zahtjev podnesen nakon nastanka prava nije blagovremen"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3926",
+ "source": {
+  "title": "452e94c832e5a0f8",
+  "explanation": "16db87d303b6f214",
+  "defect.purpose.0": "37478f3fee6870da",
+  "defect.situation.0": "36f622e487e1df05",
+  "defect.why_inverted.0": "7315c6103ee857ab"
+ },
+ "text": {
+  "title": "Obrađivač policijskog, tužilačkog ili zatvorskog organa nakon okončanja usluge: briše podatke i kopije osim ako NIJEDAN zakon ne nalaže njihovo čuvanje (državni Zakon o zaštiti ličnih podataka čl. 78 st. 2 tač. d); jedna negacija previše, suprotno svrsi iz čl. 2",
+  "explanation": "Na koga se odnosi: na osobe čije podatke obrađivač drži za organ nadležan za krivična djela, krivične sankcije ili javnu sigurnost, te na tog obrađivača. Po okončanju usluge, ugovorom se mora predvidjeti da obrađivač izbriše ili vrati podatke i izbriše kopije, 'osim ako u skladu s nekom zakonskom odredbom ne postoji obaveza' njihovog čuvanja. Čitan onako kako je napisan, izuzetak obuhvata redovni slučaj (nijedan zakon ne traži da se podaci čuvaju), pa obrađivač ne mora brisati, a obaveza brisanja ostaje za slučaj u kojem zakon nalaže čuvanje. Ista odredba za sve ostale kontrolore (čl. 30 st. 4 tač. g) sročena je ispravno. Svrha je zaštita podataka o osobama (čl. 2); čuvanje ne duže nego što je potrebno jeste načelo iz istog dijela zakona (čl. 60 st. 1 tač. e). Dvojbe: (1) 'osim ako … ne' ponekad se upotrebljava s ekspletivnom negacijom, i organ će odredbu čitati u namjeravanom smislu; nalaz se odnosi na tekst kako je napisan. (2) Čl. 60 st. 1 tač. e i dalje obavezuje organ, tako da podaci nisu ostavljeni bez ikakvog ograničenja. MH-1424 uporedio je riječi s PDF-om službenog glasila. Ova vrsta nema predikat za dokazivanje, pa ovo ostaje kandidat. Pronađeno u MH-108 (documentation/leads/mh-108-data-protection.md).",
+  "defect.purpose.0": "a posebno njihovo pravo na zaštitu ličnih podataka",
+  "defect.situation.0": "Privatna firma pohranjivala je snimke za policijski organ. Usluga se okončava, a nijedan zakon ne nalaže da se snimci čuvaju.",
+  "defect.why_inverted.0": "izuzetak iz čl. 78 st. 2 tač. d ispunjen je upravo onda kada nijedan zakon ne nalaže čuvanje, pa obaveza brisanja otpada tamo gdje brisanje štiti osobu, a ostaje samo tamo gdje zakon nalaže da se podaci čuvaju"
+ }
+}

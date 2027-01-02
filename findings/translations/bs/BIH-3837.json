@@ -1,0 +1,21 @@
+{
+ "id": "BIH-3837",
+ "source": {
+  "title": "554fdbaa181294be",
+  "explanation": "e1455377a6214cbf",
+  "defect.domain.0": "edcc5d845f0e0873",
+  "defect.situation.0": "01d7a3fa4eea82a4",
+  "defect.searched.0": "b499f2a70636217d",
+  "defect.searched.1": "66034f246ee39f4d",
+  "defect.not_discretion.0": "c90cd52972e841fa"
+ },
+ "text": {
+  "title": "Porez u RS na prihod kvalifikovanog investitora iz inostranstva: nije propisan iznos za prijavljeni dohodak preko 30.000.000 KM do 40.000.000 KM (Zakon o porezu na dohodak čl. 44)",
+  "explanation": "Ko: kvalifikovani investitor (čl. 43) koji prijavi prihod iz inostranstva od 35.000.000 KM. T. 4 završava se na 30.000.000, t. 5 počinje preko 40.000.000; svaki drugi stepen počinje tamo gdje prethodni završava. Raspored za otkrivanje rs-zpd-44 pronalazi rupu od 30.000.001 KM i nikakvo preklapanje. Dvojbe: vjerovatno je u t. 5 štamparska greška umjesto 'preko 30.000.000 KM', pa bi poreski organ mogao naplatiti 700.000 KM; ali porez se duguje samo na osnovu zakona, a tekst ne propisuje nikakav iznos. Korišten je tekst iz corpus/; kasnija ispravka u službenom glasilu nije pronađena. Praznina nema predikat dokaza i ostaje kandidat. Pronađeno u MH-77 (documentation/leads/mh-77-tax.md).",
+  "defect.domain.0": "godišnji porez u apsolutnom iznosu na svaki prijavljeni prihod kvalifikovanog investitora iz inostranstva (čl. 44: 'plaća se godišnje u apsolutnom iznosu, i to za prijavljeni godišnji dohodak u iznosu')",
+  "defect.situation.0": "Kvalifikovani investitor za godinu prijavi prihod iz inostranstva od 35.000.000 KM.",
+  "defect.searched.0": "Zakon o porezu na dohodak, pročitan u cijelosti: čl. 4 st. 4 upućuje prihod iz inostranstva na posebne odredbe; čl. 43 do 45 jedini su o kvalifikovanom investitoru i ne propisuju nikakav drugi iznos",
+  "defect.searched.1": "raspored za otkrivanje rs-zpd-44: praznina od 30.000.001 KM, bez preklapanja",
+  "defect.not_discretion.0": "Iznosi su apsolutni i utvrđeni zakonom; čl. 44 nijednom organu ne ostavlja izbor iznosa."
+ }
+}

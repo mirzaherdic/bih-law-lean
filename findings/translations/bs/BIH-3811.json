@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3811",
+ "source": {
+  "title": "214dac4f2de40eeb",
+  "explanation": "ea767038843b1fe8",
+  "rejected_reason": "6b8bc0a8ee57b846",
+  "defect.condition.0": "dd519c236d31bf35",
+  "defect.why_unsatisfiable.0": "92fed2de31966002"
+ },
+ "text": {
+  "title": "Nejednaka zastupljenost spolova u javnim tijelima smatra se diskriminacijom (državni Zakon o ravnopravnosti spolova čl. 20 st. 3), ali je zastupljenost već ravnopravna kada je 'jedan od spolova' zastupljen sa najmanje 40 % (st. 2), a jedan od dva spola uvijek čini najmanje polovinu",
+  "explanation": "Na koga se odnosi: na javna tijela, stranke i javna preduzeća te na svakoga ko ih tuži zbog sastava nekog tijela. Prema st. 2 spolovi su ravnopravno zastupljeni kada je jedan od njih zastupljen sa najmanje 40 %. Članovi svakog tijela su muškarci i žene, pa brojniji spol ima najmanje 50 %: odbor od sedam muškaraca i nijedne žene doslovno ispunjava st. 2, jer muškarci imaju 100 %. Situacija iz st. 3 tada nikada ne nastaje. Sigurno se mislilo na najmanje 40 % manje zastupljenog spola. Dvojbe za sesiju potvrđivanja: (1) sud može 'jedan od spolova' tumačiti u tom smislu, polazeći od cilja čl. 20 i od čl. 9 tač. b (jednako prisutni); pravilo tada ostaje živo, a manjkava je samo formulacija. Izborni zakon koristi iste riječi u tom smislu: čl. 4.19 st. 3 u nastavku govori o manje zastupljenom spolu, a čl. 2.19 st. 13 propisuje jednu trećinu za odbor od tri člana; (2) tijelo koje uopće nema članova ostavljeno je po strani. Nalaz o obavezi za tijela od tri člana počiva na drugom tumačenju st. 2: riječ je o alternativama. Tekst: službeni prečišćeni tekst 32/10. Pronađeno u MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-2482): BihLaw.Findings.Bih3811.live (¬ DeadRule). 'Jedan od spolova' u čl. 20 st. 2 tumači se kao svaki od spolova, dakle i manje zastupljeni; odbor od sedam muškaraca i nijedne žene tada potpada pod st. 3. Na to upućuju i sami tekstovi: čl. 20 st. 1 traži zastupljenost oba spola, st. 3 i 4 pretpostavljaju da ona može izostati i nalažu posebne mjere, a čl. 9 tač. b govori o tome da su oba spola jednako prisutna. Izborni zakon koristi iste riječi: čl. 4.19 st. 3 u nastavku govori o manje zastupljenom spolu, a čl. 2.14 st. 1 primjenjuje ovaj zakon na izborne komisije, osim na one od tri člana, kod kojih je dovoljna jedna trećina. Taj izuzetak ima svrhu samo ako se 40 % traži za manje zastupljeni spol, jer prema doslovnom tumačenju svako tijelo to već ispunjava (literal_always). Ovo je zaključak izveden iz tekstova, a ne definicija. Prema doslovnom tumačenju st. 3 bio bi mrtvo slovo (dead_if_literal). Ono što preostaje jeste loša formulacija.",
+  "defect.condition.0": "ne postoji ravnopravna zastupljenost iz stava (2) ovog člana",
+  "defect.why_unsatisfiable.0": "svaki član pripada jednom od dva spola, pa udjeli zajedno iznose 100 % i jedan od njih je najmanje 50 %; tada jedan od spolova ima najmanje 40 % i prema st. 2 zastupljenost je ravnopravna"
+ }
+}

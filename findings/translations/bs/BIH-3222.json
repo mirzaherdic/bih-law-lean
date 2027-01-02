@@ -1,0 +1,11 @@
+{
+ "id": "BIH-3222",
+ "source": {
+  "title": "98d68d6e10e2d37d",
+  "explanation": "df8388bee7f438f6"
+ },
+ "text": {
+  "title": "Kupac na dražbi zaplijenjene imovine koji ostatak cijene plati nakon 5 dana (nekretnine: 15), ali unutar 5 (15) radnih dana: prekasno (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 71 st. 5, čl. 70 st. 2 tač. h) naspram na vrijeme prema pozivu na uplatu (čl. 73 st. 8 tač. b)",
+  "explanation": "Dokazano u MH-2215 na jednom iznesenom tumačenju čl. 73 st. 8 tač. b, dok drugo ne dovodi do sukoba (niže); nezavisna provjera je na čekanju. Na koga se odnosi: kupci na dražbama koje održava Komisija Uprave. Primjer: Komisija prodaje na dražbi neopterećen stan (čl. 78 st. 2) u četvrtak 5 novembra 2026, a kupac uplati razliku u utorak 24 novembra, 19. dana i 13. radnog dana. Po čl. 71 st. 5 u vezi s čl. 70 st. 2 tač. h (koji računa od dana dražbe) rok je istekao u petak 20 novembra. Nakon dražbe predsjednik Komisije zahtijeva uplatu, uz upozorenje da se polog gubi ako se ona ne izvrši u narednih '5, odnosno 15 radnih dana' (čl. 73 st. 8 tač. b): po tom računanju kupac je uplatio na vrijeme. Za automobil prodat istog dana i plaćen u srijedu 11 novembra (6. dan, 4. radni dan) vrijedi isto (conflict_movable). Jedan pravilnik, isti kupci, nijedna odredba o prednosti: nijedno pravilo ne rješava pitanje (unsettled_within_act). Tumačenja: (1) 'dana' su kalendarski dani, jer pravilnik piše 'radnih dana' tamo gdje na njih misli; (2) 'radnih' bi se moglo odnositi samo na 15: tada kod pokretne imovine nema sukoba (no_collision_movable_calendar), a kod nekretnina ga i dalje ima, pa je teorema dokazana za obje mogućnosti; (3) otvoreno: poziv određuje rok za plaćanje (prihvaćeno tumačenje: to je jedini poziv koji kupac dobija i u njemu je naveden jedan rok, a čl. 70 st. 2 tač. e i h vežu gubitak pologa za obavezu plaćanja i njen rok), ili samo odgađa gubitak pologa, tako da kupac koji plati 19. dana kasni, ali zadržava polog; tada ništa nije u sukobu (no_collision_if_sanction_only). Tekst ne isključuje drugo tumačenje. Zakon o postupku prinudne naplate indirektnih poreza ne određuje rok za plaćanje (čl. 16 st. 1). Isti par brojeva dana u čl. 26 i 28 ovog pravilnika predstavlja potvrđeni BIH-0509. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md)."
+ }
+}

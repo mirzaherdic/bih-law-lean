@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3687",
+ "source": {
+  "title": "4437ff7871415a28",
+  "explanation": "295746cbcfc1c4b1",
+  "rejected_reason": "28a17938887c92d5"
+ },
+ "text": {
+  "title": "Stečaj u FBiH: izvještajno ročište ne smije se održati prije ispitnog ročišta niti 15 dana od njega (Zakon o stečaju čl. 106 st. 2) naspram toga da se oba ročišta mogu održati istovremeno (čl. 106 st. 5)",
+  "explanation": "Ko: stečajni sudija, koji oba ročišta zakazuje u rješenju o otvaranju postupka, i povjerioci (sudovi u FBiH). Primjer: sudija zakaže ispitno i izvještajno ročište za isti sat 10. marta. Čl. 106 st. 5 to dozvoljava; prema st. 2 izvještajno ročište ne smije se održati prije ispitnog ročišta niti 15 dana od njega, pa je najraniji dan 25. mart. Prednost: jedan član, jedan datum, nijedan ne upućuje na drugi. Dvojbe: (1) st. 5 može se tumačiti kao izuzetak od st. 2 za jednostavne predmete, ali on ne propisuje nikakav uslov, pa bi takvim tumačenjem st. 2 ostao bez dejstva; (2) \"niti 15 dana od\" loše je formulisano i može se tumačiti kao rok u kojem se izvještajno ročište mora održati, a tada zajedničko ročište zadovoljava taj dio i ujedno nije \"prije\" ispitnog ročišta, čime sukob otpada. Paralelni zakon druge teritorije (FBiH, Brčko) ima isti tekst i vlastiti nalaz; oni se međusobno ne porede. Pronađeno u MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "rejected_reason": "Riješeno unutar člana, dokazano u Leanu (MH-2446): BihLaw.Findings.Bih3687.not_genuine (riješeno). St. 2 se uzima u smislu koji ide u prilog nalazu: nema izvještajnog ročišta prije ispitnog ročišta niti u 15 dana nakon njega. Spojeno ročište (st. 5) jedan je slučaj tog zatvorenog vremena, pa je st. 5 uže pravilo i ima prednost. Kada bi st. 2 važio i tu, st. 5 se nikada ni na šta ne bi primjenjivao (st5_never_usable_otherwise); ako se tumači kao izuzetak od njega, oba zadržavaju primjenu, jer odvojeno izvještajno ročište u roku od 15 dana nakon ispitnog ročišta ostaje zabranjeno (st2_keeps_a_use). Stoga dvojba zabilježena pri pretrazi, da bi izuzetak ostavio st. 2 bez dejstva, ne stoji. Zakon isti par ponovo gradi u čl. 226: ročište o planu 'ne smije se održati prije ispitnog ročišta' (st. 1), a ta dva 'mogu se spojiti' (st. 2). To da je st. 5 izuzetak zaključak je izveden tumačenjem, a ne izričita odredba; kada bi se čitali jedan uz drugi, ta dva pravila bi bila u sukobu (conflict_if_side_by_side). Ako je 'niti 15 dana od' umjesto toga rok, spojeno ročište ispunjava st. 2 i ništa nije u sukobu (no_collision_if_time_limit). Zakoni FBiH i Brčkog imaju isti tekst i o njima se odlučuje jednako (BIH-3687, 3691)."
+ }
+}

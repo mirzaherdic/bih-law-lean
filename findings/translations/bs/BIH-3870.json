@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3870",
+ "source": {
+  "title": "27cc4879e1077ea2",
+  "explanation": "02c1dcdea9906fb3",
+  "rejected_reason": "b256a685ed556e8b"
+ },
+ "text": {
+  "title": "Zaštitna mjera u uslovnoj osudi: ne izvršava se tokom roka provjeravanja (Zakon o prekršajima RS čl. 55 st. 1) naspram izvršava se (čl. 55 st. 3)",
+  "explanation": "Ko: organ koji izvršava mjeru i vozač ili trgovac kojeg ona pogađa. Primjer: uslovna osuda koja sadrži zabranu upravljanja motornim vozilom u trajanju od tri mjeseca. Prema st. 1 sud utvrđuje mjeru i određuje da se ona neće izvršiti ako uslov ne bude prekršen; prema st. 3 zaštitne mjere izrečene uz uslovnu osudu izvršavaju se. St. 3 je za ove mjere širok koliko i st. 1, pa ako se tumači kao izuzetak, od riječi 'zaštitnu mjeru' u st. 1 ne ostaje ništa. Dvojba: mjera 'utvrđena' u okviru osude (odgođena) može se razlikovati od one 'izrečene uz' nju (koja se izvršava); zakon ne kaže kako sud bira. Čl. 57 st. 3 mjeru iz opozvane osude tretira samo kao 'utvrđenu', a čl. 60 st. 2 predviđa mjere izrečene 'uz' uslovnu osudu. Tekst: tekstovi Narodne skupštine ručno objedinjeni u corpus/, nisu službeni. Pronađeno u MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "rejected_reason": "Nema sukoba prema usvojenom tumačenju, što je dokazano u Leanu (MH-103): BihLaw.Findings.Bih3870.not_genuine. Čl. 55 st. 1 odnosi se na mjeru koju sud samo utvrđuje ('utvrđuje') i odgađa; čl. 57 st. 3 takvu mjeru nakon opozivanja uzima kao 'već utvrđenu' i tek tada ona biva izrečena. St. 3 odnosi se na mjeru izrečenu ('izrečene') pored uslovne osude, prema čl. 60 st. 2. Prva se ne izvršava dok se uslov poštuje, druga se izvršava, i svaka odredba zadržava svoju primjenu. To je zaključak izveden iz glagola: akt ne kaže kada sud treba postupiti na jedan, a kada na drugi način. Glagoli se ne razdvajaju svugdje: čl. 57 st. 6 govori o izvršenju 'izrečene kazne' iz opozvane osude. Tumačenja koja nisu usvojena: ako je svaka mjera u uslovnoj osudi 'izrečena uz' nju, sukob je stvaran (conflict_if_same_measure) i nalaz bi trebalo ponovo otvoriti; ako je st. 3 izuzetak od st. 1 kao cjeline, on ima prednost (settled_if_exception), ali riječi st. 1 o mjerama ne bi imale nikakvu primjenu."
+ }
+}

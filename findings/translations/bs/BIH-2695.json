@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2695",
+ "source": {
+  "title": "4293d10cf4366c1e",
+  "explanation": "cf16900484bbfb84",
+  "rejected_reason": "909400012f095daa"
+ },
+ "text": {
+  "title": "Oba roditelja neoženjenog poginulog branioca od kojih svaki ima druge prihode: porodična naknada od 50 % osnovice (FBiH Zakon o pravima branilaca čl. 22 st. 2) naspram 15 % (čl. 22 st. 4)",
+  "explanation": "Ko: općinski organ koji određuje naknadu ocu i majci s penzijama čiji je neoženjeni sin poginuo. Čl. 22 st. 2 daje 50 % osnovice za roditelje neoženjenog branioca i ne postavlja nikakvo pitanje o prihodima. St. 4 daje 15 % za oba roditelja 'koji imaju druge mjesečne prihode' i, za razliku od st. 3 i 5, ne kaže da je branilac bio oženjen. Pronađeno pretragom rasporeda fbih-zpb-22 (BihLaw.Discovery.FbihZpb22.genuine_c22_2_c22_4). Prednost: unutar jednog akta; uslovi se ukrštaju (st. 2 obuhvata roditelje bez prihoda, st. 4 roditelje oženjenog branioca), pa nijedno pravilo ne rješava sukob. Dvojba, i to snažna: st. 4 slijedi iza st. 3, o jednom roditelju oženjenog branioca koji ima prihode, i moguće je da se na njega nadovezuje, kao što se st. 6 nadovezuje na st. 5 izričitim upućivanjem; st. 4 nema takvo upućivanje. Prema tom tumačenju nema sukoba. U sesiji potvrđivanja treba dokazati oba tumačenja. Tekst: zakon je prečišćen u okviru projekta, polazeći od broja 33/04 i uz sve izmjene do 6/26, i nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1608-veterans-law.md.",
+  "rejected_reason": "Nijedni roditelji nisu obuhvaćeni objema odredbama, što je dokazano u Leanu (MH-3076): BihLaw.Findings.Bih2695.not_genuine. Čl. 22 st. 4 nadovezuje se na st. 3 i govori o roditeljima oženjenog borca. Član je građen u parovima, jedan roditelj pa oba (st. 1 i 2, 3 i 4, 5 i 6); o prihodu pita samo u parovima o oženjenom borcu; a st. 7 neke od njegovih roditelja, izuzetno, upućuje na st. 1 i 2, pravila za roditelje neoženjenog borca. Prema vlastitom tekstu, st. 4 bi dvama roditeljima neoženjenog borca dao 15 % zajedno, dok jedan od njih sam s istim prihodom ima 43 % prema st. 1 (two_would_get_less_than_one). Ovo je zaključak izveden tumačenjem: st. 4 ne ponavlja 'ženjenog' i ne upućuje unazad kao što to čini st. 6. Ako bi se tumačio tako da obuhvata svakog poginulog borca, bio bi u sukobu sa st. 2 (conflict_if_any_veteran)."
+ }
+}

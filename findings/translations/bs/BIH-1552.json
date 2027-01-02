@@ -1,0 +1,25 @@
+{
+ "id": "BIH-1552",
+ "source": {
+  "title": "7301aa4b60cc108c",
+  "explanation": "4978ba7191ffd64b",
+  "defect.domain.0": "acef8dff70f4f02f",
+  "defect.situation.0": "7891fc308a719c01",
+  "defect.searched.0": "6952c6398ae0d99f",
+  "defect.searched.1": "8c2e08975ca08847",
+  "defect.searched.2": "e00a09c0986c6266",
+  "defect.searched.3": "520c46e62152fbfe",
+  "defect.not_discretion.0": "644ea3451aed7397"
+ },
+ "text": {
+  "title": "Koeficijent za plaću gradskog pravobranioca Orašja i zamjenika: upućeno na kantonalni zakon o plaćama (ŽP Zakon o pravobraniteljstvu čl. 33 st. 2), čija tabela navodi samo kantonalne i općinske pravobranioce (Zakon o plaćama i naknadama u tijelima vlasti čl. 11)",
+  "explanation": "Utvrđeno u MH-1073. Propisom 11/25 pravobranilaštvo Orašja pretvoreno je u gradsko (čl. 6, 9), gradski pravobranilac stavljen je uz općinskog kroz cijeli zakon, a istim zakonom koeficijenti svih pravobranilaca upućeni su na kantonalni zakon o plaćama (čl. 33 st. 2). Zakon o plaćama iz 2023. godine, posljednji put izmijenjen sa 2/25, poznaje kantonalnog pravobranioca (14,50), općinskog pravobranioca (14,00) i njihove zamjenike (12,50; 12,00). Nijedan red ne odnosi se na gradskog pravobranioca. Dvojbe: (1) 'općinski pravobranitelj' može se tumačiti tako da obuhvata pravobranioca jedinice lokalne samouprave bez obzira na njen naziv, jer je riječ o istom uredu koji je do 2025. bio općinski; tada je koeficijent 14,00 i 12,00 i nema praznine. Zakonodavac je, međutim, smatrao potrebnim da u zakonu o pravobranilaštvu svugdje napiše 'gradski/općinski'. (2) Korpus sadrži zakon o plaćama sa 2/25; kasniji brojevi službenog glasila provjereni su onako kako navodi njegova datoteka meta.json. (3) Pitanje da li kanton uopće smije odrediti koeficijent predmet je BIH-1549. Ostale odredbe o plaći općinskih pravobranilaca (čl. 9 st. 8, 13–18, 20) na isti način izostavljaju gradskog pravobranioca; to je evidentirano jednom, ovdje. Ozbiljnost je niska: jedan pravobranilac i zamjenik, a tumačenje iz dvojbe (1) lako se nameće. Tekst zakona o pravobranilaštvu: 4/21 s primijenjenim 11/25 u korpusu (nema službenog prečišćenog teksta).",
+  "defect.domain.0": "koeficijent za plaću svakog pravobranioca i zamjenika prema zakonu, za koji čl. 33 st. 2 kaže da je uređen kantonalnim zakonom o plaćama",
+  "defect.situation.0": "gradski pravobranilac Orašja, ili zamjenik, otkad je 11/25 ured pretvorio u gradski (na snazi 13. 9. 2025)",
+  "defect.searched.0": "ŽP Zakon o pravobraniteljstvu čl. 1–42, uključujući zakon o izmjenama 11/25 čl. 1–9: nema pravila da riječi zakona o plaćama za općinske pravobranioce obuhvataju i gradskog",
+  "defect.searched.1": "ŽP Zakon o plaćama i naknadama u tijelima vlasti čl. 1–50 sa 2/25: svugdje 'općinski pravobranitelj' (čl. 1, 2, 3, 5, 7, 9, 9a, 11, 13–18, 20), nema gradskog pravobranioca niti rezidualnog reda u čl. 11",
+  "defect.searched.2": "FBiH 45/10 čl. 9, 60: određuje koeficijent samo za federalnog pravobranioca, a ostale prepušta kantonalnim zakonima i odlukama vijeća",
+  "defect.searched.3": "ŽP Zakon o državnim službenicima i namještenicima čl. 6 st. 2: status općinskih pravobranilaca upućuje na druge zakone",
+  "defect.not_discretion.0": "zakon o plaćama sam utvrđuje svaki koeficijent u tabeli i nikome ne daje ovlaštenje da ga odredi; od 11/25 čl. 33 st. 2 više to ne prepušta odluci"
+ }
+}

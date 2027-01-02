@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1700",
+ "source": {
+  "title": "2073617ca8d31b81",
+  "explanation": "ede0adf3430816ba",
+  "rejected_reason": "86a39ce8ef6196bc"
+ },
+ "text": {
+  "title": "Lična karta nakon promjene imena: zamjena se mora zatražiti u roku od 15 dana, pod prijetnjom novčane kazne i poništenja promjene (FBiH Zakon o ličnom imenu čl. 17 st. 3–4, 22 tač. 2) naspram u roku od 60 dana (državni Zakon o ličnoj karti čl. 15 st. 2)",
+  "explanation": "Odbačen u MH-1250 (vidjeti rejected_reason). Razmatrani slučaj: novo prezime neke osobe upisano je u matičnu knjigu i ta osoba 40. dana zatraži novu ličnu kartu. Državni zakon daje rok od 60 dana, pa je zahtjev blagovremen; prema zakonu FBiH osoba se kažnjava novčanom kaznom od 300 do 1.000 KM, a kantonalno ministarstvo poništava promjenu imena (čl. 17 st. 4). Osoba je mogla ispoštovati oba zakona da je zahtjev podnijela u roku od 15 dana. Oba roka računaju se od upisa, kojim se ime stiče (zakon o ličnom imenu čl. 3 st. 1); rezultat ne zavisi od toga. Tekst: tekst zakona iz korpusa; stavovi se broje prema redoslijedu. Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1250): BihLaw.Findings.Bih1700.not_genuine (no_collision). Oba člana obavezuju istu osobu da zamjenu lične karte zatraži najkasnije do određenog dana; zahtjev podnesen u roku od 15 dana ispunjava oba u svakoj situaciji. Državni član formulisan je kao obaveza ('dužan je da podnese zahtjev … u roku od 60 dana'), a rok za izvršenje obaveze nije dozvola da se on u cijelosti iskoristi nasuprot kraćem roku (BIH-0133, BIH-0845). Ništa u državnom zakonu ne kaže da imalac smije čekati do 60. dana niti da nijedan drugi zakon ne smije tražiti da se zahtjev podnese ranije; čl. 15 st. 5 uređuje samo to do kada važi stara lična karta. Novčana kazna i poništenje iz čl. 17 st. 4 i 22 tač. 2 posljedice su propuštanja roka koji propisuje sam zakon o ličnom imenu, što državni zakon ne zabranjuje. Kada bi se rok od 60 dana tumačio kao sloboda, ta dva propisa bila bi u sukobu (conflict_if_permission). Da li Federacija smije skratiti rok iz državnog zakona koji uređuje zamjenu lične karte pitanje je nadležnosti, o kojem ovaj dokaz ne odlučuje."
+ }
+}

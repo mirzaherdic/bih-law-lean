@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2006",
+ "source": {
+  "title": "584012b3362a22c7",
+  "explanation": "6344c96de28ebb28",
+  "rejected_reason": "3201babf344061e2"
+ },
+ "text": {
+  "title": "Kreditna sposobnost preduzeća sa Z-scoreom od 2,4 do ispod 2,7: 'Granična' uz osnovnu stopu +10% naspram 'Loša' uz +20% (pravilnik o garancijama, Prilog 2, Član 3)",
+  "explanation": "Ko: tijelo koje određuje premiju rizika i preduzeće koje traži garanciju. Primjer: javno preduzeće sa Z = 2,5. Red 'Granična' obuhvata od 2,4 do ispod 2,7 i daje osnovnu stopu +10%; red 'Loša' obuhvata od 1,8 do ispod 2,7 i daje +20%. Oba važe za isti rezultat, a premija se razlikuje. Ostale granice u tabeli nadovezuju se bez preklapanja, pa je gornja granica reda 'Loša' vjerovatno trebala biti 2,4. Dvojba za sesiju potvrđivanja: 'Granična' se u cijelosti nalazi unutar reda 'Loša', pa se uži red može uzeti kao posebno pravilo; protiv toga govori to što se klase jedne tabele trebaju međusobno isključivati, a ne biti pravilo i njegov izuzetak. Matrica koja slijedi nema red za 'Graničnu' (zaseban kandidat iz MH-1090). Pronađeno u MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "rejected_reason": "Riješeno primjenom lex specialis, dokazano u Leanu (MH-1440): BihLaw.Findings.Bih2006.settled (Settled granicna losa) i not_genuine. Redovi se preklapaju od 2,4 do ispod 2,7 (collide), ali svaki rezultat reda 'Granična' (2,4 ≤ Z < 2,7) jeste rezultat reda 'Loša' (1,8 ≤ Z < 2,7), a obrnuto ne važi, i to u jednoj tabeli jednog akta bez ijedne odredbe o prednosti, pa 'Granična' ima prednost. Rezultat je onaj na koji tabela upućuje: redu 'Loša' ostaje od 1,8 do ispod 2,4 (losa_left_with), klase se nadovezuju kao i ostali redovi, a u suprotnom se 'Granična' nikada ne bi primijenila. Gornja granica 2,7 reda 'Loša' je omaška u izradi teksta. Nedostajući red matrice za 'Graničnu' je BIH-2007 i on se ne dira."
+ }
+}

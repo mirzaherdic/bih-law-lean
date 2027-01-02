@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3422",
+ "source": {
+  "title": "1354b3b1bb47a6ab",
+  "explanation": "a6af907f96de183e",
+  "rejected_reason": "c545296d1a8cc587"
+ },
+ "text": {
+  "title": "Trošak uništenja robe ustupljene državi čiji uvoznik nije dostupan: državi ne smije nastati nikakav trošak (Zakon o carinskoj politici BiH čl. 201 st. 5) naspram trošak snosi carinski organ (čl. 270 st. 2)",
+  "explanation": "Ko: carinski organ, organ države. Primjer: uvoznik ustupi stranu hranu državi (čl. 200 tač. c); hrana se zatim pokaže neupotrebljivom iz zdravstvenih razloga i mora se uništiti (čl. 270 st. 1), a uvoznik je u međuvremenu likvidiran i nije dostupan. Čl. 201 st. 5: uništenje ili ustupanje robe ne smije prouzrokovati nikakav trošak državi. Čl. 270 st. 2: trošak uništenja snosi carinski organ. Zaplijenjena ili oduzeta roba nije obuhvaćena sukobom, jer čl. 201 govori o robi koju imalac uništava ili ustupa. Dvojba: čl. 270 st. 2 može se tumačiti kao posebno pravilo za robu koja je već u vlasništvu države i čiji vlasnik nedostaje, pri čemu se čl. 201 st. 5 odnosi samo na radnje uništenja i ustupanja koje imalac preduzima kao carinski dopušteno postupanje; čl. 201 st. 5 može značiti i samo to da se trošak najprije naplaćuje od imaoca. Tekst ne navodi izuzetak ni u jednom od ta dva člana, a kasniji trošak ipak proizlazi iz ustupanja robe. Tekst: 58/15 kako je objavljen, bez izmjena; primjenjuje se od 1. 8. 2022 (čl. 279 st. 1). Pronađeno u MH-2237 (documentation/leads/mh-2237-customs-policy-law.md).",
+  "rejected_reason": "Riješeno pravilom lex specialis u korist čl. 270 st. 2, dokazano u Leanu (MH-2411): BihLaw.Findings.Bih3422.settled i not_genuine. Čl. 201 st. 5 je opće pravilo za ustupljenu i uništenu robu; čl. 270 st. 2 odnosi se na robu iz čl. 269 koja se ne može prodati ili upotrijebiti i propisuje ko plaća kada su vlasnik i uvoznik nepoznati ili nisu dostupni. Popis iz čl. 269 st. 1 (zaplijenjena, ustupljena, oduzeta) navodi različite činjenice, koje se porede jedna po jedna (docs/method/conflicts.md), a ustupljena roba koja se ne može prodati ili upotrijebiti strogo je uži pojam od ustupljene robe. Ako čl. 201 st. 5 obuhvata svako uništenje, i cijeli popis je uži (settled_whole_list); ako obuhvata samo trošak same radnje ustupanja ili uništenja koju preduzima imalac, ništa nije u sukobu (no_collision_if_holders_act). Samo ako bi čl. 201 bio ograničen na ono što imalac ustupa ili uništava, a čl. 270 se poredio kao jedan popis, uslovi bi se ukrštali i sukob bi bio stvaran (conflict_if_list_whole)."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3734",
+ "source": {
+  "title": "dc03d397d024d5c7",
+  "explanation": "a292a3d02f44f362",
+  "rejected_reason": "1224b20d996856b1"
+ },
+ "text": {
+  "title": "Radnik u RS koji ne ispunjava posebne zdravstvene uslove radnog mjesta s povećanim rizikom: nema osnova za otkaz (Zakon o zaštiti na radu čl. 43 st. 4) naspram otkaza zbog nedostatka sposobnosti potrebnih za rad (Zakon o radu čl. 179 st. 1 tač. 1)",
+  "explanation": "Ko: poslodavac i radnik na radnom mjestu s povećanim rizikom. Primjer: periodičnim pregledom utvrdi se da rukovalac dizalicom više ne ispunjava posebne zdravstvene uslove, pisano upozorenje i rok za poboljšanje su protekli, a poslodavac nema drugi odgovarajući posao. Zakon o radu tada dozvoljava otkaz zbog nedostatka potrebnih sposobnosti; zakon o zaštiti na radu propisuje da ta nesposobnost ne može biti razlog za otkaz. Prednost: isti pravni poredak i isti rang; pravilo o zaštiti na radu je posebno i ranije (1/08), pravilo o radu opće i kasnije (1/16), pa ta dva načela upućuju na suprotne strane. Dvojbe: (1) 'sposobnosti' u čl. 179 mogu značiti vještinu, a ne zdravlje, a upozorenje iz čl. 181 više odgovara vještini; tada ništa nije u sukobu; (2) za smanjenu radnu sposobnost koju utvrdi nadležni organ postoji posebno pravilo, čl. 117 st. 3, koje također završava otkazom, ali to je drugačije činjenično utvrđenje; (3) ako je pravilo o zaštiti na radu samo jedno od više područja primjene koja se ukrštaju, prednost ima kasniji zakon. Zapis: documentation/leads/mh-2356-strike-safety-disputes.md.",
+  "rejected_reason": "Nema stvarnog sukoba, dokazano u Leanu (MH-2471): BihLaw.Findings.Bih3734.not_genuine. Čl. 1 st. 1 zakona o radu uređuje radni odnos 'ako posebnim zakonima nije drugačije određeno'. Zakon o zaštiti na radu je takav zakon, a njegov čl. 43 st. 4 je strogo uži, pa zabrana otkaza opstaje kao izuzetak od čl. 179. Da ta klauzula ostavlja prostor i za ovo starije pravilo jeste zaključak izveden tumačenjem, kao i kod čl. 344 st. 1 zakona RS o stvarnim pravima (BIH-3619, 3620). Bez te klauzule sukob bi bio stvaran (genuine_without_clause). Ako 'sposobnosti' znače vještinu, a ne zdravlje, na šta upućuju upozorenje i vrijeme za poboljšanje iz čl. 181, također ništa nije u sukobu (no_collision_if_not_health)."
+ }
+}

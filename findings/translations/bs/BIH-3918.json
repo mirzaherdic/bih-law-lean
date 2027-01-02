@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3918",
+ "source": {
+  "title": "fb2fcb50b3af0694",
+  "explanation": "2abba36260a62af3",
+  "rejected_reason": "b10ee85dd4f206b0",
+  "defect.situation.0": "4b80acb2ffbdd10f",
+  "defect.why_impossible.0": "524c64f2b8b25872"
+ },
+ "text": {
+  "title": "Otvoreno dioničko društvo u RS koje istovremeno smanjuje kapital ispod minimuma i povećava ga: odluke su ništave ako se ne upišu u roku od 120 dana (Закон о привредним друштвима čl. 265 st. 3), ali prethodno moraju proteći dvije objave u razmaku od 30 dana i 90 dana za povjerioce (čl. 259 st. 1, 2, 261 st. 2)",
+  "explanation": "Adresat: društvo (njegov upravni odbor). Odluka donesena na dan 0 može biti objavljena u dnevnim novinama najranije na dan 1; druga objava slijedi 30 dana kasnije (dan 31); povjerioci mogu zahtijevati obezbjeđenje 90 dana nakon nje (dan 121). Upis je zabranjen dok se njihovi zahtjevi ne namire, a mora se izvršiti do dana 120. Svaki drugi korak (obezbjeđenje, rješenje Komisije za hartije od vrijednosti koje traži čl. 48 st. 1 v zakona o registraciji, sud) dolazi povrh toga. Svi tekstovi su iz broja 127/08. Ovo je zavedeno kao rok koji se ne može ispoštovati, a ne kao sukob dviju normi, jer je čl. 265 st. 3 uži od čl. 259 i 261. Dvojbe: (1) čl. 261 st. 2 ne kaže da rok od 90 dana mora isteći; ako zabranjuje upis samo dok je već postavljeni zahtjev nenamiren, društvo bez takvog zahtjeva može biti upisano na vrijeme; čl. 259 st. 3 to kaže izričito, ali samo za isplate dioničarima. Drugo tumačenje ostavlja povjerioce koji se unutar svojih 90 dana jave sa zahtjevom koji više ne može zadržati upis; (2) objava na sam dan donošenja odluke daje tačno 120 dana, i dalje bez ijednog preostalog dana; (3) čl. 262 st. 3 oslobađa pojednostavljeni postupak od ovih koraka, ali čl. 265 govori o redovnom postupku; (4) rok od 120 dana ne teče dok je u toku postupak po tužbi protiv odluke.",
+  "rejected_reason": "Dokazano u Leanu (MH-2602): BihLaw.Findings.Bih3918.not_impossible (¬ ImpossibleDuty). Čl. 261 st. 2 zabranjuje upis prije nego što se namire zahtjevi povjerilaca; ne kaže da njihovih 90 dana mora isteći. Gdje zakon želi istek 90 dana, on to kaže, u čl. 259 st. 3, i to samo za isplate dioničarima. Zakon o registraciji traži dokaz da su odluka i poziv povjeriocima objavljeni (čl. 48 st. 1 a), a ne da je rok istekao. Društvo koje objavi na dan 1 i dan 31 i namiruje zahtjeve kako pristižu može biti upisano bilo kojeg dana od 31. do 120. (any_day_from_31). Da 90 dana mora prvo isteći jeste zaključak izveden iz njihove svrhe; samo uz taj zaključak rok je nemoguće ispoštovati (impossible_if_time_must_end). Rok je kratak, a povjerioci koji se jave nakon upisa više ga ne zadržavaju, ali to nije nemoguća obaveza.",
+  "defect.situation.0": "Otvoreno dioničko društvo odluči u redovnom postupku smanjiti svoj osnovni kapital ispod zakonskog minimuma i istovremeno ga povećati (čl. 265 st. 2); protiv odluka nije u toku postupak po tužbi.",
+  "defect.why_impossible.0": "Prva objava najranije na dan 1, druga na dan 31, 90 dana za povjerioce do dana 121; upis ne smije prethoditi njihovom namirenju (čl. 261 st. 2), a mora se izvršiti do dana 120."
+ }
+}

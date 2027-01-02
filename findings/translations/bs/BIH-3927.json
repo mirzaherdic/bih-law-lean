@@ -1,0 +1,25 @@
+{
+ "id": "BIH-3927",
+ "source": {
+  "title": "3e678fab01e9056b",
+  "explanation": "6bc2598e3843ebd9",
+  "defect.domain.0": "e2f52a062705945e",
+  "defect.situation.0": "f85a1bc8e96f1ea7",
+  "defect.searched.0": "30d60b0863f10b21",
+  "defect.searched.1": "395489309e97fb90",
+  "defect.searched.2": "985b14f0a62706c1",
+  "defect.searched.3": "c0b658892343e9c1",
+  "defect.not_discretion.0": "8c0ebd7eed672736"
+ },
+ "text": {
+  "title": "Pravni osnov za obradu koju organi Brčko Distrikta vrše na osnovu zakonske obaveze ili javnog zadatka: utvrđuje se zakonima institucija BiH, entiteta i kantona; zakoni Distrikta nisu navedeni (državni Zakon o zaštiti ličnih podataka čl. 8 st. 2, 3)",
+  "explanation": "Na koga se odnosi: na organe Brčko Distrikta i osobe u njihovim evidencijama. Zakon obavezuje javne organe na svim nivoima (čl. 4 tač. i). Organ koji obrađuje podatke na osnovu zakonske obaveze ili javnog zadatka mora imati osnov u zakonu, a čl. 8 st. 2 i 3 navode čiji ga zakoni mogu dati: institucija BiH, entiteta i kantona. Distrikt, koji ima vlastitu Skupštinu i zakone, nedostaje, iako st. 5 istog člana imenuje njegove organe. Za organ Distrikta čiji se zadatak zasniva samo na zakonu Distrikta, tekst ne imenuje nijedan zakon koji može biti osnov; legitimni interes je za javne organe isključen (čl. 8 st. 1 tač. f). Dvojbe: (1) popis se može tumačiti kao primjer, ili se zakoni Distrikta mogu smatrati obuhvaćenim po analogiji; to je vjerovatno praksa. (2) St. 1 tač. c i e same po sebi čine obradu zakonitom, a st. 2 se može tumačiti samo kao zadatak za zakonodavce. Ova vrsta nema dokazni predikat, pa ovo ostaje kandidat. Pronađeno u MH-108 (documentation/leads/mh-108-data-protection.md).",
+  "defect.domain.0": "obrada koju vrši bilo koji javni organ u BiH, a koja je neophodna radi zakonske obaveze ili javnog zadatka (čl. 8 st. 1 tač. c i e u vezi sa čl. 4 tač. i)",
+  "defect.situation.0": "Odjel Vlade Brčko Distrikta vodi evidenciju podataka o stanovnicima koju nalaže samo zakon Distrikta.",
+  "defect.searched.0": "cijeli zakon, čl. 1 do 122, u potrazi za 'Distrikt': čl. 8 st. 5, 99 st. 3 tač. b i 114 ga imenuju, nijedan kao izvor osnova",
+  "defect.searched.1": "čl. 8 st. 1 tač. f: legitimni interes ne primjenjuje se na javne organe",
+  "defect.searched.2": "čl. 53 do 59 (posebni slučajevi): 'posebni zakon' bez navođenja čiji",
+  "defect.searched.3": "čl. 116 i 117: prijelazne odredbe, ništa o Distriktu",
+  "defect.not_discretion.0": "Čl. 8 st. 2 kaže 'utvrđuje se zakonima' i navodi nivoe bez 'između ostalog' za njih; organu koji obrađuje podatke ne ostavlja nikakav izbor."
+ }
+}

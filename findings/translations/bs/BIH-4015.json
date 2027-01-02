@@ -1,0 +1,17 @@
+{
+ "id": "BIH-4015",
+ "source": {
+  "title": "250491da5c1ed91a",
+  "explanation": "d1c359aa99c4f364",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "45def7133a54f2a0",
+  "defect.reading.0": "17c29c1ed5462e63"
+ },
+ "text": {
+  "title": "'Nosioci javnih funkcija' u unsko-sanskom zakonu o prijavljivanju imovine funkcionera: s 'ostalim imenovanim licima' (čl. 1 st. 1) i bez njih (čl. 4 tač. n, samo tač. a do d)",
+  "explanation": "Dokazan jednom u MH-3535 (BihLaw.Findings.Bih4015.defect), prema tumačenju da su obje odredbe potpune definicije. Zakon 20/24 dodao je 'ostala imenovana lica' u čl. 1 st. 1 i kao tač. g u čl. 4, a završne tačke m i n ostavio je s riječima 'tačke a) do d)'. Ishod je važan za novčane kazne: ova lica moraju prijaviti svoju imovinu ('lica iz člana 1.', čl. 9 do 11), ali čl. 22a st. 1 propisuje novčanu kaznu za 'nosilac javne funkcije' i rukovodećeg državnog službenika. Prema čl. 1 ona se mogu novčano kazniti, a prema čl. 4 tač. n ne mogu; isto vrijedi za zahtjev Ureda (čl. 11a) i za poklone (čl. 13). Dvojbe: (1) izmjenom se očigledno htjelo obuhvatiti ova lica, pa sud može tumačiti tač. n kao da je greškom ostala neizmijenjena; nikakve riječi to ne kažu; (2) skraćenica u članu o području primjene često je slabija od definicije u članu o pojmovima; (3) tač. b obuhvata i 'druga lica, koja su izabrana i imenovana' od strane skupštine, vijeća, Vlade ili gradonačelnika, odnosno načelnika, ili uz njihovu saglasnost, pa primjer mora biti neko koga je imenovao direktor institucije. Ako odlučuje čl. 4 tač. n, ili ako odlučuje čl. 1, ostaje jedno značenje (glossary_satisfiable, scope_satisfiable). Naznake u aktu upućuju na obje strane: čl. 9 računa vrijeme za 'lica iz člana 1.' od preuzimanja 'javna funkcija', a čl. 6 st. 6 govori o 'lica iz člana 4.' koja je obavljaju; čl. 11 st. 1 stavlja 'druga lica iz člana 1.' uz 'nosilac javne funkcije'. Nijedna odredba o 'nosioci javnih funkcija' ne navodi ova lica među njima, tako da sam akt ne daje prednost nijednom tumačenju, za razliku od BIH-4016.",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Čl. 1 st. 1 ubraja 'ostala imenovana lica' među nosioce javnih funkcija za ostatak teksta. Čl. 4 tač. n kaže da su u smislu ovog zakona nosioci lica iz tač. a do d; 'ostala imenovana lica' su tač. g. Uposlenik javne ustanove imenovan u komisije, s godišnjim naknadama od dvije prosječne plaće ili više, koji ne obavlja nijednu od funkcija iz tač. a do d, nosilac je javne funkcije po čl. 1, a nije po čl. 4 tač. n.",
+  "defect.reading.0": "Obje odredbe tumače se kao potpune definicije za cijeli akt: 'u daljem tekstu' i 'u smislu ovog zakona smatraju se'. Kad bi čl. 4 tač. n samo navodio primjere, ili kad bi čl. 1 sadržavao samo skraćeni naziv koji čl. 4 zatim sužava, ostalo bi jedno značenje; akt ne kaže ni jedno ni drugo."
+ }
+}

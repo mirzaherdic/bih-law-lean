@@ -1,0 +1,21 @@
+{
+ "id": "BIH-0648",
+ "source": {
+  "title": "9f521485d960e6ea",
+  "explanation": "44700e151f7d9196",
+  "defect.domain.0": "331a4d25247a43d6",
+  "defect.situation.0": "98bbd2f1b39d7ed3",
+  "defect.searched.0": "8c52f898e7e469b3",
+  "defect.searched.1": "bb5715ddb1c46d61",
+  "defect.not_discretion.0": "b55cee1732fc319d"
+ },
+ "text": {
+  "title": "Dnevna naknada za pregled sirovog mlijeka na mjestu proizvodnje kada je dnevna količina veća od 25 tona: čl. 10 tač. 5 završava s 'od 10 do 25 t', pa iznos nije određen (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 10 tač. 5)",
+  "explanation": "Samo kandidat, nije formalizovan (praznina nema predikat dokaza). Pronađeno u MH-714 tumačenjem (na listi postoji kraj razreda na 2,5 t koji nije obuhvaćen mrežom pragova). Adresati: proizvođači sirovog mlijeka koje se pregleda na mjestu proizvodnje, koji plaćaju (čl. 29 st. 1), te kantonalni veterinarski inspektor ili ovlašteni veterinar koji obračunava naknadu. Šta sesija pregleda mora odvagati: (1) Više od 25 t sirovog mlijeka dnevno na jednom mjestu proizvodnje znači veliku farmu, što je uzak slučaj. (2) Čl. 11 određuje cijenu po litru za mlijeko primljeno u objektima za preradu, bez gornje granice; on ne uređuje mjesto proizvodnje. Težina je niska. Spajanje razreda na 2,5, 5 i 10 t zaseban je kandidat za duty_conflict. Tekst: tekst 51/11 iz korpusa (čl. 5-19 nisu izmijenjeni aktima 55/12, 5/16 ni 62/21), provjeren u MH-714 prema stranicama službenog glasila u PDF-u Ministarstva (vet-prav5111.pdf), čija tri jezička teksta sadrže iste razrede.",
+  "defect.domain.0": "iznosi naknada za obavezne veterinarsko-zdravstvene preglede i kontrolu u Federaciji (čl. 1), ovdje dnevna naknada za sirovo mlijeko pregledano na mjestu proizvodnje, koju čl. 10 tač. 5 određuje prema dnevnoj količini",
+  "defect.situation.0": "Na farmi mliječnih krava u Federaciji u jednom danu se na mjestu proizvodnje pregleda i kontroliše 30 tona sirovog mlijeka. Čl. 10 tač. 5 određuje a) 'od 10 do 25 t' 12,00 KM, b) 'od 5 do 10 t' 10,00 KM, c) 'od 2,5 do 5 t' 7,00 KM, d) 'do 2,5 t' 5,00 KM; ništa iznad 25 t, pa za taj dan naknada nije određena.",
+  "defect.searched.0": "cijeli pravilnik (51/11 s primijenjenim 55/12, 5/16 i 62/21): čl. 10 (njegove ostale tačke), čl. 11 (objekti za postupanje s mlijekom i njegovu preradu, po primljenom litru: drugi objekat i drugi pregled), čl. 4, 21, 25",
+  "defect.searched.1": "tri jezička teksta 51/11 na stranicama službenog glasila (vet-prav5111.pdf, pročitano u MH-714)",
+  "defect.not_discretion.0": "Pravilnik sam utvrđuje svaku naknadu i ne ostavlja inspektoru ni veterinaru diskreciju da odredi iznos; nijedno supsidijarno pravilo tog akta ne određuje cijenu za pregled koji njegove liste izostavljaju, a zakoni koje on provodi (Zakon o veterinarstvu 46/00; državni Zakon o veterinarstvu u BiH 34/02) nisu u corpus/ i nisu pročitani, pa nije poznato da li neki od njih utvrđuje zamjenski iznos. Isti član na drugim mjestima propisuje otvorene najviše razrede (tač. 1 e 'za svaki započeti kg iznad 10.000 kg', tač. 3 b 'preko 3 t'); tač. 5 to ne čini."
+ }
+}

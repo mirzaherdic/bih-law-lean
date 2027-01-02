@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3049",
+ "source": {
+  "title": "93cc3a6149b91f4b",
+  "explanation": "4b23c48051482a08",
+  "open_terms.0.decided_by": "7c9f38980a6872ef",
+  "open_terms.0.why": "52c51393e58f4225"
+ },
+ "text": {
+  "title": "Vođa grupe na zajedničkoj putnoj ispravi napušta BiH bez grupe: nikada (državni Zakon o strancima čl. 17 st. 2) naspram u izuzetnim slučajevima uz saglasnost Službe (pravilnik 25/16 čl. 7 st. 3)",
+  "explanation": "Vođa grupe koja putuje sa zajedničkom putnom ispravom mora ranije otputovati; Služba ocijeni da je slučaj izuzetan i da saglasnost. Pravilnik to dozvoljava. Zakon kaže da vođa 'ne može napustiti BiH bez grupe', bez ijednog izuzetka. Formalizirano u MH-2119; sukob počiva na tome da Služba ocijeni slučaj izuzetnim ('u izuzetnim slučajevima', otvoreni pojam).\n\nDvojba, riješena na osnovu strukture teksta (zaključak, bez izričite klauzule): izuzetak koji zakon predviđa za člana grupe ('Izuzetno se članu grupe može dozvoliti pojedinačno napuštanje države') mogao bi obuhvatiti i vođu kao člana. To tumačenje nije prihvaćeno: zakon zabranu za vođu stavlja iza tog izuzetka, u zasebnu rečenicu koja inače ne bi ništa dodala, a pravilnik ponavlja izuzetak za članove i piše drugi za vođu. Čak i po tom tumačenju sukob ostaje kada je slučaj izuzetan, ali ne predstavlja privatni razlog vođe, a nijedan nadležni organ nije naredio odlazak (theorem conflict_even_if_member); kada su ispunjeni zakonski uslovi, ništa nije u sukobu (no_collision_if_leader_is_member). Kada bi rečenica pravilnika bila samo uža zabrana, a ne dozvola, ništa ne bi bilo u sukobu (no_collision_if_only_a_ban), ali saglasnost Službe tada ne bi imala nikakvog učinka.",
+  "open_terms.0.decided_by": "Služba za poslove sa strancima, kada odlučuje o saglasnosti",
+  "open_terms.0.why": "ni pravilnik ni zakon ne navode koji su slučajevi izuzetni"
+ }
+}

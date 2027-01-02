@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0986",
+ "source": {
+  "title": "abb6f885a6838a07",
+  "explanation": "7e0b859cee2c26e7",
+  "rejected_reason": "dd0385e481b4c77f"
+ },
+ "text": {
+  "title": "Šesnaestogodišnjak u Zeničko-dobojskom kantonu koji je završio osnovnu školu i više nije učenik: odrasla osoba koja se upiše stiče status polaznika (Zakon o obrazovanju odraslih čl. 23 st. 1 u vezi s čl. 2 tač. a) naspram toga da polaznik može biti samo osoba starija od 15 godina bez osnovne škole ili osoba starija od 18 godina (čl. 23 st. 2)",
+  "explanation": "Utvrđeno u MH-841. Adresat: ustanova za obrazovanje odraslih i osoba koja se upisuje. Čl. 2 tač. a u odrasle, pored dvije dobne grupe, ubraja i 'druga lica koja se obrazuju, a da pri tom nemaju status učenika ili studenta'; čl. 23 st. 1 daje status polaznika svakoj odrasloj osobi koja se upiše; čl. 23 st. 2 dopušta samo dvije dobne grupe, a čl. 50 st. 1 tač. a propisuje novčanu kaznu za ustanovu koja postupi suprotno čl. 23. Primjer: osoba od 16 godina sa završenom osnovnom školom, koja nije upisana u srednju školu, prijavljuje se na kurs zavarivanja: ona je odrasla osoba prema čl. 2 tač. a (treća grupa), koja stiče status prema čl. 23 st. 1, a ne smije ga imati prema st. 2. Dvojbe: (1) čl. 23 st. 2 može se tumačiti kao posebno pravilo koje za potrebe statusa sužava definiciju, tako da treća grupa obuhvata samo osobe u drugim oblicima učenja; (2) 'druga lica' mogu se tumačiti kao osobe slične onima iz prve dvije grupe, ali tada ne dodaju nikoga. Tekst: corpus/canton-zenicko-dobojski/zakon-o-obrazovanju-odraslih (5/14 s primijenjenim 13/18 u MH-744; nije službeni prečišćeni tekst, meta.json).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-906): BihLaw.Findings.Bih0986.not_genuine (no_collision), pri čemu su 'druga lica' iz čl. 2 tač. a protumačena u najširem smislu. Čl. 23 st. 1 navodi šta upis proizvodi: s njim dolazi status (tako i čl. 24 st. 1, 'Status polaznika obrazovanja stiče se upisom u odgovarajući program obrazovanja'). St. 2 navodi ko može biti polaznik. St. 1 nikome ne daje pravo na upis i nijednu ustanovu ne obavezuje da izvrši upis; čl. 24 st. 3 i 5 prepuštaju uslove programu i organizatoru, a čl. 9 st. 2 dopušta odraslima da uče po programu samo 'u skladu sa ovim Zakonom'. Ustanova koja ne upiše šesnaestogodišnjaka poštuje oba stava, a upravo to od nje traži čl. 50 st. 1 tač. a. Primjer kandidata uzeo je da je upis već izvršen (collide_if_enrolled pokazuje sukob koji iz toga slijedi), ali taj upis predstavlja povredu st. 2. Tumačenje st. 1 kao dozvole da se upiše svaka odrasla osoba također bi dovelo do sukoba (collide_if_permission); njegove riječi to ne kažu."
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "BIH-3813",
+ "source": {
+  "title": "47002037abe9b00c",
+  "explanation": "ec4fc1c12a0da172",
+  "defect.domain.0": "c8c501ffa8c5f9eb",
+  "defect.situation.0": "854e6bda67075482",
+  "defect.searched.0": "3f287c15a6d21d90",
+  "defect.searched.1": "446f6f81e1d1fa74",
+  "defect.not_discretion.0": "f47aa864a63f2620"
+ },
+ "text": {
+  "title": "Odluke sudova Brčkog o povredama zakona o ravnopravnosti spolova: sve sudske odluke treba dostaviti, ali je primalac naveden samo za državne i entitetske sudove (državni Zakon o ravnopravnosti spolova čl. 23 st. 3)",
+  "explanation": "Ko: Osnovni i Apelacioni sud Brčkog. Rečenica obuhvata sve odluke nadležnih sudova, a zatim raspodjeljuje obavezu: državni sudovi svoje odluke šalju Agenciji, a sudovi u entitetima dvama gender centrima. Distrikt nije entitet i ima vlastite sudove; zakon se tamo primjenjuje i imenuje ga kada misli na njega (čl. 30 st. 4, 6). Nijedna norma ne kaže kuda njegovi sudovi šalju odluku, niti da li je uopće šalju. Dvojbe: (1) uvodne riječi mogu obavezivati sudove Distrikta, pri čemu je Agencija, kao državni organ, prirodni primalac; (2) Zakon o zabrani diskriminacije čl. 8 st. 1 upućuje podatke o predmetima diskriminacije od svih nadležnih institucija Ministarstvu za ljudska prava i izbjeglice, što postoji uporedo s ovom obavezom: podaci, a ne odluke, i drugi primalac; (3) moguće je da su sastavljači zakona namjerno izostavili Distrikt, iako 'sve odluke' govori suprotno. Praznina nema predikat dokaza i ostaje kandidat. Pronađeno u MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "defect.domain.0": "dostavljanje svih odluka nadležnih sudova o povredama ovog zakona (čl. 23 st. 3: 'Sve odluke nadležnih sudskih organa')",
+  "defect.situation.0": "Osnovni sud Brčkog odlučuje o tužbi za naknadu štete zbog diskriminacije po osnovu spola (čl. 23 st. 2).",
+  "defect.searched.0": "Zakon o ravnopravnosti spolova, pročitan u cijelosti: čl. 23 st. 3 navodi državne sudove i sudove u entitetima; čl. 30 st. 4 i 6 navode Brčko, samo za prekršaje",
+  "defect.searched.1": "Zakon o zabrani diskriminacije čl. 8: podaci o predmetima diskriminacije idu Ministarstvu za ljudska prava i izbjeglice, a ne odluke Agenciji",
+  "defect.not_discretion.0": "Zakon nalaže dostavljanje ('bit će dostavljene') i nikome ne ostavlja izbor primaoca; o sudovima Distrikta šuti."
+ }
+}

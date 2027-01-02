@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2134",
+ "source": {
+  "title": "19446a01c07d651b",
+  "explanation": "2e0fe672db7ecac9",
+  "defect.condition.0": "4e0df1a17972f56e",
+  "defect.why_unsatisfiable.0": "d1bfb23c8d94f47a"
+ },
+ "text": {
+  "title": "Naplata tužbom novčanih primanja 'iz stava 2. ovog člana' (Kanton Sarajevo Zakon o socijalnoj zaštiti čl. 13a st. 4): od 52/21 st. 2 ne imenuje nikakve isplate, nego samo obavezu obavještavanja korisnika, pa st. 4 ne obuhvata nijedan dug",
+  "explanation": "St. 4 upućuje na sud novčana davanja 'iz stava 2.' koja nisu vraćena na vrijeme. 52/21 čl. 5 umetnuo je novi st. 2 (prvostepeni organ upoznaje korisnika s obavezom prijavljivanja promjena), a dotadašnje st. 2 i 3 pretvorio u st. 3 i 4, ne mijenjajući broj naveden u tekstu. Nijedno novčano davanje sada ne može biti davanje 'iz stava 2.'. Ako se čita kako je napisano, Pravobranilaštvo po st. 4 nema duga za koji bi podnijelo tužbu; čl. 179 i dalje nalaže tužbu, ali samo za isplate izvršene krivicom same osobe i ne imenujući Pravobranilaštvo. Isti oblik kao kod potvrđenih BIH-0407 i BIH-0145. Dvojbe: (1) ono što se htjelo reći (st. 3) jasno je i sud će to vjerovatno tako tumačiti; (2) rješenje prvostepenog organa (st. 3) možda je izvršivo i bez tužbe. Umetanje je pročitano u datoteci službenog glasila 52/21. Tekst: prečišćeni tekst 38/14 s izmjenama do 13/25 primijenjenim u korpusu, a ne službeni prečišćeni tekst današnje verzije. Dokazano u Lean-u u MH-1576 (Bih2134.defect): od stavova čl. 13a samo st. 3 imenuje isplate, pa nijedan dug nije dug 'iz stava 2.'; s 'iz stava 3.' pravilo ima slučajeve (repaired_live). Nađeno u MH-1563 (documentation/leads/mh-1563-ks-social-protection.md). Nezavisna provjera (MH-3085, BihLaw.Findings.Bih2134CrossCheck; napisana na osnovu članova, izrađena i pohranjena prije nego što je prvi modul otvoren): oba modula dokazuju mrtvo pravilo pod istim uslovima (novčana davanja iz imenovanog stava, rok koji je odredio prvostepeni organ, nevraćanje u tom roku) i uz isto tumačenje: davanja 'iz stava 2.' su ona o kojima st. 2 govori, a on ne govori ni o jednom. Razlike, od kojih nijedna ne mijenja rezultat: (a) prvi za svaki stav kaže imenuje li isplate i dug veže za stav koji ih imenuje; drugi navodi o čemu svaki stav govori i pita je li među tim davanje primljeno bez prava. (b) Drugi ima određeni rok i vraćanje kao dvije činjenice, a prvi kao jednu ('overdue'). (c) Drugi dokazuje i to da su iste riječi imale slučajeve prije 52/21, kada je st. 2 bio stav o vraćanju (live_before_2021). Oba pokazuju da s 'iz stava 3.' pravilo ima slučajeve. Jedno dodatno tumačenje je razmotreno i nije prihvaćeno: to što rješenje koje st. 2 spominje može samo po sebi priznati davanje ne čini to davanje davanjem 'iz stava 2.'; taj stav kaže samo gdje se nalazi upozorenje.",
+  "defect.condition.0": "novčana primanja iz stava 2. ovog člana",
+  "defect.why_unsatisfiable.0": "st. 2, umetnut sa 52/21, nalaže prvostepenom organu da obavijesti korisnika o obavezi prijavljivanja i ne govori ni o kakvim novčanim primanjima; primanja koja treba vratiti nalaze se u st. 3, koji st. 4 ne imenuje"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1734",
+ "source": {
+  "title": "9e5a82d587497d1a",
+  "explanation": "1fad9db7201b67cc",
+  "rejected_reason": "ab11f4f40a74b59a"
+ },
+ "text": {
+  "title": "Jedinstveni matični broj osobe koja je izgubila državljanstvo: čuva se u evidencijama kao poništen (državni Zakon o jedinstvenom matičnom broju čl. 24 st. 1) naspram briše se u roku od 15 dana (čl. 24 st. 2)",
+  "explanation": "Osoba se odrekne državljanstva BiH i odluka stigne organu koji je izdao broj. Prema st. 1 lični podaci se brišu, ali se sam broj čuva u centralnoj i lokalnim evidencijama, označen kao poništen; prema st. 2 isti organ briše broj u roku od 15 dana. Izbrisani broj se ne čuva. Stavovi se odnose na isti slučaj ('U slučaju iz prethodnog stava'), pa ništa ne daje prednost jednom od njih. Dvojba: 'briše JMB' može biti skraćeni izraz za radnju iz st. 1 (brisanje podataka, poništenje broja); ako se tako tumače, stavovi su saglasni. Tekst: nezvanični prečišćeni tekst Parlamentarne skupštine; stavovi su brojani prema redoslijedu. Pronađeno u MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "rejected_reason": "Prema usvojenom tumačenju nema sukoba, što je dokazano u Leanu (MH-1270): BihLaw.Findings.Bih1734.not_genuine. Čl. 24 st. 2 određuje ko provodi st. 1, u kojem roku i koga obavještava; 'briše JMB' imenuje tu radnju. Taj stav počinje riječima 'U slučaju iz prethodnog stava' i ne kaže šta evidencije nakon toga sadrže; to kaže st. 1: lični podaci brišu se 'iz evidencije', a broj ostaje 'kao poništen'. St. 2 govori o osobi 'čiji se JMB briše', a ne o uklanjanju broja 'iz evidencije'. Poništeni broj ne smije se dodijeliti drugoj osobi (čl. 28 st. 7), što pretpostavlja da ostaje evidentiran, a pravilnik Ministarstva 39/02 čl. 22 st. 1 i 2 ponavlja oba stava kao jednu radnju. Organ koji izbriše podatke, u roku od 15 dana označi broj kao poništen i obavijesti oboje postupa u skladu s oba stava. Ako bi se 'briše' tumačilo kao uklanjanje samog broja iz evidencija, ovaj par bio bi stvarni sukob (conflict_if_removed) i nalaz bi trebalo ponovo otvoriti."
+ }
+}

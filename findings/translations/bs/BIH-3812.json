@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3812",
+ "source": {
+  "title": "af9bcaebce1f609f",
+  "explanation": "47a836b964ee8b97",
+  "rejected_reason": "8a996c13479925ce",
+  "defect.situation.0": "c06ff1c77ef371f5",
+  "defect.why_impossible.0": "935af87da6b24ab4"
+ },
+ "text": {
+  "title": "Općinska izborna komisija od tri člana: vijeće mora osigurati najmanje 40 % svakog spola (državni Zakon o ravnopravnosti spolova čl. 20 st. 1, 2), ali tri člana mogu se podijeliti samo 3 prema 0 ili 2 prema 1 (Izborni zakon čl. 2.12 st. 1)",
+  "explanation": "Ko: općinsko vijeće koje imenuje komisiju (Izborni zakon čl. 2.12 st. 5). Ako se tumači onako kako je sigurno bio zamišljen, čl. 20 st. 2 traži najmanje 40 % manje zastupljenog spola, a st. 3 sve ispod toga naziva diskriminacijom. U komisiji od tri člana manje zastupljeni spol ima najviše jedno mjesto, 33.3 %. Broj članova određuje Centralna izborna komisija (čl. 2.12 st. 2), pa vijeće ne može izabrati pet (2 od 5 je 40 %) ili sedam (3 od 7). Izborni zakon je uočio problem i prihvata jednu trećinu za biračke odbore od tri člana (čl. 2.19 st. 13), a također i za izborne komisije od tri člana (čl. 2.14 st. 1), što je pretraga u MH-2361 previdjela. Tročlano Predsjedništvo je u istom položaju. Dvojbe: (1) prema doslovnom tumačenju st. 2 (jedan od spolova, bilo koji) svako tijelo ga ispunjava i ništa nije nemoguće: to je nalaz o mrtvoj normi u vezi sa st. 3, a ta dva nalaza su alternative; (2) 'osigurat će i promovirati' može se tumačiti kao obaveza nastojanja, a st. 4 na nedovoljnu zastupljenost odgovara posebnim mjerama; st. 3 govori protiv toga; (3) čl. 2.19 st. 13 može se primijeniti po analogiji; (4) Centralna izborna komisija, koju i samu obavezuje čl. 20, mogla bi odrediti pet članova. Utvrđeno u MH-2361 (documentation/leads/mh-2361-gender-equality-and-access-laws.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-2482): BihLaw.Findings.Bih3812.not_impossible (¬ ImpossibleDuty). Izborni zakon ima izričit izuzetak upravo za ovo tijelo: prema čl. 2.14 st. 1 izborna komisija od tri člana ima ravnopravnu zastupljenost kada jedan od spolova ima jednu trećinu članova. Vijeće to ispunjava imenovanjem jedne žene ili jednog muškarca među tri člana (one_third_not_impossible), a komisije od pet i sedam članova mogu dostići 40 %. Čl. 2.14 imenuje zakon o ravnopravnosti spolova s njegovim tekstom iz 32/10, pa je to kasnije i posebno pravilo, istog ranga. Kandidat ga je previdio. Bez tog izuzetka obaveza se ne bi mogla ispuniti (impossible_without_exception), prema tumačenju čl. 20 st. 2 prihvaćenom u BIH-3811 (najmanje 40 % manje zastupljenog spola).",
+  "defect.situation.0": "Centralna izborna komisija odredila je tri člana za malu općinu; vijeće imenuje komisiju.",
+  "defect.why_impossible.0": "od tri člana manje zastupljeni spol nema nijednog ili ima jednog, najviše 33.3 %, što je ispod 40 % iz st. 2"
+ }
+}

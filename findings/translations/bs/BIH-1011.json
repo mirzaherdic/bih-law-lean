@@ -1,0 +1,35 @@
+{
+ "id": "BIH-1011",
+ "source": {
+  "title": "00ffe899955e9254",
+  "explanation": "a11c629650f4eb8e",
+  "defect.domain.0": "7dcf5f846872f067",
+  "defect.situation.0": "ebc6ced4e31bfe76",
+  "defect.searched.0": "86491b3231c68a34",
+  "defect.searched.1": "57b68332e026a6e9",
+  "defect.searched.2": "3734c6f6e244fc0d",
+  "defect.searched.3": "85f5d53ab10d6023",
+  "defect.searched.4": "b7775e5389519d72",
+  "defect.searched.5": "9c0cb6c58e666012",
+  "defect.searched.6": "5adc5d20b14ddf73",
+  "defect.searched.7": "4dbe648ee11f4bbe",
+  "defect.searched.8": "406d52e2b7d934ee",
+  "defect.not_discretion.0": "858ff84400907bc9"
+ },
+ "text": {
+  "title": "Osnovica za plaću policijskog službenika ZDK kada se Vlada i sindikat ne dogovore duže od 90 dana: ranija osnovica ostaje na snazi 'a najduže 90 dana', a nijedna odredba ne određuje osnovicu nakon toga (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 8 st. 3)",
+  "explanation": "Utvrđeno u MH-843 (documentation/leads/mh-843-zdk-police-pay.md). `Praznina` je samo kandidat. Pandan u ZDK praznini Kantona 10 zabilježenoj u MH-832. Svaka osnovna plaća je umnožak čiji je prvi faktor osnovica iz čl. 8 (čl. 6 st. 1). Čl. 8 st. 1 izvodi je iz satnice o kojoj se dogovaraju Vlada i sindikat; st. 3 uređuje slučaj kada dogovora nema: ranija osnovica ostaje na snazi do postizanja dogovora, 'a najduže 90 dana'. Kada 90 dana istekne bez dogovora, ranija osnovica je prestala, a nijedno pravilo ne određuje drugu. Dvojbe: u tekstu Zakona o policijskim službenicima čl. 85 st. 1 i dalje stoji da osnovicu utvrđuje Vlada; čl. 36 st. 1 tač. a zakona o plaćama stavlja tu odredbu van snage jer je osnovica drugačije uređena, ali čitalac može smatrati da ona popunjava slučaj koji čl. 8 ostavlja otvorenim. Najniži iznos od 70% prosječne neto plaće (čl. 6 st. 3–4) osigurava minimum, a ne osnovicu. Zakonodavac je mogao zamisliti rok od 90 dana kao pritisak da se postigne dogovor, a početak tog roka nije naveden. Kolektivni ugovor nije u corpus/ i možda sadrži pravilo. Dva FBiH zakona o plaćama iz 45/10 upoređena su u MH-909 (documentation/leads/mh-909-zdk-police-pay-fbih.md). Zakon o plaćama policijskih službenika ne daje osnovicu: njegov okvir za kantone (čl. 31 st. 1) izostavlja njegov čl. 8, čiji st. 3 istim riječima određuje prestanak ranije osnovice nakon 90 dana. Zakon o plaćama u organima vlasti ima pravilo za taj slučaj: bez dogovora osnovicu utvrđuju 'vlade kantona', i to ne nižu od ranije dogovorene (čl. 5 st. 3, u tekstu zamijenjenom sa 20/17; čl. 59 st. 1). Ovdje se taj zakon tumači tako da ne obuhvata policiju, jer njegovi čl. 1, 2 i 4 nabrajaju grupe koje uređuje, a policijske službenike ne navode, dok je poseban zakon za njih objavljen u istom broju službenog glasila. Ovo je glavna dvojba: čl. 5 st. 3 i 59 sami ne ograničavaju osnovicu na te grupe, a čl. 46 st. 1 spominje izraz 'policijski službenik'; ako se te odredbe odnose i na policiju, Vlada utvrđuje osnovicu nakon 90. dana i praznine nema.",
+  "defect.domain.0": "plaća policijskih službenika Ministarstva (čl. 1); unutar nje osnovica za obračun osnovne plaće, koju čl. 6 st. 1 zahtijeva za svakog službenika, a čl. 8 utvrđuje",
+  "defect.situation.0": "Vlada i sindikat ne dogovore satnicu za novu godinu. Ranija osnovica ostaje na snazi prema čl. 8 st. 3. Na 91. dan dogovora još nema. Policijski komesar mora odlučiti o plaći službenika (čl. 12 st. 2), a čl. 6 st. 1 traži osnovicu koju više nijedna odredba ne određuje.",
+  "defect.searched.0": "Zakon o plaćama čl. 3, 4 tač. c (sredstva)",
+  "defect.searched.1": "Zakon o plaćama čl. 6 st. 3–4 (najniži iznos od 70% prosječne neto plaće: granica, a ne osnovica)",
+  "defect.searched.2": "Zakon o plaćama čl. 8 st. 1–2 (kako i kada se utvrđuje osnovica, samo na temelju dogovorene satnice)",
+  "defect.searched.3": "Zakon o plaćama čl. 29, 34 (Kolektivni ugovor), 35 (prelazni dodatak)",
+  "defect.searched.4": "Zakon o policijskim službenicima čl. 84–86, 95, 97 (čl. 85 st. 1, Vlada utvrđuje osnovicu: stavljen van snage odredbom čl. 36 st. 1 tač. a zakona o plaćama)",
+  "defect.searched.5": "FBiH Zakon o radu čl. 75–78 (plaća prema kolektivnom ugovoru, pravilniku o radu ili ugovoru o radu; najniža plaća)",
+  "defect.searched.6": "FBiH Zakon o plaćama i naknadama policijskih službenika (45/10) čl. 8, 31–35 (čl. 31 st. 1 nabraja šta kantonalni propis mora slijediti i izostavlja čl. 8; sam čl. 8 st. 3 određuje prestanak ranije osnovice nakon 90 dana i ne navodi drugu)",
+  "defect.searched.7": "FBiH Zakon o plaćama i naknadama u organima vlasti (45/10, 111/12, 20/17) čl. 1, 2, 4, 5, 57–63 (čl. 5 st. 3 i 59 dozvoljavaju da kantonalna vlada utvrdi osnovicu bez dogovora, ali čl. 1, 2 i 4 ne navode policijske službenike)",
+  "defect.searched.8": "nije u corpus/ i nije pročitano: Kolektivni ugovor",
+  "defect.not_discretion.0": "St. 1 izvodi osnovicu samo iz satnice dogovorene sa sindikatom, a st. 3 uređuje sam izostanak dogovora, s krajnjim rokom. Nijedna odredba zakona o plaćama ne dozvoljava da Vlada nakon tog roka sama utvrdi osnovicu, pa otvoreni iznos nije prepušten ničijem izboru; zakon o radu daje najnižu plaću, a ne osnovicu iz čl. 6."
+ }
+}

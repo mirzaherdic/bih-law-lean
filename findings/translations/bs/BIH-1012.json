@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1012",
+ "source": {
+  "title": "1c65173c6a7053b9",
+  "explanation": "c0b456b061d3376b",
+  "rejected_reason": "0b18a36ba59b3686",
+  "defect.situation.0": "3cfa35665172e86c",
+  "defect.why_impossible.0": "e31cf7b270c49bc9"
+ },
+ "text": {
+  "title": "Komesar policije ZDK kažnjava se novčano zbog nedonošenja akta 'pravilnik o plaćama i naknadama (član 30.)' (ZDK Zakon o plaćama i naknadama policijskih službenika čl. 33 tač. e, kako je izmijenjen sa 4/22), a to je akt za koji čl. 30 određuje da ga Vlada donosi, kao uredbu, na prijedlog Ministarstva",
+  "explanation": "Nađeno u MH-843 (documentation/leads/mh-843-zdk-police-pay.md). Čl. 33 tač. e kažnjava komesara policije ako ne donese pravilnik o plaćama i naknadama i navodi čl. 30 kao izvor obaveze. Čl. 30 jedini akt o plaćama i naknadama povjerava Vladi, na prijedlog Ministarstva, u obliku uredbe. Komesar rukovodi Upravom policije, nije član tijela koje taj akt donosi i čak ga ni ne predlaže; nijedna druga odredba zakona o plaćama ne ovlašćuje ga da donese podzakonski akt. Do 4/22 čl. 33 imenovao je ministra, čije Ministarstvo predlaže uredbu; 4/22 čl. 3 stavio je komesara na mjesto ministra u cijelom čl. 33. Dvojbe: kaznena tačka izražava obavezu samo implicitno, pa čitalac može reći da ona ne može stvoriti obavezu koju čl. 30 ne sadrži, tako da je riječ o pogrešnom upućivanju bez dejstva; može se tumačiti i tako da se njome novčano kažnjava propuštanje učešća u pripremi uredbe, iako riječi glase 'ne donese'; kada Vlada donese uredbu, može se smatrati da je tačka iscrpljena (da li ju je donijela, nije provjereno). Tač. b istog člana (dopuna čl. 10, koju određuje ministar) nije evidentirana: komesarova odluka o plaći (čl. 12 st. 2–3) sadrži taj dodatak, pa on može postupiti u skladu s odredbom. Odlučeno u MH-908: odbačeno kao nemoguća obaveza (rejected_reason); evidentirano kao mrtvo pravilo BIH-1632.",
+  "rejected_reason": "Kaznena tačka sankcionira obavezu, ona je ne propisuje. Tačke a do d čl. 33 navode svaka član u kojem je obaveza propisana (čl. 7 st. 1, 10, 12 st. 2, 14 do 29), a tač. e čini isto: '(član 30.)'. Obaveza je ona iz čl. 30; ona obavezuje Vladu, koja ju je mogla ispuniti (BihLaw.Findings.Bih1012.art30_meetable). FBiH Zakon o prekršajima kaže isto za propuštanja općenito: prekršaj je učinjen kada je učinilac 'bio dužan raditi' (čl. 13), dakle obaveza prethodi. Tač. e je pravilo o novčanoj kazni i ne traži ništa od komesara, pa nije nemoguća obaveza: BihLaw.Findings.Bih1012.not_defect (¬ ImpossibleDuty). Odbacivanje počiva na ovom tumačenju; kada bi sama tač. e bila obaveza komesara da donese taj akt, nikakvo postupanje ne bi je ispunilo (impossible_if_a_duty). Nedostatak te tačke, to što novčano kažnjava komesara za povredu člana koji od njega ne traži ništa, evidentiran je kao mrtvo pravilo, BIH-1632.",
+  "defect.situation.0": "Rok iz čl. 30 je istekao, a nijedan akt o plaćama i naknadama na osnovu čl. 30 nije donesen. Komesar policije obuhvaćen je čl. 33 tač. e.",
+  "defect.why_impossible.0": "Čl. 33 tač. e traži od komesara da donese akt iz čl. 30. Čl. 30 njegovo donošenje povjerava Vladi na prijedlog Ministarstva, pa ništa što komesar učini ne predstavlja donošenje tog akta: šta god potpisao, nije ga donio."
+ }
+}

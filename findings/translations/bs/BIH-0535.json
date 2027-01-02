@@ -1,0 +1,25 @@
+{
+ "id": "BIH-0535",
+ "source": {
+  "title": "4fbfabe93180493b",
+  "explanation": "0bddab4eb727ce1d",
+  "defect.domain.0": "704dd1533563ef5b",
+  "defect.situation.0": "94e6e19ccb13aa35",
+  "defect.searched.0": "5197574724090c53",
+  "defect.searched.1": "f6e4085031d79197",
+  "defect.searched.2": "689e0ecde71cb32f",
+  "defect.searched.3": "598c54c65277d770",
+  "defect.not_discretion.0": "5dbbf38c342c97e9"
+ },
+ "text": {
+  "title": "Odsustvo radi njege bolesnog djeteta starog tačno 15 godina: propisano trajanje nije ni 30 dana za dijete mlađe od 15 godina (RS Zakon o obaveznom zdravstvenom osiguranju čl. 73 st. 1 tač. 1) ni 14 dana za dijete starije od 15 godina (tač. 2)",
+  "explanation": "Samo kandidat, nije formalizirano. Pronađeno pretragom po mreži pragova u MH-548 (Lexifina retrospektivni pregled MH-509, nastavak 6, grupe po brojanim jedinicama koje ne dotiču nijedan nalaz; trijažna grupa čl. 73/period): raspored rs-zozo-73 zapisuje čl. 73 st. 1 tač. 1 i 2 kao raspone dobi djeteta ('mlađe od 15 godina' strogo ispod, 'starije od 15 godina' strogo iznad, kako riječi glase; isti stav u tač. 3 piše 'do navršenih 18 godina' tamo gdje misli na uključivu granicu), a Lean funkcija checkGaps nalazi da za 15 godina nema trajanja. Adresati: osigurani radnik, poslodavac i Fond (čl. 74), koji odobravaju i plaćaju odsustvo. Šta sesija pregleda mora odvagnuti: (1) Tumačenje izraza 'starije od 15 godina'. U svakodnevnoj upotrebi dijete 'starije od 15 godina' može se tumačiti kao dijete koje je navršilo 15 godina; po tom tumačenju tač. 1 i 2 se dodiruju i praznina se zatvara. Riječi to ne kažu, a metoda tumači 'stariji od' kao strogo iznad (docs/method.md, 'Deterministic discovery'), kao što BIH-0449 tumači 'preko 25'. (2) Ako se broji u danima, praznina iznosi jedan dan godišnje po djetetu (15. rođendan), pa je težina niska; ako se broji u navršenim godinama, to je cijela jedna godina života, što vjerovatno nije bila namjera. (3) Tač. 3 (dijete do 18 godina s teškim stanjem koje je utvrdila tercijarna ustanova, do četiri mjeseca) obuhvata samo tu djecu. (4) Praznina nema predikat dokazivanja: nalaz ostaje kandidat (scripts/check_findings.py). Tekst: čl. 73 kako je zamijenjen u 67/26 čl. 32 (tekst u korpusu iz 93/22 s primijenjenim 132/22 i 67/26; nije službeni prečišćeni tekst).",
+  "defect.domain.0": "svako bolesno dijete osiguranog lica za koje je utvrđena potreba njege ('za svako dijete'), osim djece iz tač. 3 (teško stanje koje je utvrdila ustanova tercijarnog nivoa): st. 1 priznaje odsustvo samo 'u propisanom trajanju' i propisuje ga prema dobi djeteta",
+  "defect.situation.0": "Osigurani radnik u Republici Srpskoj traži odsustvo radi njege bolesnog djeteta za koje je porodični doktor utvrdio potrebu njege; dijete ima tačno 15 godina i ne postoji nalaz tercijarnog nivoa iz tač. 3. Tač. 1 propisuje do 30 dana 'za svako dijete mlađe od 15 godina', a tač. 2 do 14 dana 'za svako dijete starije od 15 godina'. Dijete od tačno 15 godina nije ni mlađe ni starije od 15 godina, pa nije propisano nikakvo trajanje, a st. 1 dozvoljava odsustvo samo u propisanom trajanju.",
+  "defect.searched.0": "RS Zakon o obaveznom zdravstvenom osiguranju (93/22, 132/22, 67/26) čl. 73 kako ga je zamijenio 67/26 čl. 32: st. 1 tač. 1–4, st. 2 (ograničenja se ne primjenjuju na slučajeve iz čl. 74 st. 6), st. 3–5 (koji roditelj koristi odsustvo)",
+  "defect.searched.1": "čl. 74 (ko utvrđuje privremenu spriječenost za rad; st. 6, bolničko liječenje i pratnja djeteta, slučajevi izvan ograničenja)",
+  "defect.searched.2": "raspored za otkrivanje scripts/discovery/schedules/rs-zozo-73.json (MH-548): tač. 1 i 2 na mreži dobi djeteta u godinama; checkGaps za svako dijete nalazi tačno 15 godina i ništa drugo, BihLaw/Discovery/RsZozo73.lean",
+  "defect.searched.3": "RS Pravilnik o postupku utvrđivanja privremene spriječenosti za rad (82/26) čl. 7 st. 1 tač. 1–2, kojim se provodi ovaj član: ponavlja te dvije tačke od riječi do riječi ('млађе од 15 година', 'старије од 15 година') i također ne daje trajanje za tačno 15 godina (raspored scripts/discovery/schedules/rs-ppsr-7.json, MH-1100)",
+  "defect.not_discretion.0": "Tač. 1 i 2 same određuju trajanje prema dobnom pragu i ne ostavljaju Fondu ni doktoru nikakav izbor trajanja; nijedno rezidualno pravilo ne daje trajanje za drugu djecu, a st. 1 dozvoljava odsustvo samo 'u propisanom trajanju'. Obje tačke koriste isti broj sa strogim riječima ('mlađe od', 'starije od'), tako da je praznina jedna jedina vrijednost od tačno 15 godina u bilo kojoj jedinici (15. rođendan ako se broji u danima, šesnaesta godina života ako se broji u navršenim godinama)."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3937",
+ "source": {
+  "title": "5a87d9a610fab1ff",
+  "explanation": "29f854cf11e5394c",
+  "rejected_reason": "4b0fc44e63bc851a"
+ },
+ "text": {
+  "title": "Zatvorenik osuđen na tačno pet godina: pogodnosti izvan zatvora nakon jedne trećine kazne naspram jedne četvrtine (zakon RS o izvršenju sankcija čl. 142 st. 2 i 3)",
+  "explanation": "Ko: direktor zatvora koji odlučuje o pogodnosti izvan zatvora. Primjer: zatvorenik osuđen na tačno pet godina za prevaru, koji nije povratnik, alkoholičar ni ovisnik, traži pogodnost nakon godinu i po. St. 2 ('od pet do deset') dozvoljava je tek nakon godinu i osam mjeseci (trećina), a st. 3 ('do pet') nakon godinu i tri mjeseca (četvrtina). Zaključivanje: 'nakon izdržane' određuje najranije vrijeme. Prednost: jedan član, nema klauzule, nijedan raspon ne sadrži drugi. Glavna dvojba: st. 3 počinje riječima 'Drugim zatvorenicima'; ako se to tumači kao 'onima koji nisu obuhvaćeni st. 1 i 2', tačno pet godina ostaje za st. 2 i ništa nije u sukobu. Protiv toga, st. 3 navodi vlastitu dužinu kazne i ponavlja izuzetke, što supsidijarnom pravilu ne bi bilo potrebno. Pronađeno pomoću rasporeda rs-zikps-142. Dvojba: to da raspon 'do X' ili 'od X do Y' uključuje svoje krajnje vrijednosti jeste tumačenje, ono iz potvrđenih nalaza o takvim rasponima (BIH-0270 do 0272). Tekst: 63/18 s izmjenama 55/23 i 29/26 primijenjenim u ovom projektu; službeni prečišćeni tekst ne postoji. Trag: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "rejected_reason": "Ništa nije u sukobu, dokazano u Leanu (MH-2634): BihLaw.Findings.Bih3937.not_genuine. St. 3 govori o 'drugim zatvorenicima', dakle o zatvorenicima različitim od onih ranije navedenih; ko je osuđen na tačno pet godina jedno je od lica iz st. 2 ('od pet do deset godina'), pa se primjenjuje trećina. Ovo je zaključak izveden iz jedne riječi, a ne klauzula: st. 3 također navodi vlastitu dužinu kazne i ponavlja izuzetke, ali bez ovog značenja ta riječ ne bi govorila ništa, a i paralelno pravilo državnog zakona je supsidijarno ('ostalim zatvorenicima', čl. 174 st. 3). Riječ je zapisana kao izuzetak od st. 3, čime svaka kazna ispod pet godina ostaje obuhvaćena tim stavom (still_governs). Tumačenje koje nije prihvaćeno dokazano je kao kontrola (conflict_if_not_residual)."
+ }
+}

@@ -121,3 +121,7 @@ footer.site {font-size:.8rem;}
 .metric:nth-child(2) strong {color:var(--cert);}
 .metric:nth-child(3) strong {color:var(--cand);}
 @media(max-width:40rem){.metrics{grid-template-columns:repeat(2,minmax(0,1fr));}.finding{padding:1rem 0;}.filters{grid-template-columns:repeat(2,minmax(0,1fr));}.site-nav{margin-bottom:1.25rem;}}
+.language {white-space:nowrap;}
+.language a {margin-left:0; display:inline-block; padding:.35rem 0;}
+.language [aria-current] {font-weight:700;}
+.pending {color:var(--muted); font-style:italic;}

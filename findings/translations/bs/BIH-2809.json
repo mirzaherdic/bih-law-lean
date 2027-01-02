@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2809",
+ "source": {
+  "title": "0c4e5dd8e82aa462",
+  "explanation": "f1adf1e6bcf0f401",
+  "defect.condition.0": "44d32d1ec38523f8",
+  "defect.why_unsatisfiable.0": "bf1fd9a587533b1d"
+ },
+ "text": {
+  "title": "Novčana kazna za pravno lice koje ne izda kontrolnu markicu veterinarskog lijeka (zakon FBiH o veterinarskim lijekovima čl. 59 st. 1 tač. 8): od 70/08 markicu izdaje samo Ministarstvo (čl. 39 st. 1)",
+  "explanation": "Čl. 59 st. 1 tač. 8 propisuje novčanu kaznu za pravno lice koje ne izda markicu iz čl. 39. Prije 70/08 čl. 39 odnosio se na pravno lice koje je izvršilo kontrolu. Čl. 13 propisa 70/08 zamijenio ga je: Ministarstvo izdaje markicu. Za prekršaj je potrebno pravno lice koje na osnovu čl. 39 duguje markicu, a jedini koji je sada duguje jeste Ministarstvo, koje je organ uprave, a ne pravno lice; ni Federacija ne može odgovarati za prekršaj (Zakon o prekršajima FBiH čl. 10). Dakle, niko ga ne može počiniti. Čl. 20 propisa 70/08 izmijenio je čl. 59 i ostavio tač. 8. Rezultat počiva na tumačenju '(član 39.)' kao uslova (samo onaj ko ima obavezu iz čl. 39 može je povrijediti). Ako se čita prema samim riječima, tačka bi kažnjavala svako pravno lice koje ne izda markicu, što je apsurdno, ali ne i mrtvo slovo. Da li federalno ministarstvo može biti pravno lice za potrebe propisa o prekršajima provjereno je samo u zakonu FBiH o organizaciji uprave (čl. 34 st. 4 to svojstvo daje upravnim organizacijama na osnovu akta o njihovom osnivanju, a o ministarstvima ne govori ništa). Tekst: 15/98 s primijenjenim 70/08 u corpus/; nema službenog prečišćenog teksta.",
+  "defect.condition.0": "ne izda markicu koju kontrolisani lijek mora nostiti (član 39.)",
+  "defect.why_unsatisfiable.0": "Počinilac mora biti pravno lice koje na osnovu čl. 39 duguje markicu; od čl. 13 propisa 70/08 jedini koji je duguje jeste Federalno ministarstvo, koje nije pravno lice koje se može novčano kazniti."
+ }
+}

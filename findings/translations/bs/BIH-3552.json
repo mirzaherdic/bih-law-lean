@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3552",
+ "source": {
+  "title": "64941de4ffe48f88",
+  "explanation": "785b570470493e39",
+  "rejected_reason": "5ee5823afa9b4f7d"
+ },
+ "text": {
+  "title": "Odredbe za koje je Ustavni sud BiH utvrdio da nisu u skladu s Ustavom i za čije je usklađivanje odredio rok: prestaju važiti narednog dana od dana objavljivanja te odluke (Pravila Ustavnog suda čl. 61 st. 6) naspram toga da prestaju važiti tek na osnovu naknadne odluke, kada rok protekne bez usklađivanja (čl. 61 st. 5)",
+  "explanation": "Adresati: Sud i svako ko primjenjuje odredbu. Primjer: Sud utvrdi da je jedan član zakona neustavan i da parlamentu rok od šest mjeseci; odluka se objavi 1. marta. Prema st. 6, kako je odštampan, član prestaje važiti 2. marta, jer je odluka 'iz stava (4)' ona kojom se određuje rok. Prema st. 5 on ostaje na snazi tokom roka i prestaje važiti tek kada Sud drugom odlukom utvrdi da ništa nije učinjeno; u suprotnom rok i ta druga odluka ne bi imali nikakvu svrhu. Dana 2. marta član se treba primijeniti i ne treba primijeniti. Prednost: nema je; oba stava nalaze se u istom članu istog akta i imaju isti datum i iste slučajeve. Dvojba: st. 6 je najvjerovatnije trebao uputiti na odluku iz st. 5, a ako se tako tumači, ništa nije u sukobu. Nalaz se stoga zasniva na upućivanju kako je odštampano; alat za provjeru upućivanja (linter) ne može to uočiti, jer st. 4 postoji i zaista govori o odluci. Sesija potvrđivanja treba dokazati oba tumačenja i može odbaciti nalaz na osnovu ispravljenog tumačenja. Tekst: Pravila iz prečišćenog teksta službenog glasila 94/14, uz izmjene 47/23 i 41/24 koje je primijenio projekat; Ustav iz teksta Ustavnog suda na bosanskom jeziku, koji je prijevod (engleski original nije u korpusu). Pronađeno u MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "rejected_reason": "Upućivanje u čl. 61 st. 6 ('odluke iz stava (4)') tumači se kao ispravljeno, tako da se odnosi na odluku iz st. 5; tako protumačena, oba stava su ispunjena istim danom, što je dokazano u Leanu (MH-2437): BihLaw.Findings.Bih3552.no_conflict. Kao i u BIH-1086, sam član isključuje odštampani broj. St. 5 imenuje odluku kojom se kaže da odredbe prestaju važiti i ne navodi dan; st. 6 navodi dan; st. 3 sadrži isto pravilo za redovni slučaj. Uz st. 4 odredbe bi prestale postojati prije isteka roka, odluka iz st. 5 uvijek bi dolazila prekasno (paragraph5_idle), a izuzetak iz st. 4 doveo bi do istog rezultata kao st. 3. Kako su odštampana, ta dva stava zaista jesu u sukobu (kontrola conflict_as_printed): to je omaška u izradi teksta koju bi Sud trebao ispraviti, a ne dva pravila."
+ }
+}

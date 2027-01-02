@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3220",
+ "source": {
+  "title": "964fb862ab6f0966",
+  "explanation": "afeae33966ee5884",
+  "rejected_reason": "8dd08f677740cc5b",
+  "defect.condition.0": "507e04f769a51010",
+  "defect.why_unsatisfiable.0": "998a539dc0fbf7b4"
+ },
+ "text": {
+  "title": "Plaćanje akcize na domaće duhanske prerađevine nakon prve prodaje (Zakon o akcizama čl. 23 st. 4): primjenjuje se samo na markiranu robu koja 'ne podliježe' st. 3, ali st. 3 obuhvata svaku duhansku prerađevinu za koju se preuzimaju markice (čl. 22 st. 1 tač. c)",
+  "explanation": "Na koga se odnosi: na domaće proizvođače cigareta i drugih duhanskih prerađevina. Prema st. 3 akciza se plaća u roku za uvozne dažbine 'u slučajevima iz čl. 22 st. 1 tač. b i c', a tač. c je svako preuzimanje markica za duhanske prerađevine, bile one uvezene ili ne; riječi 'kod uvoza' stoje samo ispred tač. d (alkoholna pića i vino). St. 4 zatim uređuje tač. c i d 'za proizvode koji ne podliježu plaćanju akcize prema stavu (3)'. Kod duhana takvog proizvoda nema, pa se st. 4 na njega nikada ne primjenjuje, iako navodi tač. c. Domaćem proizvođaču ostaje rok za uvozne dažbine, koji ne počinje teći jer nema uvoza. Dvojbe: (1) 'kod uvoza' može se čitati tako da se odnosi i na tač. c, što objema stavovima daje njihov očigledan smisao (uvoz / domaća roba); (2) pravilnik (čl. 25) tako postupa u praksi. Mrtvi dio je pominjanje tač. c, a ne cijeli stav. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-2211): BihLaw.Findings.Bih3220.not_dead. St. 4 navodi dva slučaja, markice za duhan (tač. c) i markice za alkoholna pića i vino (tač. d), a dovoljan je jedan: domaća alkoholna pića i vino nikada nisu obuhvaćeni st. 3, ni po jednom njegovom tumačenju. Sam slučaj duhana je prazan samo ako st. 3 obuhvata svako preuzimanje duhanskih markica (tobacco_case_empty_if_all). Akt pokazuje da se st. 3 odnosi na uvoz: on propisuje rok za uvozne dažbine, koji domaći proizvođač nema; sam st. 4 navodi tač. c među slučajevima koji mogu biti izvan st. 3; čl. 46a st. 2, o duhanskim prerađevinama, govori o plaćanju 'na način propisan članom 23. st. (3) i (4)'; a 50/22 čl. 2 brisao je poseban stav prema kojem se akciza na duhan plaćala prilikom preuzimanja markica. Ako se tako čita, slučaj duhana je živ (tobacco_case_live), a čl. 25 st. 1 pravilnika, kako je izmijenjen sa 85/22, primjenjuje rok za uvozne dažbine na uvezene duhanske prerađevine. Ostaje samo nedovoljno precizna formulacija: 'kod uvoza' stoji samo ispred tač. d.",
+  "defect.condition.0": "za proizvode koji ne podliježu plaćanju akcize prema stavu (3) ovog člana",
+  "defect.why_unsatisfiable.0": "za slučajeve iz tač. c uslov zahtijeva duhansku prerađevinu s markicama koja ne podliježe st. 3, dok st. 3 obuhvata sve slučajeve iz čl. 22 st. 1 tač. c i ne ograničava ih na uvoz"
+ }
+}

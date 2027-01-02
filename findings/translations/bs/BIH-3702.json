@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3702",
+ "source": {
+  "title": "addfe0f6c6bea8fc",
+  "explanation": "8d77c1f93255faf9",
+  "rejected_reason": "b8ba908978a55620"
+ },
+ "text": {
+  "title": "Dijete od 14 godina koje raspolaže imovinom stečenom vlastitim radom: samostalno (Porodični zakon RS čl. 334 st. 2) naspram samo uz saglasnost roditelja ili staratelja (čl. 94 st. 1)",
+  "explanation": "Djevojčica od 14 godina zaradila je honorar za ulogu u filmu i prodaje kameru koju je njime kupila. Čl. 334 st. 2 dozvoljava djetetu da samostalno upravlja i raspolaže imovinom stečenom vlastitim radom i ne navodi nikakav uzrast. Čl. 94 st. 1 djetetu od 14 godina daje samo isključivo korisne, neutralne i manje značajne pravne poslove; za sve ostale potrebna je saglasnost roditelja. Čl. 94 st. 2 oslobađa stečenu imovinu od te saglasnosti, ali tek od uzrasta od 15 godina. Odbačen u MH-2458: čl. 94 st. 2 je pravilo o uzrastu za obje odredbe (rejected_reason), pa je djevojčici potrebna saglasnost. Pronađen u MH-2352. Tekst: corpus/rs/porodicni-zakon (17/23 s primijenjenim 27/24 i 61/25; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2458): BihLaw.Findings.Bih3702.not_genuine (no_collision). Čl. 94 st. 2 određuje uzrast za čl. 334 st. 2: obje odredbe govore o djetetu koje upravlja i raspolaže onim što je steklo vlastitim radom, a čl. 94, član o poslovnoj sposobnosti djeteta, dozvoljava mu da to čini pravnim poslovima od 15 godina. Čl. 334 određuje koga se ta imovina tiče, djeteta, a ne roditelja (st. 3 'osim one koju je maloljetnik stekao svojim radom'). Kada bi čl. 334 st. 2 takve pravne poslove dozvoljavao bez saglasnosti u bilo kojem uzrastu, uzrast iz čl. 94 st. 2 ne bi bio odlučujući ni u jednom slučaju (age_idle_if_alone) i dijete od šest godina moglo bi samostalno prodati svoju imovinu. Uz taj uzrast, čl. 334 st. 2 zadržava primjenu na mlađu djecu, i to na zadržavanje i korištenje onoga što su zaradila (keeps_use). Čl. 237 st. 2 i 267 st. 1 imaju isti uzrast za zaradu. Ovo je zaključak izveden tumačenjem, a ne izričita odredba: čl. 334 ne upućuje na čl. 94. Čitan sam za sebe, bio bi u sukobu s čl. 94 st. 1 u uzrastu od 14 godina (conflict_if_alone)."
+ }
+}

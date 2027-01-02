@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1741",
+ "source": {
+  "title": "51b184a72ad959a1",
+  "explanation": "ec4560b5ae5930f8",
+  "rejected_reason": "80399431eeb428ac",
+  "defect.situation.0": "6d005c3fd11769b2",
+  "defect.why_impossible.0": "4c266341b47ca699"
+ },
+ "text": {
+  "title": "Usvojenje djeteta čije je rođenje upisano prema prebivalištu majke: upisuje se u matičnu knjigu mjesta rođenja, pri čemu se istovremeno poništava raniji upis (FBiH Zakon o matičnim knjigama čl. 19 st. 3 i 4), iako ta matična knjiga nema takav upis (čl. 13 st. 1)",
+  "explanation": "Majka s prebivalištem u Konjicu rodi dijete u bolnici u Sarajevu. Od 80/14 rođenje se upisuje u Konjicu (čl. 13 st. 1). Dijete kasnije bude potpuno usvojeno. Prema čl. 19, koji nije izmijenjen s 80/14, usvojenje se upisuje u matičnu knjigu koja se vodi za mjesto rođenja, Sarajevo, a matičar istovremeno poništava raniji upis; u sarajevskoj matičnoj knjizi nema ranijeg upisa. Prije 80/14 rođenja su se upisivala tamo gdje je dijete rođeno i ta dva stava bila su međusobno usklađena. Dvojbe: (1) matičar u Konjicu može poništiti upis na osnovu istog rješenja, pa obavezu iz st. 4 mogu ispuniti dva matičara zajedno; (2) uputstvo FBiH o vođenju matičnih knjiga (t. 86) i čl. 77a mogu se tumačiti tako da to uređuju; (3) 'mjesto gdje je dijete rođeno' može se široko tumačiti kao mjesto u kojem se rođenje upisuje. Tekst: 37/12 s primijenjenim 80/14 u korpusu (nema službenog prečišćenog teksta); stavovi se broje prema položaju. Pronađeno u MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "rejected_reason": "Obaveza se može ispuniti u svakom slučaju, što je dokazano u Leanu (MH-1271): BihLaw.Findings.Bih1741.meetable : ¬ ImpossibleDuty. Prema čl. 19 st. 4 raniji upis se poništava kada se upisuje usvojenje, zabilješkom koju 'matičar' vrši na osnovu rješenja o usvojenju; ta odredba ne kaže da je to matičar iz st. 3 koji vrši novi upis. Matičar koji vodi raniji upis može istovremeno postupiti po istom rješenju (prema čl. 48 akt se dostavlja nadležnom matičaru; čl. 30 st. 3 i čl. 51 st. 2 poznaju radnje u dvije matične knjige u jednoj stvari). Kada bi jedan matičar morao učiniti oboje, obavezu bi bilo nemoguće ispuniti kad god općina majke nije mjesto rođenja (impossible_if_one_registrar); prije 80/14 to dvoje se podudaralo (possible_when_entered_at_birthplace). Ono što preostaje jeste koordinacija koju je izmjena ostavila neuređenom, a ne nemoguća obaveza. Formalizirano za dijete rođeno u Federaciji.",
+  "defect.situation.0": "potpuno usvojenje djeteta rođenog izvan općine prijavljenog prebivališta majke, nakon 80/14",
+  "defect.why_impossible.0": "matičar koji upisuje usvojenje (matična knjiga mjesta rođenja, čl. 19 st. 3) nema raniji upis rođenja koji bi poništio: taj upis nalazi se u matičnoj knjizi prema prebivalištu majke (čl. 13 st. 1)"
+ }
+}

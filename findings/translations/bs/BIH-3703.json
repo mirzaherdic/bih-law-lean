@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3703",
+ "source": {
+  "title": "81b836c6f72f3607",
+  "explanation": "edb1abcf23dff75d",
+  "rejected_reason": "76b03920822419f6"
+ },
+ "text": {
+  "title": "Dijete rođeno u novom braku majke 270 do 300 dana nakon prestanka njenog ranijeg braka: ocem se smatra kako sadašnji muž, tako i raniji (RS Porodični zakon čl. 127 st. 2)",
+  "explanation": "Žena se razvede, odmah ponovo sklopi brak i rodi dijete 285 dana nakon prestanka prvog braka. Dijete je rođeno 'u braku', pa čl. 127 st. 2 pretpostavlja da je otac sadašnji muž; ono je rođeno i 'u periodu do 300 dana po prestanku braka', pa isti stav po svom tekstu pretpostavlja da je otac muž iz tog braka. St. 4 rješava preklapanje u korist ranijeg muža, ali samo za rođenja prije isteka roka od 270 dana. Odbačeno u MH-2458: od tada je otac sadašnji muž, kako pokazuju st. 4 a contrario i st. 5 (rejected_reason). Pronađeno u MH-2352. Tekst: corpus/rs/porodicni-zakon (17/23 s primijenjenim 27/24 i 61/25; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-2352-family-codes-rs-brcko.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2458): BihLaw.Findings.Bih3703.not_genuine (no_collision). Čl. 127 st. 4 i 5 raspoređuju rođenja u kasnijem braku između dvojice muževa. St. 4 ona iz prvih 270 dana dodjeljuje ranijem mužu ('ali prije isteka roka od 270 dana') i time kasnija ostavlja sadašnjem mužu; kad bi se pretpostavka iz st. 2 u korist ranijeg muža nastavila do 300. dana uporedo s novim brakom, granica od 270 dana ne bi odlučivala ni o čemu. St. 5 to potvrđuje: sadašnji muž može osporavati 'svoje očinstvo' samo kada se on smatra ocem, i tek tada raniji muž dolazi na njegovo mjesto. Dakle, niko nema dva oca, a do 300. dana niko nije bez oca (one_father). Ovo je zaključak izveden tumačenjem (st. 4 a contrario), a ne izričita odredba. Dva dijela st. 2, čitana sama za sebe, bila bi u sukobu (conflict_if_alone)."
+ }
+}

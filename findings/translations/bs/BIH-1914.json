@@ -1,0 +1,11 @@
+{
+ "id": "BIH-1914",
+ "source": {
+  "title": "f9446142be38164b",
+  "explanation": "228c2624a052a1e5"
+ },
+ "text": {
+  "title": "Obrazac 15 (Knjiga o korištenju faksimila) u Zapadnohercegovačkom kantonu: vertikalni A-4 (Pravilnik o uredskom poslovanju čl. 98 st. 1 tač. d) naspram horizontalnog A-5 (čl. 98 st. 1 tač. e)",
+  "explanation": "Ko: onaj ko štampa obrazac na kojem se vodi Knjiga o korištenju faksimila (čl. 70 st. 7). Tač. d) i e) jednog stava daju obrascu 15 dva formata, a čl. 99 st. 1 ne dopušta nikakvo odstupanje od propisanog oblika i veličine. Nijedna tačka nije posebnija: svaka navodi obrasce koje druga ne navodi. Pronađeno rasporedom otkrivanja zzh-pup-98; dokazano u MH-1396. Vjerovatni uzrok je štamparska greška: tač. e) vjerovatno se odnosila na obrazac 16, potvrdu za spise izuzete iz arhive (čl. 94 st. 3), koji nijedna tačka ne navodi; kada se na njegovo mjesto stavi 16, ništa nije u sukobu (no_clash_if_e_means_16). Štampani obrasci (službeno glasilo 1/21 str. 57 do 59; u korpusu od MH-1739 kao 'Obrazac broj 15' i 'Obrazac broj 16') odgovaraju tome: obrazac 16 označen je sa 'Format A- 5' i nacrtan horizontalno. Oni ne rješavaju pitanje formata obrasca 15, čija je naslovna strana označena sa 'Format A - 3' i nacrtana horizontalno, što je treći format u prilogu koji je sastavni dio pravilnika (čl. 100). Zapis: documentation/leads/mh-1385-office-work-rulebooks.md. Nezavisna provjera (MH-1738): druga formalizacija, izrađena bez uvida u prvu, dokazuje isti sukob (BihLaw.Findings.Bih1914CrossCheck.conflict). Dvije formalizacije se slažu u pogledu obrazaca koje svaka tačka navodi, formata kao ponašanja, toga da čl. 99 st. 1 čini svaku tačku obavezujućom, primjera (obrazac 15) i toga da nijedna tačka nije posebnija (obrazac 5 nalazi se samo u tački d, a obrazac 11 samo u tački e). Razlike, od kojih nijedna ne otklanja sukob: (1) druga izričito navodi da je obrazac jedan od obrazaca ovog pravilnika, što prva uzima kao dato; (2) druga također dokazuje da je obrazac 15 jedini obrazac u objema tačkama (collision_only_for_form_15) i da oznaka 'Format A - 3' ne odgovara nijednoj (mark_on_form_fits_neither); (3) samo prva dokazuje da ništa nije u sukobu ako se tač. e) čita kao 16. Obje to uzimaju kao vjerovatni uzrok omaške, a ne kao tekst koji je na snazi."
+ }
+}

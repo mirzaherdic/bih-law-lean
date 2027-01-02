@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2868",
+ "source": {
+  "title": "9f38faa35093e319",
+  "explanation": "b406962d848adc92",
+  "rejected_reason": "ecb5d076bcb789d9"
+ },
+ "text": {
+  "title": "Ko daje saglasnost na statut Veterinarske komore Federacije: federalni ministar (FBiH Zakon o veterinarstvu čl. 114 st. 4) ili Vlada Federacije (državni Zakon o veterinarstvu u BiH čl. 60 st. 2)",
+  "explanation": "Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situacija: Komora mijenja dio svog statuta koji se odnosi na licence, što je javno ovlaštenje. Zakon FBiH traži saglasnost ministra, a državni zakon saglasnost Vlade. Statut koji je odobrio ministar, a nije Vlada, valjan je po jednom, a nije po drugom. Prednost: državni zakon 34/02 je kasniji, ali ne stavlja van snage 46/00 (njegov čl. 102 navodi druge zakone); čl. 99 dao je entitetima godinu dana da usklade 46/00, a nije pronađen nijedan zakon FBiH kojim je to učinjeno; čl. 98 st. 2 zadržava samo podzakonske akte, ako nisu u suprotnosti. Oba teksta ostaju na snazi; to da bi državni zakon trebao imati prednost jeste argument o tome koji od njih ustupa i ne pokazuje da su oni saglasni. Dvojbe: (1) obje saglasnosti mogu se pribaviti, pa ako se tumače kao dva uslova, zakoni su saglasni; (2) za dijelove izvan javnih ovlaštenja govori samo pravilo FBiH.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2017): BihLaw.Findings.Bih2868.not_genuine (no_collision). Svaki zakon traži po jednu saglasnost na statut Komore, a obje se mogu pribaviti. Nijedan zakon ne kaže da je njegova saglasnost dovoljna, da statut s njom stupa na snagu, niti da nijedan drugi organ ne smije dati saglasnost. Jednako je odlučeno u MH-2017 za BIH-2867 do 2870: dva uslova postavljena dvama zakonima sabiraju se, jer se obje odluke mogu pribaviti; tekst koji odluku jednog organa čini dovoljnom u sukobu je sa zabranom koju ukida samo odluka drugog organa (kao BIH-1327). Čl. 60 državnog zakona nema riječi poput 'može … kada' (čl. 63) ili 'dozvoljava se … odlukom' (čl. 24). Ako jedan organ odbije, neispunjen je samo uslov iz njegovog zakona; drugi zakon ne nalaže Komori da statut ipak primjenjuje. Ovo je zaključak izveden iz šutnje. Dva druga tumačenja učinila bi sukob stvarnim i dokazana su kao kontrole: svaka saglasnost pridržana isključivo svom organu (conflict_if_exclusive) i saglasnost Vlade dovoljna za dio o javnim ovlaštenjima (conflict_if_enough)."
+ }
+}

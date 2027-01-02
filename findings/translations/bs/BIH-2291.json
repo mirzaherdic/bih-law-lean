@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2291",
+ "source": {
+  "title": "9f68e38161c3d747",
+  "explanation": "1914e839901e749c",
+  "rejected_reason": "d81bc52faffca1c9"
+ },
+ "text": {
+  "title": "Razrješenje predsjednika Federacije na zahtjev jednog doma Parlamenta: o njemu odlučuje Ustavni sud (Zakon o postupku pred Ustavnim sudom FBiH čl. 45 st. 1, 46, 47) naspram toga da je moguće samo na zahtjev dvotrećinske većine svakog doma (Ustav Federacije BiH čl. IV.B.3 st. 1)",
+  "explanation": "Pronađeno u MH-1723 (documentation/leads/mh-1723-constitutional-court-procedure.md). Adresat: Ustavni sud kojem je podnesen zahtjev za razrješenje predsjednika. Primjer: Predstavnički dom dvotrećinskom većinom izglasa zahtjev i podnese ga; Dom naroda to ne učini. Zakon dosljedno govori o zahtjevu jednog doma ('Захтјев дома Парламента Федерације', čl. 45 st. 1), čini 'dom koji je podnio zahtjev' stranom u postupku (čl. 46) i nalaže Sudu da odluči o meritumu: da razriješi ili da odbije neosnovan zahtjev (čl. 47). Prema Ustavu Sud postupa po zahtjevu koji je podržan dvotrećinskom većinom svakog doma, pa u ovom slučaju ne smije razriješiti predsjednika. Dvojbe: (1) jednina možda samo opisuje zahtjev koji podnosi svaki dom, pri čemu Sud čeka oba; zakon nigdje ne kaže da je jedan dovoljan; (2) čl. 26 st. 1 nalaže Sudu da odbaci zahtjev podnosioca koji nije ovlašten, a ko je ovlašten stvar je Ustava: u tom slučaju sam zakon vodi do ustavnog odgovora i ništa nije u sukobu; (3) čl. IV.A.20 st. 1 b) daje podnošenje zahtjeva Parlamentu. Kandidat opstaje samo ako se čl. 45 do 47 tumače tako da imenuju ovlaštenog podnosioca zahtjeva. Izmjena čl. 46 članom 8 akta 37/03 tumači se kako je navedeno u napomenama u datoteci meta.json tog akta; ona ne dira citirane riječi. Zakon je čitan u srpskim primjercima brojeva 6/95 i 37/03 samog Ustavnog suda, pri čemu je 37/03 primijenjen u ovom projektu, a ne u službenom glasilu.",
+  "rejected_reason": "Ništa nije u sukobu (teorema BihLaw.Findings.Bih2291.not_genuine). Zakon traži ovlaštenog podnosioca zahtjeva (čl. 9) i nalaže Sudu da odbaci zahtjev onoga ko to nije (čl. 26 st. 1), ali ne kaže ko je ovlašten tražiti razrješenje: čl. 45 propisuje sadržaj zahtjeva doma, a čl. 46 strane u postupku. Jedino pravilo o tome je čl. IV.B.3 st. 1 Ustava, dvije trećine svakog doma, a za tu ustavnu funkciju zakon samo uređuje postupak (čl. 1). Zahtjev samo jednog doma odbacuje se prije nego što se dođe do čl. 47; uz obje većine oba teksta dozvoljavaju razrješenje. Ovo je zaključak izveden iz zakona čitanog u cjelini, a ne iz odredbe o prednosti; kada bi čl. 45 do 47 imenovali jedan dom kao ovlaštenog podnosioca zahtjeva, ovaj par bio bi u sukobu (kontrola genuine_if_one_house_suffices)."
+ }
+}

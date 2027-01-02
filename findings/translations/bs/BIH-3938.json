@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3938",
+ "source": {
+  "title": "dde22999b905faf6",
+  "explanation": "c8413615dbd41ba9",
+  "rejected_reason": "b86a71f027156631"
+ },
+ "text": {
+  "title": "Odbijen uslovni otpust, kazna od tačno dvije godine: nova molba nakon četiri mjeseca naspram nakon šest mjeseci (zakon RS o izvršenju krivičnih sankcija čl. 188 st. 2)",
+  "explanation": "Ko: osuđenik koji ponovo podnosi molbu i Komisija koja molbu mora uzeti u razmatranje ili je odbaciti kao preuranjenu. Primjer: osuđenik na kaznu od tačno dvije godine, čija je molba pravosnažno odbijena 1. marta, ponovo podnosi molbu 1. augusta, pet mjeseci kasnije. Prema prvom pravilu rok čekanja (četiri mjeseca) je istekao, a prema drugom (šest mjeseci) molba je preuranjena. I 'Do dvije godine' i 'od dvije godine i više' obuhvataju dvije godine. Zaključivanje: vrijeme 'prije kojeg' se molba ne može podnijeti podrazumijeva da se ona može podnijeti nakon njega; ako se ta pravila čitaju kao dvije gole zabrane, obje se poštuju čekanjem od šest mjeseci, i tada ništa nije u sukobu. Prednost: jedna rečenica, nema klauzule o prednosti, nijedan raspon ne sadrži drugi. Pronađeno pomoću rasporeda rs-zikps-188. Dvojba: to da raspon 'do X' ili 'od X do Y' uključuje svoje krajnje vrijednosti jeste tumačenje, i to ono iz potvrđenih nalaza o takvim rasponima (BIH-0270 do 0272). Tekst: 63/18 sa 55/23 i 29/26, kako je primijenjen u ovom projektu; službeni prečišćeni tekst ne postoji. Trag: documentation/leads/mh-2623-execution-of-sanctions.md.",
+  "rejected_reason": "Ništa nije u sukobu, što je dokazano u Leanu (MH-2634): BihLaw.Findings.Bih3938.not_genuine. Oba pravila su zabrane s najkraćim rokom čekanja ('ne može se podnijeti prije isteka'), a dvije takve donje granice nikada se ne sukobljavaju: molba podnesena nakon šest mjeseci poštuje obje, i kod tačno dvije godine, gdje se obje primjenjuju (both_apply). To da se molba može podnijeti čim protekne četiri mjeseca samo je zaključivanje; stav ne daje takvo pravo, a pravo na podnošenje molbe (čl. 186 st. 1) nema vlastitog roka koji bi čl. 188 st. 2 potvrđivao. Uz takvo zaključivanje sukob bi bio stvaran, što je dokazano kao kontrolna provjera (conflict_if_right_after_four_months). Ono što ostaje jeste nomotehnička greška: kod dvije godine tekst ne kaže koji se rok čekanja htio propisati."
+ }
+}

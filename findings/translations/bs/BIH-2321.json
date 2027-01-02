@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2321",
+ "source": {
+  "title": "538258f8619fb0da",
+  "explanation": "a0c91c2141d87f5e",
+  "defect.condition.0": "4215696f393e4505",
+  "defect.why_unsatisfiable.0": "5cf24aa6aac3cd5f"
+ },
+ "text": {
+  "title": "Naturalizacija: nije izrečena mjera protjerivanja ili udaljenja 'i da je ova odluka još uvijek na snazi' (Zakon o državljanstvu BiH čl. 9 st. 1 tač. d)",
+  "explanation": "Stranac koji nikada nije bio protjeran podnosi zahtjev za državljanstvo. Tač. d traži da podnosiocu zahtjeva nije izrečena mjera protjerivanja ili udaljenja 'i da je ova odluka još uvijek na snazi'. Oba dijela su uslovi koji moraju biti ispunjeni ('ako ispunjava slijedeće uslove'), povezani veznikom 'i'. Ako mjera nije izrečena, ne postoji odluka koja bi mogla biti na snazi; ako je neka odluka na snazi, mjera je izrečena. Onako kako je tačka odštampana, niko ne ispunjava tač. d. Ono što se htjelo reći jeste da nijedna takva mjera nije na snazi. Zakon FBiH sadrži iste riječi u čl. 8 st. 1 tač. d (BIH-1950). Dvojbe: (1) sud ili organ bi tačku tumačio onako kako je zamišljena, jer doslovni tekst obesmišljava čl. 9 (tako protumačen, on ima slučajeve primjene, live_as_meant); pravilnik o dokazima 7/14 čl. 2 traži samo dokaz da mjera nije izrečena; (2) u toj tački nema druge odluke na koju bi se 'ova odluka' mogla odnositi. Dokaz ostavlja ostalih jedanaest tačaka otvorenim: pravilo je mrtvo šta god one tražile. Tekst: za državni zakon korišten je službeni prečišćeni tekst 22/16 (nije pronađena nijedna kasnija izmjena). Pronađeno u MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md); dokazano u MH-1757. Nezavisna provjera (MH-2153, BihLaw.Findings.Bih2321CrossCheck): druga, nezavisna formalizacija dokazuje isto mrtvo pravilo uz isto tumačenje: tačke a do l su kumulativne, dvije klauze tač. d povezane su veznikom 'i', 'ili' stoji između dvije mjere pod negacijom, a 'ova odluka' je odluka kojom je mjera izrečena. Razlike: (1) nezavisna provjera ispisuje ostalih jedanaest tačaka, pri čemu ostavlja otvorenim ono što organ u njima mora cijeniti, dok prvi modul ima jedan parametar za sve njih; u oba je pravilo mrtvo šta god one tražile; (2) nezavisna provjera čini 'od strane organa čiji je legalitet uspostavljen Ustavom' uslovom mjere u obje klauze i navodi i druge mjere, dok prvi modul od početka računa samo mjere iz tač. d; slučajevi su isti; (3) kontrole se razlikuju samo po formi: obje pokazuju da je pravilo primjenjivo uz zamišljeno značenje. U nezavisnoj provjeri su tačke za koje je potrebna ocjena prvo bile zapisane kao otvoreni pojmovi, a nakon poređenja to je izmijenjeno tako da ostanu parametri, jer teorem ne počiva ni na jednoj od njih. To što bi organ tačku tumačio onako kako je zamišljena tiče se njene primjene, a ne teksta kako je odštampan, i ne otklanja nedostatak.",
+  "defect.condition.0": "i da je ova odluka još uvijek na snazi",
+  "defect.why_unsatisfiable.0": "tačka istovremeno traži da nijedna mjera nije izrečena i da je odluka kojom je ona izrečena još uvijek na snazi; odluka koja nikada nije donesena ne može biti na snazi"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "BIH-2453",
+ "source": {
+  "title": "75073916a29f893e",
+  "explanation": "57c118e3dd1a41e5",
+  "defect.domain.0": "94b7e7cf060e09da",
+  "defect.situation.0": "adadbd401f5dcb46",
+  "defect.searched.0": "076c15a9422f55b2",
+  "defect.searched.1": "b8f99bfee32ad75b",
+  "defect.searched.2": "01b7f757bd1b85f4",
+  "defect.searched.3": "4301fb09e8785b97",
+  "defect.not_discretion.0": "b8030bad86553d6f"
+ },
+ "text": {
+  "title": "Lista prekobrojnih u policiji BPK: kriteriji daju bodove samo za ocjene rada 'naročito uspješan', 'uspješan' i 'zadovoljava' (kolektivni ugovor za policiju BPK 2/26 Kriteriji II), pa policijski službenik ocijenjen sa 'dobar', 'vrlo dobar' ili 'odličan' (BPK Zakon o policijskim službenicima čl. 93 st. 1) nema bodove ni po jednom pravilu",
+  "explanation": "Utvrđeno u MH-1825. Komesar utvrđuje listu prekobrojnih radnika Uprave policije, između ostalog, prema ocjeni rada, 'a prema Kriterijima'. Kriteriji koriste skalu od tri ocjene koja nije skala iz zakona o policijskim službenicima. Samo se 'zadovoljava' nalazi u obje, a tamo je to najniža prolazna ocjena. Primjer: dva policijska službenika istog stepena stručne spreme, jednaka u svemu ostalom, jedan ocijenjen sa 'odličan' u obje godine, drugi sa 'zadovoljava': drugi dobija pet bodova po tački c), a prvi prema doslovnom tekstu nijedan, iako ima bolju ocjenu. Nijedno drugo pravilo ne pretvara jednu skalu u drugu. Dvojbe: (1) ocjene se mogu upariti po smislu ('odličan' kao 'naročito uspješan'), ali tri prolazne ocjene iznad 'zadovoljava' stoje naspram dvije u kriterijima, i ništa ne govori koja se gdje svrstava. (2) Skala je možda preuzeta iz pravila za državne službenike, za koje ima ishod; kriteriji su napisani za sve radnike ministarstva i policije. (3) Uredba Vlade o prekobrojnosti (zakon čl. 75 st. 11) možda sadrži pravilo; nema je u corpus/. Vrijeme i tekst: ugovor se primjenjuje od 1. 2. 2026 do 31. 12. 2026, a zatim najduže 90 dana (čl. 71, 73). Službeno glasilo ga objavljuje u obliku slika stranica; corpus/ sadrži prijepis napravljen vizuelnim čitanjem, a ovdje citirani član dva puta je pročitan i upoređen sa slikom.",
+  "defect.domain.0": "Listu prekobrojnih utvrđuje ministar … i policijski komesar … polazeći od stručne spreme, ocjene rada, … a prema Kriterijima",
+  "defect.situation.0": "Policijski službenik Uprave policije kojeg treba rangirati na listi prekobrojnih, ocijenjen sa 'odličan', 'vrlo dobar' ili 'dobar' u posljednje dvije godine: kriteriji ne navode bodove za tu ocjenu.",
+  "defect.searched.0": "ugovor, čl. 1 do 73 i Kriteriji u cijelosti",
+  "defect.searched.1": "BPK Zakon o policijskim službenicima čl. 75, 92 do 95, 141",
+  "defect.searched.2": "FBiH Zakon o radu čl. 96 do 111 (nema bodova ni ocjena)",
+  "defect.searched.3": "uredba Vlade o prekobrojnosti (zakon o policijskim službenicima čl. 75 st. 11): nema je u corpus/, nije pročitana",
+  "defect.not_discretion.0": "Čl. 10 st. 2 obavezuje komesara na primjenu kriterija, koji određuju bodove za svaku ocjenu i ne ostavljaju nikakav prostor za procjenu; ne postoji ni rezidualni red ('ostale ocjene') ni klauzula o ekvivalentnosti."
+ }
+}

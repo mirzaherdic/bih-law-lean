@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3917",
+ "source": {
+  "title": "89537b56161dfd28",
+  "explanation": "6a2333fcc77387e7",
+  "defect.situation.0": "04312b37f70b6112",
+  "defect.why_impossible.0": "2baf7871dd26dc58"
+ },
+ "text": {
+  "title": "Otvoreno akcionarsko društvo u RS koje ima internu reviziju, ali nema odbor za reviziju, koji je neobavezan: interni revizor ipak mora izvještavati odbor za reviziju (Закон о привредним друштвима čl. 323 st. 2, 320 st. 1), a zamjensko rješenje postoji samo za zatvorena društva (čl. 323 st. 8, 9)",
+  "explanation": "Adresat: interni revizor kotiranog društva čiji statut predviđa internu reviziju, kako to nalaže čl. 320 st. 1, a ne predviđa odbor za reviziju, što taj stav dozvoljava. Čl. 323 st. 2 a, b i v obavezuje revizora da izvještava odbor za reviziju. Takvog odbora nema. St. 8 i 9 uređuju upravo taj nedostatak, ali samo za zatvoreno društvo (revizor preuzima zadatke odbora i izvještava skupštinu akcionara), tako da u otvorenom društvu niko ne prima izvještaje niti obavlja zadatke iz st. 1. Čl. 320 st. 1 ima sadašnji tekst na osnovu 100/11 čl. 37; čl. 323 potiče iz 127/08 i nije usklađen. Dvojbe: (1) st. 9 može se primijeniti po analogiji; izričito ograničenje na zatvorena društva govori protiv toga, a o tome bi odlučio sud; (2) izvještavanje nekog organa može se tumačiti tako da se duguje samo ako taj organ postoji; tada je obaveza prazna, a ono što preostaje jeste praznina; (3) zakoni RS o tržištu hartija od vrijednosti i o računovodstvu i reviziji, kao i pravila berze, nisu u korpusu i moguće je da zahtijevaju da kotirana društva imaju odbor za reviziju. Dokazano u MH-2602 prema doslovnom tumačenju: st. 2 obavezuje revizora svakog akcionarskog društva. To pokazuje i sam st. 9, jer govori o 'izvještaje iz stava 2.' u društvu bez odbora i samo mijenja adresata, i to za zatvorena društva. Revizor ne može sam obrazovati odbor (čl. 322). Prema tumačenjima iz dvojbi (1) i (2) obavezu je moguće ispuniti (meetable_by_analogy, meetable_if_only_with_committee). Nezavisna provjera izvršena je u MH-2608, koji je napisan naslijepo: ista nemoguća obaveza, isti uslov usklađenosti (izvještaj odboru koji postoji), isti izuzetak iz st. 9 i isti primjer, kotirano društvo s internom revizijom i bez odbora. Razlike, od kojih nijedna ne mijenja rezultat: (a) drugi modul zahtijeva i da akti društva budu u skladu sa čl. 320 st. 1, što prvi za svoj primjer dokazuje zasebno; (b) drugi smatra da odbor postoji tek kada su njegovi članovi izabrani (čl. 322), a u primjeru odbor uopće nije ni predviđen. Oba dokazuju nedostatak za svako otvoreno društvo, bilo kotirano ili ne, tako da on ne zavisi od toga šta zakoni iz dvojbe (3) zahtijevaju samo od kotiranih društava.",
+  "defect.situation.0": "Otvoreno akcionarsko društvo uvršteno na službeno berzansko tržište, čiji statut predviđa internu reviziju, a ne predviđa odbor za reviziju (oboje kako to dozvoljava čl. 320 st. 1).",
+  "defect.why_impossible.0": "Izvještaje treba podnositi odboru za reviziju, koji ne postoji; zamjenski adresat iz čl. 323 st. 9 određen je samo za zatvorena društva."
+ }
+}

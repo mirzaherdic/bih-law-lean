@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4139",
+ "source": {
+  "title": "b4f609d2f7e46b8d",
+  "explanation": "13cd0b18c670f089",
+  "defect.situation.0": "761fee3a4024fb08",
+  "defect.why_impossible.0": "8e4f281abaacda1d"
+ },
+ "text": {
+  "title": "Javna priredba u Unsko-sanskom kantonu prijavljena manje od 24 sata prije početka: policija je mora zabraniti kao neblagovremeno prijavljenu, rješenjem donesenim najmanje 24 sata ranije (Zakon o javnim priredbama čl. 9 st. 1 tač. a u vezi sa čl. 9 st. 2)",
+  "explanation": "Ko: policijski organ koji prima prijavu. Primjer: prethodne večeri organizator prijavljuje koncert s ulaznicama koji počinje dvanaest sati kasnije; policija za njega nije znala. Prijava je neblagovremena (rok je sedam dana prije), pa čl. 9 st. 1 tač. a naređuje zabranu ('će rješenjem zabraniti'); čl. 9 st. 2 određuje krajnji rok za to rješenje, 24 sata prije početka, a taj je rok već bio istekao kada je prijava stigla. Rok je određen za dostavu rješenja ('dostavlja se'), koja ne može uslijediti prije donošenja rješenja. Čl. 15 ne zatvara tu prazninu: st. 1 dopušta službenim licima da spriječe priredbu zabranjenu na osnovu tač. b i d, a st. 2 ne sadrži osnov neblagovremene prijave. Dvojba je ista kao u nalazu BIH-3801, koji je dokazan dvaput i u pogledu nje ostaje kandidat: da li je taj rok posljednji trenutak za ispunjenje obaveze koja i dalje postoji ili granica ovlaštenja za zabranu, nakon koje naredba iz st. 1 ne traži ništa? Prema drugom tumačenju obavezu je uvijek moguće ispuniti. U prilog prvom: obje rečenice su naredbe, zakon ne kaže šta slijedi kada rok istekne, a osnov je samo kašnjenje, pa zabrana nikada ne bi obuhvatila najkasnije prijave. U prilog drugom: rok štiti organizatora, koji mora imati mogućnost da uloži žalbu i otkaže priredbu. MH-1999 je rok iz ovog zakona protumačio kao takvu granicu. Ko god riješi BIH-3801, riješio je i ovaj slučaj; zaseban dokaz ponovio bi istu dvojbu, pa se sesija potvrđivanja ne traži. Osnov neprovođenja mjera sigurnosti dijelom ima isti oblik: naredba za njih ostavlja najmanje 24 sata (čl. 8 st. 2), pa se za odbijanje može saznati nakon isteka krajnjeg roka; taj se osnov ovdje navodi, ali se u pogledu njega ništa ne tvrdi. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); sheme pretrage ne obuhvataju ovaj par, jer je rok ishod, a ne uslov.",
+  "defect.situation.0": "javna priredba prijavljena je dvanaest sati prije početka, dakle nije prijavljena blagovremeno",
+  "defect.why_impossible.0": "rješenje kojim se ona zabranjuje mora biti doneseno najmanje 24 sata prije početka, a taj je trenutak već bio prošao kada je prijava stigla"
+ }
+}

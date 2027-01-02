@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2026",
+ "source": {
+  "title": "3babf0734272f8e1",
+  "explanation": "21da537f7e17f393",
+  "rejected_reason": "f767e8d4d9fe9e1b"
+ },
+ "text": {
+  "title": "Premija rizika preduzeća prema klasi Z-scorea: bazna stopa −20%, +20% ili +30% (pravilnik o garancijama, Prilog 2, Član 3, tabela Z-scorea) naspram različitih stopa iz matrice (Član 3 st. 1)",
+  "explanation": "Ko: organ koji određuje premiju rizika i preduzeće bez kreditnog rejtinga. Primjer: javno preduzeće sa Z = 1,5 i garantovanim kreditom na tri godine. Kolona 'Premija rizika' u tabeli Z-scorea daje klasi 'Prihvatljiva' baznu stopu, a klasi 'Vrlo loša' baznu stopu +30%. Uz baznu stopu iz matrice od 1,00% to iznosi 1,30%; matrica klasi 'Vrlo loša' daje 2,00%. Razlikuju se i 'Visoka' (0,80% naspram 0,75%) i 'Loša' (1,20% naspram 1,50%). Organ ne može naplatiti oboje. Tumačenje: 'bazna stopa' je stopa one klase čija je premija samo 'Bazna stopa'; prilog nigdje drugdje ne definiše taj pojam. Dvojbe za sesiju potvrđivanja: (1) st. 3 naziva 'bazna stopa' stopu 'utvrđenu prema klasifikaciji', pa tabela može biti drugi korak koji se primjenjuje na stopu iz reda same te klase (2,00% +30%), te se dva pravila tada primjenjuju jedno za drugim, iako se za matricu kaže da sama određuje 'stopu premije rizika'; (2) '+30%' može značiti procentne poene, što također ne odgovara nijednom redu. Preklapanje klasa 'Granična' i 'Loša' (BIH-2006) i red koji nedostaje (BIH-2007) drugi su nedostaci istih tabela. Pronađeno u MH-1112 (documentation/leads/mh-1112-fbih-debt-bylaws.md).",
+  "rejected_reason": "Obje odredbe mogu se ispoštovati, što je dokazano u Leanu (MH-1449): BihLaw.Findings.Bih2026.not_genuine. Prilog ipak kaže šta je 'bazna stopa': 'utvrđenu prema klasifikaciji iz stava (2) ovog člana' (Član 2 st. 4, Član 4 st. 4), a st. 2 je tamo matrica sa stopom za svaku klasu; Član 3 st. 3 sadrži istu rečenicu s pogrešnim brojem stava. Dakle, bazna stopa je stopa koju matrica određuje za vlastitu klasu preduzeća, a procenat iz tabele Z-scorea primjenjuje se na nju ('Vrlo loša', ispod pet godina: 2,00% i 30% od toga, 2,60%), kao i umanjenje iz st. 2. Odredbe su u sukobu samo ako je 'bazna stopa' stopa iz reda 'Prihvatljiva', a stopa iz matrice konačna premija (clash_if_acceptableRow), protiv čega govori način na koji prilog koristi te riječi. To što se klasa tada računa dvaput predmet je kritike, a ne protivrječnost. Red matrice za klasu 'Granična' koji nedostaje (BIH-2007) time nije obuhvaćen."
+ }
+}

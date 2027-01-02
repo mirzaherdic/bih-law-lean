@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2262",
+ "source": {
+  "title": "dfb7aeb244ccbbb5",
+  "explanation": "68c6de82a564e4b5",
+  "rejected_reason": "91b8e1e0d1ad67ba"
+ },
+ "text": {
+  "title": "FBiH Krivični zakon: provaljivanje u zaštićenu kompjutersku bazu ličnih podataka, kazna zatvora do šest mjeseci (čl. 186 st. 2) naspram novčane kazne ili kazne zatvora do tri godine (čl. 393 st. 2)",
+  "explanation": "Ko: osoba koja neovlašteno provali zaštitu kompjuterske baze ličnih podataka. Čl. 186 st. 2 propisuje kaznu zatvora do šest mjeseci, a ne propisuje novčanu kaznu, dok čl. 393 st. 2 propisuje novčanu kaznu ili kaznu zatvora do tri godine. Novčanu kaznu, odnosno kaznu od dvije godine, jedna odredba dozvoljava, a druga zabranjuje. Uslovi se ukrštaju: čl. 186 navodi lične podatke i ne traži zaštitne mjere, čl. 393 navodi zaštitne mjere i bilo koje podatke. Dvojbe: glave se razlikuju (slobode i prava čovjeka; elektronska obrada podataka), što govori u prilog sticaju više nego kod drugih parova; a ako je riječ o jednom krivičnom djelu, vrsta podataka mogla bi čl. 186 učiniti specijalnom odredbom, tako da su osjetljiviji podaci slabije zaštićeni. MH-1311 je uporedio čl. 186 sa čl. 193 (BIH-2231), a ne sa čl. 393. Glavni prigovor: sticaj. Kada je jednom radnjom učinjeno više krivičnih djela, prema čl. 54 st. 1 za svako se utvrđuje kazna, svaka u svojim granicama, i ništa nije u sukobu. Sukob počiva na tumačenju da je riječ o jednom krivičnom djelu opisanom dva puta: ista osoba, ista radnja i isti zaštićeni interes. Zakon nigdje ne kaže koji se opis tada primjenjuje. Rasponi kazni tumače se kao u BIH-0096: dozvola sudu da bira unutar raspona i obaveza da ostane u njemu (čl. 49 st. 1); ublažavanje (čl. 50, 51) ostavljeno je po strani primjerom bez olakšavajućih okolnosti. Tekst: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 s primijenjenim svim izmjenama i dopunama; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-1313-criminal-code-303-398.md.",
+  "rejected_reason": "Dva krivična djela, a ne jedno opisano dva puta, tako da ništa nije u sukobu, dokazano u Leanu (MH-1622): BihLaw.Findings.Bih2262.not_genuine. Svaki član obuhvata povredu koju drugi izostavlja: čl. 186 st. 2 povrijeđenu tajnost osoba na koje se podaci odnose, bez obzira na to da li je išta bilo zaštićeno; čl. 393 st. 2 savladanu zaštitu imaoca sistema, bez obzira na to o kojim je podacima riječ. Oštećeni se razlikuju. Prema čl. 54 st. 1 tada se za svako krivično djelo utvrđuje kazna unutar njegovog raspona (docs/method/conflicts.md, 'Dva raspona kazne za jedno djelo'). Da je riječ o jednom krivičnom djelu, uslovi bi se ukrštali, a rasponi kazni bili bi u sukobu (conflict_if_one); to tumačenje nije prihvaćeno."
+ }
+}

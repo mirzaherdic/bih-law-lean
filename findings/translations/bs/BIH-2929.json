@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2929",
+ "source": {
+  "title": "d2d2cb3a1e4b6ac7",
+  "explanation": "e8de179ab32cefb0",
+  "defect.condition.0": "5b3f88073822f9c1",
+  "defect.why_unsatisfiable.0": "99c34c1bbe76a341"
+ },
+ "text": {
+  "title": "Poluautomatsko dugo oružje koje istovremeno ispaljuje više od 11 metaka i prima najviše tri: tačka 6 kategorije B zakona o oružju Kantona Sarajevo ne opisuje nijedno oružje (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 6 st. 1 tač. c tačka 6, tač. b tačka 2)",
+  "explanation": "Koga se tiče: policijske uprave koja mora svrstati poluautomatsku pušku u kategoriju. Tačka 6 kategorije B obuhvata 'oružje navedeno u' tački 2 kategorije A1, koje može ispaliti više od 11 metaka bez ponovnog punjenja i ima spremnik kapaciteta većeg od 10. Zatim zahtijeva da spremnik i ležište metka zajedno ne mogu primiti više od tri metka. Nijedno oružje ne ispunjava oba uslova. Poluautomatska puška duža od 60 cm za tri metka s odvojivim spremnikom tada nije obuhvaćena nijednom tačkom kategorija od A1 do D: tačka 4 kategorije B počinje iznad tri. Potpala bi pod zabranjenu preostalu kategoriju (tač. a tačka 11). Dvojbe: (1) 'navedeno u' može se odnositi samo na vrstu oružja (poluautomatsko, dugo, s centralnim paljenjem), a ne na njegov kapacitet; tada je tačka provediva, i vjerovatno se upravo to htjelo reći; (2) puška s odvojivim spremnikom može spadati u A1 s velikim spremnikom, a u tačku 6 s malim, ako se kategorija određuje prema spremniku koji se može umetnuti, a ne prema onom koji je umetnut. Dokazati oba tumačenja kao kontrole. Zakon USK ima istu tačku s istim upućivanjem (čl. 6 tač. b tačka 6); MH-1650 je nije zabilježio, pa o tome treba odlučiti zajedno.",
+  "defect.condition.0": "poluautomatsko dugocijevno vatreno oružje navedeno u stavu (1) tačka b) alineja 2) ovog člana, kod kojeg spremnik i ležište metka ne mogu zajedno primiti više od tri metka",
+  "defect.why_unsatisfiable.0": "Oružje mora biti jedno od onih iz tač. b tačka 2 (više od 11 metaka bez ponovnog punjenja, spremnik kapaciteta većeg od 10) i istovremeno primati najviše tri metka u spremniku i ležištu metka zajedno."
+ }
+}

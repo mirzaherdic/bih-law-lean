@@ -1,0 +1,25 @@
+{
+ "id": "BIH-3101",
+ "source": {
+  "title": "ca2ae6107a9c993b",
+  "explanation": "e39bfb6ded1be424",
+  "defect.domain.0": "c8762155cf5116a7",
+  "defect.situation.0": "dbe86a402ab10396",
+  "defect.searched.0": "ecb4f6705725ec3e",
+  "defect.searched.1": "2ffbafa609732b6e",
+  "defect.searched.2": "fdc81f6ddfc7a336",
+  "defect.searched.3": "9d61e40950fbb99e",
+  "defect.not_discretion.0": "701793073fff03c8"
+ },
+ "text": {
+  "title": "Koliko se često u jednom polugodištu može provjeravati znanje iz srednjoškolskog predmeta bez propisanih pisanih provjera u Srednjobosanskom kantonu: brojevi su dati samo za predmete s 35, 70, 105 ili više od 105 časova godišnje (pravilnik o ocjenjivanju učenika 4/13 čl. 15 st. 3)",
+  "explanation": "Utvrđeno u MH-2137 (documentation/leads/mh-2137-sbk-pupil-assessment.md). Čl. 15 st. 3 navodi: jednom za 35 časova godišnje, dva puta za 70, tri puta za 105, četiri puta za više od 105. To su brojevi za jedan, dva i tri časa sedmično u 35 nastavnih sedmica. U završnom razredu nastavni sadržaji realizuju se u 30 sedmica, pa jedan, dva i tri časa sedmično čine 30, 60 i 90 časova, a nijedna tačka ih ne obuhvata. Dvojbe: (1) moguće je da se pod tim brojevima misli na jedan, dva i tri časa sedmično; tada je završni razred obuhvaćen po analogiji, a preostaje samo jedan i po čas iz čl. 13 st. 4. (2) Norma je dozvola: može se tumačiti tako da je izvan tog popisa broj slobodan, ili tako da takvo provjeravanje nije dozvoljeno. Tekst ne bira, a ta dva tumačenja daju suprotne odgovore. (3) Nastavni planovi i programi koje donosi Ministarstvo (čl. 23 st. 1) nisu u korpusu, a mogu određivati taj broj. Tekst: pravilnik kako je objavljen u 4/13, nije pronađena nijedna izmjena.",
+  "defect.domain.0": "koliko se često u jednom polugodištu može provjeravati znanje iz predmeta za koji nastavnim planom i programom nisu propisani pisani oblici provjeravanja, prema godišnjem broju časova tog predmeta",
+  "defect.situation.0": "predmet s dva časa sedmično u završnom razredu: 30 nastavnih sedmica (zakon čl. 27 st. 3), 60 časova godišnje; također predmet s jednim i po časom sedmično, koji poznaje čl. 13 st. 4, 52 ili 53 časa u 35 sedmica",
+  "defect.searched.0": "pravilnik čl. 1 do 36 (svi), posebno čl. 12, 13 st. 4, 14 st. 5, 15, 17, 19, 23",
+  "defect.searched.1": "Zakon o srednjoj školi čl. 26, 27, 29, 64 do 69, 74 (15/12 primijenjen)",
+  "defect.searched.2": "Okvirni zakon o srednjem stručnom obrazovanju i obuci čl. 10, 11",
+  "defect.searched.3": "Okvirni zakon o osnovnom i srednjem obrazovanju čl. 34, 47",
+  "defect.not_discretion.0": "Odredba veže broj provjera za godišnji broj časova i navodi slučajeve uz riječi 'i to'; nastavniku ili školi ne daje izbor tog broja niti sadrži pravilo za brojeve između navedenih. Čl. 13 st. 4 i čl. 19 određuju najmanji broj ocjena i provjera, a ne koliko je često provjeravanje dozvoljeno; čl. 23 st. 2 nastavniku prepušta oblike, elemente i kriterije, a ne broj."
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4141",
+ "source": {
+  "title": "1c237cdc2c74b82c",
+  "explanation": "01b4707f101dd345",
+  "defect.situation.0": "a01c2e7b06c0d21b",
+  "defect.why_impossible.0": "8e4f281abaacda1d"
+ },
+ "text": {
+  "title": "Mirno okupljanje u Kantonu Sarajevo prijavljeno manje od 24 sata prije početka: policija ga mora zabraniti kao neblagovremeno prijavljeno, rješenjem donesenim najmanje 24 sata prije (Zakon o javnom okupljanju čl. 16 st. 1 tač. c u vezi s čl. 16 st. 2)",
+  "explanation": "Ko: policijski organ koji prima prijavu. Primjer: organizator prijavi protest dvanaest sati prije njegovog početka; policija za njega prije toga nije znala. Prijava je neblagovremena (rok je pet dana prije, ili 48 sati iz posebno opravdanih razloga), pa čl. 16 st. 1 tač. c naređuje zabranu ('rješenjem će zabraniti'); čl. 16 st. 2 određuje posljednji sat za to rješenje, 24 sata prije početka, a on je već bio prošao kada je prijava stigla. Redovni posljednji sat je 48 sati; 24 sata važe za prijavu s posebnim razlozima, tako da je u primjeru prekoračeno i jedno i drugo. Čl. 23 tač. e ovlašćuje službenike da spriječe okupljanje koje nije blagovremeno prijavljeno, pa način za postupanje ostaje; to je ovlaštenje službenika na licu mjesta, a ne rješenje koje st. 1 naređuje. S javnim priredbama postupa se jednako: čl. 29 st. 1 tač. a u vezi sa st. 2, 48 sati prije; njihova prijava podnosi se sedam dana prije (čl. 27 st. 2). Dvojba je ona iz BIH-3801, koji je dokazan dvaput, a zbog nje ostaje kandidat: da li je taj sat posljednji trenutak za obavezu koja i dalje postoji ili granica ovlaštenja za zabranu, nakon koje naredba iz st. 1 ne traži ništa? Prema drugom tumačenju obaveza se uvijek može ispuniti. U prilog prvom: obje rečenice su naredbe, zakon ne kaže šta slijedi kada taj sat prođe, a osnov je upravo kašnjenje, pa zabrana nikada ne bi obuhvatila najkasnije prijave. U prilog drugom: taj sat štiti organizatora, koji mora moći izjaviti žalbu i otkazati događaj. Ko odluči o BIH-3801, odlučuje i o ovom; zaseban dokaz ponovio bi istu dvojbu, pa se ne traži sesija potvrđivanja. Osnov koji se odnosi na neprovedene mjere sigurnosti djelimično ima isti oblik: naredba za njih ostavlja najmanje 24 sata (čl. 22 st. 2), pa se za odbijanje može saznati nakon posljednjeg sata; ovdje se on navodi, ali se ne iznosi kao tvrdnja. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); rasporedi korišteni u pretrazi ne obuhvataju ovaj par, jer je sat ishod, a ne uslov.",
+  "defect.situation.0": "okupljanje je prijavljeno dvanaest sati prije njegovog početka, dakle nije prijavljeno blagovremeno",
+  "defect.why_impossible.0": "rješenje kojim se ono zabranjuje mora se donijeti najmanje 24 sata prije početka, a taj trenutak je već bio prošao kada je prijava stigla"
+ }
+}

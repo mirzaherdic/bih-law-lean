@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2141",
+ "source": {
+  "title": "a8d5197b88fbecfb",
+  "explanation": "95cb9c1dda9a7b1f",
+  "rejected_reason": "c788953514b313fa"
+ },
+ "text": {
+  "title": "Izjava srodnika optuženog koji je upozoren i izričito se odrekao prava da odbije svjedočenje: upotrebljiva (Zakon o krivičnom postupku FBiH čl. 96 st. 2) naspram toga da se presuda ne može zasnivati na iskazu bilo koje osobe koja može odbiti svjedočenje (čl. 97 st. 4)",
+  "explanation": "Ko: sud. Primjer: bračni drug optuženog je upozoren, izričito se odrekao prava da odbije svjedočenje, oboje je uneseno u zapisnik i bračni drug svjedoči. Čl. 96 st. 2 isključuje iskaz samo kada nedostaje jedno od to troje, pa ga ovdje sud može upotrijebiti. Čl. 97 st. 4 kao prvu alternativu navodi saslušanje 'osoba koja može odbiti svjedočenje' bez ijednog daljnjeg uslova, pa ga sud ne može upotrijebiti. Dva stava imaju isti predmet i istu sankciju i nijedan nije posebniji. Dvojbe: (1) prvo 'ili' u čl. 97 st. 4 vjerovatno je redakcijska omaška umjesto 'a', jer inače upozorenje iz st. 2 nema nikakvu svrhu, a druge dvije alternative su suvišne; sud će ga najvjerovatnije tako tumačiti; (2) čl. 96 st. 2 kaže kada je iskaz isključen, a njegovu upotrebu inače prepušta općim pravilima, pa se dozvola izvodi iz suprotnosti. Pronađeno u MH-1298 (documentation/screening/mh-1298.json).",
+  "rejected_reason": "Dva stava iskazuju jedno pravilo, dokazano u Leanu (MH-1590): BihLaw.Findings.Bih2141.not_genuine. Prvo 'ili' u čl. 97 st. 4 ne može se tumačiti kao poseban slučaj: osoba iz tog slučaja ('osoba koja može odbiti svjedočenje') jeste osoba iz druga dva člana alternative, koje bi on progutao (literal_swallows); st. 1 dopušta srodniku da odluči svjedočiti, a st. 2 nalaže upozorenje i njegovo unošenje u zapisnik, što ne bi služilo ničemu kada se nijedan takav iskaz ne bi mogao upotrijebiti; a čl. 96 st. 2, unesen sa 9/09 čl. 30, propisuje istu zabranu za iste osobe s 'a' na mjestu tog 'ili'. Dakle, prvi član alternative imenuje osobu, a ostali propust (nema upozorenja ili ono nije uneseno u zapisnik), te iskaz srodnika koji je upozoren i koji se odrekao prava nije isključen. Doslovno tumačenje ne bi spasilo nalaz: dozvola se samo izvodi iz suprotnosti iz čl. 96 st. 2, a njen slučaj je strogo uži od zabrane za svaki takav iskaz, pa lex specialis rješava taj par (settled_if_literal). Redakcijska omaška ostaje."
+ }
+}

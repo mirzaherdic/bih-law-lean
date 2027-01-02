@@ -1,0 +1,23 @@
+{
+ "id": "BIH-2007",
+ "source": {
+  "title": "961bd7a17cd80fdb",
+  "explanation": "e1df15a1c0043de0",
+  "defect.domain.0": "7c2da234726e2d28",
+  "defect.situation.0": "e513f0b6b32fc991",
+  "defect.searched.0": "6651609039155ba7",
+  "defect.searched.1": "f31d9d39540a3e50",
+  "defect.searched.2": "42941b5084c11eb6",
+  "defect.not_discretion.0": "cbf7f0ae20ec315e"
+ },
+ "text": {
+  "title": "Nema stope premije rizika za preduzeće čija je kreditna sposobnost 'Granična': matrica ima redove samo za ostale četiri klase (pravilnik o garancijama Prilog 2, Član 3 st. 1)",
+  "explanation": "Ko: organ koji određuje premiju za preduzeće bez kreditnog rejtinga. Primjer: Z = 2,5, kredit na sedam godina. Član 1 st. 1 i 3 priloga propisuju da se premija određuje prema klasi i roku dospijeća uz primjenu matrice iz samog priloga. Tabela Z-skora ima pet klasa; matrica ima redove za Visoka, Prihvatljiva, Loša i Vrlo loša, a nema nijedan za Granična. Dvojbe: (1) tabela za Granična daje 'Bazna stopa +10%', pa ako je red Prihvatljiva bazna stopa, premija bi se mogla izračunati iz njega, iako ostali redovi matrice nisu bazna stopa uvećana za procente iz tabele (Loša je 1,50%, a ne 1,20%), a MH-1449 (BIH-2026) baznu stopu tumači kao stopu iz matrice za samu tu klasu, koju Granična nema; (2) isti skor spada i u 'Loša' (1,8 do ispod 2,7), za koju red postoji; to preklapanje bilo je BIH-2006, odbačen u MH-1440: 'Granična' ima prednost kao uži red, tako da se stopa ne dobija iz reda za 'Loša'. Pronađeno u MH-1090 (documentation/leads/mh-1090-fbih-debt.md).",
+  "defect.domain.0": "premija rizika za podnosioce zahtjeva bez međunarodnog kreditnog rejtinga, među njima i preduzeća",
+  "defect.situation.0": "Javno preduzeće sa Z-skorom 2,5 traži garanciju za kredit na sedam godina.",
+  "defect.searched.0": "Pravilnik o postupku izdavanja garancija, svi članovi i Prilog 2",
+  "defect.searched.1": "Zakon o dugu, zaduživanju i garancijama u Federaciji BiH čl. 44, 50–54",
+  "defect.searched.2": "Odluka o uspostavljanju i upravljanju Garancijskim fondom, sve tačke",
+  "defect.not_discretion.0": "Prilog utvrđuje stopu prema klasi i roku dospijeća ('primjenom … pripadajućih matrica'); nikome ne dopušta da bira stopu za klasu koja nema svoj red."
+ }
+}

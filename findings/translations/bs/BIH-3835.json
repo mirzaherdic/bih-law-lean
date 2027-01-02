@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3835",
+ "source": {
+  "title": "eb8aedaaed7f969d",
+  "explanation": "5601433599f26024",
+  "rejected_reason": "e6a1e9703278c34c"
+ },
+ "text": {
+  "title": "Promjena glavnog mjesta poslovanja: poreski obveznik u RS smije je prijaviti do kraja godine (Zakon o poreskom postupku čl. 34 st. 5), a mora je prijaviti u roku od osam dana (čl. 35 st. 3 i 4)",
+  "explanation": "Situacija: trgovac s dvije registrovane prodavnice 1. marta premjesti glavno mjesto poslovanja iz jedne u drugu i to prijavi 1. juna. Čl. 34 st. 5: prijavio je na vrijeme. Čl. 35 st. 3: kasni gotovo tri mjeseca. Sukob je sukob dozvole naspram obaveze: prijavom u roku od osam dana udovoljava se i jednoj i drugoj odredbi. Isti akt i isti datum. Dvojbe: (1) 'najkasnije do kraja godine' može se tumačiti samo kao krajnja granica, a ne kao dopuštenje da se čeka; (2) poreski obveznici iz čl. 34 st. 3 i 4 koji biraju svoje glavno mjesto čine užu grupu nego 'obveznik iz člana 34', pa čl. 34 st. 5 može biti posebno pravilo za njih; prema tom tumačenju čl. 35 ne obuhvata ovaj slučaj; (3) prema čl. 34 st. 7, čl. 34 ustupa pred onim što određuju 'posebni propisi', čime se teško moglo misliti na čl. 35 istog akta. Pronađeno u MH-77 (documentation/leads/mh-77-tax.md).",
+  "rejected_reason": "Nema sukoba, što je dokazano u Leanu (MH-2580): BihLaw.Findings.Bih3835.not_genuine (čl. 35 st. 3) i not_genuine_unit (st. 4). Rok za izvršenje obaveze je krajnja granica, a ne dopuštenje da se čeka. Čl. 34 st. 5 naređuje ('dužan je da prijavi') i određuje posljednji dan ('najkasnije'); on ne kaže da poreski obveznik smije čekati niti da se čl. 35 ne primjenjuje. Pisanom prijavom podnesenom u roku od osam dana i unutar godine poštuju se sva tri stava (same_day), kako je odlučeno i u BIH-0133, 0845, 1633 i 3754. Prigovor: kao krajnja granica, čl. 34 st. 5 dodaje malo, samo to da se promjena nastala posljednjih dana decembra prijavljuje prije isteka godine (own_work); u BIH-0632 je ograničenje protumačeno kao dozvola u slučaju u kojem inače ne bi dodavalo baš ništa. Tumačenje koje nije prihvaćeno, st. 5 kao dopuštenje da se čeka: naspram čl. 35 st. 3 u cjelini, on je posebno pravilo i ima prednost (leave_prevails); naspram st. 4, sukob je stvaran ako je predstavništvo 'obveznik iz člana 34' (conflict_if_leave), a ako nije, prednost ima rok od osam dana (eight_days_prevail). Ako bi se zauzelo stajalište da taj rok predstavlja dopuštenje da se čeka, nalaz bi trebalo ponovo otvoriti."
+ }
+}

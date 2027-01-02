@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2112",
+ "source": {
+  "title": "d4f47f07aa7bcf42",
+  "explanation": "fa6df5bcce9a3634",
+  "rejected_reason": "5e6632965e15ca71",
+  "open_terms.0.decided_by": "d319c0fd48a1e4b4",
+  "open_terms.0.why": "b46732dfbd53d070"
+ },
+ "text": {
+  "title": "Porezni podaci poreznog obveznika kojima raspolaže Uprava za indirektno oporezivanje: mogu se objaviti uprkos poreznoj tajni kada to opravdava javni interes (državni Zakon o slobodi pristupa informacijama čl. 20 st. 1, uz čl. 19 st. 7 tač. a) naspram toga da se ne smiju ustupati ni objavljivati nijednoj drugoj strani izvan navedenih slučajeva (državni Zakon o postupku indirektnog oporezivanja čl. 52 st. 1)",
+  "explanation": "Pronađeno u MH-1278. Adresat: Uprava za indirektno oporezivanje, državna institucija. Situacija: novinar traži podatke iz porezne kontrole jednog privrednog društva koji upućuju na zloupotrebu službenog položaja; javni interes preteže nad štetom, a podaci nisu dospjeli i neplaćeni dug. Porezna tajna je izuzetak iz zakona o slobodi pristupa informacijama (čl. 19 st. 7 tač. a), a čl. 20 st. 1 dozvoljava instituciji da objavi 'bez obzira na utvrđeni izuzetak'. Čl. 52 st. 1 zakona o poreznom postupku zabranjuje ustupanje ili objavljivanje podataka bilo kojoj strani izvan zatvorene liste organa, bez ikakvog testa javnog interesa. Prednost: isti rang; zakon o slobodi pristupa informacijama je kasniji (2023) i opći, a porezni zakon poseban (2005, 2013). Dvojbe: (1) lex specialis može prevagnuti u korist poreznog zakona; ali kasniji zakon izričito navodi samu poreznu tajnu kao izuzetak od kojeg čl. 20 može odstupiti; (2) čl. 2 st. 2 izuzima iz primjene akta samo informacije koje se drže tajnim prema 'posebnim propisima kojima se uređuje oblast tajnih podataka', a ovaj zakon to nije; ako bi se ta odredba tumačila tako da obuhvata svaku zakonsku obavezu čuvanja tajne, ovaj par bio bi riješen; (3) dozvola iz čl. 20 je diskreciono ovlaštenje, pa institucija koja odbije ne krši nijedan od ta dva zakona. Odlučeno u MH-1556: vidjeti rejected_reason.",
+  "rejected_reason": "Riješeno na osnovu lex posterior, dokazano u Leanu (MH-1556): BihLaw.Findings.Bih2112.settled, uz not_genuine. Ta dva propisa, kako su formulisana, jesu u sukobu (collide), ali je zakon o slobodi pristupa informacijama iz 2023. kasniji zakon istog pravnog poretka i ranga, a porezna tajna nije uže pravilo: ona zabranjuje i otkrivanje koje niko nije zatražio i otkrivanje koje ne opravdava nikakav javni interes, dok čl. 20 st. 1 zahtijeva zahtjev, utvrđen izuzetak i pretežniji javni interes. Kasniji zakon također među svojim izuzecima izričito navodi samu poreznu tajnu (čl. 19 st. 7 tač. a), pa njegov tekst obuhvata upravo ovaj slučaj. Ako čl. 20 st. 1 stavlja po strani samo izuzetak 'propisan ovim zakonom', on ne daje dozvolu tamo gdje drugi zakon zabranjuje otkrivanje, i ništa nije u sukobu (not_genuine_if_own_exceptions_only). Koje je od ovih tumačenja ispravno odlučuje o tome smije li se informacija objaviti; to je pitanje tumačenja. Sukob bi bio stvaran samo ako se pravilo o tajnosti uzme kao posebno za svoj predmet i poredi samo među zahtjevima na koje se odnosi čl. 20 st. 1 (conflict_if_compared_by_subject); time se uslovi iz čl. 20 st. 1 upisuju u drugi zakon. Linija je ista kao u BIH-1764.",
+  "open_terms.0.decided_by": "institucija koja odlučuje o zahtjevu, uz preispitivanje od strane vijeća za žalbe i suda",
+  "open_terms.0.why": "čl. 20 st. 2 navodi okolnosti koje treba odvagnuti, a ne mjerilo"
+ }
+}

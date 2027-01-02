@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3605",
+ "source": {
+  "title": "f3d2d7c25a4eae96",
+  "explanation": "6d53a392eaa1d983",
+  "rejected_reason": "a16b28f5c4f2c4ae"
+ },
+ "text": {
+  "title": "Sudija suda Brčkog čija odluka prouzrokuje štetu zbog grube nepažnje: Distrikt može tražiti povrat naknade (Zakon o sudovima čl. 67 st. 2) naspram nepostojanja odgovornosti u parničnom postupku za odluke donesene u vršenju funkcije (Zakon o VSTV čl. 87 st. 1)",
+  "explanation": "Ko: Distrikt i sudija. Primjer: sudija zbog grube nepažnje donese nezakonitu odluku, Distrikt isplati štetu i taj iznos tužbom potražuje od sudije pred sudom. Zakon Distrikta dozvoljava tužbu, a državni zakon isključuje odgovornost sudije u parničnom postupku za odluke donesene u vršenju funkcije. Šteta prouzrokovana drugim radnjama, a ne mišljenjima i odlukama, ne spada pod čl. 87 st. 1. Prednost: zakoni Distrikta moraju biti u skladu sa zakonima BiH (Statut čl. 1 st. 4). Stavljanje van snage: čl. 93 državnog zakona stavlja van snage odredbe zakona entiteta i Distrikta koje s njim nisu u skladu, te bi riješio ovaj par u korist državnog zakona; ali Zakon o sudovima je kasniji (2007), a čl. 93 govori o zakonima koji su na snazi i koje treba uskladiti, pa je otvoreno pitanje da li on doseže i kasniji zakon. Dvojbe: tužba za povrat isplaćenog može se posmatrati kao unutrašnji zahtjev poslodavca; čl. 87 st. 2 (imunitet ne sprječava istrage u parničnom postupku) mogao bi se tumačiti tako da sužava st. 1. Tekst državnog zakona: neslužbeni prečišćeni tekst Parlamentarne skupštine (vidjeti njegov meta.json). Zapis: documentation/leads/mh-2348-courts-rs-brcko.md.",
+  "rejected_reason": "Nema sukoba, dokazano u MH-2439: BihLaw.Findings.Bih3605.not_genuine. Sam Zakon o sudovima pod naslovom 'Primjena drugih propisa' (čl. 38 st. 1) kaže da je 'imunitet u vršenju funkcije' propisan državnim zakonom o Vijeću. Njegov čl. 67 st. 2 čita se zajedno s tim upućivanjem, tako da se imunitet iz čl. 87 st. 1 za odluke i mišljenja izuzima iz tužbe Distrikta, kojoj ostaju druge radnje sudija i sve što čini osoblje suda (claim_left). Ovo je zaključak izveden iz naslova i riječi čl. 38, a ne klauzula 'osim ako'; pretraga kandidata nije uzela u obzir taj član. Bez upućivanja sukob bi bio stvaran (conflict_without_reference). Širi imunitet iz Statuta je BIH-3604."
+ }
+}

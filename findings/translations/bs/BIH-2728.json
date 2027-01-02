@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2728",
+ "source": {
+  "title": "4c1f5aeb1238b06f",
+  "explanation": "c25676e18a558f1f",
+  "defect.condition.0": "68b0eec3b8f6e965",
+  "defect.why_unsatisfiable.0": "04c0129d54fff3e0"
+ },
+ "text": {
+  "title": "Odgajatelj gubi status s konačnom ocjenom nižom od tri (program obuke FBiH za 2026. godinu, tačka 23.5): ocjena je zbir ocjena svih polaznika podijeljen samo s pet kriterija, pa sa šest polaznika nikada nije niža od šest (tačke 18, 23.3, 23.4)",
+  "explanation": "Na koga se odnosi: na odgajatelje i na ministarstvo koje vodi njihovu listu. Svaki polaznik daje ocjenu od 1 do 5 po svakom od pet kriterija (tačke 23.2, 23.3), a evaluaciju moraju popuniti svi polaznici (tačka 24.3). Konačna ocjena je zbir svih pojedinačnih ocjena podijeljen s brojem kriterija, a ne još i s brojem polaznika. Grupa ima najmanje šest polaznika (tačka 18): najniži rezultat je 6 × 5 × 1 / 5 = 6, a najviši 80. Ocjena niža od tri ne javlja se, pa se sankcija nikada ne primjenjuje, iako je očigledno zamišljena za skalu od 1 do 5. Dvojbe za sjednicu na kojoj se odlučuje o potvrđivanju, i to ozbiljne: (1) u izrazu 'zbir aritmetičkih svih pojedinačnih ocjena' ispala je imenica; ako se čita kao 'aritmetičkih sredina' (sredina po kriteriju), rezultat je između 1 i 5 i pravilo funkcioniše. Skenirani tekst je ponovo pročitan: riječ nedostaje i tamo. Ako se prihvati ta ispravka, nalaz treba odbaciti; (2) ako upitnik popune ili do kraja ostanu samo jedan ili dva polaznika, doslovni zbir može biti manji od tri (2 × 5 / 5 = 2), pa je pravilo mrtvo slovo samo ako se tačka 18 čita kao veličina grupe koja ocjenjuje i ako se tačka 24.3 poštuje; (3) ocjena bi se mogla računati za svakog polaznika zasebno, ali riječi 'svih' i 'konačna' govore o jednoj ocjeni. Vrijeme: program se primjenjuje od 25. 2. 2026 do 28. 2. 2027 (tačka 28.1), a zakon cijelo vrijeme. Program za 2025. godinu (pročitan na skeniranom tekstu, nije unesen u korpus) ima iste riječi; program za 2027. godinu nije bio objavljen na dan 2026-12-25.",
+  "defect.condition.0": "konačnom ocjenom nižom od tri",
+  "defect.why_unsatisfiable.0": "Uz najmanje šest polaznika (tačka 18), od kojih svaki daje najmanje ocjenu 1 po svakom od pet kriterija (tačke 23.2, 23.3), zbir svih ocjena iznosi najmanje 30, a konačna ocjena iz tačke 23.4 (zbir podijeljen s pet) najmanje 6, nikada manje od tri."
+ }
+}

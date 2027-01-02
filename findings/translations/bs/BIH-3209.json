@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3209",
+ "source": {
+  "title": "53f36beebe7ef3d6",
+  "explanation": "97afe3f2a0bd5044",
+  "defect.purpose.0": "319d523601940cf2",
+  "defect.situation.0": "bb3b433fb82b66f0",
+  "defect.why_inverted.0": "27c31d0aa51f8292"
+ },
+ "text": {
+  "title": "Osiguranje koje se traži prije registracije: dozvoljeno kada Uprava ima opravdanu sumnju da poreski obveznik HOĆE ispuniti svoje obaveze (Zakon o postupku indirektnog oporezivanja čl. 46 st. 4 tač. b), suprotno svrsi mjera, a to je osigurati plaćanje koje inače ne bi bilo izvršeno (čl. 46 st. 1)",
+  "explanation": "Ko: lice koje podnosi zahtjev za registraciju, dozvolu ili povlasticu, i Uprava za indirektno oporezivanje. Kako je odštampano, garancija se može zahtijevati od lica za koje Uprava sumnja da će ispuniti svoje obaveze, a tačka b ne daje osnov da se ona zahtijeva od lica za koje sumnja da ih neće ispuniti. Svrha iz st. 1 je suprotna. Nedostaje riječ 'ne'. Dvojbe: (1) svako će pročitati smisao koji se htio izraziti, a i sama 'opravdana sumnja' upućuje na njega; (2) tekst je prijepis broja 89/05 koji je složila Uprava i nije upoređen sa stranicom službenog glasila, pa greška može poticati iz prijepisa; uporediti prije oslanjanja na ovo. Ova vrsta nema predikat za dokazivanje i ostaje kandidat. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "defect.purpose.0": "Da bi se osiguralo plaćanje iznosa duga po osnovu indirektnih poreza",
+  "defect.situation.0": "podnosilac zahtjeva za registraciju za kojeg Uprava ima valjan razlog očekivati da će sve platiti na vrijeme i drugi za kojeg ima valjan razlog očekivati da neće platiti",
+  "defect.why_inverted.0": "uslov ispunjava podnosilac zahtjeva od kojeg se očekuje da plati i od kojeg osiguranje nije potrebno, a ne ispunjava ga onaj od kojeg se ne očekuje da plati, a čije plaćanje ova mjera treba osigurati"
+ }
+}

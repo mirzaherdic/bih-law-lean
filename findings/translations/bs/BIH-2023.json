@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2023",
+ "source": {
+  "title": "5e888aee81c62503",
+  "explanation": "57c3ab2fa89cc644",
+  "rejected_reason": "6819c9739b0db9bd",
+  "defect.situation.0": "59499891d3fc8467",
+  "defect.why_impossible.0": "8b629db9a73b20d8"
+ },
+ "text": {
+  "title": "Smrtna povreda na radu: poslodavac mora dostaviti izvještaj o povredi radniku koji je povredu pretrpio (pravilnik FBiH 9/23 čl. 7; Zakon o zaštiti na radu čl. 62 st. 1)",
+  "explanation": "Ko: poslodavac nakon smrtne povrede na radu. Pravilnik izričito uključuje smrtne slučajeve u postupak izvještaja (čl. 6 st. 5), a čl. 7 zatim popunjeni izvještaj šalje povrijeđenom radniku, zavodu zdravstvenog osiguranja, zdravstvenoj ustanovi i inspekciji, bez posebnog pravila za slučaj smrti. Spisak u zakonu (čl. 62 st. 1) je isti. Dostava ostalim trima primaocima je moguća; obaveza onako kako je napisana, zajedno s radnikom, nije. Nijedan od dva akta ne kaže da porodica dobija izvještaj, što je praktični gubitak. Dvojbe za sesiju potvrđivanja: (1) čitalac će smatrati da dostava radniku otpada kada je radnik umro, tako da se obaveza ispunjava dostavom ostalim trima; tekst to ne kaže, a od toga da li je takvo tumačenje otvoreno zavisi nalaz; (2) to da umrla osoba ne može primiti dokument jeste činjenica, a ne odredba; čl. 94 Zakona o radu (ugovor prestaje 'smrću radnika') navodi se samo da se pokaže da pravni poredak tog radnika više nema. Redakcijski propust s malim učinkom: nizak. Tekst: 79/20 kako je usvojen (PDF Parlamenta FBiH); pravilnik iz faksimila stranica službenog glasila na web-stranici koja nije stranica službenog glasila; njegovi štampani obrasci nisu u korpusu. Pronađeno u MH-1098 (documentation/leads/mh-1098-risk-and-injury-rulebooks.md).",
+  "rejected_reason": "Obaveza se može ispuniti gdje god se primjenjuje, što je dokazano u Leanu (MH-1444): BihLaw.Findings.Bih2023.not_defect (¬ ImpossibleDuty), uz tumačenje da čl. 7 nalaže dostavu izvještaja svakom navedenom primaocu koji postoji da ga primi. Spisak svoje primaoce opisuje odnosom (zavod 'kod kojeg je radnik zdravstveno osiguran', ustanova 'koja obavlja usluge … kod poslodavca'), i niko ne bi rekao da poslodavac krši taj član kada takav odnos ne postoji; radnik je primalac iste vrste, osoba 'koje radi kod poslodavca' (čl. 3 st. 1 tač. b zakona), čiji ugovor prestaje smrću (Zakon o radu čl. 94 st. 1 tač. a). U smrtnom slučaju, koji uvodi čl. 6 st. 5, čl. 7 i dalje ima svoju svrhu: zavod, ustanova i inspekcija dobijaju izvještaj (fatal_case_governed). To da umrla osoba ne može primiti dokument jeste prirodna činjenica, a ne učinak bilo koje odredbe. Odbacivanje počiva na ovom tumačenju: tekst nema izuzetak za slučaj smrti, a ako se čita tako da traži sve četiri dostave u svakom slučaju, obaveza bi bila nemoguća (impossible_if_unconditional). To što niko na mjestu radnika, naprimjer porodica, ne dobija izvještaj jeste propust.",
+  "defect.situation.0": "Radnik pada sa skele i umire istog dana; izvještaj se popunjava s nalazom ljekara i mišljenjem inspektora.",
+  "defect.why_impossible.0": "Izvještaj se mora dostaviti četirima primaocima, od kojih je prvi radnik koji je pretrpio povredu. Radnik je mrtav, a nijedan od dva akta ne imenuje nikoga, naprimjer porodicu, ko bi izvještaj primio umjesto njega."
+ }
+}

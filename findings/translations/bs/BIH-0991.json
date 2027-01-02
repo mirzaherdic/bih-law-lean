@@ -1,0 +1,17 @@
+{
+ "id": "BIH-0991",
+ "source": {
+  "title": "89ec7057458e6394",
+  "explanation": "42d70868e103756e",
+  "rejected_reason": "19c22fd08d6ce40a",
+  "defect.situation.0": "7b5849a5c377d153",
+  "defect.why_impossible.0": "3db3324b36c3bcad"
+ },
+ "text": {
+  "title": "Elaborat za osnivanje naučnoistraživačkog instituta u Zeničko-dobojskom kantonu: mora sadržavati dokaz da su ispunjeni uslovi za rad instituta (Zakon o naučnoistraživačkoj djelatnosti čl. 21 st. 3), iako kadar izabran u naučna zvanja, što je jedan od tih uslova, može izabrati samo komisija imenovana nakon što se elaborat odobri (čl. 22 st. 3 tač. b, čl. 23 st. 1 tač. d–e)",
+  "explanation": "Pronađeno u MH-841. Adresati: osnivač naučnoistraživačkog instituta i stručna komisija koja izrađuje elaborat. Elaborat se podnosi uz zahtjev za osnivanje (čl. 20 st. 4) i mora sadržavati dokaz da su ispunjeni uslovi za osnivanje i za rad (čl. 21 st. 3). Uslovi za početak rada obuhvataju deset zaposlenih istraživača, od kojih je dio izabran u zvanja, i dokaz da su izbori provedeni u skladu s aktom i statutom (čl. 23 st. 1 tač. d–e). Tijelo koje donosi statut i vrši izbor u zvanja jeste osnivačka komisija, koja se imenuje tek nakon saglasnosti date po tom zahtjevu (čl. 22 st. 3), a institut se osniva nakon njenog izvještaja (st. 4). Dvojbe: (1) čl. 21 st. 3 može se tumačiti kao dokaz o planu i sredstvima (čl. 20 st. 5 navodi 'kadrovsku i infrastrukturnu opremljenost' i plan), pri čemu se uslovi provjeravaju kasnije prema čl. 23; tekst kaže 'ispunjeni', a čl. 21 st. 4 upućuje elaborat uz zahtjev za donošenje rješenja o ispunjenosti uslova za početak rada; (2) mogao bi se angažovati kadar koji je već drugdje izabran u zvanja, ali tač. e traži izbore prema vlastitom statutu instituta, koji još ne postoji. Tekst: corpus/canton-zenicko-dobojski/zakon-o-naucnoistrazivackoj-djelatnosti (11/17 s primijenjenim 16/22 u MH-744; nije službeni prečišćeni tekst, meta.json).",
+  "rejected_reason": "Obaveza se može ispuniti, dokazano u Leanu (MH-907): BihLaw.Findings.Bih0991.meetable (¬ ImpossibleDuty). Elaborat mora dokazati ispunjene uslove, a ne plan ('dokaze da su ispunjeni'; planovi se traže zasebno, čl. 20 st. 5). Međutim, kandidat je pošao od toga da se dokazi moraju dostaviti uz zahtjev za osnivanje, a akt to ne kaže. Elaborat se podnosi dva puta: uz zahtjev za osnivanje (čl. 20 st. 4), za koji čl. 20 st. 5 navodi obavezni sadržaj bez ikakvog dokaza o ispunjenim uslovima, i uz zahtjev za donošenje rješenja 'o ispunjenosti uslova za početak rada' (čl. 21 st. 4), u stavu koji slijedi odmah nakon onog koji traži dokaze. To je rješenje iz čl. 23 st. 6, koje se traži nakon saglasnosti, statuta i izbora u zvanja (čl. 22 st. 3, čl. 23 st. 1 tač. a, c, e), kada dokazi postoje. Odbacivanje se zasniva na ovom tumačenju o tome kada se dokazi moraju dostaviti: kad bi se morali dostaviti uz zahtjev za osnivanje, obavezu bi bilo nemoguće ispuniti (impossible_if_due_at_founding).",
+  "defect.situation.0": "osnivač koji nema postojeći institut izrađuje elaborat koji se podnosi uz zahtjev za osnivanje novog naučnoistraživačkog instituta",
+  "defect.why_impossible.0": "elaborat već mora dokazati da su ispunjeni uslovi za rad; oni obuhvataju izbore u naučna zvanja prema statutu instituta (čl. 23 st. 1 tač. d–e), ali statut donosi i izbore provodi osnivačka komisija, koju čl. 22 st. 3 dozvoljava osnivaču imenovati tek nakon što Skupština ili Ministarstvo na osnovu tog elaborata daju saglasnost na osnivanje"
+ }
+}

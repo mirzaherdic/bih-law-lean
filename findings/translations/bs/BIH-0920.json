@@ -1,0 +1,25 @@
+{
+ "id": "BIH-0920",
+ "source": {
+  "title": "ccf0626bf46f711e",
+  "explanation": "71f7b812e1483f7b",
+  "defect.domain.0": "9545fe2b1ab4c8af",
+  "defect.situation.0": "8922a755c001e8f8",
+  "defect.searched.0": "27cc2505618d67c6",
+  "defect.searched.1": "37d26d626e3cb2ae",
+  "defect.searched.2": "8d0fa7aedb57d011",
+  "defect.searched.3": "28bee66754511499",
+  "defect.not_discretion.0": "bfe842349b1ad547"
+ },
+ "text": {
+  "title": "Novčana kazna za težu povredu službene dužnosti policijskog službenika u HNK čiji bodovi, uz dodatu petinu bodova iz proteklih pet godina, padaju između dva reda tabele (npr. 9,2): tabela propisuje sankcije samo za 'od 5 do 9' i 'od 10 do 14' bodova (HNK Zakon o policijskim službenicima čl. 112 st. 3, 6, 7)",
+  "explanation": "Utvrđeno čitanjem u MH-791 (unutrašnji poslovi Hercegovačko-neretvanskog kantona, 2. dio); ovo je parnjak u HNK nalazima BIH-0811 (ŽZH), BIH-0602 (Posavski) i BIH-0686 (Tuzlanski), na istom predlošku teksta. Tekst: akt nema službeni prečišćeni tekst; corpus/ sadrži 9/07 sa šest zakona o njegovim izmjenama i dopunama do 12/25, primijenjenih prema skenovima službenog glasila koje ima Ministarstvo (hrvatsko izdanje, ručno prepisano; meta.json). Čl. 107 i 112 glase kao u 9/07 i nisu mijenjani. Čl. 112 st. 3 razvrstava novčane kazne (i prestanak radnog odnosa) za teže povrede prema bodovima u redovima s cijelim brojevima; st. 6 dodaje petinu bodova 'pripisani za svaku povredu' iz proteklih pet godina, uključujući i lakše povrede; st. 7 svakoj lakšoj povredi dodjeljuje jedan bod koji važi dvije godine. Zbir s decimalnim dijelom koji pada između dva reda (9,2 do 9,8; 14,2 do 14,8; 19,2 do 19,8; 24,2 do 24,8) nema svoj red. Mreža pragova ga nije obuhvatila: zbir je izračunata vrijednost, zabilježena kao nepodržana u unosu threshold_grid zapisa MH-791. Dvojba: komisija može zaokružiti zbir ili podzakonski akt iz čl. 105 st. 4 (nije unesen) može propisivati kako se to radi; čitalac može redove tumačiti i kao 'od 5 do ispod 10'. Prema tekstu kako je napisan, nijedan raspon novčane kazne se ne primjenjuje. Ozbiljnost je niska: službenik s ranijim bodovima za lakše povrede blizu granice reda.",
+  "defect.domain.0": "novčane kazne i prestanak radnog odnosa za teže povrede službene dužnosti, koji se 'izriču se prema sljedećoj tabeli' prema bodovima: redovi 'od 5 do 9', 'od 10 do 14', 'od 15 do 19', 'od 20 do 24' i 'od 25 ili više', svaki s najmanjom i najvećom sankcijom",
+  "defect.situation.0": "Policijski službenik počini težu povredu iz čl. 107 st. 1 tač. 1 (5 bodova, čl. 107 st. 2). U proteklih pet godina bila mu je izrečena sankcija za povredu iz tač. 12 (20 bodova) i, u posljednje dvije godine, za lakšu povredu (1 bod, čl. 112 st. 7). Prema čl. 112 st. 6 raniji bodovi (21) se sabiraju, množe sa 0,2 i dodaju: 5 + 4,2 = 9,2 boda. Disciplinska komisija odluči da izrekne novčanu kaznu (st. 2 tač. a). U tabeli jedan red završava sa 9, a sljedeći počinje sa 10, tako da ona ne propisuje ni najmanju ni najveću novčanu kaznu. Isto važi između 14 i 15, 19 i 20 te 24 i 25 bodova; decimalni dijelovi nastaju samo zbog bodova za lakše povrede (teže povrede nose višekratnike broja pet).",
+  "defect.searched.0": "ZPS čl. 105–118 (disciplinska odgovornost: povrede i njihovi bodovi, čl. 106, 107; sankcije čl. 112 st. 1–11; postupak čl. 108–111, 113–118)",
+  "defect.searched.1": "čl. 112 st. 4, 5, 8, 9 i 10 (dalje sankcije prema bodovima ili prekršenim odredbama: nijedna ne određuje iznos novčane kazne)",
+  "defect.searched.2": "HNK Zakon o unutrašnjim poslovima (čl. 60a, 67, 68: ništa o iznosu novčane kazne)",
+  "defect.searched.3": "ministrov podzakonski akt o disciplinskom postupku (čl. 105 st. 4) nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Tabela utvrđuje raspon sankcije prema bodovima ('izriču se prema sljedećoj tabeli'), a zakon ne propisuje pravilo o zaokruživanju; komisija bira unutar reda, a ne sam red. Njeno ovlaštenje da izrekne drugu sankciju iz st. 2 nije rješenje za novčanu kaznu koju je izabrala, a nijedno supsidijarno pravilo ne određuje iznos novčane kazne."
+ }
+}

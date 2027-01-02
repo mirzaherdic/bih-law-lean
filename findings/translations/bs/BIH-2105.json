@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2105",
+ "source": {
+  "title": "e49cdeb6b35a5e6c",
+  "explanation": "7cc39fcf70b8ed4e",
+  "defect.condition.0": "48fed0959a7128b5",
+  "defect.why_unsatisfiable.0": "389c88c035e388a5"
+ },
+ "text": {
+  "title": "Sufinansiranje privatnih predškolskih ustanova u Kantonu Sarajevo prepolovljeno 'u mjesecu augustu 2026. godine', a Program plaća tek od 1. septembra 2026. do 30. augusta 2027.",
+  "explanation": "Program sufinansira mjesta od 1. septembra 2026. do 30. augusta 2027. i prepolovljuje sufinansiranje u augustu 2026. Taj mjesec prođe prije prve isplate po Programu, pa se prepolovljenje nikada ne primjenjuje. Prema objavljenom tekstu, za august 2027, jedini august u tom periodu, pripada puni iznos. Dokazano u Leanu u MH-1530 (Bih2105.defect, DeadRule): prepolovljenje umanjuje 'sufinansiranje po djetetu', koje stav neposredno prije njega dozvoljava samo za taj period, pa su njegovi uslovi dan u augustu 2026. i sufinansiranje po ovom Programu, a oni nikada nisu istovremeno ispunjeni. Dvojbe: (1) vjerovatno se mislilo na august 2027, i čitalac može ispraviti godinu kao očiglednu omašku; pravilo bi tada bilo živo (live_if_2027), ali time se ispravlja tekst, a nikakva ispravka nije objavljena; (2) pravilo se možda odnosi na august 2026. po prethodnom programu (2025/2026), koji nije u korpusu; ako se tumači tako da obuhvata sufinansiranje po bilo kojem programu, bilo bi živo (live_if_any_programme), ali stav ne imenuje nijedan drugi program, a akt se sam ograničava na 2026/27. Tekst: 16/26, u popisima akata zaključno s 50/26 nije pronađena ispravka. Pronađeno u MH-1528 (documentation/leads/mh-1528-ks-kindergarten-places.md). Nezavisna provjera (MH-1852): potvrđen. Druga formalizacija (BihLaw.Findings.Bih2105CrossCheck.defect, DeadRule) napisana je na osnovu tvrdnje i članova, izgrađena i pohranjena (cb4761106) prije nego što su prvi modul i ovo objašnjenje otvoreni. Obje tumače ista dva spojena uslova, dan u augustu 2026. i sufinansiranje po ovom Programu, koje se daje samo od 1. septembra 2026. do 30. augusta 2027, i obje dokazuju da bi s godinom 2027 pravilo bilo živo. Razlike, od kojih nijedna ne daje pravilu nijedan slučaj primjene: (1) prva koristi kalendarske datume iz BihLaw.Temporal, a druga vlastiti datum, u kojem svaki mjesec može imati do 31 dan, što dopušta više dana i ipak ne nalazi nijedan; (2) druga dodaje da su ostali uslovi Programa ispunjeni, a prva ima polje za sufinansiranje po Programu; (3) prva također dokazuje da bi pravilo bilo živo kada bi obuhvatalo sufinansiranje po bilo kojem programu (live_if_any_programme), a druga to tumačenje riječima odbacuje iz istog razloga: rečenica ne imenuje nijedan drugi program, a akt je za 2026/27.",
+  "defect.condition.0": "U mjesecu augustu 2026. godine",
+  "defect.why_unsatisfiable.0": "sufinansiranje po Programu daje se samo za period od 1. septembra 2026. do 30. augusta 2027; nijedan dan augusta 2026. ne spada u taj period, pa u tom mjesecu ne postoji sufinansiranje po Programu koje bi se moglo prepoloviti"
+ }
+}

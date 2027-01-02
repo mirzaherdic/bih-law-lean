@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3843",
+ "source": {
+  "title": "6a747b36176b4c31",
+  "explanation": "54d521830122447a",
+  "rejected_reason": "07f8a2a029e4ece8"
+ },
+ "text": {
+  "title": "Društvo registrovano u FBiH kojim se upravlja iz inostranstva: kao rezident oporezuje se na dobit sa svakog tržišta (Zakon o porezu na dobit čl. 3 st. 1, čl. 5 st. 1), a kao nerezident samo na prihod od rezidenata Federacije (čl. 3 st. 4, čl. 5 st. 2)",
+  "explanation": "Situacija: društvom upisanim u sudski registar u Sarajevu upravlja se iz Beča, a ono ostvaruje dobit u Njemačkoj. Čl. 5 st. 1 t. 1: ono je rezident i oporezuje se i na dobit ostvarenu u Njemačkoj. Čl. 5 st. 2 ('i/ili'): samo mjesto stvarne uprave čini ga nerezidentom, koji je obveznik samo za prihod od rezidenata Federacije, pa dobit ostvarenu u Njemačkoj može izostaviti. Istom društvu bi se također obustavljao porez po odbitku od onoga što mu plaćaju rezidenti (čl. 38). Isti član i datum. Dvojbe: (1) čl. 3 st. 4 dodaje poresku obavezu ('i') i možda ne ograničava obavezu iz čl. 3 st. 1; društvo koje je oboje tada bi dugovalo po oba osnova; (2) možda je namjera da st. 1 ima prednost jer je dovoljan jedan uslov; propis to ne kaže, a st. 2 izričito kaže 'i/ili'; (3) ugovor o izbjegavanju dvostrukog oporezivanja može razriješiti dvostruki status. Odgovarajući slučaj u RS evidentiran je zasebno kao nedostatak definicije, jer tamošnji propis nerezidenta definiše dva puta. Pronađeno u MH-77 (documentation/leads/mh-77-tax.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2583): BihLaw.Findings.Bih3843.not_genuine. Prema riječima čl. 5 društvo je istovremeno i rezident i nerezident (both_at_once), ali propis ne definiše nerezidenta kao onoga ko nije rezident: društvo iz Banje Luke nije ni jedno ni drugo (neither). Iz svakog od ta dva statusa proizlazi poreska obaveza, a obje se mogu ispoštovati zajedno: čl. 3 st. 1 oporezuje dobit sa svakog tržišta, a prema čl. 3 st. 4 'i nerezident' je obveznik za prihod od rezidenata Federacije. St. 4 dodaje poreske obveznike; u njemu nema riječi 'samo' i ne kaže da nerezident smije izostaviti drugu dobit kada ga drugi stav čini obveznikom za nju. Društvo koje se oporezuje na sve poštuje oba stava. Ono što preostaje jeste moguće dvostruko opterećenje (porez po odbitku iz čl. 38 uz porez na dobit), koje propis ne zabranjuje; ugovor o izbjegavanju dvostrukog oporezivanja ima prednost (čl. 35 st. 1). Neprihvaćena tumačenja: ako bi čl. 3 st. 4 bio ograničenje onoga što nerezident duguje, sukob je stvaran (conflict_if_limit) i nalaz bi trebalo ponovo otvoriti; ako bi 'i/ili' značilo samo 'i', niko nije oboje (apart_if_and). BIH-3839 (RS) se razlikuje: taj propis nerezidenta definiše dva puta, s različitim uslovima."
+ }
+}

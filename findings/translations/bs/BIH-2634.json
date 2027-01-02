@@ -1,0 +1,23 @@
+{
+ "id": "BIH-2634",
+ "source": {
+  "title": "a1f8881b202b4860",
+  "explanation": "1b4dfd2166ca0af9",
+  "defect.domain.0": "b241521326cff4dc",
+  "defect.situation.0": "67ba48325e4cd65c",
+  "defect.searched.0": "ce68269f46ec5369",
+  "defect.searched.1": "609c79cd2842551c",
+  "defect.searched.2": "e53aa389f45f7362",
+  "defect.not_discretion.0": "33c0ffbd211553cc"
+ },
+ "text": {
+  "title": "Službeno putovanje u SAD izvan New Yorka i Washingtona: lista dnevnica (32/07 sa 42/12, čl. 2 st. 2) ima iznose samo za ta dva grada, a njen posljednji red odnosi se na 'sve ostale države'",
+  "explanation": "Ko: zaposleni u institucijama BiH upućeni u SAD, ali ne u New York ili Washington. Nalog za službeno putovanje obračunava dnevnicu prema iznosu utvrđenom za zemlju u koju se putuje (čl. 5 st. 3). Za SAD lista ima dva iznosa, svaki sa gradom u zagradi: 117 KM za New York i 113 KM za Washington. U ostalim redovima zagrade ponavljaju naziv države ili teritorije u drugom obliku, nikada grad, pa se ta dva reda čitaju kao ograničena na grad. Posljednji red, 81 KM, odnosi se na 'sve ostale države', a SAD nije neka druga država. Za Chicago lista stoga ne daje nikakav iznos, iako odluka utvrđuje dnevnicu za sva službena putovanja u inostranstvo, a nalog za službeno putovanje daje pravo na nju. Dvojbe: (1) posljednji red može se tumačiti kao 'sve što nije gore navedeno', što daje 81 KM; (2) red za glavni grad može se tumačiti kao red za državu, što daje 113 KM; oba tumačenja su razumna, a razlikuju se za 32 KM po danu, zbog čega je praznina bitna; (3) moguće je da neka institucija ima praksu ili uputstvo koje nije pročitano. Tekst: čl. 2 st. 1 iz neslužbenog prečišćenog teksta Ministarstva finansija i trezora; čl. 2 st. 2 sa stranice akta 42/12, kojim je taj stav napisan.",
+  "defect.domain.0": "Visina pune dnevnice za službena putovanja u inostranstvu",
+  "defect.situation.0": "zaposleni u instituciji BiH upućen je na službeno putovanje u Chicago (SAD) na dva dana",
+  "defect.searched.0": "Odluka o dnevnicama (32/07, 6/12, 42/12, 52/24), u cijelosti: redovi 116 i 117 jedini su za SAD; nema reda samo 'SAD' niti pravila za grad koji nije imenovan",
+  "defect.searched.1": "Odluka o službenim putovanjima (6/12, 10/18, 75/18), u cijelosti: čl. 5 st. 3 upućuje na dnevnice 'utvrđene za zemlju u koju se službeno putuje', čl. 4 st. 3 na iznos za svaku stranu državu; nijedna od te dvije odredbe ne bira između dva iznosa za jednu državu",
+  "defect.searched.2": "Zakon o plaćama i naknadama u institucijama BiH čl. 30, 40; Zakon o radu u institucijama BiH čl. 50 st. 5, 6: pravo na naknadu, čiji je iznos prepušten Vijeću ministara",
+  "defect.not_discretion.0": "čl. 2 st. 2 utvrđuje iznose i ne dozvoljava nijednoj instituciji da neki od njih sama izabere; preostali red obuhvata 'ostale' države, a SAD je država koju lista imenuje"
+ }
+}

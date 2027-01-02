@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0089",
+ "source": {
+  "title": "3ae2ce8f534c93e9",
+  "explanation": "0a2fdfd979d046d2",
+  "rejected_reason": "833dccbd6df81b6d"
+ },
+ "text": {
+  "title": "Izmjena ugovora: dozvoljena do 30 % (ZJN čl. 75 st. 5 tač. c) naspram nije moguća za povećanja cijena do 5 % (robe, usluge) ili 10 % (radovi) (ZJN čl. 75 st. 6–7)",
+  "explanation": "Trag iz MH-112: nepredvidiv rast cijene od 4 % kod ugovora o robama ispunjava st. 5 (do 30 %) i st. 6 (nema izmjene do 5 %). Tekst: Zakon o javnim nabavkama kako je rekonstruisan u corpus/ (39/14, na koji su 59/22 i 50/24 primijenjeni skriptom scripts/corpus/procurement.py; nema službenog prečišćenog teksta).",
+  "rejected_reason": "Riješeno izričitim izuzetkom: st. 6 sam kaže da izmjena 'u smislu stava (5)' nije moguća za povećanja do 5 % / 10 %, a st. 7 ograničava zahtjev iznad toga na višak; čitani zajedno, daju jedan raspon (dobavljač snosi prvih 5 % / 10 %, a višak do 30 % može biti predmet izmjene). O tome odlučuje pravilo `express`."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "BIH-3536",
+ "source": {
+  "title": "5fa12a250a284d87",
+  "explanation": "ea35fd4fb82e07dc",
+  "open_terms.0.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.0.why": "7e76f80b04e6d692",
+  "open_terms.1.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.1.why": "7e76f80b04e6d692"
+ },
+ "text": {
+  "title": "Krivični zakonik RS: predstavnik privrednog društva koji prevari banku i tako za društvo pribavi kredit do 10,000 KM: jedna do pet godina (čl. 272a st. 1) naspram do tri godine (čl. 274 st. 1)",
+  "explanation": "Ko: direktor privrednog društva koji banci predoči lažne poslovne knjige i tako za društvo pribavi kredit od 8,000 KM, koji društvo nikada ne vrati. Kaznu od četiri godine čl. 272a st. 1 dozvoljava, a ona prelazi maksimum iz čl. 274 st. 1; kod kazne od šest mjeseci, bez olakšavajućih okolnosti, obrnuto je. Ako sud ocijeni da je korist velika ili šteta znatna, čl. 272a st. 2 propisuje od dvije do deset godina, što također dozvoljava četiri godine, pa rezultat ne zavisi od tih otvorenih pojmova. Iznad 10,000 KM čl. 274 st. 3 propisuje od jedne do pet godina, a iznad 50,000 KM od dvije do deset, pa se ovaj par odnosi na male kredite. Uslovi se ukrštaju: čl. 272a traži štetu i korist za pravno lice, čl. 274 ne traži ni jedno ni drugo, ali obuhvata samo kredite i druge pogodnosti. Dvojba: djelo iz čl. 274 st. 1 dovršeno je već lažnim prikazivanjem, a dobijeni kredit mogao bi biti daljnja šteta. Tumačenje: ne, jer st. 3 stepenuje 'djelo iz stava 1' prema pribavljenom iznosu i počinje tek iznad 10,000 KM, što znači da pribavljanje manjeg kredita ostaje u okviru st. 1. Sličan par iz krivičnog zakona FBiH potvrđen je (BIH-2239). Glavni prigovor: sticaj. Ako su ta dva opisa više krivičnih djela, prema čl. 56 st. 1 kazna se utvrđuje za svako od njih i ništa nije u sukobu (no_collision_if_two); prihvaćeno je tumačenje da je to jedno djelo opisano dvaput, jer su lice, radnja i šteta isti (docs/method/conflicts.md, 'Dva raspona kazne za jedno djelo'). Sud mora odmjeriti kaznu u granicama propisanim za to djelo (čl. 52 st. 1); raspon se tumači kao dozvola da se bira unutar njega i obaveza da se ostane unutar njega. Čl. 53 i 54 snižavaju samo minimum, i to samo u slučajevima koje navode. Tekst: corpus/rs/krivicni-zakonik-republike-srpske (64/17 do 78/26; nema službenog prečišćenog teksta). Pronađeno u MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md). Formalizirano u MH-2468 (BihLaw.Findings.Bih3536.conflict). Nezavisna provjera provedena u MH-2551 (BihLaw.Findings.Bih3536CrossCheck.conflict; druga formalizacija napisana je i pohranjena bez uvida u prvu; obje dokazuju sukob). Isti uslovi, isti izuzetak iznad 10,000 KM, isti primjer (8,000 KM, nije vraćeno) i ista kazna, koja ulazi u oba raspona iz čl. 272a. Razlike: (a) drugi modul zasebno, jedno po jedno, navodi privredno poslovanje, cilj, obmanu i štetu po imovinu, kao i cilj da se pribavi kredit odvojeno od neistinitih podataka; prvi ih spaja. Obim primjene je isti. (b) Drugi dodaje čl. 274 st. 4 (ko dobrovoljno spriječi donošenje odluke o pomoći ili subvenciji može se osloboditi kazne) kao izuzetak; on se ne odnosi na kredit koji je odobren. (c) Drugi koristi jedan otvoreni pojam za dvije posljedice iz čl. 272a st. 2, a prvi dva; ni u jednom slučaju oni ništa ne odlučuju. (d) Samo prvi razmatra da li je dobijeni kredit daljnja šteta; njegov odgovor, izveden iz čl. 274 st. 3, ponovo je provjeren čitanjem i tačan je.",
+  "open_terms.0.decided_by": "krivični sud",
+  "open_terms.0.why": "zakonik ne navodi iznos. Rezultat je isti kako god sud o tome odlučio.",
+  "open_terms.1.decided_by": "krivični sud",
+  "open_terms.1.why": "zakonik ne navodi iznos. Rezultat je isti kako god sud o tome odlučio."
+ }
+}

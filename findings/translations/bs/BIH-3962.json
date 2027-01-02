@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3962",
+ "source": {
+  "title": "36c85d9853cbb3b1",
+  "explanation": "3e7e7bdf8c1a5716",
+  "rejected_reason": "dcc1579c8ccba21f",
+  "defect.situation.0": "6641634b54ddec95",
+  "defect.why_impossible.0": "f001899bf720d91b"
+ },
+ "text": {
+  "title": "Brčko: rješenje kojim se dozvoljava zabilježba prvenstvenog reda mora navesti dan kada rok ističe (Zakon o registru zemljišta čl. 72), ali rok teče od dostavljanja tog rješenja, koje uslijedi tek nakon što je ono doneseno i provedeno (čl. 72, čl. 119 st. 2)",
+  "explanation": "Primjer: vlasnik traži zabilježbu prvenstvenog reda za namjeravanu prodaju (čl. 70 st. 1). Osnovni sud je dozvoljava. Prema čl. 72 zabilježba prestaje da važi 60 dana nakon što je rješenje dostavljeno, a rješenje mora navesti dan kada rok ističe. Rješenje se dostavlja tek nakon što je provedeno u zemljišnoj knjizi (čl. 119 st. 2), i to lično (čl. 119 st. 3). Kada sud piše rješenje, ne zna dan dostavljanja, pa ne može navesti posljednji dan; pretpostavljeni datum tačan je samo slučajno, a inače označava drugi dan od onoga koji zakon određuje. Šta od toga zavisi: zahtjev za upis mora se podnijeti u ovom roku (čl. 73 st. 1), a zabilježba se briše kada rok protekne (čl. 75 st. 1). Dvojbe za sesiju potvrđivanja: (1) rješenje se izdaje u jednom primjerku, na kojem se potvrđuje provođenje (čl. 71 st. 2), pa se dan može dodati kada se rješenje uručuje u sudu; tada se obaveza može ispuniti; (2) sud može utvrditi dan dostavljanja sa strankom koja je prisutna; (3) dokaz mora reći šta sud može znati, a ne samo šta se naknadno pokaže tačnim.",
+  "rejected_reason": "Odlučeno u MH-2777 (BihLaw.Findings.Bih3962.not_impossible : ¬ ImpossibleDuty). Obaveza se može ispuniti: sud upisuje posljednji dan na primjerak kada ga uručuje. Razlozi: rješenje se izdaje 'samo u jednom primjerku na kojem se potvrđuje da je zabilješka izvršena' (čl. 71 st. 2), pa sud piše na taj primjerak nakon što je rješenje doneseno i provedeno, a na njega se unose i kasniji upisi (čl. 73 st. 1, 75 st. 2); čl. 72 kaže da se dan navodi u rješenju, a ne da se navodi u trenutku donošenja rješenja; i zakon o parničnom postupku, koji se primjenjuje putem čl. 90 st. 1, dozvoljava da dostavljanje izvrši službenik suda ili da se ono izvrši u sudu (čl. 91 st. 1), a taj službenik zna dan. Ovo je zaključivanje: nijedan član ne kaže ko upisuje dan, niti kada. Strogo tumačenje, prema kojem dan mora stajati u rješenju u trenutku njegovog donošenja, dokazano je kao kontrola (defect_if_named_when_made): uz dva moguća dana dostavljanja nijedan navedeni dan nije tačan za oba. Čak i tada se obaveza može ispuniti kada je dan dostavljanja izvjestan (meetable_if_day_certain). Kod dostavljanja poštom sastavljanje rješenja ostaje nespretno, što nije nemoguća obaveza.",
+  "defect.situation.0": "Osnovni sud dozvoljava vlasnikovu zabilježbu prvenstvenog reda za namjeravanu prodaju; rješenje se provodi u zemljišnoj knjizi, a zatim lično dostavlja vlasniku, na dan koji niko ne zna u trenutku donošenja rješenja.",
+  "defect.why_impossible.0": "Rok od 60 dana (jedna godina za založno pravo) teče od dostavljanja rješenja. Rješenje već mora navesti posljednji dan, ali se donosi i provodi prije nego što se dostavi (čl. 119 st. 2), a dostavlja se lično (čl. 119 st. 3), pa je dan od kojeg posljednji dan zavisi još u budućnosti i nepoznat."
+ }
+}

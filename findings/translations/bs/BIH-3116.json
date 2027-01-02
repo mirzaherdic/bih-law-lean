@@ -1,0 +1,27 @@
+{
+ "id": "BIH-3116",
+ "source": {
+  "title": "59a8c152d4f7fa83",
+  "explanation": "ae0f45398d951951",
+  "open_terms.0.decided_by": "6fdaf3d76924943e",
+  "open_terms.0.why": "27c3fa234ef63790",
+  "open_terms.1.decided_by": "6fdaf3d76924943e",
+  "open_terms.1.why": "bd34b37bf1e7033c",
+  "open_terms.2.decided_by": "6fdaf3d76924943e",
+  "open_terms.2.why": "9827e98ab7e8a143",
+  "open_terms.3.decided_by": "6fdaf3d76924943e",
+  "open_terms.3.why": "7454002359ae2534"
+ },
+ "text": {
+  "title": "Godine boravka provedene dijelom u Federaciji ili Brčkom: naturalizacija zatvorena (Zakon o državljanstvu RS čl. 11 st. 1 tač. b, čl. 16 st. 1) naspram otvorene na osnovu boravka bilo gdje u BiH (Zakon o državljanstvu BiH čl. 9 st. 1 tač. b, čl. 12 st. 1)",
+  "explanation": "Turski inženjer imao je stalni boravak u Sarajevu dvije godine, a sada ga već dvije godine ima u Banjoj Luci. Ispunjava uslov iz državnog zakona od tri godine u BiH i podnosi zahtjev u Republici Srpskoj, gdje živi. Njen zakon računa samo godine na vlastitoj teritoriji i odbija ga. Ne prima ga ni Federacija: njen zakon računa godine bilo gdje u BiH, ali traži stalni boravak u Federaciji na dan podnošenja zahtjeva (čl. 8 st. 1 tač. b). Isto vrijedi za izbjeglicu ili lice bez državljanstva s pet godina boravka u oba entiteta (čl. 16; državni zakon čl. 12), dokazano kao conflict_refugee. Čini se da isto vrijedi i za dijete izbjeglice (st. 2) te za godinu privremenog boravka nakon odricanja (čl. 28 st. 1; državni zakon čl. 14); ta dva slučaja nisu formalizirana. Dvojbe: (1) 'može steći' ne daje pravo na povoljnu odluku, nego samo mogućnost, a upravo tu mogućnost entitetski zakon zatvara; (2) entitet može željeti vezu s vlastitom teritorijom, ali zakon FBiH pokazuje da je za to dovoljan boravak na dan podnošenja zahtjeva. Državni zakon traži da entitetski zakoni budu s njim usklađeni (čl. 1 st. 2): time se imenuje pravilo koje treba primijeniti, ali se sukob ne rješava. Tekst: zakon RS je 59/14 u tekstu koji je usvojila Narodna skupština, upoređen sa stranicama službenog glasila (MH-1767; nije pronađen nijedan akt o izmjeni), a državni zakon je službeni prečišćeni tekst 22/16. Dokazan jednom u MH-2163. Pronađeno u MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md). Nezavisna provjera (MH-2387, Bih3116CrossCheck.conflict, napisana i pohranjena prije nego što je prvi modul otvoren): dokazuje isti sukob uz isto tumačenje. Svaki primjer je slučaj i u drugom modulu. Razlike, od kojih nijedna ne otklanja sukob: (1) prvi modul sve ostale uslove objedinjuje u jedno polje, za koje organ utvrđuje da je ispunjeno; drugi ispisuje svaki uslov i ostavlja jezik, sredstva, prijetnju i osnov za odbijanje iz st. 2 kao otvorene pojmove, tako da njegova teorema pretpostavlja da organ utvrđuje da su prva tri ispunjena i da takvog osnova nema (navedeni u open_terms). (2) Prvi modul ima jednu normu RS za oba osnova, ispunjenu s tri godine stalnog boravka ili pet godina u svojstvu izbjeglice; drugi ima po jednu normu za svaki osnov, pri čemu su ostali osnovi (supružnik, dijete, poseban interes, bivši državljanin, bivša SFRJ) iznimke, dok prvi ta lica drži izvan situacije. Oba dokazuju ovaj par i za izbjeglice i lica bez državljanstva (conflict_refugee). (3) Samo prvi pokazuje da i Federacija odbija podnosioca zahtjeva. (4) Drugi dodaje dvojbu: stalni boravak odobrava se za cijelu BiH (Zakon o strancima čl. 47 st. 5), pa bi se moglo reći da je dozvola uvijek ona 'na teritoriji Republike Srpske', gdje god njen nosilac živio; tada čl. 11 nije u sukobu (no_conflict_if_permit_everywhere). To tumačenje nije prihvaćeno: ono riječi iz zakona RS ostavlja bez svrhe, a zakon FBiH koristi iste riječi za boravak u Federaciji kao različit od boravka u BiH. Par koji se odnosi na izbjeglice ne zavisi od toga, jer čl. 16 govori o samom boravku. Ni u jednom modulu nije pronađena greška.",
+  "open_terms.0.decided_by": "nadležni organ entiteta (čl. 31 st. 2)",
+  "open_terms.0.why": "koliko je znanja dovoljno procjenjuje se u konkretnom slučaju",
+  "open_terms.1.decided_by": "nadležni organ entiteta (čl. 31 st. 2)",
+  "open_terms.1.why": "da li neko lice predstavlja prijetnju sigurnosti stvar je procjene",
+  "open_terms.2.decided_by": "nadležni organ entiteta (čl. 31 st. 2)",
+  "open_terms.2.why": "zakon ne određuje ni iznos ni vrstu dokaza",
+  "open_terms.3.decided_by": "nadležni organ entiteta (čl. 31 st. 2)",
+  "open_terms.3.why": "osnovana sumnja i interesi BiH stvar su procjene; teorema pretpostavlja da se ovaj osnov ne utvrdi"
+ }
+}

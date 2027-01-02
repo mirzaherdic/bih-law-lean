@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3751",
+ "source": {
+  "title": "6151544d68c2d6f2",
+  "explanation": "168d683386083495",
+  "rejected_reason": "3d1ce5709011eca0"
+ },
+ "text": {
+  "title": "Parlament Federacije koji do 1. januara nije usvojio budžet: oba doma se imaju raspustiti (Ustav Federacije BiH čl. IV.A.16 st. 2) naspram toga da se fiskalna godina nastavlja uz privremeno finansiranje, a budžet se ima usvojiti do 31. marta (FBiH Zakon o budžetima čl. 35)",
+  "explanation": "Adresat: predsjednik Federacije, Vlada i oba doma. Slučaj: 1. januara nema budžeta. Po Ustavu predsjednik raspušta oba doma već zbog same te činjenice ('raspušta', a ne 'može raspustiti' kao u st. 1). Zakon dopušta da se godina nastavi uz privremeno finansiranje i traži da budžet bude usvojen do 31. marta. Prijevremeni izbori održavaju se u roku od 90 dana od raspuštanja i najmanje 30 dana nakon što su raspisani (Izborni zakon BiH čl. 14.3 st. 2, 3); rezultati se potvrđuju po pravilu u roku od 30 dana (čl. 5.32 st. 1). Raspored s raspuštanjem odmah je tijesan, ali moguć; vidjeti razlog za odbacivanje. Pronađeno u MH-2357 (documentation/leads/mh-2357-constitutions.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2475): BihLaw.Findings.Bih3751.not_genuine. Obaveze vežu različite organe i sve se mogu ispuniti: predsjednik raspušta domove, Vlada vrši plaćanja uz privremeno finansiranje, a do 31. marta budžet usvajaju domovi koji su tada u mandatu; čl. 35 st. 10 ne imenuje nijedne određene domove, a čl. 35 ne kaže da stari domovi ostaju. Ustav ne određuje rok za raspuštanje, pa ono može uslijediti nakon usvajanja (later_dissolution). Čak i raspuštanje 1. januara ostavlja vremena, premda malo: izbori 30 dana nakon što su raspisani, 30 dana za rezultate, usvajanje u martu (dissolution_at_once). Pravila bi bila u sukobu samo ako bi domovi koji nisu usvojili budžet morali sami da ga usvoje nakon raspuštanja odmah (conflict_if_same_houses), što zakon ne kaže, ili ako bi izborna komisija održala izbore posljednjeg od 90 dana (collide_if_elections_on_last_day), što nijedno pravilo ne traži."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2547",
+ "source": {
+  "title": "7cfb814af89b9ca1",
+  "explanation": "336391bce495a435",
+  "rejected_reason": "fc6ce903833029cf"
+ },
+ "text": {
+  "title": "Poljoprivrednik koji ne dostavi podatke za prijavu osiguranika: novčana kazna 250–400 KM (FBiH Zakon o zdravstvenom osiguranju čl. 114 tač. 2) naspram 1.500–20.000 KM za lice osigurano za vlastiti račun koje ne podnese prijavu na osiguranje (FBiH zakon o jedinstvenom sistemu doprinosa čl. 31 st. 1)",
+  "explanation": "Odbačen u MH-1894 (vidjeti rejected_reason). Razmatrani slučaj: poljoprivrednik koji sam plaća svoje doprinose ne podnese prijavu na osiguranje Poreznoj upravi. Činilo se da čl. 114 tač. 2 zakona o zdravstvenom osiguranju to kažnjava novčanom kaznom od 250 do 400 KM, a čl. 31 st. 1 tač. 1 zakona o sistemu doprinosa kaznom od 1.500 do 20.000 KM (iznosi iz 86/15). Na taj slučaj primjenjuje se samo drugi. Tekst: zakoni u corpus/ (primjerci Porezne uprave, Vlade i Parlamenta s primijenjenim izmjenama), a ne stranice službenih glasila. Zapis: documentation/leads/mh-1553-contributions-system-law.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1894): BihLaw.Findings.Bih2547.not_genuine (no_collision). 'Nadležno pravno lice' iz čl. 114 tač. 2 jeste kantonalni zavod zdravstvenog osiguranja, a ne Porezna uprava: (1) čl. 54 u tekstu iz 30/97, koji čl. 114 navodi i ponavlja, upućivao je podatke 'kantonalnom zavodu osiguranja' (pročitano na stranicama službenog glasila koje je objavilo Ministarstvo zdravstva); (2) čl. 95 st. 1 zavode naziva 'pravna lica'; (3) čl. 115 imenuje zavod za isti propust svih osim poljoprivrednika; (4) Porezna uprava je 'Federalna uprava u sastavu Ministarstva' (Zakon o Poreznoj upravi čl. 4 st. 1), a 48/11, kojim je prijava upućena tamo, ostavio je čl. 114 neizmijenjenim. Dakle, čl. 114 kažnjava uskraćivanje podataka zavodu, a čl. 31 nepodnošenje prijave Poreznoj upravi: dva propusta. Od 48/11 čl. 54 više ne nalaže da se ti podaci daju zavodu, pa je čl. 114 tač. 2 ostatak starog teksta. Kada bi se te riječi tumačile kao Porezna uprava, rasponi bi bili u sukobu (collide_if_tax), ali bi kasniji zakon o sistemu doprinosa imao prednost (settled_if_tax: čl. 114 kažnjava i domaćinstvo te nije strogo uži); par bi bio otvoren samo ako bi se čl. 114 uz to suzio na vlastitu prijavu poljoprivrednika, protivno njegovim riječima (unsettled_if_tax_and_own_only)."
+ }
+}

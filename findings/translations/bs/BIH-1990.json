@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1990",
+ "source": {
+  "title": "f8cd0b14190b23d1",
+  "explanation": "bd89bd0d84640c8d",
+  "rejected_reason": "cc200d2d28096291",
+  "defect.condition.0": "becc1c2862cb98dd",
+  "defect.why_unsatisfiable.0": "c9a2c4a130cd0f77"
+ },
+ "text": {
+  "title": "Mišljenje Vlade o nacrtu zakona traži se samo 'ako Vlada nije predlagač zakona' (čl. 42 st. 1 zakona o budžetima u FBiH), i to u pravilu koje obuhvata samo akte koje sama Vlada donosi ili predlaže",
+  "explanation": "Nalaz u MH-1082. Prva polovina rečenice imenuje svoj predmet: prijedloge zakona, uredbi, propisa i drugih akata 'koje Vlada donosi ili predlaže na donošenje Parlamentu'. Vlada nikada ne donosi zakon, pa je prijedlog zakona obuhvaćen pravilom samo kada ga predlaže Vlada. Druga polovina traži mišljenje Vlade kada ona nije predlagač zakona. Nijedan prijedlog ne ispunjava oboje, a nacrti zakona zastupnika u Parlamentu, na koje su se te riječi očito trebale odnositi, ostaju bez te obaveze. Dvojbe: (1) dio rečenice 'koje Vlada donosi ili predlaže' može se odnositi samo na 'drugih akata', i tada je svaki nacrt zakona obuhvaćen pravilom, a uslov ima primjenu; (2) tekst se može primijeniti prema svojoj očiglednoj svrsi.",
+  "rejected_reason": "Nije mrtvo pravilo, dokazano u Leanu (MH-1429): BihLaw.Findings.Bih1990.not_dead. Dio rečenice 'koje Vlada donosi ili predlaže na donošenje Parlamentu' stoji iza 'drugih akata' i može pobliže određivati samo te riječi. Tada je obuhvaćen svaki prijedlog zakona, a onaj koji predlaže neko drugi, a ne Vlada, ispunjava uslov 'ako Vlada nije predlagač zakona' i potrebno mu je mišljenje Vlade. Samo ako se taj dio rečenice odnosi na cijelo nabrajanje, uključujući zakone, uslov nikada ne može biti ispunjen (dead_if_clause_covers_all). Gramatika dopušta oboje; sama rečenica računa sa zakonima koje Vlada ne predlaže, i samo prvo tumačenje daje smisao njenim završnim riječima. Ono što preostaje jeste nespretno smješten dio rečenice.",
+  "defect.condition.0": "ako Vlada nije predlagač zakona",
+  "defect.why_unsatisfiable.0": "pravilo obuhvata prijedlog zakona samo ako ga Vlada predlaže Parlamentu ('koje Vlada donosi ili predlaže na donošenje Parlamentu'; zakon donosi Parlament, a ne Vlada), a uslov zahtijeva da Vlada nije njegov predlagač"
+ }
+}

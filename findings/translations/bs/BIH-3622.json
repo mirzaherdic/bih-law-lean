@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3622",
+ "source": {
+  "title": "4ad5a6f44154c9d6",
+  "explanation": "d076c0763eedcc0f",
+  "defect.situation.0": "3f6ae0a462fb0530",
+  "defect.why_impossible.0": "f73ed2c73cddf381"
+ },
+ "text": {
+  "title": "Krivični zakon Brčko Distrikta, čl. 54 st. 2 tač. a u vezi s čl. 43b: jedinstvena kazna dugotrajnog zatvora za djela u sticaju mora biti veća od svake utvrđene kazne i ne smije preći 45 godina: to je nemoguće kada je za jedno od tih djela utvrđeno 45 godina",
+  "explanation": "Koga se tiče: suda koji jednoj osobi izriče kaznu za više krivičnih djela, od kojih je barem za jedno utvrđen dugotrajni zatvor. Kada sud utvrdi 45 godina, što je najduža kazna, za jedno djelo i bilo koju kaznu za drugo, ništa nije istovremeno iznad 45 i najviše 45. Rijetko: za to je potrebna najduža od svih kazni. Dvojba: sud će izreći 45 godina, ali tekst kaže 'mora biti veća'. Pandan u FBiH je BIH-2167 (potvrđen, iste riječi). Tekst: corpus/brcko/krivicni-zakon-brcko-distrikta-bosne-i-hercegovine (prečišćeni tekst 19/20 s primijenjenim 3/24 i 14/24). Pronađeno u MH-2347 (documentation/leads/mh-2347-brcko-rs-criminal-juvenile.md). Prvi put dokazano u MH-2650 (`defect`). Ispod 45 godina, uz pet godina zatvora, jedna godina više uvijek je dovoljna (`below_max_possible`), tako da je 45 godina jedina takva kazna. Izostavljeni su kao izuzeci: produženo krivično djelo (čl. 55 st. 1) i samostalna kazna (čl. 56 st. 2). Čl. 43b tač. 2 (nikada nije propisana kao jedina kazna) ne sprečava sud da izabere najdužu kaznu kada je zakon nudi. Apsorpcija bi dopustila 45 godina (`absorption_possible`); tekst je ne dopušta. Nezavisna provjera (MH-2719, BihLaw.Findings.Bih3622CrossCheck.defect): obje formalizacije dokazuju da je obavezu nemoguće ispuniti na istom primjeru, 45 godina i pet godina zatvora, s istim obimom (dvije ili više kazni, od kojih je barem jedna dugotrajni zatvor, svaka unutar svojih granica) i istim uslovom usklađenosti (duža od svake, od 21 do 45 punih godina). Razlike: (1) prva izuzima samostalnu kaznu (čl. 56 st. 2), a druga ju je izostavila; primjer nije takav slučaj; (2) druga u uslove unosi dob učinioca od 21 godine (čl. 43b tač. 3) i zajedničko suđenje, a prva dob zadržava u svojoj napomeni; primjer ispunjava oboje; (3) druga to dokazuje za svaki slučaj s kaznom od 45 godina (`impossible_whenever_45`). Nijedna razlika ne daje kaznu koja bi bila u skladu s propisom.",
+  "defect.situation.0": "Jednoj osobi sudi se za dva krivična djela; sud za prvo utvrđuje 45 godina dugotrajnog zatvora, a za drugo pet godina zatvora.",
+  "defect.why_impossible.0": "jedinstvena kazna mora biti veća od 45 godina da bi bila veća od prve, a ne smije biti veća od 45 godina"
+ }
+}

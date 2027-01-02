@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2357",
+ "source": {
+  "title": "412f08e7ba0bc3be",
+  "explanation": "5999e880c1665403",
+  "defect.situation.0": "723df3b37bb7b990",
+  "defect.why_impossible.0": "d7b501c2cfff73cc"
+ },
+ "text": {
+  "title": "Podaci iz centralne evidencije o državljanima mogu se dati samo po ovlaštenju ministra i dva zamjenika ministra (Uputstvo 27/00 čl. 5), iako državljanin ima pravo na njih (čl. 7 st. 1), a ministar ima jednog zamjenika (državni Zakon o ministarstvima čl. 20 st. 3)",
+  "explanation": "Naturalizirani državljanin traži od Ministarstva civilnih poslova podatke koje centralna evidencija sadrži o njemu. Uputstvo državljaninu daje pravo da ih dobije, pa ih Ministarstvo mora dati; ono podatke može dati samo po ovlaštenju ministra i dva zamjenika. Zakon o ministarstvima, kasniji od uputstva, svakom ministru daje jednog zamjenika, pa se drugo ovlaštenje ne može pribaviti i podaci se ne mogu dati nikome. Uputstvo je pisano za ministarstvo iz 2000. godine (civilni poslovi i komunikacije). Dokazano u MH-1772 na doslovnom tekstu. Dvojbe: (1) čl. 5 se može tumačiti zajedno s kasnijim zakonom tako da traži ovlaštenje ministra i onog jednog zamjenika koji postoji; (2) čl. 5 se može tumačiti tako da ograničava samo pristup drugih, iako kaže 'samo' i ne navodi nikakav izuzetak za državljanina; (3) da li je uputstvo još na snazi: nijedan popis akata ne pokazuje da je stavljeno van snage, 67/09 čl. 6 se na njega oslanjao 2009. godine, a pravilnik o evidencijama 7/14 uređuje sadržaj i vođenje evidencija, a ne davanje podataka, pa se uzima da čl. 5 i 7 i dalje važe; (4) zakon o zaštiti ličnih podataka 12/25 čl. 17 daje vlastito pravo na pristup i, kao viši propis, može se primijeniti umjesto čl. 5; to ne čini ovlaštenje iz čl. 5 dostupnim. Prema tumačenjima (1) i (2) obaveza se može ispuniti (possible_if_all_deputies, possible_if_only_others). Zakon o Vijeću ministara čl. 7 st. 1 također svakom ministru daje jednog zamjenika, osim ministru odbrane, koji ima dva. Tekst: 27/00 se citira prema primjerku na stranici Ministarstva unutrašnjih poslova Kantona Sarajevo, koji nije upoređen sa stranicom službenog glasila, a njegovi stavovi se broje prema položaju; zakon o ministarstvima je nezvanični prečišćeni tekst Parlamentarne skupštine. Nađeno u MH-1427 (documentation/leads/mh-1427-citizenship-rulebooks.md).",
+  "defect.situation.0": "državljanin čiji se podaci nalaze u centralnoj evidenciji traži ih od Ministarstva na osnovu čl. 7 st. 1",
+  "defect.why_impossible.0": "podaci se mogu dati samo po ovlaštenju ministra i dva zamjenika ministra (čl. 5), a po zakonu ministar ima jednog zamjenika (zakon o ministarstvima čl. 20 st. 3), pa traženo ovlaštenje ne može postojati"
+ }
+}

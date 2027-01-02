@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4282",
+ "source": {
+  "title": "829e088676356844",
+  "explanation": "a74a3d8e9839c7a8",
+  "defect.situation.0": "f2f498c50b0fae1b",
+  "defect.why_impossible.0": "360e890746b1a5e2"
+ },
+ "text": {
+  "title": "Opći uspjeh učenika prvog razreda u Kantonu 10: razrednik ga mora utvrditi (Zakon o osnovnom školstvu čl. 47 st. 4) iz srednje ocjene (čl. 47 st. 2, 3), iako od 12/08 učenici prvog razreda dobijaju samo opisne ocjene (čl. 45 st. 1)",
+  "explanation": "Regresija nastala izmjenom: do 12/08 svi su se predmeti ocjenjivali brojevima; 12/08 čl. 10 uveo je opisno ocjenjivanje u prvom razredu, a ostavio čl. 47, koji i dalje razredniku prvog razreda daje da utvrdi opći uspjeh. Adresat: razrednik. Prema pravilniku o ocjenjivanju (čl. 12 st. 4), učenici prvog razreda također se ocjenjuju opisno, a opći uspjeh za njih se ne navodi. Dvojbe: (1) čl. 47 st. 1 obuhvata učenika 'koji je ocijenjen iz svih nastavnih predmeta', što se može tumačiti kao ocijenjen brojčanim ocjenama, tako da se u prvom razredu opći uspjeh ne bi morao utvrđivati; st. 4 ipak navodi taj razred; (2) nastavnik može dati opisni opći uspjeh, ali st. 1 nabraja stepene uspjeha, a st. 2 ih vezuje za srednju ocjenu; (3) na drugi razred ovo ne utječe: on se završava brojčanim ocjenama. Tekst: 12/04 s primijenjenim 12/08 (meta.json korpusa).",
+  "defect.situation.0": "Učenik prvog razreda na kraju školske godine, opisno ocijenjen iz svih predmeta, kako nalaže čl. 45 st. 1.",
+  "defect.why_impossible.0": "Opći uspjeh je jedan od stepena iz čl. 47 st. 1, određen srednjom ocjenom (st. 2), koja je aritmetička sredina ocjena iz predmeta (st. 3). Učenik prvog razreda nema brojčanih ocjena (čl. 45 st. 1), pa nema ni srednje ocjene ni stepena koji bi se mogao utvrditi, dok čl. 47 st. 4 i čl. 45 st. 3 zahtijevaju da se on utvrdi i navode prvi razred."
+ }
+}

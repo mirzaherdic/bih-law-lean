@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2256",
+ "source": {
+  "title": "e8eaf5ffb9e2ac7e",
+  "explanation": "240e1c12713b9abc",
+  "rejected_reason": "41e3c8bc303f96c2"
+ },
+ "text": {
+  "title": "Krivični zakon FBiH: zagađivanje okoliša otpadom koje je prouzrokovalo smrt, novčana kazna ili zatvor do tri godine (čl. 305 st. 2) naspram zatvora od jedne do dvanaest godina (čl. 303 st. 5)",
+  "explanation": "Ko: osoba koja odloži otrovni otpad u potok iz kojeg ljudi piju, a jedan od njih umre. Čl. 305 st. 2 kažnjava opasnost izazvanu postupanjem s otpadom novčanom kaznom ili zatvorom do tri godine (kazna iz st. 1) i nema poseban oblik za slučaj smrti ili povrede. Čl. 303 st. 2 kažnjava zagađivanje koje izaziva istu opasnost, a st. 5 propisuje od jedne do dvanaest godina kada ono prouzrokuje smrt. Novčanu kaznu jedna odredba dozvoljava, a druga zabranjuje. Ako se porede sami za sebe, čl. 305 st. 2 (sredstvo) i čl. 303 st. 5 (smrt) se ukrštaju; ali st. 5 predstavlja stepenovanje krivičnog djela iz st. 1 i 2, a u odnosu na to djelo čl. 305 je posebna norma. Iz tog razloga odbačeno u MH-1623 (rejected_reason). BIH-2236 se razlikuje: čl. 179 st. 2 imenuje činjenicu, 'protupravno lišenje slobode', a ne krivično djelo iz svog st. 1. Tekst: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 s primijenjenim svim aktima o izmjenama i dopunama; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-1313-criminal-code-303-398.md.",
+  "rejected_reason": "Riješeno primjenom lex specialis unutar akta, dokazano u Leanu (MH-1623): BihLaw.Findings.Bih2256.settled, no_conflict. Kazneni rasponi su u sukobu za osobu koja odloži otrovni otpad u potok, pri čemu neko od toga umre (collide), ali čl. 305 st. 1 i 2 su čl. 303 st. 1 i 2 s jednim elementom više, otpadom. St. 4 i 5 čl. 303 nisu samostalna krivična djela; oni prema posljedici stepenuju djelo koje označavaju riječima 'krivičnim djelom iz st. 1. i 2. ovog člana'. Dakle, čl. 305 potiskuje čl. 303 bez obzira na posljedicu: novčana kazna ili zatvor do tri godine, a uz to nehatno prouzrokovanje smrti za smrtnu posljedicu (čl. 168, od šest mjeseci do pet godina; čl. 54 st. 1). To što je ovo blaže od čl. 303 st. 5 za drugo zagađivanje pitanje je za zakonodavca. O BIH-2261 odlučeno je na isti način na osnovu istih riječi. Kada bi se st. 5 poredio sam za sebe, odvojeno od krivičnog djela koje stepenuje, uslovi bi se ukrštali i sukob bi bio stvaran (conflict_if_st5_alone); to tumačenje nije prihvaćeno. Kada bi to bila dva odvojena krivična djela (čl. 54), također ništa ne bi bilo u sukobu (no_collision_if_two)."
+ }
+}

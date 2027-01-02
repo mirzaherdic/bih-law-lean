@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3237",
+ "source": {
+  "title": "daad94e24fb21b00",
+  "explanation": "12f2ddc5c0b87779",
+  "rejected_reason": "ebcf72a29d6fd4af"
+ },
+ "text": {
+  "title": "Jedna radnja koja predstavlja više prekršaja iz oblasti indirektnog oporezivanja: novčana kazna za svaki od njih (Zakon o postupku indirektnog oporezivanja čl. 109 st. 2) naspram samo jedne sankcije, prema propisu s najtežom (čl. 103 st. 3)",
+  "explanation": "Ko: onaj ko novčano kažnjava poreskog obveznika. Primjer: jednom radnjom firma izda fakturu koja nema propisani sadržaj i nosi pogrešan identifikacioni broj: povreda obaveze fakturisanja (čl. 122 st. 2 tač. b, fiksna novčana kazna 1.000 KM) i obaveze u vezi s identifikacionim brojevima (čl. 122 st. 1 tač. b, fiksna novčana kazna 500 KM). Prema čl. 109 st. 2 novčana kazna izriče se za svaki, 1.000 i 500 KM; prema čl. 103 st. 3 primjenjuje se samo propis s većom sankcijom, 1.000 KM. Prednost: jedan zakon, jedan tekst iz 89/05, nijedan član ne upućuje na drugi; čl. 103 nosi naslov koji ga određuje kao načela, a čl. 109 kao ocjenu težine, što ne rangira nijedan. Dvojbe: (1) čl. 103 st. 3 može značiti jednu povredu opisanu u dva propisa (jedan prekršaj), a čl. 109 st. 2 zaista različite prekršaje; njegove riječi, 'isto činjenje' i 'prekršaj više od jednog propisa', obuhvataju i drugi slučaj, a čl. 109 izričito navodi 'jednu radnju'; (2) čl. 103 st. 2 sadrži načelo proporcionalnosti, u prilog jedinstvenoj sankciji. BIH-3206 suprotstavlja čl. 103 st. 3 državnom Zakonu o prekršajima čl. 21, a ovaj par ostavljen je za MH-1813. Prvi put uočeno u MH-1809. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "rejected_reason": "Ta dva stava se ne susreću, dokazano u Leanu (MH-2230): BihLaw.Findings.Bih3237.not_genuine. Čl. 109 st. 2 navodi jednu radnju s više prekršaja (\"jednom radnjom ili propustom … više prekršaja\") i određuje da se novčana kazna izrekne za svaki. Time za čl. 103 st. 3 ostaje jedan prekršaj koji opisuje više propisa o sankcijama (\"prekršaj više od jednog propisa sankcija\"), a akt ima takve slučajeve: prijava s netačnim podacima potpada pod čl. 116 st. 1 i čl. 119 st. 1, a čl. 118 st. 2 predviđa takva preklapanja. Ako se tako tumače, oba stava zadržavaju svoju primjenu. Ovo je zaključak izveden iz riječi akta, a ne izričita odredba, i isto tumačenje kao za BIH-3206 (MH-2200). Tumačenje koje nije prihvaćeno, da čl. 103 st. 3 obuhvata svaku radnju kojom se krši više propisa, učinilo bi sukob stvarnim (conflict_literal: 1.000 i 500 KM naspram samo 1.000 KM), ali se tada čl. 109 st. 2 nikada ne bi mogao primijeniti na jednu radnju, koju izričito navodi (literal_leaves_no_use)."
+ }
+}

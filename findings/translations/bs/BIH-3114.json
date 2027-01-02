@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3114",
+ "source": {
+  "title": "97fe9a4649d475c6",
+  "explanation": "482e62a8c6455b58",
+  "rejected_reason": "977af582568c34f1",
+  "defect.condition.0": "e5eea2af004fc7be",
+  "defect.why_unsatisfiable.0": "e41d572a73b544e0"
+ },
+ "text": {
+  "title": "Dijete rođeno u inostranstvu kojem je jedan roditelj iz RS, a drugi iz FBiH: pravilo se primjenjuje samo na 'dijete iz čl. 6', a nijedno takvo dijete ne ispunjava uslove iz čl. 6 (Zakon o državljanstvu RS čl. 8 st. 1 tač. b)",
+  "explanation": "Dijete se rodi u Stuttgartu, a roditelji su mu državljanin Republike Srpske i državljanin Federacije. Čl. 8 st. 1 govori o 'djetetu iz čl. 6'. Taj član ima tri slučaja: oba roditelja su državljani Republike Srpske (tač. a: ovdje nije tako), rođenje u Republici Srpskoj (tač. b: ovdje nije tako) i rođenje u inostranstvu kada bi dijete inače bilo bez državljanstva (tač. v). Posljednji slučaj nikada nije ispunjen ako su oba roditelja državljani BiH, jer je dijete tada državljanin BiH bez obzira na to gdje je rođeno (državni zakon čl. 6 tač. a). Stoga se tač. b čl. 8 st. 1, kako je objavljena, ne može primijeniti ni na koga. Ono što se htjelo reći jeste dijete koje stiče državljanstvo porijeklom. Dvojbe: (1) organ bi uputu tumačio onako kako je bila zamišljena, jer doslovni tekst lišava pravilo svakog sadržaja; (2) 'inače bez državljanstva' može se tumačiti tako da se odnosi samo na entitetsko državljanstvo, što bi oživjelo pravilo: državljanin BiH čiji se roditelji nisu sporazumjeli još nema entitetsko državljanstvo; (3) tvrdnja se oslanja na državni zakon uz zakon RS. Tekst: zakon RS je 59/14 u tekstu koji je usvojila Narodna skupština, upoređen sa stranicama službenog glasila (MH-1767; nije pronađen nijedan akt o izmjeni), a državni zakon je službeni prečišćeni tekst 22/16. Pronađeno u MH-1765 (documentation/leads/mh-1765-rs-citizenship-law.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-2162): BihLaw.Findings.Bih3114.live (¬ DeadRule): kako je objavljeno, pravilo ima slučajeve primjene. Čl. 8 st. 1 traži da jedan roditelj 'ima' državljanstvo Republike Srpske, a drugi državljanstvo Federacije; ne kaže 'u trenutku rođenja', kako to čine čl. 6, 7, 8 st. 2 i 3 i 9. Dijete rođeno u Beču, čija su oba roditelja državljani Republike Srpske, od kojih je jedan postao državljanin Federacije prije nego što je dijete prijavljeno (čl. 29 st. 3), jeste dijete iz čl. 6 tač. a, rođeno u inostranstvu, s po jednim roditeljem iz svakog entiteta. Pravilo je mrtvo samo ako se i čl. 8 tumači prema trenutku rođenja (dead_if_at_birth), što tekst ne kaže; a 'inače bez državljanstva' iz čl. 6 tač. v, ako se tumači kao da se odnosi na entitetsko državljanstvo, dalo bi mu slučajeve primjene čak i tada (live_if_entity_citizenship). Tvrdnja je uputu na čl. 6 uzela doslovno, pa i 'ima' treba uzeti doslovno. Ono što preostaje jeste loša uputa: dijete iz čl. 6 već je državljanin, pa doslovno pravilo ponavlja posljedicu, a vjerovatno se mislilo na porijeklo uopće (live_as_meant). Pravilo koje ponavlja posljedicu nije mrtvo pravilo.",
+  "defect.condition.0": "ako je rođeno u inostranstvu",
+  "defect.why_unsatisfiable.0": "uvodni dio ograničava pravilo na dijete iz čl. 6; kada je jedan roditelj iz RS, a drugi iz FBiH, i kada je dijete rođeno u inostranstvu, preostaje samo čl. 6 tač. v, a ta tačka traži da bi dijete inače bilo bez državljanstva, dok je dijete dvoje državljana BiH državljanin BiH bez obzira na to gdje je rođeno (državni zakon čl. 6 tač. a)"
+ }
+}

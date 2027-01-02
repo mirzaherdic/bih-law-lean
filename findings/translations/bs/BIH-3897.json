@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3897",
+ "source": {
+  "title": "3fbc7156e6ce5e47",
+  "explanation": "b2a098cb7462f084",
+  "rejected_reason": "0446ed482e5aa41c"
+ },
+ "text": {
+  "title": "Prijenos udjela u društvu s ograničenom odgovornošću u FBiH prije upisa u knjigu udjela: nema učinak prema društvu do upisa (Zakon o privrednim društvima čl. 327 st. 1) naspram učinka prema društvu od dana ugovora (čl. 327 st. 2)",
+  "explanation": "Adresat: društvo, koje pita koga mora smatrati svojim članom. Primjer: A prodaje udio B-u 1. maja; uprava ga upisuje 1. juna; skupština se održava 15. maja. Prema st. 1 prijenos djeluje prema društvu tek od upisa, pa glasa A; prema st. 2, budući da prijenos nije upisan, on djeluje prema društvu od dana ugovora, pa glasa B. Isti član i isti datum. St. 2 ne može biti običan izuzetak od st. 1: svaki prijenos je neupisan prije svog upisa, pa za društvo st. 1 nikada ne bi ništa odlučivao. Dvojbe: (1) st. 2 može značiti samo prijenose koji se nikada ne upišu, ili koji nisu upisani krivicom uprave; tekst nema takvo ograničenje; (2) st. 2 se može tumačiti kao pravilo za društvo, a st. 1 kao pravilo za treća lica, ali st. 1 izričito navodi društvo.",
+  "rejected_reason": "Riješeno putem lex specialis unutar člana (MH-84, BihLaw.Findings.Bih3897.settled : Settled). Čl. 327 st. 2 počinje vlastitim uslovom ('Ako nije upisan u knjigu udjela') i govori samo o društvu, pa je svaki njegov slučaj ujedno i slučaj iz st. 1, koji obuhvata sve prijenose i također treća lica. St. 2 ima prednost: prije upisa prijenos djeluje prema društvu, a ne prema trećim licima. St. 1 time nije ispražnjen, on odlučuje sve što se tiče trećih lica (third_persons_keep_st1); samo njegova riječ 'društvu' tada ništa ne dodaje. To je zaključak izveden iz formulacije, a ne izričita odredba. Ako st. 2 znači samo prijenose koji se nikada ne upišu, a st. 1 ostale, ništa nije u sukobu (no_collision_if_never_entered). Tumačenje koje nije prihvaćeno, a prema kojem bi sukob bio stvaran: st. 1 samo za prijenose koji su u nekom trenutku upisani, a st. 2 za one koji nisu upisani na dan za koji se pitanje postavlja (conflict_if_entry_is_condition)."
+ }
+}

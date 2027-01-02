@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4137",
+ "source": {
+  "title": "a281f3f5fcd509f8",
+  "explanation": "a6ba71ba9477bed3",
+  "defect.situation.0": "761fee3a4024fb08",
+  "defect.why_impossible.0": "f07d9ad3bdf0660d"
+ },
+ "text": {
+  "title": "Javna priredba u Zeničko-dobojskom kantonu prijavljena manje od 48 sati prije početka: policija je mora zabraniti kao neblagovremeno prijavljenu, rješenjem donesenim najmanje 48 sati ranije (Zakon o javnim priredbama čl. 8 st. 1 tač. a u vezi s čl. 8 st. 2)",
+  "explanation": "Ko: policijski organ koji prima prijavu. Primjer: večer ranije organizator prijavljuje koncert s ulaznicama koji počinje dvanaest sati kasnije; policija za njega nije znala. Prijava je neblagovremena (rok je sedam dana ranije), pa čl. 8 st. 1 tač. a nalaže zabranu ('će rješenjem zabraniti'); čl. 8 st. 2 određuje posljednji čas za to rješenje, 48 sati prije početka, a on je već bio protekao kada je prijava stigla. Čl. 14 st. 1 tač. e ovlašćuje službenike da prekinu priredbu koja nije blagovremeno prijavljena, pa način za postupanje ostaje; to je ovlaštenje službenika na licu mjesta, a ne rješenje koje nalaže st. 1. Rješenje se do tog časa mora i dostaviti ('donosi se i dostavlja'). Dvojba je ista kao kod BIH-3801, koji je dva puta dokazan i za nju ostaje kandidat: je li taj čas posljednji trenutak za obavezu koja i dalje postoji ili granica ovlaštenja za zabranu, nakon koje naredba iz st. 1 ne traži ništa? Prema drugom tumačenju obavezu je uvijek moguće ispuniti. U prilog prvom: obje rečenice su naredbe, zakon ne kaže šta slijedi kada čas protekne, a razlog za zabranu je samo kašnjenje, pa zabrana nikada ne bi mogla obuhvatiti prijave podnesene s najvećim zakašnjenjem. U prilog drugom: taj čas štiti organizatora, koji mora imati mogućnost da izjavi žalbu i otkaže priredbu. MH-1999 tumačio je čas iz ovog zakona kao takvu granicu. Ko odluči o BIH-3801, odlučuje i o ovom; zaseban dokaz ponovio bi istu dvojbu, pa se ne traži sesija potvrđivanja. Razlog koji se odnosi na neprovedene mjere sigurnosti djelimično ima isti oblik: naredba za njih ostavlja najmanje 24 sata (čl. 7 st. 2), pa se za odbijanje može saznati nakon posljednjeg časa; to se ovdje navodi, ali se ne tvrdi kao nalaz. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); sheme pretrage ne obuhvataju ovaj par jer je taj čas ishod, a ne uslov.",
+  "defect.situation.0": "javna priredba prijavljena je dvanaest sati prije svog početka, dakle nije blagovremeno prijavljena",
+  "defect.why_impossible.0": "rješenje kojim se ona zabranjuje mora se donijeti najmanje 48 sati prije početka, a taj trenutak je već bio protekao kada je prijava stigla"
+ }
+}

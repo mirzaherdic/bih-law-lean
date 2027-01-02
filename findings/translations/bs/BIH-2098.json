@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2098",
+ "source": {
+  "title": "d19d36274fc6c9d3",
+  "explanation": "ed0f64741615f6db",
+  "rejected_reason": "4b6789a937985d98"
+ },
+ "text": {
+  "title": "Imovina maloljetnika koji je u braku ili kojem je kao roditelju priznata poslovna sposobnost: roditelji njome upravljaju do navršene 18. godine (FBiH Porodični zakon čl. 264, 139) naspram roditeljskog staranja koje je prestalo kada je dijete steklo poslovnu sposobnost (čl. 156 st. 1, 157 st. 1)",
+  "explanation": "Djevojka od 17 godina zaključi brak uz dozvolu suda i vlasnica je naslijeđenog stana. Prema čl. 157 st. 1 ona brakom stječe poslovnu sposobnost, a prema čl. 156 st. 1 roditeljsko staranje, koje obuhvata zaštitu imovinskih prava (čl. 129 st. 1), prestalo je: stanom upravlja sama. Prema čl. 264 i 139 roditelji upravljaju imovinom maloljetnog djeteta do 'punoljetnosti', koju čl. 157 st. 2 određuje s navršenih 18 godina; jedini izuzetak je imovina stečena radom. Isto važi za roditelja od 16 ili 17 godina kojem je sud priznao poslovnu sposobnost (čl. 157 st. 3). Dvojbe: (1) upravljanje imovinom je jedan dio roditeljskog staranja, pa se može uzeti da njegov prestanak okončava i upravljanje, te tada čl. 156 ima prednost na osnovu sistematskog tumačenja, ali čl. 139 i 264 navode drugi trenutak prestanka; (2) izraz 'maloljetno dijete' u čl. 264 možda znači dijete bez poslovne sposobnosti, suprotno tekstu čl. 157, koji to dvoje razlikuje. Tekst: 35/05 s 31/14 i presudom U-22/16 (32/19) primijenjenim u korpusu; ispravka 41/05 nije pročitana. Pronađeno u MH-1254 (documentation/leads/mh-1254-fbih-family-law.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1519): BihLaw.Findings.Bih2098.not_genuine (no_collision) i not_genuine_139 (settled_139). Upravljanje imovinom djeteta dio je roditeljskog staranja: čl. 129 st. 1 definira staranje i zaštitom imovinskih prava, čl. 139 navodi upravljanje među dužnostima i pravima roditelja, a čl. 142 st. 3 tretira ga kao dio staranja koji sud može povjeriti. Čl. 156 st. 1 okončava tu cjelinu kada dijete stekne poslovnu sposobnost, pa je on izuzetak od čl. 264. Čl. 139 navodi istu dužnost s istim prestankom 'u skladu sa odredbama ovog Zakona' i izričito ustupa. Slaba tačka: čl. 264 ne spominje čl. 156 i kao kraj navodi punoljetnost; čitan sam za sebe, bio bi u sukobu (conflict_if_alone). Čitan sam za sebe, doveo bi i do toga da bivši roditelji nastave upravljati imovinom djeteta koje su usvojile druge osobe (alone_after_adoption), a to upravljanje čl. 156 st. 1 okončava istim riječima, pa se to tumačenje ne prihvata."
+ }
+}

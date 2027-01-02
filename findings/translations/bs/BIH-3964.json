@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3964",
+ "source": {
+  "title": "be8d3e1daf41264f",
+  "explanation": "6eab26525ebff22b",
+  "rejected_reason": "1ac393fab33ac922"
+ },
+ "text": {
+  "title": "Dijete koje je potpuno usvojio očuh ili maćeha: nasljedna prava s krvnim srodnicima prestaju (RS Zakon o nasljeđivanju čl. 4 st. 2) naspram toga da sva međusobna prava s njima ostaju (RS Porodični zakon čl. 185 st. 2)",
+  "explanation": "Ko: dijete koje je bračni ili vanbračni partner roditelja potpuno usvojio, krvni srodnici djeteta i sud koji odlučuje ko nasljeđuje. Primjer: očuh potpuno usvoji dijete svoje supruge (Porodični zakon čl. 181 to dozvoljava); majka umre nakon 1. septembra 2023. Prema Zakonu o nasljeđivanju čl. 4 st. 2 potpunim usvojenjem prestaju nasljedna prava između djeteta i krvnih srodnika, bez izuzetka, a majka je jedan od njih: dijete je ne nasljeđuje po zakonu. Prema Porodičnom zakonu čl. 185 st. 2 međusobna prava i obaveze ne prestaju kada usvaja očuh ili maćeha: dijete nasljeđuje. Čl. 342 Porodičnog zakona primjenjuje to i na ranije zasnovana usvojenja. Tekst: čl. 4 kako je u 1/09, čl. 185 kako je u 17/23; nijedna izmjena nije promijenila nijedan od njih. Nijedan nije službeni prečišćeni tekst. Ispravka zakona o nasljeđivanju u 55/09 nije pronađena, pa nije poznato da li se odnosila na čl. 4. Raniji porodični zakon (54/02), koji je bio na snazi kada je donesen zakon o nasljeđivanju, nije u korpusu i nije pročitan. Pronađeno čitanjem MH-2713 (documentation/leads/mh-2713-rs-inheritance.md).",
+  "rejected_reason": "Riješeno pravilom lex posterior, dokazano u Leanu (MH-2713): BihLaw.Findings.Bih3964.not_genuine. Dva pravila su u sukobu u pogledu ostavine majke (collide), ali se njihovi uslovi ukrštaju (conditions_cross): čl. 4 st. 2 obuhvata svako potpuno usvojenje, ali samo nasljedna prava, a izuzetak u čl. 185 st. 2 obuhvata samo usvojenje od strane očuha ili maćehe, ali sva međusobna prava. Stoga lex specialis ne određuje njihov redoslijed, te porodični zakon (na snazi od 1. 9. 2023) ima prednost nad zakonom o nasljeđivanju (13. 1. 2009): dijete zadržava nasljedna prava. Ovo je izvedeni zaključak; nijedan zakon nema odredbu o drugom. Ako 'osim kada' samo izuzima slučaj očuha ili maćehe i ništa ne naređuje, ništa nije u sukobu (no_collision_if_only_exempt); tada bi se primijenio čl. 4 st. 2. Tumačenje koje nije prihvaćeno, dokazano kao kontrolni slučaj: čl. 185 st. 2 kao jedno pravilo za svako potpuno usvojenje; tada je čl. 4 st. 2 posebno i ranije pravilo i sukob je stvaran (genuine_if_one_rule). Slučaj očuha ili maćehe napisan je kao uslov ('osim kada'), pa se kao takav i poredi."
+ }
+}

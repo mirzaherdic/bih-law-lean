@@ -1,0 +1,25 @@
+{
+ "id": "BIH-2749",
+ "source": {
+  "title": "1120421c1dcb34ff",
+  "explanation": "4e11c5a0db729a25",
+  "rejected_reason": "a09641934f71edf5",
+  "defect.condition.0": "bfb4d4b54bf12300",
+  "defect.why_unsatisfiable.0": "8f1e50888c2c1500",
+  "open_terms.0.decided_by": "45b5bbe38240e308",
+  "open_terms.0.why": "c82e6a432e3810b9",
+  "open_terms.1.decided_by": "45b5bbe38240e308",
+  "open_terms.1.why": "78f42df53e777f39"
+ },
+ "text": {
+  "title": "Status advokatskog stručnog saradnika (FBiH Zakon o advokaturi čl. 68 st. 1): potreban je ugovor o radu s advokatom, a ujedno i uslov da lice u trenutku upisa nije u radnom odnosu (čl. 6 st. 1 tač. i), koji nije među izuzecima",
+  "explanation": "Na koga se odnosi: na svakog diplomiranog pravnika s položenim pravosudnim ispitom koji želi biti upisan kao advokatski stručni saradnik te na advokatsku komoru koja o tome odlučuje. Čl. 68 st. 1 traži sve uslove iz čl. 6 osim onih iz tač. e) (dvije godine iskustva) i l) (poslovne prostorije) te im dodaje zaključen ugovor o radu u svojstvu stručnog saradnika. Tačka i) čl. 6, koja nije izuzeta, traži da lice u trenutku upisa nije u radnom odnosu. Prema definiciji iz čl. 2 st. 1 tač. m, stručni saradnik je onaj ko je zasnovao radni odnos s advokatom. Ako se čita doslovno, niko ne ispunjava oboje. Dvojbe za sesiju potvrđivanja: (1) po Zakonu o radu radni odnos zasniva se stupanjem na rad na osnovu ugovora (čl. 4 st. 1), ali, otkako je dodan čl. 20a st. 1, i zaključivanjem ugovora; prema prvom tumačenju, ugovor koji je zaključen, a po kojem rad još nije započeo, ispunjava oba uslova na dan upisa i pravilo nije mrtvo; (2) prema svrsi, tačka i) isključuje lica zaposlena izvan profesije (uporediti čl. 42 st. 1 tač. m), ali njen tekst to ne kaže, a popis izuzetaka ostavlja je na snazi; (3) tačka i) govori o upisu u registar advokata ('Imenik advokata'); čl. 68 prenosi uslove na drugi registar, pa se 'trenutak upisa' tumači kao upis u taj registar. Tekst je primjerak zakona u usvojenom obliku koji je objavio Parlament, a ne stranica službenog glasila.",
+  "rejected_reason": "Dokazano u Leanu (MH-2677): BihLaw.Findings.Bih2749.live (¬ DeadRule): pravilo ima slučajeve primjene. Čl. 68 st. 1 u jednoj rečenici traži uslove iz čl. 6 i ugovor s advokatom, pa se tačka i, prenesena na ovaj registar, tumači kao radni odnos različit od onog po tom ugovoru. Čl. 2 st. 1 tač. m definira stručnog saradnika kao onoga ko je zasnovao radni odnos s advokatom, a čl. 73 st. 1 tač. a briše stručnog saradnika kada ugovor prestane. Koji je radni odnos nespojiv pokazuje čl. 42 st. 1 tač. m, koji se na osnovu st. 6 'shodno' primjenjuje na stručne saradnike i pripravnike: onaj 'izvan advokatske djelatnosti'. Ovo je zaključak izveden tumačenjem: nijedna odredba to ne kaže, a popis izuzetaka izostavlja tačku i, što je loša nomotehnika. Ni po samom tekstu nije dokazano da je pravilo mrtvo: čl. 68 traži da je ugovor zaključen, a po Zakonu o radu čl. 4 st. 1 radni odnos zasniva se samo stupanjem na rad, pa lice koje je potpisalo ugovor i počinje raditi nakon upisa ispunjava oboje (live_if_founded_by_work). Samo ako tačka i znači bilo koji radni odnos i ako ga zasniva sam ugovor (Zakon o radu čl. 20a st. 1, koji taj akt ostavlja uz čl. 4), niko ne ispunjava uslove (dead_if_any_and_founded_by_contract). Prve dvije teoreme uzimaju kao dato da advokatska komora smatra lice podobnim i dostojnim (otvoreni pojmovi). Nije provjereno: Statut Advokatske komore (čl. 6 st. 1 tač. m), koji nije u korpusu, i njena praksa.",
+  "defect.condition.0": "a koji je zaključio ugovor o radu na poslovima advokatski stručni saradnik",
+  "defect.why_unsatisfiable.0": "Na osnovu ugovora lice je u radnom odnosu s advokatom, dok čl. 6 st. 1 tač. i, koju čl. 68 ne izuzima, traži da lice u trenutku upisa nije u radnom odnosu.",
+  "open_terms.0.decided_by": "advokatska komora koja odlučuje o upisu, uz sudsku kontrolu",
+  "open_terms.0.why": "zakon ne kaže kakvo zdravstveno stanje posao zahtijeva",
+  "open_terms.1.decided_by": "advokatska komora koja odlučuje o upisu, uz sudsku kontrolu",
+  "open_terms.1.why": "cijene se sve činjenice i okolnosti"
+ }
+}

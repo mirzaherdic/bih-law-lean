@@ -1,0 +1,19 @@
+{
+ "id": "BIH-1665",
+ "source": {
+  "title": "1f75492eed317052",
+  "explanation": "042dc37201c306f2",
+  "rejected_reason": "87e4531b642361a5",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "e330a36cd3817d83",
+  "defect.reading.0": "b8a4fef02482eda5"
+ },
+ "text": {
+  "title": "'Osnovna plaća' državnog službenika ili namještenika koji radi pod posebnim uslovima: osnovica x bod x koeficijent uvećan po osnovu godina staža (FBiH Zakon o plaćama i naknadama u organima vlasti čl. 6 st. 1) naspram iznosa čiji su sastavni dio dodaci na plaću (čl. 22 st. 2)",
+  "explanation": "Pronađeno u MH-941. Adresati: organi koji obračunavaju plaće državnih službenika i namještenika, te ti namještenici. Čl. 6 st. 1 određuje osnovnu plaću zatvorenom formulom koju čine osnovica, bod, koeficijent i minuli rad. Čl. 22 st. 2 čini dodatke iz čl. 23 sastavnim dijelom te iste osnovne plaće, dok čl. 23 st. 2 obračunava dodatak na osnovnu plaću i naziva ga dijelom 'plaće'. To je bitno tamo gdje se neki iznos mjeri prema osnovnoj plaći: kod plaće za prekovremeni i noćni rad (čl. 24 st. 1, 3) i kod donje granice od 70 % (čl. 6 st. 2). Dvojbe: (1) u čl. 22 st. 2 možda je riječ o omašci umjesto 'plaće', kako navode čl. 23 st. 2 i čl. 24 st. 3; tada je manjkava samo formulacija. (2) Čl. 22 se može tumačiti tako da za državne službenike i namještenike dodaje jednu komponentu općoj formuli; osnovna plaća tada ima vrijednost, jer se dodatak može obračunati na iznos prije nego što mu se doda. (3) Čl. 6 se može tumačiti kao pravilo obračuna, a ne kao definicija. Ozbiljnost niska.",
+  "rejected_reason": "Dokazano u Lean (MH-1238): BihLaw.Findings.Bih1665.satisfiable (i determined). Prema tumačenju kandidata, po kojem je čl. 6 st. 1 isključiv, a dodatak iz čl. 22 st. 2 sadržan u istom iznosu, pojam nema značenje (closed_unsatisfiable: inspektor s dodatkom). Međutim, akt te dvije odredbe ne tumači tako. On osnovnu plaću uzima kao iznos bez dodatka: čl. 23 st. 1, 49 st. 3 i 50 st. 1 mjere dodatke 'od osnovne plaće', čl. 23 st. 2 obračunava isti dodatak 'na osnovnu plaću' i navodi da on 'čini sastavni dio plaće', kao što čl. 24 st. 3 navodi za plaću za prekovremeni rad. Dakle, 'osnovne plaće' u čl. 22 st. 2 stoji umjesto 'plaće', a osnovnu plaću utvrđuje samo čl. 6. Ako se čl. 22 st. 2 ipak uzme doslovno, kao dodavanje za državne službenike i namještenike, pojam također ima jedno značenje: umnožak zajedno s dodatkom, koji se obračunava na iznos prije nego što mu se doda. Ono što preostaje jeste loše formulisana odredba, a ne definicije koje ne uspijevaju.",
+  "defect.failure.0": "neispunjivo",
+  "defect.why.0": "Primjer: federalni inspektor s dodatkom od 20 % iz čl. 23 st. 1. Prema čl. 6 st. 1 osnovna plaća je umnožak osnovice, boda i koeficijenta s uvećanjem po osnovu minulog rada, i ništa drugo; prema čl. 22 st. 2 dodatak, iznos veći od nule, sastavni je dio osnovne plaće. Nijedan pojedinačni iznos nije osnovna plaća ovog inspektora prema obje odredbe.",
+  "defect.reading.0": "Čl. 6, naslovljen '(Utvrđivanje osnovne plaće)', tumači se tako da daje cjelokupan iznos osnovne plaće za svaku grupu koju navodi, uključujući državne službenike i namještenike. 'Čine sastavni dio osnovne plaće' tumači se tako da znači da je dodatak sadržan u tom iznosu. Ako čl. 22 st. 2 samo dodaje komponentu formuli za ove dvije grupe ili se odnosi na 'plaća', ništa ne otpada; faza potvrđivanja razmatra oboje."
+ }
+}

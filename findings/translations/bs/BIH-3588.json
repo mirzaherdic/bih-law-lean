@@ -1,0 +1,27 @@
+{
+ "id": "BIH-3588",
+ "source": {
+  "title": "a7c538aad2aaf7cd",
+  "explanation": "ba6169b7464152d4",
+  "open_terms.0.decided_by": "ae363630edf4fd78",
+  "open_terms.0.why": "29de303e5eb54c48",
+  "open_terms.1.decided_by": "ae363630edf4fd78",
+  "open_terms.1.why": "674f4da80a28de20",
+  "open_terms.2.decided_by": "ae363630edf4fd78",
+  "open_terms.2.why": "29de303e5eb54c48",
+  "open_terms.3.decided_by": "ae363630edf4fd78",
+  "open_terms.3.why": "674f4da80a28de20"
+ },
+ "text": {
+  "title": "Teroristički čin u Republici Srpskoj radi ozbiljnog zastrašivanja stanovništva: najmanje pet godina (državni Krivični zakon čl. 201 st. 1) naspram najmanje osam godina (Krivični zakonik RS čl. 299 st. 1)",
+  "explanation": "Ko: osoba koja u Banjoj Luci eksplozivnom napravom napadne na nečiji život radi ozbiljnog zastrašivanja stanovništva, bez smrtne posljedice ili velikog razaranja. Državni zakon propisuje od pet do dvadeset godina (čl. 42 st. 1), a zakonik RS od osam do trideset (čl. 46 st. 1). Šest godina državni zakon dozvoljava, a zakonik RS zabranjuje; dvadeset pet godina zakonik RS dozvoljava, a državni zakon zabranjuje (conflict_ceiling). Zakonik RS ne dozvoljava ublažavanje kazne za terorizam (čl. 54 st. 3), pa njegov minimum važi u svakom slučaju. Zakonik RS zahtijeva da čin može nanijeti ozbiljnu štetu Republici Srpskoj, a državni zakon državi ili međunarodnoj organizaciji; jedan napad može nanijeti i jedno i drugo, a tamo gdje može nanijeti samo jedno, primjenjuje se samo jedan zakon. Prednost: riječ je o državnom zakonu i entitetskom zakonu istog ranga u dva pravna poretka, pa se lex specialis i lex posterior ne primjenjuju i nijedan tekst ne ustupa drugom. Svaki za sebe kaže da se primjenjuje na svakoga ko učini krivično djelo na njegovoj teritoriji (državni čl. 8 st. 1; RS čl. 10 st. 1). Kako se čita raspon: kao dozvola sudu da bira unutar njega i kao obaveza da ostane unutar njega, kao u BIH-0096; ako se čitaju samo kao dvije obaveze, rasponi se preklapaju, i kazna u zajedničkom dijelu (deset godina) zadovoljava obje. Dvojbe, svaka dokazana kao kontrola: (1) izbor suda. Kada bi se svaki zakon obraćao samo sudovima vlastitog nivoa, ništa ne bi bilo u sukobu (no_collision_if_by_court). Zakon o Sudu BiH čl. 7 daje Sudu BiH u nadležnost krivična djela iz državnog zakona i, kada ona ugrožavaju BiH ili uzrokuju štetu izvan entiteta, i ona iz entitetskih zakona, a ne kaže koji zakon Sud tada uzima. (2) Jedno krivično djelo ili dva. Kada bi čin predstavljao dva krivična djela, svaki raspon ograničavao bi vlastitu kaznu (no_collision_if_two); on se tumači kao jedno krivično djelo opisano dvaput: ista osoba, isti čin i ista šteta. Čl. 4 državnog zakona o krivičnom postupku zabranjuje ponovno suđenje za isto djelo. Tekst: corpus/state/krivicni-zakon-bosne-i-hercegovine (37/03, s primijenjenim izmjenama i dopunama do 47/23; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-2345-state-criminal-code.md. Formalizirano u MH-2455. Nezavisna provjera u MH-2539 (druga formalizacija napisana bez uvida u prvu; obje dokazuju sukob). Isti uslovi: napad na život ili neka druga navedena radnja, cilj ozbiljnog zastrašivanja stanovništva (RS: 'građana'), čin koji može nanijeti ozbiljnu štetu državi (državni zakon) i Republici Srpskoj (zakonik RS), bez teže posljedice; ista četiri otvorena pojma; isti rasponi (državni: dozvoljeno od 5 do 20 godina, RS: obavezno od 8 do 30) i bez ublažavanja kazne u zakoniku RS (čl. 54 st. 3). Primjer nijednog modula nema obilježje koje bi ga izuzelo iz normi drugog (ne računajući otvorene pojmove, za koje oba pretpostavljaju isto), pa svaki potpada pod oba. Druga sesija protumačila je ovaj par na isti način kao prva: svaki raspon je dozvola da se bira unutar njega i obaveza da se iz njega ne izađe, dva zakona pripadaju različitim pravnim porecima i nijedan ne ustupa. Dva tumačenja prema kojima ništa ne bi bilo u sukobu (svaki zakon samo za sudove vlastitog nivoa; dva krivična djela s dvije kazne) kontrole su samo prvog modula. Ponovo su pročitana nakon poređenja: ni jedan ni drugi zakon, kao ni Zakon o Sudu BiH čl. 7, ne kažu da neki zakon obavezuje samo jedan nivo sudova, a državni čl. 8 st. 1 i pravilo entitetskog zakonika o teritoriji obuhvataju svakoga; dvojbe ostaju onako kako su napisane i ne proizlaze iz nekog uslova iz članova koji je neki modul izostavio. Razlike: (a) drugi ispisuje cijeli spisak radnji i ostale ciljeve; prijetnja je u državnom zakonu teroristički čin (st. 5 tač. i), ali u zakoniku RS potpada pod blaži st. 2, i nijedan primjer je ne koristi. (b) Ublažavanje kazne: u drugom je to izuzetak od državne norme; prvi snižava državni minimum u njegovom obliku obaveze (stateMust). (c) Drugi kao uslove zapisuje i teritoriju te punoljetnog učinioca koji postupa s umišljajem. (d) Samo prvi dokazuje i gornju granicu (conflict_ceiling, dvadeset pet godina); drugi bilježi ista ograničenja (državni čl. 42 st. 1, RS čl. 46 st. 1). (e) Kazna u primjeru: šest godina u prvom, pet u drugom.",
+  "open_terms.0.decided_by": "sud koji sudi u predmetu",
+  "open_terms.0.why": "zakon ne daje mjerilo ozbiljnosti",
+  "open_terms.1.decided_by": "sud koji sudi u predmetu",
+  "open_terms.1.why": "zakon ne daje mjerilo ozbiljne štete",
+  "open_terms.2.decided_by": "sud koji sudi u predmetu",
+  "open_terms.2.why": "zakon ne daje mjerilo ozbiljnosti",
+  "open_terms.3.decided_by": "sud koji sudi u predmetu",
+  "open_terms.3.why": "zakon ne daje mjerilo ozbiljne štete"
+ }
+}

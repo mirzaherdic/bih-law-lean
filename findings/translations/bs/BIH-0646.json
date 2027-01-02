@@ -1,0 +1,21 @@
+{
+ "id": "BIH-0646",
+ "source": {
+  "title": "ee1a9a5b3972b9d0",
+  "explanation": "cb5a282d89346411",
+  "defect.domain.0": "f22f5d3b6bcbe2f1",
+  "defect.situation.0": "02befe7d8add1197",
+  "defect.searched.0": "952f40013bc55fc3",
+  "defect.searched.1": "e27c6dd1328a193e",
+  "defect.not_discretion.0": "cab81e5628f74c19"
+ },
+ "text": {
+  "title": "Naknada za uvoznu pošiljku mesa ili drugih proizvoda životinjskog porijekla težine manje od 1,5 tona: čl. 19 tač. a počinje sa 'od 1,5 t do 2,5 t' (tač. b i c počinju sa 'do 2,5 t'), pa iznos nije određen (Pravilnik o visini naknade … veterinarsko-zdravstvene preglede, FBiH 51/11, čl. 19 tač. a)",
+  "explanation": "Samo kandidat, nije formaliziran (praznina nema predikat dokaza). Pronađeno u MH-714 tumačenjem (granica razreda 1,5 t nije cijeli broj, pa je mreža pragova ne obuhvata). Adresati: uvoznici proizvoda životinjskog porijekla čije se pošiljke pregledaju pri istovaru, koji plaćaju naknadu (čl. 29 st. 1), i kantonalni veterinarski inspektor koji je obračunava (čl. 20, 21 st. 1). Šta sesija pregleda mora odvagnuti: (1) Da li se pod 'od 1,5 t do 2,5 t' mislilo 'do 2,5 t' (kao u tač. b i c) ili pravilnik namjerno ne naplaćuje ništa za male pošiljke mesa; tekst ne predviđa nikakvo izuzeće. (2) Ozbiljnost je niska. Preklapanje razreda na granicama od 2,5, 5 i 10 t evidentirano je kao zaseban kandidat vrste duty_conflict, a nedostatak razreda iznad 25 t kao još jedna praznina. Tekst: tekst 51/11 iz korpusa (čl. 5-19 nisu izmijenjeni u 55/12, 5/16 ni 62/21), provjeren u MH-714 naspram stranica službenog glasila u PDF-u Ministarstva (vet-prav5111.pdf), čija tri jezička teksta sadrže iste razrede.",
+  "defect.domain.0": "iznosi naknada za obavezne veterinarsko-zdravstvene preglede i kontrolu u Federaciji (čl. 1), ovdje naknada koju čl. 19 određuje za pregled uvozne pošiljke pri istovaru u objektu za hlađenje, zamrzavanje i skladištenje, prema njenoj težini",
+  "defect.situation.0": "Uvoznik istovara pošiljku od 800 kg neto mesnih proizvoda u skladišnom objektu u Federaciji i ona se tamo pregleda. Čl. 19 tač. a određuje cijenu za meso i druge proizvode životinjskog porijekla 'od 10 do 25 t', 'od 5 do 10 t', 'od 2,5 do 5 t' i 'od 1,5 t do 2,5 t'; ništa ispod 1,5 t. Tač. b (mlijeko) i c (stočna hrana, industrijski proizvodi, otpad) završavaju sa 'do 2,5 t'; tač. d određuje cijenu po pošiljci samo za lijekove, medicinska sredstva i sjeme. Dakle, za pošiljku mesa nije određena nikakva naknada.",
+  "defect.searched.0": "cijeli pravilnik (51/11 uz primijenjene 55/12, 5/16 i 62/21): čl. 2 (definicije pojmova 'pošiljka', 'denčana pošiljka' i 'težina pošiljke'), čl. 18 (unutrašnji promet), čl. 19 tač. a-d, čl. 4, 21, 25",
+  "defect.searched.1": "tri jezička teksta 51/11 na stranicama službenog glasila (vet-prav5111.pdf, pročitan u MH-714): u svima je '4. od 1,5 t do 2,5 t 20,00 KM' odštampano kao posljednja tačka tač. a",
+  "defect.not_discretion.0": "Pravilnik sam utvrđuje svaku naknadu i ne ostavlja inspektoru ili veterinaru diskreciju da odredi iznos; nijedno supsidijarno pravilo tog akta ne određuje cijenu za pregled koji njegovi popisi izostavljaju, a zakoni koje on provodi (Zakon o veterinarstvu 46/00; državni Zakon o veterinarstvu u BiH 34/02) nisu u corpus/ i nisu pročitani, pa nije poznato da li neki od njih utvrđuje rezervni iznos. Tač. b i c istog člana obuhvataju lake pošiljke ('do 2,5 t'), što pokazuje da je zamišljeno da popisi sežu do nule; jedino tač. a počinje od 1,5 t."
+ }
+}

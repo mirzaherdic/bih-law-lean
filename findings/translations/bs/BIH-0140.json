@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0140",
+ "source": {
+  "title": "1fe106360eac9d9f",
+  "explanation": "a2ea8d49d45c0de7",
+  "rejected_reason": "f757071fb6a21a11"
+ },
+ "text": {
+  "title": "Ograničenje neosigurane izloženosti od 10 % Tier 1 kapitala: primjenjuje se na sve izloženosti (ZoB čl. 90 st. 2) naspram izuzimanja izloženosti prema Centralnoj banci, Vijeću ministara te vladama entiteta, Brčko distrikta i kantona (Odluka o upravljanju kreditnim rizikom FBiH čl. 16 st. 3)",
+  "explanation": "Neosigurani kredit vladi kantona u iznosu od 18 % Tier 1 kapitala: izvan pravila odluke o 10 %, iznad ograničenja iz zakona. Tekst: Zakon o bankama onako kako je rekonstruisan u corpus/ (27/17, uz 22/25 i 59/26 primijenjene putem scripts/corpus/banking.py; nema službenog prečišćenog teksta).",
+  "rejected_reason": "U odluci nema dozvole: čl. 16 st. 3 samo ne primjenjuje vlastito ograničenje (i svoje pravilo o kolateralu za prekoračenje) na ove izloženosti; ne dozvoljava prekoračenje ograničenja iz zakona, a njen čl. 1 st. 6 ono što sama ne uređuje vraća na Zakon o bankama, pa se na njih primjenjuje ograničenje od 10 % iz zakona. (Nasuprot tome, odluka o velikim izloženostima, čije ograničenje od 300 % pokazuje stvarno izuzeće; zaseban kandidat.)"
+ }
+}

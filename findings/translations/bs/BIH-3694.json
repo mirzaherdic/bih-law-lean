@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3694",
+ "source": {
+  "title": "211286d103fa66f5",
+  "explanation": "125d305d43198e50",
+  "rejected_reason": "7773433688297cb3",
+  "defect.condition.0": "9090e1c704186157",
+  "defect.why_unsatisfiable.0": "c7723f9163e9ec17"
+ },
+ "text": {
+  "title": "Međunarodni stečaj u Brčkom: nadležnost nad dužnikom koji ima organizacioni dio u Brčkom, kada sud nije već nadležan prema čl. 260 st. 1 (Zakon o stečaju čl. 261 st. 1), iako dužnik s registrovanim organizacionim dijelom u Brčkom uvijek potpada pod čl. 260 st. 1, 2",
+  "explanation": "Na koga se odnosi: na dužnika s prekograničnim poslovanjem i njegove povjerioce. Čl. 260 st. 1 daje isključivu nadležnost nad dužnikom čija je poslovna djelatnost u Brčkom; st. 2 kaže da je poslovna djelatnost tamo gdje je registrovan njegov organizacioni dio. Čl. 261 st. 1 daje drugu, užu nadležnost kada sud nije nadležan prema čl. 260 st. 1, a dužnik ima organizacioni dio u Brčkom. Registrovani organizacioni dio tamo smješta i djelatnost tamo, pa prvi uslov nije ispunjen kad god je ispunjen drugi. Razlika je važna: čl. 260 st. 4 obuhvata svu imovinu u zemlji i inostranstvu, a čl. 261 st. 5 samo imovinu u Brčkom. Vjerovatno \"organizacioni dio\" u čl. 260 stoji umjesto središta poslovne djelatnosti (čl. 2 tač. 27 i 29 koriste \"središte poslovnog djelovanja\"). Dvojbe: (1) organizacioni dio koji nije registrovan predstavlja slučaj koji ostaje za čl. 261 st. 1, ako se takav dio uopće računa kao organizacioni dio; (2) kod dužnika s više dijelova sud može tražiti jedno glavno mjesto djelatnosti, i tada pravilo ima slučajeve primjene; (3) čl. 260 st. 5 posebno uređuje položaj stranog dužnika koji ovdje ima dio. Uporedni zakon druge teritorije (FBiH, Brčko) ima isti tekst i vlastiti nalaz; oni se međusobno ne porede. Pronađeno u MH-2351 (corpus/notes/fbih--insolvency.md).",
+  "rejected_reason": "Dokazano u Leanu (MH-2447): BihLaw.Findings.Bih3694.live (¬ DeadRule): pravilo ima slučajeve primjene. Vlastite definicije zakona kažu šta su te dvije nadležnosti: isključiva je za dužnika čije je središte poslovanja ('središte poslovnog djelovanja') ovdje (čl. 2 tač. 27), a posebna za dužnika koji ovdje ima imovinu ili poslovnu jedinicu (tač. 28). Čl. 260 st. 2 smješta poslovnu djelatnost na jedno mjesto ('u mjestu'), pa je društvo s registrovanim središtem u Zagrebu i registrovanom podružnicom u Brčkom izvan čl. 260 st. 1, a unutar čl. 261 st. 1. Čl. 261 st. 6 pretpostavlja upravo takvog dužnika: postupak otvoren u državi u kojoj on ima organizacioni dio, i domaći postupak prema st. 1, dakle za dio koji je ovdje. Tvrdnja uzima da svaki registrovani dio privlači cjelokupnu poslovnu djelatnost u Brčko; prema tom tumačenju dužnik čiji su svi dijelovi registrovani nikada ne ispunjava uslove (dead_if_any_registered_part), ali dio koji nije registrovan i dalje ih ispunjava (live_if_unregistered), a čl. 261 st. 1 ne traži registraciju. Ono što preostaje jeste loša izrada teksta: 'organizacioni dio' stoji u čl. 260 umjesto središta, a u čl. 261 st. 1 umjesto jedinice.",
+  "defect.condition.0": "Ako Osnovni sud nije nadležan prema odredbi člana 260 stava 1 ovog zakona",
+  "defect.why_unsatisfiable.0": "pravilo također traži da dužnik ima organizacioni dio u Brčkom; prema čl. 260 st. 2 njegova poslovna djelatnost je tada u Brčkom, pa je sud nadležan prema čl. 260 st. 1"
+ }
+}

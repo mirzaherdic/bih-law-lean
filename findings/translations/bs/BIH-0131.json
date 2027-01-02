@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0131",
+ "source": {
+  "title": "98b8bb385c1da907",
+  "explanation": "e9800cf982f267d0",
+  "rejected_reason": "1367287473eb58af"
+ },
+ "text": {
+  "title": "Donja granica regulatornog kapitala: regulatorni kapital ne smije pasti ispod osnivačkog kapitala potrebnog za dozvolu (Odluka o izračunavanju kapitala banke FBiH čl. 32) naspram zakonskog minimuma od 15 000 000 KM koji je 'minimalni osnovni kapital' (ZoB čl. 24 st. 2)",
+  "explanation": "Trag MH-120: odluka kao donju granicu regulatornog (ukupnog) kapitala određuje osnivački kapital, dok zakon svoj minimum od 15 000 000 KM naziva 'osnovni' (Tier 1) kapital. Banka sa 14 000 000 KM osnovnog (Tier 1) kapitala i 2 000 000 KM dopunskog (Tier 2) kapitala ispunjava donju granicu iz odluke, ali ne i onu iz zakona, ako se on čita doslovno. Tekst: Zakon o bankama kako je rekonstruisan u corpus/ (27/17 sa 22/25 i 59/26 primijenjenim pomoću scripts/corpus/banking.py; nema službenog prečišćenog teksta).",
+  "rejected_reason": "Oboje se može ispoštovati: oboje su donje granice (obaveze), a banka koja održava 15 000 000 KM osnovnog (Tier 1) kapitala ispunjava obje; odluka ne zabranjuje ništa što zakon zahtijeva i ne dozvoljava ništa što zakon zabranjuje. Sam zakon provodi čl. 24 st. 2 kao regulatorni kapital (čl. 240 st. 1 tač. c), pa odluka slijedi tumačenje samog zakona."
+ }
+}

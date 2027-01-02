@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4135",
+ "source": {
+  "title": "6bbd12357cdaa2d1",
+  "explanation": "e3bcbbf7728ba37c",
+  "defect.situation.0": "761fee3a4024fb08",
+  "defect.why_impossible.0": "f07d9ad3bdf0660d"
+ },
+ "text": {
+  "title": "Javna priredba u Srednjobosanskom kantonu prijavljena manje od 48 sati prije početka: policija je mora zabraniti kao neblagovremeno prijavljenu, rješenjem donesenim najkasnije 48 sati prije početka (Zakon o javnim priredbama čl. 9 st. 1 tač. a u vezi s čl. 9 st. 2)",
+  "explanation": "Ko: policijski organ koji prima prijavu. Primjer: prethodne večeri organizator prijavljuje koncert s ulaznicama koji počinje dvanaest sati kasnije; policija za njega nije znala. Prijava je neblagovremena (rok je sedam dana prije), pa čl. 9 st. 1 tač. a nalaže zabranu ('će rješenjem zabraniti'); čl. 9 st. 2 određuje krajnji rok za to rješenje, 48 sati prije početka, a taj rok je već bio istekao kada je prijava stigla. Čl. 15 st. 1 tač. e ovlašćuje službenike da spriječe priredbu koja nije blagovremeno prijavljena, tako da način postupanja ostaje; to je ovlaštenje službenika na licu mjesta, a ne rješenje koje nalaže st. 1. Dvojba je ista kao kod BIH-3801, koji je dvaput dokazan i za nju ostaje kandidat: da li je taj rok posljednji trenutak za obavezu koja i dalje postoji, ili granica ovlaštenja za zabranu, nakon koje nalog iz st. 1 ne traži ništa? Prema drugom tumačenju, obavezu je uvijek moguće ispuniti. U prilog prvom: obje rečenice su nalozi, zakon ne kaže šta slijedi kada rok istekne, a osnov je sama neblagovremenost, pa zabrana nikada ne bi obuhvatila najkasnije prijave. U prilog drugom: rok štiti organizatora, koji mora imati mogućnost da uloži žalbu i otkaže priredbu. Ko god odluči o BIH-3801, odlučuje i o ovom; poseban dokaz ponovio bi istu dvojbu, pa se ne traži sesija potvrđivanja. Osnov neprovođenja mjera sigurnosti djelimično ima isti oblik: nalog za njih ostavlja najmanje 24 sata (čl. 8 st. 2), pa odbijanje može postati poznato nakon krajnjeg roka; on se ovdje navodi, ali se ne tvrdi da predstavlja sukob. Pretraženo u MH-2845 (documentation/leads/mh-2845-finite-cases-gatherings-events.md); sheme pretrage ne obuhvataju ovaj par, jer je rok ishod, a ne uslov.",
+  "defect.situation.0": "javna priredba prijavljena je dvanaest sati prije svog početka, pa nije prijavljena blagovremeno",
+  "defect.why_impossible.0": "rješenje kojim se ona zabranjuje mora se donijeti najkasnije 48 sati prije početka, a taj trenutak je već bio prošao kada je prijava stigla"
+ }
+}

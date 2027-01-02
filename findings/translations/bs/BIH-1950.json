@@ -1,0 +1,15 @@
+{
+ "id": "BIH-1950",
+ "source": {
+  "title": "06112bf8a63f3346",
+  "explanation": "f01aeeab3c542b5e",
+  "defect.condition.0": "cea39102c3eedde2",
+  "defect.why_unsatisfiable.0": "fe05001b8f5ed3bc"
+ },
+ "text": {
+  "title": "Prirodno sticanje državljanstva: nije izrečena mjera protjerivanja ili udaljenja 'i da je ova odluka još na snazi' (FBiH Zakon o državljanstvu čl. 8 st. 1 tač. d)",
+  "explanation": "Austrijanac koji deset godina živi u Sarajevu i nikada nije protjeran podnosi zahtjev za državljanstvo. Tač. d traži da podnosiocu zahtjeva nije izrečena mjera protjerivanja ili udaljenja 'i da je ova odluka još na snazi'. Oba dijela su uvjeti koje podnosilac zahtjeva mora ispuniti ('ako ispunjava sljedeće uvjete', sve tač. a do l), povezani veznikom 'i'. Ako mjera nije izrečena, ne postoji odluka koja bi mogla biti na snazi; ako je takva odluka na snazi, mjera je izrečena. Onako kako je odštampana, tač. d niko ne može ispuniti, pa niko ne bi mogao steći državljanstvo prirodnim putem po čl. 8. Ono što se htjelo reći jeste da nijedna takva mjera nije na snazi. Državni zakon o državljanstvu (22/16) u čl. 9 st. 1 tač. d sadrži iste riječi ('i da je ova odluka još uvijek na snazi'), pa ne otklanja grešku. Pravilnik 85/16 u čl. 24 st. 3 tač. b ispravno formulira dokaz: nije izrečena mjera 'koja je još na snazi'. Dvojbe: (1) sud ili Ministarstvo tumačili bi ovu tačku onako kako je tumači pravilnik, jer doslovni tekst čini čl. 8 bespredmetnim; tako protumačena, ona ima slučajeve primjene (live_as_meant); (2) 'ova odluka' u toj tački nema nijednu drugu odluku na koju bi se mogla odnositi. Dokaz ostavlja preostalih jedanaest tačaka otvorenim: norma je mrtva šta god one tražile. Tekst: zakon o državljanstvu je 34/16 (nije pronađen nijedan akt o izmjeni). Pronađeno u MH-1404 (documentation/leads/mh-1404-citizenship-law.md); dokazano u MH-1406. Nezavisna provjera (MH-1752, BihLaw.Findings.Bih1950CrossCheck): druga, nezavisna formalizacija dokazuje istu mrtvu normu. Isti uvjeti: tačke a do l kumulativne, preostalih jedanaest ostavljeno otvorenim kao parametar, dva dijela tač. d povezana veznikom 'i', 'ova odluka' tumačena kao odluka kojom je mjera izrečena. Razlike: (1) nezavisna provjera postavlja 'od nadležnog organa uspostavljenog Ustavom' kao uvjet mjere u oba dijela, dok prvi modul od početka uzima u obzir samo takve mjere; slučajevi su isti; (2) kontrole se razlikuju samo po formi: obje pokazuju da je formulacija pravilnika živa norma. Dvojba da bi neki organ tumačio ovu tačku onako kako je tumači pravilnik odnosi se na njenu primjenu, a ne na tekst kako je odštampan, i ne otklanja nedostatak.",
+  "defect.condition.0": "i da je ova odluka još na snazi",
+  "defect.why_unsatisfiable.0": "tačka istovremeno traži da mjera nije izrečena i da je odluka kojom je izrečena još na snazi; odluka koja nikada nije donesena ne može biti na snazi"
+ }
+}

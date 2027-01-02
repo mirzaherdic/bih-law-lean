@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1707",
+ "source": {
+  "title": "17fe09f65c9ba7ff",
+  "explanation": "363fdd874c110328",
+  "rejected_reason": "81dedeb119642990",
+  "defect.situation.0": "19fa520629345001",
+  "defect.why_impossible.0": "2278e747c492a6ca"
+ },
+ "text": {
+  "title": "Produženje pritvora stranca: odluka se donosi 15 dana prije isteka tekućeg pritvora (državni Zakon o strancima čl. 119 st. 8), i kada je pritvor određen na manje od 15 dana (st. 3)",
+  "explanation": "st. 3 i 4 propisuju samo maksimum od 90 dana, pa se pritvor može odrediti ili produžiti na deset dana. Ako razlozi za njega na kraju i dalje postoje, o produženju se mora odlučiti 15 dana prije isteka, dakle dan prije nego što je pritvor počeo. Dvojbe: Služba može izbjeći takvu situaciju tako što će odrediti duži prvi period; rok od 15 dana možda ima za cilj da zaštiti vrijeme za sudsko preispitivanje i da se primjenjuje samo na duži pritvor, što u tekstu ne piše. Tekst: tekst iz korpusa. Pronađeno u MH-967 (documentation/leads/mh-967-aliens-border-residence.md).",
+  "rejected_reason": "Obavezu je moguće ispuniti, što je dokazano u Leanu (MH-1262): BihLaw.Findings.Bih1707.not_defect (¬ ImpossibleDuty). Čl. 119 st. 8 određuje dan za odluku koju Služba može donijeti, a ne mora: 'može se produžiti' (st. 4 i 5). Kada je pritvor određen na manje od 15 dana, dan za njegovo produženje nikada ne nastupa; Služba ga tada ne može produžiti i pritvor prestaje istekom određenog roka (st. 1). Neproduženjem se ništa ne krši. Pravilo ograničava ovlaštenje. Od 15 dana naviše produženje je moguće (can_extend), a sama Služba bira prvi rok, do 90 dana. Obaveza bi bila nemoguća samo kada bi Služba bila dužna produžiti pritvor (impossible_if_compulsory), a nijedna odredba to ne propisuje.",
+  "defect.situation.0": "stranac smješten u imigracioni centar rješenjem na deset dana (čl. 119 st. 3), čiji razlozi za pritvor i dalje postoje kada tih deset dana istekne",
+  "defect.why_impossible.0": "o produženju se mora odlučiti 15 dana prije isteka tekućeg pritvora, a taj dan pada pet dana prije nego što je pritvor određen"
+ }
+}

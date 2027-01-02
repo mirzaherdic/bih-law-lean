@@ -1,0 +1,25 @@
+{
+ "id": "BIH-1624",
+ "source": {
+  "title": "f8e6690fca35cfb1",
+  "explanation": "25f381797183ac02",
+  "defect.domain.0": "342d25a5c36bcb68",
+  "defect.situation.0": "63814371a32fcc48",
+  "defect.searched.0": "7d6b91470bbe11fc",
+  "defect.searched.1": "68920fb97152b452",
+  "defect.searched.2": "21027f4f30c00927",
+  "defect.searched.3": "28bee66754511499",
+  "defect.not_discretion.0": "4ad4df29a6065c9c"
+ },
+ "text": {
+  "title": "Novčana kazna za tešku povredu dužnosti policijskog službenika USK čiji bodovi, kada im se doda petina bodova iz posljednjih pet godina, padaju između dva reda tabele (npr. 9,2): tabela propisuje sankcije samo za 'Od 5 do 9' i 'Od 10 do 14' bodova (USK Zakon o policijskim službenicima čl. 112 st. 3, 6, 7)",
+  "explanation": "Pronađeno u MH-879 pri čitanju tabela sankcija u pet kantonalnih zakona o policiji; USK pandan nalazima BIH-0602 (Posavski), BIH-0686 (Tuzlanski), BIH-0811 (ŽZH) i BIH-0920 (HNK), na istom modelu teksta; pretraga za USK (MH-153) nije ga zabilježila. Pročitano u čl. 112 službenog prečišćenog teksta 27/24: st. 3 razvrstava novčane kazne (i prestanak radnog odnosa) za teške povrede prema bodovima u redove s cijelim brojevima; st. 6 bodovima za povredu dodaje petinu bodova iz posljednjih pet godina, 'za svaku povredu'; st. 7 svakoj lakšoj povredi daje jedan bod koji važi dvije godine. Zbir s decimalnim dijelom koji pada između dva reda (9,2 do 9,8; 14,2 do 14,8; 19,2 do 19,8; 24,2 do 24,8) nema svoj red. Zbir je izračunata vrijednost, pa ga mreža pragova ne obuhvata (unos threshold_grid u zapisu MH-879). Dvojba: komisija može zaokružiti zbir na cijele bodove, ili podzakonski akt iz čl. 105 st. 4 (nije unesen u korpus) možda propisuje kako; čitalac može redove tumačiti i kao 'od 5 do ispod 10'. Prema tekstu kako je napisan, ne primjenjuje se nijedan raspon novčane kazne. Težina niska: službenik s ranijim bodovima za lakše povrede blizu granice reda.",
+  "defect.domain.0": "novčane kazne i prestanak radnog odnosa za teške povrede dužnosti, koji se 'izriču se prema sljedećoj tabeli' prema bodovima: redovi 'Od 5 do 9', 'Od 10 do 14', 'Od 15 do 19', 'Od 20 do 24' i 'Od 25 ili više', svaki s najmanjom i najvećom sankcijom",
+  "defect.situation.0": "Policijski službenik učini tešku povredu iz čl. 107 st. 1 tač. a (5 bodova, čl. 107 st. 2). U posljednjih pet godina izrečena mu je sankcija za povredu iz tač. l (20 bodova) i, u posljednje dvije godine, za lakšu povredu (1 bod, čl. 112 st. 7). Prema čl. 112 st. 6 raniji bodovi (21) množe se s 0,2 i dodaju: 5 + 4,2 = 9,2 boda. Disciplinska komisija odluči izreći novčanu kaznu (st. 2 tač. a). Tabela nema red za 9,2 boda (jedan red završava na 9, a sljedeći počinje na 10), pa ne daje ni najmanju ni najveću novčanu kaznu. Isto vrijedi između 14 i 15, 19 i 20 te 24 i 25 bodova; decimalni dijelovi nastaju samo zbog bodova za lakše povrede (teške povrede nose višekratnike broja pet).",
+  "defect.searched.0": "ZPS čl. 105–118 (disciplinska odgovornost: povrede i bodovi čl. 106, 107; sankcije čl. 112 st. 1–11; postupak, žalba, suspenzija, zastara i brisanje čl. 108–111, 113–118)",
+  "defect.searched.1": "čl. 112 st. 4, 5, 8, 9 i 10 (dalje sankcije prema bodovima ili osnovima: nijedan ne određuje iznos novčane kazne)",
+  "defect.searched.2": "Zakon o unutrašnjim poslovima Unsko-sanskog kantona čl. 54–59 (povrede i sankcije samog direktora; ništa o novčanim kaznama policijskih službenika)",
+  "defect.searched.3": "podzakonski akt ministra o disciplinskom postupku (čl. 105 st. 4) nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Tabela utvrđuje raspon sankcije prema bodovima ('izriču se prema sljedećoj tabeli'), a zakon ne daje pravilo o zaokruživanju; komisija bira unutar reda, a ne sam red. Njeno ovlaštenje da izrekne drugu sankciju iz st. 2 (obustava unapređenja, prestanak radnog odnosa) nije rješenje za novčanu kaznu koju je odabrala, a nijedno supsidijarno pravilo ne određuje iznos novčane kazne."
+ }
+}

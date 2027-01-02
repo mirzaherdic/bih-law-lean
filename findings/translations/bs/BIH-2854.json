@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2854",
+ "source": {
+  "title": "0bdaa8be8f1d40c8",
+  "explanation": "d11cdb30eb8f7ef7",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "0d65c095671ba109",
+  "defect.reading.0": "5c12c89a779cafb6"
+ },
+ "text": {
+  "title": "'Životinja' i 'životinje' u državnom Zakonu o veterinarstvu u BiH (čl. 3 tač. 63, 66): jednina izostavlja ptice, množina ih uključuje",
+  "explanation": "Tigrica, kokoš koja se drži kao kućni ljubimac ili fazan imaju dvije noge, nisu sisar, riba, gmizavac ni rak i nisu hladnokrvni: prema tač. 63 to nije 'životinja'. Prema tač. 66 u vezi s tač. 17 (domaće ptice koje se drže radi društva), tač. 5 (pernata divljač) ili tač. 8 (pernata divljač iz uzgoja), to je jedna od 'životinje'. Šta od toga zavisi: obaveza prijavljivanja bolesti govori o 'životinja' (čl. 12 st. 1, 'da je životinja oboljela'), a isto tako i certifikat (čl. 16 st. 6); ptičja influenca je očit slučaj. Dokazan jednom (MH-2012), za pticu kućnog ljubimca (defect) i za pernatu divljač (defect_game). Tumačenje na kojem počiva: jednina i množina su jedan pojam, a lista iz tač. 63 je potpuna. Zakon ih koristi kao jedan pojam: prema čl. 12 st. 1, 'imalac životinje' iz tač. 14 ('imaoci životinja') prijavljuje da 'je životinja oboljela', a čl. 16 st. 6 do 8 prelazi sa 'Životinja u prometu' na 'zdravstveno stanje životinja'. Nema nedostatka ako su to dva pojma (twoTerms_satisfiable) ili ako tač. 63 samo navodi primjere, koje dopunjuje tač. 66 (openList_satisfiable); sud bi vjerovatno obuhvatio ptice na ovaj drugi način, budući da 'četveronožno' izgleda kao pogrešan prijevod riječi 'vertebrate', ali 'označava' sa zatvorenom listom od a do d govori suprotno. Za ostale vrste iz tač. 66 i za 'druge životinje' uzima se da obuhvataju samo ono što je već životinja. Pronađeno u MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md).",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Čl. 3 utvrđuje oba pojma za cijeli zakon ('Pojedinačni termini u ovom zakonu imaju sljedeća značenja'). Za domaću kokoš tač. 63 kaže ne (dvije noge, toplokrvna, nije sisar, riba, gmizavac ni rak), a tač. 66 u vezi s tač. 17 kaže da; nijedno značenje pojma nije u skladu s oboma.",
+  "defect.reading.0": "'Životinja' i 'životinje' tumače se kao jednina i množina jednog pojma, a lista iz tač. 63 kao potpuna ('označava', sa zatvorenom listom od a do d). Ako su to dva pojma, ili ako tač. 66 dopunjuje tač. 63, nema nedostatka."
+ }
+}

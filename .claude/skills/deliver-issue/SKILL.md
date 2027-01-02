@@ -68,6 +68,15 @@ the import and source indexes), and commit what changed with your work; never ed
 python3 scripts/check_all.py --regenerate
 ```
 
+If you added or changed a finding, renew its Bosnian text for the website and commit `findings/translations/bs/` with it
+(one cheap model call per finding; it does nothing when no text changed):
+
+```bash
+python3 scripts/site/translate.py --changed
+```
+
+A finding it reports as INCOMPLETE does not hold up the PR: the Bosnian page says that its translation is pending.
+
 Then build the Lean modules you changed, and fix until they pass:
 
 ```bash

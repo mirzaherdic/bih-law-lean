@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2249",
+ "source": {
+  "title": "da26472aa366dafd",
+  "explanation": "b2d79a0f4c120500",
+  "rejected_reason": "1a58b89d35f65c36"
+ },
+ "text": {
+  "title": "Staratelj koji zadrži povjerenu stvar male vrijednosti: novčana kazna ili do tri godine za staratelja (FBiH Krivični zakon čl. 290 st. 2) naspram novčane kazne ili do šest mjeseci za stvar male vrijednosti (FBiH Krivični zakon čl. 290 st. 4)",
+  "explanation": "Ko: staratelj koji zadrži štićenikovu stvar male vrijednosti, ne želeći ništa više od toga. St. 2 (staratelj) dozvoljava do tri godine, st. 4 (mala vrijednost) do šest mjeseci, i nijedan ne spominje drugi. Ali st. 2 je napisan za krivično djelo iz st. 1, a akt slučaj male vrijednosti tretira kao zasebno krivično djelo (čl. 290 st. 6; čl. 286 st. 3; čl. 287 st. 1 i 3), tako da se primjenjuje samo st. 4: vidjeti razlog za odbacivanje. Tekst: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine (36/03 s primijenjenim svim aktima o izmjenama i dopunama; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-1312-criminal-law-health-economy-property.md.",
+  "rejected_reason": "Ova dva stava ne primjenjuju se na isti slučaj, što je dokazano u Leanu (MH-1613): BihLaw.Findings.Bih2249.not_genuine. St. 2 obuhvata staratelja koji učini 'krivično djelo iz stava 1', a zadržavanje stvari male vrijednosti je krivično djelo iz st. 4, a ne iz st. 1: st. 6 navodi krivična djela 'iz st. 1., 4. i 5.' jedno uz drugo, kao što to čl. 286 st. 3 čini za krađu. Čl. 287 pokazuje šta znači upućivanje na st. 1: teška krađa je 'krađa (član 286. stav 1.)', a za sitnu krađu ('član 286. stav 2.') u istim okolnostima propisan je zaseban raspon kazne u čl. 287 st. 3. Dakle, staratelj koji zadrži stvar male vrijednosti kažnjava se po st. 4 (only_small_band), a starateljstvo se uzima u obzir unutar tog raspona (čl. 49 st. 1). Ako bi, naprotiv, teži stav obuhvatio slučaj, također ništa ne bi bilo u sukobu (no_collision_if_graver_absorbs). Sukob bi postojao samo ako bi se oba primjenjivala istovremeno (conflict_if_both_apply); ništa u članu to ne kaže."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "id": "BIH-0120",
+ "source": {
+  "title": "00096e30b346f9fc",
+  "explanation": "c84cf7c29af5f76a",
+  "open_terms.0.decided_by": "12fbe47f75cf6197",
+  "open_terms.0.why": "d4614cefd7be988d",
+  "open_terms.1.decided_by": "efd5f65ee1627818",
+  "open_terms.1.why": "d4614cefd7be988d"
+ },
+ "text": {
+  "title": "Identifikacija i praćenje klijenta kod sumnje na pranje novca: obavezni bez obzira na izuzetke (zakon o sprečavanju pranja novca, čl. 12 st. 1 tač. e) naspram obustave kad god bi kod klijenta izazvali sumnju da se on prijavljuje FOO-u (odluke agencija za bankarstvo FBiH i RS o sprečavanju pranja novca, čl. 18 st. 5)",
+  "explanation": "Banka u bilo kojem od entiteta počne sumnjati da postojeći klijent pere novac i procijeni da bi preostale provjere (izvor sredstava, svrha transakcije) dovele do toga da klijent shvati da se podaci prikupljaju za FOO. Odluke agencija za bankarstvo obavezuju banku da obustavi te provjere i dostavi službenu zabilješku FOO-u (FBiH 79/24 i RS 22/24, čl. 18 st. 5, sadržinski istovjetne); državni zakon, koji obavezuje banke u oba entiteta kao obveznike (čl. 5), obavezuje banku da zbog sumnje provede identifikaciju i praćenje klijenta, bez obzira na izuzetke (čl. 12 st. 1 tač. e; čl. 11 st. 4). Pri uspostavljanju odnosa banka bi mogla odbiti poslovni odnos (zakon, čl. 14 st. 4) i tako ispoštovati oboje, pa je primjer postojeći klijent; odluke ne nalažu banci da prekine odnos. Za primjenu pravila iz odluka nije čak potrebna ni sumnja, nego samo da bi mjere mogle izazvati sumnju kod klijenta. Zabrana otkrivanja informacija klijentu iz zakona (čl. 88) nije izuzetak od identifikacije i praćenja. Odluka entitetske agencije naspram državnog zakona: državni zakon ima prednost tamo gdje su u sukobu (lex superior), što ne rješava sukob. Tekst: državni Zakon o sprečavanju pranja novca i finansiranja terorističkih aktivnosti 13/24, kako se nalazi u corpus/. Odluke kao svoj pravni osnov navode zakon 13/24 te njegove čl. 93 i 101. Formalizacija u MH-328 (BihLaw.Findings.Bih0120): uslov iz odluka ('Ako bi sprovođenje mjera … izazvalo sumnju kod klijenta …') je otvoreni pojam, prognoza koju daje banka; dvojba u vezi sa čl. 88 iz BIH-0119 važi i ovdje. Nezavisna provjera provedena je u MH-329 (BihLaw.Findings.Bih0120CrossCheck.conflict za FBiH i .conflict_rs za RS, napisano na osnovu tvrdnje i članova prije nego što je ovaj modul otvoren): isti sukob, pri čemu je uslov iz svake odluke otvoreni pojam koji utvrđuje obveznik i koji se uzima kao pretpostavka. Ista tumačenja: pravilo iz odluka ne zahtijeva sumnju, a u primjeru ona postoji; 'dužni su da obustave' je obaveza, a službena zabilješka FOO-u je u skladu sa zakonom; čl. 88 nije izuzetak od čl. 12 st. 1 tač. e. Razlike: nezavisna provjera zadržava obveznika i nadzornu agenciju (odluke, čl. 3 st. 1) kao polja i dokazuje dva sukoba kao dvije teoreme s po jednim primjerom, dok ovaj modul banku fiksira u tipu i dokazuje oba sukoba u jednoj teoremi; njen primjer nije ograničen na postojećeg klijenta (primjer u ovom modulu jeste, što je sigurniji izbor: novi klijent mogao bi biti odbijen na osnovu čl. 14 st. 4). U tekstu iznad navodi se da državni zakon ima prednost 'na osnovu lex superior': `Basis.superior` djeluje između različitih pravnih poredaka samo putem ustavne odredbe o prednosti, tako da nijedan od dva modula ne dokazuje `Prevails`, a komentar u ovom modulu to sada i navodi. Isti pravni uslovi. Potvrđen.",
+  "open_terms.0.decided_by": "banka, pod nadzorom Agencije za bankarstvo FBiH",
+  "open_terms.0.why": "prognoza reakcije klijenta; odluka ne daje nikakve kriterije",
+  "open_terms.1.decided_by": "banka, pod nadzorom Agencije za bankarstvo Republike Srpske",
+  "open_terms.1.why": "prognoza reakcije klijenta; odluka ne daje nikakve kriterije"
+ }
+}

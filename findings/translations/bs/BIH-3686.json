@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3686",
+ "source": {
+  "title": "bd31d67edd50d8e2",
+  "explanation": "09b8bc1e62d93b20",
+  "rejected_reason": "6e2cae84a1b6fdc9",
+  "defect.situation.0": "7c6f3c6d6dc66336",
+  "defect.why_impossible.0": "0468fdcc3383ffa0"
+ },
+ "text": {
+  "title": "Zdravstvena ustanova treba predložiti duže zadržavanje 30 dana prije isteka vremena koje je odredio sud (Zakon o vanparničnom postupku Brčko Distrikta čl. 52), dok sud može odrediti bilo koje vrijeme do šest mjeseci (čl. 51 st. 1): ako je vrijeme kraće od 30 dana, taj trenutak je prošao prije donošenja rješenja",
+  "explanation": "Pronađeno u MH-2353 (documentation/leads/mh-2353-non-contentious-procedure.md). Zakon određuje najduže vrijeme (šest mjeseci), a ne određuje najkraće, pa je rješenje na tri sedmice zakonito. Ako ustanova zatim utvrdi da lice mora ostati duže, čl. 52 traži prijedlog na dan koji prethodi danu kada je zadržavanje određeno. Dvojbe: (1) 'dužna je da 30 dana prije isteka' može se tumačiti kao 'čim to utvrdi' kada 30 dana nije preostalo; (2) vremena kraća od 30 dana mogu biti rijetka; (3) odgovoreno u MH-2456: Zakon o zaštiti lica s mentalnim poremećajima Brčko Distrikta (12/06), koji se sada nalazi u corpus/, određuje vlastiti rok. Prema njegovom čl. 25 produženje se predlaže 7 dana prije isteka smještaja koji traje najviše šest mjeseci (čl. 24 st. 1), u istom vanparničnom postupku (čl. 23). On je kasniji (12/06 naspram 5/01; 36/17 nije dirao čl. 42 do 56 ovog zakona) i uži, pa za smještaj koji on uređuje 30 dana iz čl. 52 ustupa i ovaj nalaz otpada. Ono što bi moglo preostati jeste zadržavanje prema čl. 42 koje posebni zakon ne obuhvata; njegov čl. 17 dozvoljava smještaj bez pristanka samo zbog opasnosti, pa takvo zadržavanje nije pronađeno. Isti nedostatak u posebnom zakonu predstavlja zaseban nalaz (BIH-3827). Odbačen u MH-2457.",
+  "rejected_reason": "Dokazano u Leanu (MH-2457): BihLaw.Findings.Bih3686.not_defect (¬ ImpossibleDuty). 30 dana iz čl. 52 više ne uređuje zadržavanje. Prema čl. 25 Zakona o zaštiti lica s mentalnim poremećajima Brčko Distrikta (12/06) ista ustanova predlaže produženje istom sudu, u istom vanparničnom postupku (čl. 23 st. 1), 7 dana prije isteka. On je kasniji od zakona o postupku (5/01) i uži, pa njegov rok ima prednost (riješeno). Lice koje ne ispunjava uslove iz njegovog čl. 17 ne smije se zadržati bez pristanka i otpušta se (čl. 20 st. 2, 22 i 29 st. 1), tako da izvan tog zakona nema zadržavanja koje bi se produžavalo. Da je to potpuno pravilo o zadržavanju bez pristanka jeste zaključak izveden iz tih članova: nijedna odredba ne kaže da se čl. 52 više ne primjenjuje. Prema vlastitom tekstu, čl. 52 se ne bi mogao ispoštovati za zadržavanje kraće od 30 dana (impossible_without_special_law, tumačenje koje nije prihvaćeno). Vlastiti rok posebnog zakona ima istu slabost za još kraća zadržavanja; to je BIH-3827, o čemu se ovdje ne odlučuje.",
+  "defect.situation.0": "sud odredi zadržavanje na 21 dan, a ustanova nakon deset od tih dana utvrdi da lice mora ostati duže",
+  "defect.why_impossible.0": "30. dan prije isteka zadržavanja od 21 dana pada devet dana prije nego što je zadržavanje određeno, pa se tog dana ne može podnijeti nikakav prijedlog"
+ }
+}

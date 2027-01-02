@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4099",
+ "source": {
+  "title": "02467a66b1c8abf8",
+  "explanation": "000668b52a6ea359",
+  "defect.situation.0": "a25c1a07ca496bd2",
+  "defect.why_impossible.0": "f20dd9cc35a34be2"
+ },
+ "text": {
+  "title": "Poslovnica u Brčko Distriktu banke sa sjedištem u Federaciji: banka mora pribaviti i dostaviti saglasnost regulatorne institucije Distrikta (FBiH Zakon o bankama čl. 16 st. 6, 7), a Distrikt takve institucije nema; dozvolu izdaje entitetska agencija (Brčko Zakon o bankama čl. 3 st. 2, čl. 9)",
+  "explanation": "Ko: banka sa sjedištem u Federaciji koja otvara poslovnicu ili drugu jedinicu u Brčko Distriktu. FBiH Zakon o bankama čl. 16 st. 5 do 7. Nakon odobrenja vlastite agencije, banka se mora obratiti regulatornom tijelu Brčko Distrikta radi saglasnosti, a zatim dostaviti odobrenje tog tijela. Brčko zakon o bankama ne poznaje takvo tijelo: dozvolu za poslovnicu izdaje entitetska agencija koja nadzire matičnu banku (čl. 3 st. 2), a ona nadzire i poslovnicu (čl. 9). Saglasnost se ne može pribaviti, a odobrenje se ne može dostaviti. U potrazi za tijelom Distrikta pročitano: cijeli Brčko zakon o bankama; filijala Centralne banke u Brčkom samo vodi popis banaka (čl. 7) i ne daje saglasnost. Dvojbe za sesiju potvrđivanja: (1) 'regulatorno tijelo Brčko Distrikta' može se tumačiti kao tijelo nadležno za Distrikt, a to je ista entitetska agencija, tako da se obaveza ispunjava njenom vlastitom dozvolom; (2) obaveza da se nešto pošalje primaocu koji je opisan putem odnosa postoji samo tamo gdje primalac postoji (docs/method/defects.md, BIH-2023); ovdje zakon imenuje sam Distrikt, a svaka banka koja tamo ide nailazi na tu obavezu; (3) adresati i pravni poredci se razlikuju, ali nijedno pravilo nijednog od dva zakona to ne rješava. Isti nedostatak postoji u zakonu drugog entiteta i predstavlja zaseban kandidat. Pronađeno u MH-3144 (documentation/leads/mh-3144-central-bank-brcko-banks-agencies.md).",
+  "defect.situation.0": "Banka sa sjedištem u Federaciji ima odobrenje svoje agencije za otvaranje poslovnice u Brčko Distriktu.",
+  "defect.why_impossible.0": "Brčko Distrikt nema regulatorno tijelo za banke: prema čl. 3 st. 2 i čl. 9 njegovog zakona o bankama, entitetska agencija koja nadzire matičnu banku izdaje dozvolu i nadzire poslovnicu, tako da ne postoji tijelo Distrikta čija bi se saglasnost mogla pribaviti i dostaviti."
+ }
+}

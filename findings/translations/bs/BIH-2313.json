@@ -1,0 +1,23 @@
+{
+ "id": "BIH-2313",
+ "source": {
+  "title": "63f767b969e419e0",
+  "explanation": "949585d135ab057e",
+  "defect.domain.0": "74d50aa7aa96d385",
+  "defect.situation.0": "3870e3f77ed4215b",
+  "defect.searched.0": "4592e7fcc4ae54e5",
+  "defect.searched.1": "b45d5ecc9020c468",
+  "defect.searched.2": "3056f4ade2645645",
+  "defect.not_discretion.0": "61a91b8f2fcc35fc"
+ },
+ "text": {
+  "title": "Jezik zapisnika i procesnih akata Ustavnog suda: određen konstitutivnim narodom njegovog predsjednika (Poslovnik čl. 6 st. 2), bez pravila za predsjednika iz reda Ostalih",
+  "explanation": "Zapisnik i akte o vođenju postupka koje potpisuje predsjednik pišu se na jednom od tri jezika, zavisno od konstitutivnog naroda iz kojeg je predsjednik izabran. Najmanje jedan sudija Suda dolazi iz reda Ostalih (Ustav čl. IV.C.9), a Ustav predviđa da predsjednik Suda to može biti (čl. IV.D.1, kako je izmijenjen amandmanom CXXIV). Za takvog predsjednika pravilo ne navodi nijedan jezik. Od toga malo šta zavisi: odluke se objavljuju na sva tri jezika (st. 1) i dostavljaju na jeziku stranke (st. 3). Praznina nema predikat dokazivanja i ostaje kandidat. Pronađeno u MH-1735 (documentation/leads/mh-1735-constitutional-court-rules.md). Tekst: pravila se čitaju onako kako su objavljena u 40/10, uz primijenjene izmjene 18/16, u vlastitim primjercima Ustavnog suda na srpskom jeziku, a ne u službenom glasilu. Tri kasnije odluke kojima se ona mijenjaju (26/23, 37/24, 98/25) nisu pronađene. Čl. 6 se ne citira u kasnijim presudama koje su pročitane (ponovo pretraženo u MH-1750, do 20. 8. 2026); nije poznato da li je mijenjan nakon 18/16.",
+  "defect.domain.0": "Pravila postupka pred Ustavnim sudom koja zakon o tom postupku ne propisuje (čl. 1), ovdje jezik njegovih zapisnika i procesnih akata",
+  "defect.situation.0": "Predsjednik Suda izabran je iz reda Ostalih i potpisuje zapisnik sa sjednice.",
+  "defect.searched.0": "Poslovnik čl. 1 do 65",
+  "defect.searched.1": "Zakon o postupku pred Ustavnim sudom čl. 4 (tri jezika su u službenoj upotrebi i koriste se ravnopravno; ne kaže na kojem se od njih piše neki dokument)",
+  "defect.searched.2": "Ustav Federacije čl. I.6, IV.C.9, IV.D.1 s amandmanom CXXIV",
+  "defect.not_discretion.0": "Pravilo ne ostavlja izbor predsjedniku ni Sudu: ono određuje jezik prema jednoj činjenici, koja nedostaje kod predsjednika iz reda Ostalih; nijedno supsidijarno pravilo ne navodi drugi jezik. Da je tada po čl. 4 zakona zakonit bilo koji od tri jezika, predstavlja tumačenje, koje se ovdje bilježi kao dvojba."
+ }
+}

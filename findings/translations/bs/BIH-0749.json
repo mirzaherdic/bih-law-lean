@@ -1,0 +1,27 @@
+{
+ "id": "BIH-0749",
+ "source": {
+  "title": "850420bc10e794b0",
+  "explanation": "7a55c7e7d4b62576",
+  "defect.domain.0": "c02741a0d418000c",
+  "defect.situation.0": "4cee4247f3fd0074",
+  "defect.searched.0": "c3623f9ae2ad3b7d",
+  "defect.searched.1": "3132c6117694442b",
+  "defect.searched.2": "4a71554b95b0fa52",
+  "defect.searched.3": "7d8ec80ba3e9bcfe",
+  "defect.searched.4": "bbfc5ea717dbf54b",
+  "defect.not_discretion.0": "d4e4b8b88eb74443"
+ },
+ "text": {
+  "title": "Novčana kazna za težu povredu iz čl. 119 st. 1 tač. hh (neovlašteno pribavljanje službenih dokumenata) koju počini policijski službenik BPK: nakon što je 11/21 povrede od m) do gg) preoznačio u n) do hh), grupe bodova u čl. 119 st. 2 i dalje završavaju sa 's) do gg)', pa prema sadašnjim slovnim oznakama tač. hh ne nosi bodove, a tabela novčanih kazni prema bodovima (čl. 124 st. 2) za nju nema reda (BPK Zakon o policijskim službenicima)",
+  "explanation": "Utvrđeno u MH-189 (pretraga kandidata u oblasti unutrašnjih poslova Bosansko-podrinjskog kantona Goražde), čitanjem čl. 119 uz primijenjen zakon o izmjenama 11/21 (meta.json bilježi da se čl. 119 st. 2 i dalje poziva na raniji raspored slovnih oznaka). U 13/19 spisak težih povreda išao je od a) do gg), pri čemu su u tački l) štampane dvije povrede kao jedna ('… prema sebi ili drugom policijskom službeniku, upotreba sredstava prisile suprotno ovom Zakonu ili prikrivanje …'); 11/21 čl. 15 dao je drugoj vlastitu oznaku m) i preoznačio naredne tačke, tako da je ranija tač. gg) sada hh). Čl. 119 st. 2 i čl. 125 st. 1 nisu izmijenjeni. Prema sadašnjim slovnim oznakama, tač. hh) nema bodova (ovaj nalaz), ranija tač. r) 'davanje netačnih podataka' (sada s) prelazi sa 25 na 30 bodova, a prestanak radnog odnosa prema čl. 125 st. 1 ('l) do gg)') više ne obuhvata tač. hh). Obuhvat – izmjena: izmjena koja je promijenila označavanje jedne odredbe, a odredbe koje se na nju pozivaju ostavila kakve su bile. Dvojba: st. 2 i čl. 125 st. 1 mogu se čitati prema slovnim oznakama iz 13/19, za koje su napisani; prema tom tumačenju svaka tačka nosi bodove (nova tač. m) dijeli 25 bodova ranije tač. l), tač. hh) ima 30) i praznina ne postoji; izmijenjeni tekst to ne kaže, a 11/21 izmijenio je druge odredbe tog poglavlja (čl. 120, 122–124), ali ne i ove. Pravilnik iz čl. 117 st. 5 (nije unesen u korpus) također može dodjeljivati bodove. Ozbiljnost srednja: prema doslovnom tumačenju, za povredu usmjerenu na zloupotrebu službenih dokumenata novčana kazna može se izreći samo bez raspona, a ta povreda ne može na osnovu bodova dovesti do prestanka radnog odnosa.",
+  "defect.domain.0": "novčane kazne za teže povrede službene dužnosti, pri čemu se kazna 'izriče se prema sljedećoj tabeli' prema bodovima koje povreda nosi po čl. 119 st. 2: redovi '5 do 9', '10 do 14', '15 do 19', '20 do 24' i '25 ili više' bodova, svaki s najnižom i najvišom novčanom kaznom",
+  "defect.situation.0": "Policijski službenik, s namjerom da ih objavi, neovlašteno pribavi službene dokumente koji nemaju nikakve veze s njegovim poslom: teža povreda iz čl. 119 st. 1 tač. hh. Zakon o izmjenama 11/21 (čl. 15) umetnuo je oznaku m) unutar ranije tačke l) i preoznačio ranije tačke od m) do gg) u n) do hh) ('Досадашње тачке од м) до гг) постају тачке н) до хх)'), ali nije izmijenio st. 2, koji i dalje daje 5 bodova za tačke od a) do c), 10 za d) do f), 15 za g) do j), 20 za k), 25 za l) do r) i 30 za s) do gg). Prema sadašnjim slovnim oznakama, tač. hh ne spada ni u jednu grupu i ne nosi bodove. Disciplinska komisija odluči izreći novčanu kaznu (čl. 124 st. 1 tač. a): tabela iz st. 2 razvrstava novčane kazne prema bodovima i nema reda za povredu bez bodova, pa ne daje ni najnižu ni najvišu novčanu kaznu. Ista povreda ostaje izvan prestanka radnog odnosa iz čl. 125 st. 1 ('tačke od l) do gg)'), obustave unapređenja koja je obavezna za 20 i više bodova (čl. 124 st. 3) i zbira od 60 bodova (čl. 125 st. 2).",
+  "defect.searched.0": "ZPS čl. 117–132 (disciplinska odgovornost: lakše povrede i sankcije čl. 118; teže povrede i njihovi bodovi čl. 119; postupak čl. 120–123, 126–129; sankcije čl. 124–125; brisanje čl. 130; suspenzija čl. 131–132)",
+  "defect.searched.1": "čl. 124 st. 3 i čl. 125 st. 1–4 (daljnje sankcije prema bodovima ili prema tačkama: nijedna ne daje iznos novčane kazne za tačku bez bodova)",
+  "defect.searched.2": "zakon o izmjenama 11/21 kako je primijenjen (čl. 15 preoznačio je čl. 119 st. 1; čl. 19 brisao je čl. 124 st. 1 tač. d; čl. 18 izmijenio je čl. 123; čl. 119 st. 2 i čl. 125 nisu izmijenjeni)",
+  "defect.searched.3": "BPK Zakon o unutrašnjim poslovima čl. 63 st. 2 (status policijskih službenika prema ZPS); njegovi čl. 49–54 odnose se samo na policijskog komesara",
+  "defect.searched.4": "pravilnik o disciplinskom postupku (ZPS čl. 117 st. 5) ne nalazi se u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Tabela utvrđuje raspon novčane kazne prema bodovima ('izriče se prema sljedećoj tabeli'), a st. 2 čl. 119 dodjeljuje bodove prema slovnim oznakama tačaka; nijedna odredba ne daje bodove tački izvan grupa niti kaže da grupe zadržavaju slovne oznake iz 13/19. Ovlaštenje Komisije da izrekne drugu sankciju iz čl. 124 st. 1 (obustavu unapređenja) nije rješenje za novčanu kaznu koju je odabrala, a nijedno supsidijarno pravilo ne daje iznos novčane kazne."
+ }
+}

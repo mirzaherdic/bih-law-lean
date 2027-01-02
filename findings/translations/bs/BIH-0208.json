@@ -1,0 +1,17 @@
+{
+ "id": "BIH-0208",
+ "source": {
+  "title": "7080e863c6d5707a",
+  "explanation": "73177e81ac225265",
+  "rejected_reason": "31ca9b880958d108",
+  "defect.condition.0": "b7c816862e6841dd",
+  "defect.why_unsatisfiable.0": "3a8f2787504bad88"
+ },
+ "text": {
+  "title": "Invalidska penzija nakon 58. godine za smanjenu radnu sposobnost 'sa pravom na prekvalifikaciju ili dokvalifikaciju' (RS ZPIO čl. 60 st. 2) naspram prekvalifikacije koja se obezbjeđuje samo 'do navršenih 58 godina života' (čl. 56 st. 2): mrtvo pravilo?",
+  "explanation": "Trag 4 iz documentation/leads/mh-131-pension.md (čl. 44–79). Doslovno čitan, čl. 60 st. 2 priznaje invalidsku penziju osiguraniku kod kojeg se smanjena radna sposobnost 'sa pravom na prekvalifikaciju' utvrdi nakon 58. godine. Čl. 56 st. 2 obezbjeđuje prekvalifikaciju samo do 58. godine. Isprobani primjer: osiguranik star 60 godina, sa 30 godina staža, čija bi se smanjena radna sposobnost mogla prevazići samo prekvalifikacijom. Vidjeti rejected_reason. Tekst: čl. 56 i 60 st. 2 kako glase u 134/11; Uredba 71/23 kako je objavljena. Tekst: nije službeni prečišćeni tekst; verzija iz korpusa 134/11 sa izmjenama 82/13, 96/13 (U-38/12), 103/15, 111/21, 15/22, 132/22, 43/23 (U-95/21) i 105/24 (U-76/23) unesenim ručno (meta.json).",
+  "rejected_reason": "Tumačenje koje proizlazi iz samog akta spašava uslov (nije dokazano; odbačeno obrazloženjem u tekstu). Čl. 56 st. 1 određuje kada pravo na prekvalifikaciju postoji: kada se osiguranik može osposobiti za rad s punim radnim vremenom na drugom poslu. Čl. 56 st. 2 govori samo do kada se prekvalifikacija 'se obezbjeđuje', to jest do kada se pruža. On ne dovodi do toga da uslov za pravo ne bude ispunjen. Čl. 49 st. 2 definiše smanjenu radnu sposobnost 'sa ili bez prekvalifikacije ili dokvalifikacije'. Čl. 89 zatim uskraćuje prava po osnovu smanjene radne sposobnosti svakome ko ispunjava uslove za invalidsku penziju. Dakle, sistem je koherentan: nakon 58. godine penzija iz čl. 60 st. 2 zamjenjuje prekvalifikaciju za ovu kategoriju smanjene radne sposobnosti. Prema provedbenoj Uredbi (71/23) čl. 15 st. 3 tač. 5, vještak utvrđuje 'смањена радна способност … са преквалификацијом или доквалификацијом', bez starosne granice, tako da se ta kategorija u praksi utvrđuje za lica starija od 58 godina. Mrtvo pravilo zahtijeva da uslovi, onako kako su napisani, ne mogu biti ispunjeni ni u jednom tumačenju na koje akt upućuje. Izraz 'sa pravom' je neprecizan, ali to nije mrtav uslov.",
+  "defect.condition.0": "sa pravom na prekvalifikaciju ili dokvalifikaciju",
+  "defect.why_unsatisfiable.0": "Predloženo tumačenje (trag 4 iz MH-131, čl. 44–79): nakon 58. godine niko nema pravo na prekvalifikaciju, jer je čl. 56 st. 2 obezbjeđuje samo do 58. godine. Stoga uslov 'poslije 58. godine života … sa pravom na prekvalifikaciju' nikada ne bi mogao biti ispunjen."
+ }
+}

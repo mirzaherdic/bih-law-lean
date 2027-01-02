@@ -1,0 +1,25 @@
+{
+ "id": "BIH-2750",
+ "source": {
+  "title": "e9210e07a00228e9",
+  "explanation": "d12c2446c24c8820",
+  "rejected_reason": "dd13c8469c49989d",
+  "defect.condition.0": "fa666598b31649a2",
+  "defect.why_unsatisfiable.0": "4031cb141e7a30fa",
+  "open_terms.0.decided_by": "45b5bbe38240e308",
+  "open_terms.0.why": "c82e6a432e3810b9",
+  "open_terms.1.decided_by": "45b5bbe38240e308",
+  "open_terms.1.why": "78f42df53e777f39"
+ },
+ "text": {
+  "title": "Status advokatskog pripravnika (Zakon o advokaturi FBiH čl. 77 st. 1): potreban je ugovor o radu s advokatom, a ujedno i uslov da lice u trenutku upisa nije u radnom odnosu (čl. 6 st. 1 tač. i), koji nije među izuzecima",
+  "explanation": "Na koga se odnosi: na svakog diplomiranog pravnika koji želi biti upisan kao advokatski pripravnik. Čl. 77 st. 1 traži sve uslove iz čl. 6 osim onih iz tač. c), d), e) i l), i njima pridružuje zaključen ugovor o radu u svojstvu pripravnika. Tačka i) čl. 6, koja nije izuzeta, traži da lice u trenutku upisa nije u radnom odnosu; čl. 76 st. 4 kaže da se pripravnik prima u radni odnos. Čitano doslovno, niko ne ispunjava oboje. Ista struktura kao kod stručnih saradnika (čl. 68 st. 1), s drugim popisom izuzetaka. Dvojbe za sesiju potvrđivanja: (1) Zakon o radu veže zasnivanje radnog odnosa za stupanje na rad na osnovu ugovora (čl. 4 st. 1), ali ga, otkako je dodan čl. 20a st. 1, veže i za zaključivanje ugovora; prema prvom tumačenju, ugovor koji je zaključen, a na osnovu kojeg rad još nije započet, ispunjava oba uslova na dan upisa, i pravilo nije mrtvo; (2) prema svrsi, tačka i) isključuje lica zaposlena izvan profesije (uporediti čl. 42 st. 1 tač. m), ali njene riječi to ne kažu, a popis izuzetaka je ostavlja na snazi; (3) tačka i) govori o upisu u Imenik advokata ('Imenik advokata'); čl. 77 prenosi uslove na drugi imenik, pa se 'trenutak upisa' tumači kao upis u taj imenik. Tekst je primjerak zakona u usvojenom obliku koji objavljuje Parlament, a ne stranica službenog glasila.",
+  "rejected_reason": "Dokazano u Leanu (MH-2677): BihLaw.Findings.Bih2750.live (¬ DeadRule): pravilo ima slučajeve primjene. Čl. 77 st. 1 u jednoj rečenici traži uslove iz čl. 6 i ugovor s advokatom, pa se tačka i), prenesena na ovaj imenik, tumači kao radni odnos koji nije onaj iz tog ugovora. Čl. 76 st. 4 kaže da advokat prima pripravnika 'u radni odnos', čl. 83 st. 2 daje pripravniku plaću i druga prava iz radnog odnosa, a čl. 79 tač. a briše pripravnika kada ugovor prestane. Koji je radni odnos nespojiv pokazuje čl. 42 st. 1 tač. m, koji se na stručne saradnike i pripravnike primjenjuje 'shodno' na osnovu st. 6: onaj 'izvan advokatske djelatnosti'. Ovo je zaključak izveden tumačenjem: nijedna odredba to ne kaže, a popis izuzetaka izostavlja tačku i, što je loša nomotehnika. Ni samim doslovnim čitanjem nije dokazano da je pravilo mrtvo: čl. 77 traži da je ugovor zaključen, a prema čl. 4 st. 1 Zakona o radu radni odnos zasniva se tek stupanjem na rad, pa lice koje je potpisalo ugovor i počinje raditi nakon upisa ispunjava oboje (live_if_founded_by_work). Samo ako tačka i znači bilo kakav radni odnos i ako ga zasniva sam ugovor (čl. 20a st. 1 Zakona o radu, koji taj akt ostavlja uz čl. 4), niko ne ispunjava uslove (dead_if_any_and_founded_by_contract). Prve dvije teoreme uzimaju kao datu pretpostavku da advokatska komora ocijeni da je lice sposobno i dostojno (otvoreni pojmovi). Nije provjereno: Statut Advokatske komore (čl. 6 st. 1 tač. m), koji nije u korpusu, i praksa komore.",
+  "defect.condition.0": "a koji je zaključio ugovor o radu na poslovima advokatski pripravnik",
+  "defect.why_unsatisfiable.0": "Na osnovu ugovora lice je u radnom odnosu kod advokata, dok čl. 6 st. 1 tač. i, koju čl. 77 ne izuzima, traži da lice u trenutku upisa nije u radnom odnosu.",
+  "open_terms.0.decided_by": "advokatska komora koja odlučuje o upisu, uz sudsku kontrolu",
+  "open_terms.0.why": "zakon ne kaže kakvo zdravstveno stanje posao zahtijeva",
+  "open_terms.1.decided_by": "advokatska komora koja odlučuje o upisu, uz sudsku kontrolu",
+  "open_terms.1.why": "cijene se sve činjenice i okolnosti"
+ }
+}

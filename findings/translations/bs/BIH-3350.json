@@ -1,0 +1,19 @@
+{
+ "id": "BIH-3350",
+ "source": {
+  "title": "047b8b0210c68da3",
+  "explanation": "ff89c38584fa9b9d",
+  "rejected_reason": "ff5e0bc2fa719508",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "0a955781b242b37f",
+  "defect.reading.0": "61d20d69051cc5aa"
+ },
+ "text": {
+  "title": "Spontano okupljanje u zakonu BPK o javnom okupljanju: nije javno okupljanje, koje je organizirano (čl. 2 st. 1), a ipak je mirno okupljanje, koje to jeste (čl. 2 st. 2 a), čl. 8 st. 2)",
+  "explanation": "Ko: ljudi koji se okupe odmah, bez organizatora, nakon iznenadnog događaja. Čl. 8 st. 2 to naziva mirnim okupljanjem, a čl. 2 st. 2 a) ubraja mirna okupljanja u javna okupljanja; čl. 2 st. 1 obuhvata samo organizirana. Praktični učinak: da li se opća pravila i novčane kazne propisane za 'javno okupljanje' odnose na takvo okupljanje. Dvojba: čl. 2 st. 2 možda samo dijeli okupljanja iz st. 1 na vrste, tako da je spontano okupljanje mirno okupljanje, ali ne i javno okupljanje, ili je čl. 8 st. 2 možda izuzetak od čl. 2 st. 1 (tekst se na njega ne poziva). Zapis: documentation/leads/mh-2036-public-gatherings.md.",
+  "rejected_reason": "Dokazano u Leanu (MH-2367): BihLaw.Findings.Bih3350.division_satisfiable (i division_determined). Prema tumačenju kandidata, po kojem su čl. 2 st. 1 i st. 2 dvije potpune definicije, pojam nema značenje (closed_unsatisfiable: spontano okupljanje bez organizatora). Međutim, akt ih ne predstavlja tako. Naslov čl. 2 glasi 'Појам и врсте јавног окупљања', dakle pojam i vrste: st. 1 daje pojam, st. 2 ga dijeli, a podjela ne kazuje da je sve što drugi član ubraja u mirno okupljanje javno okupljanje. Čl. 8 st. 2 dodaje spontano okupljanje kao izuzetak samo od st. 1 tog člana ('Изузетно од става (1) овог члана'), a čl. 9 st. 2 do 4 uređuju ga kao mirno okupljanje. Spontano okupljanje je tada mirno okupljanje, a nije javno okupljanje. Drugo usklađujuće tumačenje, prema kojem st. 2 zajedno s čl. 8 st. 2 uključuje spontana okupljanja, a st. 1 opisuje uobičajeni slučaj, također daje tačno jedno značenje (kindsDecide_satisfiable, kindsDecide_determined); čl. 33 tač. b i c bolje mu odgovaraju. Koje od ta dva tumačenja vrijedi odlučuje o tome da li se pravila propisana za javno okupljanje odnose na spontano okupljanje: to je pitanje tumačenja, a ne definicije koje su neodržive.",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Spontano okupljanje bez organizatora jeste mirno okupljanje (čl. 8 st. 2), dakle javno okupljanje prema čl. 2 st. 2 a), a nije javno okupljanje prema čl. 2 st. 1; nijedno značenje ne zadovoljava sve tri odredbe.",
+  "defect.reading.0": "Čl. 2 st. 2 tumači se tako da kazuje da je svako mirno okupljanje iz zakona javno okupljanje ('Javna okupljanja … su'). Prema tumačenju po kojem on samo dijeli organizirana okupljanja iz st. 1, nedostatka nema."
+ }
+}

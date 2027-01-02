@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4374",
+ "source": {
+  "title": "c4dee53e7262f412",
+  "explanation": "8d22518e3c1ed890",
+  "defect.condition.0": "b0f9f3d7ebfe277f",
+  "defect.why_unsatisfiable.0": "a89cc20d20b9a903"
+ },
+ "text": {
+  "title": "Novčana kazna za direktora centra u Srednjobosanskom kantonu koji smjesti lice u porodicu 'koja, u smislu člana 40. ovoga zakona, nije podobna' (SBK Zakon o socijalnoj zaštiti čl. 184): čl. 40 je brisan",
+  "explanation": "Novčana kazna propisana je za smještaj lica u porodicu koja nije podobna u smislu čl. 40. Taj član je brisan, tako da zakon više ne kaže koja porodica nije podobna i niko ne može počiniti prekršaj onako kako je opisan. Podobnost je sada uređena federalnim Zakonom o hraniteljstvu, čl. 17 do 19, koji propisuje novčanu kaznu za hranitelja (čl. 55) i, za druge radnje, za centar (čl. 56), ali ne i za ovaj smještaj: slučaj ostaje bez novčane kazne. Dvojba: upućivanje se može tumačiti kao upućivanje na federalne uslove; kaznena odredba ne tumači se tako široko. Brisanje je izvjesno. Formulacija čl. 184 potiče iz teksta 10/05, koji je 2/06, koji nije pronađen, mogao izmijeniti.",
+  "defect.condition.0": "koja, u smislu člana 40. ovoga zakona, nije podobna primiti ga na smještaj",
+  "defect.why_unsatisfiable.0": "čl. 40 nema teksta, tako da nijedna porodica nije nepodobna u smislu tog člana"
+ }
+}

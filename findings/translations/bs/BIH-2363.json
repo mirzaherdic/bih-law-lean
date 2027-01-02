@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2363",
+ "source": {
+  "title": "3dcb7839b125f6a0",
+  "explanation": "5e792b34efdba16d",
+  "rejected_reason": "f6a3a7a6aec76f66"
+ },
+ "text": {
+  "title": "Predsjednik suda ili glavni tužilac kojem mandat prestaje zbog navršenih 70 godina ili razrješenja: nastavlja obavljati dužnost sudije ili tužioca (Zakon o VSTV čl. 88 st. 3) naspram toga da prestaje i taj mandat (čl. 88 st. 4, 58 st. 3)",
+  "explanation": "Pronađeno u MH-1437 (documentation/leads/mh-1437-judicial-council-law.md). Adresat: glavni tužilac, zamjenik ili predsjednik suda. Primjer: glavni tužilac navrši 70 godina. Prema čl. 88 st. 1 tač. c mandat glavnog tužioca prestaje iz tog razloga, pa prema st. 3 on nastavlja obavljati dužnost tužioca 'bez obzira na to'; prema st. 4 mandat tužioca prestaje automatski istog dana. Isto vrijedi za glavnog tužioca razriješenog u disciplinskom postupku, kojem čl. 58 st. 3 brani obavljanje te dužnosti. St. 3 je napisan za slučaj isteka mandata na rukovodnoj funkciji, ali to ne kaže. Prednost: jedan akt; st. 3 obuhvata samo rukovodne funkcije, ali svaki osnov, a st. 4 svakog sudiju i tužioca, ali samo jedan osnov, pa nijedan nije posebno pravilo. Dvojba: st. 3 može se tumačiti kao ograničen na osnove koji se tiču samo rukovodne funkcije (istek mandata, ostavka, mjera iz čl. 58 st. 1 tač. e); to tumačenje ne ostavlja ništa što bi moglo biti u sukobu i vjerovatno odgovara praksi, stoga niska. Tekst državnog zakona: nezvanični prečišćeni tekst Parlamentarne skupštine (januar 2025), upoređen s aktima o izmjenama i dopunama (njegov meta.json).",
+  "rejected_reason": "Dokazano u Leanu (MH-1783): BihLaw.Findings.Bih2363.not_genuine_age (čl. 88 st. 4) i not_genuine_dismissed (čl. 58 st. 3). Akt razdvaja rukovodnu funkciju i dužnost sudije ili tužioca (čl. 88 st. 2, čl. 58 st. 1 tač. e). Čl. 88 st. 3 govori o prestanku rukovodne funkcije: 'bez obzira na to' znači da taj prestanak nema uticaja na dužnost sudije, a 'nastavlja' znači da osoba i dalje obavlja dužnost koju već ima. Ta odredba ne daje novi mandat onome čija je dužnost sudije i sama prestala zbog godina života ili razrješenja, pa nikada ne dolazi u dodir sa st. 4 ili čl. 58 st. 3. Ona zadržava svoj sadržaj tamo gdje prestaje samo rukovodna funkcija: istek mandata, ostavka na tu funkciju, mjera iz čl. 58 st. 1 tač. e (still_governs). Ovo je tumačenje riječi tog stava, a ne izričita klauzula. Kada bi se st. 3 primijenio na svaki prestanak rukovodne funkcije, bez obzira na to šta se desilo s dužnošću sudije, bio bi u stvarnom sukobu (conflict_literal_age, conflict_literal_dismissed); to tumačenje nije prihvaćeno."
+ }
+}

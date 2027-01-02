@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3827",
+ "source": {
+  "title": "aa580bdc0b535935",
+  "explanation": "282cdcdf155b7c3a",
+  "defect.situation.0": "e5392994bda4d54a",
+  "defect.why_impossible.0": "cedfadc389fc76df"
+ },
+ "text": {
+  "title": "Zdravstvena ustanova treba predložiti produženje 7 dana prije isteka prisilnog smještaja (Brčko Zakon o zaštiti lica s mentalnim poremećajima čl. 25), dok sud može odrediti bilo koje trajanje do šest mjeseci (čl. 24 st. 1): kod trajanja kraćeg od 7 dana taj dan pada prije rješenja",
+  "explanation": "Pronađeno u MH-2456 (documentation/leads/mh-2456-mental-disorders.md). Ovo je oblik nalaza BIH-3686 u posebnom zakonu: zakon određuje najduže trajanje, a ne određuje najkraće, pa je rješenje na pet dana zakonito, a 7. dan prije njegovog isteka pada prije rješenja. Dvojbe: (1) '7 dana prije isteka' može se tumačiti kao 'čim to utvrdi' kada nije preostalo 7 dana; (2) trajanja kraća od 7 dana možda su rijetka. Dokazan jednom u MH-3123 (BihLaw.Findings.Bih3827.defect, ImpossibleDuty). Nalaz važi za svaki smještaj kraći od 7 dana, koliko god rano se potreba utvrdila (short_term_impossible), a za duži onda kada se potreba utvrdi tek u njegovih posljednjih 7 dana (late_impossible). Nijedno drugo pravilo ne daje drugi rok: čl. 26 odnosi se na način donošenja novog rješenja, a 30 dana iz zakona o vanparničnom postupku (čl. 52) ustupaju pred ovim članom (BIH-3686). Nalaz zavisi od tumačenja, koje je zaključak izveden iz teksta: čl. 25 navodi jedan rok i nijedan drugi slučaj. Ako se tumači kao obaveza samo kada je preostalo 7 dana, kao 'čim to utvrdi' kada nije preostalo toliko, ili kao 'u posljednjih 7 dana', obavezu je uvijek moguće ispuniti (onlyWithTimeLeft_meetable, promptlyIfLate_meetable, window_meetable). Prva dva tumačenja daju razumnija pravila, ali ona nisu napisana. U prilog trećem govori odredba o novčanoj kazni (čl. 41 tač. i), koja obavezu ponavlja kao 'u roku od 7 dana prije isteka', što je najjači argument protiv nalaza; protiv tog tumačenja govori to što u čl. 25 nema 'u roku', a sud mora ponovo saslušati stvar prije isteka (čl. 26). Ista obaveza u zakonu RS potvrđena je na osnovu istog tumačenja (BIH-3963). Nijedan član ne kaže šta slijedi iz zakašnjelog prijedloga, pa u praksi sud ipak može o njemu odlučiti. Zbog odredbe o novčanoj kazni ustanova koja zakasni odgovara iako nije mogla postupiti na vrijeme.",
+  "defect.situation.0": "sud odredi smještaj na pet dana, a ustanova nakon tri dana smještaja utvrdi da lice mora ostati duže",
+  "defect.why_impossible.0": "7. dan prije isteka smještaja od pet dana pada dva dana prije nego što je smještaj određen, pa se tog dana ne može podnijeti nikakav prijedlog"
+ }
+}

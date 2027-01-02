@@ -1,0 +1,13 @@
+{
+ "id": "BIH-0095",
+ "source": {
+  "title": "7ca49012520415c3",
+  "explanation": "c558717864e1b861",
+  "rejected_reason": "a3fce18e91e0e147"
+ },
+ "text": {
+  "title": "Revizor banke: skupština ga može imenovati do 30. septembra (ZoB čl. 118 st. 1) naspram toga da ga Agencija imenuje u roku od 30 dana od dana održavanja godišnje skupštine ako banka nije postupila u skladu sa st. 1 (ZoB čl. 118 st. 3)",
+  "explanation": "Godišnja skupština banke održava se 15. juna (revizorski izvještaj dospijeva do 31. maja, čl. 124 st. 1, tako da godišnje skupštine padaju u prvu polovinu godine) i ne imenuje revizora. Ako se st. 3 tumači tako da ga pokreće propust godišnje skupštine, on obavezuje Agenciju da imenuje revizora do 15. jula, dok st. 1 i dalje dozvoljava skupštini banke da ga imenuje do 30. septembra (dva revizora, ili je pravo banke skraćeno). Ako se tumači tako da ga pokreće samo povreda st. 1 (nakon 30. septembra), Agenciji je rok od 30 dana od godišnje skupštine istekao prije nego što njena obaveza nastane. U oba slučaja dva stava ne mogu se oba ispoštovati u uobičajenom slučaju godišnje skupštine prije septembra; nema klauzule o izuzetku, jedan akt. Tekst: Zakon o bankama kako je ponovo sastavljen u corpus/ (27/17 s primijenjenim 22/25 i 59/26 putem scripts/corpus/banking.py; nema službenog prečišćenog teksta). Odbačen u MH-336: vidjeti rejected_reason (st. 3 pokreće povreda st. 1 ili st. 2, s kojom se dozvola iz st. 1 nikada ne preklapa).",
+  "rejected_reason": "Dokazano u Leanu (MH-336): BihLaw.Findings.Bih0095.compatible. St. 3 primjenjuje se kada banka 'ne postupi u skladu sa st. (1) i (2)': povreda. St. 1 daje skupštini rok do 30. septembra i ne spominje godišnju skupštinu, tako da prije tog datuma banka nije propustila da postupi u skladu s njim; st. 3 nastupa nakon 30. septembra ako revizor nije imenovan (rok iz st. 1 je istekao) ili kada imenovanje nije dostavljeno Agenciji u roku od osam dana (st. 2; imenovanje je izvršeno). Dozvola iz st. 1 i obaveza iz st. 3 nikada ne uređuju istu situaciju. Tumačenju iz nalaza (da st. 3 pokreće godišnja skupština koja nije imenovala revizora) potrebne su riječi koje st. 3 nema; amReading_collides bilježi šta bi ono dalo. Ono što preostaje jeste redakcijska omaška, a ne sukob: st. 3 računa Agencijinih 30 dana od godišnje skupštine, koja se obično održava u prvoj polovini godine (revizorski izvještaj dospijeva do 31. maja, čl. 124 st. 1), tako da je do trenutka kada povreda st. 1 postoji rok Agencije u pravilu već istekao."
+ }
+}

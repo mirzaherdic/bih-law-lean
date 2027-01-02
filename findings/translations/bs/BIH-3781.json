@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3781",
+ "source": {
+  "title": "d779fffb5861913b",
+  "explanation": "7d901f31d65365c6",
+  "rejected_reason": "87a96b03ac49c8d6"
+ },
+ "text": {
+  "title": "Stranka koja ima člana u Predstavničkom domu BiH i kandiduje se za Predsjedništvo BiH: oslobođena prikupljanja potpisa, kao za svaki organ na istom ili nižem nivou (Izborni zakon BiH čl. 4.5 st. 2) naspram toga da je potrebno 5,000 potpisa, jer je Predsjedništvo izuzeto (čl. 4.5 st. 1, čl. 4.4 st. 5 tač. 1)",
+  "explanation": "Ko: politička stranka koja se prijavljuje za učešće na izborima za Predsjedništvo. Primjer: stranka ima člana u Predstavničkom domu Parlamentarne skupštine, organu nivoa BiH, a nema nijednog u Predsjedništvu. St. 2 oslobađa je potpisa za organ 'na istom ili nižem nivou' i ne sadrži izuzetak; Predsjedništvo je organ istog nivoa. Čl. 4.4 st. 5 tač. 1 traži 5,000 potpisa. St. 1 izuzima Predsjedništvo, ali samo od oslobađanja koje sam daje, za mandat 'u istom organu'. Dvojbe: (1) izuzetak u st. 1 može se tumačiti tako da obuhvata oba stava ('i u slučaju' u st. 2 nastavlja se na st. 1), što rješava sukob za ovaj par u pogledu potpisa; prema samom tekstu st. 1 izuzetak bi se odnosio samo na stranke koje već imaju člana Predsjedništva, što ima malo smisla ako mu značenje nije bilo šire; (2) 'organ' u st. 2 može značiti samo predstavničke organe. Pravilnik Komisije o ovjeri nije u korpusu i nije pročitan. Tekst državnog zakona: tehnički prečišćeni tekst iz maja 2024. (za internu upotrebu; korpus meta.json). Pronađeno u MH-2359 (documentation/leads/mh-2359-state-election-law.md).",
+  "rejected_reason": "Nema sukoba ni po jednom tumačenju (BihLaw.Findings.Bih3781). Ograda iz čl. 4.5 st. 1, 'osim za izbore za članove Predsjedništva', proteže se i na st. 2 (not_genuine): svaki slučaj koji ona zadržava pod obavezom, to jest stranka koja ima člana u Predsjedništvu, potpada i pod riječi st. 2, jer je riječ o organu istog nivoa (proviso_would_be_empty), pa bez toga ograda ne bi ništa uređivala, a st. 2 se nastavlja na st. 1 ('i u slučaju kada'). Stranci su tada potrebni 5,000 potpisa. Ovo je izvedeni zaključak. Ako se st. 2 tumači bez ograde, on predstavlja izričito oslobađanje od 'obaveze prikupljanja potpisa iz člana 4.4' i izuzetak od te obaveze, pa opet ništa nije u sukobu (not_genuine_if_released). Samo kada se stave jedna uz drugu, bez ijedne od te dvije veze, ove dvije odredbe su u sukobu (control: collision_side_by_side). Pravilnik Komisije o ovjeri nije pročitan."
+ }
+}

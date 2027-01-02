@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1908",
+ "source": {
+  "title": "36717354ef1f4aaa",
+  "explanation": "416c189915883754",
+  "rejected_reason": "2fbcefa964366dd1",
+  "defect.situation.0": "fe66ef8f6a710e6c",
+  "defect.why_impossible.0": "585b23f33b4abcbb"
+ },
+ "text": {
+  "title": "Izvod iz matične knjige rođenih koji se prilaže uz zahtjev za upis rođenja koje nije upisano ni u jednu matičnu knjigu: lice koje je steklo državljanstvo rođenjem u BiH od roditelja nepoznatih ili bez državljanstva (državno uputstvo 30/16 čl. 2 st. 2 u vezi sa čl. 1 st. 1)",
+  "explanation": "Uputstvo uređuje naknadni upis rođenja i državljanstva za lica koja nisu upisana ni u jednu matičnu knjigu u BiH. Lice koje je postalo državljanin zato što je rođeno u BiH od roditelja nepoznatih ili bez državljanstva mora priložiti izvod iz matične knjige rođenih. Izvod se izdaje na osnovu upisa u matičnoj knjizi (zakon o matičnim knjigama FBiH čl. 65), a rođenje u BiH upisuje se u BiH, pa lice čije rođenje nikada nije upisano nema izvod; upis za koji podnosi zahtjev jeste ono na osnovu čega bi izvod tek mogao nastati. Dvojbe: (1) lice koje je već upisano u matičnu knjigu rođenih i kojem nedostaje samo upis državljanstva (čl. 3 st. 4) ima izvod, i stav se možda odnosi na takva lica; ali čl. 1 navodi lica koja nisu upisana i samo rođenje; (2) zakon o matičnim knjigama FBiH čl. 42 st. 3 i 4 dopušta da se činjenice dokazuju drugim ispravama prema zakonu o postupku, i organ ih može prihvatiti; (3) zakon o matičnim knjigama Republike Srpske nije upoređen; (4) rođenje može biti upisano u stranu matičnu knjigu, na primjer konzularnu. Zakon o državljanstvu nije u korpusu. Utvrđeno u MH-1054 (documentation/leads/mh-1054-number-and-special-travel-document-bylaws.md).",
+  "rejected_reason": "Obaveza se može ispuniti u svakom slučaju u kojem se primjenjuje, što je dokazano u Leanu (MH-1393): BihLaw.Findings.Bih1908.not_impossible (¬ ImpossibleDuty). Državni zakon o državljanstvu, koji nije bio u korpusu kada je kandidat evidentiran, ima pravilo za dokumente koji se ne mogu pribaviti: čl. 39 st. 4 (službeni prečišćeni tekst 22/16) obavezuje organe koji vode matične knjige rođenih i ministarstva da omoguće državljanima da podatke o državljanstvu dokažu 'na drugi način, uključujući i izjave' kada dokumentirani podaci nisu dostupni. Rođenje u BiH jeste ono na čemu se zasniva državljanstvo ovog lica, pa ga lice koje nije upisano ni u jednu matičnu knjigu, i za koje izvod ne može postojati, dokazuje drugim sredstvima. Zakon je iznad uputstva. Lice čije je rođenje upisano i kojem nedostaje samo upis državljanstva (uputstvo čl. 3 st. 4) ima izvod (governs_entered). Bez čl. 39 st. 4 obavezu bi bilo nemoguće ispuniti (impossible_without_art39), a uputstvo to pravilo ne spominje.",
+  "defect.situation.0": "Lice rođeno u BiH od nepoznatih roditelja prije prestanka važenja republičkog zakona o državljanstvu, čije rođenje nikada nije upisano u matičnu knjigu, podnosi zahtjev za naknadni upis rođenja i državljanstva.",
+  "defect.why_impossible.0": "Izvod iz matične knjige rođenih izdaje se na osnovu upisa u matičnoj knjizi (zakon o matičnim knjigama FBiH čl. 65 st. 1), a lice prema čl. 1 st. 1 nije upisano ni u jednu matičnu knjigu u BiH, gdje bi njegovo rođenje bilo upisano; izvod može postojati tek nakon upisa za čije se traženje mora priložiti."
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "BIH-0692",
+ "source": {
+  "title": "b616026c0e1f4827",
+  "explanation": "fa9ad2ee5c576401",
+  "defect.domain.0": "1efd5761062917c6",
+  "defect.situation.0": "dd4e73d9fcb3e3b4",
+  "defect.searched.0": "b16b14e310c9c128",
+  "defect.searched.1": "61f6e8b03581de32",
+  "defect.searched.2": "aa82b4e45c63558b",
+  "defect.searched.3": "8a74fe451ad397e4",
+  "defect.not_discretion.0": "d9b7987fc89583c6"
+ },
+ "text": {
+  "title": "Vrijeme provedeno u činu za unapređenje tuzlanskog policijskog službenika čiji je stepen obrazovanja prvi ciklus sa 180 ECTS bodova: četiri godine 'sa VI stupnjem' ili dvije godine 'sa VII stupnjem školske spreme' (TK Zakon o policijskim službenicima čl. 82 st. 1 tač. 3), dok akt 180 ECTS bodova vezuje uz VII u čl. 48 st. 1 i čl. 76 st. 2, a uz VI u čl. 81 st. 3",
+  "explanation": "Utvrđeno u MH-171 (pretraga kandidata u oblasti unutrašnjih poslova Tuzlanskog kantona), čitanjem. Propisom 17/23 (čl. 8, 9, 17) izmijenjeni su čl. 48 st. 1 tač. 2, čl. 52 tač. c i čl. 76 st. 2 tako da se u čin mlađeg inspektora primaju kandidati 'sa najmanje VII stepenom stručne spreme ili završenim prvim ciklusom … 180 ECTS bodova'; njime su skraćeni rokovi iz čl. 82 st. 1 tač. 1, 2 i 4 (čl. 20), ali je neizmijenjena ostala tač. 3, koja razlikuje samo VI i VII stupanj, kao i čl. 81 st. 3–4, koji prvi ciklus sa 180 ili 240 ECTS bodova vezuju uz VI stupanj za unapređenje u čin mlađeg inspektora i višeg inspektora, a 240 ECTS bodova uz VII za samostalnog i glavnog inspektora (izmjene i dopune pročitane u scripts/corpus/amendments/canton-tuzlanski-zakon-o-policijskim-sluzbenicima-tuzlanskog-kantona.json, MH-170). Službenik čiji je stepen obrazovanja prvi ciklus stoga nema određeno vrijeme provedeno u činu za unapređenja iz tač. 3. Dvojba: čitalac može smatrati da vlastito vezivanje u aktu za prijem (180 ECTS bodova uz VII, čl. 48 st. 1 i čl. 76 st. 2) određuje rok (dvije godine), ili da ga vezivanje za unapređenje (uz VI, čl. 81 st. 3) određuje na suprotan način (četiri godine); tekst ne kaže koje od toga vrijedi, a podzakonski akt o unapređenju (čl. 80 st. 1, nije unesen u korpus) to možda uređuje. Ozbiljnost je niska: dvije godine karijere za službenike sa diplomom prvog ciklusa po bolonjskom sistemu.",
+  "defect.domain.0": "najkraće vrijeme koje policijski službenik mora provesti u prethodnom činu da bi ispunio prvi kriterij za unapređenje ('Najkraće vrijeme provedeno u prethodnom činu koje je potrebno … jeste:'), prema činu i, od mlađeg inspektora do višeg inspektora, prema stepenu obrazovanja ('sa VI stupnjem' četiri godine, 'sa VII stupnjem školske spreme' dvije godine u svakom činu)",
+  "defect.situation.0": "Službenik primljen u čin mlađeg inspektora sa završenim prvim ciklusom sa 180 ECTS bodova (čl. 48 st. 1 tač. 2 i čl. 76 st. 2, kako su izmijenjeni propisom 17/23, priznaju takav stepen obrazovanja uz VII stupanj), koji nema predbolonjski 'stupanj', nakon tri godine u činu prijavljuje se za unapređenje u čin inspektora. Čl. 82 st. 1 tač. 3 propisuje četiri godine u svakom činu za službenike 'sa VI stupnjem školske spreme', a dvije godine za one 'sa VII stupnjem'; prvi ciklus sa 180 ECTS bodova nije ni jedno ni drugo. Akt ga vezuje uz VII stupanj za prijem u čin (čl. 48 st. 1, čl. 76 st. 2), a uz VI stupanj za unapređenje u taj čin (čl. 81 st. 3: 'najmanje VI stupanj … ili … prvi ciklus … 180 ili 240 ECTS'), pa za njega ne utvrđuje nikakav rok: prema roku od dvije godine može biti predložen, a prema roku od četiri godine ne može. Isto vrijedi za službenika sa 240 ECTS bodova (koji se u čl. 81 st. 4 vezuju uz VII stupanj) i za unapređenje iz čina inspektora u čin višeg inspektora.",
+  "defect.searched.0": "ZPS čl. 48, 52 tač. c, 75, 76 (činovi i stepeni obrazovanja za prijem, kako su izmijenjeni propisom 17/23)",
+  "defect.searched.1": "ZPS čl. 80–85 (unapređenje: interni ispiti, kriteriji, stepeni obrazovanja za unapređenje, vrijeme provedeno u činu, postupak, vanredno unapređenje, odluke) i čl. 136 st. 3, 5, 6 (prijelazno izjednačavanje III i IV stupnja, koje ne govori ništa o bolonjskim ciklusima)",
+  "defect.searched.2": "TK Zakon o visokom obrazovanju čl. 121 (tri ciklusa; pretraženo prema 'stepen', 'izjednač', 'ekvivalent': nema izjednačavanja nekog ciklusa sa ranijim 'stupanj') i državni Okvirni zakon o visokom obrazovanju u BiH čl. 5, 6",
+  "defect.searched.3": "podzakonski akt ministra o postupku unapređenja (čl. 80 st. 1) nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Vrijeme provedeno u činu je uslov koji utvrđuje sam zakon ('zakonom propisano vrijeme', čl. 81 st. 2 tač. 1; 'Najkraće vrijeme … jeste', čl. 82 st. 1); Komisija za unapređenje provjerava ga i nema ovlaštenje da ga određuje, a ne daje ga nijedno supsidijarno pravilo (FBiH Zakon o radu, koji se na osnovu čl. 103 primjenjuje kada ZPS ništa ne propisuje, ne poznaje policijske činove)."
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "id": "BIH-4409",
+ "source": {
+  "title": "4f76dcd7deccf4bb",
+  "explanation": "b768567d31c2bd25"
+ },
+ "text": {
+  "title": "Stalna novčana pomoć u Kantonu Sarajevo za samca s prihodom od 100 KM: iznosi 240 KM (Instrukcija o iznosima čl. 2 st. 1 tač. c) naspram iznosi razliku između prihoda i dovoljnog iznosa, 140 KM (Zakon o socijalnoj zaštiti čl. 19 st. 1)",
+  "explanation": "Dokazano u Leanu (MH-3756, BihLaw.Findings.Bih4409.conflict : GenuineConflict). Kako je odvagana dvojba navedena u nastavku. Tačka c uzima se onako kako glasi, kao iznos dodatka. Ako je to iznos za domaćinstvo bez prihoda, ništa nije u sukobu za osobu s prihodom (no_collision_with_income), ali uputstvo ipak odstupa od zakona u drugom slučaju, prema oba tumačenja (conflict_without_income): osoba koja živi sama, ima dodatak za njegu i nema prihoda. Čl. 18 st. 2 povećava dovoljan iznos na 288 KM, a čl. 19 st. 2 dodaje 72 KM, tako da zakon daje 360 KM; tač. c i d uputstva daju 240 + 72 = 312 KM, iako njegova tač. b navodi povećanje od 48 KM. Dodatak za njegu nije prihod (čl. 9 tač. 5). Bez prihoda i bez dodatka za njegu to dvoje se podudara za svaku veličinu domaćinstva (agree_without_income_or_care). Ko: Kantonalni centar za socijalni rad, koji utvrđuje dodatak. Primjer: osoba koja živi sama i ispunjava uslove za dodatak ima prihod od 100 KM mjesečno u 2026. Dovoljan iznos je 240 KM (30 % od 800 KM). Zakon daje razliku, 140 KM; uputstvo kaže da je iznos dodatka 240 KM. Prednost: zakon je iznad uputstva, a federalni zakon kaže isto što i kantonalni; uputstvo ne može promijeniti iznos. Dvojba: tačka c možda je mišljena kao iznos za domaćinstvo bez prihoda, što je najviši iznos koji dodatak može dostići; njeni iznosi su iznosi iz tačke a. Tekst glasi 'iznosi', a ne 'do visine', što isti član koristi za jednokratnu i izuzetnu pomoć (st. 3), i ne navodi takav slučaj. Ko tačku c tumači kao iznos bez prihoda, za njega sukoba nema. Tekst: uputstvo kako je objavljeno; zakon kako ga je prečistio projekat, nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-3300-ks-veterans-law.md."
+ }
+}

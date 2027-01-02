@@ -1,0 +1,19 @@
+{
+ "id": "BIH-2934",
+ "source": {
+  "title": "e0639bef1fa0dcc8",
+  "explanation": "84439923725047d6",
+  "rejected_reason": "caedca56b82abaac",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "03210a4f577aaf2a",
+  "defect.reading.0": "8e2210332aaaf2ab"
+ },
+ "text": {
+  "title": "Da li su prazne čahure i zrna municija u Kantonu Sarajevo? Navedeni kao municija (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 5 st. 1 tač. b tačka 1) i isključeni kao neeksplozivne komponente (čl. 5 st. 2 tač. i)",
+  "explanation": "Koga se tiče: osobe koja ima kutiju mesinganih čahura ili zrna, te policije. Tačka 1 kaže da su municija i njeni sastavni dijelovi i navodi čahure i zrna; ni čahure ni zrna ne sadrže eksploziv, a st. 2 tač. i kaže da neeksplozivne komponente nisu municija. Nijedno značenje pojma 'municija' za cijeli zakon ne čini obje odredbe istinitim kada je riječ o čahuri. To je važno za zabranu dijelova municije kategorije A (čl. 7 st. 1), za obavezu prijavljivanja kupovine (čl. 25 st. 2) i za prodaju (čl. 64 st. 5). Glavna dvojba: st. 2 se može tumačiti kao izuzetak od st. 1, što daje značenje koje zadovoljava obje odredbe; tada riječi 'čahure' i 'zrna' u tački 1 nemaju nikakvo dejstvo. Tačka 2 tač. a za vatreno oružje izričito propisuje takav izuzetak ('osim izuzetaka u stavu (2) ovog člana'), a tačka 1 tač. b to ne čini, što govori u prilog postojanju nedostatka. U bosansko-podrinjskom zakonu naslov čl. 4 ('Izuzeci od pojma oružja i municije') čini tu odredbu izuzetkom, tako da taj zakon nije dio ove tvrdnje.",
+  "rejected_reason": "Dokazano u Leanu (MH-2046): BihLaw.Findings.Bih2934.exception_satisfiable (i exception_determined). Prema tumačenju kandidata, po kojem je st. 2 druga definicija uz st. 1, nijedno značenje pojma 'municija' ne zadovoljava oboje za praznu mesinganu čahuru (kontrola: beside_unsatisfiable). Međutim, zakon kaže šta je st. 2: st. 1 tač. a podtačka 2 naziva njegove stavke 'izuzeci' ('osim izuzetaka u stavu (2) ovog člana'), a st. 2 je jedna rečenica s jednim popisom za oružje i municiju, pa ne može biti popis izuzetaka za prvo, a druga definicija za drugo. Njime se izuzimaju stvari koje i sam st. 1 naziva 'oružje' ili 'municija' ('dekorativno oružje', 'lažna municija'). Kada se st. 2 uzme kao izuzeci, definicije određuju jedno značenje: cijeli metak, kapisla i barut jesu municija, a prazna čahura i zrno bez eksploziva nisu. Zaključak izveden posredno: tač. b ne ponavlja upućivanje na st. 2. Ono što preostaje jeste redakcijska omaška: podtačka 1 navodi 'čahure' bez ikakvog učinka za prazne čahure (case_word_idle). Isti odgovor kao za Bosansko-podrinjski kanton, gdje to kaže naslov.",
+  "defect.failure.0": "nezadovoljivo",
+  "defect.why.0": "Mesingana čahura jeste municija prema st. 1 tač. b tačka 1, koja navodi 'čahure', a nije municija prema st. 2 tač. i, jer je neeksplozivna komponenta.",
+  "defect.reading.0": "St. 2 se tumači kao druga definicija za cijeli zakon ('u smislu ovog zakona'), a ne kao izuzetak od st. 1, budući da st. 1 upućuje na izuzetke iz st. 2 samo za vatreno oružje (tač. a tačka 2)."
+ }
+}

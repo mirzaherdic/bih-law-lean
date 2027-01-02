@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2115",
+ "source": {
+  "title": "fb43fd0212f082ad",
+  "explanation": "1215133cb2d81bf3",
+  "rejected_reason": "2842cde32c249410",
+  "open_terms.0.decided_by": "d319c0fd48a1e4b4",
+  "open_terms.0.why": "b46732dfbd53d070"
+ },
+ "text": {
+  "title": "Ocjena ponuda u državnoj instituciji prije saopćavanja rezultata: može se objaviti kada to opravdava javni interes (državni Zakon o slobodi pristupa informacijama čl. 20 st. 1, u vezi s čl. 19 st. 6) naspram toga da se nijedna informacija ne smije otkriti nijednom učesniku ni trećem licu (državni Zakon o javnim nabavkama čl. 11 st. 3)",
+  "explanation": "Utvrđeno u MH-1278. Adresat: državna institucija koja je ugovorni organ. Situacija: ponude su otvorene, komisija ih ocjenjuje, rezultat nije saopćen; novinar traži nacrt ocjene, koji upućuje na neovlašteno korištenje javnih sredstava. Informacija koju komisija još izrađuje predstavlja izuzetak prema zakonu o slobodi pristupa informacijama (čl. 19 st. 6), a čl. 20 st. 1 dopušta instituciji da je uprkos tome objavi; st. 2 navodi 'neovlašteno korištenje javnih fondova' kao jedan od osnova. Čl. 11 st. 3 zakona o javnim nabavkama zabranjuje otkrivanje bilo koje informacije o ocjeni trećem licu dok rezultat ne bude saopćen. Prednost: isti rang; zakon o slobodi pristupa informacijama (2023) opći je i kasniji od zakona o javnim nabavkama (39/14), koji je poseban; izmjene 59/22 (kojima je u čl. 11 samo dodan st. 6) i 50/24 nisu dirale st. 3. Dvojbe: (1) lex specialis može prevagnuti u korist zakona o javnim nabavkama; (2) čl. 2 st. 2 isključuje iz primjene akta samo informacije koje se čuvaju kao tajne prema 'posebnim propisima kojima se uređuje oblast tajnih podataka', a ovaj zakon to nije; kada bi se ta odredba tumačila tako da obuhvata svaku zakonsku obavezu čuvanja tajnosti, sukob ovog para bio bi riješen; (3) zabrana je kratkog trajanja: prestaje kada odluka stigne do učesnika. Odlučeno u MH-1557: vidjeti rejected_reason.",
+  "rejected_reason": "Riješeno pravilom lex posterior, dokazano u Leanu (MH-1557): BihLaw.Findings.Bih2115.settled, uz not_genuine. Dvije norme su prema svom tekstu u sukobu (collide), ali je zakon o slobodi pristupa informacijama iz 2023. kasniji akt istog pravnog poretka i ranga, a zabrana iz zakona o javnim nabavkama (čl. 11 st. 3, iz 2014.) nije uže pravilo: ona zabranjuje i otkrivanje koje niko nije zatražio i otkrivanje koje nikakav javni interes ne opravdava, dok čl. 20 st. 1 zahtijeva zahtjev za pristup, utvrđen izuzetak i pretežniji javni interes. Ako čl. 20 st. 1 otklanja samo izuzetak 'propisan ovim zakonom', on ne daje dozvolu kada drugi zakon zabranjuje otkrivanje, i ništa nije u sukobu (not_genuine_if_own_exceptions_only). Od toga koje je od ovih tumačenja ispravno zavisi smije li se informacija objaviti; to je pitanje tumačenja. Sukob bi bio stvaran samo ako se pravilo o tajnosti uzme kao posebno s obzirom na svoj predmet i poredi samo u okviru zahtjeva koje obuhvata čl. 20 st. 1 (conflict_if_compared_by_subject); time se uslovi iz čl. 20 st. 1 upisuju u drugi zakon. Pristup je isti kao u BIH-1764 i BIH-2112.",
+  "open_terms.0.decided_by": "institucija koja odlučuje o zahtjevu, uz preispitivanje od strane vijeća za žalbe i suda",
+  "open_terms.0.why": "čl. 20 st. 2 navodi okolnosti koje treba odvagnuti, a ne mjerilo"
+ }
+}

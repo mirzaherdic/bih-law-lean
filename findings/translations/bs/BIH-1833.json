@@ -1,0 +1,27 @@
+{
+ "id": "BIH-1833",
+ "source": {
+  "title": "f152486577717535",
+  "explanation": "6497c2e4c81718a6",
+  "defect.domain.0": "9545fe2b1ab4c8af",
+  "defect.situation.0": "69a809e43f59a6e9",
+  "defect.searched.0": "27cc2505618d67c6",
+  "defect.searched.1": "37d26d626e3cb2ae",
+  "defect.searched.2": "53d9ec45e42ed9f1",
+  "defect.searched.3": "adf29c46f3bd5789",
+  "defect.searched.4": "28bee66754511499",
+  "defect.not_discretion.0": "bfe842349b1ad547"
+ },
+ "text": {
+  "title": "Novčana kazna za težu povredu dužnosti federalnog policijskog službenika čiji bodovi, kada im se doda petina bodova iz proteklih pet godina, padaju između dva reda tabele (npr. 9,2): tabela daje sankcije samo za 'od 5 do 9' i 'od 10 do 14' bodova (FBiH Zakon o policijskim službenicima čl. 112 st. 3, 6, 7)",
+  "explanation": "Pronađeno u MH-1019 čitanjem; federalni pandan nalaza BIH-0920 (HNK), BIH-0811 (ŽZH), BIH-1624 (USK), BIH-0686 (Tuzlanski) i BIH-0602 (Posavski), na istom modelu teksta. Tekst: nema službenog prečišćenog teksta; corpus/ sadrži 27/05 s primijenjenim 70/08, 44/11 i 13/18 (meta.json). U čl. 112 ispravljena je samo donja granica trećeg reda (70/08 čl. 23: 'od 14' u 'od 15'), čime je otklonjeno preklapanje među cijelim brojevima, a decimalne vrijednosti su ostale neobuhvaćene; čl. 107 st. 2 primjenjuje se kako je izmijenjen sa 70/08. Zbir s decimalnim dijelom koji pada između dva reda (od 9,2 do 9,8; od 14,2 do 14,8; od 19,2 do 19,8; od 24,2 do 24,8) nema svoj red. Mreža pragova to nije obuhvatila: zbir je izračunata vrijednost (nepodržano u unosu threshold_grid u zapisu). Dvojba: komisija može zaokružiti zbir, ili podzakonski akt iz čl. 105 st. 4 može propisivati kako se to čini; čitalac može redove tumačiti i kao 'od 5 do ispod 10'. Prema tekstu kako je napisan, nijedan raspon novčane kazne se ne primjenjuje. Ozbiljnost je niska: radi se o službeniku s ranijim lakšim povredama blizu granice reda.",
+  "defect.domain.0": "novčane kazne i prestanak radnog odnosa za teže povrede dužnosti, koji se 'izriču se prema sljedećoj tabeli' prema bodovima: redovi 'od 5 do 9', 'od 10 do 14', 'od 15 do 19', 'od 20 do 24' i 'od 25 ili više', svaki s najmanjom i najvećom sankcijom",
+  "defect.situation.0": "Policijski službenik učini težu povredu iz čl. 107 st. 1 tač. 1 (5 bodova, čl. 107 st. 2). U proteklih pet godina službeniku je izrečena sankcija za povredu iz tač. 12 (20 bodova) i, unutar posljednje dvije godine, za lakšu povredu (1 bod, čl. 112 st. 7). Prema čl. 112 st. 6, raniji bodovi (21) se sabiraju, množe sa 0,2 i dodaju: 5 + 4,2 = 9,2 boda. Disciplinska komisija odluči izreći novčanu kaznu (st. 2 tač. a). Tabela jedan red završava sa 9, a sljedeći počinje sa 10, pa ne daje ni najmanju ni najveću novčanu kaznu. Isto vrijedi između 14 i 15, 19 i 20, 24 i 25 bodova; decimalne vrijednosti nastaju samo od lakših povreda (teže nose višekratnike broja pet).",
+  "defect.searched.0": "ZPS čl. 105–118 (disciplinska odgovornost: povrede i njihovi bodovi, čl. 106, 107; sankcije čl. 112 st. 1–11; postupak čl. 108–111, 113–118)",
+  "defect.searched.1": "čl. 112 st. 4, 5, 8, 9 i 10 (dalje sankcije prema bodovima ili djelima: nijedna ne daje iznos novčane kazne)",
+  "defect.searched.2": "FBiH Zakon o unutrašnjim poslovima (čl. 87 st. 2 upućuje nazad na ovaj zakon; čl. 88–94 uređuju samo direktora)",
+  "defect.searched.3": "FBiH Zakon o plaćama i naknadama policijskih službenika i FBiH Zakon o radu (ništa o iznosu disciplinske novčane kazne prema bodovima)",
+  "defect.searched.4": "podzakonski akt ministra o disciplinskom postupku (čl. 105 st. 4) nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Tabela određuje raspon sankcije prema bodovima ('izriču se prema sljedećoj tabeli'), a zakon ne daje pravilo o zaokruživanju; komisija bira unutar reda, a ne sam red. Njeno ovlaštenje da izrekne drugu sankciju iz st. 2 ne predstavlja ishod za novčanu kaznu koju je odabrala, a nijedno supsidijarno pravilo ne daje iznos novčane kazne."
+ }
+}

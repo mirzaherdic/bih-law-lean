@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1977",
+ "source": {
+  "title": "48625aa6b61d3750",
+  "explanation": "aa305ea0af6a1b01",
+  "rejected_reason": "9a7ca8c45cb780d3"
+ },
+ "text": {
+  "title": "Rođenje izvan zdravstvene ustanove: prijava u roku od 15 dana (FBiH Pravilnik o obrascima prijave rođenja djeteta čl. 6 st. 1) naspram prijave u roku od 30 dana (Zakon o matičnim knjigama čl. 14 st. 1)",
+  "explanation": "Dijete je rođeno kod kuće bez prisustva ljekara ili babice, a otac prijavi rođenje 20. dana. Prema zakonu, on je prijavu podnio na vrijeme (30 dana za rođenja izvan ustanove); prema pravilniku, kasni pet dana. Dvojbe: (1) primaoci se mogu razlikovati: pravilnik govori o prijavi zdravstvenoj ustanovi, zakon ne kaže kome se prijavljuje, a čl. 13 i 15 zakona upućuju na matičara; dva roka su možda zamišljena kao faze (15 dana za roditelja, zatim 15 dana za ljekara da popuni obrazac, čl. 5 st. 4 pravilnika), koje zajedno čine 30 dana; (2) otac koji prijavi u roku od 15 dana ispunjava oba roka, pa je sukob između slobode koju zakon ostavlja i kraće obaveze; (3) pravilnik ne navodi nikakvu posljedicu kašnjenja; uputstvo o vođenju matičnih knjiga (tač. 72 st. 5) traži rješenje tek nakon 30 dana. Pronađeno u MH-1072 (documentation/leads/mh-1072-registers-bylaws.md).",
+  "rejected_reason": "Dva koraka, a ne jedna prijava, dokazano u Leanu (MH-1423): BihLaw.Findings.Bih1977.not_genuine (no_collision). Rok od 15 dana iz pravilnika odnosi se na obavještavanje zdravstvene ustanove o rođenju 'radi izdavanja prijave o rođenju djeteta' (pravilnik čl. 5 st. 4), što je korak koji prethodi prijavi. Prijava iz zakona je obrazac koji se zatim izdaje i na osnovu kojeg matičar vrši upis (zakon čl. 13 st. 1, čl. 15 st. 1; pravilnik čl. 2 st. 1, čl. 7 st. 1), a rok od 30 dana iz zakona odnosi se na tu prijavu: tek nakon njegovog isteka za upis je potrebno rješenje (zakon čl. 49; uputstvo 51/13 tač. 72 st. 5). Rok od 15 dana za oca i 15 dana za ljekara koji popunjava obrazac (pravilnik čl. 5 st. 4) čine 30 dana iz zakona (stages_fit). Zakon ne određuje rok za obavještavanje ustanove, pa ne dozvoljava ništa što pravilnik zabranjuje, a čl. 79 st. 2 određuje da ministar propisuje 'postupak' prijave izvan ustanove. Kada bi obavještavanje ustanove samo po sebi bilo prijava iz čl. 14, a rok od 30 dana značio slobodu da se s prijavom čeka, to dvoje bi bilo u sukobu (conflict_if_one_report)."
+ }
+}

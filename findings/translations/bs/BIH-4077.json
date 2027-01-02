@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4077",
+ "source": {
+  "title": "4fbecec8cc9714c8",
+  "explanation": "2866e83c1e530650",
+  "open_terms.0.decided_by": "1ec496b4b7e7ea9e",
+  "open_terms.0.why": "9fefc8a64e7268be"
+ },
+ "text": {
+  "title": "Laboratorijska i druga dijagnostika koju privatna praksa naručuje za osigurano dijete ili osobu stariju od 65 godina: plaća je pacijent (Brčko Zakon o zdravstvenoj zaštiti čl. 146 st. 3) naspram plaćanja iz sredstava obaveznog zdravstvenog osiguranja (čl. 8 st. 4)",
+  "explanation": "Situacija: osigurana osoba starija od 65 godina ima za izabranog porodičnog doktora doktora u privatnoj praksi koji radi na osnovu ugovora s Fondom (zakon to predviđa: čl. 144, 149 st. 1 tač. a). Laboratorijske pretrage potrebne za dijagnozu praksa obezbjeđuje tako što ih obavlja najbliža zdravstvena ustanova na osnovu ugovora iz čl. 146 st. 1; i ta ustanova ima ugovor s Fondom. Prema čl. 146 st. 3 troškove snosi pacijent, bez izuzetka, a pacijent je svako lice, 'osigurano ili neosigurano' (čl. 2 tač. h). Prema čl. 8 st. 4 zdravstvena zaštita grupa iz st. 2, ako je obuhvaćena obaveznim osiguranjem, obezbjeđuje se iz sredstava osiguranja u skladu sa zakonom o osiguranju; taj zakon nalaže da Fond plaća davaoce usluga s kojima ima ugovor (čl. 17) i oslobađa osobe starije od 65 godina ličnog učešća (čl. 82 st. 3). Dokazano u MH-3550 (BihLaw.Findings.Bih4077.conflict) uz dvije hipoteze o jednom otvorenom pojmu: obavezno osiguranje obuhvata te pretrage i bolničko liječenje te osobe (druga samo pokazuje da čl. 8 st. 4 uređuje i drugu zaštitu). Zakon o osiguranju ubraja dijagnostiku u primarnu zdravstvenu zaštitu (čl. 2 tač. 5), ali osnovni paket, odnosno plan i program koji ga zamjenjuje (čl. 22), nije u corpus/. Uslovi se ukrštaju (čl. 146 obuhvata i neosigurane; čl. 8 svu obuhvaćenu zaštitu), radi se o istom aktu i istom rangu, a nijedna odredba ne određuje njihov međusobni odnos. Tumačenja koja bi otklonila sukob, a koja tekst ne navodi, svako s kontrolnim teoremom: (1) sam čl. 146 st. 3 kaže da te usluge nisu obuhvaćene osiguranjem (no_collision_if_not_covered); (2) čl. 146 je namijenjen samo za prakse koje nemaju ugovor s Fondom (no_collision_if_direct_payers_only); (3) čl. 146 st. 3 kaže samo da praksa koja upućuje ne plaća, čime se ne dira u obavezu osiguravača (no_collision_if_practice_only_freed).",
+  "open_terms.0.decided_by": "Fond zdravstvenog osiguranja, koji utvrđuje osnovni paket uz odobrenje Skupštine, ili, do tada, plan i program Odjela za zdravstvo (Zakon o zdravstvenom osiguranju čl. 22)",
+  "open_terms.0.why": "zakon prepušta utvrđivanje liste obuhvaćenih usluga tim aktima, koji nisu u korpusu"
+ }
+}

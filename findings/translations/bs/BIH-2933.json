@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2933",
+ "source": {
+  "title": "4b23847442cbdb55",
+  "explanation": "6cc159e23512b192",
+  "rejected_reason": "724ee378a3005a2f",
+  "defect.situation.0": "7290adcd2321c659",
+  "defect.why_impossible.0": "002199c612216a1a"
+ },
+ "text": {
+  "title": "Trofejno hladno oružje u Kantonu Sarajevo: vlasnik mora priložiti uvjerenje da je onesposobljeno, a koje nijedna ovlaštena radionica ne smije dati (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 34 st. 3, čl. 59 st. 1, čl. 5 st. 1 tač. a item 14)",
+  "explanation": "Ko: osoba koja dobije djedovu sablju kao uspomenu. Hladno oružje koje se čuva kao uspomena jeste trofejno oružje (čl. 5) i time kategorija C (čl. 6 st. 1 tač. d item 4), koje se mora prijaviti u roku od osam dana uz uvjerenje da je onesposobljeno. Definicija traži onesposobljavanje samo za vatreno i zračno oružje, pa sablja nikada nije onesposobljena. Radionice iz čl. 58 smiju preuzeti samo oružje s važećom ispravom; hladno oružje je nema (za kategoriju D nije potrebna), a potvrda o prijavi dobija se tek nakon prijave. Dakle, uvjerenje se ne može na zakonit način pribaviti na vrijeme. Dvojbe: (1) 'ovlaštena organizacija' iz čl. 34 st. 3 može biti neko drugo tijelo, a ne radionice iz čl. 58; (2) uvjerenje se može tražiti samo tamo gdje definicija traži onesposobljavanje, dakle ne za hladno oružje, što bi riješilo sukob: dokazati ovo tumačenje kao kontrolu; (3) hladno oružje koje se čuva kao uspomena moglo bi se tretirati kao obično oružje kategorije D (item 3), ali posebna klasa ima prednost. Bosansko-podrinjski zakon izuzima hladno oružje iz kategorije C (čl. 6 tač. c item 5).",
+  "rejected_reason": "Dokazano u Leanu (MH-2046): BihLaw.Findings.Bih2933.not_impossible. Potvrdom iz čl. 34 st. 3 dokazuje se da je oružje onesposobljeno (čl. 59 st. 2: izdaje se nakon što je posao obavljen). Definicija trofejnog oružja (čl. 5 st. 1 tač. a tačka 14) traži onesposobljavanje samo za vatreno i zračno oružje; hladno oružje je trofej zato što se čuva kao uspomena. Dakle, za sablju ne postoji ništa što bi potvrda mogla dokazati, a st. 3 je traži tamo gdje zakon traži onesposobljavanje; ako se tako tumači, svaki trofej može se prijaviti onako kako čl. 34 to želi. Ta podjela je svojstvena upravo ovom zakonu: zakoni Tuzlanskog (čl. 3 st. 1 tač. m) i Unsko-sanskog kantona (čl. 2 st. 1 tač. 14) traže da se i hladni trofeji onesposobe. Ovo je zaključak izveden iz definicije; sam st. 3 ne pravi nikakvu razliku među vrstama trofeja. Po njegovom doslovnom značenju, njemu se za sablju ne bi moglo udovoljiti bez isprave, a takvu sablju nijedna radionica ne smije preuzeti (kontrola: impossible_if_literal).",
+  "defect.situation.0": "Sablja koja se čuva kao porodična uspomena, nikada onesposobljena i bez ikakve isprave, nabavljena je i mora se prijaviti u roku od osam dana.",
+  "defect.why_impossible.0": "Uvjerenje da je onesposobljena može doći samo od ovlaštene radionice, koja smije preuzeti samo oružje s važećom ispravom (čl. 59 st. 1); prva isprava za ovo oružje jeste potvrda o prijavi, koja se izdaje nakon prijave uz koju se mora priložiti ono drugo uvjerenje."
+ }
+}

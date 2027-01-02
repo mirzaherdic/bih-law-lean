@@ -1,0 +1,17 @@
+{
+ "id": "BIH-4177",
+ "source": {
+  "title": "fdc94fb699076bd5",
+  "explanation": "6a56f27f09a6ea39",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "3b231e7e2c348efb",
+  "defect.reading.0": "78deb9d4543a9ddc"
+ },
+ "text": {
+  "title": "Ko je slabog imovnog stanja u zakonu o pravnoj pomoći Zeničko-dobojskog kantona: onaj ko nema prihoda ili ne može snositi troškove bez štete po nužno izdržavanje (čl. 4 st. 1 tač. c) naspram onoga ko je ispod granice prihoda računate prema prosječnoj neto plaći i nema imovine podobne za izvršenje (čl. 15 st. 2)",
+  "explanation": "Samo kandidat, nije formalizovan. Zapis: documentation/leads/mh-2946-legal-aid-cantons.md. Ko: podnosilac zahtjeva bez ikakvog prihoda koji nešto posjeduje ili živi u domaćinstvu neznatno iznad granice. Čl. 15 st. 1 daje pravo na pomoć onome ko je slabog imovnog stanja, a propis dvaput kaže ko je to, svaki put 'u ovom zakonu' ili 'po odredbama ovog Zakona'. Prva definicija ima dvije alternative; prva od njih ('nema prihoda') je obična činjenica, a ne otvoreni pojam, pa se dvije definicije razilaze bez ijednog otvorenog pojma: lice bez prihoda koje posjeduje stan podoban za izvršenje slabog je imovnog stanja po čl. 4, a nije po čl. 15 st. 2. Dvojbe: (1) moguće je da je čl. 15 st. 2 zamišljen kao tačno mjerilo opće definicije (lex specialis unutar akta); nijedna odredba to ne kaže. MH-2951 je tako protumačio dva srodna zakona i ništa nije zabilježio; MH-2948 je zabilježio taj par (BIH-4028 do 4030), čijoj općoj definiciji nedostaje alternativa 'nema prihoda'. (2) 'Lice koje nema prihoda ili …' može se čitati zajedno s ostatkom rečenice ('nema sredstava … bez štete'), tako da je nepostojanje prihoda samo najočitiji slučaj potrebe; riječ 'ili' govori protiv toga. scripts/corpus/definitions.py ne navodi ovaj par; pronađen je čitanjem.",
+  "defect.failure.0": "unsatisfiable",
+  "defect.why.0": "Lice bez ikakvog prihoda, samo u domaćinstvu, koje posjeduje drugi stan koji se može prodati u izvršnom postupku: slabog je imovnog stanja po čl. 4 st. 1 tač. c ('nema prihoda'), a nije po čl. 15 st. 2, koji traži i da nema imovine podobne za izvršenje. Nijedno značenje pojma nije u skladu s obje odredbe.",
+  "defect.reading.0": "'Nema prihoda ili … nema sredstava' tumači se kao dvije alternative, od kojih je svaka dovoljna sama za sebe. Obje definicije tumače se kao potpune ('smatra se'), za cijeli akt, a ne jedna kao smjernica za drugu."
+ }
+}

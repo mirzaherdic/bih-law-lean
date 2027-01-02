@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2111",
+ "source": {
+  "title": "89d4aa7aa16651ae",
+  "explanation": "d0e258ae9ca642b1",
+  "rejected_reason": "0578ef58d1dad9f5",
+  "defect.situation.0": "b1ec2a981e71e33b",
+  "defect.why_impossible.0": "8a0b18cb07161fb7"
+ },
+ "text": {
+  "title": "Državna institucija koja drži međunarodnu informaciju čiji nije vlasnik, a ne drži je nijedna druga institucija: mora u roku od osam dana ustupiti zahtjev instituciji koja drži informaciju (državni Zakon o slobodi pristupa informacijama čl. 23 st. 7), iako je sama jedini posjednik",
+  "explanation": "Nađeno u MH-1278. Adresat: državna institucija koja primi zahtjev. Situacija: građanin od ministarstva traži neklasificirani izvještaj koji mu je dostavila međunarodna organizacija; nijedna druga državna institucija nema taj izvještaj. Prema čl. 5 tač. i vlasnik međunarodne informacije je strani organ, pa ministarstvo 'nije vlasnik informacije' i čl. 23 st. 7 obavezuje ga da u roku od osam dana ustupi zahtjev instituciji BiH koja drži informaciju. Jedina institucija koja je drži jeste samo ministarstvo, a zahtjev se ne može ustupiti samom sebi. Nijedna institucija BiH nije ni vlasnik te informacije, pa čl. 23 st. 1 ne određuje nikoga ko bi odlučio. Isto se dešava s dokumentom koji je instituciji dao organ entiteta ili privatno lice. Dvojbe: (1) glavna: st. 7 možda je namijenjen samo instituciji koja ne drži informaciju, a čl. 25 st. 1 tada obavezuje posjednika da odluči; ali uslov iz st. 7 je vlasništvo, a ne posjed, a st. 8 pokazuje da akt to dvoje razdvaja; (2) ako se posjednik smatra vlasnikom, definicija iz čl. 5 tač. i ne primjenjuje se; (3) klasificirane informacije uređene su st. 9 i zakonom o klasificiranim informacijama i izostavljene su. Odlučeno u MH-1556: vidjeti rejected_reason.",
+  "rejected_reason": "Obaveza se može ispuniti, što je dokazano u Leanu (MH-1556): BihLaw.Findings.Bih2111.not_defect. Čl. 23 st. 7 primaoca opisuje putem odnosa, kao instituciju koja drži informaciju, i propisuje da novi rok počinje kada druga institucija primi zahtjev. On upućuje zahtjev dalje tamo gdje se informacija nalazi, pa se ustupanje duguje kada je drži druga institucija (keeps_cases). Jedini posjednik nema kome poslati zahtjev, a opća obaveza odlučivanja iz čl. 25 st. 1 ostaje. BIH-2023 na isti način tumači obavezu prema primaocu opisanom putem odnosa. Tekst nema izuzetak za jedinog posjednika: ako se čita bez tog odnosa, obaveza se ne bi mogla ispuniti (impossible_if_unconditional). To što čl. 23 st. 1 kao onoga ko odlučuje navodi vlasnika, a niko u BiH nije vlasnik međunarodne informacije, jeste nomotehnički nedostatak izvan ove tvrdnje.",
+  "defect.situation.0": "Institucija BiH primi zahtjev za neklasificiranu međunarodnu informaciju koju drži ona, a ne drži je nijedna druga institucija BiH; vlasnik je strani organ od kojeg informacija potječe.",
+  "defect.why_impossible.0": "Zahtjev se mora ustupiti instituciji BiH koja drži informaciju. Jedina takva je institucija koja ga mora ustupiti, pa ne postoji niko kome se zahtjev može ustupiti."
+ }
+}

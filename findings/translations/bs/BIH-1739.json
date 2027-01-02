@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1739",
+ "source": {
+  "title": "456bf9a1fadfd908",
+  "explanation": "540c2c47a23df5ec",
+  "rejected_reason": "1186375d03b33581"
+ },
+ "text": {
+  "title": "Matičar koji ne da podatke za obnavljanje matičnih knjiga: novčana kazna od 200–2.500 KM kao odgovorno lice (FBiH Zakon o matičnim knjigama čl. 74 st. 1 tač. 14) naspram 50–300 KM kao službeno lice (čl. 75 st. 1 tač. 11)",
+  "explanation": "Matičar ima ispravu potrebnu za obnavljanje uništene matične knjige i ne preda je. Prema čl. 74 st. 2 matičar je 'odgovorno lice' i kažnjava se novčanom kaznom od 200–2.500 KM; matičar je također i 'službeno lice organa uprave' i kažnjava se novčanom kaznom od 50–300 KM za isto propuštanje iste obaveze (čl. 70 st. 3). Iznos od 100 KM dozvoljen je prema čl. 75, a zabranjen prema čl. 74, dok je s iznosom od 1.000 KM obrnuto. Dvojbe: (1) novčana kazna od 200–300 KM zadovoljava obje odredbe (kao u BIH-1688); (2) odgovorno lice može se tumačiti kao posebna kategorija, čime bi čl. 75 ostao za druga službena lica; (3) MH-1161 ispituje da li zakon o prekršajima rješava takve parove. Tekst: 37/12 s 80/14 primijenjen u korpusu (nema službenog prečišćenog teksta); stavovi se broje prema položaju. Pronađeno u MH-971 (documentation/leads/mh-971-travel-documents-jmb-registers.md).",
+  "rejected_reason": "Riješeno na osnovu lex specialis unutar akta, dokazano u Leanu (MH-1271): BihLaw.Findings.Bih1739.not_genuine (registrar_settled, more_specific). Obje tačke kažnjavaju jednu povredu čl. 70 st. 3 koju čini jedno lice, tako da postoji jedan prekršaj i rasponi su za matičara u sukobu (collide; test: docs/method/conflicts.md, MH-1161). Međutim, čl. 75 obuhvata svakog građanina ili službeno lice organa uprave, dok čl. 74 st. 2 izdvaja matičara (i rukovodioca organa) koji nisu izvršili obaveze iz vlastite nadležnosti. Svaki matičar je takvo službeno lice (čl. 9 st. 1 'službena lica sa posebnim ovlaštenjem'), a za čl. 75 ostaju druga službena lica. Dakle, čl. 74 je strogo uži i ima prednost: 200–2.500 KM za matičara, 50–300 KM za druga službena lica i građane. Lica iz čl. 74 st. 2 porede se jedno po jedno (MH-1247); rezultat je isti za cijeli spisak ako se načelnik računa kao službeno lice organa (not_genuine_whole_list)."
+ }
+}

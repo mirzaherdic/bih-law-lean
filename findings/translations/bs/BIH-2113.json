@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2113",
+ "source": {
+  "title": "ff98e66198384d47",
+  "explanation": "842d7909980c24fb",
+  "rejected_reason": "a8b0398d6899a710",
+  "open_terms.0.decided_by": "d319c0fd48a1e4b4",
+  "open_terms.0.why": "b46732dfbd53d070"
+ },
+ "text": {
+  "title": "Informacija iz postupka azila: može se objaviti uprkos zaštiti privatnosti kada to opravdava javni interes (državni Zakon o slobodi pristupa informacijama čl. 20 st. 1, u vezi s čl. 19 st. 2) naspram toga da je povjerljiva i da se ne otkriva trećim licima bez pristanka lica (državni Zakon o azilu čl. 17 st. 1)",
+  "explanation": "Pronađeno u MH-1278. Adresat: Ministarstvo sigurnosti, koje vodi postupak azila. Situacija: novinar traži informaciju iz postupka jednog tražioca azila, koji ne daje pristanak; slučaj ukazuje na zanemarivanje dužnosti, a ministarstvo utvrdi da javni interes preteže. Privatnost je izuzetak prema zakonu o slobodi pristupa informacijama (čl. 19 st. 2), a čl. 20 st. 1 dozvoljava instituciji da informaciju objavi uprkos tom izuzetku. Čl. 17 st. 1 zakona o azilu čini informaciju povjerljivom i zabranjuje njeno otkrivanje trećem licu bez pristanka lica. Prednost: isti rang; zakon o slobodi pristupa informacijama je kasniji (2023) i opći, a zakon o azilu poseban (2016). Dvojbe: (1) lex specialis može odlučiti u korist zakona o azilu; (2) čl. 2 st. 2 izuzima iz akta samo informacije koje se čuvaju kao tajne prema 'posebnim propisima kojima se uređuje oblast tajnih podataka', a ovaj zakon to nije; ako bi se ta odredba tumačila tako da obuhvata svaku zakonsku obavezu čuvanja tajnosti, ovaj par bio bi riješen; (3) čl. 6 st. 4 i čl. 19 st. 2 zakona o slobodi pristupa informacijama obavezuju instituciju na primjenu zakona o ličnim podacima, koji nije u korpusu i koji može sam po sebi zabranjivati objavljivanje; (4) čl. 2 st. 1 isključuje samo stranke u postupku, a ne novinara. Odlučeno u MH-1556: vidjeti rejected_reason.",
+  "rejected_reason": "Riješeno primjenom pravila lex posterior, dokazano u Leanu (MH-1556): BihLaw.Findings.Bih2113.settled, uz not_genuine. Dvije norme su u sukobu prema svom tekstu (collide), ali je zakon o slobodi pristupa informacijama iz 2023. kasniji zakon istog pravnog poretka i ranga, a povjerljivost iz zakona o azilu nije uže pravilo: ono zabranjuje i otkrivanje koje niko nije zatražio i otkrivanje koje nijedan javni interes ne opravdava, dok čl. 20 st. 1 zahtijeva zahtjev, utvrđen izuzetak i pretežniji javni interes. Zakon o zaštiti ličnih podataka, na koji upućuju oba zakona (čl. 19 st. 2; čl. 17 st. 3 zakona o azilu), nije u korpusu i može sam po sebi zabranjivati objavljivanje; to bi bio drugi par. Ako čl. 20 st. 1 otklanja samo izuzetak 'propisan ovim zakonom', on ne daje dozvolu kada drugi zakon zabranjuje otkrivanje i ništa nije u sukobu (not_genuine_if_own_exceptions_only). Od toga koje je od ovih tumačenja ispravno zavisi da li se informacija smije objaviti; to je pitanje tumačenja. Sukob bi bio stvaran samo ako se pravilo o tajnosti uzme kao posebno s obzirom na svoj predmet i uporedi samo među zahtjevima koje čl. 20 st. 1 obuhvata (conflict_if_compared_by_subject); time se uslovi iz čl. 20 st. 1 upisuju u drugi zakon. Slijedi se linija iz BIH-1764.",
+  "open_terms.0.decided_by": "institucija koja odlučuje o zahtjevu, uz preispitivanje od strane vijeća za žalbe i suda",
+  "open_terms.0.why": "čl. 20 st. 2 navodi okolnosti koje treba odvagati, a ne mjerilo"
+ }
+}

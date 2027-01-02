@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2169",
+ "source": {
+  "title": "72c7d016236605ad",
+  "explanation": "09d0b46f3d191c98",
+  "defect.condition.0": "b7f0df04caf519a6",
+  "defect.why_unsatisfiable.0": "a15312f8b5c41351"
+ },
+ "text": {
+  "title": "Zabrana sudske opomene za vojne osobe 'za krivična djela protiv oružanih snaga Federacije' (Krivični zakon FBiH čl. 61 st. 5): glava s tim krivičnim djelima brisana je sa 42/10",
+  "explanation": "Čl. 61 st. 5 isključuje sudsku opomenu za jednu grupu krivičnih djela: ona protiv oružanih snaga Federacije, što je tačan naziv glave XXXIII ovog zakona (čl. 399 do 418). 42/10 čl. 69 brisao je tu glavu, a čl. 1 istog zakona odredio je da je 'vojna osoba' pripadnik Oružanih snaga BiH. Krivično djelo mora biti propisano zakonom (čl. 21), pa zabrani nije preostao nijedan slučaj primjene. Dokazano u MH-1604 uz ovo tumačenje: 'krivična djela protiv …' imenuje glavu, kao u čl. 13 st. 1 tač. a) ('iz glave XV (Krivična djela protiv ustavnog poretka Federacije)'), čl. 43a st. 4 i čl. 49 st. 2; prije 42/10 pravilo je imalo slučajeve primjene (`live_in_2003`). Dvojbe: (1) ako te riječi znače bilo koje krivično djelo čiji su objekt oružane snage, mogao bi se računati čl. 155 (predaja vojnih snaga neprijatelju), a uslovi bi mogli biti ispunjeni (`live_by_object`); zabrana ni tada ne bi ništa promijenila, jer se djelo iz čl. 155 kažnjava sa najmanje tri godine, odnosno od jedne do deset godina, a opomena je moguća samo do jedne godine, odnosno tri (čl. 61 st. 1 i 2); (2) uz isto to tumačenje računalo bi se i krivično djelo iz drugog zakona Federacije (čl. 14 st. 1): u corpus/ nema nijednog, ali tamo nisu svi zakoni; (3) na krivično djelo učinjeno prije 42/10 primjenjuje se zakon iz tog vremena, osim ako je kasniji zakon blaži (čl. 5), pa zabrana i dalje može biti od značaja kao dio starog zakona, a ne ovog; (4) praktični učinak je nikakav. Tekst: corpus/fbih/krivicni-zakon-federacije-bosne-i-hercegovine. Zapis: documentation/leads/mh-1305-criminal-law-general-part.md. Nezavisna provjera (MH-1943, `BihLaw.Findings.Bih2169CrossCheck.defect`): drugi modul, napisan bez prvog, samostalno je došao do istog tumačenja (te riječi su naslov glave XXXIII) i dokazuje isto mrtvo pravilo s ista tri uslova: vojna osoba (čl. 2 st. 4), krivično djelo iz čl. 399 do 418, krivično djelo propisano zakonom (čl. 21); oba modula pokazuju da je pravilo imalo slučajeve primjene prije 42/10. Razlika: tumačenje prema objektu (`live_by_object`) postoji samo u prvom; gore navedene dvojbe o njemu ostaju i odnose se na tumačenje koje nijedna od dvije sesije ne prihvata.",
+  "defect.condition.0": "za krivična djela protiv oružanih snaga Federacije",
+  "defect.why_unsatisfiable.0": "te riječi imenuju glavu XXXIII ('Krivična djela protiv oružanih snaga Federacije', čl. 399 do 418), čije je članove brisao 42/10 čl. 69, a krivično djelo je samo djelo propisano zakonom (čl. 21)"
+ }
+}

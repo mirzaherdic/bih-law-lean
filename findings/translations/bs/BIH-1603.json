@@ -1,0 +1,17 @@
+{
+ "id": "BIH-1603",
+ "source": {
+  "title": "ad2ab3ae3e32f32f",
+  "explanation": "7fe2adcb2a51420a",
+  "rejected_reason": "91de67d03a98f708",
+  "defect.situation.0": "b19c1dd21a85808f",
+  "defect.why_impossible.0": "9373918f2a3319ec"
+ },
+ "text": {
+  "title": "Program i plan aktivnosti za planski dokument: izrađuje ih nosilac pripreme prije donošenja odluke o pristupanju izradi dokumenta (FBiH Uredba o jedinstvenoj metodologiji za izradu planskih dokumenata čl. 5), a nosilac se određuje tek tom odlukom (čl. 3)",
+  "explanation": "Pronađeno u MH-849 (documentation/leads/mh-849-planning-methodology-decree.md). Onaj ko ima obavezu nastaje tek s odlukom prije koje se obaveza mora izvršiti. Situacija: općina nema propis kojim se imenuje stalni nosilac pripreme, pa će ga njeno vijeće imenovati u odluci o pristupanju izradi regulacionog plana, što je slučaj koji predviđa USK Zakon o prostornom uređenju i građenju čl. 47 st. 4 ('utvrđuje se općinskim propisom, odnosno odlukom o pristupanju izradi planskog dokumenta'). Do tada nema nosioca koji bi mogao izraditi program. Dvojbe: (1) kada zakon unaprijed određuje nosioca (FBiH zakon čl. 24 st. 2: Ministarstvo; većina kantonalnih zakona za kantonalne planove), poznati nosilac može djelovati ranije; (2) 'nosioc pripreme' u čl. 5 može se tumačiti kao tijelo koje će biti imenovano.",
+  "rejected_reason": "Obaveza se može izvršiti, što je dokazano u Leanu (MH-1170): BihLaw.Findings.Bih1603.meetable (¬ ImpossibleDuty). Čl. 5 traži da program bude izrađen prije odluke i da njegov izrađivač bude nosilac pripreme, tijelo koje se imenuje odlukom (čl. 3; zakon čl. 23 st. 2 tač. 8). Nijedna pročitana odredba ne sprečava vijeće da imenuje tijelo koje je pripremilo program: općinska služba ga izradi, a odluka zatim imenuje tu službu. Kada zakon ili općinski propis unaprijed određuje nosioca (zakon čl. 24 st. 2; USK čl. 47 st. 4), to tijelo ga izrađuje. Kada bi čl. 5 obavezivao samo tijelo koje već jeste nosilac, ne bi obavezivao nikoga u situaciji kandidata, a mogao bi se izvršiti u svim ostalim slučajevima (meetable_if_binds_only_holder). Nemoguć je samo ako uređuje svaki plan i uz to traži da izrađivač već ima taj status u trenutku izrade programa (impossible_if_status_needed_before); čl. 5 imenuje izrađivača i ne kaže od kada on mora biti imenovan.",
+  "defect.situation.0": "općinsko vijeće će imenovati nosioca pripreme tek u svojoj odluci o pristupanju izradi regulacionog plana, jer ga nijedan propis ne imenuje unaprijed",
+  "defect.why_impossible.0": "program mora izraditi nosilac prije odluke, a prije odluke niko nije nosilac"
+ }
+}

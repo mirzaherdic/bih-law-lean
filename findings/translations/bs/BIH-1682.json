@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1682",
+ "source": {
+  "title": "004d5292c5733134",
+  "explanation": "4b7203968c4b7768",
+  "rejected_reason": "8981f658d58c68d0"
+ },
+ "text": {
+  "title": "Dijete mlađe od dvije godine prevoženo na prednjem sjedištu bez sjedalice iz čl. 34a: novčana kazna od 400–1.000 KM (državni Zakon o osnovama sigurnosti saobraćaja na putevima čl. 234a st. 1 tač. 3a, čl. 34 st. 3) naspram novčane kazne od 40 KM (čl. 238 st. 1 tač. 1b, čl. 34a st. 1)",
+  "explanation": "Vozač prevozi dijete staro godinu dana na prednjem sjedištu za putnika bez dječije sjedalice. Izuzetak iz čl. 34a st. 1 nije ispunjen, pa je čl. 34 st. 3 prekršen i čl. 234a st. 1 tač. 3a propisuje 400–1.000 KM; dijete se istovremeno prevozi i suprotno čl. 34a st. 1, za što čl. 238 st. 1 tač. 1b propisuje fiksnih 40 KM. Dvojba: čl. 34a st. 1 je izuzetak kojim se daje dozvola, pa se prevoženje djeteta izvan njegovih uslova može tumačiti samo kao kršenje čl. 34 st. 3, čime bi čl. 238 st. 1 tač. 1b ostao za zadnje sjedište (čl. 34a st. 2 i 3). Raspon se tumači kao granica za sud ili službenika koji izdaje nalog, kao u BIH-0096 i BIH-0274. Dvojba zajednička ovim parovima: prema općem zakonu o prekršajima jedna radnja može predstavljati dva prekršaja, a novčane kazne se tada utvrđuju za svaki i spajaju u jednu (FBiH Zakon o prekršajima čl. 24); MH-1161 ispituje da li to rješava takve parove. Tekst: nezvanični prečišćeni tekst Parlamentarne skupštine (juli 2026). Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1247): BihLaw.Findings.Bih1682.not_genuine (no_collision). Čl. 34a st. 1 je izuzetak od čl. 34 st. 3 ('Izuzetno od člana 34. stav (3) … može prevoziti … ako'): njegova prva rečenica daje dozvolu, a vozač koji postupa izvan njenih uslova krši čl. 34 st. 3 (čl. 234a st. 1 tač. 3a, 400–1.000 KM). Ono što sam čl. 34a st. 1 naređuje jeste da dijete u sjedalici bude vezano; kršenje te obaveze, uz ispunjen izuzetak, kažnjava se po čl. 238 st. 1 tač. 1b (40 KM), kao i kršenja st. 2 i 3 na zadnjem sjedištu. Te dvije tačke nikada se ne primjenjuju na isto dijete. Prema drugom tumačenju (čl. 172 st. 8 obavezuje vozača da zaštiti djecu 'u skladu s članom 34a', pa se svako dijete mlađe od dvije godine izvan tih uslova prevozi suprotno čl. 34a) tačke su u sukobu (collide_other), ali je to pravilo strogo uže, mlađi od dvije godine naspram mlađeg od dvanaest, i lex specialis rješava sukob u korist 40 KM (settled_other, not_genuine_other). Ni po jednom tumačenju nema stvarnog sukoba. Činjenica da bi se po drugom tumačenju opasniji slučaj kažnjavao blaže nego prevoženje petogodišnjaka na tom mjestu govori u prilog prvom."
+ }
+}

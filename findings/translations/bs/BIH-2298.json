@@ -1,0 +1,25 @@
+{
+ "id": "BIH-2298",
+ "source": {
+  "title": "68c09b2efc670941",
+  "explanation": "ad84a7936fb0cecf",
+  "defect.domain.0": "345dae94e50bfee6",
+  "defect.situation.0": "69b094924934da94",
+  "defect.searched.0": "b2a0dca956ff3dbf",
+  "defect.searched.1": "ea8e894a9f852f17",
+  "defect.searched.2": "0b4546eafcbbdc8c",
+  "defect.searched.3": "592263bab8ebe16a",
+  "defect.not_discretion.0": "f7c4f861b0226c30"
+ },
+ "text": {
+  "title": "Izjednačen najveći broj glasova dva kandidata za općinskog načelnika (zakon FBiH 19/08 čl. 4 st. 2): ni taj zakon ni Izborni zakon BiH ne kažu ko je izabran",
+  "explanation": "Pronađeno u MH-1394 (documentation/leads/mh-1394-municipal-mayors.md). Samo kandidat (praznina je vrsta koja može biti samo kandidat). Isti nedostatak za načelnike kao BIH-0533 za Predsjedništvo BiH i predsjednika RS; taj nalaz ne pretražuje načelnike niti ovaj zakon. U maloj općini potpuno izjednačen rezultat manje je nevjerovatan nego na tim izborima. Dvojbe: (1) podzakonski akti Komisije, koji nisu bili u korpusu kada je ovo pronađeno, ne rješavaju to pitanje: uputstvo o dodjeli mandata (32/26, čl. 3) nalaže žrijeb samo za identične količnike i za mjesta rezervisana za konstitutivne narode i Ostale, i ne navodi nijedno pravilo o načelnicima (MH-2928); (2) čitalac može po analogiji primijeniti čl. 13.5 st. 3; (3) statut općine mogao bi to riješiti (Izborni zakon čl. 13.7 navodi statut), što nije provjereno ni za jednu općinu.",
+  "defect.domain.0": "izbor općinskih načelnika u Federaciji, za koji čl. 1 kaže da ga akt uređuje ('uređuje se izbor … načelnika općina')",
+  "defect.situation.0": "Nakon što prebrojavanja i ponovna brojanja postanu konačna, dva vodeća kandidata za načelnika općine imaju potpuno isti broj važećih glasova. Čl. 4 st. 2 bira 'onaj kandidat koji je dobio najveći broj glasova'; dva kandidata dijele najveći broj, a općina ima jednog načelnika.",
+  "defect.searched.0": "19/08 u cijelosti (13 članova)",
+  "defect.searched.1": "Izborni zakon BiH, po riječima za žrijeb, jednake i identične glasove (žrijeb, isti broj glasova, identični količnici): čl. 9.8 st. 1, 9.12g st. 3, 9.15, 9.17, 10.7 st. 1, 11.7 st. 1, 13.5 st. 3, 13.14 st. 15, svaki za vlastitu dodjelu; pročitani čl. 13.7 (načelnici), 2.9, 5.29, 5.30 (rezultati i ponovna brojanja) i poglavlje 14 (ponovljeni, odgođeni i prijevremeni izbori)",
+  "defect.searched.2": "Ustav FBiH čl. VI.3 i VI.5; 49/06 čl. 12 do 15",
+  "defect.searched.3": "podzakonski akti Centralne izborne komisije u corpus/ (2026-12-29), po riječima za žrijeb i jednake glasove (žrijeb, isti broj glas, jednak broj, identičn- količ-), i Uputstvo o dodjeli i prestanku mandata (Službeni glasnik BiH 32/26) u cijelosti: njegov čl. 3 nalaže žrijeb za identične količnike pri dodjeli mandata i za popunjavanje mjesta rezervisanih za konstitutivne narode i Ostale; njegov naslov navodi čl. 9.8, 9.12 st. 3, 9.7, 11.7, 13.5, 13.14 st. 10 i 15, 19.6 i 9.15 st. 2 te poglavlja 10 B i 11A izbornog zakona, ne i čl. 13.7 niti bilo koje drugo pravilo o načelnicima; nijedan podzakonski akt nema pravilo za jednak broj glasova na većinskim izborima",
+  "defect.not_discretion.0": "Nijednom organu nije dat izbor između dva kandidata s jednakim brojem glasova. Komisija utvrđuje i potvrđuje rezultate (Izborni zakon čl. 2.9, 5.29) i donosi propise za provođenje zakona, što nije ovlaštenje da odabere pobjednika. Svako pravilo o žrijebu vezano je za vlastitu dodjelu: čl. 13.5 st. 3 za jednake količnike pri raspodjeli mjesta u vijeću, čl. 13.14 st. 15 za liste manjina. Za ponovljene ili odgođene izbore potrebno je poništenje ili neodržano glasanje."
+ }
+}

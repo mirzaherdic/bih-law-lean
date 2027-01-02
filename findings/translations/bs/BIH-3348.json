@@ -1,0 +1,19 @@
+{
+ "id": "BIH-3348",
+ "source": {
+  "title": "33725d17614b3af3",
+  "explanation": "54abf3962f7e584f",
+  "rejected_reason": "7fc569373315e1f3",
+  "defect.failure.0": "c5792ba9c0a0ebcf",
+  "defect.why.0": "eb63d11bc272625d",
+  "defect.reading.0": "47523ec5bc58da57"
+ },
+ "text": {
+  "title": "'Javna priredba' u posavskom zakonu o javnim priredbama: priredba organizirana u skladu sa zakonom (čl. 2 st. 1 tač. a) naspram okupljanja radi prihoda za koje su potrebne mjere osiguranja (čl. 4 st. 1)",
+  "explanation": "Ko: organizator koncerta radi dobiti koji je održan uprkos zabrani. Prema čl. 4 st. 1 koncert je 'javna priredba'; prema čl. 2 st. 1 tač. a nije, jer nije organiziran u skladu sa zakonom. Novčana kazna iz čl. 18 st. 1 tač. c propisana je za 'javnu priredbu' održanu uprkos zabrani: prema prvoj definiciji takva priredba ne postoji i kazna ne pogađa nikoga. Nijedna od definicija nije ograničena na određeni član. Dvojba: 'u skladu s ovim zakonom' može značiti samo 'na koju se ovaj zakon primjenjuje'; tada prva definicija ne kaže ništa samostalno i nema nedostatka. Pronađeno pomoću scripts/corpus/definitions.py (same_scope) i pročitano. Zapis: documentation/leads/mh-2036-public-gatherings.md.",
+  "rejected_reason": "Dokazano u Leanu (MH-2852): BihLaw.Findings.Bih3348.governed_satisfiable (i governed_determined). Prema tumačenju kandidata, po kojem je 'sukladno ovom Zakonu' uslov sadržan u pojmu, definicije nemaju značenje (condition_unsatisfiable: koncert radi dobiti održan uprkos zabrani). Međutim, zakon te riječi ne koristi kao uslov. On priredbu održanu protivno njegovim pravilima naziva 'javna priredba' svugdje gdje takvu priredbu uređuje: priredba koja nije blagovremeno prijavljena zabranjuje se (čl. 8 st. 1 tač. a), priredba koja nije prijavljena ili je zabranjena prekida se (čl. 14 st. 2 tač. e), a novčanom kaznom kažnjava se onaj ko 'održi javnu priredbu koja je zabranjena rješenjem Policijske stanice' (čl. 18 st. 1 tač. c); kada bi uslov bio sadržan u pojmu, ova pravila ne bi pogađala nikoga (breach_empty). A tamo gdje zakon misli samo na priredbe koje ga poštuju, to i kaže uz sam pojam (čl. 13 st. 2: 'ometanje ili onemogućavanje održavanja javne priredbe koja se održava sukladno odredbama ovog Zakona'), riječima koje inače ne bi ništa dodavale (clause_idle). Dakle, čl. 2 imenuje priredbe koje ovaj zakon uređuje, a čl. 4 st. 1 kaže koje su to: jedno značenje. Ovo je zaključak izveden iz načina na koji sam zakon koristi pojam, a ne iz neke njegove odredbe. Isti odgovor vrijedi za tri kantona s ovim riječima (BIH-3346, 3347, 3348).",
+  "defect.failure.0": "neispunjivo",
+  "defect.why.0": "Koncert radi dobiti za koji su potrebne mjere osiguranja i koji je održan uprkos zabrani jeste 'javna priredba' prema drugoj definiciji, a nije prema prvoj; nijedno značenje pojma ne zadovoljava obje.",
+  "defect.reading.0": "'Organizirana u skladu s ovim zakonom' tumači se prema samim riječima: organizator je ispunio obaveze iz zakona. Prema širem tumačenju, po kojem je to priredba koju zakon uređuje, nema nedostatka; prvom tumačenju u prilog govori jasno značenje riječi, a drugom to što bi novčane kazne inače ostale bez ikakve primjene."
+ }
+}

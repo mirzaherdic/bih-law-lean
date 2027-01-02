@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3932",
+ "source": {
+  "title": "43ab6d213bbf37e0",
+  "explanation": "369b419c78d122ec",
+  "rejected_reason": "137268a7ccd62ae5"
+ },
+ "text": {
+  "title": "Udruženje koje u ime lica čiji su podaci zloupotrijebljeni podnosi njegovu tužbu sudu: dozvoljeno (državni Zakon o zaštiti ličnih podataka čl. 111 u vezi sa čl. 110) naspram udruženje nije među onima koji mogu biti punomoćnik stranke (brčanski Zakon o parničnom postupku čl. 50 st. 1)",
+  "explanation": "Na koga se odnosi: na fizičko lice koje tuži kontrolora, na udruženje koje je to lice ovlastilo i na sud. Državni zakon daje licu pravo da ovlasti neprofitno tijelo ili udruženje da u njegovo ime ostvaruje pravo na sudsku zaštitu protiv kontrolora i zahtijeva naknadu štete. Procesni zakon navodi ko može zastupati fizičko lice: advokat, advokatsko društvo, službenici pravne pomoći, bračni ili vanbračni drug, srodnici. Udruženje nije na tom popisu, pa ga sud odbija. Zakoni pripadaju različitim pravnim porecima, pa kasnije i posebno državno pravilo ne potiskuje drugo. Dvojbe: (1) prema čl. 110 st. 2 postupak se vodi po zakonima o parničnom postupku, što se može tumačiti kao da preuzima i njihovo pravilo o punomoćnicima; udruženje bi tada moglo postupati samo preko advokata kojeg angažuje i ništa nije u sukobu. (2) 'Punomoćnik može biti' tumači se kao zatvoren popis. Odredbe o kolektivnim tužbama odnose se na tužbe koje udruženje podnosi u svoje ime, što je drugo pitanje. Nije upoređivano: zakon o parničnom postupku RS, koji nije u korpusu; državni zakon o postupku pred Sudom BiH (čl. 241) pripada istom pravnom poretku, u kojem kasnije posebno pravilo rješava odnos tog para. Nađeno u MH-108 (documentation/leads/mh-108-data-protection.md).",
+  "rejected_reason": "Sam procesni zakon ustupa, što je dokazano u Leanu (MH-109): BihLaw.Findings.Bih3932.not_genuine (settled). Njegov čl. 1 primjenjuje njegova pravila 'ako posebnim zakonom nije drugačije propisano', a čl. 111 državnog zakona o zaštiti podataka za ove tužbe propisuje drugačije: lice može ovlastiti neprofitno tijelo ili udruženje da postupa za njega. Čl. 110 st. 2 državnog zakona upućuje na procesni zakon, dakle i na njegov čl. 1. Popis iz čl. 50 st. 1 ostaje za sve druge tužbe i punomoćnike (list_kept). To da čl. 1 obuhvata i poseban zakon države zaključak je izveden iz njegovih otvorenih riječi; bez toga bi sukob bio stvaran (conflict_without_clause). Kada bi čl. 110 st. 2 umjesto toga preuzimao popis, također ništa ne bi bilo u sukobu (no_collision_if_list_taken_over)."
+ }
+}

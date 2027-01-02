@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3553",
+ "source": {
+  "title": "87a94eaa7c65cd30",
+  "explanation": "b360d8f5372b60cc",
+  "rejected_reason": "b67c547d7033f245"
+ },
+ "text": {
+  "title": "Izbor potpredsjednika Ustavnog suda BiH: iz reda svih sudija (Pravila Ustavnog suda čl. 86 st. 2) naspram pravila za predsjednika, iz reda sudija koje su izabrali parlamenti entiteta (čl. 86 st. 6 u vezi s čl. 83 st. 1)",
+  "explanation": "Adresat: Sud na plenarnoj sjednici na kojoj bira svoje potpredsjednike. Primjer: sudija kojeg je imenovao predsjednik Evropskog suda za ljudska prava predložen je za jednog od tri potpredsjednika. St. 2 to dozvoljava: potpredsjednik se bira 'iz reda svih sudija'. St. 6 primjenjuje čl. 83 na potpredsjednike bez ikakvog ograničenja, a prema čl. 83 st. 1 ta funkcija se naizmjenično dodjeljuje sudijama koje su izabrali parlamenti entiteta, što tog sudiju isključuje. Prednost: nije propisana nikakva; oba stava nalaze se u istom članu i imaju iste slučajeve primjene. Dvojba: st. 2 je stav napisan upravo za krug kandidata za potpredsjednike, pa se st. 6 prirodno tumači tako da preuzima samo ostatak čl. 83 (tajno glasanje, smjenu naroda između mandata, drugi krug), a čl. 12 st. 1 ('dva potpredsjednika iz reda sudija koje su izabrali … entitetā') to potkrepljuje, jer bi bio suvišan da svi potpredsjednici dolaze iz reda tih sudija. Prema tom tumačenju ništa nije u sukobu; u st. 6 ne stoji 'shodno'. Tekst: Pravila iz prečišćenog teksta službenog glasila 94/14 s 47/23 i 41/24, koji projekat primjenjuje; Ustav iz bosanskog teksta Ustavnog suda, koji je prijevod (engleski izvornik nije u korpusu). Pronađeno u MH-2346 (documentation/leads/mh-2346-courts-of-bih.md).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-2437): BihLaw.Findings.Bih3553.no_conflict. Čl. 86 st. 6 tumači se tako da preuzima čl. 83 bez njegovog kruga sudija, za koji čl. 86 ima vlastito pravilo u st. 2. Kada bi se preuzeo u cijelosti, st. 6 ostavio bi st. 2 bez učinka: izraz 'svih sudija' ne bi dodao nikoga (paragraph2_idle). Čl. 12 st. 1 saglasan je s tim, jer izdvaja 'dva potpredsjednika iz reda sudija koje su izabrali nadležni zakonodavni organi entitetā', što ne bi ništa značilo kada bi sva trojica bila iz njihovog reda. St. 6 zadržava smjenjivanje među narodima i drugi krug glasanja. Ovo je zaključak izveden iz članova, jer st. 6 ne kaže 'shodno'; da se preuzima u cijelosti, bio bi u sukobu (kontrola conflict_if_whole)."
+ }
+}

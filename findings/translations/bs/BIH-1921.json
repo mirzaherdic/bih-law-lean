@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1921",
+ "source": {
+  "title": "738947fdd47e6bec",
+  "explanation": "27c38c2db177af61",
+  "rejected_reason": "72b53a344abc5b64"
+ },
+ "text": {
+  "title": "Pismeno dostavljeno pogrešnom organu u Zapadnohercegovačkom kantonu: ne zavodi se u knjige evidencije (FBiH Pravilnik o kancelarijskom poslovanju čl. 26 st. 3) naspram upisuje se u knjige za otpremanje pošte (Pravilnik o uredskom poslovanju čl. 43 st. 2)",
+  "explanation": "Ko: pisarnica koja dalje šalje akt naslovljen na drugi organ. Federalni pravilnik takve akte ne uvodi u 'knjige evidencije', a čl. 6 st. 3 među njih ubraja i knjige za otpremanje pošte; prema kantonalnom pravilniku oni se upisuju upravo u te knjige. Primjer: općina otvori pismo namijenjeno sudu i pošalje ga sudu poštom. Oba pravilnika obavezuju: federalni pravilnik u čl. 1 obuhvata kantonalne organe te općinske i gradske službe, a kantonalni u čl. 1 upravu kantona, gradova i općina. Prednost: to su pravilnici dvaju pravnih poredaka, pa ne odlučuje ni to koji je kasniji ni to koji je posebniji; da li federalni ministar uopće može propisivati uredsko poslovanje za kantonalne organe jeste dvojba iz BIH-1455, a ona se javlja i ovdje. Dvojbe: (1) 'ne zavode se u knjige evidencije' može se tumačiti tako da se odnosi na evidencije u kojima se otvaraju predmeti (čl. 29), a ne na otpremne knjige; sam federalni pravilnik otprema poštu putem svojih otpremnih knjiga (čl. 74, 75), što podupire to tumačenje i otklonilo bi sukob. Zapis: documentation/leads/mh-1385-office-work-rulebooks.md.",
+  "rejected_reason": "Pravila govore o različitim knjigama, što je dokazano u Leanu (MH-1398): BihLaw.Findings.Bih1921.not_genuine. 'Zavođenje' je izraz koji federalni pravilnik koristi za evidentiranje primljenog akta (glava VII, čl. 29 st. 1); u otpremne knjige akti se 'upisuju se' (čl. 74 st. 2). Rečenica koja prethodi citiranoj predviđa da se isti akt pošalje 'kurirom ili putem pošte', a to su dva načina otpreme koji imaju vlastite knjige (čl. 74, 75). Dakle, pismeno ne dobija broj u evidencijama i upisuje se kao izlazna pošta, što i traži kantonalni čl. 43 st. 2. Čl. 6 st. 3 zaista ubraja otpremne knjige među pomoćne 'knjige evidencija'; ako bi čl. 26 st. 3 obuhvatao i njih, postojao bi sukob (conflict_if_all_books), ali bi tada federalni pravilnik bio u suprotnosti i s vlastitim čl. 74 st. 2 (wide_reading_contradicts_74)."
+ }
+}

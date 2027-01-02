@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2551",
+ "source": {
+  "title": "64d82254825335bd",
+  "explanation": "1c63fbf374701708",
+  "rejected_reason": "4b8c7ef0f6008fa9",
+  "defect.situation.0": "7a86c9811ed2bd9c",
+  "defect.why_impossible.0": "c512128523641ac6"
+ },
+ "text": {
+  "title": "Namještenik koji umre izvan posla i za čiju smrt poslodavac sazna tek kasnije: odjava najkasnije na dan prestanka rada (zakon FBiH o jedinstvenom sistemu doprinosa čl. 14 st. 1)",
+  "explanation": "Ko: poslodavac radnika koji umre izvan posla. Čl. 14 st. 1 računa rok do samog tog dana, bez ijedne riječi o saznanju za događaj, dok st. 2 za druge prijave daje sedam dana od promjene. Zakašnjela odjava je zaseban prekršaj, od 5.000 do 100.000 KM (čl. 30 st. 1 tač. 3). Isti oblik kao kod BIH-2140 i BIH-1993. Provedbeni pravilnik (73/09, čl. 19 st. 1) zadržava isti dan, 'najkasnije sa danom prestanka osnova za osiguranje'. Dvojbe za sesiju potvrđivanja: (1) obaveza prijavljivanja može se tumačiti tako da pretpostavlja saznanje, pa ne uređuje smrt za koju se ne zna; tada nalaz treba odbaciti; (2) da je za odjavu potrebno saznanje o smrti činjenica je iz stvarnog svijeta, koja nije navedena u tekstu; (3) 'prestanak rada' može značiti posljednji odrađeni dan, koji za radnika na odsustvu pada još ranije i nikome ne pomaže. Za prekršaj je potrebna krivnja (Zakon o prekršajima čl. 2), pa je praktični učinak mali. Ostali načini prestanka ugovora (otkaz, sporazum, istek određenog vremena) poznati su na sam dan i nisu obuhvaćeni. Tekst: zakoni u corpus/ (primjerci Porezne uprave, Vlade i Parlamenta s unesenim izmjenama), a ne stranice službenog glasila. Zapis: documentation/leads/mh-1553-contributions-system-law.md.",
+  "rejected_reason": "Obaveza se može ispuniti kad god se primjenjuje, što je dokazano u Leanu (MH-1895): BihLaw.Findings.Bih2551.not_defect (¬ ImpossibleDuty), prema tumačenju da obaveza prijavljivanja prestanka rada namještenika pretpostavlja da je poslodavac za njega znao ili morao znati tog dana. Isti slučaj kao BIH-2140 i jednako odlučen; ovdje sam član nema riječi o saznanju, pa je tumačenje zaključak izveden iz toga šta prijavljivanje jeste, potkrijepljen Zakonom o prekršajima čl. 2 st. 2 i 3 (nema prekršaja bez krivnje). Doslovno čitan, čl. 14 st. 1 obuhvata i smrt za koju se sazna kasnije, ali nijedna odredba ni tada ne čini odjavu nemogućom: zakon i pravilnik (73/09 čl. 18 st. 2, 19 st. 1) traže obrazac JS3100, koji se može podnijeti i elektronski, a ne traže nikakav dokument o smrti. BIH-1993 se razlikuje: tamo propisani obrazac mora sadržavati nalaz koji još ne postoji. Neznanje nije isto što i nepostojanje zakonitog načina da se obaveza ispuni (BIH-0931). Obaveza je nemoguća samo ako uređuje prestanke za koje se ne zna i ako se saznanje doda kao uslov ispunjenja (impossible_if_unknown_governed). Formulacija ostaje loša: st. 1 nema nijedne riječi o saznanju za događaj, a sedam dana iz st. 2 ne primjenjuje se na namještenike.",
+  "defect.situation.0": "Radnik na godišnjem odmoru umre kod kuće u subotu navečer. Porodica obavijesti poslodavca u ponedjeljak. Ugovor o radu prestao je smrću (Zakon o radu čl. 94 tač. a).",
+  "defect.why_impossible.0": "Rok za odjavu je najkasnije na dan kada je osiguraniku prestao rad, to jest u subotu. U subotu poslodavac nije znao za smrt i nije imao šta prijaviti; od ponedjeljka je svaka odjava zakašnjela."
+ }
+}

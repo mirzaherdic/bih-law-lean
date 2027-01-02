@@ -54,8 +54,8 @@
       c.hidden = !ok;
       if (ok) shown++;
     });
-    count.textContent = shown === total ? total + " of " + total + " findings"
-                                        : shown + " of " + total + " findings match";
+    count.textContent = document.body.getAttribute(shown === total ? "data-count-all" : "data-count-match")
+      .replace("{shown}", shown).split("{total}").join(total);
     empty.hidden = shown > 0;
     if (updateUrl) writeUrl(s);
   }

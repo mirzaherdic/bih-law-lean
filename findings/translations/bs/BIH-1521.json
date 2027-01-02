@@ -1,0 +1,27 @@
+{
+ "id": "BIH-1521",
+ "source": {
+  "title": "af378b03bfaa0710",
+  "explanation": "106103c6f754535d",
+  "defect.domain.0": "36a1d2c08cfe5b92",
+  "defect.situation.0": "c0fb7872978dde6d",
+  "defect.searched.0": "4bcddd8cdf1bde24",
+  "defect.searched.1": "e3301bf0724c8cdf",
+  "defect.searched.2": "5855a3c83219c545",
+  "defect.searched.3": "c02842799f1be840",
+  "defect.searched.4": "303483babcef8939",
+  "defect.not_discretion.0": "3a92eefd6d9c76a8"
+ },
+ "text": {
+  "title": "Koeficijent sekretara Skupštine i Vlade Bosansko-podrinjskog kantona koji ostaju do isteka mandata: navedeni su kao imenovana lica s pravom na plaću (BPK Zakon o plaćama i naknadama u organima vlasti čl. 2 tač. d, 7 st. 1), a od 5/24 izostavljeni su iz tabele koeficijenata (čl. 11)",
+  "explanation": "Pronađeno u MH-1031. Akt 5/24 čl. 1 izbacio je sekretara Skupštine i sekretara Vlade iz tabele u čl. 11, a izmjena zakona o državnoj službi u istom broju učinila je ta radna mjesta mjestima za državne službenike. Međutim, ona je već imenovane ostavila na tim mjestima do isteka njihovih mandata (Zakon o državnoj službi čl. 75a st. 1), a zakon o plaćama ih i dalje navodi među imenovanim licima (čl. 2 d)) koja imaju pravo na plaću (čl. 7 st. 1). Osnovna plaća je osnovica x bod x koeficijent platnog razreda (čl. 6 st. 1), a od 1. 1. 2025 nijedna tabela ne daje koeficijent imenovanom sekretaru. Dvojbe: (1) čl. 20 st. 1, razred I, 'Sekretar organa državne službe' (6,20) možda je namijenjen njima: čl. 2 e) ubraja stručne službe organa izvršne i zakonodavne vlasti među organe državne službe. Ali čl. 20 odnosi se na državne službenike, a sama Vlada i Skupština nisu obuhvaćene čl. 2 e). (2) Rješenja donesena prije 2025 možda jednostavno nastavljaju važiti, iako 5/24 nema takvo pravilo za plaću. (3) Praznina prestaje istekom mandata onih koji su na funkciji; korpus ne pokazuje kada.",
+  "defect.domain.0": "plaće imenovanih lica, među kojima akt navodi sekretara Skupštine i sekretara Vlade",
+  "defect.situation.0": "sekretar Vlade ili Skupštine, imenovan prije 5/24, koji ostaje na radnom mjestu do isteka mandata (Zakon o državnoj službi čl. 75a st. 1), nakon 1. 1. 2025",
+  "defect.searched.0": "BPK zakon o plaćama čl. 1–52, a posebno tabele iz čl. 9, 10, 11, 20 i 21; čl. 41 odnosi se samo na naknade",
+  "defect.searched.1": "5/24 čl. 1–3, onako kako ih navode bilješke uz korpus",
+  "defect.searched.2": "BPK Zakon o državnoj službi čl. 9–12, 22, 48, 75, 75a",
+  "defect.searched.3": "FBiH 45/10 čl. 20 (razred I) i 60: nalaže kantonu da propiše koeficijente, a ne daje nijedan za kantonalno radno mjesto",
+  "defect.searched.4": "FBiH Zakon o radu čl. 75: uređivanje plaća prepušta kolektivnim ugovorima, pravilnicima i ugovorima o radu",
+  "defect.not_discretion.0": "zakon sam određuje svaki koeficijent u tabeli i nikome ne daje ovlaštenje da ga odredi; čl. 41 popunjava praznine Glave II samo za naknade; red u tabeli za sekretara organa državne službe odnosi se na državne službenike, a ova lica to nisu dok ne budu primljena u državnu službu prema čl. 75a st. 2"
+ }
+}

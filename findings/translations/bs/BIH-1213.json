@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1213",
+ "source": {
+  "title": "0a674cbe399ac6d0",
+  "explanation": "f5cd6fb340d21270",
+  "rejected_reason": "78ca86bce8f5c0c3"
+ },
+ "text": {
+  "title": "Vanjsko vrednovanje organizatora obrazovanja odraslih u Kantonu Sarajevo svakih pet godina: provodi ga Ministarstvo (Zakon o obrazovanju odraslih čl. 26 st. 1) naspram nezavisnog tijela za akreditaciju (čl. 26 st. 12, st. 3)",
+  "explanation": "Pronađeno u MH-875. Adresati: Ministarstvo i tijelo za akreditaciju. St. 1 daje Ministarstvu vanjsku ocjenu kvaliteta organizatora svakih pet godina; st. 12 i 15 opisuju vanjsko vrednovanje, također jednom u pet godina, i povjeravaju provjeru kriterija i standarda tijelu za akreditaciju, koje st. 3 naziva nezavisnim. Primjer: navršava se peta godina registrovanog organizatora i njegovo vanjsko vrednovanje dospijeva jednom (st. 15): vlastita ocjena Ministarstva udovoljava st. 1, a ne st. 12, dok je s ocjenom tijela obrnuto. Prednost: jedan član, svi stavovi iz 40/15, nijedan nije poseban. Dvojbe: (1) može se reći da Ministarstvo provodi ocjenjivanje putem tijela koje osniva; 'nezavisno' govori protiv toga da se tijelo smatra Ministarstvom; (2) 'ocjena kvaliteta rada' (st. 1) i 'vrednovanje kvaliteta' (st. 12) mogli bi biti dva postupka, oba dospjela svakih pet godina, i tada bi se mogla provesti oba; član ne daje nikakvu naznaku da postoje dva i predviđa trošak samo za jedan (st. 13, 14); (3) organizaciono pravilo s malim učinkom na druge, osim troška koji snosi organizator (st. 14). Tekst: corpus/canton-sarajevo/zakon-o-obrazovanju-odraslih (40/15 s 40/20 primijenjenim u MH-808; nije službeni prečišćeni tekst, meta.json).",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-962): BihLaw.Findings.Bih1213.not_genuine (no_collision). Čl. 26 st. 12 daje tijelu za akreditaciju provjeru kriterija i standarda te preporuku; o ocjeni kaže samo šta ona obuhvata, u pasivu, i ne imenuje nikoga. St. 1 imenuje Ministarstvo za ocjenu, a čl. 34 st. 4 propisuje da ministar odlučuje o akreditaciji programa. U jednom vrednovanju u pet godina (st. 15) tijelo, koje Ministarstvo osniva (st. 3), provjerava i preporučuje, a Ministarstvo na osnovu toga daje ocjenu: oba stava su ispoštovana i tijelo ostaje nezavisno. Oni su u sukobu samo ako se uzme da je provjera cjelokupna ocjena (collide_if_check_is_assessment)."
+ }
+}

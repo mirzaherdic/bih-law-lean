@@ -1,0 +1,21 @@
+{
+ "id": "BIH-2927",
+ "source": {
+  "title": "ec22939adcc7cf75",
+  "explanation": "16b2ab1591cac521",
+  "rejected_reason": "63adad652c3151b0",
+  "open_terms.0.decided_by": "a351371c58b4cc6b",
+  "open_terms.0.why": "b65dca601b14f7d1",
+  "open_terms.1.decided_by": "12aceb710d927641",
+  "open_terms.1.why": "d716a377cf8f55dd"
+ },
+ "text": {
+  "title": "Oružje privremeno oduzeto u Bosansko-podrinjskom kantonu od vlasnika za kojeg je utvrđeno da nije odgovoran: vraća se (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 52 st. 5) naspram trajno se oduzima kada to zahtijeva javna sigurnost (FBiH Zakon o krivičnom postupku čl. 412 st. 1, Zakon o prekršajima čl. 31 st. 4)",
+  "explanation": "Ko: policija, sud i vlasnik registrovanog pištolja. Primjer: vlasnik u psihotičnom stanju prijeti komšiji pištoljem; sud utvrdi da nije bio uračunljiv i da stoga nije kriv. Kantonalni zakon kaže da oduzeto oružje 'će se vratiti vlasniku'. Federalni zakoni nalažu da se ono ipak trajno oduzme kada to zahtijeva javna sigurnost. Prednost: pravni poreci su različiti, pa ne odlučuje ni kasnije ni posebno pravilo; za prekršaje čl. 113 st. 2 Zakona o prekršajima određuje koji se zakon primjenjuje, što se zadržava kao nalaz. Glavna dvojba: čl. 54 kantonalnog zakona kaže da se s oružjem oduzetim u okončanim postupcima postupa onako kako sud odluči; ako on obuhvata ovaj slučaj, čl. 52 st. 5 ostaje za slučajeve bez sudske odluke o oružju i ništa nije u sukobu (nezavisna provjera). Nasuprot tome, čl. 52 st. 5 govori o ishodu istog postupka i nema izuzetka. Policija bi mogla i ponovo oduzeti oružje u upravnom postupku (čl. 50), što ne mijenja obavezu da se ono vrati. 'Interesi opće sigurnosti' je otvoreni pojam koji cijeni sud: dokazu je potreban kao hipoteza. Sarajevski zakon izbjegava sukob (čl. 53 st. 5: kako odluči nadležni organ).",
+  "rejected_reason": "Odlučeno u MH-2684 (BihLaw.Findings.Bih2927.not_genuine : ¬ GenuineConflict, naspram svakog od federalnih zakona). Prema Zakonu o krivičnom postupku čl. 412 st. 1, 2 i Zakonu o prekršajima čl. 31 st. 4, oružje vlasnika koji nije oglašen odgovornim oduzima se samo na jedan način: posebnim rješenjem ('posebno rješenje') suda kojim se postupak okončava. Čl. 54 kantonalnog zakona kaže da se s oružjem oduzetim u pravosnažno okončanim prekršajnim ili krivičnim postupcima postupa 'u skladu s odlukom nadležnog suda' i ne postavlja kao uslov nikakav ishod postupka. Dakle, kada sud oduzme oružje, sam kantonalni zakon nalaže policiji da postupi po rješenju; kada ga ne oduzme, čl. 52 st. 5 nalaže joj da vrati oružje i nijedno federalno pravilo tome se ne protivi. Čl. 52 st. 5 i dalje ima svoju primjenu: u svakom slučaju u kojem sud nije našao razlog za oduzimanje. Ovo je zaključak izveden iz dva člana, a ne izričita odredba: čl. 54 ne kaže 'izuzetno od člana 52.', a čl. 52 st. 5 ne navodi nikakav izuzetak. Tumačenje koje nije prihvaćeno, čl. 52 st. 5 sam za sebe, dokazano je kao nezavisna provjera (conflict_if_alone, conflict_if_alone_misdemeanour): tu je sukob stvaran ako sud utvrdi da javna sigurnost i moral (u prekršajnom postupku: ili moral) zahtijevaju oduzimanje.",
+  "open_terms.0.decided_by": "sudija ili vijeće koje okončava krivični postupak, a po žalbi viši sud",
+  "open_terms.0.why": "zakon ne daje kriterije ni za jedan od ta dva interesa; na tome počiva samo nezavisna provjera conflict_if_alone",
+  "open_terms.1.decided_by": "sud koji okončava prekršajni postupak, a po žalbi kantonalni sud",
+  "open_terms.1.why": "zakon ne daje kriterije ni za jedan od ta dva interesa; na tome počiva samo nezavisna provjera conflict_if_alone_misdemeanour"
+ }
+}

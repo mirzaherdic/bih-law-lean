@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2558",
+ "source": {
+  "title": "8fef409228593715",
+  "explanation": "1240d7a3fba023df",
+  "rejected_reason": "3f568e06b9f185f5"
+ },
+ "text": {
+  "title": "Mjesečni izvještaj o doprinosima koje uplaćuju zavodi, dobrovoljni uplatioci i uplatioci za lica osigurana po drugim osnovama: na dan uplate ili naredni dan (pravilnik FBiH o prijavama za upis u jedinstveni sistem doprinosa čl. 26 st. 2 do 4) naspram roka od sedam dana (zakon FBiH o jedinstvenom sistemu čl. 14 st. 2)",
+  "explanation": "Situacija: penzijski zavod uplati doprinose za zdravstveno osiguranje penzionera 1. juna, a obrazac JS3300 dostavi 4. juna. Zakon ubraja mjesečni izvještaj, i to poimenično JS3300, JS3310 i JS3320 (čl. 3 tačka 15), među prijave iz čl. 12 i 13, za koje čl. 14 st. 2 daje sedam dana; prema pravilniku rok ističe 2. juna. Zakon je viši akt i ima prednost. Dvojbe: (1) sedam dana teče 'od dana nastanka promjene', a uplata teško da je 'promjena'; ako se čl. 14 st. 2 ne može primijeniti na mjesečni izvještaj, ništa nije u sukobu i kandidat treba biti odbačen; (2) zakon dopušta da ministar uredi postupak i 'rokove dostavljanja ličnih podataka' (čl. 16), za šta se može tvrditi da obuhvata i ovo; ali čl. 14 sam utvrđuje granicu, a pravilnik kojim se provodi zakon ne može je mijenjati. Izvještaji o plaćama (čl. 26 st. 1) prepušteni su propisima o porezima i doprinosima i nisu dio nalaza. Tekst: 73/09 sa svojih četrnaest izmjena koje su ručno unesene, iz kopija Porezne uprave, a ne sa stranica službenog glasila. Datoteka s tragovima: documentation/leads/mh-1555-contributions-applications.md.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1898): BihLaw.Findings.Bih2558.not_genuine (no_collision). Čak i ako se uplata uzme kao 'promjena' od koje počinje teći sedam dana iz čl. 14 st. 2 (tumačenje najpovoljnije za kandidata), oba člana obavezuju uplatioca da izvještaj podnese najkasnije do određenog dana, a izvještajem podnesenim na dan uplate ili naredni dan poštuju se oba. Rok za izvršenje obaveze nije dozvola da se on cijeli iskoristi naspram kraćeg roka (BIH-0133, BIH-0845, BIH-1700), i ništa u zakonu ne govori da uplatilac smije čekati. Ako uplata nije 'promjena', čl. 14 st. 2 ne određuje nikakav rok za mjesečni izvještaj i nema se šta porediti. Kada bi sedam dana bilo vrijeme koje zakon daje kao dozvolu, to dvoje bi bilo u sukobu (conflict_if_permission)."
+ }
+}

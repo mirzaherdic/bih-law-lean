@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2583",
+ "source": {
+  "title": "1934fa74bc7c5ff6",
+  "explanation": "f620d4d829860519",
+  "defect.condition.0": "e8c397eb906780b8",
+  "defect.why_unsatisfiable.0": "652509ce5aed8e30"
+ },
+ "text": {
+  "title": "Prava po osnovu invaliditeta lica na izdržavanju kazne za krivično djelo iz čl. 22: uskraćena 'za vrijeme izdržavanja' 'korisniku prava' (zakon FBiH 13/25 čl. 23 st. 1 nakon 36/26), ali ko je osuđen za takvo djelo više nije korisnik prava (čl. 22 st. 1 do 3)",
+  "explanation": "Ko: lice s invaliditetom koje je pravosnažnom presudom osuđeno za krivično djelo iz čl. 22 (napad na ustavni poredak, zločini protiv čovječnosti, ratni zločini) na kaznu od šest mjeseci ili više. Čl. 22 trajno oduzima pravo: takvo lice ne može ostvariti prava iz zakona (st. 1), gubi ranije priznato pravo (st. 2), a pravo prestaje danom pravosnažnosti presude (st. 3). Čl. 23 st. 1 uskraćuje prava 'korisniku prava' s istom osudom, i to samo za vrijeme izdržavanja kazne. Od dana pravosnažnosti presude takvog korisnika nema, pa pravilo nema nijedan slučaj primjene. Prije 36/26 (na snazi od 23. 5. 2026) čl. 23 st. 1 govorio je o kazni za bilo koje krivično djelo i imao je vlastito polje primjene; 36/26 čl. 7 ograničio ga je na 'djela iz člana 22.' i time to polje ispraznio. Nuspojava: osuđenici na izdržavanju kazne za druga krivična djela sada zadržavaju prava. Glavna dvojba za sesiju potvrđivanja: 'korisnik prava' može značiti svako lice koje je bilo korisnik. Tada pravilo ima slučajeve primjene, ali za vrijeme provedeno u zatvoru kaže isto što i čl. 22, a tumačeno a contrario (prava se vraćaju nakon zatvora) sukobljava se s čl. 22 st. 2; evidentirano jednom, kao mrtvo pravilo. Druga dvojba: pravo koje je greškom priznato nakon pravosnažnosti presude, dok se rješenje ne stavi van snage; čl. 22 st. 1 kaže da ga takvo lice ne može imati. Polazni trag iz MH-1547. Tekst: 13/25 sa stranica službenog glasila; 36/26 iz teksta Parlamenta u usvojenom obliku, njegova stranica u službenom glasilu nije pročitana; izmjene je primijenio projekat.",
+  "defect.condition.0": "Korisniku prava, osuđenom pravosnažnom sudskom presudom",
+  "defect.why_unsatisfiable.0": "Pravilo zahtijeva jedno lice koje je korisnik prava i koje je pravosnažno osuđeno za krivično djelo iz čl. 22. Prema čl. 22 st. 1 do 3 tako osuđeno lice ne može imati prava, a ranije priznato pravo prestaje danom pravosnažnosti presude."
+ }
+}

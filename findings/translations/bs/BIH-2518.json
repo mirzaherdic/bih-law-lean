@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2518",
+ "source": {
+  "title": "16f03326d8fa6b30",
+  "explanation": "a6911d5a76623698",
+  "defect.condition.0": "56d15e6b2c2b8765",
+  "defect.why_unsatisfiable.0": "1553dce99551d1c9"
+ },
+ "text": {
+  "title": "Institucije BiH koje se ne finansiraju iz budžeta moraju uskladiti svoje akte o plaćama do 31. decembra 2009. (državni Zakon o plaćama i naknadama u institucijama BiH čl. 61), ali u tom zakonu institucija BiH se po definiciji finansira iz budžeta (čl. 2 tač. a)",
+  "explanation": "Pronađeno u MH-1859. Adresat: državni organ s vlastitim prihodima, naprimjer regulator koji se finansira iz naknada. Primjer: takav organ na dan 31. decembra 2009. Prema čl. 2 a) on nije institucija BiH 'u smislu ovog zakona', pa čl. 61 nema adresata; po vlastitom tekstu čl. 61 napisan je upravo za takve organe. čl. 2 b) definira budžet kao budžet institucija BiH, tako da je 'budžet' u čl. 61 taj isti budžet. Dvojbe: (1) očigledna svrha čl. 61 je da ta riječ ondje ima svoje uobičajeno značenje, i sud bi je tako tumačio; (2) rok je odavno istekao, pa je obaveza bitna samo za organ koji nikada nije postupio po njoj. čl. 1 također ograničava zakon na institucije koje se finansiraju iz budžeta. Tekst: zakon o plaćama je neslužbeni prečišćeni tekst Parlamenta zaključno s 30/25, na koji je projekt primijenio 41/26. Dokazan jednom u Leanu (MH-1878): BihLaw.Findings.Bih2518.defect (DeadRule), pri čemu oba pojma iz čl. 61 imaju značenje iz čl. 2. Kontrolna provjera: ako se 'institucije' uzmu u uobičajenom značenju, kao bilo koji organ države, pravilo ima slučaj primjene (live_in_ordinary_sense); čl. 2 tač. a kaže 'u smislu ovog zakona', a čl. 61 ne sadrži riječi koje od toga odstupaju.",
+  "defect.condition.0": "koje se ne finansiraju iz budžeta",
+  "defect.why_unsatisfiable.0": "čl. 2 a) definira instituciju BiH, za cijeli zakon, kao budžetskog korisnika koji se finansira iz budžeta institucija BiH; nijedna institucija u tom smislu nije takva da se ne finansira iz budžeta"
+ }
+}

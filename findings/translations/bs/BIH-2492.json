@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2492",
+ "source": {
+  "title": "2ef0cdd704c09807",
+  "explanation": "2e452565dd805c5c",
+  "rejected_reason": "d0919bdfbabbee21"
+ },
+ "text": {
+  "title": "Kratkoročni dug Srednjobosanskog kantona za deficit u novčanom toku: otplata u roku od jedne godine (zakon o izvršavanju budžeta SBK za 2026. čl. 42 st. 1) naspram otplate u fiskalnoj godini u kojoj je dug nastao (zakon o dugu FBiH čl. 10 st. 1; zakon o budžetima FBiH čl. 69 st. 2)",
+  "explanation": "Primjer: kanton se 1. oktobra 2026. zadužuje za deficit u novčanom toku, unutar obje gornje granice, a dug otplati 1. juna 2027. Čl. 42 st. 1 kantonalnog zakona daje mu jednu godinu; oba federalna zakona zahtijevaju otplatu do 31. decembra 2026. Zakon o dugu govori o dugu Federacije, kantona, gradova i općina; čl. 71 zakona o budžetima primjenjuje njegov čl. 69 na kantone. Gornje granice (5% i 15%) nisu u sukobu: strožom se ispunjavaju obje. Prednost: čl. 57 kantonalnog zakona i čl. 105 zakona o budžetima upućuju u suprotnim smjerovima; zakoni pripadaju dvama pravnim porecima, pa ni to koji je kasniji ni to koji je posebniji ne odlučuje. Glavna dvojba: 'otplaćuje se u periodu od jedne godine' može se čitati kao najduži rok, unutar kojeg se i dalje primjenjuje federalno pravilo; to je dozvola da se iskoristi cijela godina samo ako se čita samostalno, a kanton koji otplati do 31. decembra ispunjava obje odredbe. Ako 'jedne godine' znači fiskalnu godinu, ništa nije u sukobu. Ranije godine (MH-1863): čl. 42 st. 1 ima iste riječi u zakonima za 2024. i 2025. godinu. Za dug preuzet od 26. juna 2025., kada je stupio na snagu zakon o dugu 45/25, par odredaba je isti. Za dug preuzet prije tog dana sukob se ne tvrdi: zakon o dugu iz 2007. (86/07) nije u corpus/, a čl. 69 st. 2 zakona o budžetima imao je drugačiji tekst dok ga nije zamijenio 6/26, a taj tekst nije pročitan.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1864): BihLaw.Findings.Bih2492.not_genuine. Sva tri člana su obaveze kantona kao zajmoprimca s najdužim rokom i najvišim iznosom. Otplata do 31. decembra godine zaduživanja uvijek je unutar jedne godine od zaduživanja, a iznosom koji je unutar i 5% i 15% poštuju se obje gornje granice, tako da u svakom slučaju jedno ponašanje ispunjava sve njih (compatible). SBK čl. 42 st. 1 kaže 'otplaćuje se', šta kanton mora učiniti, a ne da smije iskoristiti cijelu godinu; tamo gdje isti zakon daje kantonu ovlaštenje, on kaže 'može' (čl. 41 st. 1). Rok za ispunjenje obaveze ne daje pravo na čekanje koje bi kraći rok uskraćivao (kao u BIH-0179). Kontrola: ako bi se čitala kao pravo na cijelu godinu, odredba bi bila u sukobu sa zakonom o dugu za dug otplaćen nakon 31. decembra (clash_if_permission)."
+ }
+}

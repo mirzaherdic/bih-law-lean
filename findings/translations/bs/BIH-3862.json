@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3862",
+ "source": {
+  "title": "edf4caa69f46b9d2",
+  "explanation": "a69e5cc657dc4c84",
+  "rejected_reason": "1fde95cbde512303"
+ },
+ "text": {
+  "title": "Obavještavanje oštećenog da se istraga neće provoditi: u roku od osam dana (RS Zakon o krivičnom postupku čl. 46b st. 1) naspram u roku od tri dana (čl. 224 st. 5)",
+  "explanation": "Ko: tužilac. Primjer: donesena je naredba da se istraga neće provoditi i oštećeni je o tome obaviješten šesti dan: blagovremeno prema čl. 46b st. 1, neblagovremeno prema čl. 224 st. 5. Obje odredbe odnose se na istu naredbu, istog adresata i isto obavještenje, a obje se nalaze u jednom aktu, pa nijedna nije kasnija (čl. 46b dodan je sa 15/21; tri dana iz čl. 224 st. 5 potiču iz 53/12, gdje je to bio st. 4, a 15/21 ga je samo prenumerisao i promijenio kome se podnosi pritužba). Dvojbe: (1) tužilac koji postupi u roku od tri dana poštuje obje odredbe, pa se obaveze mogu ispuniti zajedno i samo je dužina roka navedena dvaput; (2) čl. 224 st. 5 može biti posebno pravilo za naredbu o neprovođenju istrage, dok čl. 46b obuhvata i obustavljenu istragu i odustanak od krivičnog gonjenja; (3) čl. 224 st. 5 možda računa svoja tri dana od nekog drugog trenutka, jer ne navodi nijedan. Tekst: zakon se čita onako kako je usvojen, s izmjenama iz 15/21 primijenjenim u ovom projektu; službeni prečišćeni tekst ne postoji. Pronađeno u MH-96 (documentation/screening/mh-96.json).",
+  "rejected_reason": "Nema sukoba, što je dokazano u Leanu (MH-97): BihLaw.Findings.Bih3862.not_genuine. Obje odredbe nalažu tužiocu da postupi u okviru maksimalnog roka, a kraći rok zadovoljava obje: obavještenje u roku od tri dana od naredbe, s razlozima (čl. 224 st. 5) i poukom o pritužbi (čl. 46b st. 1), poštuje obje u svakoj situaciji, i ako tri dana teku od nekog kasnijeg trenutka, koji čl. 224 ne navodi (met_together). Par bi bio u sukobu samo kada bi čl. 46b davao tužiocu pravo da iskoristi svih osam dana, i tada bi sukob bio stvaran (conflict_if_window_is_a_right); njegove riječi 'дужан је' nalažu, a ne daju ništa. Ono što preostaje jeste redakcijska omaška: dva roka za jedno obavještenje."
+ }
+}

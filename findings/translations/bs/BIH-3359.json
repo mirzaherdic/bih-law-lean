@@ -1,0 +1,13 @@
+{
+ "id": "BIH-3359",
+ "source": {
+  "title": "5c97191040950a48",
+  "explanation": "95e9e4b425f23dd0",
+  "rejected_reason": "6e1f8cb64f6e59f3"
+ },
+ "text": {
+  "title": "Prodaja s cijenom ostavljenom na volju jednoj strani, izvan privrede: kupac duguje cijenu 'kao u slučaju kad cijena nije određena' (čl. 466) naspram ugovor bez određene cijene nema pravnog dejstva (čl. 462 st. 1)",
+  "explanation": "Odbačen (MH-2372), vidjeti razlog. Ko: prodavac i kupac u prodaji koja nije ugovor u privredi (čl. 25 st. 2), na primjer dvije fizičke osobe. Situacija: ugovor ostavlja cijenu na volju prodavcu i ne sadrži druge podatke za nju. Ta odredba ugovora je ništava, a čl. 466 tada prodaju tretira kao prodaju bez određene cijene, koju čl. 462 st. 1 ostavlja bez pravnog dejstva: ne duguje se nikakva cijena. Tekst: ekavsko izdanje jednog tijela Vlade Srbije, a ne stranica službenog glasila (corpus/notes/fbih--obligations.md); prije potvrđivanja uporediti sa službenim glasilom. Obje odredbe nalaze se u istom aktu i, koliko korpus pokazuje, nisu mijenjane od 29/78, tako da nijedna nije kasnija. Isto vrijedi u RS i Brčkom (MH-2350): njihovi tekstovi zakona imaju čl. 466, 462 s istim riječima, tako da ovaj zapis obuhvata i njih. Da se zakon SFRJ primjenjuje u Distriktu kao njegov vlastiti zakon, zaključak je izveden posredno (corpus/sources/brcko.md).",
+  "rejected_reason": "Čl. 466 upućuje na čl. 462 i ne protivrječi mu, što je dokazano u Leanu (MH-2372): BihLaw.Findings.Bih3359.not_genuine. Čl. 466 briše odredbu ugovora koja cijenu ostavlja na volju jednoj strani i kaže da kupac duguje cijenu 'kao u slučaju kad cena nije određena'. Sam ne navodi nikakvu cijenu, a 'Kad cena nije određena' je naslov čl. 462, u istom Odseku. Dakle, kupac duguje ono što kaže čl. 462: redovnu cijenu prodavca ili razumnu cijenu u privredi (st. 2; price_owed_in_economy pokazuje da riječi 'kupac duguje cenu' zadržavaju ovaj slučaj), a izvan privrede ništa, jer ugovor nema pravnog dejstva (st. 1). Kad bi čl. 466 umjesto toga bio zasebno pravilo za jedan slučaj neodređene cijene, bio bi uže pravilo i imao bi prednost (settled_if_special). Samo riječi 'kupac duguje cenu', čitane same, bez upućivanja koje slijedi, u sukobu su s čl. 462 st. 1 (conflict_if_literal). Ovo je zaključak izveden iz riječi i naslova, a ne iz odredbe o prednosti."
+ }
+}

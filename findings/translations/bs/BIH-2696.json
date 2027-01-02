@@ -1,0 +1,23 @@
+{
+ "id": "BIH-2696",
+ "source": {
+  "title": "bd3706b2ac98f129",
+  "explanation": "c07f1ebdc5c04d36",
+  "defect.domain.0": "c5d909042ff248db",
+  "defect.situation.0": "90b20f3d3bfad636",
+  "defect.searched.0": "08f73ccfc7b7176a",
+  "defect.searched.1": "9f341e826e1ddddc",
+  "defect.searched.2": "4ce989026767c779",
+  "defect.not_discretion.0": "e255245f3b7ba08b"
+ },
+ "text": {
+  "title": "Roditelji oženjenog poginulog branioca koji oboje koriste porodičnu invalidninu, a samo jedan od njih ima druge prihode: pravo postoji (FBiH Zakon o pravima branilaca čl. 20 st. 1 tač. 3), ali čl. 22 propisuje iznos samo za slučaj kada oboje imaju prihode ili ih nijedno nema",
+  "explanation": "Čl. 22 razvrstava roditelje oženjenog branioca prema prihodima: jedan roditelj s prihodima 10 % (st. 3), oboje s prihodima 15 % (st. 4), jedan bez prihoda 43 % (st. 5), oboje bez prihoda 50 % (st. 6, 'pod uslovima iz stava (5)'). Kada otac ima penziju, majka nema prihoda, a oboje koriste invalidninu, nijedan stav ne odgovara toj situaciji: 15 % i 50 % su daleko jedno od drugog. Pronađeno pretragom praznina u tabeli fbih-zpb-22. Dvojba: organ može svakog roditelja posmatrati zasebno (10 % i 43 %), ali st. 3 i 5 odnose se na jednog roditelja koji koristi invalidninu, a čl. 24 pretpostavlja jednu invalidninu koja se dijeli na jednake dijelove. Samo kandidat: praznina nema predikat dokaza. Tekst: projekat je sačinio prečišćeni tekst zakona iz 33/04 i svih izmjena do 6/26, i to nije službeni prečišćeni tekst; čl. 22 st. 5 i 6 uzeti su onako kako ih je zamijenio 29/22 čl. 11. Zapis: documentation/leads/mh-1608-veterans-law.md.",
+  "defect.domain.0": "porodična invalidnina roditelja poginulih branilaca, pravo koje čl. 20 daje bez obzira na prihode",
+  "defect.situation.0": "Oba roditelja oženjenog branioca koji ima djecu koriste invalidninu; otac ima penziju, majka nema prihoda.",
+  "defect.searched.0": "zakon o pravima branilaca 33/04 do 6/26, u cijelosti (čl. 12, 17, 20 do 25, 32 do 34, 37, 57, 59)",
+  "defect.searched.1": "pravilnici iz 41/04 (nijedan o porodičnim invalidninama)",
+  "defect.searched.2": "ZUP, koji ne sadrži nijedno pravilo o iznosima",
+  "defect.not_discretion.0": "Iznosi su utvrđeni udjeli od osnovice; nijedna odredba ne dopušta organu da izabere neki od njih. Čl. 59 upućuje na druge propise, od kojih nijedan ne uređuje ovu invalidninu."
+ }
+}

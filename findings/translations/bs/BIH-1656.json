@@ -1,0 +1,13 @@
+{
+ "id": "BIH-1656",
+ "source": {
+  "title": "823bbfa2f6680920",
+  "explanation": "ed8b9a9320c56c19",
+  "rejected_reason": "64c9a33d171469c4"
+ },
+ "text": {
+  "title": "Alarm u WC-u i kupatilu stana za osobe s invaliditetom u Kantonu Sarajevo: na 80 cm (KS Uredba 5/00 Prilog tač. 6.5) naspram na 60 cm (FBiH Uredba o prostornim standardima čl. 18 st. 1 tač. 16, st. 3)",
+  "explanation": "Odbačen u MH-1218 (vidjeti rejected_reason); kandidat kako je zabilježen: Pronađen u MH-1211 (documentation/leads/mh-1211-accessibility-cantons.md). Na koga se odnosi: na investitora koji gradi stan za osobu s invaliditetom u Kantonu Sarajevo. Kantonalna uredba zahtijeva alarmno zvono u kupatilu i WC-u na 80 cm od poda. Federalna uredba, čiji uslovi za WC obuhvataju i WC pristupačnog stana (čl. 18 st. 3 izostavlja samo tačke 1, 3, 19, 20 i 21), postavlja alarm na 60 cm. Zakon Kantona Sarajevo 24/17 čl. 180 zadržava uredbu iz 2000. godine u primjeni, tako da ona ne prestaje važiti samo zbog svoje starosti. Jedan uređaj ne može biti na obje visine. Visina je bitna: alarm je namijenjen osobi koja je pala. Dvojbe: (1) zvono s vrpcom, ili dva prekidača, moglo bi zadovoljiti oba propisa; federalna tačka dozvoljava prekidač na pritisak ili vrpcu; (2) sama kantonalna uredba predviđa 60 cm za javni WC (tačka 1.7), pa se 80 cm možda odnosi na zvono, a ne na njegovu vrpcu; (3) tačka 6.5 svoja pravila naziva 'osnovnim principima za projektovanje', iako ova tačka kaže 'obavezno'.",
+  "rejected_reason": "Oba propisa mogu se ispoštovati, što je dokazano u Leanu (MH-1218): BihLaw.Findings.Bih1656.not_genuine. Dvije visine odnose se na dva dijela jednog uređaja. Federalna tačka određuje visinu na kojoj se alarm aktivira ('s prekidačem na pritisak ili vrpcom za povlačenje, na visini od 60 cm'); kantonalna tačka 6.5 određuje gdje se ugrađuje zvono ('alarmno zvono') i ne govori ništa o prekidaču ili vrpci. Sama kantonalna uredba razdvaja to dvoje: tačka 1.9 mjeri potezni alarm prema tome gdje završava njegova vrpca, a tačka 1.7 postavlja prekidač i vrpcu u javnom WC-u na 60 cm. Zvono na 80 cm s vrpcom koja završava na 60 cm zadovoljava oba propisa (compatible). Ako bi se 80 cm tumačilo kao visina prekidača ili vrpce, ovaj par bi predstavljao stvarni sukob (conflict_if_control_height) i nalaz bi trebalo ponovo otvoriti."
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "id": "BIH-3701",
+ "source": {
+  "title": "4bbee5412ccb996a",
+  "explanation": "067ba00498a99504",
+  "defect.situation.0": "22a6600b2a8f66d9",
+  "defect.why_impossible.0": "b31db7d677ba2b04"
+ },
+ "text": {
+  "title": "Bračni ugovor zaključen više od 60 dana nakon stupanja na snagu Porodičnog zakona RS: notar ga mora dostaviti Centralnom registru u roku od 60 dana od tog stupanja na snagu (čl. 316 st. 3 u vezi sa st. 1)",
+  "explanation": "Dva supružnika zaključuju bračni ugovor pred notarom u septembru 2026. Prema čl. 316 st. 1 bračni ugovori čuvaju se u Centralnom registru, a st. 3 obavezuje notara pred kojim je zaključen 'ugovor iz st. 1' da ga dostavi u roku od 60 dana od dana stupanja zakona na snagu, 1. septembra 2023. (čl. 349). Rok je istekao prije nego što je ugovor postojao (defect). Isto važi upravo za ugovore zaključene nakon tih 60 dana (impossible_iff), to jest za redovni slučaj koji član uređuje. Dvojbe: (1) st. 3 se možda odnosi samo na ugovore koji su postojali kada je zakon stupio na snagu; tada se po njemu može postupiti (possible_if_only_existing). Ali za njih postoji posebno pravilo u čl. 327 st. 2, koje ne određuje nikakav rok, st. 3 upućuje na sve ugovore iz st. 1, a tada nijedan član ne bi nalagao notaru da dostavi novi ugovor. (2) Čitalac može ispraviti riječi tako da glase '60 dana od zaključenja ugovora', što se vjerovatno htjelo reći i po čemu se može postupiti (possible_if_from_conclusion), ali tekst navodi drugi dan. (3) Na ovo se nalaz ne oslanja: ministar je imao šest mjeseci za pravilnik o registru (čl. 347 st. 2 tač. 2), tako da je čak i za prve ugovore registar mogao biti bez svojih pravila tokom tih 60 dana. Pravilnik nije u korpusu. Pronađeno u MH-2352, formalizirano u MH-2458. Tekst: corpus/rs/porodicni-zakon (17/23 s primijenjenim 27/24 i 61/25; nema službenog prečišćenog teksta). Zapis: documentation/leads/mh-2352-family-codes-rs-brcko.md. Nezavisna provjera izvršena u MH-2540: nezavisna formalizacija dokazuje istu nemoguću obavezu, s istim uslovom (bračni ugovor zaključen pred notarom), istim uslovom postupanja u skladu s obavezom (dostava ne prije zaključenja, čl. 315 st. 1, i najkasnije 60. dana od 1. septembra 2023.) i istim primjerom (ugovor iz septembra 2026, 1096. dan). Razlike, od kojih nijedna ne mijenja rezultat: druga formalizacija navodi 'bračni ugovor' kao poseban uslov, dok prva kao situacije ima samo bračne ugovore, te dopušta i da notar uopće ne izvrši dostavu, čime se ne postupa u skladu s obavezom. Obje dokazuju da bi se obaveza mogla ispuniti kada bi st. 3 obuhvatao samo ugovore od prije zakona, ili kada bi rok tekao od zaključenja, i obje odbacuju ta tumačenja iz istih razloga (upućivanje na st. 1; čl. 327 st. 2).",
+  "defect.situation.0": "Bračni ugovor zaključen je pred notarom tri godine nakon stupanja zakona na snagu.",
+  "defect.why_impossible.0": "Ugovor mora stići u registar u roku od 60 dana od stupanja zakona na snagu; taj rok je istekao prije nego što je ugovor zaključen i ništa što notar učini ne može dovesti do toga da rok bude ispoštovan."
+ }
+}

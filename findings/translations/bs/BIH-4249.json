@@ -1,0 +1,15 @@
+{
+ "id": "BIH-4249",
+ "source": {
+  "title": "bd7a02ae07e209c2",
+  "explanation": "5fbb6ddd6e6a68aa",
+  "defect.situation.0": "d1ead08a0bc61164",
+  "defect.why_impossible.0": "0a4a728d8fc0860f"
+ },
+ "text": {
+  "title": "Pošiljka poslana poštom bez imena pošiljaoca i sa zabranjenim predmetima: mora se vratiti pošiljaocu (Kućni red zatvora u Zenici čl. 74 st. 5)",
+  "explanation": "Ko: stražar u kancelariji za pakete. Primjer: poštom stigne pošiljka bez imena ili adrese pošiljaoca na njoj i sa zabranjenim predmetom u njoj; zatvorenik ne zna ko ju je poslao. Pravilo nalaže da se pošiljka vrati pošiljaocu, i to upravo u slučaju u kojem pošiljalac nije naveden. Dvojbe: (1) riječima 'te kada sadrži' možda počinje drugi, zaseban slučaj (zabranjeni predmeti, pošiljalac poznat); prvi slučaj, sam za sebe, i tada ostaje slučaj u kojem pošiljalac nije naveden; (2) pošta možda zna ko je pošiljalac iz vlastitih evidencija, ili se pošiljka može predati nazad pošti, koja je vraća ili s njom postupa kao s neuručivom; ako se to računa kao 'vraća pošiljaocu', obaveza se može ispuniti; (3) metoda odbacuje obavezu prema primaocu opisanom nekim odnosom kada takvog primaoca nema (docs/method/defects.md, BIH-2023); ovdje samo pravilo navodi podatke koji nedostaju kao vlastiti uslov, i u tome je razlika. Dokazati (2) kao kontrolu. Tekst: kućni red od 7. 12. 2017 sa internetske stranice zatvora (interni akt, nije objavljen u službenom glasilu; na snazi od saglasnosti ministra, a dan te saglasnosti tekst ne navodi)). Trag: documentation/leads/mh-2960-prison-house-rules.md.",
+  "defect.situation.0": "poštom stigne pošiljka bez ikakvih podataka o pošiljaocu i sa zabranjenim predmetom u njoj, a niko u zatvoru ne zna ko ju je poslao",
+  "defect.why_impossible.0": "pošiljalac kojem se pošiljka mora vratiti nije naveden na njoj, što je upravo uslov pravila, a nijedna odredba kućnog reda ne daje drugi način da se to sazna"
+ }
+}

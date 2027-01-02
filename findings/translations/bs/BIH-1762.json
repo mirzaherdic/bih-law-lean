@@ -1,0 +1,29 @@
+{
+ "id": "BIH-1762",
+ "source": {
+  "title": "82c25ac7800f8083",
+  "explanation": "c614228c9b077a15",
+  "defect.domain.0": "00e55f89d9f564c3",
+  "defect.situation.0": "86cbb6d6f4f2037f",
+  "defect.searched.0": "d767104d6f979c3b",
+  "defect.searched.1": "4c8494882e466482",
+  "defect.searched.2": "a22d239ab0e67493",
+  "defect.searched.3": "8ba23cfe872435e1",
+  "defect.searched.4": "8f94044f96852ac8",
+  "defect.searched.5": "2ebf1a9524de1f3a",
+  "defect.not_discretion.0": "74a3245684cb332c"
+ },
+ "text": {
+  "title": "Plata uskraćena policijskom službeniku Tuzlanskog kantona suspendiranom samo zbog dodatne sigurnosne provjere koja se okonča bez sigurnosne smetnje: puna plata vraća se samo kada se utvrdi da službenik nije odgovoran za težu povredu službene dužnosti ili krivično djelo (TK Zakon o policijskim službenicima čl. 123 st. 2), a nijedna odredba ne uređuje slučaj sigurnosne provjere (čl. 122 st. 3, 5)",
+  "explanation": "Vrsta `gap`: samo kandidat. Nađeno u MH-981. Tuzlanski pandan predmeta BIH-1438 (Kanton 10). Izričito područje primjene: čl. 122 st. 3 predviđa dodatnu sigurnosnu provjeru koja je u toku kao zaseban osnov suspenzije, a čl. 123 st. 1 umanjuje platu na 70% (85% uz porodicu koju treba izdržavati) kod svake suspenzije iz policijskog organa. St. 2 vraća ostatak samo 'ako se utvrdi' da službenik nije odgovoran ni za težu povredu ni za krivično djelo. Situacija bez pravila: provjera je pokrenuta samo zbog sumnje na sigurnosnu smetnju (državni zakon čl. 57 st. 1), bez krivičnog ili disciplinskog postupka; okonča se tako da smetnja nije nađena. Niko ne odlučuje o odgovornosti, pa se uslov iz st. 2 nikada ne utvrdi, a nijedna odredba ne kaže da li se uskraćeni dio isplaćuje. Dvojbe: (1) st. 2 se može tumačiti široko, jer službenik protiv kojeg ništa nije nađeno tim prije nije odgovoran; (2) šutnja može značiti da je taj dio izgubljen, što je ishod, a ne praznina; (3) suspenzija je u ovom slučaju fakultativna ('može'), a suspenzija samo od obavljanja poslova ne umanjuje platu.",
+  "defect.domain.0": "plata policijskog službenika suspendiranog iz policijskog organa: čl. 123 je uređuje za svaku suspenziju iz čl. 122, čiji st. 3 predviđa dodatnu sigurnosnu provjeru kao zaseban osnov",
+  "defect.situation.0": "Službenik s dozvolom za pristup tajnim podacima suspendiran je iz policijskog organa jer je pokrenuta dodatna sigurnosna provjera zbog sumnje na sigurnosnu smetnju; nema krivičnog ni disciplinskog postupka. Službenik prima 70% plate. Provjera se okonča, smetnja nije nađena, suspenzija prestaje. Službenik traži uskraćenih 30%.",
+  "defect.searched.0": "ZPS čl. 122 st. 5 (prestanak suspenzije: ništa o plati)",
+  "defect.searched.1": "ZPS čl. 123 st. 1 (70%, 85%), st. 2 (puna plata kada nije odgovoran za težu povredu ili krivično djelo)",
+  "defect.searched.2": "ZPS čl. 74, 130 st. 1 tač. n (smetnja je nađena)",
+  "defect.searched.3": "tuzlanski zakon o platama policije 16/22, 7/24, 8/26 (nema odredbe o plati za vrijeme suspenzije nakon sigurnosne provjere)",
+  "defect.searched.4": "Državni zakon o tajnim podacima čl. 45 st. 4 (sva prava 'utvrđena Zakonom' nakon sudskog postupka), 57 (dodatna provjera: ništa o plati)",
+  "defect.searched.5": "nije u corpus/ i nije pročitano: kolektivni ugovor za policiju kantona i podzakonski akti uz ZPS",
+  "defect.not_discretion.0": "Čl. 123 daje službeniku prava ('ima pravo') s utvrđenim iznosima i utvrđenim uslovom. Nijedna odredba ne dopušta direktoru ili ministru da odluči da li se uskraćeni dio isplaćuje nakon sigurnosne provjere."
+ }
+}

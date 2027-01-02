@@ -1,0 +1,15 @@
+{
+ "id": "BIH-1780",
+ "source": {
+  "title": "c63a3fa824df8e2e",
+  "explanation": "a6789dda948349c1",
+  "defect.condition.0": "fe1b2b346951b88a",
+  "defect.why_unsatisfiable.0": "0fdb7441a9f0c24f"
+ },
+ "text": {
+  "title": "Obavještenje vlasniku vozila da prekršajni nalog postaje pravosnažan za deset dana (FBiH Zakon o prekršajima čl. 58 st. 3): primjenjuje se na naloge uručene u skladu sa 'član 56. stav (2) tačka 3)', a to je način uručenja koji je 19/25 ukinuo",
+  "explanation": "Dokazano u MH-1286 (BihLaw.Findings.Bih1780.defect : DeadRule). Od 19/25 čl. 56 st. 2 nema tačaka i poznaje dva načina uručenja, lično i putem pošte. Treći, ostavljanje naloga na vozilu, više ne postoji, a s njim ni ijedan slučaj koji čl. 58 st. 3 obuhvata. LINT-00164 bilježi upućivanje koje ne vodi nikuda; ovaj nalaz glasi da je samo pravilo ostalo bez svojih slučajeva. Tumačenje: upućivanje djeluje iznova za svaki nalog i uzima čl. 56 onako kako glasi u trenutku uručenja naloga (kao u BIH-0431). Ne može se tumačiti tako da označava jedan od dva preostala načina: st. 2 navodi oba u jednoj rečenici, a nijedan se ne odnosi na vozilo; kada bi se tako tumačilo, pravilo bi ostalo živo (live_if_post). Dvojba: nalog ostavljen na vozilu prije stupanja na snagu 19/25 ispunjava uslov (live_under_first_text); nijedan ga od tada ne može ispuniti. Članovi u corpus/ sadrže samo sadašnji tekst; ranija tačka 3 ('pričvršćivanjem ili ostavljanjem prekršajnog naloga na sigurnom i vidljivom mjestu na motornom vozilu ako je prekršaj koji je počinjen vezan uz nepropisno parkiranje motornog vozila') pročitana je u MH-1584 na Vladinoj stranici za 63/14, u kopiji Internet Archivea. Tekst: 63/14 sa 19/25 iz Vladinog registra. Pronađeno u MH-988 (documentation/leads/mh-988-misdemeanour-law-cantonal-laws.md). Nezavisna provjera (MH-1584, BihLaw.Findings.Bih1780CrossCheck, napisana prije nego što je prvi modul otvoren): oba modula dokazuju mrtvo pravilo na osnovu istog uslova, uručenja u skladu s tačkom 3 čl. 56 st. 2, čitanim u sadašnjem tekstu, koji nema tačaka. Oba dokazuju da je pravilo imalo slučajeve prema tekstu 63/14. Razlike: (a) prvi kao uslov zapisuje i vozilo čiji se vlasnik obavještava; drugi to ne čini, a pravilo je mrtvo i bez tog uslova. (b) Drugi također dokazuje da je pravilo mrtvo ako se dva načina iz sadašnjeg st. 2 broje kao tačke 1 i 2 (dead_if_counted); prvi pokazuje da bi ono bilo živo samo kada bi se upućivanje tumačilo kao uručenje putem pošte. (c) Drugi je provjerio sadrži li zakon o izmjenama prelazno pravilo: 19/25 ima pet članova i nijedno takvo pravilo, tako da ništa ne produžava primjenu stare tačke 3. Čl. 18 st. 2, koji od 19/25 primjenjuje poglavlje zakona o krivičnom postupku o dostavljanju pismena, ne daje nikakvo uručenje prema čl. 56 st. 2 tač. 3. Nijedna razlika ne mijenja rezultat.",
+  "defect.condition.0": "prekršajni nalog uručen u skladu sa članom 56. stav (2) tačka 3) ovog zakona",
+  "defect.why_unsatisfiable.0": "čl. 56 st. 2, kako je izmijenjen sa 19/25, nema tačku 3 i dozvoljava samo uručenje lično i putem pošte"
+ }
+}

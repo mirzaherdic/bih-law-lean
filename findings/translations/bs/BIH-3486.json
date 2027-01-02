@@ -1,0 +1,17 @@
+{
+ "id": "BIH-3486",
+ "source": {
+  "title": "95773f014bc95647",
+  "explanation": "c43d27b32ecb27e7",
+  "rejected_reason": "6716fbeead60ef3c",
+  "open_terms.0.decided_by": "9d24bd1c2e9529b5",
+  "open_terms.0.why": "3c97df8831ed33d8"
+ },
+ "text": {
+  "title": "RS Krivični zakonik: službena osoba koja zloupotrebom svog položaja zlostavlja neku osobu na način kojim se vrijeđa ljudsko dostojanstvo: od šest mjeseci do pet godina (čl. 149 st. 3) naspram novčane kazne ili do tri godine (čl. 329)",
+  "explanation": "Ko: policijski službenik na dužnosti koji zloupotrebljava vlast nad osobom lišenom slobode kako bi je grubo zlostavljao. Čl. 149 st. 3 propisuje od šest mjeseci do pet godina, a čl. 329 novčanu kaznu ili do tri godine; četiri godine dopuštene su po jednom, a iznad su gornje granice drugog. Odbačeno u MH-2465: čl. 329 je posebno krivično djelo (rejected_reason). Tekst: corpus/rs/krivicni-zakonik-republike-srpske (64/17 do 78/26; nema službenog prečišćenog teksta). Pronađeno u MH-2341 (documentation/leads/mh-2341-rs-criminal-code.md).",
+  "rejected_reason": "Riješeno pravilom lex specialis unutar akta, dokazano u Leanu (MH-2465): BihLaw.Findings.Bih3486.settled, no_conflict. Rasponi kazni su u sukobu kod službene osobe koja zloupotrebljava službu kako bi zlostavljala osobu lišenu slobode (collide), ali svaki slučaj iz čl. 329 jeste slučaj iz čl. 149 st. 1 koji je počinila službena osoba u službi, a čl. 329 traži više: zloupotrebu položaja ili ovlaštenja i grubo zlostavljanje. Zloupotreba je zaseban uslov: čl. 329 navodi i 'u vršenju službe' i 'zloupotrebom svog položaja ili ovlaštenja', a zakonik ta dva izraza koristi odvojeno (čl. 149 st. 3 i 155 st. 3 prvi, čl. 139 st. 3, 140 st. 2 i 143 st. 2 drugi), pa službena osoba koja u službi u svađi udari kolegu potpada samo pod čl. 149 st. 3. St. 3 čl. 149 nije samostalno krivično djelo, nego stepenuje 'djelo iz st. 1', pa posebno krivično djelo potiskuje cijeli član, kao u BIH-2261. To što je za zloupotrebu tada propisan niži maksimum jeste neobično, ali je to pitanje za zakonodavca. Ovo je zaključak izveden iz teksta odredbi. Tumačenja koja nisu prihvaćena, dokazana kao kontrolni slučajevi: kada bi svako zlostavljanje u službi bilo zloupotreba, uslovi bi bili isti, a sukob stvaran (conflict_if_always_abuse); kada bi se zastrašivanje i tjelesna povreda podvodili pod čl. 329 i onda kada nisu ponižavajući, uslovi bi se ukrštali (conflict_if_acts_stand_alone), ali ih izraz 'ili uopšte … postupa na način kojim se vrijeđa ljudsko dostojanstvo' i naslov člana čine slučajevima ponižavajućeg postupanja. Kada bi to bila dva odvojena krivična djela (čl. 56), također ništa ne bi bilo u sukobu (no_collision_if_two).",
+  "open_terms.0.decided_by": "krivični sud",
+  "open_terms.0.why": "zakonik ne daje nikakvo mjerilo za to šta vrijeđa ljudsko dostojanstvo; odbacivanje vrijedi kako god sud odluči"
+ }
+}

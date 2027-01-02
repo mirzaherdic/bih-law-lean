@@ -1,0 +1,15 @@
+{
+ "id": "BIH-2327",
+ "source": {
+  "title": "3c21ef737ffb1c9f",
+  "explanation": "94c03729786956cc",
+  "open_terms.0.decided_by": "cc9bb7a7d356ad76",
+  "open_terms.0.why": "23fef51058415b1f"
+ },
+ "text": {
+  "title": "Otpust državljanina koji nije ispunio vojne obaveze: dozvoljen (FBiH Zakon o državljanstvu čl. 20) naspram isključen (Zakon o državljanstvu BiH čl. 21 tač. e)",
+  "explanation": "Oba zakona navode uslove za otpust. Državni zakon ih ima pet, a posljednji je da je podnosilac zahtjeva ispunio svoje vojne obaveze; zakon FBiH ima prva četiri i taj izostavlja, a pravilnik 85/16 čl. 35 za njega ne traži nikakav dokaz. Podnosilac zahtjeva s neispunjenom vojnom obavezom može dobiti otpust po jednom zakonu, a po drugom ne. Dvojbe: (1) zakon o odbrani nije u korpusu; ako danas nijedan državljanin nema vojnu obavezu, uslov je uvijek ispunjen i slučaj ne nastaje; (2) zakon FBiH na svom početku navodi da slijedi državni zakon (čl. 1), pa bi se uslov koji nedostaje mogao učitati u njega. Državni zakon traži da zakoni entiteta budu s njim saglasni (čl. 1 st. 2): time se određuje koje pravilo treba primijeniti, ali se sukob ne rješava. Tekst: državni zakon je službeni prečišćeni tekst 22/16, a zakon FBiH 34/16 (ni za jedan nije pronađen akt o izmjeni). Dokazano u MH-1758 kao sukob ako se utvrdi da podnosilac zahtjeva nije ispunio svoje vojne obaveze: državni zakon ne kaže koje su to obaveze, pa je uslov otvoreni pojam. Dva teksta na snazi još uvijek računaju s takvim obavezama: ugovor o dvojnom državljanstvu s Hrvatskom (Međunarodni ugovori 10/11, čl. 5 st. 2: 'sve obaveze iz područja odbrane') i Krivični zakon FBiH (čl. 2 st. 4, osobe u rezervnom sastavu dok služe u Oružanim snagama BiH). Dvojba (2) otklonila bi sukob (apart_if_read_in); ona nije prihvaćena, jer čl. 1 navodi cilj i ne dodaje nikakav uslov na listu. Nalaz iz MH-1414 (documentation/leads/mh-1414-state-citizenship-law.md). Nezavisna provjera provedena u MH-2155 (BihLaw.Findings.Bih2327CrossCheck.conflict_open), potvrđen kao sukob ako se utvrdi da podnosilac zahtjeva nije ispunio svoje vojne obaveze. Razlike: drugi modul je najprije uzeo neispunjenu obavezu kao zadanu činjenicu, s vojnikom koji još duguje služenje; prvi je u pravu da je to otvoreni pojam, a conflict_open, dodan nakon poređenja, to i kaže. Drugi dodaje zabranu apatridnosti (čl. 17 oba zakona), koja ovdje nema učinka, i još jedan tekst koji računa s takvim dužnostima: Krivični zakon BiH kažnjava vojnika ili rezervistu u službi koji napusti zemlju da bi izbjegao služenje u Oružanim snagama (čl. 1 st. 11, čl. 246o st. 4). Da li iko izvan oružanih snaga danas ima vojnu obavezu nije provjereno: zakoni o odbrani nisu u korpusu.",
+  "open_terms.0.decided_by": "organ entiteta koji odlučuje o otpustu i Ministarstvo civilnih poslova koje tu odluku preispituje, na osnovu propisa o odbrani",
+  "open_terms.0.why": "zakon ne kaže koje se obaveze misle niti ko ih ima; zakon o odbrani nije u korpusu"
+ }
+}

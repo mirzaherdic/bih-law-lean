@@ -1,0 +1,25 @@
+{
+ "id": "BIH-1692",
+ "source": {
+  "title": "37e37bc8314a2057",
+  "explanation": "9145c6883082e176",
+  "defect.domain.0": "efa9fd2ba9b77a74",
+  "defect.situation.0": "29a5de01c049b111",
+  "defect.searched.0": "96d93f0e68ad47bc",
+  "defect.searched.1": "29dcdcc6bfbad2d8",
+  "defect.searched.2": "67a79b4dd676eebe",
+  "defect.searched.3": "9049ceeade0a62ad",
+  "defect.not_discretion.0": "1b030ef96554d269"
+ },
+ "text": {
+  "title": "Kategorija vozačke dozvole za putničko vozilo mase veće od 3.500 kg s najviše osam sjedišta za putnike: izvan kategorija B, C, C1, D i D1 (državni Zakon o osnovama sigurnosti saobraćaja na putevima čl. 185 st. 4, 6, 8, 13 i 15)",
+  "explanation": "Oklopni automobil ili veliki kamper prevozi ljude, ima pet sjedišta i dozvoljenu masu od 4.200 kg. Pretežak je za kategoriju B, kategorije C i C1 obuhvataju samo vozila 'za prijevoz tereta', a za kategorije D i D1 potrebno je više od osam sjedišta. Dvojba: neka takva vozila mogu biti registrovana kao teretna ili specijalna vozila. Tekst: nezvanični prečišćeni tekst Parlamentarne skupštine (juli 2026.). Pronađeno u MH-951 (documentation/leads/mh-951-road-traffic-identity-cards-names.md).",
+  "defect.domain.0": "razvrstavanje motornih vozila u kategorije vozačke dozvole",
+  "defect.situation.0": "vozač treba upravljati oklopnim putničkim automobilom s četiri sjedišta za putnike i najvećom dozvoljenom masom od 4.200 kg",
+  "defect.searched.0": "čl. 185 st. 1–22 (sve kategorije i potkategorije te prava imalaca)",
+  "defect.searched.1": "čl. 184, 184a, 186 i 172 (uslovi za vozačku dozvolu i pravo na upravljanje vozilom)",
+  "defect.searched.2": "čl. 9 (definicije vrsta vozila)",
+  "defect.searched.3": "akti iz corpus/state i corpus/fbih u kojima se navodi 3.500 kg: to čini samo ovaj zakon; ministarski pravilnik o vozačkim dozvolama nije u corpus/ i nije pročitan",
+  "defect.not_discretion.0": "Kategorije su propisane zakonom, a čl. 172 st. 1 zahtijeva dozvolu za koju se traži 'odgovarajuća kategorija'; nijedna odredba ne dopušta organu da odabere ili stvori kategoriju, a za ova vozila ne postoji rezidualna kategorija."
+ }
+}

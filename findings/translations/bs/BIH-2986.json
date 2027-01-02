@@ -1,0 +1,17 @@
+{
+ "id": "BIH-2986",
+ "source": {
+  "title": "349de97f2da150de",
+  "explanation": "f7188db37fd71fb6",
+  "rejected_reason": "c267a4ad095a58b6",
+  "defect.condition.0": "fca3f8909d6d40f4",
+  "defect.why_unsatisfiable.0": "181b4650378e71da"
+ },
+ "text": {
+  "title": "Roditelji oženjenog, odnosno udatog poginulog nosioca ratnog priznanja bez potomstva: dodatak samo ako ga 'lica iz stava 2' ne mogu imati zato što su stupila u brak (zakon FBiH o nosiocima ratnih priznanja čl. 6 st. 4), ali st. 2 sada govori o djeci nosioca",
+  "explanation": "Trag iz MH-1655. 9/10 je brisao prvi stav čl. 6 i premjestio bračnog druga iz st. 2 u st. 1; st. 4, dodan sa 61/06, zadržao je svoje upućivanje. Tekst: projekat ga je prečistio na osnovu objavljenih zakona i izmjena, nije službeni prečišćeni tekst. Zapis: documentation/leads/mh-1682-early-retirement-honours.md.",
+  "rejected_reason": "Nije mrtvo pravilo: njegov drugi slučaj, brak koji je prestao prije smrti nosioca ('kao i u slučaju kada je brak prestao prije smrti'), ne zavisi od upućivanja i može nastupiti, a čak i prvi slučaj obuhvata pastorčad iz st. 2. Upućivanje koje je ostalo nakon 9/10 je mehanička greška, a to nije nalaz. Njen učinak zaslužuje pažnju zakonodavca: čitano doslovno, roditelji ne dobijaju ništa kada se udovica preuda, a upravo je to slučaj zbog kojeg je 61/06 napisan. Proza: živi slučaj je obična alternativa u tekstu.",
+  "defect.condition.0": "lica iz stava 2. ovog člana",
+  "defect.why_unsatisfiable.0": "tvrdilo se: nosilac bez potomstva nema djece iz st. 2 koja bi mogla stupiti u brak; opovrgnuto u rejected_reason"
+ }
+}

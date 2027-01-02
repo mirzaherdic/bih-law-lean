@@ -1,0 +1,21 @@
+{
+ "id": "BIH-3223",
+ "source": {
+  "title": "c02fada96a940fcc",
+  "explanation": "f8156cf428a28e9f",
+  "defect.domain.0": "2c58b9815edffba0",
+  "defect.situation.0": "ef1e87449868c10e",
+  "defect.searched.0": "e19b9a529ea9bb4f",
+  "defect.searched.1": "88b296019a324673",
+  "defect.not_discretion.0": "304778f0b0abe13e"
+ },
+ "text": {
+  "title": "Zaplijenjena imovina kod koje se dužnikova procjena razlikuje od procjene Uprave za tačno 10 %: nema pravila o tome čija procjena određuje prodajnu vrijednost (Pravilnik o provođenju postupka prinudne naplate indirektnih poreza čl. 67 st. 5 'niža za 10%', st. 6 'veća od 10%')",
+  "explanation": "Koga se tiče: dužnika u postupku prinudne naplate. St. 5 daje prednost dužnikovom iznosu kada je razlika 'niža za 10%', a st. 6 nezavisnom vještaku kada je 'veća od 10%'. Ako 'niža za' znači 'manja od', za razliku od tačno 10 % nema pravila; ako se shvati doslovno ('niža za 10 %'), nema pravila ni za jednu manju razliku. Prema oba tumačenja, protivprocjena podnesena blagovremeno na osnovu st. 4 ostaje bez ishoda. Alat s mrežom vrijednosti ne sadrži procente, pa je ovo utvrđeno čitanjem. Dvojbe: (1) nije rečeno ni od koje se procjene računa tih 10 %; (2) praksa će ove stavove tumačiti kao da se međusobno dopunjuju. Za prazninu ne postoji predikat dokaza i ona ostaje kandidat. Pronađeno u MH-1813 (documentation/leads/mh-1813-indirect-tax-laws.md).",
+  "defect.domain.0": "svaka protivprocjena koju dužnik može blagovremeno podnijeti (čl. 67 st. 4), bez obzira na razliku",
+  "defect.situation.0": "Uprava procjenjuje mašinu na 10.000 KM, a dužnikov vještak, blagovremeno, na 11.000 KM: razlika od tačno 10 %.",
+  "defect.searched.0": "Pravilnik (Službeni glasnik BiH 35/20) čl. 67 u cijelosti i čl. 1 do 95",
+  "defect.searched.1": "Zakon o postupku prinudne naplate indirektnih poreza čl. 16: nema pravila o procjenama",
+  "defect.not_discretion.0": "Prema st. 3, procjena Uprave je prodajna vrijednost dok se ne podnese protivprocjena; st. 5 i 6 zatim odlučuju prema veličini razlike i Upravi ne ostavljaju nikakav izbor."
+ }
+}

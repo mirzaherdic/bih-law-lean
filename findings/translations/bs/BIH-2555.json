@@ -1,0 +1,13 @@
+{
+ "id": "BIH-2555",
+ "source": {
+  "title": "ebbc0b6406133930",
+  "explanation": "81e843a030aa3c86",
+  "rejected_reason": "c9c0f2f0b9aa188a"
+ },
+ "text": {
+  "title": "Odjava penzionera sa zdravstvenog osiguranja: u roku od sedam dana od dana prestanka osnova osiguranja (pravilnik FBiH o prijavama za upis u jedinstveni sistem doprinosa čl. 19 st. 1, u kojem se navodi obveznik iz čl. 11) naspram u roku od sedam dana od otpreme rješenja o prestanku prava (čl. 22 st. 3)",
+  "explanation": "Situacija: uslovi za porodičnu penziju prestaju 1. juna, a s njima i pravo (zakon o penzijskom osiguranju čl. 119 st. 2); zavod za penzijsko osiguranje otprema rješenje 5. juna. Čl. 22 st. 3 dozvoljava mu da odjavi to lice do 12. juna; prema čl. 19 st. 1 rok ističe 8. juna. 48/16 je izmijenio čl. 19 st. 1 tako da sadrži popis obveznika po članovima, a čl. 22 do 24 ostavio je nepromijenjene. Isto važi za korisnike naknada, učenike i studente (čl. 24 st. 1 i 2: od donošenja rješenja) i roditelje njegovatelje (st. 3: od konačnosti). Čl. 23 (nezaposlena lica) usklađen je s čl. 19. Dvojbe: (1) pretraga konačnog broja slučajeva nad fbih-pjs-19 pronalazi te parove, ali ih prikazuje kao riješene primjenom lex specialis; nasuprot tome, čl. 19 st. 1 poimenično navodi svaki član, pa ta upućivanja tada ne bi imala nikakvo dejstvo; (2) kod rješenja kojim pravo prestaje tek od datuma samog rješenja ta dva dana gotovo se poklapaju. Tekst: 73/09 sa svojih četrnaest izmjena primijenjenih ručno, iz primjeraka Porezne uprave, a ne sa stranica službenog glasila. Datoteka s tragovima: documentation/leads/mh-1555-contributions-applications.md. Sesija potvrđivanja (MH-1897): odbačeno.",
+  "rejected_reason": "Nema sukoba, dokazano u Leanu (MH-1897): BihLaw.Findings.Bih2555.not_genuine, uz not_genuine_benefits, not_genuine_pupils i not_genuine_carers za čl. 24 st. 1 do 3. Sve su to obaveze podnošenja do određenog krajnjeg dana, a podnošenjem do ranijeg dana ispunjavaju se obje; rok za izvršenje obaveze nije dozvola da se on iskoristi u cijelosti naspram kraćeg roka (kao u BIH-0845). Ako je rješenje doneseno u roku od sedam dana od prestanka osnova, podnošenjem na dan donošenja ispunjavaju se obje (no_collision_if_issued_in_time). Ako je doneseno kasnije, čl. 19 st. 1 uopće se ne može ispoštovati (general_unmeetable_if_issued_late): to je nedostatak samog tog stava, one vrste koja je zabilježena u BIH-2561, u čijem se objašnjenju navode penzije. Rokovi iz pravilnika naspram čl. 14 st. 2 zakona predmet su BIH-2563. Ako bi se čl. 22 st. 3 tumačio kao dozvola da se čeka, došlo bi do sukoba, koji bi bio riješen ili stvaran zavisno od toga kako se poredi popis iz čl. 19 st. 1 (settled_as_permission, genuine_as_permission_by_article)."
+ }
+}

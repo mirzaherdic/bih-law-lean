@@ -1,0 +1,25 @@
+{
+ "id": "BIH-3873",
+ "source": {
+  "title": "b170a6f9fcdb7f40",
+  "explanation": "42d7c9d64b200bba",
+  "defect.domain.0": "27e0f943c73a83d7",
+  "defect.situation.0": "4fa62f97eca2cfd9",
+  "defect.searched.0": "f0b8090de19d7e02",
+  "defect.searched.1": "da7240842db3db22",
+  "defect.searched.2": "2d33478dc78d16d6",
+  "defect.searched.3": "caba124a227838a5",
+  "defect.not_discretion.0": "6b48bb584cd5b1c1"
+ },
+ "text": {
+  "title": "Policijsko zadržavanje do 12 sati prije donošenja odluke: uračunava se u kaznu (RS Zakon o prekršajima čl. 50 st. 1), ali zakon propisuje koliko se uračunava samo za zadržavanje duže od 12 i kraće od 24 sata (čl. 50 st. 2)",
+  "explanation": "Ko: sud koji odmjerava kaznu osobi koja je bila zadržana prije donošenja odluke. Primjer: zadržana deset sati, novčano kažnjena sa 200 KM. St. 1 nalaže da se to vrijeme uračuna; st. 2 određuje mjerilo uračunavanja samo za zadržavanje između 12 i 24 sata. Zadržavanje u pravilu traje najviše 12 sati (čl. 170 st. 3, čl. 171), a duže traje samo kada mu se doda vrijeme triježnjenja (čl. 170 st. 4), tako da za uobičajeni slučaj nema mjerila. Kazna zatvora izriče se na pune dane (čl. 42 st. 3), pa se deset sati ne može neposredno oduzeti. Dvojba: st. 2 može značiti, *a contrario*, da se kraće zadržavanje ne uračunava, iako st. 1 nema takvo ograničenje. Tekst: ručno prečišćeni tekstovi Narodne skupštine u corpus/, nisu službeni. Pronađeno u MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md).",
+  "defect.domain.0": "zadržavanje prije donošenja odluke koje se po st. 1 mora uračunati u kaznu",
+  "defect.situation.0": "osoba koja je bila zadržana deset sati prije donošenja odluke, a zatim novčano kažnjena sa 200 KM",
+  "defect.searched.0": "čl. 50 (jedini član o uračunavanju zadržavanja)",
+  "defect.searched.1": "čl. 170–172 (zadržavanje)",
+  "defect.searched.2": "čl. 42–49 (kazne i njihovo odmjeravanje)",
+  "defect.searched.3": "cijeli tekst zakona, na 'uračun' i 'zadržav'",
+  "defect.not_discretion.0": "St. 1 propisuje obavezu ('uračunava se'), a st. 2 sam određuje mjerilo za slučaj koji obuhvata; nijedna odredba ne prepušta mjerilo sudu."
+ }
+}
