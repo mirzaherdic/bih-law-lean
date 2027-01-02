@@ -172,13 +172,43 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 
 Main bylaws (issue/page from the registers; the Ministry posts most at `https://montk.gov.ba/wp-content/uploads/…`, some with amendments merged; four of the five PDFs opened, all of 2020, are scans without a text layer, so take the text from the gazette):
 
-- **Standards**: preschool 8/19 (p. 771), primary 12/22 (p. 1404), secondary (register 2022, same act list), adult education 15/15 (p. 1734), higher education 8/15 (p. 1127). The Ministry's copies of 2022, 2023 and 2026 show later versions; look for amendments.
+- **Standards**: preschool, primary, secondary, adult and higher education: **ingested in MH-3201** (section below).
 - **Staff** (all ingested, see the MH-3200 section): employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
 - **Pupils**: assessment, primary 16/15 (p. 1783), 2020, 2024; modular 15/13 (p. 1710), 2020, 2024; secondary, on the Ministry's site, amended 5/20 (p. 310), 15/24 (p. 1905); discipline, primary 2023, secondary 4/24 (p. 738); external matura 2/24 (p. 243), 2024; matura 2/24 (p. 250), 2024, 2025; enrolment in secondary schools 6/24 (p. 944), 2024; special needs, primary 7/19 (p. 693), secondary 17/24 (p. 2313); extra and repeat exams 2011, 8/26; practical teaching 4/24 (p. 742); supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26.
 - **Higher education**: accreditation 2/26 (older 2/22, p. 170); licensing of programmes 9/22 (p. 1116), of institutions 7/14 (p. 275); titles 10/24 (p. 1326); public documents, amended 4/26; register of institutions 2016, 9/26.
 - **Adult education**: conditions and register 14/15 (pp. 1666, 1674), records 7/17 (p. 608), public documents 12/24 (p. 1628), 2025 (two).
 
 A year alone means that the register's line was read but its issue number was not legible there.
+
+## Tuzlanski kanton: pedagogical standards and norms (MH-3201)
+
+Searched on 2027-01-01. Recipe: `scripts/corpus/tk_standards.py` (issues, pages, checksums and notes in `tk_standards_acts.json`);
+edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`.
+
+| Act | Službene novine TK | Status |
+|---|---|---|
+| Preschools | 8/19 (item 439), 4/23 (401), 6/25 (451), 11/25 (679) | **Ingested**, 12 edits |
+| Primary schools | 12/22 (572), 15/22 (841), 11/23 (715), 11/24 (690), 5/25 (352), 15/25 (947), 3/26 (282), 10/26 (722) | **Ingested**, 107 edits, with the annex of equipment norms; one unpublished decision not applied |
+| Secondary schools | 12/22 (573), 15/22 (842), 11/23 (716), 9/24 (570), 3/26, 10/26 (723) | **Ingested**, 33 edits |
+| Adult education | 15/15 (749), 1/23 (143) | **Ingested**, 1 edit |
+| Higher education | 8/15 (474), 4/16 (274), 12/16 (877), 9/17 (347), 6/19 (356, authentic interpretation), 12/22 (546) | **Ingested**, 47 edits; the interpretation is in the act's notes |
+
+How the versions were found: the registers of 2015 to 2025 and the text of 1/26 to 14/26 searched for 'standard' and
+'normativ' in both scripts (15/26 to 24/26 return 404), and the lists of corrections in the registers.
+
+**Unavailable in the gazette.** Odluka o dopunama Pedagoških standarda i općih normativa za osnovni odgoj i obrazovanje, broj
+10/1-34-023542-4/24 of 18.09.2024, cited by its number in 5/25, 15/25, 3/26 and 10/26. Not in the register of 2024 or 2025, nor in
+the issues read. The Ministry's file of July 2026 (montk.gov.ba,
+`wp-content/uploads/2026/07/Pedagoski-standardi-i-opci-normativi-za-osnovni-odgoj-i-obrazovanje.pdf`, p. 64, the gazette pages of the
+act and its amendments bound together) prints it, unnumbered by any gazette. It changes čl. 27 st. (7) and adds st. (8); the wording is
+in the act's notes. Not applied, since texts are taken from the gazette only. 11/24 cites '12/23' as an amendment: the register of 2023
+has none there.
+
+Quirks: 8/19 draws Cyrillic on Latin code points, and its p. 778 (čl. 35, 36) draws its tables several times over each other
+(transcribed from the image); 8/15 has fonts without a character map; the rest have a text layer. A dashed line across the page divides
+two acts, and both columns above it are read before those below.
+
+Seen, not ingested: Standardi i normativi JU Centar za autizam „Meho Sadiković“, 15/22 (item 775, p. 1622). Filed as MH-3589. Extraction of the norms: MH-3583, MH-3585, MH-3587.
 
 ## Recognition law, cooperatives law and the acts on school staff, directors and school boards (MH-3200)
 

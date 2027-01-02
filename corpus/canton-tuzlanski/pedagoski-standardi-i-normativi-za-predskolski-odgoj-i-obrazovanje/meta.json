@@ -1,0 +1,31 @@
+{
+  "title": "Педагошки стандарди и нормативи за предшколски одгој и образовање у Тузланском кантону",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Tuzlanskog kantona 8/19, 4/23, 6/25, 11/25",
+  "published": {
+    "issue": "8/19",
+    "date": "2019-08-27",
+    "source": "the masthead of the issue, https://skupstinatk.gov.ba/Dokumenti/sl_novine/2019/SluzbeneNovineTK%20BR.8-2019.pdf"
+  },
+  "source_urls": [
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2019/SluzbeneNovineTK%20BR.8-2019.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Sluzbenenovine423WEB.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_6-2025.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2025/Sluzbene_novine_TK_BR_11-2025.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:01:07Z",
+  "consolidated": false,
+  "articles": 48,
+  "notes": [
+    "No official consolidated text. Base: 8/19, item 439, p. 771 (Cyrillic); amendments applied: 4/23 (item 401, p. 684), 6/25 (item 451, p. 456), 11/25 (item 679, p. 1416). 8/19 draws its Cyrillic on Latin code points; the recipe maps them back.",
+    "čl. 35 and 36 (p. 778): the page draws its tables several times over each other, so the extracted text is unusable; both articles are transcribed from the page's image.",
+    "6/25 čl. 1 adds 'ili jedan odgajatelj i jedan asistent' in čl. 32 st. (1) points a), b) and c) after the words '(najmanje dva odgajatelja)'; only point a) prints them in brackets, so in b) and c) the words follow 'najmanje dva odgajatelja' without them. 6/25 čl. 2 announces st. (3) of čl. 35 but prints its text without '(3)': kept so.",
+    "11/25 čl. 2 deletes from čl. 22 st. (4) words it quotes in Cyrillic; the text there is the Croatian one of 4/23, where the same words are deleted. čl. 22 st. (6) and (7), also of 11/25, speak of 'особе из става (4)'.",
+    "Language and script: the gazette prints each issue in one of the canton's three languages in turn (Serbian in Cyrillic, Bosnian and Croatian in Latin), so an article changed by an act of another edition mixes languages and scripts; inserted text keeps the amendment's wording. Article ids are Latin; list letters stay as printed.",
+    "Amendment check (2027-01-01): the Assembly's chronological registers of 2015 to 2025 and the text of 1/26 to 14/26 (15/26 to 24/26 return 404) were searched for 'standard' and 'normativ' in Latin and Cyrillic, and the registers' lists of corrections. Not checked: issues after 14/26.",
+    "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'): 8/19 of 2019-08-27, SHA-256 57ae57ff5ac1ff7a94de4dd9af470df4fcf2bb38463ddf983430e6d3508c6e81; 4/23 of 2023-03-10, SHA-256 ad4ab1e3517168275fcb4e0d18ab6513628f9dba851bfbbb6614bb3c88b00227; 6/25 of 2025-04-17, SHA-256 48e89c84cf4932dcc20ccd3092b3dbdee3af7a823cd72f9e5e743490e0d82c96; 11/25 of 2025-07-22, SHA-256 ed42c654e77b24694d2eb69f1e18415f618f46ff5682640da7c68813430b8c5c. Read 2027-01-01. (MH-3201)",
+    "Text as extracted (scripts/corpus/tk_standards.py): running headers dropped; the enacting clause and the title above čl. 1 and the signature left out; a table is written one paragraph line for each row, its cells joined by ' | '. Words divided at a line end, joined: предшко-лског, предшко-лској; line-end hyphens kept as a compound's: нормативно-правни, одгојно-образовни, одгојно-образовних, одгојно-образовног, јасличко-предшколског, његоватељско-здравственом.",
+    "Edits applied: 4/23 čl. 1: replace_paragraph čl. 22; 6/25 čl. 1: replace čl. 32; 6/25 čl. 1: replace čl. 32; 6/25 čl. 1: replace čl. 32; 6/25 čl. 2: insert_paragraph čl. 35; 11/25 čl. 1: insert_article čl. 18a; 11/25 čl. 2: replace čl. 22; 11/25 čl. 2: replace čl. 22; 11/25 čl. 2: insert_paragraph čl. 22; 11/25 čl. 2: insert_paragraph čl. 22; 11/25 čl. 2: insert_paragraph čl. 22; 11/25 čl. 2: insert_paragraph čl. 22."
+  ]
+}

@@ -59,6 +59,15 @@ ROMAN = re.compile(r"[IVXLCDM\uA7FE]+")   # U+A7FE "ꟾ": the mark a level table
 BREAKS = set(" \n,.;:()!?\"„“”-–")
 # repetitions read on the gazette page itself (act, article, quote) -> where
 GAZETTE_CHECKED = {
+    ("canton-tuzlanski/pedagoski-standardi-i-opsti-normativi-za-osnovni-odgoj-i-obrazovanje", "čl. 19", "заједницом заједницом"):
+        "the gazette page of Službene novine Tuzlanskog kantona 12/22 (p. 1413) prints 'локалном заједницом заједницом,' on one line (text "
+        "layer of the issue on skupstinatk.gov.ba, read in MH-3201)",
+    ("canton-tuzlanski/pedagoski-standardi-i-opsti-normativi-za-osnovni-odgoj-i-obrazovanje", "čl. 23", "школе школе"):
+        "the gazette page of Službene novine Tuzlanskog kantona 12/22 (p. 1414) prints 'редовне основне и средње школе школе,' on one line "
+        "(text layer of the issue on skupstinatk.gov.ba, read in MH-3201)",
+    ("canton-tuzlanski/pedagoski-standardi-i-opsti-normativi-za-osnovni-odgoj-i-obrazovanje", "čl. 40a", "стручне стручне"):
+        "the gazette page of Službene novine Tuzlanskog kantona 11/24 (p. 1542) prints 'Профил и ниво стручне стручне спреме' on one line "
+        "(text layer of the issue on skupstinatk.gov.ba, read in MH-3201)",
     ("canton-sarajevo/odluka-o-pedagoskim-standardima-i-normativima-za-predskolski-odgoj-i-obrazovanje", "čl. 16", "studija studija"):
         "the gazette page of Službene novine Kantona Sarajevo 46/16 (p. 6) prints 'odgovarajućeg ekonomskog studija studija' in items 3 and 4 of "
         "st. 7 d) (rendering of the Ministry's file, read in MH-3180)",

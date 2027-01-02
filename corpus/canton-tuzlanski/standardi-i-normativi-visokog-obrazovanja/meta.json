@@ -1,0 +1,33 @@
+{
+  "title": "Стандарди и нормативи високог образовања Тузланског кантона",
+  "jurisdiction": "canton-tuzlanski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Tuzlanskog kantona 8/15, 4/16, 12/16, 9/17, 12/22",
+  "published": {
+    "issue": "8/15",
+    "date": "2015-08-03",
+    "source": "the masthead of the issue, https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%208%202015.pdf"
+  },
+  "source_urls": [
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2015/SluzbeneNovineTK%20BR%208%202015.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2016/SluzbeneNovineTK%20BR.4-2016.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2016/SluzbenenovineTK_12_2016.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2017/Sluzbene%20novine%20TK%20br.%209%20-%202017.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2022/SluzbenenovineTKBR122022.pdf",
+    "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2019/SluzbeneNovineTK%20BR.6-2019.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:01:36Z",
+  "consolidated": false,
+  "articles": 33,
+  "notes": [
+    "No official consolidated text. Base: 8/15, item 474, p. 1127 (Cyrillic), signed 23.6.2015; amendments applied: 4/16 (item 274, p. 332), 12/16 (item 877, p. 1062), 9/17 (item 347, p. 761), 12/22 (item 546, p. 1388, applied from the academic year 2022/23). The amendment 4/16 has one provision and was transcribed from the page's image.",
+    "Authentic interpretation, 6/19 (item 356, p. 650), of 28.5.2019, in force with the Standards themselves: the exception in čl. 8 st. (2) for laboratories and computer rooms in the first cycle and the integrated study of medicine and pharmacy means that a further group may be formed there once the number of students passes that of st. (1), without reaching the 50% more. It interprets the wording of 9/17; 12/22 later changed st. (1) and (2).",
+    "8/15 draws its letters in fonts without a map to characters; they were read by glyph (scripts/corpus/tk_education.py). It prints 'нј' and 'лј' for 'њ' and 'љ' and some Latin letters ('a)', 'примjeњиват', 'wеb'): kept as printed.",
+    "Edits that needed a reading: 9/17 čl. 1 adds 'првог циклуса студија' after 'програми' in čl. 6 st. (3), whose text (12/16) has 'studijskom programu': added after its first occurrence; 12/22 čl. 2 quotes 'научно наставни' where čl. 5 prints 'Научно-наставни'; 12/22 čl. 12 announces st. (7) and (8) of čl. 23 but prints the second without '(8)', and čl. 14a (12/22 čl. 6) has no '(1)': kept so. 12/22 čl. 9 deletes st. (5) of čl. 18 and čl. 3 deletes st. (8) and (9) of čl. 6, on consultative teaching.",
+    "Language and script: the gazette prints each issue in one of the canton's three languages in turn (Serbian in Cyrillic, Bosnian and Croatian in Latin), so an article changed by an act of another edition mixes languages and scripts; inserted text keeps the amendment's wording. Article ids are Latin; list letters stay as printed.",
+    "Amendment check (2027-01-01): the Assembly's chronological registers of 2015 to 2025 and the text of 1/26 to 14/26 (15/26 to 24/26 return 404) were searched for 'standard' and 'normativ' in Latin and Cyrillic, and the registers' lists of corrections. Not checked: issues after 14/26.",
+    "Source: the whole issues of Službene novine Tuzlanskog kantona on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'): 8/15 of 2015-08-03, SHA-256 f386ecfef84927b6ff83111ec962ad4681e402be51f233dc56b8f6b7a19be088; 4/16 of 2016-04-20, SHA-256 9e2a4414425836b667f2fb374946c4c725013c587f8e6d0000268aad3b944777; 12/16 of 2016-11-04, SHA-256 ee78e3839acda341ad7b8f460f5bb6841c0e1e8fd033f9d030835a9e2d680b81; 9/17 of 2017-06-30, SHA-256 0ac5e89c3bd9c3c2e6b40df12e40f47e1c5865ceba37a7943def278f2a5ef061; 12/22 of 2022-07-07, SHA-256 14c591b0d7745cfdf8955a081c5c266bc8ad7acce740462baae5aae012268c2a; 6/19 of 2019-07-04, SHA-256 5948d1e7dea159b79fa5e7a141ce4c92ab4423c91d544541bc004b94716569c5. Read 2027-01-01. (MH-3201)",
+    "Text as extracted (scripts/corpus/tk_standards.py): running headers dropped; the enacting clause and the title above čl. 1 and the signature left out; a table is written one paragraph line for each row, its cells joined by ' | '. Words divided at a line end, joined: Фармацеут-ском, администра-тивних, библио-теку, високошкол-ској, дефини-ше, литера-туре, наставни-ка, обиље-жене, одго-варајући, одговарају-ћег, осно-ване, примјенју-ју, рачу-новодствено; line-end hyphens kept as a compound's: научно-истраживачког, научно-истраживачком.",
+    "Edits applied: 4/16 čl. 1: insert_article čl. 30a; 12/16 čl. 1: replace čl. 6; 12/16 čl. 1: replace čl. 6; 12/16 čl. 1: replace čl. 6; 12/16 čl. 1: replace čl. 6; 12/16 čl. 1: replace čl. 6; 12/16 čl. 1: insert_paragraph čl. 6; 12/16 čl. 2: replace čl. 21; 12/16 čl. 2: replace čl. 21; 9/17 čl. 1: replace_paragraph čl. 6; 9/17 čl. 1: replace čl. 6; 9/17 čl. 1: replace čl. 6; 9/17 čl. 1: replace čl. 6; 9/17 čl. 1: insert_paragraph čl. 6; 9/17 čl. 2: replace čl. 8; 9/17 čl. 3: replace_paragraph čl. 18; 12/22 čl. 1: replace čl. 4; 12/22 čl. 2: replace čl. 5; 12/22 čl. 2: replace čl. 5; 12/22 čl. 2: replace čl. 5; 12/22 čl. 2: replace čl. 5; 12/22 čl. 3: replace čl. 6; 12/22 čl. 3: replace_paragraph čl. 6; 12/22 čl. 3: replace čl. 6; 12/22 čl. 3: delete_paragraph čl. 6; 12/22 čl. 3: delete_paragraph čl. 6; 12/22 čl. 4: replace_paragraph čl. 8; 12/22 čl. 4: replace čl. 8; 12/22 čl. 4: replace čl. 8; 12/22 čl. 5: replace čl. 10; 12/22 čl. 5: insert_paragraph čl. 10; 12/22 čl. 6: insert_article čl. 14a; 12/22 čl. 7: replace čl. 15; 12/22 čl. 8: replace_paragraph čl. 17; 12/22 čl. 9: replace čl. 18; 12/22 čl. 9: replace_paragraph čl. 18; 12/22 čl. 9: delete_paragraph čl. 18; 12/22 čl. 9: replace čl. 18; 12/22 čl. 9: replace čl. 18; 12/22 čl. 10: delete_paragraph čl. 19; 12/22 čl. 10: delete_paragraph čl. 19; 12/22 čl. 11: replace_paragraph čl. 20; 12/22 čl. 11: replace čl. 20; 12/22 čl. 12: replace čl. 23; 12/22 čl. 12: replace čl. 23; 12/22 čl. 12: insert_paragraph čl. 23; 12/22 čl. 12: insert_paragraph čl. 23."
+  ]
+}
