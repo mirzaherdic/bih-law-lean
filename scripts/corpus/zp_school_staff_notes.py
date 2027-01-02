@@ -55,9 +55,21 @@ NOTES = {
         "4/24 čl. 6 and 14 delete čl. 8 and 9 and renumber čl. 10 to 32 as čl. 8 to 30. **It does not adapt the references inside the text**: they still give "
         "the numbers of 16/22. So 'članak 13.' and 'članak 14.' (marks) are now čl. 11 and 12, 'članak 15.' (the commission) is čl. 13, 'članak 19.' and "
         "'članak 20.' (mentor, savjetnik) are čl. 17 and 18, 'članak 21.' is čl. 19, 'članaka 5. do 11.' is čl. 5 to 9. They are kept as printed.",
-        "The lists of elements (Prilog 1 to 6, the scoring forms printed after 4/24 and, for Prilog 1 and 2, after 1/26) are not in articles.jsonl: the "
-        "indicators and points they hold must be read in the issue before a finding rests on a score.",
-        "4/24 čl. 15 replaces 'Prilog 1', 'Prilog 2' and 'Prilog 3' by three new ones, while the new čl. 6 st. (2) names six.",
+        "Scoring lists (MH-3558, scripts/corpus/zp_assessment_lists.py): Prilog 1 and 2 as printed after 1/26 (pp. 39-50), Prilog 3 to 6 as printed after 4/24 "
+        "(pp. 249-268, in the order 5, 6, 3, 4). Each is a form: one paragraph per printed line or table row, cells joined by ' | ', empty cells at a row's end "
+        "left out, rows divided by a page break joined. The points of a group of extracurricular activities ('Bod') stand in one cell over all its rows, here in "
+        "the first: 1 for 1.1. to 1.16., 2 for 2.1. to 2.14., 3, 4, 5 and 6 for the groups after them; 'f' is the column for how often. The letters were "
+        "compared with the pages' text layer. The versions of Prilog 1 and 2 in 4/24 and of Prilog 1 to 3 in 16/22 are replaced and not kept.",
+        "Points against the marks of čl. 11 and 12 (MH-3558): Prilog 1 has 25 indicators in a) to e) (4, 4, 9, 4, 4) of 1 to 5 points, so 25 to 125 points; "
+        "the marks need 120, 100 and 50. Prilog 2 to 6 have 11 indicators each in a) and b) (6 and 5; Prilog 3: 7 and 4), so 11 to 55 points; the marks "
+        "need 50, 38 and 22. Every mark can be reached in every list. This reads the degrees 'Stalno' to 'Nikad' of Prilog 1, printed without figures, as the "
+        "5 to 1 of čl. 5 st. (2), and the points of čl. 11 st. (2) to (4) and čl. 12 st. (2) to (4) without those for extracurricular work, as st. (6) and the "
+        "lists' subtotals do.",
+        "Seen in the lists: čl. 8 st. (2) gives the elements of extracurricular work one to six points, while row 4.1. of every list allows 'max. 8 bodova' "
+        "(4 points, more than once); rows 1.9. to 1.11. name no maximum. 4/24 čl. 15 replaces 'Prilog 1', 'Prilog 2' and 'Prilog 3' by three new ones, while "
+        "the new čl. 6 st. (2) names six, and six are printed after it.",
+        "As printed in the lists: 'REHANILITATORA', 'portofoliio', 'Porofolio', 'potofolija', 'mjestao', 'sugestije roditelje', 'predloženih mjerama', '1.13' "
+        "without its full stop in Prilog 1 and 2. 'Nika d', 'Rijetk o', 'Poneka d' in narrow header cells are read as one word.",
         "As printed: words run together in 16/22 ('svaprava uvrijeme', 'radastručnog', 'natemelju', 'sukladnoovom'); čl. 11 st. (1) 'nezadovoljava' beside "
         "'ne zadovoljava'; čl. 12 st. (6) names points a) and b) of čl. 6, which 4/24 gave to other elements; the last article of 1/26 is numbered 16.",
     ],

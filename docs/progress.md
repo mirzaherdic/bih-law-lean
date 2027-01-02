@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3558 · Ingested the scoring lists (Prilog 1 to 6) of the Županija Posavska assessment rulebook for teachers and school associates: Prilog 1 and 2 from 1/26, 3 to 6 from 4/24; at most 125 points for teachers and 55 for associates, so every mark of čl. 11 and 12 can be reached. No new lint entries. Norms: MH-3862.
 - 2027-01-02 · MH-3524 · Kanton 10, norms of six acts on enrolment in primary and secondary schools, gifted pupils and primary art schools: 307 norms, every paragraph read; leads in `documentation/leads/mh-3524-k10-enrolment-gifted-art.md` (first: age limit 1 September against 1 April of the framework law); search MH-3859
 - 2027-01-02 · MH-3500 · Extract norms, ŽZH pedagogical standard of primary schools (1/09): 444 norms over the 51 articles and the annex, no unread paragraph; conventions, notes, leads in documentation/leads/mh-3500-zzh-primary-standard.md. Filed MH-3841 (find candidates).
 - 2027-01-02 · MH-3516 · Extracted the norms of the SBK adult education standards 2/19 (101) and of the rulebook on the organiser's procedure 2/25 (36); every paragraph and item read; leads recorded; candidate search filed as MH-3850

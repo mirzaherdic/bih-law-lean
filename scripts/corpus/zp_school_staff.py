@@ -5,7 +5,8 @@
 
   * qualifications of primary teachers, 18/22 (consolidated text), with eight later acts applied;
   * qualifications of secondary teachers, 19/22 (consolidated text), with 9/23, 11/24, 9/25 and 10/26 applied;
-  * assessment and promotion, 16/22, with 4/24 applied (1/26 replaces forms only);
+  * assessment and promotion, 16/22, with 4/24 applied (1/26 replaces forms only), and its scoring lists, Prilog 1 to 6
+    (zp_assessment_lists.py, MH-3558);
   * internship and professional exam, 2/05, with 3/07, 2/10, 6/16, 7/17 and 3/23 applied;
   * norm of direct work in secondary schools, 7/99, with 2/06 applied;
   * pedagogical supervision, 5/99, as published.
@@ -13,7 +14,7 @@
 Edit lists: scripts/corpus/amendments/canton-posavski-<slug>.json. Source as in zp_education.py. 5/99, 7/99, 2/05, 2/06 and
 3/07 are Word 97 files (one line per Word paragraph); the others are PDFs with a text layer, of which only the act's
 pages are read. Lines are joined by their indent: an item, a numbered paragraph or a first-line indent opens a line of
-its own, everything else continues the line above. The forms and the scoring lists printed after the acts are not read.
+its own, everything else continues the line above. The other forms printed after the acts are not read.
 """
 import argparse
 import datetime as dt
@@ -31,10 +32,11 @@ import amend  # noqa: E402
 import doc_text  # noqa: E402
 import pdf_text  # noqa: E402
 import usk_education as usk  # noqa: E402
+import zp_assessment_lists as lists  # noqa: E402
 import zp_civil_service as zps  # noqa: E402
 import zp_education as zp  # noqa: E402
 from fetch_act import check_sequence, count_articles  # noqa: E402
-from zp_school_staff_acts import ACTS, FIXES, ISSUES  # noqa: E402
+from zp_school_staff_acts import ACTS, ASSESSMENT, FIXES, ISSUES  # noqa: E402
 from zp_school_staff_notes import NOTES  # noqa: E402
 
 ARTICLE = re.compile(r"^Članak (\d+|l)\.?$")   # 7/99 prints 'Članak l.' for čl. 1, 2/05 'Članak 42'
@@ -216,6 +218,10 @@ def build(slug: str, dump: str | None) -> None:
         edits = json.loads((HERE / "amendments" / f"{zp.JURISDICTION}-{slug}.json").read_text(encoding="utf8"))
         usk.check_inserted(edits, {n: " ".join(" ".join(act_lines(slug, n)[0]).split()) for n in amending})
         log = amend.apply(articles, edits)
+    if slug == ASSESSMENT:
+        annexes, divided = lists.entries(lambda number: read_issue(slug, number))
+        articles += annexes
+        hyphens = sorted({*hyphens, *(f"{a}-{b}".strip("()") for a, b in divided)})
     issue = ISSUES[first]
     meta = {
         "title": act["title"],
