@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00658",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/uredba-o-vanrednoj-novcanoj-pomoci-braniocima-i-clanovima-njihovih-porodica",
+  "article": "čl. 6",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 4,
+  "offset": 412,
+  "evidence": "'se se' in čl. 6 st. 4, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiUredbaOVanrednojNovcanojPomociBraniocim.lint_00658",
+  "found_in": "MH-3285"
+ }
+]

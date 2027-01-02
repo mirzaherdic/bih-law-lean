@@ -154,7 +154,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Social protection law and the veterans' supplementary-rights law (MH-3045) | canton-unsko-sanski |
 | Županija Posavska: social protection, families with children, veterans (MH-3046) | canton-posavski--social |
 | Tuzlanski kanton: social protection and veterans' laws (MH-3047) | canton-tuzlanski--social-protection |
-| Zeničko-dobojski kanton: social protection and veterans' supplementary rights (MH-3048) | canton-zenicko-dobojski |
+| Zeničko-dobojski kanton: social protection and veterans' supplementary rights (MH-3048) | canton-zenicko-dobojski--social-protection |
 | BPK Goražde: social protection and veterans' supplementary rights (MH-3049) | canton-bosansko-podrinjski--social-protection |
 | SBK: social protection; supplementary rights of veterans (MH-3050) | canton-srednjobosanski--social-protection |
 | Social protection, families with children and veterans of Hercegovačko-neretvanski kanton (MH-3051) | canton-hercegovacko-neretvanski--social-protection |
@@ -191,3 +191,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Rulebooks on pupils, financing, higher and adult education (MH-3210) | canton-unsko-sanski--education |
 | Županija Posavska: bylaws on families with children, veterans and social protection (MH-3277) | canton-posavski--social |
 | Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |
+| Zeničko-dobojski kanton: bylaws on veterans' rights, maternity pay, health insurance, funeral costs (MH-3285) | canton-zenicko-dobojski--social-protection |

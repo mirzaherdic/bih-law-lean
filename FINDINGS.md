@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **257** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **93**
+Total: broken reference to another act: **9** · broken internal reference: **258** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **95**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -50053,6 +50053,24 @@ broken internal reference: 1
 repeated word: 1
 
 - LINT-00635 (probable, repeated word) čl. 8: “srednje srednje”. 'srednje srednje' in čl. 8 st. 3, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiPravilnikOPedagoskoStrucnomNadzoruUSred.lint_00635`
+
+### corpus/canton-zenicko-dobojski/uredba-o-novcanoj-egzistencijalnoj-naknadi-za-demobilizirane-branioce-i-supruznike-umrlih-demobiliziranih-branilaca
+
+repeated word: 1
+
+- LINT-00656 (probable, repeated word) čl. 12: “člana člana”. 'člana člana' in čl. 12, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiUredbaONovcanojEgzistencijalnojNaknadiZ.lint_00656`
+
+### corpus/canton-zenicko-dobojski/uredba-o-pomoci-u-rjesavanju-stambenog-pitanja-branilaca-i-clanova-njihovih-porodica
+
+broken internal reference: 1
+
+- LINT-00657 (probable, broken internal reference) čl. 4: “člana 6. stav (1) tačka 3) ove Uredbe” → čl. 6 st. 1 tač. 3. canton-zenicko-dobojski/uredba-o-pomoci-u-rjesavanju-stambenog-pitanja-branilaca-i-clanova-njihovih-porodica čl. 6 st. 1 prints no numbered points at any level, as lines or in its text, so it has no point 3; its list has 5 lettered points (a, b, c, d, e). A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiUredbaOPomociURjesavanjuStambenogPitanj.lint_00657`
+
+### corpus/canton-zenicko-dobojski/uredba-o-vanrednoj-novcanoj-pomoci-braniocima-i-clanovima-njihovih-porodica
+
+repeated word: 1
+
+- LINT-00658 (probable, repeated word) čl. 6: “se se”. 'se se' in čl. 6 st. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonZenickoDobojskiUredbaOVanrednojNovcanojPomociBraniocim.lint_00658`
 
 ### corpus/canton-zenicko-dobojski/zakon-o-nabavljanju-drzanju-i-nosenju-oruzja-i-municije
 

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00656",
+  "category": "repeated_word",
+  "act": "canton-zenicko-dobojski/uredba-o-novcanoj-egzistencijalnoj-naknadi-za-demobilizirane-branioce-i-supruznike-umrlih-demobiliziranih-branilaca",
+  "article": "čl. 12",
+  "quote": "člana člana",
+  "target": "'člana' twice",
+  "word": "člana",
+  "paragraph": 1,
+  "offset": 152,
+  "evidence": "'člana člana' in čl. 12, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZenickoDobojskiUredbaONovcanojEgzistencijalnojNaknadiZ.lint_00656",
+  "found_in": "MH-3285"
+ }
+]
