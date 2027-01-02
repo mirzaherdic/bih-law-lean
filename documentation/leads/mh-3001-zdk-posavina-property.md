@@ -14,9 +14,9 @@ Z = Zenica-Doboj law 12/26; P = Posavina law 10/26; D = Posavina decree 15/26. P
 
 | Finding | Provisions | In short | Certify |
 |---|---|---|---|
-| BIH-4259 | Z čl. 17 st. 1 vs 18 st. 2 | Small protocol gift: hand over vs may keep | MH-3690 |
-| BIH-4260 | Z čl. 8 st. 10 vs access law čl. 4, 5, 25 st. 3 | Check closed to the public vs access decided case by case | MH-3690 |
-| BIH-4261 | Z čl. 21 st. 3 vs Tax Administration law čl. 3, 7 | Relative's tax data vs tax secret | MH-3690 |
+| BIH-4259 | Z čl. 17 st. 1 vs 18 st. 2 | Small protocol gift: hand over vs may keep | MH-3690: rejected |
+| BIH-4260 | Z čl. 8 st. 10 vs access law čl. 4, 5, 25 st. 3 | Check closed to the public vs access decided case by case | MH-3690: proved once |
+| BIH-4261 | Z čl. 21 st. 3 vs Tax Administration law čl. 3, 7 | Relative's tax data vs tax secret | MH-3690: proved once |
 | BIH-4262 | P čl. 22 st. 1 vs ZP čl. 50 | Proceedings up to five years vs two or three | MH-3691 |
 | BIH-4263 | P čl. 4 i vs 14 st. 2 | 'Poklon' defined twice | MH-3692 |
 | BIH-4264 | P čl. 20 st. 4 vs 12/25 čl. 7 st. 1 c | Relatives' names and property on the web | MH-3691 |

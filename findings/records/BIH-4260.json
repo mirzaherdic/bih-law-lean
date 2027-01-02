@@ -42,8 +42,32 @@
       "quote": "Zakoni koji se usvoje nakon donošenja ovog zakona, a čija svrha nije izmjena ili dopuna ovog zakona, ni na koji način ne mogu ograničiti prava i obaveze utvrđene ovim zakonom."
     }
   ],
-  "explanation": "Situation: while the Office checks a minister's declaration, a journalist asks it whether the check has been opened and for its records. The cantonal law closes the whole procedure to the public until the final decision, with no test. The FBiH law orders every public organ of the Federation, a canton's included (čl. 3 tač. 2), to disclose what it holds, and lets it refuse only after finding an exemption of čl. 6 to 8 for this information and weighing the public interest (čl. 5, 9). Where no exemption is found, or the public interest prevails, the Office must disclose under one law and must not under the other. Čl. 25 st. 3 says that later laws may not limit these rights; across two legal orders it names the norm to apply and does not settle the pair. Doubts: (1) whether an exemption is met (prevention and detection of crime, čl. 6 tač. 2; the decision-making process, tač. 3; privacy, čl. 8) is for the organ to find in each case, so the conflict exists only where it is not, or where čl. 9 orders disclosure all the same: open terms; (2) 'nije dostupan za javnost' may mean only that the Office publishes nothing of its own accord (čl. 22 st. 1) and leaves requests to the FBiH law; the words do not say so; (3) 'zakoni' in čl. 25 st. 3 may mean federal laws only; čl. 4, second sentence, is enough without it. Version: 12/26 as published, no amendment found to 29/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
+  "explanation": "Proved once in MH-3690 (BihLaw.Findings.Bih4260.conflict). In May 2027 a journalist asks the Office in writing whether a full check of a minister's declaration has been opened, and on what day; there is no final decision yet. The cantonal law closes the whole check to the public until that decision, with no test. The FBiH law orders every public organ in the Federation (čl. 3 tač. 2) to disclose what it holds, and lets it refuse only after two findings for this very information: an exemption of čl. 6 to 8, and that disclosure is not in the public interest (čl. 5, 9). The conflict exists if the two findings are not both made: open terms. Where they are, or after the final decision, nothing collides (no_collision_if_exempt, no_collision_after_decision). The witness asks only for the fact and the day, which are factual information (čl. 6 tač. 3 leaves such information out of the protection of decision-making) and not the minister's property; whether telling would harm the detection of crime or touch privacy is for the Office to judge. All readings taken are inferences. Doubts: (1) 'nije dostupan za javnost' may mean only that the Office publishes nothing of its own accord (no_collision_if_only_publication); the words have no such limit, and publication has an article of its own (čl. 22). (2) The paragraph may leave the test of čl. 5 to the Office and say only what usually follows from it (no_collision_if_test_remains); but it names no test. (3) Access law čl. 4, second sentence, and čl. 25 st. 3 (later laws may not limit these rights): a federal law that puts itself above a cantonal one acts like a higher norm, so the closing stands in the cantonal law unlawfully and the finding remains; read instead as reconciling the two, the pair is settled for the access law (settled_if_clause_reconciles). 'Zakoni' in čl. 25 st. 3 may mean federal laws only; čl. 4 is enough without it. The cantonal law has no clause on the access law (čl. 28 names only the administrative procedure law, for service and summons). Version: 12/26 as published, no amendment found to 29/26. Found in MH-3001 (documentation/leads/mh-3001-zdk-posavina-property.md).",
   "status": "candidate",
   "found_in": "MH-3001",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4260",
+    "theorem": "BihLaw.Findings.Bih4260.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "osnovano može očekivati izazivanje značajne štete za sljedeće legitimne ciljeve Federacije",
+      "article": "čl. 6",
+      "decided_by": "the Office as the competent public organ, under court review",
+      "why": "an estimate of harm for the single case; the law only names the aims"
+    },
+    {
+      "term": "lične interese koji se odnose na privatnost trećeg lica",
+      "article": "čl. 8",
+      "decided_by": "the Office as the competent public organ, under court review",
+      "why": "the law does not say which facts on the holder of a public office are private"
+    },
+    {
+      "term": "saopćavanje informacije nije u javnom interesu",
+      "article": "čl. 5",
+      "decided_by": "the Office as the competent public organ, under court review",
+      "why": "a weighing of benefit and harm in the single case (čl. 9)"
+    }
+  ]
 }

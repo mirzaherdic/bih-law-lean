@@ -202,6 +202,8 @@ One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', th
 Decided in MH-2379 and MH-2660. Both are inferences: say so, and prove the other reading as a control.
 
 - **'Mirna okupljanja …, javne priredbe i drugi javni skupovi'** (RS law on public assembly čl. 1, 30; BIH-3803, and BIH-3323 for Tuzlanski kanton, rejected): the last kind leaves out the kinds named before it, where each has its own chapter and duty.
+- **A word whose definition is used to define a narrower kind ('protokolarnim poklonom smatra se poklon …')** (Zenica-Doboj law on officials' property čl. 17, 18; MH-3690, BIH-4259, rejected): where the act then gives the kind its own item in a list, its own
+  article and its own fine, the article on the wider word leaves the kind out.
 - **Two bodies that each lay down rules on one matter of an act** (state animal welfare law čl. 18 st. 5, 25 st. 4 against čl. 40; MH-2011, BIH-2846, 2847, rejected): first ask whether the act names two subjects; if it is one, the rule on a part prevails
   over the rule on the whole (also BIH-0795). It does not reach two provisions that name the same rule in the same words (BIH-0267).
 - **'Potvrđuje da je državljanstvo upisano'** (Brčko law on entity citizenship čl. 5 st. 4; BIH-3810, rejected) confirms an entry the entity's law makes and orders none, where the next paragraph says what is done when nothing was entered.
