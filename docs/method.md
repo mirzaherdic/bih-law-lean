@@ -107,7 +107,8 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--data-protection.md` | Its part on the state data protection law of 2025 |
 | `docs/method/conflicts--treaties.md` | Its part on treaties against laws: read it too when a norm is of a treaty or convention |
 | `docs/method/conflicts--taxes-and-contributions.md` | Its part on taxes and contributions: read it too when a norm is of a tax law or a law on contributions |
-| `docs/method/conflicts--cantonal-laws.md` | Its part on cantonal laws beside a federal law, and free legal aid in the cantons: read it too when a norm is of a cantonal law |
+| `docs/method/conflicts--cantonal-laws.md` | Its part on cantonal laws beside a federal law: read it too when a norm is of a cantonal law |
+| `docs/method/conflicts--free-legal-aid.md` | Its part on free legal aid in the cantons: read it too when a norm is of a law on free legal aid |
 | `docs/method/conflicts--hunting-and-animals.md` | Its part on hunting, animal welfare and the means of catching game: read it too when a norm is of such a law |
 | `docs/method/conflicts--house-rules.md` | Its part on house rules of prisons and of the correctional home, and on waiting times and limits in the laws on the execution of sanctions: read it too when a norm is of one of these |
 | `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |

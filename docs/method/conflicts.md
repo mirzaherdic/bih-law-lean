@@ -13,11 +13,12 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
 `docs/method/conflicts--lists-of-documents.md`: a bylaw's list of papers for a request against its law or the procedure law.
 `docs/method/conflicts--taxes-and-contributions.md`: taxes and contributions: the priority clause of the indirect tax procedure law, the RS laws on contributions and on profit tax.
-`docs/method/conflicts--cantonal-laws.md`: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods, free legal aid.
+`docs/method/conflicts--cantonal-laws.md`: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods.
+`docs/method/conflicts--free-legal-aid.md`: laws of the cantons on free legal aid.
 `docs/method/conflicts--treaties.md`: treaties against laws: a treaty that binds only the state, a fixed ban against a treaty freedom with limits ('necessary in a democratic society').
 `docs/method/conflicts--obligations-and-property.md`: bankruptcy, obligations and pledges, real rights and land registers.
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
-`docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays, income not counted on entry.
+`docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays, income not counted on entry; a cantonal veterans' law within itself.
 `docs/method/conflicts--hunting-and-animals.md`: hunting, animal welfare and the means of catching game, with the weapons law beside the hunting law.
 `docs/method/conflicts--criminal-procedure.md`: criminal procedure, witness protection and amnesty: expert costs, periods of a seizure, the presumption of innocence, data kept from the defence or from the public.
 `docs/method/conflicts--house-rules.md`: house rules of prisons and of the correctional home, and waiting times and limits in the laws on the execution of sanctions.
@@ -121,6 +122,9 @@ prove the range written for that case as a control.
 
 So too a minimum 'ako … nije propisano drugačije' against a ban with 'samo' in one act (SBK pupil assessment rulebooks; MH-3698, BIH-3098, 3107, proved twice): the proviso as a condition, as an exception, and 'samo' as one rule for all cases
 give three results. Prove all three; the finding stays a `candidate`.
+
+So too in two articles of one act: a municipal institution may start on the mayor's decision, and a fine falls on any institution that starts before the Ministry's finding (Zeničko-dobojski kanton čl. 69, 138; MH-3748, BIH-4338, rejected). The mayor's power is
+the exception, or it never has an effect. An inference: prove the two side by side as a control.
 
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, MH-3978, BIH-2783, proved once, BIH-2956, proved twice): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control. Without words that decide, the finding stays a `candidate`, also after a cross-check.

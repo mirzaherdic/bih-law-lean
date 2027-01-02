@@ -1,6 +1,6 @@
-# Method: what counts as a conflict: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods, free legal aid.
+# Method: what counts as a conflict: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods.
 
-Part of `docs/method/conflicts.md`, which names the other parts; moved here word for word.
+Part of `docs/method/conflicts.md`, which names the other parts; moved here word for word. Free legal aid in the cantons: `docs/method/conflicts--free-legal-aid.md`.
 
 ## Cantonal laws beside a federal law
 
@@ -38,6 +38,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   **A condition of BiH citizenship against čl. 9 st. 2** (BIH-4436, proved twice): every agreement in the corpus equates the other state's citizens with those of BiH (čl. 4), so where the agreement covers 'isto pravo' it may also make her a citizen for
   the canton's condition. Prove that as a control; without words that decide, the finding stays a `candidate`. **A closed list of cases ('samo') whose own list of papers names a further case** (BIH-4437, proved twice): the same.
 
+- **A canton's instruction on the health insurance of the uninsured** (Kanton 10 10/25 against FBiH Zakon o zdravstvenom osiguranju; MH-3766). All are inferences: prove the other reading as a control.
+  - The centre rules on the right and registers, the institute 'utvrđuje svojstvo' (čl. 53 st. 2; BIH-4447, rejected): two steps, which the federal law itself has (čl. 54 st. 1, 86 st. 1 item 7a).
+  - A certificate that no family member 'sukladno članku 20.' is insured (BIH-4448, rejected) counts only a relative through whom the applicant would be insured.
+  - The right ends without a yearly life certificate, or starts on the day of the request (BIH-4449, 4450, proved once): the sentence may only hold the payment back, or speak of using the right. No words decide. Prove both; the finding stays a `candidate`.
+
 - **A federal right whose conditions are left to the canton** ('Uvjeti i postupak … uređuju se propisom kantona', FBiH 36/99 čl. 26 st. 3; MH-3776, MH-3963, BIH-4370, proved twice): grant the canton all its ordinary conditions (income, no double right) in the federal
   norm's `scope`, and ask only whether one of them replaces the need the federal law itself names. An inference: prove as a control that nothing collides if any condition may be added; the finding stays a `candidate`.
 - **'Propisom kantona utvrđuju se iznosi' beside an article that says how the amount is found** (FBiH 36/99 čl. 27 st. 1, 25; MH-3951, BIH-4325; MH-3966, BIH-4382, certified): read as the figures that go into the method, since čl. 25 says
@@ -52,6 +57,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   clause such as čl. 6 st. 2 there, no right for who 'može koristiti' it under other rules, speaks against a further right), BIH-4331 and 4332 left candidates. Date the witness after 9 July 2025, when 52/22 čl. 46 stopped sending the compensation to the cantons' rules.
   So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
   not carried out (MH-3777, MH-3964, BIH-4376, 4377, proved twice, candidates): two more controls.
+- **The same questions where the limit stands in a cantonal bylaw against the canton's own labour law** (Kanton 10, decision 1/13 to 10/26; MH-3762, BIH-4432 father by agreement, 4433 one year of pay although the leave is extended after the child's
+  death; proved once): the bylaw is no 'poseban zakon', which weakens the reference but does not decide it. Prove as controls that it counts, another payer, and the limit read as an open list or for the ordinary leave only. Leave out whoever is paid under the canton's pay
+  laws: these send to 'propisi kojima se uređuje ova oblast u Županiji', so to the bylaw itself. Read the preamble for what the bylaw rests on.
 - **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787 and MH-3965, BIH-4452 to 4454, certified; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
   the canton regulates and may only widen (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove a separate cantonal right as a control. Items f) to m) are left to cantonal rules (čl. 11 st. 3): how they are carried
   out, not who has them; the same control. Choosing and dating the witness: `documentation/leads/mh-3310-zzh-social-protection.md`.
@@ -162,10 +170,10 @@ Decided in MH-2460 on the labour laws of two cantons:
   behind them as a control. Where the law's own words shut the difference out ('isključivo'), or both fix who pays, the pair is certified (BIH-3972, 3973). Where the law names a range ('od jedan do četiri sata') or a qualification that the standards narrow, it
   may give the whole of it or only a frame (BIH-3974, 3975, proved twice): prove both; without words that decide, the finding stays a `candidate`.
 
-- **A canton's instruction on the health insurance of the uninsured** (Kanton 10 10/25 against FBiH Zakon o zdravstvenom osiguranju; MH-3766). All are inferences: prove the other reading as a control.
-  - The centre rules on the right and registers, the institute 'utvrđuje svojstvo' (čl. 53 st. 2; BIH-4447, rejected): two steps, which the federal law itself has (čl. 54 st. 1, 86 st. 1 item 7a).
-  - A certificate that no family member 'sukladno članku 20.' is insured (BIH-4448, rejected) counts only a relative through whom the applicant would be insured.
-  - The right ends without a yearly life certificate, or starts on the day of the request (BIH-4449, 4450, proved once): the sentence may only hold the payment back, or speak of using the right. No words decide. Prove both; the finding stays a `candidate`.
+- **'Уколико … прописом донесеним на основу овог закона није другачије одређено' against ZUP čl. 2** (Tuzlanski kanton veterans' law čl. 55; MH-3753, BIH-4395, proved once): the clause may let a cantonal regulation depart from the ZUP, or only fill what
+  the ZUP leaves open (čl. 1 st. 2). Prove both; without words that decide, the finding stays a `candidate`. Claim only the power, unless a regulation that departs is in the corpus.
+- **A decision contrary to the law 'ništavo je', and in the review 'ukida, odnosno poništava i vraća'** (the same canton's social protection law čl. 94, 100; MH-3753, BIH-4393, proved once): compared whole the conditions cross (the review also covers breaches
+  of other laws), compared by the breach the review is special. Prove too the declaration as a proceeding of its own under the ZUP, and the annulment as enough. Without words that decide, the finding stays a `candidate`.
 
 ### Norms for higher education in Kanton Sarajevo
 
@@ -181,6 +189,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A certificate issued 'u roku sedam dana od … obavijesti o upisu' against a fine for enrolling without it** (Kanton 10 čl. 42, 44, 95; MH-3703, BIH-4281, rejected): the days are the last ones for issuing it, not the first, where the law owes it to a pupil
   who is moving. An inference: prove the certificate that exists only after the enrolment as a control.
 
+- **A half rate for small incomes against 'svim svojim prihodima' of every adult** (costs of an institution, Zeničko-dobojski kanton čl. 50, 52; MH-3748, BIH-4337, proved once): the conditions cross, but taking out the adult residents makes the half rate the special rule, and
+  taking čl. 50 whole makes the rule on adults the special one. Prove all three; without words that decide, the finding stays a `candidate`, also after a cross-check.
 - **Herzegovina-Neretva law on veterans** (MH-3749, each proved once). Without words that decide, prove both readings; the finding stays a `candidate`.
   - **A canton's sale of its own flats to their users, against Zakon o stvarnim pravima čl. 363 st. 1** ('ako posebnim zakonom nije drugačije određeno'; BIH-4348): the question of BIH-4555, whether a cantonal law is such a law.
   - **Two paragraphs that put one payment on two budgets, by two statuses one person can have** (BIH-4342): they collide if each says which budget bears the payment, not if each only has its budget hold the money.
@@ -210,27 +220,3 @@ the reasoning of BIH-1190):
 - **Look first for a body of second instance.** Without one an appeal lies only where a law provides it and names the body (čl. 11 st. 2). For a decision of a cantonal ministry under a cantonal law that is the canton's law (čl. 222 st. 2 and 4, 224 st. 1).
   If no cantonal law names one, the bylaw takes nothing away, and the court is open at once (čl. 222 st. 6). An inference: prove čl. 11 st. 1 alone as a control.
 - **It does not reach** a decision under a federal law (čl. 224 st. 4), of a body within a ministry (st. 2) or of a municipality (čl. 223): there the ZUP names the body itself, and a bylaw cannot exclude the appeal.
-
-## Free legal aid in the cantons
-
-Decided in MH-3537 for Kanton 10 and Županija Posavska, in MH-3538 for Unsko-sanski, Bosansko-podrinjski and Hercegovačko-neretvanski kanton, and in MH-3669 for Kanton Sarajevo, Zeničko-dobojski and Tuzlanski kanton. Compare each law's own words first:
-
-- **Poor means defined by need in the glossary and by a fixed limit in its own article** (MH-3540, BIH-4028 to 4030; the same pair in BIH-4173, MH-3671): the limit may be the measure of the test of need ('Utvrđivanje lošeg imovinskog stanja', 'kada to
-  utvrdi nadležni organ'), which would leave one meaning, but no words say so. The test of need is an open term and the only thing in which the two differ, so `BihLaw/Definitions.lean` cannot take the pair. The findings stay `candidate`s without `lean`.
-  It does not reach a glossary with an alternative that is a plain fact ('nema prihoda ili …', Zeničko-dobojski kanton; MH-3671, BIH-4177, proved once): take a witness without income who owns something open to enforcement, and write each open term
-  as an arbitrary function the theorem holds for. Prove as controls the limit as the measure, the limit only for who gets the aid, and 'nema prihoda' as an example of need; without words that decide, the finding stays a `candidate`.
-- **Means of a household member who is the opponent** (Kanton 10 and Unsko-sanski kanton čl. 14 st. 3, 4, Zeničko-dobojski čl. 15 st. 3, 4, Tuzlanski čl. 16 st. 2, 3; BIH-4021, 4027, 4178, 4182, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
-  it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
-- **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, 4031, 4032, 4174, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
-- **A printed form that declares want of means, for an applicant by status** (Zeničko-dobojski rulebook čl. 4, Obrazac 3 against law čl. 16 st. 2, 3; MH-3669, BIH-4181, proved once): the law's duty to enclose a statement of means names every
-  applicant, or only those who claim poor means; the printed sentence may be corrected, or not. No words decide. Prove each as a control; the finding stays a `candidate`, also after a cross-check. A blank on the form that a true figure can fill is no collision.
-- **Refusal 'ako nisu ispunjeni kriteriji' of the article on status alone, beside an own article on poor means** (Unsko-sanski kanton čl. 14 st. 1, 16 st. 1 a; BIH-4026, rejected): the right by means adds something only for those without a status, whom
-  the refusal would all shut out, so it is the special ground and prevails. An inference: prove the two side by side as a control. Not where the refusal names both articles.
-- **No appeal for refusal and withdrawal, and an appeal of the 'korisnik' against the same decisions** (Unsko-sanski kanton čl. 16 st. 4, 19 st. 2; BIH-4025, proved once): with 'korisnik' as the law defines it (aid was granted) the conditions cross; with anyone
-  the decision addresses, or with the ban compared for withdrawals alone, the ban is narrower and prevails. Prove all three; without words that decide, the finding stays a `candidate`.
-- **Proof of a status 'uz priložene dokaze' against ZUP čl. 158 st. 4** (Unsko-sanski, Bosansko-podrinjski, Hercegovačko-neretvanski kanton; MH-3539, BIH-4036 to 4038, proved once; Kanton Sarajevo, Tuzlanski kanton; MH-3670, BIH-4176, 4183, proved once): that the Institute must require the proof of
-  the applicant is an inference, weaker than where a rulebook lists the documents (BIH-1575). Prove as controls that anyone may supply it and that 'u skladu' with the ZUP leaves the proof to the ZUP. Take a status whose record the corpus shows.
-- **A form that says 'Dokument pribavlja podnosilac zahtjeva' beside each document** (Zeničko-dobojski kanton, Obrazac 2; MH-3670, BIH-4180, proved once): stronger, since it names who obtains the paper, but the boxes may only list what the file can hold: the
-  same control. Its last line has what a cantonal body holds obtained ex officio (an `Exception`), so take a paper of a federal body, the tax certificate.
-- **A cantonal power copied from the state law without its limit** (Kanton 10 school law čl. 41 st. 4, 'raniji ili odgođeni početak' without 'jednu godinu', against Okvirni zakon čl. 16 st. 4; MH-3693, BIH-0864, proved twice): the silence may allow any length or
-  leave the state's limit standing. Prove both; the finding stays a `candidate`, also where an amendment took the limit out while the canton's rulebook still has it. Where the canton names the longer time itself (BIH-0727), it collides.

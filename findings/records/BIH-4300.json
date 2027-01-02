@@ -3,7 +3,7 @@
   "title": "Veteran in Unsko-sanski kanton building a 120 m² business building: exempt from fees up to 150 m² (Zakon o dopunskim pravima branilaca čl. 31 st. 2) vs exempt only up to 100 m² (čl. 33 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the municipality that charges the fee for allotted land to a veteran who builds business premises of 120 m² for their own needs on a plot of 400 m². Čl. 31 st. 2 gives the exemption of st. 1 up to 150 m²; čl. 33 st. 1, which names the fees 'iz člana 31.', gives it with 'i to' for a business building up to 100 m². A dwelling of 200 m² on such a plot is a second case: čl. 31 sets no limit on its size, čl. 33 one of 150 m². Priority: 27/23 replaced both articles at once, so no order in time; neither is narrower for this fee. Doubts: (1) 'poslovni prostor' (premises) and 'poslovni objekat' (building) may be different things, the larger limit belonging to premises inside another building; (2) the 150 m² of čl. 31 may be the size of the plot, which the word order allows but the sense does not; (3) čl. 33 may be a further right and not a limit; 'i to' introduces a closed list, yet no word forbids more. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
   "found_in": "MH-3276",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4300",
+    "theorem": "BihLaw.Findings.Bih4300.not_genuine"
+  },
+  "rejected_reason": "Settled, proved in Lean (MH-3740): BihLaw.Findings.Bih4300.settled and not_genuine. Čl. 31 st. 2 is the rule on one fee, the one for allotted land, on plots up to 500 m²; čl. 33 st. 1 covers that fee and all those of čl. 32 st. 1, for building and for legalisation. So even if čl. 33 st. 1 is read as a limit, čl. 31 st. 2 is the narrower rule and prevails: 120 m² of business premises are free of the land fee and not of the fees of čl. 32. Read as the right it is worded as, čl. 33 st. 1 forbids nothing and nothing collides (no_collision_if_only_right). This is an inference, no clause. Grounds: 27/23 wrote both articles at once, and if the 100 m² also bound the fee of čl. 31, the 150 m² of the same amending law would have no case above 100 m² left, while čl. 33 keeps cases of its own for that fee (legalisation, a dwelling with business premises); in 31/20 (gazette text) čl. 31 already had the 150 m² and čl. 33 spoke only of the fees of čl. 32. The same answer holds for a dwelling of 200 m². If a ban were drawn a contrario from čl. 33 for larger buildings alone, the conflict would be genuine (genuine_if_ban_above_size)."
 }

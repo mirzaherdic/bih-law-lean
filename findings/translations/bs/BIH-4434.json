@@ -3,12 +3,14 @@
  "source": {
   "title": "93b7ed2737402911",
   "explanation": "c1d1a070274ebfb0",
+  "rejected_reason": "c0683e485428ca30",
   "defect.situation.0": "aaf11c473a91faa2",
   "defect.why_impossible.0": "289293d48a4c215f"
  },
  "text": {
   "title": "Zahtjev za naknadu plaće za vrijeme porodiljskog odsustva u Kantonu 10: podnosi se u roku od 90 dana od porođaja, uz priloženu doznaku ljekara za svaki mjesec do isteka odsustva (rodiljna odluka točka VI st. 3 item e, st. 5)",
   "explanation": "Pronađeno u MH-3306. Primjer: majka koja koristi cijelu godinu podnosi zahtjev 80. dana nakon porođaja. Doznake za preostale mjesece još ne postoje, pa se ne mogu priložiti; čekanje na njih čini zahtjev neblagovremenim i dovodi do gubitka mjeseci koji mu prethode (st. 6). Dvojba: tačka se može tumačiti tako da se doznake dostavljaju mjesec po mjesec nakon zahtjeva, što je način na koji isplata može funkcionirati i na šta upućuje izraz 'pojedinačno za svaki mjesec'; tekst kaže 'uz zahtjev se prilaže' i ne sadrži pravilo o naknadnom dostavljanju.",
+  "rejected_reason": "Obaveza se može ispuniti u svakom slučaju, što je dokazano u Leanu (MH-3762): BihLaw.Findings.Bih4434.not_defect (¬ ImpossibleDuty), uz tumačenje da tačka e opisuje niz potvrda, po jednu mjesečno, koji teče koliko i dopust: potvrde za započete mjesece prilažu se uz zahtjev, a ostale slijede iz mjeseca u mjesec. Ovo je zaključivanje, a ne odredba: st. 3 kaže 'uz zahtjev se prilaže' i ništa ne govori o naknadnoj dostavi. Razlozi: 'pojedinačno za svaki mjesec … pa sve dok porodiljni dopust traje' nema nikakvu svrhu ako se dostavlja jedan svežanj; zavod dobija novac za protekli mjesec (točka VII st. 1) i plaća srazmjerno iskorištenom dopustu (točka IV st. 2); majka može prekinuti dopust nakon 42 dana od poroda (Zakon o radu čl. 62 st. 3), pa njegov posljednji mjesec nije poznat na dan podnošenja zahtjeva; a doslovno tumačenje onemogućilo bi svakoj majci s uobičajenim dopustom od godinu dana da zahtjev podnese na vrijeme. Ako se tekst čita doslovno, tako da se sve potvrde prilažu odjednom, obavezu je nemoguće ispuniti samo ako se nijedna potvrda ne izdaje prije nego što počne mjesec na koji se odnosi (kontrola impossible_if_all_at_once). Nijedna pročitana odredba u korpusu to ne propisuje; ako se potvrde mogu izdati i za naredne mjesece, može se ispoštovati i doslovni tekst (met_if_issued_ahead).",
   "defect.situation.0": "majka koja koristi cijelu godinu odsustva i podnosi zahtjev blagovremeno, u roku od 90 dana od porođaja",
   "defect.why_impossible.0": "uz zahtjev se mora priložiti doznaka ljekara za svaki mjesec do isteka odsustva, a doznake za mjesece koji tek dolaze ne postoje u trenutku kada zahtjev treba podnijeti"
  }
