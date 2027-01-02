@@ -3,7 +3,7 @@
   "title": "Who consents to the statute of the Veterinary Chamber of the Federation: the federal minister (FBiH Zakon o veterinarstvu čl. 114 st. 4), or the Government of the Federation (state Zakon o veterinarstvu u BiH čl. 60 st. 2)",
   "kind": "duty_conflict",
   "scope": "entity_vs_state",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the Chamber changes the part of its statute on licences, a public power. The FBiH law asks for the minister's consent, the state law for the Government's. A statute the minister approved and the Government did not is valid by the one and not by the other. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) both consents can be obtained, so read as two conditions the laws agree; (2) for the parts outside the public powers only the FBiH rule speaks.",
   "found_in": "MH-1664",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in Lean (MH-2017): BihLaw.Findings.Bih2868.not_genuine (no_collision). Each law asks for one consent to the Chamber's statute, and both can be obtained. Neither law says that its consent is enough, that the statute takes effect with it, or that no other body may consent. Decided alike in MH-2017 for BIH-2867 to 2870: two conditions set by two laws add up, because both decisions can be obtained; a text that makes one body's decision enough collides with a ban that only another body's decision lifts (as BIH-1327). The state law's čl. 60 has no words like 'može … kada' (čl. 63) or 'dozvoljava se … odlukom' (čl. 24). If one body refuses, only its own law's condition is unmet; the other law does not order the Chamber to apply the statute all the same. This is an inference from silence. Two other readings would make the conflict genuine and are proved as controls: each consent reserved to its body alone (conflict_if_exclusive), and the Government's consent enough for the part on public powers (conflict_if_enough).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2868",
+    "theorem": "BihLaw.Findings.Bih2868.not_genuine"
+  }
 }

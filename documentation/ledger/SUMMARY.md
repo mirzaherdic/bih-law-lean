@@ -1522,4 +1522,4 @@ Acts: 2122 (1488 with extracted norms). Techniques: 10. Pairs: 21220.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3966.
+Findings named by `searched` entries (new or related): 3967.

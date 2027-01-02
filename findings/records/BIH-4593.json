@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4593",
+  "title": "Mark of a cow on the move once the state identification system is in full use: the mark prescribed by the federal minister (FBiH Zakon o veterinarstvu čl. 16 st. 1, 5) vs no means of identification but the state one without the Office's approval (state Zakon o veterinarstvu u BiH čl. 16 st. 3, 5)",
+  "kind": "duty_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 16 st. 1",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Radi otkrivanja, sprječavanja i iskorjenjivanja zaraznih i parazitskih bolesti i kontrole prometa goveda, ovaca, koza, svinja i konja provodi se obavezno označavanje."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu",
+      "gazette": "Službene novine Federacije BiH 46/00",
+      "article": "čl. 16 st. 5",
+      "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+      "quote": "Federalni ministar propisuje oblik i sadržaj obavezne oznake za označavanje životinja, način i postupak označavanja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 16 st. 3",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Vijeće ministara, na prijedlog Ureda, propisuje detaljne uslove identifikacije životinja"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 34/02",
+      "article": "čl. 16 st. 5",
+      "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+      "quote": "Nakon potpune implementacije sistema za goveda i druge vrste, zabranjena je upotreba bilo kojeg drugog identifikacijskog modaliteta za kretanje životinja bez prethodnog odobrenja Ureda."
+    }
+  ],
+  "explanation": "Found in MH-1664, which named the pair inside BIH-2870 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md); split off and filed on its own in MH-2017 (2. 1. 2027), when BIH-2870 was rejected. Situation: a cow is sent to a market after the state system is fully in use for cattle. The FBiH law has it marked with the mark whose form and content the federal minister prescribes; the state law leaves identification to the Council of Ministers and forbids any other way of identification for the movement without the Office's approval. Unlike two consents or two papers, a second mark does not simply add up, because the state law bans it. Priority: two legal orders; the state law does not repeal 46/00 (čl. 102), and its čl. 99 orders the entities to align it. Doubts: (1) the ban starts only 'nakon potpune implementacije', a fact the law does not date and no text read shows; (2) the Office may approve the other means; (3) the minister can prescribe the state mark, and then both are honoured; (4) 'identifikacijski modalitet' may mean the method (tag, brand, electronic) and not the form of the mark.",
+  "found_in": "MH-1664",
+  "found_at": "2026-12-25"
+}

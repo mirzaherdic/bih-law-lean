@@ -154948,8 +154948,8 @@
   },
   {
     "id": "BIH-2867",
-    "title": "Who decides that a veterinary organisation meets the conditions for work: the cantonal or federal minister (FBiH Zakon o veterinarstvu čl. 82 st. 2, 3), or the Veterinary Chamber (state Zakon o veterinarstvu u BiH čl. 63 st. 1)",
-    "kind": "duty_conflict",
+    "title": "Work of a veterinary organisation that the Veterinary Chamber has verified and the minister has not: allowed (state Zakon o veterinarstvu u BiH čl. 63 st. 1) vs forbidden until the competent minister's decision (FBiH Zakon o veterinarstvu čl. 82 st. 2, 3)",
+    "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
     "severity": "medium",
@@ -154982,16 +154982,20 @@
         "quote": "Veterinarska organizacija može obavljati veterinarske djelatnosti kada veterinarska komora odlukom utvrdi da veterinarska organizacija ispunjava propisane uslove za određeni organizacioni oblik."
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a new veterinary station asks for the decision that it meets the conditions. The FBiH law has a minister adopt it (likewise čl. 92 st. 2 and, for a practice, čl. 102 st. 1), the state law the Chamber, whose FBiH role is only a prior opinion (čl. 82 st. 1). A station with the Chamber's decision alone may work by the state law and may not by čl. 82 (fine: čl. 143 st. 1 tač. 26); one with the minister's decision alone the other way round (state law čl. 93 st. 1 tač. 45). Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubt: the founder can obtain both decisions, so read as two conditions the laws agree; the conflict is in which body decides the one question.",
+    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved in MH-2017 (BihLaw.Findings.Bih2867.conflict). Situation: a new veterinary station gives treatment and advice for which no concession is needed. The Chamber has found by decision that it meets the conditions; the cantonal minister has not decided. By the state law it may work; by čl. 82 st. 2 of the FBiH law it may not begin (also čl. 92 st. 2; fine: čl. 143 st. 1 tač. 26). In the FBiH law the Chamber only gives a prior opinion (čl. 82 st. 1). Decided alike in MH-2017 for BIH-2867 to 2870: two conditions set by two laws add up, because both decisions can be obtained; a text that makes one body's decision enough collides with a ban that only another body's decision lifts (as BIH-1327). Here the state law says when the organisation may work ('može … kada'), and where it wants more than the Chamber's decision it says so: the concession of st. 3 ('osim odluke iz stava 1. … i'). For activities without a concession the Chamber 'dozvoljava' the work (st. 2). This is an inference from the structure of čl. 63. Controls: if st. 1 is only one more condition, nothing collides (no_collision_if_only_condition); nor when both decisions are there (no_collision_with_both). Objection: state čl. 82 tač. 22 lists 'izdavanje dozvola za obavljanje određenih veterinarskih djelatnosti' among the tasks of the Office and the entity bodies. It names no activity, and the law itself asks for such a permit elsewhere (čl. 52 st. 3, supply with medicines); if it reserved the minister's decision, nothing would collide (no_collision_if_permit_reserved). Priority: the state law 34/02 (in force 30. 11. 2002) is later than 46/00 but of another legal order, and it does not repeal it (čl. 102 names other laws). Čl. 99 gave the entities one year to bring 46/00 into line; that is an order to the legislator, not a clause on which norm applies, and no FBiH law doing so was found. Čl. 98 st. 2 keeps only bylaws. That the state law should win says which text yields, not that the two agree. Not modelled: čl. 59 st. 3 of the state law, by which the entity body verifies if the Chamber loses its public powers. Čl. 82 st. 3 of the FBiH law cites paragraphs 5 to 7 of čl. 80, which has four; for a station čl. 92 st. 2 names the cantonal ministry.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2867",
+      "theorem": "BihLaw.Findings.Bih2867.conflict"
+    }
   },
   {
     "id": "BIH-2868",
     "title": "Who consents to the statute of the Veterinary Chamber of the Federation: the federal minister (FBiH Zakon o veterinarstvu čl. 114 st. 4), or the Government of the Federation (state Zakon o veterinarstvu u BiH čl. 60 st. 2)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -155024,12 +155028,17 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: the Chamber changes the part of its statute on licences, a public power. The FBiH law asks for the minister's consent, the state law for the Government's. A statute the minister approved and the Government did not is valid by the one and not by the other. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) both consents can be obtained, so read as two conditions the laws agree; (2) for the parts outside the public powers only the FBiH rule speaks.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-2017): BihLaw.Findings.Bih2868.not_genuine (no_collision). Each law asks for one consent to the Chamber's statute, and both can be obtained. Neither law says that its consent is enough, that the statute takes effect with it, or that no other body may consent. Decided alike in MH-2017 for BIH-2867 to 2870: two conditions set by two laws add up, because both decisions can be obtained; a text that makes one body's decision enough collides with a ban that only another body's decision lifts (as BIH-1327). The state law's čl. 60 has no words like 'može … kada' (čl. 63) or 'dozvoljava se … odlukom' (čl. 24). If one body refuses, only its own law's condition is unmet; the other law does not order the Chamber to apply the statute all the same. This is an inference from silence. Two other readings would make the conflict genuine and are proved as controls: each consent reserved to its body alone (conflict_if_exclusive), and the Government's consent enough for the part on public powers (conflict_if_enough).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2868",
+      "theorem": "BihLaw.Findings.Bih2868.not_genuine"
+    }
   },
   {
     "id": "BIH-2869",
-    "title": "Who finds that nothing stands against an import of animals or animal products: the Federal Ministry (FBiH Zakon o veterinarstvu čl. 67 st. 1), or the veterinary inspector at the border under the state Office (state Zakon o veterinarstvu u BiH čl. 87 tač. 1, čl. 83 st. 3)",
-    "kind": "duty_conflict",
+    "title": "Import of animals or animal products that the veterinary inspector at the border has cleared, without a decision of the Federal Ministry: allowed (state Zakon o veterinarstvu u BiH čl. 24 st. 4, čl. 87 tač. 1) vs forbidden (FBiH Zakon o veterinarstvu čl. 67 st. 1)",
+    "kind": "permission_conflict",
     "scope": "entity_vs_state",
     "status": "candidate",
     "severity": "high",
@@ -155044,13 +155053,13 @@
         "quote": "mogu se uvoziti i provoziti na osnovu rješenja Federalnog ministarstva kojim se utvrđuje da ne postoje veterinarsko-zdravstvene smetnje za uvoz i provoz tih pošiljki"
       },
       {
-        "jurisdiction": "fbih",
+        "jurisdiction": "state",
         "rank": "law",
-        "act": "Zakon o veterinarstvu",
-        "gazette": "Službene novine Federacije BiH 46/00",
-        "article": "čl. 62 st. 2",
-        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
-        "quote": "Veterinarsko-zdravstvene preglede i kontrolu na graničnim veterinarskim prijelazima obavlja federalni granični veterinarski inspektor"
+        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 34/02",
+        "article": "čl. 24 st. 4",
+        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+        "quote": "dozvoljava se nakon prethodnog veterinarskog pregleda na granici, odlukom kojom se, za svaki slučaj posebno, ustanovljava da, s obzirom na propisane uslove, nema veterinarskih smetnji za njihov uvoz i tranzit"
       },
       {
         "jurisdiction": "state",
@@ -155060,27 +155069,22 @@
         "article": "čl. 87 st. 1 tač. 1",
         "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
         "quote": "odobriti uvoz i tranzit životinja, sirovina, prehrambenih proizvoda, proizvoda, lijekova i medicinskih pomagala, stočne hrane i otpadaka, odlukom kojom za svaki slučaj posebno ustanovljava da, na osnovu propisanih uslova, nema veterinarskih smetnji za njihov uvoz i tranzit"
-      },
-      {
-        "jurisdiction": "state",
-        "rank": "law",
-        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
-        "gazette": "Službeni glasnik BiH 34/02",
-        "article": "čl. 83 st. 3",
-        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
-        "quote": "Ured će preko svog odjeljenja za inspekcijske poslove ostvarivati inspekcijsku kontrolu u međunarodnoj trgovini"
       }
     ],
-    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a consignment of meat comes to a border crossing in the Federation. The FBiH law wants the finding 'no veterinary obstacle' from the Federal Ministry and the examination from a federal border inspector (also čl. 126, 136); the state law gives the same finding, for each consignment, to the inspector at the border and the control in international trade to the Office. A consignment the border inspector approved is lawful by the state law and, without the Ministry's decision, an offence by čl. 144 st. 1 tač. 21 of the FBiH law. Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Foreign trade is a matter of the institutions of BiH (Ustav BiH čl. III st. 1), which speaks for the state law. Doubts: (1) the importer may obtain both decisions; (2) which inspector works 'na graničnom prijelazu' čl. 87 does not say in so many words; čl. 83 st. 3 does.",
+    "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md), proved in MH-2017 (BihLaw.Findings.Bih2869.conflict). Situation: a lorry of fresh meat from a registered facility comes to a crossing in the Federation. The inspector examines it and decides that no veterinary obstacle stands against the import; the importer has no decision of the Federal Ministry. The state law allows the import, the FBiH law does not (an offence by its čl. 144 st. 1 tač. 21). Decided alike in MH-2017 for BIH-2867 to 2870: two conditions set by two laws add up, because both decisions can be obtained; a text that makes one body's decision enough collides with a ban that only another body's decision lifts (as BIH-1327). Here the state law says by which decision the import is allowed ('dozvoljava se … odlukom', čl. 24 st. 4, added to the norms in MH-2017) and has the inspector allow it ('odobriti', čl. 87 tač. 1). Where it wants a further consent it says so: čl. 24 st. 6, foreign wild species. This is an inference from the structure of čl. 24. The state law's own further conditions are encoded as exceptions (čl. 21 st. 1, čl. 24 st. 6, čl. 26 st. 1 and 2). Controls: if čl. 24 st. 4 is only one more condition, nothing collides (no_collision_if_only_condition); nor if the 'propisani uslovi' of the decision took in the Ministry's decision (no_collision_if_condition_included), which is not followed because the Council of Ministers prescribes them (čl. 24 st. 8). Priority: the state law 34/02 (in force 30. 11. 2002) is later than 46/00 but of another legal order, and it does not repeal it (čl. 102 names other laws). Čl. 99 gave the entities one year to bring 46/00 into line; that is an order to the legislator, not a clause on which norm applies, and no FBiH law doing so was found. Čl. 98 st. 2 keeps only bylaws. That the state law should win says which text yields, not that the two agree. Foreign trade policy is a matter of the institutions of BiH (Ustav BiH čl. III st. 1 tač. b), which speaks for the state law. Not part of the proof: who examines at the border. FBiH čl. 62 st. 2 names the federal border inspector, state čl. 83 st. 3 gives control in international trade to the Office, and the FBiH Zakon o inspekcijama (73/14) čl. 175 keeps that control in the Federation until inspection is set up at state level; none of this touches the Ministry's decision. The state bylaws on import were not read.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2869",
+      "theorem": "BihLaw.Findings.Bih2869.conflict"
+    }
   },
   {
     "id": "BIH-2870",
     "title": "Who prescribes the form of the animal passport: the federal minister (FBiH Zakon o veterinarstvu čl. 52 st. 4), or the Council of Ministers (state Zakon o veterinarstvu u BiH čl. 16 st. 3)",
     "kind": "duty_conflict",
     "scope": "entity_vs_state",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -155104,7 +155108,12 @@
     ],
     "explanation": "Found in MH-1664 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md). Situation: a passport for a calf is issued on a form that differs from the one of the other authority. The keeper must have one passport per animal; the FBiH law sends to the minister's form, the state law to the look and content laid down by the Council of Ministers. The same split holds for the mark: čl. 16 st. 5 of the FBiH law (the minister) against čl. 16 st. 3 and 5 of the state law, which bans any other way of identification without the Office's approval once the system works. Within the FBiH law a third body is named (čl. 54 st. 6, the Chamber: BIH-2773). Priority: the state law 34/02 is later but does not repeal 46/00 (its čl. 102 names other laws); čl. 99 gave the entities one year to bring 46/00 into line and no FBiH law doing so was found; čl. 98 st. 2 keeps only bylaws, where not contrary. Both texts stand; that the state law should win is an argument about which one yields and does not show that they agree. Doubts: (1) the minister can copy the state form, and then both are honoured; (2) the state passport starts with cattle (čl. 16 st. 1), so for other species it applies only as the system is extended.",
     "found_in": "MH-1664",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-2017): BihLaw.Findings.Bih2870.not_genuine (no_collision). The two laws use one name for two papers. The FBiH 'pasoš' is a health paper for a movement: it confirms that no infectious disease was found in the place of origin (čl. 51 st. 4), is needed for the movements of čl. 51 st. 2 and may be issued only on proof of the ordered measures (čl. 52 st. 3). In the state law that paper is the 'veterinarski certifikat' (čl. 16 st. 6 to 10, st. 7 in nearly the same words), and the 'pasoš za životinje' is a part of the identification system (čl. 16 st. 1, 3). Each form is prescribed for its own paper, and an animal can have both. The federal minister's rulebook 55/12 points the same way: made under čl. 118 st. 1 tač. 2 of the FBiH law, on the charge for issuing the passport, it sets the charge for the 'svjedodžba o zdravstvenom stanju životinja'. This is an inference from what the papers are for, not a clause; the FBiH passport also shows the keeper and the mark (čl. 51 st. 3). If both laws meant one paper, the conflict would be genuine (conflict_if_one_paper). The mark of the animal, which the explanation mentions, is a question of its own and was filed as a separate candidate in MH-2017.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2870",
+      "theorem": "BihLaw.Findings.Bih2870.not_genuine"
+    }
   },
   {
     "id": "BIH-2871",
@@ -246478,5 +246487,54 @@
       ],
       "not_discretion": "St. 7 fixes the number itself ('osigurava se sljedeći broj obroka') and leaves no choice; no residual line covers longer programmes. St. 3 leaves 'prehranu djece' to a rulebook on nutrition that is not in the corpus; st. 4 describes it as being about the kind and composition of meals, so it is not read as setting their number, but its text was not checked."
     }
+  },
+  {
+    "id": "BIH-4593",
+    "title": "Mark of a cow on the move once the state identification system is in full use: the mark prescribed by the federal minister (FBiH Zakon o veterinarstvu čl. 16 st. 1, 5) vs no means of identification but the state one without the Office's approval (state Zakon o veterinarstvu u BiH čl. 16 st. 3, 5)",
+    "kind": "duty_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu",
+        "gazette": "Službene novine Federacije BiH 46/00",
+        "article": "čl. 16 st. 1",
+        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+        "quote": "Radi otkrivanja, sprječavanja i iskorjenjivanja zaraznih i parazitskih bolesti i kontrole prometa goveda, ovaca, koza, svinja i konja provodi se obavezno označavanje."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu",
+        "gazette": "Službene novine Federacije BiH 46/00",
+        "article": "čl. 16 st. 5",
+        "url": "https://fmpvs.gov.ba/wp-content/uploads/2017/Veterinarstvo/Veterinarstvo-zakoni/vet-zakonFBiH4600.pdf",
+        "quote": "Federalni ministar propisuje oblik i sadržaj obavezne oznake za označavanje životinja, način i postupak označavanja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 34/02",
+        "article": "čl. 16 st. 3",
+        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+        "quote": "Vijeće ministara, na prijedlog Ureda, propisuje detaljne uslove identifikacije životinja"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o veterinarstvu u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 34/02",
+        "article": "čl. 16 st. 5",
+        "url": "https://www.vet.gov.ba/public/data/documents/346/Zakon%20o%20veterinarstu-bos.pdf",
+        "quote": "Nakon potpune implementacije sistema za goveda i druge vrste, zabranjena je upotreba bilo kojeg drugog identifikacijskog modaliteta za kretanje životinja bez prethodnog odobrenja Ureda."
+      }
+    ],
+    "explanation": "Found in MH-1664, which named the pair inside BIH-2870 (documentation/leads/mh-1664-animal-veterinary-plant-health-search.md); split off and filed on its own in MH-2017 (2. 1. 2027), when BIH-2870 was rejected. Situation: a cow is sent to a market after the state system is fully in use for cattle. The FBiH law has it marked with the mark whose form and content the federal minister prescribes; the state law leaves identification to the Council of Ministers and forbids any other way of identification for the movement without the Office's approval. Unlike two consents or two papers, a second mark does not simply add up, because the state law bans it. Priority: two legal orders; the state law does not repeal 46/00 (čl. 102), and its čl. 99 orders the entities to align it. Doubts: (1) the ban starts only 'nakon potpune implementacije', a fact the law does not date and no text read shows; (2) the Office may approve the other means; (3) the minister can prescribe the state mark, and then both are honoured; (4) 'identifikacijski modalitet' may mean the method (tag, brand, electronic) and not the form of the mark.",
+    "found_in": "MH-1664",
+    "found_at": "2026-12-25"
   }
 ]

@@ -36,10 +36,10 @@ ZVS does not repeal ZVF (čl. 102 names three other laws). Čl. 99 names 46/00 a
 - **BIH-2864**: Amount of compensation. ZVF čl. 46 st. 1 against ZVS čl. 47 st. 1.
 - **BIH-2865**: Cost of vaccination and tests. ZVF čl. 12, 120 against ZVS čl. 45, 49 st. 3.
 - **BIH-2866**: Time limit for an appeal against the Chamber. ZVF čl. 117 against ZVS čl. 89 st. 1.
-- **BIH-2867**: Who verifies a veterinary organisation. ZVF čl. 82 against ZVS čl. 63.
-- **BIH-2868**: Who consents to the Chamber's statute. ZVF čl. 114 st. 4 against ZVS čl. 60 st. 2.
-- **BIH-2869**: Who decides on an import. ZVF čl. 62, 67 against ZVS čl. 83 st. 3, 87.
-- **BIH-2870**: Who prescribes the animal passport. ZVF čl. 52 st. 4 against ZVS čl. 16 st. 3.
+- **BIH-2867**: Who verifies a veterinary organisation. ZVF čl. 82 against ZVS čl. 63. Proved once (MH-2017).
+- **BIH-2868**: Who consents to the Chamber's statute. ZVF čl. 114 st. 4 against ZVS čl. 60 st. 2. Rejected (MH-2017): both consents can be obtained.
+- **BIH-2869**: Who decides on an import. ZVF čl. 67 against ZVS čl. 24 st. 4, 87. Proved once (MH-2017).
+- **BIH-2870**: Who prescribes the animal passport. ZVF čl. 52 st. 4 against ZVS čl. 16 st. 3. Rejected (MH-2017): two papers. ZVF's passport does the work of ZVS's certificate (čl. 16 st. 6 to 10, form by the state Ministry); an animal can carry both, so that is no candidate either.
 - **BIH-2871**: Work of technicians. ZVF čl. 111 st. 3 against ZVS čl. 52 st. 4.
 - **BIH-2872**: Cost of a second analysis. ZVF čl. 131 st. 5 against ZVS čl. 32 st. 6.
 - **BIH-2873**: Emergency slaughter outside a slaughterhouse. ZVF čl. 75 st. 2 against ZVS čl. 28. Weak: depends on a bylaw.
@@ -100,7 +100,7 @@ Fines against ZP BiH čl. 19 and its procedure (MH-1478): BIH-2396 (ZVS), BIH-23
 - **Inspectors (ZVF čl. 128; ZVS čl. 81)**: experience, training and examination add up.
 - **Import from approved facilities (ZVF čl. 67 st. 3; ZVS čl. 26)**: both approvals can be demanded.
 - **Experiments (ZVF čl. 78 st. 7; ZDŽ čl. 31, 32)**: an institution with a permit meets both. **Standards of slaughter (ZVF čl. 78 st. 8; ZDŽ čl. 17 st. 4, 40 tač. d)**: two sets of standards, the stricter meets both.
-- **Mark of animals (ZVF čl. 16 st. 5; ZVS čl. 16)**: in the passport candidate. **Fur farms (ZVF čl. 18; ZDŽ čl. 4 tač. bb)**: the ban starts in 2028 (čl. 43 st. 5).
+- **Mark of animals (ZVF čl. 16 st. 5; ZVS čl. 16)**: first in the passport candidate, since MH-2017 BIH-4593. **Fur farms (ZVF čl. 18; ZDŽ čl. 4 tač. bb)**: the ban starts in 2028 (čl. 43 st. 5).
 - **Loss of the right to compensation (ZVF čl. 47; ZVS čl. 46)**: the grounds agree in substance.
 
 ## Against the hunting, fishing and medicines laws: dropped

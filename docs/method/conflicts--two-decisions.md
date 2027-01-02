@@ -1,0 +1,16 @@
+# Method: two laws that each ask for the decision of another body
+
+Part of `docs/method/conflicts.md`. Read it when two laws of different legal orders give a decision, a consent or a form to two bodies.
+Decided in MH-2017 on the FBiH veterinary law (46/00) against the state one (34/02), after BIH-1327. All are inferences: say so, and prove the
+other reading as a control.
+
+- **Two conditions add up.** Where each law only asks for its own body's decision or consent, both can be obtained and nothing collides, also when
+  one body refuses (the minister's and the Government's consent to one statute: BIH-2868, rejected).
+- **A permission does not add up with a ban.** Where one law says that the one decision is enough ('može … kada', 'dozvoljava se … odlukom'), and the
+  other forbids the act until another body decides, the act is allowed and forbidden at once: a `permission_conflict` (who verifies a veterinary
+  organisation, who clears an import: BIH-2867, BIH-2869, proved once). A sign that the decision is enough: the same article names the cases
+  that need more ('osim odluke iz stava 1. … i koncesiju'). Encode those as exceptions of the permission.
+- **Who prescribes a form**: first see whether the two laws mean one paper. Compare what it certifies and when it is needed, not its name ('pasoš za
+  životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
+  prescribers is a conflict (BIH-1194).
+- **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.

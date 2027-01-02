@@ -102,6 +102,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--enforcement.md` | Its part on enforcement procedure laws |
 | `docs/method/conflicts--constitutions-and-elections.md` | Its part on constitutions and the election law: read it too when a norm is of a constitution or the election law |
 | `docs/method/conflicts--data-protection.md` | Its part on the state data protection law of 2025 |
+| `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |
 | `docs/method/conflicts--pay-and-collective-agreements.md` | Its part on collective agreements and the state pay law: read it too when a norm is of a collective agreement or sets pay in the institutions of BiH |
 | `docs/method/candidates.md` | Applicable analysis in every candidate search; the coverage ledger; bulk runs; the retrospective sweep |
 | `docs/method/search-tools.md` | Finite-case search; joint compliance; threshold-grid search |

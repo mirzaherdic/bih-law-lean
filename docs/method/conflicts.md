@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--enforcement.md`: enforcement procedure laws.
 `docs/method/conflicts--constitutions-and-elections.md`: constitutions (state, entity, cantonal) and the election law: duties and limits they set, the quorum of the Constitutional Court, seats kept for the constituent peoples, vital national interests.
 `docs/method/conflicts--data-protection.md`: the state data protection law of 2025 against older acts, and against the property laws.
+`docs/method/conflicts--two-decisions.md`: two laws that each ask for the decision, consent or form of another body.
 `docs/method/conflicts--pay-and-collective-agreements.md`: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws.
 
 ## What counts as a conflict
