@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Ingests the school standards of Kanton 10: the pedagogical standard of primary schools, the rulebooks on teachers' weekly
-workload and on the number of pupils in a class (MH-3194).
+workload and on the number of pupils in a class (MH-3194), the rulebooks on the qualifications of school staff (MH-3510).
 
   python3 scripts/corpus/hbz_school_standards.py [--offline] [--only SLUG] [--dump]
 
@@ -12,7 +12,8 @@ so each act has a transcription in scripts/corpus/transcribed/ made from the lay
   two spaces and a line  the next line of that paragraph: a list item or a table row, cells divided by " | "
 check_words() then compares the transcription with the pages: every letter and digit, in the same order, article by article; in the
 articles named in "cells" the layer runs across the cells of a table, so there the same letters and digits in any order.
-1/24 is applied to the primary school rulebook 7/06 by amend.py.
+The amending acts ("amendments": the first and last page in the issue and the line its title starts with) are applied by amend.py;
+the words each edit adds are looked up on the pages.
 """
 import argparse
 import datetime as dt
@@ -45,6 +46,24 @@ ISSUES = {
     "7/06": {"url": ARCHIVE + "2006/NN_07_2006.pdf", "date": "2006-08-02",
              "dated_by": "the running header, '2. kolovoza 2006.' and 'Broj 7'",
              "sha256": "84b4695d7b752e277e71ffe781ce85a88fe463b56df125854936f3e103922022"},
+    "1/12": {"url": ARCHIVE + "2012/BROJ%201%202012.pdf", "date": "2012-03-07",
+             "dated_by": "the title page, 'BROJ 1' and '07. OŽUJKA 2012.'",
+             "sha256": "4c30a4dc4d604595802837deaea5df343b9f0a4c57292d531d0a3111723ddf28"},
+    "3/12": {"url": ARCHIVE + "2012/BROJ_3_2012.pdf", "date": "2012-06-14",
+             "dated_by": "the title page, 'BROJ 3' and '14. LIPNJA 2012.'",
+             "sha256": "4ec1de1d4d2aee15a066275cae8c240a4372a975eec6f245f5a8e7d00d1c6c32"},
+    "1/14": {"url": ARCHIVE + "2014/BROJ_1_2014.pdf", "date": "2014-01-13",
+             "dated_by": "the title page, 'BROJ 1' and '13. SIJEČNJA 2014.'",
+             "sha256": "6cb0261335ce397cdf35a80c56c80b348a3b14da6797ca393546f463c26a5370"},
+    "6/19": {"url": ARCHIVE + "2019/Narodne%20novine%20broj%206%20.pdf", "date": "2019-09-02",
+             "dated_by": "the title page, 'BROJ 6' and '2. rujna 2019.'",
+             "sha256": "a3a37a72bab4f509f8cc34c6e54fc4f2d376445129031e803c8d1d8961636c79"},
+    "2/20": {"url": ARCHIVE + "2020/Narodne%20novine%20br%202.pdf", "date": "2020-04-15",
+             "dated_by": "the title page, 'BROJ 2' and '15. travnja 2020.'",
+             "sha256": "4cb3b08be719945ef7a0270794b27466b046ca947a42f1e5dd0b5d158f944f4a"},
+    "5/20": {"url": ARCHIVE + "2020/Narodne%20novine%20br%205.pdf", "date": "2020-08-10",
+             "dated_by": "the title page, 'BROJ 5' and '10. kolovoza 2020.'",
+             "sha256": "a4a13b1c2bd32c06762d8b30db5ff6e2fd7a9d68082c8f768ada2cfb85a308ad"},
     "5/21": {"url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf", "date": "2021-07-26",
              "dated_by": "the title page, 'BROJ 5' and '26. srpanj 2021.'; the running header misprints 'Broj 4'",
              "sha256": "ed4b8bc70543e91ea037b9edf0a2994d262d2ebb1dfceaaed6504e3307da467b"},
@@ -62,7 +81,7 @@ ACTS = {
         "numbers": [*range(1, 13), *range(14, 35)], "text": "canton-10-odluka-o-pedagoskim-standardima-9-02.txt"},
     "pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli": {
         "title": NORM, "issue": "7/06", "pages": (18, 24), "start": "o normi neposrednog odgojno-obrazovnog rada",
-        "by_position": True, "numbers": range(1, 18), "cells": [9, 13], "amendments": {"1/24": (76, 77)},
+        "by_position": True, "numbers": range(1, 18), "cells": [9, 13], "amendments": {"1/24": (76, 77, "PRAVILNIK O IZMJENI")},
         "text": "canton-10-pravilnik-o-normi-osnovna-skola-7-06.txt"},
     "pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli-12-03": {
         "title": NORM, "issue": "12/03", "pages": (14, 17), "start": "o normi neposrednog odgojno-obrazovnog",
@@ -83,6 +102,21 @@ ACTS = {
         # the same on p. 324: the table of čl. 6
         "hidden": ("učenika se ne smanjuje.", 'novinama Hercegbosanske županije".', "6", "19 učenika"),
         "text": "canton-10-pravilnik-o-broju-ucenika-osnovna-skola-5-21.txt"},
+    "pravilnik-o-strucnoj-i-pedagoskoj-spremi-ucitelja-i-strucnih-suradnika-u-osnovnom-skolstvu": {
+        "title": "Pravilnik o stručnoj i pedagoškoj spremi učitelja i stručnih suradnika u osnovnom školstvu", "issue": "1/12",
+        "pages": (18, 24), "start": "o stručnoj i pedagoškoj spremi učitelja i", "by_position": True, "numbers": range(1, 13),
+        "amendments": {"3/12": (22, 23, "o izmjenama Pravilnika o stručnoj"),
+                       "1/14": (131, 135, "o izmjenama i dopunama Pravilnika o stručnoj"),
+                       "6/19": (38, 39, "o dopuni Pravilnika o stručnoj i pedagoškoj"),
+                       "2/20": (24, 24, "o dopuni Pravilnika o stručnoj i pedagoškoj")},
+        "text": "canton-10-pravilnik-o-strucnoj-spremi-osnovna-skola-1-12.txt"},
+    "pravilnik-o-strucnoj-spremi-i-pedagosko-psiholoskom-obrazovanju-nastavnika-u-srednjem-skolstvu": {
+        "title": "Pravilnik o stručnoj spremi i pedagoško-psihološkom obrazovanju nastavnika u srednjem školstvu", "issue": "1/12",
+        "pages": (24, 42), "start": "o stručnoj spremi i pedagoško-psihološkom", "by_position": True, "numbers": range(1, 20),
+        "amendments": {"1/14": (130, 131, "o izmjenama i dopunama Pravilnika o stručnoj"),
+                       "6/19": (38, 38, "o dopuni Pravilnika o stručnoj spremi i"),
+                       "5/20": (6, 6, "o dopuni Pravilnika o stručnoj spremi i")},
+        "text": "canton-10-pravilnik-o-strucnoj-spremi-srednja-skola-1-12.txt"},
 }
 ARTICLE = re.compile(r"^Članak (\d+)\.$")
 HEADER = re.compile(r"NARODNE NOVINE|^HERCEGBOSANSKE ŽUPANIJE$|^Str\. ?\d+ ?-|^\d+\. \w+ \d{4}\.(?: godine)?$")
@@ -172,6 +206,11 @@ def check_words(lines: list[str], act: dict) -> None:
             raise SystemExit(f"{act['title']} čl. {number}: pages {page[at - 20:at + 40]!r}, transcription {mine[at - 20:at + 40]!r}")
 
 
+def added(edit: dict) -> str:
+    """The words of the amending act in an edit: nothing for a deletion."""
+    return "".join(edit["paragraphs"]) if "paragraphs" in edit else edit.get("added", edit["new"])
+
+
 def build(slug: str, offline: bool, dump: bool) -> None:
     act = ACTS[slug]
     folder = ROOT / "corpus" / "canton-10" / slug
@@ -182,10 +221,10 @@ def build(slug: str, offline: bool, dump: bool) -> None:
     log = []
     if "amendments" in act:
         edits = json.loads((HERE / "amendments" / f"canton-10-{slug}.json").read_text(encoding="utf8"))
-        for number, pages in act["amendments"].items():
-            page = letters("".join(page_text(fetch(number, folder, offline), pages, "PRAVILNIK O IZMJENI")))
+        for number, (first, last, start) in act["amendments"].items():
+            page = letters("".join(page_text(fetch(number, folder, offline), (first, last), start)))
             for edit in edits:
-                if edit["by"].split()[0] == number and letters("".join(edit["paragraphs"])) not in page:
+                if edit["by"].split()[0] == number and letters(added(edit)) not in page:
                     raise SystemExit(f"{edit['by']}: text differs from the page")
         log = amend.apply(articles, edits)
     if dump:

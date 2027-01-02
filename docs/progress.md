@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3510 · Kanton 10: rulebooks on the qualifications of primary (1/12 with 3/12, 1/14, 6/19, 2/20) and secondary school staff (1/12 with 1/14, 6/19, 5/20) ingested, 31 articles, 19 edits; no later amendment in the issues to 10/25; norms: MH-3656
 - 2027-01-02 · MH-3423 · Norms of eight RS Banking Agency acts on bank customers and the ombudsman (240 norms, every paragraph and item covered); the candidate search is MH-3426
 - 2027-01-02 · MH-3481 · Searched the three Kanton Sarajevo rulebooks on higher education (registers, accreditation, titles) with every technique: ten candidates, BIH-4104 to 4113; certify issues MH-3649, MH-3650
 - 2027-01-02 · MH-3496 · Extracted the norms of the Zapadnohercegovački kanton research law 7/98 (132) and its rulebooks on the register of research organisations 22/15 (51) and the classification of sciences 14/17 (65); leads documented; search filed as MH-3644.

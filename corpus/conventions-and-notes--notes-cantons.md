@@ -7,6 +7,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Education laws (MH-229) | `notes/canton-10.md` |
 | Preschool, adult education, recognition, education inspection and research laws (MH-827) | `notes/canton-10.md` |
 | School standards, teachers' workload and class size (MH-3194) | `notes/canton-10.md` |
+| Qualifications of school staff (MH-3510) | `notes/canton-10.md` |
 | Internal affairs laws (MH-233) | `notes/canton-10.md` |
 | Spatial planning and construction laws (MH-235) | `notes/canton-10.md` |
 | Police pay law and civil servants law (MH-828) | `notes/canton-10.md` |

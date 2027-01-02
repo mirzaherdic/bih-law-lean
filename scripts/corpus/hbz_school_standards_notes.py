@@ -6,6 +6,11 @@ CHECK = ("Amendment check (2027-01-01, MH-3194): the text layers of the free iss
          "images inside other issues (their contents lists were read) and the issues of 2026 (subscription).")
 POSITION = "The act numbers no paragraph: paragraphs are counted by position, and a list or a table stays in the paragraph that opens it."
 TABLES = (" A table is given row by row, cells divided by ' | '; each titled table opens a paragraph, its title as the first line.")
+STAFF_LISTS = (" Points ('1.') and dashes are joined to their paragraph by line breaks; the amending acts count the dashes as 'alineja'.")
+STAFF_CHECK = ("Amendment check (2027-01-02, MH-3510): the text of the 140 files of the gazette archive (vladahbz.com) for 1/12 to 10/25 was searched "
+               "for the rulebook's title and its number 1/12; no amendment beyond those applied and no repeal was found. Not searched: 10/21 and "
+               "11/21 (not on the archive's page), the announcement supplements, pages printed as images inside other issues (their contents "
+               "lists have text and were searched) and the issues of 2026 (subscription).")
 
 NOTES = {
     "odluka-o-pedagoskim-standardima-osnovnog-skolstva": [
@@ -77,4 +82,41 @@ NOTES = {
         "The table of čl. 6 is an inserted object. Under it the file also carries text of the draft which the page does not show; it is "
         "left out.",
         "Printed as in the gazette: 'petero razrednim', 'učenikaod' (čl. 4), '14učenika' (čl. 5)."],
+    "pravilnik-o-strucnoj-i-pedagoskoj-spremi-ucitelja-i-strucnih-suradnika-u-osnovnom-skolstvu": [
+        "Narodne novine Hercegbosanske županije 1/12 (7 March 2012, item 2, pp. 18 to 24), issued by the minister on 27. 2. 2012, Broj "
+        "06-01-02-227/12, under the primary school law 12/04, 12/08 čl. 66; in force on the eighth day after publication (čl. 12). It repeals "
+        "the rulebook of the same title in 7/05 (čl. 11), which is not in the corpus.",
+        "Not an official consolidated text. Applied: 3/12 (14 June 2012, item 23, pp. 170 and 171; in force on the eighth day after "
+        "publication), 1/14 (13 January 2014, item 26, pp. 131 to 135; adopted 29. 11. 2013), 6/19 (2 September 2019, item 151, pp. 454 and "
+        "455; adopted 21. 6. 2019) and 2/20 (15 April 2020, item 34, p. 132; adopted 31. 1. 2020). The last three are in force from the day of "
+        "their adoption, before their publication. 1/14 rewrote čl. 4, so the čl. 4 of 3/12 is no longer in the text.",
+        STAFF_CHECK,
+        "1/14 čl. 6 gives čl. 3 a new text without an opening sentence: it begins with point 1. The sentence of 1/12 ('Učitelji i stručni "
+        "suradnici u posebnim odjelima … moraju imati sljedeću vrstu stručne spreme:') fell away with the old text.",
+        "1/14 čl. 2 deletes the fourth and fifth indent of point 11 (Kemija), the master and the engineer of food and textile technology; 2/20 "
+        "brings the engineer back as the sixth indent, as an exception under earlier rules.",
+        POSITION + STAFF_LISTS,
+        "Čl. 7 st. 3 cites 'točkom 18. članka 2.' for teachers of religion, who are in point 19; point 18 is computing.",
+        "Printed as in the gazette (not corrected), among others: 'hrvatskosrpskog!srpskohrvatskog' (čl. 2 point 3), 'pedagoškopsihološkom', "
+        "items printed in one line without a dash between them (čl. 2 points 14 and 15), in čl. 3 'ologofreniolog', 'surdoaudilog', "
+        "'surdioaudiolog', in čl. 4 'prof,' for 'prof.', 'daje završio' for 'da je završio', 'harmnikaš', '- Tambure:' where point 19 should "
+        "stand, in čl. 6 'Karaktemi', 'ogruljaš'. A space inside one word was closed: 'knj iževnosti' (čl. 2)."],
+    "pravilnik-o-strucnoj-spremi-i-pedagosko-psiholoskom-obrazovanju-nastavnika-u-srednjem-skolstvu": [
+        "Narodne novine Hercegbosanske županije 1/12 (7 March 2012, item 3, pp. 24 to 42), issued by the minister on 27. 2. 2012, Broj "
+        "06-01-02-228/12; its preamble names čl. 38 st. 1 of the secondary school law 12/04, 12/08. In force on the eighth day after publication "
+        "(čl. 19). It repeals the rulebook of the same title in 14/99 (čl. 18), which is not in the corpus.",
+        "Not an official consolidated text. Applied: 1/14 (13 January 2014, item 25, pp. 130 and 131; adopted 29. 11. 2013), 6/19 (2 September "
+        "2019, item 150, p. 454; adopted 21. 6. 2019) and 5/20 (10 August 2020, item 5, p. 350; adopted 17. 6. 2020), each in force from the day "
+        "of its adoption, before its publication.",
+        STAFF_CHECK,
+        "5/20 čl. 1 adds a degree to čl. 3 without saying where: 'u članku 3. kojim je propisano da izvođenje nastave … dodaje se i sljedeća "
+        "stručna sprema'. It is placed before point 1, as it is named for the whole field and for no subject. 5/20 cites the primary school law "
+        "as its basis and the rulebook without 6/19.",
+        POSITION + STAFF_LISTS,
+        "Čl. 2 st. 2 cites 'stavka 1. i 2. ovoga članka' though only one paragraph stands before it: the two rules on earlier and on Bologna "
+        "degrees are one sentence here. Čl. 5 numbers its subjects 1 to 27 and goes on with 26 to 36, so points 26 and 27 occur twice.",
+        "Printed as in the gazette (not corrected), among others: 'članka I.' (čl. 2), 'planom 1 programom' (čl. 3, 10), 'odgovarajućeg mjera' "
+        "(čl. 4), 'kibemetika', 'specijalisa' (čl. 6), 'primaIje', 'ginekološkoopstretičkog', 'Fizikaina', 'Instrumentaine' (čl. 7), "
+        "'modul ima' (čl. 8, 10), 'Konstrukcijajakne', 'informatikate' (čl. 9), 'zahtjeva' (čl. 14), and items printed in one line without a dash "
+        "between them. A space inside one word was closed: 'diplom irani' (čl. 3), 'automatizacij a' (čl. 4), 'j ezika' (1/14)."],
 }

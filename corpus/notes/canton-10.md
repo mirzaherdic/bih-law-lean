@@ -57,6 +57,19 @@ Acts: `canton-10/odluka-o-pedagoskim-standardima-osnovnog-skolstva`,
 - Tables are given row by row, cells divided by ' | '. Three tables of the primary rulebook 7/06 print
   40 hours where their rows give 39 (čl. 10, pedagogue), 45 (čl. 11, speech therapist) and 37 (čl. 13, secretary); read on the page.
 
+## Qualifications of school staff (MH-3510)
+
+Acts: `canton-10/pravilnik-o-strucnoj-i-pedagoskoj-spremi-ucitelja-i-strucnih-suradnika-u-osnovnom-skolstvu` and
+`canton-10/pravilnik-o-strucnoj-spremi-i-pedagosko-psiholoskom-obrazovanju-nastavnika-u-srednjem-skolstvu` (both 1/12 with amendments)
+
+- **Dates.** 1/14, 6/19, 2/20 and 5/20 are in force from their adoption (29. 11. 2013, 21. 6. 2019, 31. 1. 2020, 17. 6. 2020), before their publication.
+- **Primary čl. 3** has no opening sentence since 1/14: who must have the listed degrees follows from the points alone.
+- **Primary čl. 4**: three versions, 1/12, 3/12 (from June 2012) and 1/14 (from 29. 11. 2013); the text is the last.
+- **Wrong references**: primary čl. 7 st. 3 names point 18 for religious teachers (they are point 19); secondary čl. 2 st. 2 names 'stavka 1. i 2.' where one
+  paragraph precedes it. Secondary čl. 5 has points 26 and 27 twice.
+- **Secondary čl. 3**: the degree added by 5/20 stands before point 1 by our reading; the amendment names no point.
+- The twin rulebooks of Posavina (MH-3198) have much of the same text.
+
 ## Internal affairs laws (MH-233)
 
 Acts: `canton-10/zakon-o-unutarnjim-poslovima-kantona-10`, `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10`

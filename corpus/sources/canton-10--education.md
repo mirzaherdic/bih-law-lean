@@ -109,8 +109,8 @@ Ministry (primary čl. 32, secondary čl. 37), and yearly decisions list them. T
 | Pedagoški standard osnovne škole | 9/02 | in `corpus/` (MH-3194) |
 | Norma nastavnika, osnovna; srednja škola | 12/03, 7/06, am. 1/24; 7/06 | in `corpus/` (MH-3194) |
 | Broj učenika u razrednom odjelu, osnovna and srednja | 7/06, repealed by 5/21 | 5/21 in `corpus/` (MH-3194) |
-| Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | |
-| Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | two Ministry files with different names have the same text |
+| Stručna sprema, osnovna | 1/12, 3/12, 1/14, 6/19, 2/20 | in `corpus/` (MH-3510) |
+| Stručna sprema, srednja | 1/12, 1/14, 6/19, 5/20 | in `corpus/` (MH-3510); two Ministry files with different names have the same text |
 | Radno vrijeme osnovnih škola | 9/22, 10/24 (3/25 not confirmed, MH-3194) | |
 | Vrednovanje učenika | 6/11, am. 9/21 (the Ministry's page says 9/22) | also pedagogical measures |
 | Učenici s poteškoćama u razvoju | 8/17, am. 3/22, 1/24, 3/24 | earlier 7/05 |
@@ -201,3 +201,21 @@ adult education, and 4/22 does not repeal 3/22.
 **Amendments.** 302 issues of 2001 to 2025 were searched by text. Without a text layer: 1, 2, 3, 10 to 13/2001, 7/2002, 15/2003, 5/2005,
 3/2010, 8/2010; parts of 7/2014, 1/2018, 3/2020, 6/2020 and 9/2025. Not available: 7/2009 (the archive's file holds 8/2009), 10 and 11/2021
 (not on the archive's page) and the issues of 2026 (subscription), so a change made there would not be seen.
+
+### Kanton 10: qualifications of school staff (MH-3510)
+
+Recipe: `scripts/corpus/hbz_school_standards.py` (transcriptions from the text layer, edit lists `scripts/corpus/amendments/canton-10-<slug>.json`). Read on
+2027-01-02 from the whole issues in the Government's archive, all with a text layer.
+
+| Act | Narodne novine Hercegbosanske županije | Status |
+|---|---|---|
+| Pravilnik o stručnoj i pedagoškoj spremi učitelja i stručnih suradnika u osnovnom školstvu | 1/12 of 7. 3. 2012 (item 2), 3/12 of 14. 6. 2012 (item 23), 1/14 of 13. 1. 2014 (item 26), 6/19 of 2. 9. 2019 (item 151), 2/20 of 15. 4. 2020 (item 34): **not an official consolidated text**; 11 edits | **Ingested**, 12 articles |
+| Pravilnik o stručnoj spremi i pedagoško-psihološkom obrazovanju nastavnika u srednjem školstvu | 1/12 (item 3), 1/14 (item 25), 6/19 (item 150), 5/20 of 10. 8. 2020 (item 5): **not an official consolidated text**; 8 edits | **Ingested**, 19 articles |
+
+**Only 1/12 holds rulebooks**; the other issues amend them. 1/12 repeals the rulebooks of 7/05 (primary; amended by 12/05 and 1/06) and 14/99 (secondary),
+which were not ingested. The Ministry's page "Propisi Ministarstva" links 1/12 to 6/19 and does not name 2/20 or 5/20; its link for the primary '1/14' opens
+the file of 6/19, so the gazette was used throughout.
+
+**Amendment check.** The 140 files of the archive for 1/12 to 10/25 were searched by text for the titles and for '1/12': nothing beyond the issues above, and no
+repeal. The numbers on the title pages run without a gap in every year but 2021, where 10/21 and 11/21 are not in the archive. Not searched: the announcement
+supplements, image pages inside other issues (the contents lists have text), and 2026 (subscription).
