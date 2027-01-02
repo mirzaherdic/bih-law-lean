@@ -76,10 +76,23 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+      "article": "čl. 7",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+      "quote": "vode evidenciju o poreznim obveznicima"
     }
   ],
-  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant for legal aid. The form, part of the rulebook, lists the documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva': certificates of the employment service, the municipal survey office and the tax administration, the household list, the pension slip. Witness: a poor person files the form without the certificate of the Federation's tax administration and does not have it. ZUP forbids requiring the party to obtain it and has the body obtain the data itself. Stronger than BIH-4036 to 4038, where the law only says 'dokazi': here the act names the document and who is to obtain it, as in BIH-1575 (certified). The last lines of the form have documents obtained ex officio, but only those a cantonal body holds; the tax administration is a federal one and the survey office a municipal one. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2). The ban was written by 61/22, after the rulebook. Doubts: (1) the boxes are ticked for what is enclosed, so the list may only name what the file can hold; the words on who obtains each document speak against it. (2) An applicant who already holds the document is outside the ban. (3) Law čl. 17 st. 2 has other bodies give the Institute their data at its request, to check the statement of means; if it may be used in place of the certificate the Institute has a way to keep ZUP, but not the form.",
+  "explanation": "Formalized and proved in MH-3670 (BihLaw.Findings.Bih4180.conflict : GenuineConflict), in the form of BIH-1575, BIH-4017 and BIH-4018. Who: the Institute, an independent cantonal administrative organisation (law čl. 24), and an applicant of poor means. The form, part of the rulebook, lists five documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva'; it also has the Institute call for missing papers within three days. Witness: a poor person files the form without the certificate of the Federation's Tax Administration and does not have it. ZUP čl. 158 st. 4 forbids requiring a party to obtain a public document on a fact in official records and has the body obtain the data itself (also čl. 14). Official record: the Tax Administration must keep records of taxpayers (its law čl. 7) and certifies facts from them under ZUP čl. 169. The last line of the form has documents obtained ex officio where a cantonal body has them; there nothing collides (apart_if_cantonal_body_holds), but the Tax Administration is a federal body. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2), and neither the rulebook nor its law has no clause by which it gives way. The ban was written by 61/22, after the rulebook. Main doubt, (1): the boxes are ticked for what is enclosed, so the list may only name what the file can hold, and the certified statement of means, which the Institute may check with other bodies (law čl. 16 st. 2, 17 st. 2), may be enough; then nothing collides (apart_if_form_only_lists). Not taken, because the words on who obtains each document would have no effect. Stronger than BIH-4036 to 4038, where the law names neither the document nor who obtains it, but still an inference. (2) The form does not say for which applicant each row is meant; an applicant of poor means is assumed. (3) The other rows were not proved: the employment service may be a cantonal body, and whether the pension slip and the household list are public documents on recorded facts was not examined. Outside the conflict: an applicant who already holds the document ('pribavljaju'; apart_if_held), a fact on no official record (apart_without_record), and a fact that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Record: documentation/leads/mh-2946-legal-aid-cantons.md.",
   "status": "candidate",
   "found_in": "MH-2946",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4180",
+    "theorem": "BihLaw.Findings.Bih4180.conflict"
+  }
 }

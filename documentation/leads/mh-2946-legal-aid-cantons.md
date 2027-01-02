@@ -16,14 +16,14 @@ The seven acts: whole, with the forms. The federal laws by article, not whole: Z
 | BIH-4173 | KS 3 d) / 13(1): two definitions of poor means | MH-3671 |
 | BIH-4174 | KS 21(1) / 23: return of the cost after a change of means, and a lost case (schedule `ks-zbpp-21`: collide, unsettled) | MH-3669 |
 | BIH-4175 | KS 18(3) / ZUP 227(1): appeal in eight or 15 days | none: open question of BIH-0381 |
-| BIH-4176 | KS 12, 16(1) / ZUP 158(4): proof of a status | MH-3670 |
+| BIH-4176 | KS 12, 16(1) / ZUP 158(4): proof of a status | MH-3670: proved once |
 | BIH-4177 | ZD 4(1) c) / 15(2): two definitions of poor means | MH-3671 |
 | BIH-4178 | ZD 15(3) / 15(4): an adult of means in the household who is the opponent | MH-3669 |
 | BIH-4179 | ZD 20(5) / ZUP 227(1): 'pritužba' in eight days, appeal in 15 | none: as BIH-4175, and whether the 'pritužba' is an appeal |
-| BIH-4180 | ZR Obrazac 2 / ZUP 158(4): 'Dokument pribavlja podnosilac zahtjeva' | MH-3670 |
+| BIH-4180 | ZR Obrazac 2 / ZUP 158(4): 'Dokument pribavlja podnosilac zahtjeva' | MH-3670: proved once |
 | BIH-4181 | ZR 4, Obrazac 3 / ZD 16(2), (3): a printed declaration of want of means for applicants by status | MH-3669 |
 | BIH-4182 | TK 16(2) / 16(3): as BIH-4178 | MH-3669 |
-| BIH-4183 | TK 15(2), 18(1) / ZUP 158(4): certificate of a former displaced person | MH-3670 |
+| BIH-4183 | TK 15(2), 18(1) / ZUP 158(4): certificate of a former displaced person | MH-3670: proved once |
 | BIH-4184 | ŽL 8a(2) / ZUP 227(1): appeal in eight or 15 days | none: open question of BIH-0381 |
 
 ## The leads of the issue

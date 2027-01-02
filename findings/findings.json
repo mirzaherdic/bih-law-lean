@@ -230558,12 +230558,25 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Kantona Sarajevo 38/14 (prečišćeni tekst), 38/16, 44/17, 28/18, 52/21, 40/22, 13/25",
+        "article": "čl. 171a",
+        "url": "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/38_14.pdf",
+        "quote": "Ovim zakonom ustanovljava se elektronska evidencija korisnika prava iz socijalne zaštite"
       }
     ],
-    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance, on the records of the centre for social work, files a request without the certificate and does not have it. The cantonal law has the status proved by documents of the competent body and the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The shape of BIH-1575 (certified) and BIH-4036 to 4038. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2), and the ban was written by 61/22. Doubts: (1) that the Institute must require the proof from the applicant is an inference from 'uz priložene dokaze'; where it may complete the file itself, nothing collides. (2) Čl. 158 st. 4 speaks of obtaining ('pribavljaju'): an applicant who already holds the document is outside it. (3) Čl. 17 st. 2 has other bodies give the Institute their data, but only on the facts in the statement of means, so it does not reach a status. (4) The decision is made 'u skladu' with ZUP (čl. 18 st. 1); this may be read as letting ZUP govern the proof too.",
+    "explanation": "Formalized and proved in MH-3670 (BihLaw.Findings.Bih4176.conflict : GenuineConflict), in the form of BIH-4036 to 4038 and BIH-1575. Who: the Institute, an independent cantonal administrative organisation that decides on the request by a ruling (čl. 18, 38), and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance files a request without the document and has none at hand. The centre for social work must keep that beneficiary in the electronic record the cantonal law on social protection sets up (čl. 4, 81, 171a). The cantonal law has the status proved by a document of the competent body (čl. 12) and the request filed with the proofs enclosed (čl. 16 st. 1), so the Institute has to ask the applicant for it; ZUP čl. 158 st. 4 forbids requiring a party to obtain a public document on a fact in official records and has the body obtain the data itself (also čl. 14). Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2), and the cantonal law has no clause by which it gives way. Main doubt, (1): that the Institute must require the proof of the applicant is an inference. Čl. 12 says what proves the status, not who obtains it; the grounds are that the proofs are enclosures of the applicant's own request and that čl. 17 st. 2 gives the Institute data of other bodies only on the facts in the statement of means. If the Institute may complete the file itself, nothing collides (apart_if_anyone_may_supply). (2) The decision is made 'u skladu' with the federal law on administrative procedure (čl. 18 st. 1); if that leaves the proof of a recorded fact to ZUP, nothing collides (apart_if_procedure_law_governs_proof). Not taken, because those words speak of the decision and its time. No clause decides either point. Outside the conflict: an applicant who already holds the document ('pribavljaju'; apart_if_held), a fact on no official record (apart_without_record), and a fact that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Record: documentation/leads/mh-2946-legal-aid-cantons.md.",
     "status": "candidate",
     "found_in": "MH-2946",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4176",
+      "theorem": "BihLaw.Findings.Bih4176.conflict"
+    }
   },
   {
     "id": "BIH-4177",
@@ -230818,12 +230831,25 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o Poreznoj upravi Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 33/02, 28/04, 57/09, 40/10, 27/12, 7/13, 71/14, 91/15, 44/22",
+        "article": "čl. 7",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2002/zakoni/33_bos.htm",
+        "quote": "vode evidenciju o poreznim obveznicima"
       }
     ],
-    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant for legal aid. The form, part of the rulebook, lists the documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva': certificates of the employment service, the municipal survey office and the tax administration, the household list, the pension slip. Witness: a poor person files the form without the certificate of the Federation's tax administration and does not have it. ZUP forbids requiring the party to obtain it and has the body obtain the data itself. Stronger than BIH-4036 to 4038, where the law only says 'dokazi': here the act names the document and who is to obtain it, as in BIH-1575 (certified). The last lines of the form have documents obtained ex officio, but only those a cantonal body holds; the tax administration is a federal one and the survey office a municipal one. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2). The ban was written by 61/22, after the rulebook. Doubts: (1) the boxes are ticked for what is enclosed, so the list may only name what the file can hold; the words on who obtains each document speak against it. (2) An applicant who already holds the document is outside the ban. (3) Law čl. 17 st. 2 has other bodies give the Institute their data at its request, to check the statement of means; if it may be used in place of the certificate the Institute has a way to keep ZUP, but not the form.",
+    "explanation": "Formalized and proved in MH-3670 (BihLaw.Findings.Bih4180.conflict : GenuineConflict), in the form of BIH-1575, BIH-4017 and BIH-4018. Who: the Institute, an independent cantonal administrative organisation (law čl. 24), and an applicant of poor means. The form, part of the rulebook, lists five documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva'; it also has the Institute call for missing papers within three days. Witness: a poor person files the form without the certificate of the Federation's Tax Administration and does not have it. ZUP čl. 158 st. 4 forbids requiring a party to obtain a public document on a fact in official records and has the body obtain the data itself (also čl. 14). Official record: the Tax Administration must keep records of taxpayers (its law čl. 7) and certifies facts from them under ZUP čl. 169. The last line of the form has documents obtained ex officio where a cantonal body has them; there nothing collides (apart_if_cantonal_body_holds), but the Tax Administration is a federal body. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2), and neither the rulebook nor its law has no clause by which it gives way. The ban was written by 61/22, after the rulebook. Main doubt, (1): the boxes are ticked for what is enclosed, so the list may only name what the file can hold, and the certified statement of means, which the Institute may check with other bodies (law čl. 16 st. 2, 17 st. 2), may be enough; then nothing collides (apart_if_form_only_lists). Not taken, because the words on who obtains each document would have no effect. Stronger than BIH-4036 to 4038, where the law names neither the document nor who obtains it, but still an inference. (2) The form does not say for which applicant each row is meant; an applicant of poor means is assumed. (3) The other rows were not proved: the employment service may be a cantonal body, and whether the pension slip and the household list are public documents on recorded facts was not examined. Outside the conflict: an applicant who already holds the document ('pribavljaju'; apart_if_held), a fact on no official record (apart_without_record), and a fact that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Record: documentation/leads/mh-2946-legal-aid-cantons.md.",
     "status": "candidate",
     "found_in": "MH-2946",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4180",
+      "theorem": "BihLaw.Findings.Bih4180.conflict"
+    }
   },
   {
     "id": "BIH-4181",
@@ -231001,12 +231027,25 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+        "article": "čl. 48",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+        "quote": "vodi propisanu evidenciju, prikuplja dokumentaciju o korisnicima socijalne zaštite"
       }
     ],
-    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant who returned to the pre-war home and had been a displaced person in the canton. Witness: the returnee, who does not hold the certificate, files a request without it; the municipal administration that recognised the status has it on record. The cantonal law names the certificate as the proof and has the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The same holds for a status of čl. 14 st. 2 (čl. 15 st. 1). The shape of BIH-1575 (certified); the law names the document, unlike BIH-4036 to 4038. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). The cantonal law (17/23) is later than the ban (61/22), which changes nothing between two legal orders. Doubts: (1) 'dokazuje se uvjerenjem' says what proves the status, and čl. 18 st. 1 who encloses it; that the Institute must require it from the applicant and may not obtain it itself is an inference. (2) An applicant who already holds the document is outside the ban. (3) That the municipal record of former displaced persons is an official record (ZUP čl. 169 st. 4) was not checked against the law on displaced persons. (4) Čl. 19 st. 2 has other bodies give their data only on the statement of means. (5) The decision is made 'shodno' ZUP (čl. 20 st. 1), which may be read as letting ZUP govern the proof too.",
+    "explanation": "Formalized and proved in MH-3670 (BihLaw.Findings.Bih4183.conflict : GenuineConflict), in the form of BIH-4036 to 4038 and BIH-1575. Who: the Institute, an independent cantonal administrative organisation that decides on the request by a ruling (čl. 20, 27), and an applicant who returned to the pre-war home and had been a displaced person in the canton. Witness: the returnee files a request without the certificate and has none at hand; the municipal body that recognised the status has it on record. The cantonal law names the certificate and the body that issues it (čl. 15 st. 2) and has the request filed with the proofs enclosed (čl. 18 st. 1), so the Institute has to ask the applicant for it; ZUP čl. 158 st. 4 forbids requiring a party to obtain a public document on a fact in official records and has the body obtain the data itself (also čl. 14). Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2), and the cantonal law has no clause by which it gives way. That the cantonal law (17/23) is later than the ban (61/22) decides nothing between two legal orders. Main doubt, (1): that the Institute must require the certificate of the applicant is an inference; čl. 15 st. 2 says what proves the status and čl. 18 st. 1 that proofs are enclosed, while čl. 19 st. 2 gives the Institute data of other bodies only on the facts in the statements of means. If the Institute may complete the file itself, nothing collides (apart_if_anyone_may_supply). (2) The decision is made 'shodno' the ZUP (čl. 20 st. 1); if that leaves the proof of a recorded fact to ZUP, nothing collides (apart_if_procedure_law_governs_proof). Not taken, because those words speak of the decision and its time. No clause decides either point. (3) That the municipal record of former displaced persons is an official record is a condition of the theorem, not shown: the law on displaced persons is not in the corpus. The certificate the law names supports it (ZUP čl. 169 st. 1, 170 st. 1). The same conflict is therefore also proved for a beneficiary of permanent social assistance (čl. 14 st. 2 a, 15 st. 1; conflict_social), whose record the centre for social work keeps by law (cantonal law on social protection čl. 41, 48). Outside the conflict: an applicant who already holds the document ('pribavljaju'; apart_if_held), a fact on no official record (apart_without_record), and a fact that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Record: documentation/leads/mh-2946-legal-aid-cantons.md.",
     "status": "candidate",
     "found_in": "MH-2946",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4183",
+      "theorem": "BihLaw.Findings.Bih4183.conflict"
+    }
   },
   {
     "id": "BIH-4184",
