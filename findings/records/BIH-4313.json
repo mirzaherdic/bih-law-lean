@@ -43,10 +43,17 @@
       "quote": "(2) Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom."
     }
   ],
-  "explanation": "Who: an unemployed mother, a citizen registered with the employment service, who moved with the child's father from another canton a year before the birth. The federal law gives the benefit on citizenship and residence in the Federation (čl. 9), unemployment (čl. 18) and nothing more, 'pod uslovima … utvrđenim ovim zakonom' (čl. 10 st. 2). The cantonal law asks for two years of unbroken residence in the canton of the mother or, by st. 2, of the father. It is the same benefit: same amount (55 % of the lowest pay, FBiH čl. 19, FAM čl. 34), and the federal law has it paid from the cantonal budgets (čl. 29 st. 2), so a refusal leaves no other payer. Doubt: the cantonal benefit may be read as an additional right (čl. 10 st. 3) beside the federal one; the cantonal law says nowhere that the federal right can also be claimed, and has no rules for paying it. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "explanation": "Who: an unemployed mother, a citizen registered with the employment service, who moved with the child's father from another canton a year before the claim. The federal law gives the benefit on citizenship and residence in the Federation (čl. 9), no employment (čl. 17) and proof of it (čl. 18), 'pod uslovima … utvrđenim ovim zakonom' (čl. 10 st. 2). The cantonal law asks for two years of unbroken residence in the canton of the mother or, by st. 2, of the father. One right or two, decided in MH-3743: the cantonal benefit is read as the federal one, not as an additional right of federal čl. 10 st. 3. Same person, same conditions of unemployment (čl. 33; federal čl. 18), same 55 % of the lowest pay (čl. 34; čl. 19), same 60 days to claim, same centre; the cantonal budget pays the federal right (čl. 29 st. 2); federal čl. 45 ordered the cantons to align their laws; and the cantonal law and its rulebook 12/26 know one benefit for unemployed mothers and mention no other. This is an inference, no clause; on the other reading nothing collides (no_collision_if_additional). Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Exceptions encoded: čl. 25 (a fixed-term contract that ran out) and čl. 48 (earlier decisions). The rulebook (12/26, čl. 3) asks for a certificate on movement of residence and has no exception. Shape of BIH-2125 (certified); the same question in other cantons: BIH-4329, 4435, 4475. Priority: two legal orders and no clause by which either gives way; the federal law's order to align names the norm to apply but does not settle the pair. Proved in MH-3743 (BihLaw.Findings.Bih4313.conflict). Texts: 9/26 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
   "found_in": "MH-3279",
   "found_at": "2027-01-02",
   "related": [
-    "BIH-2125"
-  ]
+    "BIH-2125",
+    "BIH-4329",
+    "BIH-4435",
+    "BIH-4475"
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4313",
+    "theorem": "BihLaw.Findings.Bih4313.conflict"
+  }
 }

@@ -32,9 +32,34 @@
       "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
       "article": "čl. 9 st. 2",
       "quote": "(2) Izuzetno od stava (1) ovoga člana, stranom državljaninu kojemu je odobren stalni boravak na teritoriji Federacije, pripadaju prava iz ovog zakona pod uslovima utvrđenim ovim zakonom i ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju između Bosne i Hercegovine i zemlje porijekla odnosno mjesta prebivališta stranog državljanina."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Sporazum između Bosne i Hercegovine i Savezne Republike Jugoslavije o socijalnom osiguranju",
+      "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-1849-18/03 od 8. 10. 2003; saglasnost Parlamentarne skupštine BiH: Odluka broj 85/03 od 30. 9. 2003)",
+      "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+      "article": "čl. 2 st. 1",
+      "quote": "5. novčanoj naknadi u vezi sa materinstvom i dodatku na djecu;"
     }
   ],
-  "explanation": "Who: an unemployed foreigner with permanent residence in the canton whose child's father is not a citizen of BiH either, and whose country has an agreement with BiH that regulates the same right. The federal law gives her the benefit; the canton requires citizenship of her or the father. For employed mothers the same cantonal law accepts foreigners after two years (čl. 19 st. 3), for unemployed ones it does not. Main doubt: no such agreement is in the corpus; if none covers this benefit, federal čl. 9 st. 2 has no case. Persons with international protection (čl. 9 st. 4) are a further case, left to a state rulebook. Second doubt: as in the residence case, the cantonal benefit may be an additional right. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "explanation": "Who: an unemployed foreigner with permanent stay who has lived in the canton for years with the child's father, who is not a citizen of BiH either. Witness: a couple from Serbia. The federal law gives her the benefit if an agreement on social insurance with her country regulates the same right; the canton requires citizenship of her or the father. For employed mothers the same cantonal law accepts foreigners after two years (čl. 19 st. 3), for unemployed ones it does not, and the rulebook (12/26, čl. 3 st. 2 a) asks every claimant for a certificate of citizenship. The agreement: the one with the Federal Republic of Yugoslavia, applied with Serbia, covers for BiH 'novčanoj naknadi u vezi sa materinstvom i dodatku na djecu' (čl. 2 st. 1 item 5) and has maternity cash benefits granted under the rules of the competent institution (čl. 12 st. 1). Those with Montenegro, Macedonia, Hungary, Switzerland, Turkey, Belgium, Luxembourg and the Czech Republic name maternity too (the one with Luxembourg leaves out social assistance, čl. 2 st. 5); those with Croatia and Austria name only health insurance. Whether the branch named there is 'isto pravo' as the aid to an unemployed mother is for the body that decides: an open term, and the theorem takes it as a hypothesis. If it is not, nothing collides (no_collision_without_agreement). For it: the federal aid is a cash benefit for maternity paid by the public, and the agreement counts 'druga novčana davanja … iz javnih sredstava' among its benefits (čl. 1 st. 1 item 15). Against it: it speaks of 'naknada' and of insured persons. Further doubt: čl. 4 st. 1 of the agreement treats citizens of the other state as equal to citizens of BiH. A centre that read this into čl. 32 would grant the benefit and nothing would collide (no_collision_if_treaty_read_in); the cantonal law has no clause that gives way to a treaty, so the text still refuses her. One right or two, decided in MH-3743: the cantonal benefit is read as the federal one, not as an additional right of federal čl. 10 st. 3. Same person, same conditions of unemployment (čl. 33; federal čl. 18), same 55 % of the lowest pay (čl. 34; čl. 19), same 60 days to claim, same centre; the cantonal budget pays the federal right (čl. 29 st. 2); federal čl. 45 ordered the cantons to align their laws; and the cantonal law and its rulebook 12/26 know one benefit for unemployed mothers and mention no other. This is an inference, no clause; on the other reading nothing collides (no_collision_if_additional). Persons with international protection (federal čl. 9 st. 4) are a further case, left to a state rulebook (43/17) that is not in the corpus. The same question in Kanton 10: BIH-4436. Priority: two legal orders and no clause by which either gives way; the federal law's order to align names the norm to apply but does not settle the pair. Proved in MH-3743 (BihLaw.Findings.Bih4314.conflict). Texts: 9/26 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
   "found_in": "MH-3279",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju",
+      "article": "čl. 9 st. 2",
+      "decided_by": "the centre for social work that decides on the claim, the cantonal ministry on appeal, the court",
+      "why": "the agreements name 'novčana naknada u vezi sa materinstvom' as a branch; the law does not say when that is the same right as its aid to an unemployed mother"
+    }
+  ],
+  "related": [
+    "BIH-4313",
+    "BIH-4436"
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4314",
+    "theorem": "BihLaw.Findings.Bih4314.conflict"
+  }
 }

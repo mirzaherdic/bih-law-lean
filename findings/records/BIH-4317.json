@@ -34,7 +34,14 @@
       "quote": "ima pravo na porodiljnu naknadu u trajanju potrebnom za fizički i psihički oporavak, prema nalazu liječnika."
     }
   ],
-  "explanation": "Who: an unemployed mother receiving the benefit whose child dies ten days before its first birthday. The floor requires payment for 45 days from the death, the cap ends it after ten. Both limits stand in one sentence and neither is given priority. Doubts: (1) the cap may be read as the general end of the benefit, with the floor as the exception for a loss, or the other way round; (2) a child who died does not complete a first year, so the cap may be read as the day on which it would have. Text: 9/26, as published; the canton's rulebook under čl. 49 was not seen.",
+  "explanation": "Who: an unemployed mother receiving the benefit whose child dies ten days before its first birthday. The floor requires the benefit for 45 days from the death, the cap ends it after ten. The limits collide exactly when the child dies in the last 45 days of its first year or, while the benefit still runs, after it (collide_iff). Both stand in one sentence, joined by 'niti', on the same cases, and neither is given priority. Paying out the whole month of the birthday (čl. 35 st. 4) does not help (collide_in_whole_months). Doubts: (1) the cap may be read as the general end of the benefit with the floor as the exception for a loss, or the other way round; then nothing collides (no_collision_if_cap_yields, no_collision_if_floor_yields). The words choose neither. (2) A child who died does not complete a first year, so the cap is read as the day on which it would have. If a year really lived were needed, the cap would have almost no case, and nothing would collide for a child who died in its first year (no_collision_if_year_must_be_lived). A clash would stay for a mother who claimed in a later month, whose benefit runs past the first birthday (čl. 35 st. 1), if the child dies then (conflict_after_first_year). Čl. 36 b (the benefit ends with the child's death) is the general rule to which čl. 37 is the exception. The federal law gives nothing after the death (čl. 21 b), so this is a right the canton adds and no pair with it arises. The rulebook (12/26) is silent. Proved in MH-3743 (BihLaw.Findings.Bih4317.conflict). Text: 9/26, as published.",
   "found_in": "MH-3279",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "related": [
+    "BIH-4316"
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4317",
+    "theorem": "BihLaw.Findings.Bih4317.conflict"
+  }
 }

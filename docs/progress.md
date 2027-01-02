@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3743 · Certify: BIH-4313 to 4317 (Posavina Canton, maternity benefits) proved once; the cantonal benefit read as the federal one; social insurance agreements found for BIH-4314
 - 2027-01-02 · MH-3673 · Certify: RS register of sexual offenders (BIH-4189 data kept for ever, BIH-4190 ban on places where children gather) and pardon law against the RS Constitution (BIH-4191): three proved once, sent to a cross-check.
 - 2027-01-02 · MH-3699 · Cross-checked BIH-3102, 3103, 3104 (primary pupil assessment, Srednjobosanski kanton): 3102 and 3104 certified; 3103 proved twice, stays a candidate (whether every pupil must get a numerical grade, and the reach of čl. 18 st. 4, are open).
 - 2027-01-02 · MH-3691 · Posavina law and decree on officials' property: BIH-4262 (limitation), BIH-4264 (relatives' data on the web, two open terms) and BIH-4265 (relative's tax data) proved once; cross-check filed

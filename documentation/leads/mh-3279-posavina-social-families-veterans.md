@@ -26,6 +26,8 @@ Federal partners. Read whole: the basics of social protection (36/99 …, **FSP*
 
 Already recorded: BIH-4133 (SP čl. 152 tač. 2).
 
+BIH-4313 to 4317 were formalized and proved once in MH-3743; the same benefit as the federal one (reasons: `BihLaw/Findings/Bih4313.lean`).
+
 ## Read and not recorded: SP
 
 - **Čl. 18 st. 3** (help never below 100 % of the base, added by 18/25) and **čl. 18 st. 1, 16 st. 2** (difference; 80 and 90 % for members): a floor is the exception to the rule on the difference, and the later rule.
