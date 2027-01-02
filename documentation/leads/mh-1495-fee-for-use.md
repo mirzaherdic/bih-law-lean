@@ -41,4 +41,4 @@ Sarajevo (čl. 45), Una-Sana (čl. 59), Zenica-Doboj (čl. 59, 120) and Zapadna 
 ## Settled in MH-1835
 
 - BIH-2433, 2434, 2435 and 2437 proved once, BIH-2436 rejected; the readings are in the findings and modules (not to be opened before a cross-check's own module is committed).
-- BIH-2438, 2439 are left to the next certify issue (at most five per issue).
+- BIH-2438, 2439 were left to MH-2277, which proved both once.
