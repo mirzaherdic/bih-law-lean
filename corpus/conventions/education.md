@@ -207,3 +207,10 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
   `authorities competent under čl. 3 (…)`. The supplement's contents (čl. 10 st. 3) are one norm per section 1. to 8., every field in the action; Aneks I has norms only where it
   departs from čl. 10; Aneks II has one norm per field, "(Field 4.5) …" at the start of `action`. Value keys: `count_per_constituent_people`, `count_others`,
   `count_votes_per_constituent_people_min`, `count_deputies`.
+
+- RS bylaws on primary schools and adult education (MH-3465: 70/23, 72/23, 74/23, 83/24; 50/23 (two), 51/23 (two); text in `scripts/corpus/rs_school_bylaws_norms.txt`) use the forms of MH-144, MH-145 and MH-418,
+  and `candidate for appointment (school board member; …)`, `election commission (izborna komisija; of the school's workers)`, `school (school professional team; stručni tim škole)`, `teacher or professional associate (trip leader; stručni vođa
+  puta)`, `tourist agency (turistička agencija; ponuđač)`, `carrier (prevoznik; ponuđač)`, `selection committee (…)` with the committee's own name, `adult education institute (person authorised to keep the Register; …)`, `public document (javna
+  isprava)` for the look of a certificate. The contents of a competition, call, certificate or register are one norm with every item in `action` and a `covered` record. 'Treba da' is an `obligation` ("'treba da'" in the condition). A threshold
+  of participation ('ako prisustvuje najmanje 50%') is an `obligation` "only if". Value keys: `newspapers_min`, `document_age_months_max`, `fraction_above` ('natpolovična većina'), `count_per_member`, `count_paying_pupils`, `deadline_hours`,
+  `deadline_days_min` (a competition open at least so long); a deadline before an event has `deadline_from` "counted back from …".

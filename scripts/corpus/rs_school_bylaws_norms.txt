@@ -1,0 +1,512 @@
+# Norms of eight RS bylaws on primary schools and adult education, written by hand after reading each article (MH-3465). Format and codes: rs_school_bylaws_norms.py.
+== uslovima-i-postupku-izbora-i-razrjesenja-direktora-osnovne-skole | Zakon o osnovnom vaspitanju i obrazovanju
+1 | d | PR | prescribes the conditions and the procedure for the selection and dismissal of the director of a primary school with the status of a public institution (škola) in Republika Srpska | | | | L 154 st. 2
+2.1 | o | SB | announce the competition for the selection of the director through the Employment Service of Republika Srpska (Zavod za zapošljavanje), published in at least one daily newspaper issued in the Republic | | newspapers_min=1 | | L 149 st. 1 tač. 6
+2.2 | o | SB | announce the competition for the selection of the director three months before the director's term expires | in accordance with the Zakon; the paragraph is passive, the body is that of st. 1 | deadline_months=3; deadline_from=counted back from the expiry of the director's term | | L 150 st. 3
+2.3 | o | CD | submit the application to the competition within 15 days of its publication | | deadline_days=15; deadline_from=publication of the competition
+*2.4 | o | SB | state in the competition: (1) the name and address of the school, (2) the conditions a candidate must meet, (3) the deadline for applications, (4) the period of the appointment, (5) the documents the candidate must enclose, (6) the manner and deadline of informing candidates of the results, (7) a note that incomplete and late applications will not be considered | the text names no body, st. 1 has the school board announce the competition
+2.5 | o | SB | state in the competition that teachers and professional associates of čl. 198 st. 2 of the Zakon may also apply for the post of director | the text names no body | | | L 198 st. 2
+3.1.1 | o | CD | enclose with the application the diploma of a completed first cycle of studies or an equivalent, or the diploma of the completed professional qualification (stručna sprema) | | | | L 150 st. 2 tač. 1
+3.1.2 | o | CD | enclose with the application a certificate proving at least five years of service as a professional associate or as a teacher of subjects taught in primary school, after obtaining the diploma | | work_experience_years_min=5 | | L 150 st. 2 tač. 2
+3.1.3 | o | CD | submit a medical certificate of psychophysical fitness issued by a certified health care institution and not older than six months | only the selected candidate encloses it | document_age_months_max=6
+3.1.4 | o | CD | enclose with the application a certificate that the candidate has not been sentenced by a final judgment to an unconditional prison sentence | st. 2 has the school obtain this certificate ex officio for the appointed candidate | | | čl. 3 st. 2; L 150 st. 2 tač. 3
+3.1.5 | o | CD | enclose with the application a certificate that no criminal proceedings have been initiated against the candidate for offences against personal dignity, official duty, sexual integrity, child abuse, or sexual and other violence against a child or minor | | | | L 150 st. 2 tač. 3
+3.1.6 | o | CD | enclose with the application the signed proposal of the director's work programme for the next four-year term | | period_years=4 | | L 150 st. 8
+3.1.7 | o | CD | enclose with the application a recommendation of the earlier employer or of the teachers' council of the school where the candidate is employed
+3.1.8 | o | CD | enclose with the application a short biography with data on earlier jobs, career development in the profession and results achieved at work
+3.2 | o | S | obtain ex officio, for the appointed candidate, the certificate of no conviction of st. 1 tač. 4 before the candidate takes office
+4 | d | SBM | the member's term on the school board ends on the day the member takes office as director | the member is appointed director of the school
+5.1 | o | SB | consider the candidate's application and the documents submitted and on that basis establish whether the candidate meets the conditions for the selection of a director | | | | L 149 st. 1 tač. 7
+5.2 | o | SB | draw up the list of candidates who meet the conditions and deliver it, with the documents of čl. 3, to the minister within eight days of considering the application | on the basis of the conditions established under st. 1 | deadline_days=8; deadline_from=consideration of the application | | L 149 st. 1 tač. 8
+5.3 | c | M | propose to the Government the appointment of one candidate from the list as director | on the basis of the list and documents of st. 2 | count=1 | | L 150 st. 4
+6.1.1 | p | M | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 1
+6.1.2 | p | SB | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 2
+6.1.3 | p | TC | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 3
+6.1.4 | p | TU | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 4
+6.1.5 | p | INSP | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 5
+6.1.6 | p | RPZ | initiate the procedure for the dismissal of the director | | | | L 153 st. 5 tač. 6
+6.2 | o | submitter of the initiative (podnosilac inicijative; čl. 6 st. 1 tač. 2 to 6) | deliver the initiative to the minister for consideration | | | | =čl. 6 st. 1 tač. 2; čl. 6 st. 1 tač. 3; čl. 6 st. 1 tač. 4; čl. 6 st. 1 tač. 5; čl. 6 st. 1 tač. 6; L 153 st. 6
+6.3 | o | M | inform the proposer whether the initiative is justified or unjustified | after considering the initiative and establishing whether the conditions of the Zakon for dismissal are met | | | L 153 st. 7; L 154 st. 1
+6.4 | o | M | propose the dismissal of the director to the Government | the initiative is justified
+6.5 | c | GOV | dismiss the director from office | on the proposal of the minister | | | L 153 st. 8
+7 | c | GOV | appoint an acting director (vršilac dužnosti direktora) until the director is appointed, for at most 90 days | the director was dismissed or the term expired; the competition was not announced or the selection was not made; in accordance with the Zakon | period_days_max=90 | | L 150 st. 6; L 153 st. 9
+8 | d | PR | repeals the rulebook of the same title, Službeni glasnik Republike Srpske 49/18, on entering into force
+9 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 70/23 on 8. 8. 2023 (meta.json) | applies_from=2023-08-16
+== radu-i-postupku-izbora-i-razrjesenja-clanova-skolskog-odbora | Zakon o osnovnom vaspitanju i obrazovanju
+1 | d | PR | prescribes the manner of work of the school board and the procedure for the selection and dismissal of its members in a primary school with the status of a public institution (škola) in Republika Srpska | | | | L 147 st. 19
+2 | o | SB | perform the tasks laid down by the founding act and the statute of the school | in accordance with the Zakon | | | L 149
+3 | c | MIN | appoint, on behalf of the founder, the seven members of the school board of a school with the status of a public institution | in accordance with the Zakon; the number is the sum of tač. 1 to 4 | count=7 | Чланове школског...Министарство | L 147 st. 2
+3..1 | o | MIN | appoint two members of the school board from among the school's employees on the proposal of the school's workers | | count=2 | | L 147 st. 2 tač. 1
+3..2 | o | MIN | appoint two members of the school board on behalf of the founder | | count=2 | | L 147 st. 2 tač. 2
+3..3 | o | MIN | appoint two members of the school board from among parents on the proposal of the school's parents' council | | count=2 | | L 147 st. 2 tač. 3
+3..4 | o | MIN | appoint one member of the school board on the proposal of the local self-government unit | | count=1 | | L 147 st. 2 tač. 4
+4 | x | school employee (zaposleni u školi) | be elected to the school board from among parents, on the proposal of the local self-government unit or on behalf of the founder | | | | čl. 3
+5.1 | o | MIN | publish, on behalf of the founder, a public call for the selection of two members of the school board of a school with the status of a public institution | | count=2
+5.2 | o | MIN | publish the public call of st. 1 in at least one daily newspaper issued in the territory of the Republic | the paragraph is passive, the body is that of st. 1 | newspapers_min=1
+5.3 | o | candidate for appointment (school board member; kandidat na javni poziv) | have residence (prebivalište) in the territory of the local self-government unit where the school has its seat | the candidate applies to the public call of st. 1 | | | čl. 5 st. 1
+5.4 | c | MIN | appoint, on behalf of the founder, two members of the school board from the list of candidates who applied | | count=2
+6.1 | c | local self-government unit (assembly; skupština jedinice lokalne samouprave) | select one member of the school board on behalf of the local self-government unit | | count=1 | | čl. 3 tač. 4
+6.2 | o | candidate for appointment (school board member; selected by the local assembly) | have residence (prebivalište) in the area of that local self-government unit
+7.1 | p | EMP | propose two representatives from among the school's employed workers for the school board | | count=2 | Радници школе...радника школе | čl. 3 tač. 1
+7.1 | o | EMP | elect the workers' representatives for the school board by secret ballot | | | а бирају се тајним гласањем
+7.2 | o | EMP | have at least two thirds of the school's employed workers present to decide on the election of their representatives on the school board | | fraction_min=2/3
+7.3 | d | EMP | the decision on the election of school board members from among the employed workers is legally valid if at least two thirds of the workers present voted for it | | fraction_min=2/3
+7.4 | o | D | convene the meeting of the school's workers at which the members of the school board are elected
+7.5 | o | EMP | elect at the meeting of workers an election commission (izborna komisija) of three members | | count=3 | На састанку...има три члана
+7.5 | o | election commission (izborna komisija; of the school's workers) | conduct the election of two members of the school board from among the school's employed workers | | count=2 | која има три...радника школе
+7.6 | d | election commission (izborna komisija; of the school's workers) | its president is the member who receives the most votes
+7.7 | o | EMP | repeat the procedure for the candidates with the same number of votes | equal number of votes
+7.8 | p | EMP | propose a candidate for the school board from any group of the school's employed workers | in accordance with the Zakon; except the director, deputy director, secretary and accountant | | Радници школе...у школи
+7.8 | x | EMP | propose the director, the deputy director, the secretary or the accountant as a candidate for the school board | in accordance with the Zakon | | изузев директора...Законом | L 147 st. 11
+7.9 | o | EMP | repeat the proposal and the vote for those members of the school board who do not receive the required number of votes | the number of votes of st. 3 was not reached | | Предлагање и...овог члана
+7.9 | d | EMP | in the repeated vote the candidate for whom more than half of the workers present voted is elected | repeated vote after st. 3 was not met | fraction_above=1/2 | у поновљеном...радника школе
+8.1 | p | PC | propose two representatives from among parents for the school board | | count=2 | Савјет родитеља...из реда родитеља | čl. 3 tač. 3
+8.1 | o | PC | elect the parents' representatives for the school board by secret ballot | | | а бирају се тајним гласањем
+8.2 | o | PC | follow, in selecting candidates for the school board from among parents, the same procedure as for candidates from among the employed workers under čl. 7
+9.1 | o | SBP | convene the first constitutive session of the newly selected school board within 15 days of the delivery to the school of the decision appointing it | the president is that of the outgoing board; in accordance with the Zakon | deadline_days=15; deadline_from=delivery to the school of the decision appointing the new board | | L 147 st. 6
+9.2 | o | school (president of the outgoing school board and director) | inform the Ministry in writing that the first constitutive session was not held and of the reasons | the session was not held within the prescribed time | | | čl. 9 st. 1
+9.3 | p | M | appoint a school board for provisional management until the school board is constituted, for at most six months | the case of st. 2: the first constitutive session was not held in time | period_months_max=6 | | L 147 st. 15
+10.1 | c | SB | appoint the president and the deputy president of the school board from among its members | | | | L 147 st. 12
+10.2 | d | SB | the president and the deputy president are elected if they receive more than half of the votes of the total number of members of the school board | | fraction_above=1/2
+11 | x | SBM | be a member of the school boards of more than one school | | count_max=1 | | L 147 st. 7
+12 | x | any person | be a member of the school board if the person's selection would be contrary to the regulations on preventing conflicts of interest in the authorities of the Republic
+13.1 | o | SBP | chair the sessions of the school board
+13.2 | o | school (school board; deputy president or a member designated by the president) | chair the session | the president is absent
+13.3 | o | school (school board; deputy president or a member designated by the president) | sign the minutes | the case of st. 2: the president is absent
+14.1 | o | SBP | call the sessions of the school board in writing | | | Сједнице школског...предсједник школског одбора
+14.1 | o | school (school board; deputy president or a member designated by the president) | call the meetings of the school board | the president of the school board is absent | | у случајевима...одреди предсједник
+14.2 | o | SBP | call a session of the school board on the president's own initiative or on a request | | | Предсједник школског...на захтјев
+14.2.1 | p | SBM | request that the president call a session of the school board | at least two members make the request | count_min=2
+14.2.2 | p | D | request that the president call a session of the school board
+15.1 | o | SBP | propose the agenda of the session in consultation with the director | | | Предсједник школског...директором школе
+15.1 | c | SB | establish the final agenda at the meeting | | | коначан дневни...на састанку
+*15.2 | o | SBP | send the members of the school board a written invitation to the session containing (1) the proposed agenda and (2) the date, time and place of the session with the material enclosed
+15.3 | p | SBP | call the session by e-mail or telephone | urgent cases; the paragraph is passive, čl. 14 st. 1 has the president call sessions | | У хитним...или телефоном | čl. 14 st. 1
+15.3 | o | SBP | draw up an official note stating the reasons for calling the session in this manner | the session was called by e-mail or telephone; the text names no body | | у том случају...овакав начин
+15.4 | o | S | display the invitation to the session of the school board on the notice board in the school | the text names no body
+15.5 | p | SBP | decide that one or more members may attend the sessions of the school board by a means of electronic communication | exceptional cases | | У изузетним...комуникације
+15.5 | o | SB | define in detail the attendance by electronic communication in the rules of procedure of the school board | | | посредством неког...школског одбора | L 147 st. 17
+16.1 | o | school (director and secretary) | always attend the sessions of the school board
+*16.2 | p | representative of a school organ (predstavnik školskog organa) | attend the sessions of the school board | the school board requests the presence; one of: (1) their professional opinion is sought, (2) they must give an additional explanation on a matter, (3) matters important for the work of the school are discussed
+16.3 | o | EMP | attend the session at which the worker's own objection is discussed | the worker made an objection (prigovor) to the school board; 'prisustvuje' is read as a duty, the text does not say whether it is a right
+17.1 | o | SB | keep minutes of its session
+17.2 | o | SEC | keep the minutes | | | Записник води секретар школе
+17.2 | c | SBP | designate the person who keeps the minutes | the secretary of the school is absent | | у случају...школског одбора
+17.3 | o | SEC | enter in the minutes the names of the members of the school board attending, the matters discussed, the course of the discussion and the decisions of the school board | or the person designated under st. 2 | | | čl. 17 st. 2
+18.1 | o | SB | take decisions at a session attended by a majority of the total number of members | | fraction_above=1/2
+18.2 | d | SB | its decisions are legally valid if a majority of the total number of members votes for them | | fraction_above=1/2 | | L 147 st. 10
+18.3 | d | SB | its work is public
+18.4 | o | SEC | record in the minutes that a member does not agree with a decision | a member of the school board disagrees; the text names no body, čl. 17 st. 2 has the secretary keep the minutes | | | čl. 17 st. 2
+19.1 | d | SBM | the term of the members of the school board lasts four years from the day the board is constituted | | period_years=4 | | L 147 st. 4; L 147 st. 5
+19.2 | d | SBM | membership of the school board ends when the term expires | | | Чланство у...истеком мандата | L 147 st. 16
+19.2.1 | d | SBM | membership ends before the term expires if the member resigns
+19.2.2 | d | SBM | membership ends before the term expires by the death of the member
+19.2.3 | d | SBM | membership ends before the term expires when the member is prevented from performing the office because of (1.) illness, (2.) longer justified absence, (3.) in other justified cases
+19.2.4 | d | SBM | membership ends before the term expires if the member is a worker whose employment in the school has ended
+19.2.5 | d | SBM | membership ends before the term expires if the member is a parent whose child has stopped attending the school
+19.2.6 | d | SBM | membership ends before the term expires if the Ministry decides to dismiss the member | on the proposal of the parents' council, the school's workers or the local self-government unit, on the initiative of other school organs or inspection bodies, or on the Ministry's own initiative | | | L 147 st. 13
+19.2.7 | d | SBM | membership ends before the term expires if a final court decision sentenced the member to an unconditional prison sentence of six months or more, or to a penalty for an offence that makes the member unworthy of the office | | imprisonment_months_min=6
+19.3 | o | S | start the procedure for the selection of a new member | a member's membership ended before the term expired
+19.4 | p | founder, workers of the school, parents' council or local self-government unit | start an initiative to dismiss their own representatives on the school board | the representatives do not perform their duties | | | L 147 st. 13
+19.5 | o | D | call the meeting at which the dismissal of a school board member from among the employed workers is discussed | on the proposal of the school's employed workers
+19.6 | o | school (parents' council; president; predsjednik savjeta roditelja) | call the meeting at which the dismissal of a school board member on behalf of the parents' council is discussed
+19.7 | o | FO | start the procedure for the dismissal of the school board | the school board does not act in accordance with the law
+19.8 | p | other school organs, educational inspectors and professional advisers (stručni savjetnici) | submit an initiative to dismiss the school board | it is established that the school board does not perform its duties
+20 | d | PR | repeals the rulebook of the same title, Službeni glasnik Republike Srpske 28/18, on entering into force
+21 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 72/23 on 15. 8. 2023 (meta.json) | applies_from=2023-08-23
+== proceduri-prijema-kriterijumima-za-prijem-u-radni-odnos-i-nacinu-bodovanja-kandidata-u-osnovnoj-skoli | Zakon o osnovnom vaspitanju i obrazovanju
+1 | d | PR | prescribes the hiring procedure, the hiring criteria and the manner of scoring candidates in primary schools with the status of a public institution, primary schools for children with developmental disabilities and art schools | | | | L 127 st. 5
+2 | o | school (primary with the status of a public institution; for children with developmental disabilities; art school) | hire teachers, professional associates, extended stay leaders, school librarians, the secretary and the accountant on the basis of the criteria and by the procedure of this Pravilnik | in accordance with the Zakon | | | L 125 st. 1
+3 | d | PR | the aim of setting hiring criteria and procedures is to secure equality and encourage equal opportunities in employment so as to protect the human rights and freedoms laid down by the Constitution and the Zakon
+4.1 | o | D | appoint by a decision (rješenje) the hiring committee (komisija) of three members: a president and two members | | count=3 | Директор школе...два члана | L 127 st. 1
+4.1 | o | selection committee member | have completed higher education | 'koji moraju imati' follows 'dva člana'; whether it also covers the president is not clear from the text | | два члана који...образовање
+4.2 | o | D | appoint to the committee one member who is a class teacher, or a teacher of the subject for which the competition is announced | hiring a teacher of class or subject teaching; the text names no body, st. 1 has the director appoint the committee | count=1 | У комисији за...расписан конкурс
+4.2 | o | D | appoint to the committee one member who teaches a subject of the same field | hiring a teacher of class or subject teaching; the school has no teacher of the subject for which the competition is announced | count=1 | или наставног предмета из истог...расписан конкурс
+4.3 | o | D | appoint to the committee one member who is a professional associate employed in the school | hiring a professional associate | count=1 | У комисији...у школи
+4.3 | o | D | appoint to the committee one member who is a professional associate from another school | hiring a professional associate; the school employs no professional associate | count=1 | уколико нема...друге школе
+4.4 | o | D | appoint to the committee one member from among class teachers, subject teachers or a professional associate who is a pedagogue | hiring an extended stay leader | count=1
+4.5 | o | D | appoint to the committee one member from among the employees who meet the conditions for the post of school librarian, or a school librarian from another school | hiring a school librarian | count=1
+4.6 | o | D | appoint to the committee one member who teaches the subject for which the competition is announced | hiring a teacher in an art school, ballet track (baletsko vaspitanje i obrazovanje) | count=1 | У комисији...расписан конкурс
+4.6 | o | D | appoint to the committee one member who teaches a subject of the same field | hiring a teacher in an art school, ballet track; the school has no teacher of the subject for which the competition is announced | count=1 | уколико у школи...истог подручја
+4.7 | o | D | appoint to the committee one member who is a secretary of another school | hiring a secretary | count=1
+4.8 | o | D | appoint to the committee one member who is an accountant of another school | hiring an accountant (računovođa) | count=1
+4.9 | x | D | appoint a member of the school board or the school director to the committee
+4.10 | o | SEC | perform the administrative and legal work for the committee
+4.11 | o | school employee (designated by the director) | perform the work of st. 10 for the committee | the school has no secretary, or its secretary is a member of the committee | | | čl. 4 st. 10
+5..1 | o | JA | be a citizen of Republika Srpska or of Bosnia and Herzegovina, proved by a certificate of citizenship | general condition for applying to the competition (opšti uslovi)
+5..2 | o | JA | be of age (punoljetan), proved by an extract from the birth register or a copy of the identity card | general condition for applying to the competition (opšti uslovi)
+5..3 | o | JA | be fit for work, proved by a medical certificate of psychophysical fitness issued by a certified health care institution, not older than six months | general condition for applying to the competition (opšti uslovi); only the selected candidate encloses the certificate, after the selection and before employment begins | document_age_months_max=6
+5..4 | o | JA | not have been sentenced by a final judgment for offences that make the candidate unworthy of work in a school or for offences against official duty, abuse of intoxicating substances, offences against sexual integrity, child abuse, or sexual and other violence against a child or minor, proved by a certificate of no conviction | general condition for applying to the competition (opšti uslovi) | | да није...неосуђиваности
+5..4 | o | S | obtain ex officio the certificate of no conviction for the selected candidate | before employment begins | | увјерењем о...радног односа
+5..5 | o | JA | not be entered in the Register of persons finally convicted of criminal offences of sexual abuse and exploitation of children, proved by a certificate of the data in that Register | general condition for applying to the competition (opšti uslovi); in accordance with the regulations on keeping that Register | | да се не води...искориштавања дјеце
+5..5 | o | S | obtain ex officio for the selected candidate the certificate of the data in the special Register | before employment begins | | увјерењем о подацима...радног односа
+5..6 | o | JA | have a certificate that no criminal proceedings have been initiated against the candidate for offences against official duty, abuse of intoxicating substances, offences against sexual integrity, child abuse, or sexual and other violence against a child or minor | general condition for applying to the competition (opšti uslovi); as printed, the item names a certificate (uvjerenje), not a condition
+6.1 | o | JA | submit, with the signed application and the documents of čl. 5, the documents proving the special conditions and the documents on which the scoring under this Pravilnik is made
+6.2.1 | o | JA | submit, as documentation of st. 1, the diploma of a completed first cycle naming the professional title in the field, or the diploma of integrated academic studies in the field
+6.2.2 | o | JA | submit, as documentation of st. 1, the certificates and the diploma of the final work, with data on the average grade during schooling | teacher in an art school, ballet track; subjects for which at least secondary ballet education is prescribed
+6.2.3 | o | JA | submit, as documentation of st. 1, a certificate of the passed pedagogical-psychological and didactic-methodical group of subjects | the candidate did not pass that group of subjects during studies
+6.2.4 | o | JA | submit, as documentation of st. 1, a certificate of the passed professional examination (stručni ispit) for independent educational work, or of the professional examination for other workers with higher education | the competition is for hiring a person with work experience and a passed professional examination
+6.2.5 | o | JA | submit, as documentation of st. 1, a certificate that the candidate is exempt from the professional examination or has passed the difference of a part of it | in accordance with the regulation on the professional examination in primary school
+6.2.6 | o | JA | submit, as documentation of st. 1, the diploma supplement with the average grade during studies, or a certificate of the higher education institution on that average | the certificate is for the case where the diploma has no data on the average grade
+6.2.7 | o | JA | submit, as documentation of st. 1, a certificate of the Employment Service (Zavod za zapošljavanje) on the time spent on the register of unemployed persons after acquiring the appropriate qualification
+6.2.8 | o | JA | submit, as documentation of st. 1, a certificate of service issued by the previous employer | the competition is for hiring a person with work experience | | увјерење о...радним искуством
+6.2.8 | o | JA | submit, as documentation of st. 1, a certificate of at least three years of service as a dancer (igrački staž) | the person of st. 2 tač. 2: teacher in an art school, ballet track | work_experience_years_min=3 | увјерење о најмање...овог члана
+6.2.9 | o | JA | submit, as documentation of st. 1, a certificate of the municipal/city authority competent for veterans' and disability protection of the status of a family member of a fallen soldier of the Defensive-Patriotic War of Republika Srpska | applicant of the category of families of fallen soldiers
+6.2.10 | o | JA | submit, as documentation of st. 1, a certificate of the municipal/city authority competent for veterans' and disability protection of the status of a war military invalid of the Defensive-Patriotic War of Republika Srpska | applicant of the category of war military invalid
+6.2.11 | o | JA | submit, as documentation of st. 1, a certificate of the municipal/city authority competent for veterans' and disability protection of the status of a soldier (borac) of the Defensive-Patriotic War of Republika Srpska | applicant of the category of soldier (borac)
+6.3 | p | JA | prove the average grade also by a certified copy of the student record book (indeks) | exceptional cases; the candidate cannot, for justified reasons, obtain the document of st. 2 tač. 6
+6.4 | o | JA | submit a copy of the employment record book (radna knjižica) instead of the certificate of service | the candidate cannot submit the certificate of service issued by the previous employer
+6.5 | o | JA | submit certified copies of all documents | | | Кандидати су...свих докумената
+6.5 | d | S | the copies submitted are not returned to the candidates | | | те копије...враћати
+7.1 | o | K | consider the applications submitted in time and examine the documents | after the competition closes
+7.2 | o | K | check that the applications are in time and complete, record every document submitted and state whether the candidate meets the conditions of the competition
+7.3 | x | K | consider late or incomplete applications | | | Неблаговремене и...не разматра
+7.3 | o | K | record late or incomplete applications, stating that they were not submitted in time or are not complete, and then propose to the director a conclusion (zaključak) rejecting the application | | | већ их евидентира...пријава одбацује
+7.3 | c | D | adopt the conclusion (zaključak) rejecting a late or incomplete application | on the proposal of the committee | | предлаже директору...одбацује
+8.1 | o | D | state in the text of the competition the time and place of the testing and interview with the candidates who submitted complete and timely applications and meet the conditions | the text names no body, the Zakon čl. 125 st. 1 has the director announce the competition | | | L 125 st. 1
+8.2 | o | D | state in the text of the competition that the school will post the list of candidates who meet the conditions on its notice board and, where possible, its website, that those candidates will not be invited separately to the testing and interview, and that a candidate who does not appear at the testing or interview is considered to have withdrawn the application | the text names no body, the Zakon čl. 125 st. 1 has the director announce the competition | | | L 125 st. 1
+8.2 | d | JA | is considered to have withdrawn the application to the competition | the candidate does not appear at the testing or the interview | | сматрати да...интервјуисању
+8.3 | o | S | post the list of candidates who meet the conditions on the school's notice board and website at least three days before the scheduled testing and interview | after the documents submitted are examined | deadline_days=3; deadline_from=counted back from the scheduled testing and interview
+9.1.1 | d | K | (scoring criterion for the list of candidates) the average grade the candidate achieved during schooling | | | | L 127 st. 6 tač. 2
+9.1.2 | d | K | (scoring criterion for the list of candidates) time spent on the register of unemployed persons kept by the Employment Service after acquiring the appropriate qualification | | | | L 127 st. 6 tač. 1
+9.1.3 | d | K | (scoring criterion for the list of candidates) the results achieved in the test and the interview | | | | L 127 st. 6 tač. 3
+9.1.4 | d | K | (scoring criterion for the list of candidates) length of service | st. 2: the competition is for hiring a person with work experience | | | čl. 9 st. 2; L 127 st. 6 tač. 4
+9.2 | o | K | score the criterion of length of service (st. 1 tač. 4) | the competition is for hiring a person with work experience
+10.1 | o | K | score the average grade during schooling rounded to two decimals | | decimals=2
+10.2 | o | K | award at most ten points on the criterion of st. 1 (average grade) | | points_max=10
+10.3 | o | K | score the average grade during studies as the sum of the averages of the first and the second cycle divided by two | the person completed the second cycle in the same profession or integrated academic studies; 300 ECTS credits in total | ects_credits=300
+11.1 | o | K | score the total time on the register of unemployed persons kept by the Employment Service: 0.25 points for every six months of waiting for a job in the qualification and profile the competition seeks | | points=0.25; period_months=6
+11.2 | o | K | award at most five points on the criterion of st. 1 (time on the register of unemployed persons) | | points_max=5
+11.3 | o | K | count the total time on the register of unemployed persons for a job in the qualification and profile the competition seeks, up to and including the day the certificate of that time is issued
+12.1 | o | K | award at most four points for the test | | points_max=4
+12.2 | o | K | prepare the test questions for the post and the answers on the basis of which the points are established
+12.3 | o | K | set test questions for a teacher's post on the methodology and other specifics of the profession or subject, the didactic component and methodical specifics of the subject, the syllabus of the subject and the understanding of pupils' development | post of teacher
+12.4 | o | K | set test questions for an extended stay leader's post on knowledge of the profession and of the duties the job systematisation act prescribes for the post applied for | post of extended stay leader (voditelj produženog boravka)
+12.5 | o | K | set test questions for a school librarian's post on knowledge of the profession and of the duties the job systematisation act prescribes for the post applied for | post of school librarian
+12.6 | o | K | set test questions for a professional associate's post on knowledge of the profession and of the duties the job systematisation act prescribes for the post applied for | post of professional associate
+12.7 | o | K | set test questions for a secretary's or accountant's post on knowledge of the profession and of the duties the job systematisation act prescribes for the post applied for | post of secretary or accountant
+12.8 | p | JA | inspect the candidate's own results of the testing
+13.1 | o | K | assess in the interview the candidate's motivation, communication skills, professional characteristics, organisational and cooperative abilities and readiness for continuous personal and professional development | on the basis of the answers to the questions
+13.2 | o | K | give the candidates who attend the interview equal time to present themselves | the text names no body
+13.3 | o | K | put six questions in the interview, two by each member of the committee, to every candidate | | count=6; count_per_member=2
+13.4 | o | K | award a candidate at least one and at most six points at the interview | | points_min=1; points_max=6
+13.5 | p | D | attend the interview, without the right to decide
+14.1 | o | K | award 0.25 points for every six months of service in educational work as a verified teacher | competition for a teacher's post | points=0.25; period_months=6
+14.2 | o | K | award at most ten points on the criterion of st. 1 | | points_max=10
+14.3 | o | K | award 0.25 points for every year of service in the school on other jobs than those the competition seeks, of service outside the teaching process, or of service as a non-verified worker | competition for a teacher's post | points=0.25; period_years=1
+14.4 | o | K | award at most five points on the criterion of st. 3 | | points_max=5
+14.5 | o | K | award at most 15 points under st. 1 and 3 together | | points_max=15
+15.1 | d | K | service within čl. 14 st. 1 is the length of service in educational institutions on posts that matched the qualification and profile the competition seeks
+15.2 | d | JA | the proof of service under st. 1 is a certificate issued by the educational institution where the service was earned, up to and including the day of issue
+15.3 | d | K | service in the school on other jobs is the length of service in the school on other jobs with the same level of qualification the post of the competition requires
+15.4 | d | JA | the proof of service under st. 3 is a certificate issued by the educational institution where the service was earned, up to and including the day of issue
+15.5 | d | K | service outside the teaching process is the length of service outside an educational institution on a post requiring the same level of qualification and profile the competition seeks
+15.6 | d | JA | the proof of service under st. 5 is a certificate issued by the employer where the candidate was employed, up to and including the day of issue
+15.7 | d | K | service as a non-verified worker is the length of service in the school on the jobs for which the candidate was engaged | in accordance with the Zakon | | | L 127 st. 10
+15.8 | d | JA | the proof of service under st. 7 is a certificate issued by the educational institution where the service was earned, up to and including the day of issue
+16.1 | o | K | award 0.25 points for every six months of service in the profession | competition for a post of professional associate, secretary or accountant | points=0.25; period_months=6
+16.2 | o | K | award at most 15 points on the criterion of st. 1 | | points_max=15
+16.3 | d | K | service within st. 1 is the length of service on posts that matched the qualification and profile the competition seeks
+16.4 | d | JA | the proof of service under st. 3 is a certificate issued by the employer where the service was earned, up to and including the day of issue
+17.1 | o | K | award 0.25 points for every six months of service in extended stay | competition for a post of extended stay leader | points=0.25; period_months=6
+17.2 | o | K | award at most ten points on the criterion of st. 1 | | points_max=10
+17.3 | o | K | award 0.25 points for every year of service in the school on other jobs than those the competition seeks, of service outside the teaching process, or of service as a non-verified worker | competition for a post of extended stay leader | points=0.25; period_years=1
+17.4 | o | K | award at most five points on the criterion of st. 3 | | points_max=5
+17.5 | o | K | award at most 15 points under st. 1 and 3 together | | points_max=15
+17.6 | d | JA | the proof of service under st. 3 is a certificate issued by the employer where the service was earned, up to and including the day of issue
+18.1 | o | K | award 0.25 points for every six months of service in the profession | competition for a post of school librarian | points=0.25; period_months=6
+18.2 | o | K | award at most 15 points on the criterion of st. 1 | | points_max=15
+18.3 | d | K | service within st. 1 is the length of service on posts that matched the qualification and profile the competition seeks
+18.4 | d | JA | the proof of service under st. 3 is a certificate issued by the employer where the service was earned, up to and including the day of issue
+19.1.1 | o | ISS | state in the certificate of service the job description or the job systematisation | certificate of čl. 15 st. 2, 4, 6 and 8, čl. 16 st. 4, čl. 17 st. 6 or čl. 18 st. 4 | | | čl. 15 st. 2; čl. 15 st. 4; čl. 15 st. 6; čl. 15 st. 8; čl. 16 st. 4; čl. 17 st. 6; čl. 18 st. 4
+19.1.2 | o | ISS | state in the certificate of service the level of qualification and the title | certificate of čl. 15 st. 2, 4, 6 and 8, čl. 16 st. 4, čl. 17 st. 6 or čl. 18 st. 4 | | | čl. 15 st. 2; čl. 15 st. 4; čl. 15 st. 6; čl. 15 st. 8; čl. 16 st. 4; čl. 17 st. 6; čl. 18 st. 4
+19.1.3 | o | ISS | state in the certificate of service the length of service by kind of work | certificate of čl. 15 st. 2, 4, 6 and 8, čl. 16 st. 4, čl. 17 st. 6 or čl. 18 st. 4 | | | čl. 15 st. 2; čl. 15 st. 4; čl. 15 st. 6; čl. 15 st. 8; čl. 16 st. 4; čl. 17 st. 6; čl. 18 st. 4
+19.2 | o | ISS | convert part-time working hours into full-time working hours | the candidate worked part-time; the text names no body, the paragraph follows the contents of the certificate
+20.1 | o | K | draw up and propose to the director, within eight days of the closing of the competition, the ranking list (rang-lista) of the candidates who meet the conditions, on the criteria of the Zakon and this Pravilnik | | deadline_days=8; deadline_from=the day the competition closes | Комисија је...овим правилником | L 127 st. 2
+20.1 | o | K | publish the signed ranking list on the school's notice board | within the same eight days of the closing of the competition | deadline_days=8; deadline_from=the day the competition closes | објави потписану...школе
+20.2 | o | K | state in the ranking list the points earned on each criterion and the total points of each candidate | the text names no body, st. 1 has the committee draw up the list
+20.3 | o | S | inform all the candidates on the list of the selection made in the competition | the paragraph sets no time; the Zakon čl. 127 st. 7 sets three days from the publication of the ranking list | | | L 127 st. 7
+21.1 | o | K | keep minutes of its work in a hard-bound A4 notebook | | | О свом...формата А4
+21.1 | o | selection committee member | sign the minutes | all members of the committee | | потписују га сви чланови комисије
+*21.2 | o | K | include in the minutes (1) data on the competition and the candidates who applied, (2) the list of documents the candidates submitted, (3) the number of points each candidate earned on all criteria of the Zakon and this Pravilnik, (4) the list of questions put and the candidates' answers, (5) the ranking list
+22.1.1 | o | K | give preference, among two or more candidates with equal points, to the candidate with a certificate of the competent municipal/city authority of the status of a family member of a fallen soldier under the legal regulations on the rights of veterans, military invalids and families of fallen soldiers of the Defensive-Patriotic War of Republika Srpska | two or more candidates have equal points; order of preference: 1 of 3 | priority_rank=1
+22.1.2 | o | K | give preference, among two or more candidates with equal points, to the candidate with a certificate of the competent municipal/city authority of the status of a war military invalid under the same legal regulations | two or more candidates have equal points; order of preference: 2 of 3 | priority_rank=2
+22.1.3 | o | K | give preference, among two or more candidates with equal points, to the candidate with a certificate of the competent municipal/city authority of the status of a soldier (borac) under the same legal regulations | two or more candidates have equal points; order of preference: 3 of 3 | priority_rank=3
+22.2 | o | K | give preference to the soldier of the higher category and, within the same category, to the one with the longer engagement in the armed forces | equal points; the case of st. 1 tač. 3, that is, soldiers of several categories apply
+23..1 | o | K | give preference, among candidates with equal points, to the candidate with the higher average grade during schooling in the qualification and profile the competition seeks | candidates have equal points; none of them has a certificate of čl. 22; order of preference: 1 of 4 | priority_rank=1 | | čl. 22
+23..2 | o | K | give preference, among candidates with equal points, to the candidate with more points for service | candidates have equal points; none of them has a certificate of čl. 22; order of preference: 2 of 4 | priority_rank=2 | | čl. 22
+23..3 | o | K | give preference, among candidates with equal points, to the candidate with more points for the test and the interview | candidates have equal points; none of them has a certificate of čl. 22; order of preference: 3 of 4 | priority_rank=3 | | čl. 22
+23..4 | o | K | give preference, among candidates with equal points, to the candidate with more points for time on the register of unemployed persons | candidates have equal points; none of them has a certificate of čl. 22; order of preference: 4 of 4 | priority_rank=4 | | čl. 22
+24 | d | PR | repeals the rulebook of the same title, Službeni glasnik Republike Srpske 74/18 and 26/19, on entering into force
+25 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 74/23 on 21. 8. 2023 (meta.json) | applies_from=2023-08-29
+== nacinu-organizovanja-ekskurzija-izleta-i-skola-u-prirodi | Zakon o osnovnom vaspitanju i obrazovanju
+1 | d | PR | prescribes the manner of organising excursions (ekskurzija), day trips (izlet) and school in nature (škola u prirodi) in primary schools and schools for children with developmental disabilities (škola) | | | | L 61 st. 8
+2.1 | d | S | an excursion is a trip of several days, up to five days, for pupils of the eighth or ninth grade that contributes to the aims and tasks of primary education and on which pupils, by research and discovery, learn the cultural, scientific, historical and entertainment features of a place | | period_days_max=5 | | L 61 st. 2
+2.2 | p | S | organise a day trip, a one-day or half-day extracurricular activity outside the school, for pupils of all grades at most twice in a school year | it contributes to the aims and tasks of primary education through educational and recreational content | count_per_year_max=2 | | L 61 st. 3
+2.3 | d | S | school in nature is a special form of educational work organised over several days outside the school for pupils of the fifth grade, in which pupils acquire new knowledge and skills by experiential learning | | | | L 61 st. 4
+2.4 | o | S | adapt the programme of the excursion, day trip and school in nature to the age of the pupils and align it with the aims and tasks of primary education and with the learning outcomes of the syllabuses of the grade | 'treba da'
+2.5 | d | S | school in nature is a teaching form of educational work; the excursion and the day trip are extracurricular forms of it
+3.1 | o | S | plan the excursion, day trip and school in nature in the school's annual work programme and carry them out in accordance with it | 'treba da'
+3.2 | o | S | request the written consent of the pedagogical institute (Zavod) before starting activities to carry out an excursion or school in nature | 'trebaju da' | | | L 61 st. 5
+3.3 | o | S | request the consent of the Zavod for an excursion in September of the next school year after teaching ends in the current school year and no later than 30 June of the current year | the school plans the excursion for September of the next school year | deadline_day=06-30
+3.4 | x | RPZ | give consent to an excursion or school in nature | natural or other disasters and occurrences that can endanger pupils' health and safety happened at the planned destinations, or the competent institutions give an opinion or recommendation that travel there could endanger them 
+3.4 | o | RPZ | withdraw the consent given for an excursion or school in nature | natural or other disasters and occurrences that can endanger pupils' health and safety happened at the planned destinations, or the competent institutions give an opinion or recommendation that travel there could endanger them | | повући дату...сигурност ученика.
+3.~5 | o | S | carry out the excursion, day trip and school in nature, as a rule, in the territory of Republika Srpska and the Federation of BiH | the paragraph is printed (4), the second of that number, between (4) and (5); 'po pravilu'
+3.5 | p | S | carry out the excursion and the day trip also outside the territory of Republika Srpska and the Federation of BiH | there is a justification (opravdanost) for it | | | L 61 st. 6 tač. 14
+3.6 | d | RPZ | the consent of st. 2 is given on the basis of a study (elaborat) containing all the elements defined in the Zakon | | | | L 61 st. 5; L 61 st. 6
+4.1 | o | TEAM | draw up the justification of čl. 3 st. 5 and the study (elaborat) of čl. 3 st. 6 | | | Oправданост из...тим школе | čl. 3 st. 5
+4.1 | o | D | form the professional team of at least three members: the director and employees from among the school's teachers and professional associates whom the director designates | the text has the director designate the other members | count_min=3 | стручни тим...одреди директор
+4.2 | o | TEAM | submit the justification of čl. 3 st. 5 and the study of čl. 3 st. 6 to the parents' council, the pupils' council and the teachers' council for consideration and an opinion | | | | čl. 3 st. 5
+4.3 | o | TEAM | draw up the final text of the justification and the study and request the consent under čl. 3 st. 2 | after obtaining the opinions of st. 2
+5.1 | o | TEAM | carry out the organisational and technical work of planning, preparing, organising and carrying out the excursion, day trip and school in nature
+5.2 | o | D | designate a professional trip leader (stručni vođa puta) in charge of carrying out the adopted programme of the excursion, day trip and school in nature
+5.3 | o | LEAD | be one of the teachers or professional associates who accompany the pupils | 'treba da'
+6.1 | o | S | organise and carry out an excursion only if at least 50% of the pupils of the same grade take part, for whom the parents give written consent | | percent_min=50
+6.2 | o | S | organise and carry out the excursion at the time set by the school's annual work programme and the school calendar
+6.3 | p | S | organise an excursion in the same year for pupils of the eighth and ninth grade | school with a small number of pupils; at least 50% of the pupils of both grades take part | percent_min=50 | Екскурзија се...оба разреда
+6.3 | x | S | repeat the excursion in the next year for the same generation | the excursion was organised for the eighth and ninth grade in the same year | | с тим...исту генерацију
+6.4 | p | S | organise an excursion for the pupils of two or more schools | schools with a small number of pupils; the schools concerned conclude an agreement (sporazum) | count_min_schools=2
+6.5 | o | S | organise and carry out a day trip only if at least 50% of the pupils of the same grade take part, for whom the parents give written consent | | percent_min=50
+6.6 | o | S | organise and carry out school in nature for fifth-grade pupils at the time set by the school's annual work programme and the school calendar, only if at least 50% of the pupils of the same grade take part, for whom the parents give written consent | | percent_min=50
+6.7 | p | S | hold school in nature continuously, day after day, or periodically at different times during the school year | | | Школа у...школске године
+6.7 | x | S | hold school in nature for longer than five days | | period_days_max=5 | њена реализација...пет дана
+6.8 | o | S | carry out school in nature on the basis of the guidelines of the Zavod on carrying it out
+6.9 | o | S | carry out the excursion and the day trip at the same destination and with the same content for all pupils of the grade for which they are organised | the paragraph says 'for the pupils of the grade'
+7.1 | o | S | carry out the content of the excursion on the basis of the programme that is part of the study of čl. 3 st. 6
+7.2.1 | d | S | (task of the excursion programme) studying objects and phenomena in nature and noticing cause and effect in concrete natural and social conditions
+7.2.2 | d | S | (task of the excursion programme) acquiring new knowledge
+7.2.3 | d | S | (task of the excursion programme) developing interest in nature and building ecological habits
+7.2.4 | d | S | (task of the excursion programme) encouraging the expression of positive emotional experiences
+7.2.5 | d | S | (task of the excursion programme) fostering healthy lifestyles and understanding the importance of health
+7.2.6 | d | S | (task of the excursion programme) getting to know different areas and the life, culture and tradition in them
+7.2.7 | d | S | (task of the excursion programme) fostering a culture of remembrance
+7.2.8 | d | S | (task of the excursion programme) getting to know people's occupations characteristic of particular areas
+7.2.9 | d | S | (task of the excursion programme) developing a positive attitude to national, artistic and cultural values
+7.2.10 | d | S | (task of the excursion programme) building aesthetic, cultural and sports needs and habits
+7.2.11 | d | S | (task of the excursion programme) building positive social relations among pupils and between pupils and teachers
+8.1 | o | S | hold school in nature in suitable natural and climatic conditions in the territory of Republika Srpska and the Federation of BiH that allow the programme content and learning outcomes of the syllabus to be carried out | as a special form of teaching
+8.2 | o | RPZ | draw up a proposal of areas, facilities and events that schools include in the plan and carrying out of the excursion, day trip and school in nature
+8.3.1 | o | S | choose the destination of school in nature so as to develop interest in nature through research tasks that deepen the understanding of the content | the text names no body
+8.3.2 | o | S | choose the destination of school in nature so that pupils get to know the natural environment directly by observing and experiencing it (water, air, soil, plant and animal life, weather changes and other) | the text names no body
+8.3.3 | o | S | choose the destination of school in nature so that pupils get to know the cultural and historical sights, people's occupations, customs and the natural and other features of the area | the text names no body
+8.3.4 | o | S | choose the destination of school in nature so as to foster a culture of remembrance | the text names no body
+8.3.5 | o | S | choose the destination of school in nature so as to develop pupils' love of nature and ecological awareness and acquaint them with sustainable development, protection of the environment and responsible behaviour towards nature | the text names no body
+8.3.6 | o | S | choose the destination of school in nature so as to develop the ability to observe, experiment and analyse natural phenomena and to acquire research skills | the text names no body
+8.3.7 | o | S | choose the destination of school in nature so as to improve pupils' physical and mental health through stay and physical activity in nature | the text names no body
+8.3.8 | o | S | choose the destination of school in nature so that pupils can apply the knowledge acquired in everyday life | the text names no body
+8.3.9 | o | S | choose the destination of school in nature so as to support pupils through practical and experiential learning by solving concrete problems and to develop creativity and self-confidence in finding innovative solutions | the text names no body
+9.1 | o | S | organise teaching in the school premises for pupils who do not attend school in nature | the text names no body
+9.2 | o | D | suspend the excursion, day trip or school in nature | natural disasters or occurrences that can endanger pupils' health and safety happened at the planned destinations, or the competent institutions give an opinion or recommendation that travel there could endanger them 
+9.2 | o | D | inform the Zavod of the suspension | the director suspended the excursion, day trip or school in nature | | о чему обавјештава Завод
+10.1 | o | school (professional team and trip leader; stručni tim i stručni vođa puta) | draw up reports after the excursion, day trip and school in nature in cooperation with the pupils
+10.2 | o | TEAM | submit the reports of st. 1 to the parents' council, the pupils' council and the teachers' council for inspection and an opinion | the text names no body, st. 1 has the team and the trip leader draw up the reports
+10.3 | o | TEAM | complete the reports and acquaint the parents' council, the pupils' council and the teachers' council with the final reports again | after the three councils give their opinion; the text names no body
+10.4 | o | S | deliver the completed and final reports to the Zavod | the text names no body
+10.5 | o | CT | acquaint the parents with the final report on the excursion, day trip and school in nature
+10.6 | p | parents' council, pupils' council and parents | object (prigovor) to the final report with the school board within five days of being acquainted with it | | deadline_days=5; deadline_from=being acquainted with the final report
+10.7 | o | S | enter the final reports in the annual report on the work of the school | the text names no body
+10.8 | o | S | enter the reports in the annual report on the work of the school only after the objection is decided | an objection under st. 6 was made; exception to st. 7
+11.1 | o | S | inform the parents of the programme of the excursion, day trip and school in nature and collect from them data on the pupils' participation
+11.2 | d | PAR | the parent's decision on the pupil's participation in the excursion, day trip and school in nature is voluntary
+11.3 | o | PAR | give the school written consent | the parent decided that the child will take part in the excursion, day trip or school in nature
+12.1 | o | S | act in accordance with the regulations on public procurement | the excursion, day trip and school in nature are financed entirely from the school's funds | | | L 61 st. 7
+12.2 | o | S | select the tourist agency for an excursion or school in nature and the carrier for a day trip or school in nature on the basis of a public call | the activity is financed from the parents' funds | | | L 61 st. 7
+12.3 | p | S | engage a carrier for school in nature | pupils need no accommodation | | У случају...превозника
+12.3 | p | S | engage neither a tourist agency nor a carrier for school in nature | the destination chosen does not require transport of pupils | | уколико изабрана...превозника
+12.4 | p | S | engage neither a tourist agency nor a carrier for a day trip | the destination chosen does not require transport of pupils
+12.5 | o | D | form the committee for selecting the tourist agency or carrier | the case of st. 2: financing from the parents' funds
+12.6 | o | D | appoint three members to the committee | the text names no body, st. 5 has the director form the committee | count=3 | Комисију чине три члана | čl. 12 st. 5
+12.6.1 | d | TK | the president of the parents' council is a member
+12.6.2 | d | TK | the secretary of the school is a member
+12.6.3 | d | TK | a professional associate or a teacher of the school is a member
+12.7 | o | TK | prepare the public call for the selection of the tourist agency or carrier
+12.8 | o | S | publish the public call on the school's notice board and send it to at least three addresses of tourist agencies or carriers | the text names no body | count_min=3
+12.9 | p | S | publish the public call also on the school's website and in other media
+*12.10 | o | TK | state in the public call for an excursion or school in nature (1) the plan, (2) the travel programme, (3) the aims and content planned, (4) a description of the service, that is, the content of the package, (5) the period of the service, (6) the kind of accommodation, if needed, (7) the conditions bidders must meet to take part, (8) the deadline for bids, (9) the address and manner of delivering bids | the text names no body, st. 7 has the committee prepare the call | | | čl. 12 st. 7
+*12.11 | o | TK | state in the public call for a day trip (1) the plan, (2) a description of the service, (3) the period of the service, (4) the conditions the bidder must meet to take part, (5) the deadline for bids, (6) the address and manner of delivering bids | the text names no body, st. 7 has the committee prepare the call | | | čl. 12 st. 7
+12.12.1 | d | TK | (criterion for selecting the tourist agency) the total price of the package | čl. 13 st. 2: at most 60 points | | | čl. 13 st. 2
+12.12.2 | d | TK | (criterion for selecting the tourist agency) the number of free places per 45 paying pupils | čl. 13 st. 4: at most ten points | count_paying_pupils=45 | | čl. 13 st. 4
+12.12.3 | d | TK | (criterion for selecting the tourist agency) the manner of payment | čl. 13 st. 5 scores it together with the number of instalments | | | čl. 13 st. 5
+12.12.4 | d | TK | (criterion for selecting the tourist agency) the number of equal monthly instalments offered | čl. 13 st. 5: at most 20 points | | | čl. 13 st. 5
+12.12.5 | d | TK | (criterion for selecting the tourist agency) the reference list | čl. 13 st. 6 to 8: at most ten points | | | čl. 13 st. 6
+12.13 | d | TK | the criterion for selecting the carrier is the total price of the service
+12.14 | o | TK | draw up a proposal for the selection of the tourist agency or carrier and submit it to the director
+12.15 | c | D | decide on the selection of the tourist agency or carrier | on the basis of the proposal of st. 14
+12.16 | p | TA or CA | object (prigovor) to the school board | the agency or carrier is dissatisfied with the director's decision; in accordance with the Zakon | | | L 149 st. 1 tač. 11
+13.1 | o | TK | award a tourist agency at most 100 points on the criteria of čl. 12 st. 12 | | points_max=100
+13.2 | o | TK | award the maximum of 60 points for the total price to the tourist agency that offered the lowest total price of the package at the planned destination, including value added tax | the offer contains all the elements defined by the programme of the excursion or school in nature | points_max=60
+13.3 | o | TK | establish the points for the price by dividing the lowest total price offered by the total price of the agency being scored and multiplying by the maximum points of st. 2 | | points_max=60 | | čl. 13 st. 2
+13.4.1 | o | TK | award ten points to the tourist agency that offered the most free places per 45 paying pupils | | points_max=10; count_paying_pupils=45
+13.4.2 | o | TK | establish the points for free places by dividing the free places offered by the agency being scored by the highest number of free places offered and multiplying by ten | | points_max=10
+13.5.1 | o | TK | award 20 points to the tourist agency that offers the most equal monthly instalments | | points_max=20
+13.5.2 | o | TK | establish the points for instalments by dividing the number of equal monthly instalments offered by the agency being scored by the highest number offered and multiplying by 20 | | points_max=20
+13.6 | o | TK | establish the points for the reference list from the number of trips the tourist agency organised in the previous three years that are related to the subject of the procurement | | period_years=3
+13.7 | o | TK | award ten points to the tourist agency with the highest number of trips organised in the previous three years related to the subject of the procurement | | points_max=10; period_years=3
+13.8 | o | TK | establish the points for references by dividing the number of related trips of the agency being scored in the previous three years by the highest number of related trips and multiplying by ten | | points_max=10; period_years=3
+13.9 | o | TK | rank the tourist agencies by the points earned under this article and propose the first on the ranking list to the director
+14.1 | o | TA | meet the conditions of the law governing tourism | bidder for an excursion or school in nature | | Туристичка агенција...област туризма
+14.1.1 | o | TA | prove the conditions by a certified copy of the valid licence of a tourist agency issued by the competent ministry | bidder for an excursion or school in nature
+14.1.2 | o | TA | prove the conditions by the original bank guarantee for carrying out the excursion or school in nature | bidder for an excursion or school in nature
+14.2 | o | CA | meet the conditions of the law governing road transport | bidder for a day trip or school in nature | | Превозник као...друмском саобраћају
+14.2.1 | o | CA | prove the conditions by a certified copy of the carrier's valid licence for public scheduled or public occasional passenger transport issued by the competent ministry | bidder for a day trip or school in nature
+14.2.2 | o | CA | prove the conditions by a certified copy of the extract of the licence for public scheduled or public occasional passenger transport | for every bus used to transport the pupils
+14.2.3 | o | CA | prove the conditions by a certified copy of the vehicle registration certificate | for every bus used to transport the pupils
+14.2.4 | o | CA | prove the conditions by a certified copy of the identification card of the driver of the motor vehicle | for every driver who transports the pupils
+15.1 | o | S | conclude with the tourist agency selected a contract defining the rights and obligations of both parties in carrying out the excursion and school in nature | in accordance with the consumer protection law and the law governing tourism
+15.2 | o | PAR | sign individual contracts with the tourist agency defining the manner and time limits of paying the costs of the excursion and school in nature | on the basis of the contract of st. 1; financed from the parents' funds
+15.3 | o | S | conclude with the carrier selected a contract defining the rights and obligations of both parties in carrying out the day trip or school in nature and the manner and time limits of payment
+16.1.1 | o | D | suspend the start of the trip | the tourist agency or carrier did not obtain proof that the vehicle is roadworthy, shown by the record of the technical inspection, in accordance with the road safety regulations
+16.1.2 | o | D | suspend the start of the trip | the driver's psychophysical state justifiably indicates that the driver is not able to drive the bus safely (intoxication, fatigue, illness and the like) | | када возачево...и слично)
+16.1.2 | o | D | immediately inform the competent body of the Ministry of the Interior of the driver's state | the driver's psychophysical state justifiably indicates inability to drive the bus safely | | о чему...послова
+*16.2 | o | D | inform the competent body of the Ministry of the Interior, at least 48 hours before the start of the trip, of (1) the carrier engaged by the tourist agency or school, (2) the place and time of departure, (3) the number of pupils, teaching and other staff taking part, (4) the number of vehicles engaged | so that the documents on the roadworthiness of the vehicles can be checked | deadline_hours=48; deadline_from=counted back from the start of the trip
+17 | d | PR | repeals the rulebook on organising the extended programme (Pravilnik o načinu organizovanja proširenog programa), Službeni glasnik Republike Srpske 37/19, 13/20 and 72/21, in the part on organising and carrying out excursions, day trips and school in nature
+18 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 83/24 on 24. 9. 2024 (meta.json) | applies_from=2024-10-02
+== postupku-izbora-organizatora-obrazovanja-odraslih | Zakon o obrazovanju odraslih
+1 | d | PR | prescribes the procedure for selecting the adult education provider (organizator obrazovanja) to carry out programmes of the Adult Education Plan | | | | L 12 st. 6
+2.1 | o | Z | announce the public competition for the selection of the adult education provider | to carry out the Adult Education Plan (Plan obrazovanja odraslih), which the Minister of Education and Culture adopts in accordance with the law | | | L 11 tač. 1
+2.2 | o | Z | publish the public competition in the media | the paragraph is passive, the body is that of st. 1 | | Јавни конкурс...информисања
+2.2 | o | Z | keep the competition open for applications for at least 15 days from its publication | | deadline_days_min=15; deadline_from=publication of the competition | за подношење...објављивања
+3 | p | O | apply to the public competition | registered for adult education; has an approval for the programme whose financing the competition concerns
+*4 | o | Z | state in the public competition (1) the name and kind of the adult education programme for which the provider is selected, (2) the local self-government unit in whose area the programmes are carried out, (3) the amount of funds, (4) the criteria for the selection of the provider, (5) the documents to enclose with the application, (6) the deadline for applications | the text names no body, čl. 2 st. 1 has the Zavod announce the competition | | | čl. 2 st. 1
+5.1 | c | ZD | appoint the committee that carries out the selection of the adult education provider | | | Поступак избора...директор Завода | L 12 st. 1
+5.1 | o | ZK | establish whether the conditions are met, consider the applications submitted and draw up the proposal for the selection of the adult education provider | the paragraph cites 'the conditions of čl. 4', which lists the contents of the competition; the conditions for applying are in čl. 3 | | чији је...образовања | čl. 3; L 12 st. 1
+5.2 | o | ZD | appoint the members of the committee from among the employees of the Zavod | the paragraph is passive, st. 1 has the director appoint the committee | | | L 12 st. 2
+5.3 | c | ZD | adopt the decision (rješenje) on the selection of the adult education provider | on the basis of the committee's proposal | | | L 12 st. 3; L 12 st. 4
+6.1 | x | ZK | consider late, inadmissible, unintelligible or incomplete applications | the text names no body
+6.2 | c | ZD | adopt a conclusion (zaključak) rejecting the application | a late, inadmissible, unintelligible or incomplete application; on the proposal of the committee
+7 | o | Z | keep all applications and documents received | | | Завод задржава...документацију
+7 | p | Z | return the application and documents | exceptionally; on the request of the adult education provider | | на захтјев...враћена
+8 | o | Z | conclude with the adult education provider a contract on mutual rights and obligations | on the basis of the decision on the selection | | | L 12 st. 5
+9 | d | PR | repeals the rulebook of the same title, Službeni glasnik Republike Srpske 77/10, on entering into force
+10 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 50/23 on 7. 6. 2023 (meta.json) | applies_from=2023-06-15
+== nacinu-rada-ispitnih-komisija-i-postupku-sprovodjenja-ispita | Zakon o obrazovanju odraslih
+1 | d | PR | prescribes the manner of forming examination committees in the Examination Centre, their manner of work and the procedure of the examination that checks knowledge, skills and abilities for publicly valid adult training programmes | | | | L 38 st. 9
+2.1.1 | c | EC | check the knowledge, skills and abilities of an individual acquired through pilot programmes (ogledni programi) | | | | L 38 st. 2
+2.1.2 | c | EC | check the knowledge, skills and abilities of an individual acquired with employers that organise training and further training of employees to adapt to market demands and changes, new technologies and work processes | | | | L 38 st. 2
+2.1.3 | c | EC | check the knowledge, skills and abilities of an individual at the individual's request, regardless of how they were acquired | | | | L 38 st. 1
+2.2 | o | AL | submit the request for the check of knowledge, skills and abilities to the Zavod directly or through the employer that organises training or further training for employees
+2.3 | o | AL | submit with the request the documents proving that the conditions of the programme are met and proof of payment of the fee for the check | | | | L 38 st. 5
+2.4 | o | Z | check whether the conditions for the check of knowledge in the Examination Centre exist
+3 | o | EC | carry out the check of knowledge by testing, which consists of a written check by tests and a check of practical knowledge | in accordance with the learning outcomes of the publicly valid training programmes | | | L 38 st. 3
+4.1 | c | ZD | form examination committees by a decision (rješenje) | as needed | | Директор Завода...испитне комисије | L 38 st. 6
+4.1 | c | ZD | set the fee for the work of the members of the examination committee | in accordance with the law | | одређује висину...законом | L 38 st. 6; L 38 st. 7
+4.2 | o | EK | have at least two members, experts in the fields concerned | in accordance with the publicly valid training programme | count_min=2 | | L 38 st. 4
+4.3.1 | o | EK | draw up the tests
+4.3.2 | o | EK | determine the content of the practical work
+4.3.3 | o | EK | propose the duration and pace of the check of knowledge
+4.3.4 | o | EK | grade the tests and the practical work
+4.4 | o | EK | make the tests and the practical work clearly defined, precise and suited to the demands of the educational profile and the time for carrying them out | 'treba da'; the text names no body, st. 3 has the committee draw up the tests and the practical work
+4.5 | o | Z | set the examination schedule and inform the learner of the time and place at least seven days before the examination | | deadline_days=7; deadline_from=counted back from the examination
+5.1 | p | AL | postpone the check of knowledge no later than three days before the date set for the examination | as printed the paragraph cites čl. 4 st. 6, which does not exist; čl. 4 st. 5 sets the schedule (LINT-00607) | deadline_days=3; deadline_from=counted back from the date set for the examination | | =čl. 4 st. 5
+5.2 | p | AL | postpone the check of knowledge at most once | | count_max=1
+5.3 | d | AL | is considered not to have passed the check of knowledge | the learner does not appear at the date set later, after a postponement
+5.4 | o | AL | justify the absence by written evidence showing its reason | the learner does not appear at the check of knowledge for justified or health reasons
+5.5 | o | Z | set a new date of the check of knowledge for the learners of st. 1 and 4 | the text names no body, čl. 4 st. 5 has the Zavod set the schedule | | | čl. 4 st. 5
+5.6 | d | AL | is considered not to have completed the check of knowledge | the learner does not appear and does not justify the absence | | Уколико полазник...провјеру знања
+5.6 | d | AL | has no right to a refund of the amount paid | the learner does not appear and does not justify the absence | | нема право...средстава
+6.1 | d | EK | the practical part of the check of knowledge consists of making the practical work and defending it
+6.2 | o | AL | give, when defending the practical work, the necessary explanations of the manner of making it, the order of work, the use of tools and equipment and the material used, and answer the committee's questions on the making of the practical work
+7.1 | o | EK | check the identity of the learner by inspecting personal documents before the check of knowledge
+7.2 | o | EK | draw up minutes of the testing and the practical work separately for each candidate
+7.3 | o | EKM | sign the minutes | all members of the committee
+8.1 | o | EK | stop the examination of a learner who uses prohibited means and record the reason in the minutes | the text names no body | | Полазнику који...прекидања
+8.1 | d | AL | is considered not to have passed the examination | the examination was stopped because the learner used prohibited means | | сматра се...испит
+8.2 | x | AL | take the check of knowledge in the Examination Centre within one year of the day the examination was stopped | the learner of st. 1, whose examination was stopped because of prohibited means | period_years=1
+9.1 | o | EK | deliver the learner's test and the minutes of the examination to the Zavod | after the testing or the defence of the practical work
+9.2 | o | Z | issue to the learner the appropriate public document on completed adult education | after the check of knowledge in all subjects and teaching contents is passed | | | L 38 st. 8
+10 | d | PR | repeals the rulebook on forming examination committees, their manner of work and the examination (77/10), Službeni glasnik Republike Srpske, on entering into force
+11 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 50/23 on 7. 6. 2023 (meta.json) | applies_from=2023-06-15
+== sadrzaju-i-nacinu-vodjenja-registra-organizatora-obrazovanja-odraslih | Zakon o obrazovanju odraslih
+1 | d | PR | prescribes the content and manner of keeping the Register of adult education providers, which the Zavod keeps | | | | L 16 st. 3
+2.1 | o | Z | enter in the Register the institutions that meet the conditions for formal education and the conditions for publicly valid adult training programmes | the paragraph is passive; čl. 1 and čl. 8 st. 1 name the Zavod | | У Регистар...оспособљавања одраслих | čl. 8 st. 1; L 16 st. 1
+2.1 | d | REG | the form of the Register is in Prilog 1, an integral part of the Pravilnik | Prilog 1 is not in the corpus | | образац Регистра...саставни дио
+2.2 | o | Z | enter the adult education provider in the Register with its branch units exactly named | the provider carries out adult education in a separate unit outside its seat; the text names no body
+3.1 | o | Z | keep the Register in electronic form and in the form of a book
+3.2 | o | Z | keep the Register as a book of 210 mm x 297 mm bound in hard covers of durable material | | format_mm=210 x 297
+3.3 | d | REG | the front cover of the book bears, in this order, the names 'Republika Srpska', 'Ministarstvo prosvjete i kulture', 'Zavod za obrazovanje odraslih' and 'Registar organizatora obrazovanja odraslih'
+4 | o | ZR | enter in the field 'Redni broj registra', in the upper left corner of the form, the ordinal number of the entry | the text names no body, čl. 5 st. 5 speaks of the person authorised to keep the Register
+5.1 | o | ZR | fill in the fields of the Register by entering basic data, changes of data, the name and kind of the adult education programme and the dates on which the programme begins and ends | the text names no body
+5.2 | o | ZR | fill in the fields of the book legibly, in ink or ballpoint pen, from the beginning of the field and in the order provided | the text names no body
+5.3 | x | ZR | correct or erase text entered in the Register
+5.4 | o | ZR | cross out smaller errors in the book with a horizontal red line and enter the correct text above | smaller errors; the text names no body
+5.5 | o | ZR | make and sign the correction
+5.6 | o | ZR | place the signature next to the corrected text in the book of the Register
+5.7 | o | ZR | annul the whole entry by crossing out the page with a slanting red line and continue the entry on the first free page | larger errors were made in the entry; the text names no body
+6.1 | o | ZR | enter changes that arose after the first entry in the field for changes of the data concerned | the text names no body
+6.2 | o | ZR | cross out the field with the old data with a slanting red line | the new data were entered; the text names no body
+6.3 | o | ZR | continue the entry on the next free page of the Register | the fields for changes of the data concerned are full, or the adult education provider changes its name; the text names no body
+*7 | o | Z | keep in the Register (1) the ordinal number of the Register, (2) the name of the provider, (3) the date of entry, (4) the seat, (5) the name and seat of the branch unit, (6) the number and date of the decision on entry in the court register, (7) the number and date of the Zavod's decision approving the programme, (8) the name of the person authorised to represent and the number and date of the decision appointing that person, (9) the tax identification number (PIB), (10) the registration number assigned by the Republic Institute of Statistics, (11) data on changes, (12) data on programmes | | | | L 16 st. 2
+8.1.1 | o | Z | enter the adult education provider in the Register after the Zavod issues its approval for formal and publicly valid programmes
+8.1.2 | o | Z | enter the adult education provider in the Register after the Ministry of Education and Culture issues its approval for a pilot programme (ogledni program)
+8.2 | o | Z | enter the adult education provider in the Register within seven days of the issue of the approval of the programme under st. 1 | | deadline_days=7; deadline_from=issue of the approval for the programme
+8.3 | o | O | inform the Zavod of a change of the data of čl. 7 within seven days of the change | | deadline_days=7; deadline_from=occurrence of the change
+9.1 | o | Z | delete the provider from the Register ex officio | the provider does not meet the conditions for further carrying out the activity; the text names no body | | Брисање организатора...обављање дјелатности
+9.1 | o | Z | delete the provider from the Register on its request | the provider requests it; the text names no body | | као и по захтјеву организатора
+9.2 | o | ZR | enter the deletion in the field for changes of data with the number and date of the act on deletion | the text names no body
+10.1 | d | REG | the collection of documents (zbirka isprava) of the adult education provider is an integral part of the Register | | | | L 16 st. 2
+10.2 | o | Z | write the data into the Register on the basis of the collection of documents, which is kept in a folder for each provider | the text names no body
+10.3 | o | Z | write on the outside of the folder the name of the provider and the register number under which it is entered | the text names no body
+*10.4 | o | Z | file in the collection of documents (1) the decision approving the adult education programme, (2) the founding act, (3) the decision on entry in the court register, (4) the decision appointing the person authorised to represent, (5) the certificate of registration with the Tax Administration, (6) the act assigning the registration number, (7) the statute, (8) the rulebook on job systematisation, (9) the form of ownership, (10) other documents on registration and on meeting the conditions of the programme | the text names no body
+11 | o | Z | keep the Register and the collections of documents permanently | in accordance with the regulations on archival material; the text names no body | retention=permanent
+12 | d | PR | repeals the rulebook on the content and manner of keeping the Register of education providers, Službeni glasnik Republike Srpske 49/10, on entering into force
+13 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 51/23 on 9. 6. 2023 (meta.json) | applies_from=2023-06-17
+== formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih | Zakon o obrazovanju odraslih
+1 | d | PR | prescribes the form and content of public documents in adult education | | | | L 37 st. 5
+2.1 | d | DOC | public documents are: the certificate of a completed grade, the certificate of completed primary school, the diploma of the passed final examination in a vocational school, the diploma of the passed matura examination in a technical school, the certificate of training (uvjerenje o osposobljenosti) and the certificate of further training (uvjerenje o usavršavanju)
+2.2.1 | c | O | issue public documents to adult learners after the completion of primary education, secondary vocational school, retraining (prekvalifikacija) and additional qualification (dokvalifikacija), and after training or further training successfully completed
+2.2.2 | c | Z | issue public documents to adult learners on checking knowledge, skills and abilities in pilot programmes, in publicly valid training programmes and further training of employees with an employer, and at the request of adults for a check of knowledge, skills and abilities | | | | L 38 st. 8
+3.1 | o | O | issue the certificate of a completed grade after each completed grade of the primary adult education programme | the learner completed the grade by passing the examinations
+3.2 | d | DOC | the certificate of a completed grade in primary adult education has a light yellow background, measures 210 mm x 297 mm and is issued on Form (Obrazac) 1 | | format_mm=210 x 297
+3.3 | d | DOC | the certificate of a completed grade in primary adult education bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+3.4 | d | DOC | the certificate of a completed grade in primary adult education bears in the middle the watermark of the emblem of Republika Srpska
+*4 | o | O | include in the certificate of a completed grade (1) the name and seat of the provider, (2) the ordinal number from the register of providers, (3) the reference number and date of the decision approving the programme, (4) the reference number and date of issue of the document, (5) the ordinal number of the main register (matična knjiga) and the learner's number in it, (6) the learner's name and surname, parent's name, date, place and state of birth and citizenship, (7) the date of enrolment and the name of the programme, (8) the duration of education, (9) data on the year or level of education, (10) the full names of the subjects and space for the grade, (11) space for the general success and the grade completed, (12) the place and date of issue, (13) the name and signature of the responsible person of the provider, (14) the place for the stamp, (15) the serial number of the form, (16) a QR code | certificate of čl. 3, primary adult education | | | čl. 3 st. 1
+5.1 | o | O | issue the certificate of completed primary school to the learner who successfully completes the programme of primary adult education
+5.2 | d | DOC | the certificate of completed primary school is light blue, measures 420 mm x 297 mm and is issued on Form (Obrazac) 2 | | format_mm=420 x 297
+5.3 | d | DOC | the certificate of completed primary school bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+5.4 | d | DOC | the certificate of completed primary school bears in the middle the watermark of the emblem of Republika Srpska
+*6 | o | O | enter in the certificate of completed primary school (1) the name and seat of the provider, (2) the ordinal number from the register of providers, (3) the reference number and date of the decision approving the programme, (4) the reference number and date of issue of the document, (5) the ordinal number of the main register (matična knjiga) and the learner's number in it, (6) general data on the learner, (7) success in the subjects by grade, (8) general success, (9) the date of completion of the programme, (10) the number and date of issue, (11) the name and signature of the responsible person of the provider, (12) the place for the stamp, (13) the serial number of the form, (14) a QR code | | | | čl. 5 st. 1
+7.1 | o | O | issue the certificate of a completed grade after each completed grade of a programme of secondary vocational adult education, retraining or additional qualification | the learner completed the grade by passing the examinations | | | L 37 st. 2
+7.2 | d | DOC | the certificate of a completed grade in secondary adult education has a light yellow background, measures 210 mm x 297 mm and is issued on Form (Obrazac) 3 | | format_mm=210 x 297
+7.3 | d | DOC | the certificate of a completed grade in secondary adult education bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+7.4 | d | DOC | the certificate of a completed grade in secondary adult education bears in the middle the watermark of the emblem of Republika Srpska
+*8 | o | O | include in the certificate of a completed grade (1) the name and seat of the provider, (2) the ordinal number from the register of providers, (3) the reference number and date of the decision approving the programme, (4) the reference number and date of issue of the document, (5) the ordinal number of the main register (matična knjiga) and the learner's number in it, (6) the learner's name and surname, parent's name, date, place and state of birth and citizenship, (7) the date of enrolment and the name of the programme, (8) the field and occupation for which it is issued, (9) the education period, (10) data on the year or level of education, (11) space for the subjects and the grade, (12) space for elective and optional subjects, (13) general success and the grade completed, (14) the place and date of issue, (15) the name and signature of the responsible person of the provider, (16) the place for the stamp, (17) the serial number of the form, (18) a QR code | certificate of čl. 7, secondary adult education | | | čl. 7 st. 1
+9.1 | o | O | issue the diploma of the passed final examination in a vocational school after the completed third grade of a programme of secondary vocational adult education or retraining | the learner passed the final examination; the text names no body, čl. 2 st. 2 tač. 1 names the provider | | | čl. 2 st. 2 tač. 1; L 37 st. 2
+9.2 | d | DOC | the diploma of the final examination is light blue, measures 210 mm x 297 mm and is issued on Form (Obrazac) 4 | | format_mm=210 x 297
+9.3 | d | DOC | the diploma of the final examination bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+9.4 | d | DOC | the diploma of the final examination bears in the middle the watermark of the emblem of Republika Srpska
+*10 | o | O | include in the diploma of the passed final examination data on the beginning and duration of education, on the parts of the final examination and on the success achieved: (1) the name and seat of the provider, (2) the ordinal number from the register of providers, (3) the reference number and date of the decision approving the programme, (4) the reference number and date of issue of the document, (5) the ordinal number of the main register (matična knjiga) and the learner's number in it, (6) the learner's name, parent's name, surname, date, place, municipality and state of birth and citizenship, (7) the name of the programme (field, occupation), (8) the period of the final examination, (9) the names of its parts and space for the success achieved, (10) general success, (11) the composition of the examination committee, (12) the name and signature of the responsible person of the provider, (13) the place for the stamp, (14) the serial number of the form | the list has no QR code | | | čl. 9 st. 1
+11.1 | o | O | issue the diploma of the passed matura examination after the completed fourth grade of a programme of secondary technical adult education | the learner passed the matura examination; the text names no body, čl. 2 st. 2 tač. 1 names the provider | | | čl. 2 st. 2 tač. 1; L 37 st. 2
+11.2 | d | DOC | the diploma of the passed matura examination is light blue, measures 210 mm x 297 mm and is issued on Form (Obrazac) 5 | | format_mm=210 x 297
+11.3 | d | DOC | the diploma of the passed matura examination bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+11.4 | d | DOC | the diploma of the passed matura examination bears in the middle the watermark of the emblem of Republika Srpska | as printed: 'in the middle of the certificate (svjedočanstvo)', in the article on the diploma
+*12 | o | O | include in the diploma of the matura examination data on the beginning and duration of education, on the parts of the matura examination and on the success achieved: (1) the name and seat of the provider, (2) the ordinal number from the register of providers, (3) the reference number and date of the decision approving the programme, (4) the reference number and date of issue of the document, (5) the ordinal number of the main register (matična knjiga) and the learner's number in it, (6) the learner's name, parent's name, surname, date, place and state of birth and citizenship, (7) the name of the programme (field, occupation), (8) the period of the matura examination, (9) the names of the parts of the final examination (as printed) and space for the success achieved, (10) general success, (11) the composition of the examination committee, (12) the name and signature of the responsible person of the provider, (13) the place for the stamp, (14) the serial number of the form | the list has no QR code | | | čl. 11 st. 1
+13.1 | d | DOC | the certificate of training (uvjerenje o osposobljenosti) is issued after the completion of a publicly valid training programme in which learners prepare for certain jobs and acquire the knowledge and skills for jobs of lesser complexity, or simpler jobs within an occupation | | | | L 37 st. 3
+13.2 | o | O | issue the certificate of training to the learner after the programme of training is successfully completed | the provider has an approval for that programme | | | L 37 st. 3
+13.3 | o | Z | issue the certificate of training after a pilot programme of adult education is successfully completed, after training of employees with an employer, and at the request of adults for a check of knowledge, skills and abilities in the Examination Centre | | | | L 38 st. 8
+13.4 | d | DOC | the certificate of training measures 210 mm x 297 mm and is issued on Form (Obrazac) 6 | as printed the colour is missing ('Uvjerenje o osposobljenosti, boju, veličine je …') | format_mm=210 x 297
+13.5 | d | DOC | the certificate of training bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+13.6 | d | DOC | the certificate of training bears the watermark of the emblem of Republika Srpska
+*14.1 | o | provider or Zavod (the issuer of the certificate of training; čl. 13 st. 2 and 3) | include in the certificate of training (1) the name and seat of the provider or of the body competent for checking knowledge, (2) the skills and abilities, (3) the reference number and date of issue of the document, (4) the reference number and date of the decision approving the programme, (5) the learner's name, parent's name, surname, date, place and state of birth and citizenship, (6) the ordinal number of the main register and the learner's number in it, (7) the name of the programme, (8) its duration, (9) the teaching contents, (10) the date of the final check, (11) the success after the final check, (12) the skills and abilities for which the learner is trained, (13) the name and signature of the responsible person of the provider or of the body competent for the check, (14) the place for the stamp, (15) the serial number of the form, (16) a QR code | | | | čl. 13 st. 2; čl. 13 st. 3
+14.2 | o | O | issue to the learner, with the certificate of training, a supplement (dodatak) with the knowledge, skills and abilities acquired in the training programme
+15.1 | d | DOC | the certificate of further training (uvjerenje o usavršavanju) is issued after the completion of a further training programme in which learners renew and supplement the knowledge acquired within their occupation and develop abilities and skills for work, in accordance with the needs of the labour market and the development of technology | | | | L 37 st. 4
+15.2 | o | O | issue the certificate of further training to the learner after the programme of further training is successfully completed | the provider has an approval for that programme | | | L 37 st. 4
+15.3 | o | Z | issue the certificate of further training after a pilot programme of adult education is successfully completed, after further training of employees with an employer, and at the request of adults for a check of knowledge, skills and abilities in the Examination Centre | | | | L 38 st. 8
+15.4 | d | DOC | the certificate of further training measures 210 mm x 297 mm and is issued on Form (Obrazac) 7 | the paragraph states no colour | format_mm=210 x 297
+15.5 | d | DOC | the certificate of further training bears in the upper part the words 'Bosna i Hercegovina' and below them 'Republika Srpska'
+15.6 | d | DOC | the certificate of further training bears the watermark of the emblem of Republika Srpska
+*16.1 | o | provider or Zavod (the issuer of the certificate of further training; čl. 15 st. 2 and 3) | include in the certificate of further training (1) the name and seat of the provider or of the body competent for checking knowledge, (2) the skills and abilities, (3) the reference number and date of issue of the document, (4) the reference number and date of the decision approving the programme, (5) the ordinal number of the main register and the learner's number in it, (6) the learner's name, parent's name, surname and sex, date, place and state of birth, personal identification number (JMB) and citizenship, (7) the name of the programme, (8) its duration, (9) the teaching contents, (10) the date of the final check, (11) the success after the final check, (12) the knowledge acquired in the further training, (13) the name and signature of the responsible person of the provider or of another body competent for the check, (14) the place for the stamp, (15) the serial number of the form, (16) a QR code | | | | čl. 15 st. 2; čl. 15 st. 3
+16.2 | o | O | issue to the learner, with the certificate of further training, a supplement (dodatak) with the knowledge, skills and abilities acquired in the further training programme
+17.1 | o | body not named in the text | enter the data on completed adult education contained in the public documents of čl. 2 st. 2 in the employment record book (radna knjižica) | the text names no body
+*17.2 | d | DOC | the forms of public documents are in the annexes of the Pravilnik, an integral part of it: (1) certificate of a completed grade, primary education, Form 1, Prilog 1, (2) certificate of completed primary school, Form 2, Prilog 2, (3) certificate of a completed grade, secondary vocational education, Form 3, Prilog 3, (4) diploma of the passed final examination, Form 4, Prilog 4, (5) diploma of the passed matura examination, Form 5, Prilog 5, (6) certificate of training, Form 6, Prilog 6, (7) certificate of further training, Form 7, Prilog 7 | the annexes are not in the corpus | count=7 | | =čl. 3 st. 2; čl. 5 st. 2; čl. 7 st. 2; čl. 9 st. 2; čl. 11 st. 2; čl. 13 st. 4; čl. 15 st. 4
+18 | o | Z | print the forms of public documents on special unbleached paper of 90 g/m2 with the text in black | the text names no body, čl. 23 has the Zavod prepare the forms | paper_weight_g_per_m2=90 | | čl. 23
+19.1 | o | Z | print the forms on chemically reactive paper (4T protection) that changes colour on an attempt to erase data | to prevent abuse and mechanical or chemical erasure; the text names no body, čl. 23 has the Zavod prepare the forms | | | čl. 23
+19.2 | d | DOC | the paper contains fibres visible under UV light and a watermark of the emblem of Republika Srpska made in its structure at regular intervals in two tones
+19.3 | d | DOC | a visible broken metal strip that prevents credible scanning or photocopying is built in over the whole width of the forms, below the lower edge of the border ornament (pleter)
+20.1 | d | DOC | the watermark of the emblem of Republika Srpska in the middle of the form is darker than the background of the form
+20.2 | d | DOC | the print of the emblem and of the protective continuous lines is made in a program for drawing protective curves
+21.1 | o | Z | print the forms of public documents in the Cyrillic or the Latin script | the text names no body, čl. 23 has the Zavod prepare the forms | | | čl. 23
+21.2 | o | provider or Zavod (the issuer; čl. 2 st. 2) | issue the public document in the Latin script | the learner requests it; the text names no body | | | čl. 2 st. 2
+22 | o | provider or Zavod (the issuer; čl. 2 st. 2) | enter the data in the public documents by hand or by an electronic printer | the text names no body | | | čl. 2 st. 2
+23 | o | Z | prepare the forms of public documents of čl. 17 and issue them to the adult education providers | the providers have an approval for an adult education programme
+24 | d | PR | repeals the rulebook of the same title, Službeni glasnik Republike Srpske 75/10, on entering into force
+25 | d | PR | enters into force on the eighth day after its publication in Službeni glasnik Republike Srpske | published in 51/23 on 9. 6. 2023 (meta.json) | applies_from=2023-06-17
