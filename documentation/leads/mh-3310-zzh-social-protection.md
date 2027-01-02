@@ -87,7 +87,8 @@ a cross-check of these findings). For the other pairs with 60/23, also of other 
 
 ## Certifying (MH-3791)
 
-- **BIH-4469, BIH-4470**: proved once, on the reading of čl. 19 st. 2 taken for BIH-2125 to 2127 and 2132.
+- **BIH-4469, BIH-4470**: proved twice, on the reading of čl. 19 st. 2 taken for BIH-2125 to 2127 and 2132. Cross-checked in MH-3970: BIH-4469 certified; BIH-4470 stays a
+  candidate, since čl. 70 st. 2 may add a group instead of a condition.
 - **BIH-4473**: left open. 36/99 čl. 29 st. 1 steps back where the person has the training 'po nekom drugom osnovu'. The FBiH Zakon o profesionalnoj rehabilitaciji,
   osposobljavanju i zapošljavanju osoba s invaliditetom (Službene novine FBiH 9/10) is not in the corpus. An unofficial copy was read
   (https://www.udas.rs.ba/wp-content/uploads/2023/09/zakon-o-profesionalnoj-rehabilitaciji-osposobljavanju-i-uposljavanju-osoba-sa-invaliditetom.pdf): in it čl. 3 and 4 define the person with a

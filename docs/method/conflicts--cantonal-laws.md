@@ -44,6 +44,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law that has the Government set a base, against a federal law that fixes it** (West Herzegovina Canton, 60/23 čl. 16; MH-3788, BIH-4456, rejected): it names who sets it, not how high; only a decision with another figure can collide.
   An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, proved once): give the base the federal level in the witness.
 
+- **A cantonal paragraph 'pravo … imaju osobe koje ispunjavaju uvjete iz članka …' after one that opens the same place to more persons ('mogu ostvariti')** (West Herzegovina čl. 70, a place in a social care institution; MH-3970, BIH-4470, proved
+  twice): a further condition, or a second group beside the first. No clause decides. Look at the canton's bylaw on the institutions for whom it takes in. Prove both; the finding stays a `candidate`.
+- **A cantonal law that defines a condition the federal law has itself defined, more narrowly** (the same law čl. 23 item 5, in schooling to 19 instead of 27; MH-3970, BIH-4469, certified): collides, since 36/99 čl. 19 st. 2 leaves the canton only what
+  'nije uređeno ovim zakonom'. An inference: prove the delegation as a control.
+
 - **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
   ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
 

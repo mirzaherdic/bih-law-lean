@@ -5290,7 +5290,9 @@ import BihLaw.Findings.Bih4463
 import BihLaw.Findings.Bih4464
 import BihLaw.Findings.Bih4465
 import BihLaw.Findings.Bih4469
+import BihLaw.Findings.Bih4469CrossCheck
 import BihLaw.Findings.Bih4470
+import BihLaw.Findings.Bih4470CrossCheck
 import BihLaw.Findings.Bih4474
 import BihLaw.Findings.Bih4475
 import BihLaw.Findings.Bih4476
