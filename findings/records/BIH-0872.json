@@ -3,7 +3,7 @@
   "title": "Content of public documents other than the diploma: the higher education institution adopts the detailed rule (Kanton 10 Zakon o visokom obrazovanju čl. 43 st. 2) vs the competent ministry or minister to adopt within a year 'bliže propise o … sadržaju javnih isprava iz članka 43.' (čl. 158 tač. c)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Found in MH-230 (documentation/leads/mh-230-k10-higher.md). Text: the Kanton 10 Zakon o visokom obrazovanju as published in 9/09 (20 November 2009, in force on the eighth day after publication, čl. 169), no amending act found (meta.json; the 2026 issues not read); its words are the gazette file's text layer, conversion slips kept. The framework law as in corpus/state/ (59/07, 59/09). Addressees: each higher education institution and the Ministry or the minister. čl. 43 st. 2 gives the detailed rule on the content of public documents other than the diploma to the institution (st. 3 gives the diploma's to the State body); čl. 158 tač. c orders the Ministry or the minister to adopt, within a year of entry into force (28 November 2009, reckoned), 'bliže propise o … sadržaju javnih isprava iz članka 43.': the same words for the same act. Witness: the rule on the content of the certificate of a completed part of a programme (čl. 44 st. 2): if the institution adopts it, čl. 43 st. 2 is met and čl. 158 tač. c is not; if the Ministry does, the reverse. The other items of čl. 158 cite articles that name the Ministry or the minister (tač. b, e, f; tač. a and d cite wrong articles whose intended ones do); tač. c alone cites an article that gives the act to another body. Priority: one act, one version, no clause; čl. 158 carves no case out of čl. 43, so lex specialis does not decide (as BIH-0267). Twin of BIH-0795 (ŽZH, same words); shape of the certified BIH-0267 (USK) and BIH-0774 (HNK). Doubts: the two may be read as two levels of rule (a ministerial framework and the institution's detailed rule), though both are called 'bliži propis(e)'; what was adopted, and by whom, is not in corpus; for the diploma the State body is not bound by a cantonal law.",
   "found_in": "MH-230",
-  "found_at": "2026-12-21"
+  "found_at": "2026-12-21",
+  "lean": {
+    "module": "BihLaw.Findings.Bih0872",
+    "theorem": "BihLaw.Findings.Bih0872.settled"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-3029): BihLaw.Findings.Bih0872.settled (and not_genuine), as its twin with the same words, BIH-0795 (ŽZH). Čl. 158 tač. c names all 'javne isprave iz članka 43.'; čl. 43 st. 2 takes only those 'osim diplome i dodatka diplomi', so in one act, with no clause on priority, it is strictly narrower and prevails for the document of the witness (the certificate of a completed part of a programme): the institution adopts the rule. Čl. 43 st. 3 is the special rule for the diploma in the same way (settled_diploma). This differs from the certified BIH-0267 and BIH-0774, where both provisions name the same act and neither is narrower. The one-year limit of čl. 158 says when the rule is to be adopted, not which rules it concerns, so it does not make tač. c special. What the rejection rests on: st. 2 and st. 3 together cover every document of čl. 43 (article43_exhausts), so if the 'nadležno državno tijelo' of st. 3 is not the Ministry, tač. c is left without an object. Only if the two paragraphs are merged into one norm is the collision unsettled (unsettled_if_article_read_as_one); that reading was not taken, since each paragraph has its own subject and addressee."
 }
