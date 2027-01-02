@@ -15,7 +15,8 @@ Zakon o plaćama i naknadama korisnika Proračuna Županije Zapadnohercegovačke
 * st. (2): 'Naknade iz stavka (1) ovoga članka se međusobno ne isključuju, osim naknade za pripravnost za rad.'
 * st. (5): 'Visina i način ostvarivanja prava na naknadu iz stavka (1) ovoga članka utvrđuje se Uredbom Vlade.'
 
-The persons are civil servants and employees of the cantonal bodies. UN also covers others ('zaposlenik', čl. 1 st. (1)), to whom PL čl. 27 does not apply, and neither act applies to police officers.
+The persons are civil servants and employees of the cantonal bodies. UN also covers others ('zaposlenik', čl. 1 st. (1)). School staff
+have the allowances of PL čl. 27 to 39 too (PL čl. 49 st. (1)), so the same collision reaches them (corrected in MH-3989). Neither act applies to police officers.
 Night work is 22 to 6 in PL (čl. 2 st. (1) k)) and 22 to 7 in UN (čl. 2 a)); the situation takes the hours both cover.
 
 **Priority.** UN is issued under čl. 27 st. (5), so it stands below the law. That clause leaves the Government 'visina i način ostvarivanja'. Whether two compensations exclude each other is settled by

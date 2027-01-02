@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3989 · Cross-check certifies BIH-2567 (ŽZH interior ministry, increase for a vacant post, 30% vs 50%) and BIH-4597 (ŽZH decree on allowances, overtime at night, one increase vs both); the first text of BIH-4597 corrected on school staff
 - 2027-01-02 · MH-2077 · BIH-2990 rejected with a theorem (FBiH catering law names who sets the working hours, the HNK law how far; a decision within the limit keeps both); the free choice of hours is proved as a control
 - 2027-01-02 · MH-1989 · Certify: BIH-2762 to 2766 (FBiH hunting law: cost of the plan, two definitions of a trophy and of a top trophy, two double fines) proved once; each keeps an open reading as a control
 - 2027-01-02 · MH-2001 · Certify state Zakon o komunikacijama: BIH-2814, 2815 (time limits from 'ovog zakona' in inserted paragraphs) proved once as impossible duties; cross-check filed
