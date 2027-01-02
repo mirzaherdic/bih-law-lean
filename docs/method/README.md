@@ -18,6 +18,7 @@ Each section kept its heading (or bold lead) in its module, unchanged:
 | Deterministic discovery | `discovery.md` |
 | Temporal scope (Generated dates, Four dates, Evidence and unknown dates, Dating a norm, What it proves) | `temporal.md` |
 | Maintenance: amendments | `maintenance.md` |
+| Two fine ranges for one act | `conflicts--two-fine-ranges.md` |
 | Cross-check (Dead rules and impossible duties, Definition defects) | `cross-check.md` |
 | Proof integrity (Axioms and open terms differ) | `formalizing.md` |
 | Recording a finding; Four separate axes | `findings.md` |

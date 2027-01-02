@@ -227467,7 +227467,16 @@
         "gazette": "Službene novine Federacije BiH 75/21",
         "article": "čl. 27 st. 1",
         "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
-        "quote": "Ako nadležni federalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su"
+        "quote": "Ako nadležni federalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 75/21",
+        "article": "čl. 23",
+        "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
+        "quote": "te kroz poduzimanje drugih mjera i radnji utvrđenih Zakonom o inspekcijama Federacije Bosne i Hercegovine"
       },
       {
         "jurisdiction": "fbih",
@@ -227513,11 +227522,24 @@
         "article": "čl. 113 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 62 st. 1 tač. 16",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "izdati prekršajni nalog i podnijeti zahtjev za pokretanje prekršajnog postupka"
       }
     ],
-    "explanation": "Witness: a federal inspector sees in an inspection that a centre for social work, a legal person, keeps no records of parent caregivers (čl. 28 st. 1 tač. d) and decides that the minimum fine of 10.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 27 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: a federal inspector sees in an inspection that a centre for social work, a legal person, keeps no records of parent caregivers (čl. 28 st. 1 tač. d) and decides that the minimum fine of 10.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 27 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4130.conflict). The two priority rules that point opposite ways are both proved (later_special_law, clause_for_misdemeanour_law); if the clause of čl. 113 st. 2 did not bind a later legislator, this law would prevail (settled_if_clause_not_prospective). The doubt on the form of the proceedings is decided as in BIH-2506, since the words are the same: čl. 53 st. 1 of the misdemeanour law uses the words of čl. 27 st. 1 for the second way only; on the other reading nothing collides (no_collision_if_any_form). Čl. 23 and 25 st. 1 of this law leave the inspectors their tasks under the Zakon o inspekcijama (73/14, 19/17). That law's čl. 62 st. 1 tač. 16 is a power to take either step and does not say when; it takes nothing from the duty of čl. 27 st. 1. An inference: read as a choice that stands beside the duty, it removes the conflict (no_conflict_if_inspections_law_gives_the_choice). Where an order is not possible the request keeps both laws (no_collision_without_order). If the choice of the minimum fine is the inspector's own conduct and not a fact, the duty to file takes away the order the misdemeanour law gives, which is a conflict too (conflict_as_power).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4130",
+      "theorem": "BihLaw.Findings.Bih4130.conflict"
+    }
   },
   {
     "id": "BIH-4131",
@@ -227534,7 +227556,16 @@
         "gazette": "Službene novine Federacije BiH 64/22",
         "article": "čl. 82 st. 1",
         "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
-        "quote": "Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su"
+        "quote": "Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su … podnijeti zahtjev za pokretanje prekršajnog"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 64/22",
+        "article": "čl. 86 st. 9",
+        "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+        "quote": "Na sva pitanja koja se odnose na inspekcijski nadzor nad federalnim ustanovama socijalne zaštite primjenjuju se odredbe Zakona o inspekcijama Federacije Bosne i Hercegovine"
       },
       {
         "jurisdiction": "fbih",
@@ -227580,11 +227611,24 @@
         "article": "čl. 113 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o inspekcijama Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 73/14, 19/17 (odluka Ustavnog suda FBiH)",
+        "article": "čl. 62 st. 1 tač. 16",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/34.htm",
+        "quote": "izdati prekršajni nalog i podnijeti zahtjev za pokretanje prekršajnog postupka"
       }
     ],
-    "explanation": "Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4131.conflict). The two priority rules that point opposite ways are both proved (later_special_law, clause_for_misdemeanour_law); if the clause of čl. 113 st. 2 did not bind a later legislator, this law would prevail (settled_if_clause_not_prospective). The doubt on the form of the proceedings is decided as in BIH-2506, since the words are the same: čl. 53 st. 1 of the misdemeanour law uses the words of čl. 82 st. 1 for the second way only; on the other reading nothing collides (no_collision_if_any_form). Čl. 86 st. 9 of this law applies the Zakon o inspekcijama (73/14, 19/17) to every question of inspection of the federal institutions, without the words 'koja nisu uređena ovim zakonom' of its other paragraphs; BIH-2506 has no such article. That law's čl. 62 st. 1 tač. 16 is a power to take either step and does not say when; it takes nothing from the duty of čl. 82 st. 1. An inference: read as a choice that stands beside the duty, it removes the conflict (no_conflict_if_inspections_law_gives_the_choice). Where an order is not possible the request keeps both laws (no_collision_without_order). If the choice of the minimum fine is the inspector's own conduct and not a fact, the duty to file takes away the order the misdemeanour law gives, which is a conflict too (conflict_as_power).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4131",
+      "theorem": "BihLaw.Findings.Bih4131.conflict"
+    }
   },
   {
     "id": "BIH-4132",
@@ -227613,6 +227657,15 @@
         "quote": "podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne skrbi"
       },
       {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 203 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "U provedbi inspekcijskog nadzora inspektor je ovlašten rješenjem narediti ove mjere: … odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o prekršajima",
@@ -227658,9 +227711,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; the article names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4132.conflict), on the letter of čl. 205. The finding stays a candidate, also after a cross-check, because of this law's own words in čl. 203 st. 2, which the laws of BIH-2395, 2506, 4130 and 4131 do not have: the inspector is 'ovlašten rješenjem narediti' measures, among them 'podnijeti prijavu nadležnom državnom tijelu zbog kaznenog djela, odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu'. If the penalty the inspector imposes is the other answer to the same breach, the duty to file the request is for the cases where the inspector does not impose it, and nothing collides (no_conflict_if_penalty_is_the_other_way). For that reading: a penalty and a request for one breach would prosecute it twice, and a duty to file in every case would leave the power no use of its own. Against it: čl. 205 has no exception and names every breach that is a misdemeanour, and the power is exercised by a ruling, which is not the misdemeanour order of čl. 54 and 55 of the federal law. No words decide. What would decide it: an amendment or an official interpretation that says when the inspector files and when they impose the penalty, or a court decision on the article. The other doubts do not remove the conflict: 'pravo i dužnost' read as a list of powers collides too, since the federal law forbids the request the power allows (conflict_if_power); so does the choice of the minimum fine read as the inspector's conduct (conflict_as_power). Nothing collides if the article only means proceedings in any form (no_collision_if_any_form; not taken, as in BIH-2506), or where an order is not possible (no_collision_without_order).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4132",
+      "theorem": "BihLaw.Findings.Bih4132.conflict"
+    }
   },
   {
     "id": "BIH-4133",
@@ -227689,6 +227746,15 @@
         "quote": "podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne zaštite"
       },
       {
+        "jurisdiction": "canton:Posavski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti",
+        "gazette": "Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25",
+        "article": "čl. 150 st. 2",
+        "url": "https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx",
+        "quote": "U provedbi inspekcijskog nadzora inspektor je ovlašten rješenjem naložiti ove mjere: … odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu"
+      },
+      {
         "jurisdiction": "fbih",
         "rank": "law",
         "act": "Zakon o prekršajima",
@@ -227734,9 +227800,13 @@
         "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
       }
     ],
-    "explanation": "Witness: an inspector sees in an inspection that a home for social protection does not keep the prescribed records (čl. 161 st. 1 tač. 2) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+    "explanation": "Witness: an inspector sees in an inspection that a home for social protection does not keep the prescribed records (čl. 161 st. 1 tač. 2) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; the article names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md). Proved once in MH-3662 (BihLaw.Findings.Bih4133.conflict), on the letter of čl. 152 st. 1 tač. 2. The finding stays a candidate, also after a cross-check, because of this law's own words in čl. 150 st. 2 tač. 2, which the laws of BIH-2395, 2506, 4130 and 4131 do not have: the inspector is 'ovlašten rješenjem naložiti' measures, among them 'podnijeti prijavu nadležnom državnom tijelu zbog kaznenog djela, odnosno izreći zakonom ili drugim propisom utvrđenu prekršajnu kaznu'. If the penalty the inspector imposes is the other answer to the same breach, the duty to file the request is for the cases where the inspector does not impose it, and nothing collides (no_conflict_if_penalty_is_the_other_way). For that reading: a penalty and a request for one breach would prosecute it twice, and a duty to file in every case would leave the power no use of its own. Against it: čl. 152 st. 1 tač. 2 has no exception and names every breach that is a misdemeanour, and the power is exercised by a ruling, which is not the misdemeanour order of čl. 54 and 55 of the federal law. No words decide. What would decide it: an amendment or an official interpretation that says when the inspector files and when they impose the penalty, or a court decision on the article. The other doubts do not remove the conflict: 'pravo i dužnost' read as a list of powers collides too, since the federal law forbids the request the power allows (conflict_if_power); so does the choice of the minimum fine read as the inspector's conduct (conflict_as_power). Nothing collides if the article only means proceedings in any form (no_collision_if_any_form; not taken, as in BIH-2506), or where an order is not possible (no_collision_without_order).",
     "found_in": "MH-2846",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4133",
+      "theorem": "BihLaw.Findings.Bih4133.conflict"
+    }
   },
   {
     "id": "BIH-4134",
