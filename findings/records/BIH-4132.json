@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4132",
+  "title": "Social care inspector who finds a misdemeanour for which the minimum fine is enough: has the right and duty to file a request to start misdemeanour proceedings (Kanton 10: Zakon o socijalnoj skrbi čl. 205) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 205 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "Inspektor u provedbi inspekcijskih poslova ima pravo i dužnost:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 205 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne skrbi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 53 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 3 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "nadležni inspekcijski organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}

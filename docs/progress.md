@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2846 · Penal provisions of 184 later acts searched against the four misdemeanour laws: 13 candidates (BIH-4121 to BIH-4133) on lowest fines, public bodies as offenders and requests where an order is due; a real case found for BIH-3874.
 - 2027-01-02 · MH-2852 · Weapons in public in SBK and Kanton 10: BIH-2972 and BIH-3352 proved once; 'javna priredba' defined twice in three cantons: BIH-3346, 3347, 3348 rejected (the laws use the term for events that break their rules too); one cross-check filed
 - 2027-01-02 · MH-3509 · Norms of six Kanton 10 bylaws on school standards, workload and class size (395 norms, every unit covered); five candidates from the leads (BIH-4114 to 4118), the other leads dismissed with reasons; search MH-3648
 - 2027-01-02 · MH-3414 · Extracted the norms of the RS Banking Agency's twelve decisions on bank restructuring: 504 norms, every paragraph and list item read

@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1201** · Rejected: **880**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1214** · Rejected: **880**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -40383,7 +40383,7 @@ Proved in Lean in MH-2588 (Bih3866.conflict, GenuineConflict) on the literal rea
 
 Severity: medium · Kind: permission conflict · Scope: intra act · Proven once: `BihLaw.Findings.Bih3874.conflict`; the cross-check (`BihLaw.Findings.Bih3874CrossCheck`) did not confirm it as a genuine conflict, see the explanation
 
-Who: the authorised body, the court and the defendant. Witness: a misdemeanour with a fine of up to 1.500 KM or prison of up to 30 days (both within čl. 42 and 43), 18 months after the act. Proved in Lean in MH-2594 (Bih3874.conflict). By its fine it falls under tač. 1 and is barred; by its prison term it falls under tač. 2, whose two years still run. Each point joins fine and prison with 'ili', so a misdemeanour with both can meet one half of each. The same the other way round, with a fine over 3.000 KM and prison of up to 15 days (conflict_large_fine). One act, no clause, and the conditions cross. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji99, genuine_c99_1_1_c99_1_2). Doubts: (1) by their words both points only forbid, and stopping after one year keeps both (no_conflict_if_both_only_forbid): the clash is with the permission that tač. 2 implies, an inference from what a limitation period is for; (2) the heavier penalty may be taken to decide (no_conflict_if_heavier_decides). The RS Krivični zakonik says so for criminal offences (čl. 95 st. 2); the misdemeanour law has no such rule and does not refer to it; (3) no RS law in corpus/ was found to prescribe such a misdemeanour (the law on public order is not there), so the case rests on what čl. 39 and 42 allow. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md). Cross-checked in MH-2598 (BihLaw.Findings.Bih3874CrossCheck, conflict), written without seeing the first module: proved again, with the same conditions of both points, čl. 99 st. 2 as an exception and the same priority. Differences that change nothing: the cross-check also writes čl. 99 st. 3 (the responsible person follows the legal person) as an exception, which cannot matter for a misdemeanour with prison (čl. 39 st. 2), and has the time since the act in the conduct where the first module has it in the situation. It stays a candidate: both sessions reach the conflict only through a permission that tač. 2 does not express, and only if no rule picks the heavier penalty. By the words alone tač. 1 bars the case after one year and nothing collides; with the rule of the RS Krivični zakonik (čl. 95 st. 2) tač. 2 alone would apply. The text of čl. 99 decides neither (čl. 11 st. 3 takes over the meaning of terms from that code, not its rules). The second session had read the paragraph on this law in docs/method/conflicts--fines-and-penalties.md, which a cross-check of a fine must read and which sums up the readings of MH-2594; it opened nothing else of it.
+Who: the authorised body, the court and the defendant. Witness: a misdemeanour with a fine of up to 1.500 KM or prison of up to 30 days (both within čl. 42 and 43), 18 months after the act. Proved in Lean in MH-2594 (Bih3874.conflict). By its fine it falls under tač. 1 and is barred; by its prison term it falls under tač. 2, whose two years still run. Each point joins fine and prison with 'ili', so a misdemeanour with both can meet one half of each. The same the other way round, with a fine over 3.000 KM and prison of up to 15 days (conflict_large_fine). One act, no clause, and the conditions cross. Found with the threshold search (BihLaw.Discovery.RsPrekrsaji99, genuine_c99_1_1_c99_1_2). Doubts: (1) by their words both points only forbid, and stopping after one year keeps both (no_conflict_if_both_only_forbid): the clash is with the permission that tač. 2 implies, an inference from what a limitation period is for; (2) the heavier penalty may be taken to decide (no_conflict_if_heavier_decides). The RS Krivični zakonik says so for criminal offences (čl. 95 st. 2); the misdemeanour law has no such rule and does not refer to it; (3) when this was proved no RS law in corpus/ was known to prescribe such a misdemeanour. MH-2846 read one: the RS Zakon o javnom redu i miru (11/15, 58/19) čl. 11 st. 1 has a fine of 300 to 900 KM or prison of up to 30 days, and čl. 12, 16, 23, 24 and 26 are alike, so the case is real. Text: the Assembly's texts consolidated by hand in corpus/, not official. Found in MH-102 (documentation/leads/mh-102-misdemeanour-laws-rs-brcko.md). Cross-checked in MH-2598 (BihLaw.Findings.Bih3874CrossCheck, conflict), written without seeing the first module: proved again, with the same conditions of both points, čl. 99 st. 2 as an exception and the same priority. Differences that change nothing: the cross-check also writes čl. 99 st. 3 (the responsible person follows the legal person) as an exception, which cannot matter for a misdemeanour with prison (čl. 39 st. 2), and has the time since the act in the conduct where the first module has it in the situation. It stays a candidate: both sessions reach the conflict only through a permission that tač. 2 does not express, and only if no rule picks the heavier penalty. By the words alone tač. 1 bars the case after one year and nothing collides; with the rule of the RS Krivični zakonik (čl. 95 st. 2) tač. 2 alone would apply. The text of čl. 99 decides neither (čl. 11 st. 3 takes over the meaning of terms from that code, not its rules). The second session had read the paragraph on this law in docs/method/conflicts--fines-and-penalties.md, which a cross-check of a fine must read and which sums up the readings of MH-2594; it opened nothing else of it.
 
 - **Republika Srpska**, Zakon o prekršajima Republike Srpske, čl. 99 st. 1 tač. 1 (Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23) [source](https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip)
   > Prekršajni postupak ne može se pokrenuti ni voditi: … za prekršaje za koje je propisana novčana kazna do 3.000 KM ili kazna zatvora u trajanju do 15 dana, kada protekne godinu dana
@@ -42561,6 +42561,187 @@ Addressee: the company that appoints its management (fined under čl. 433 st. 1 
   > Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učiniocu izrečena novčana kazna, uslovna osuda ili kad je učinilac oslobođen od kazne.
 - **Brčko District**, Krivični zakon Brčko distrikta Bosne i Hercegovine, čl. 118 st. 2 tač. a (Službeni glasnik Brčko distrikta BiH 19/20 (prečišćeni tekst), 3/24, 14/24) [source](https://skupstinabd.ba/3-zakon/ba/Krivic--ni%20zakon%20Brc--ko%20Distrikta%20BiH/05B19-20%20Krivic--ni%20zakon%20-precisceni%20tekst.pdf)
   > zabrana obavljanja određenih poslova ili funkcija u organima vlasti, privrednim društvima ili u drugim pravnim licima;
+
+### BIH-4121 · Minimum fine for a legal person that holds records or archival material: 400, 300 and 250 KM (ZDK Zakon o arhivskoj građi čl. 52 st. 1, čl. 53 st. 1, čl. 54 st. 1) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the authorised body or the court fining a legal person. Witness: a company with private archival material does not report it to the archive (čl. 27, 54 st. 1 tač. a) and is fined 250 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. From 500 KM up the two agree. Čl. 54 names the legal person. Čl. 52 and 53 name the 'imalac' (holder), which by čl. 2 may be a legal or a natural person; only a holder that is a legal person is meant here, and for čl. 53 a natural person has a fine of its own (st. 3). Shape of BIH-1776 and BIH-2793, where čl. 22 st. 4, worded for the legislator, is taken to meet the fine imposed through čl. 113 st. 2 and čl. 19. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: if čl. 22 st. 4 and čl. 19 bound the legislator only, nothing would collide; 'drugo pravno lice' of čl. 54 could not be read as anything but a legal person. Text: 4/06, a scan transcribed by hand; no amendment found. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 54 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > Novčanom kaznom od 250,00 KM do 2.500,00 KM, kaznit će se za prekršaj drugo pravno lice ako:
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 52 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > Novčanom kaznom od 400,00 KM do 4.000,00 KM, kaznit će se za prekršaj imalac registraturne građe ako:
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 53 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > Novčanom kaznom od 300,00 KM do 3.000,00 KM, kaznit će se za prekršaj imalac registraturne građe ako:
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 2 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > kao i udruženja građana i drugih pravnih i fizičkih lica
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 19 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4122 · Minimum fine for the archive and for a public institution or company that creates records: 100 KM (USK Zakon o arhivskoj djelatnosti čl. 48 st. 2) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Who: the authorised body or the court fining a public company, a public institution or the archive. Witness: a public company, a legal person, does not tell the archive of its reorganisation (čl. 5 st. 2) and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The responsible person has a fine of their own (čl. 48 st. 3: 500 to 2.000 KM), so st. 2 is for the creator and the archive themselves; its fifth item (the director) is a natural person and is left out. The law never says that the archive is a legal person, only that archives are institutions (čl. 3 st. 6), so the witness is the public company. Shape of BIH-1776 and BIH-2793. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubt: if čl. 22 st. 4 and čl. 19 bound the legislator only, nothing would collide. Text: 6/99 transcribed by hand from a scan, with 10/03 applied; no other amendment found. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 48 st. 2 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > Novčanom kaznom od 100,00 KM do 3.000,00 KM kaznit će se za prekršaj:
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 48 st. 2 alineja 1 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > stvaralac javne arhivske i registraturne građe koji o osnivanju, promjeni djelatnosti i ustrojstva ne izvijesti Arhiv
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 5 st. 1 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > javnih ustanova i javnih preduzeća, trgovačkih društava i drugih osoba koje obavljaju javnu službu
+- **Federation of BiH**, Zakon o prekršajima, čl. 22 st. 4 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM
+- **Federation of BiH**, Zakon o prekršajima, čl. 19 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne
+- **Federation of BiH**, Zakon o prekršajima, čl. 12 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4123 · Municipality that does not keep its records in order, Zeničko-dobojski kanton: the 'imalac' of records is fined 400–4.000 or 300–3.000 KM (Zakon o arhivskoj građi čl. 52 st. 1, čl. 53 st. 1, with čl. 2) vs a canton or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Čl. 2 gives the name 'stvaraoci, odnosno imaoci registraturne građe' to the canton's Assembly, Government and administration, to the municipal mayor and the municipal services, and to other persons. Čl. 52 st. 1 and 53 st. 1 say that the holder shall be fined, st. 2 of each also its responsible person. Witness: a municipal service keeps no register of its files (čl. 10 tač. 2). The cantonal law says the holder shall be fined. The service is no legal person; the legal person is the municipality (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10), and only natural and legal persons commit misdemeanours (čl. 2 st. 6). Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. The low minimum of the same articles is a separate finding of this issue. Text: 4/06, a scan transcribed by hand; no amendment found. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 52 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > Novčanom kaznom od 400,00 KM do 4.000,00 KM, kaznit će se za prekršaj imalac registraturne građe ako:
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 53 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > Novčanom kaznom od 300,00 KM do 3.000,00 KM, kaznit će se za prekršaj imalac registraturne građe ako:
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 2 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > općinskog načelnika, općinskih službi za upravu i drugih općinskih institucija
+- **Canton Zeničko-dobojski**, Zakon o arhivskoj građi, čl. 2 st. 1 (Službene novine Zeničko-dobojskog kantona 4/06) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/zdk/1.pdf)
+  > (u daljem tekstu: stvaraoci, odnosno imaoci registraturne građe)
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4124 · Municipality that does not keep its records as prescribed, Unsko-sanski kanton: the creator or holder of public records, or the 'tijelo', is fined 1.000–5.000 KM (Zakon o arhivskoj djelatnosti čl. 48 st. 1, with čl. 5 st. 1) vs a canton or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Čl. 5 st. 1 gives the name 'stvaraoci javne arhivske i registraturne građe' first of all to the bodies of state authority and of local self-government. Čl. 48 st. 1 fines the creator that does not carry out čl. 7 to 9, st. 2 the creator that does not report a reorganisation, and st. 3 the responsible person. Witness: a municipality does not keep its records in order (čl. 7). The cantonal law says the creator shall be fined; the legal person behind the municipal body is the municipality (Zakon o principima lokalne samouprave čl. 6), which cannot be liable (čl. 10), and a body without legal personality commits no misdemeanour (čl. 2 st. 6). The first and third items even name the 'tijelo' (body) that decides to divide records or to end a holder. Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. Text: 6/99 transcribed by hand from a scan, with 10/03 applied. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 48 st. 1 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > Novčanom kaznom od 1.000,00 KM do 5.000,00 KM kaznit će se za prekršaj:
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 48 st. 1 alineja 2 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > stvaratelj i imalac javne i registraturne građe te posjednici arhivske građe ne izvrše li svoje obaveze iz člana 7., 8. i 9.
+- **Canton Unsko-sanski**, Zakon o arhivskoj djelatnosti, čl. 5 st. 1 (Službeni glasnik Unsko-sanskog kantona 6/99, 10/03) [source](https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf)
+  > organa državne vlasti, organa lokalne samouprave i uprave
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4125 · Municipality that does not keep its records as prescribed, Kanton Sarajevo: the 'imalac i stvaralac' is fined 1.500–5.000 KM (Zakon o arhivskoj djelatnosti čl. 50 st. 1, with čl. 2 and 14) vs a canton, city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+The creator of records is the legal or natural person whose work they come from (čl. 2 tač. i), and public records come from the work of the authorities and of the municipal services (čl. 14 st. 1). The legal person whose work that is, is the municipality (Zakon o principima lokalne samouprave čl. 6) or the canton. Čl. 15 binds it to keep its records in order and čl. 50 st. 1 fines it. Witness: a municipality does not select its archival material each year (čl. 15 st. 2 tač. c, čl. 50 st. 1 tač. d). The cantonal law says the creator shall be fined; the federal law says a municipality cannot be liable. Čl. 51 fines 'drugo pravno lice' (another legal person) separately, which shows that čl. 50 means public bodies too. Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. Text: 50/16 as published. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Sarajevo**, Zakon o arhivskoj djelatnosti Kantona Sarajevo, čl. 50 st. 1 (Službene novine Kantona Sarajevo 50/16) [source](https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf)
+  > Novčanom kaznom od 1.500 do 5.000 KM kaznit će se za prekršaj imalac i stvaralac ako:
+- **Canton Sarajevo**, Zakon o arhivskoj djelatnosti Kantona Sarajevo, čl. 2 st. 1 tač. i (Službene novine Kantona Sarajevo 50/16) [source](https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf)
+  > stvaralac arhivske i registraturne građe je pravno ili fizičko lice čijim delovanjem ona nastaje
+- **Canton Sarajevo**, Zakon o arhivskoj djelatnosti Kantona Sarajevo, čl. 14 st. 1 (Službene novine Kantona Sarajevo 50/16) [source](https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf)
+  > Javna arhivska i registraturna građa nastaje djelovanjem i radom organa vlasti i drugih institucija, službi jedinica lokalne samouprave i uprave
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4126 · Municipality that does not keep its records as prescribed, Zapadnohercegovački kanton: the 'imatelj i stvaratelj' is fined 1.500–5.000 KM (Zakon o arhivskoj djelatnosti čl. 44 st. 1, with čl. 2 tač. h and j) vs a canton, city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+The creator of records is the legal or natural person whose work they come from (čl. 2 tač. j); tač. h names the authorities and the bodies of local self-government as the first 'stvaratelji javne arhivske i registraturske građe'. The legal person is the municipality (Zakon o principima lokalne samouprave čl. 6) or the canton. Witness: a municipality does not select its archival material each year (čl. 10 st. 2 tač. c, čl. 44 st. 1 tač. d). The cantonal law says the creator shall be fined; the federal law says a municipality cannot be liable. Čl. 45 fines 'druga pravna osoba' (another legal person) separately, which shows that čl. 44 means public bodies too. Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. The cantonal law is of 2026; its being later does not help it against a federal law. Text: 14/26 as published. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Zapadnohercegovački**, Zakon o arhivskoj djelatnosti, čl. 44 st. 1 (Narodne novine Županije Zapadnohercegovačke 14/26) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-arh-dj.-14-26.pdf)
+  > Novčanom kaznom od 1.500,00 do 5.000,00 KM kaznit će se za prekršaj imatelj i stvaratelj ako:
+- **Canton Zapadnohercegovački**, Zakon o arhivskoj djelatnosti, čl. 2 st. 1 tač. h (Narodne novine Županije Zapadnohercegovačke 14/26) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-arh-dj.-14-26.pdf)
+  > tijela vlasti i drugih institucija, tijela jedinica lokalne samouprave
+- **Canton Zapadnohercegovački**, Zakon o arhivskoj djelatnosti, čl. 2 st. 1 tač. j (Narodne novine Županije Zapadnohercegovačke 14/26) [source](https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-arh-dj.-14-26.pdf)
+  > stvaratelj arhivske i registraturske građe je pravna ili fizička osoba čijim djelovanjem ona nastaje
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4127 · Canton, city or municipality that does not carry out its duties to veterans, Unsko-sanski kanton: fined 3.000–10.000 KM for a misdemeanour (Zakon o dopunskim pravima branilaca čl. 57 st. 1 and 2) vs none of them can be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Čl. 57 names the canton, the city and the municipality as offenders; čl. 10 of the federal law names the same three as those that cannot be liable. Witness: a municipality charges a veteran who is exempt under čl. 32 for the arrangement of building land. The cantonal law says the municipality shall be fined 3.000 to 10.000 KM, the federal law that it cannot be liable. No open term is involved. The other offenders of čl. 57 (public companies, other legal persons) and the responsible person (st. 4) are not affected. Shape of BIH-1512 and BIH-2138, here without any need to read a general word. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubt: none on the overlap; the defect may also be described as a rule that cannot be applied to these three. Text: the law of 31/20 with four amending laws applied in the corpus, no official consolidated text. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Unsko-sanski**, Zakon o dopunskim pravima branilaca i članova njihovih porodica, čl. 57 st. 1 (Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526)
+  > kaznit će se za prekršaj kanton, grad, općina i druge institucije, javna preduzeća i druga pravna lica koja ne izvršavaju obaveze iz člana 32.
+- **Canton Unsko-sanski**, Zakon o dopunskim pravima branilaca i članova njihovih porodica, čl. 57 st. 2 (Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26) [source](https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526)
+  > kaznit će se za prekršaj kanton, grad, općina i druge institucije, javna preduzeća i druga pravna lica koja ne izvršavaju obaveze
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4128 · Administrative body of the canton, a city or a municipality that breaks the law on veterans' supplementary rights, Tuzlanski kanton: fined 5.000–10.000 KM (Zakon o dopunskim pravima branilaca čl. 63 st. 1) vs the canton, city and municipality cannot be liable, and only natural and legal persons commit misdemeanours (FBiH Zakon o prekršajima čl. 10, čl. 2 st. 6)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Čl. 63 st. 1 fines the administrative bodies, services and other bodies of the canton, the city and the municipalities beside legal persons; st. 2 calls it a misdemeanour and fines the responsible person too. Witness: a municipal service hires without giving a veteran the priority of čl. 14 st. 5. The cantonal law says the service shall be fined. If the fine falls on the municipality, the legal person behind the service (Zakon o principima lokalne samouprave čl. 6), čl. 10 excludes it; if on the service itself, which is no person, čl. 2 st. 6 does. Shape of BIH-2507. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubt: an institution of the canton that is a legal person of its own can be fined, so nothing collides there; the fine of the responsible person is not affected. Text: the third official consolidated text, 8/26, Serbian edition. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Tuzlanski**, Закон о допунским правима бранилаца и чланова њихових породица, čl. 63 st. 1 (Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf)
+  > казниће се органи управе, управне организације, службе за управу и други органи и институције Кантона, града и општина на подручју Кантона или правна лица из члана 14. став (5) овог закона
+- **Canton Tuzlanski**, Закон о допунским правима бранилаца и чланова њихових породица, čl. 14 st. 5 (Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst) [source](https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf)
+  > дужни су обезбиједити предност лицима из чланова 1. и 2. овог закона
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4129 · Municipal social protection service that denies a parent caregiver their rights: the 'nadležni prvostepeni organ' is fined 10.000–15.000 KM (FBiH Zakon o roditeljima njegovateljima čl. 28 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+The first-instance body is a centre for social work or the municipal social protection service (čl. 15 st. 1). Čl. 28 st. 1 fines that body, st. 2 its responsible person; the title of the article calls it a misdemeanour. Witness: a municipal service refuses the status of parent caregiver to a parent who meets the conditions. The service is a part of the municipality, which is the legal person (Zakon o principima lokalne samouprave čl. 6) and cannot be liable (čl. 10); the service itself is no person (čl. 2 st. 6). Twin of the certified BIH-2507 (support to families with children) in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: as in BIH-2507, a centre that is a legal person can be fined, so nothing collides there; read strictly, 'organ' might mean only such centres. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Federation of BiH**, Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine, čl. 28 st. 1 (Službene novine Federacije BiH 75/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf)
+  > Novčanom kaznom od 10.000,00 do 15.000,00 KM kaznit će se nadležni prvostepeni organ ako:
+- **Federation of BiH**, Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine, čl. 28 st. 1 tač. b (Službene novine Federacije BiH 75/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf)
+  > korisniku, suprotno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju
+- **Federation of BiH**, Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine, čl. 15 st. 1 (Službene novine Federacije BiH 75/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf)
+  > u prvom stepenu rješava centar za socijalni rad, odnosno općinska služba za socijalnu zaštitu
+- **Federation of BiH**, Zakon o prekršajima, čl. 10 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice.
+- **Federation of BiH**, Zakon o prekršajima, čl. 2 st. 6 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršaj mogu počiniti fizička i pravna lica.
+- **Federation of BiH**, Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine, čl. 6 (Službene novine Federacije BiH 49/06, 51/09) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm)
+  > Jedinica lokalne samouprave ima svojstvo pravnog lica.
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
 ### BIH-0025 · Heads of diplomatic missions appointed by the President of the Federation (FBiH čl. IV.B.7 a) (I)) vs foreign policy and the appointment of ambassadors reserved to BiH (BiH čl. III st. 1 a, čl. V st. 3 b)
 
@@ -48646,6 +48827,86 @@ Stručno usavršavanje | 1,5
 Sudjelovanje u radu stručnih tijela | 1
 Rad s roditeljima | 1,5
 UKUPNO: | 40
+
+### BIH-4130 · Federal inspector who finds a misdemeanour for which the minimum fine is enough: must file a request to start misdemeanour proceedings (FBiH Zakon o roditeljima njegovateljima čl. 27 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+Witness: a federal inspector sees in an inspection that a centre for social work, a legal person, keeps no records of parent caregivers (čl. 28 st. 1 tač. d) and decides that the minimum fine of 10.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 27 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Federation of BiH**, Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine, čl. 27 st. 1 (Službene novine Federacije BiH 75/21) [source](https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf)
+  > Ako nadležni federalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su
+- **Federation of BiH**, Zakon o prekršajima, čl. 53 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu
+- **Federation of BiH**, Zakon o prekršajima, čl. 3 st. 1 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > nadležni inspekcijski organi
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4131 · Inspector who finds a misdemeanour of a federal social protection institution for which the minimum fine is enough: must file a request to start misdemeanour proceedings (FBiH Zakon o ustanovama socijalne zaštite čl. 82 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: law vs law
+
+Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Federation of BiH**, Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine, čl. 82 st. 1 (Službene novine Federacije BiH 64/22) [source](https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259)
+  > Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su
+- **Federation of BiH**, Zakon o prekršajima, čl. 53 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu
+- **Federation of BiH**, Zakon o prekršajima, čl. 3 st. 1 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > nadležni inspekcijski organi
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4132 · Social care inspector who finds a misdemeanour for which the minimum fine is enough: has the right and duty to file a request to start misdemeanour proceedings (Kanton 10: Zakon o socijalnoj skrbi čl. 205) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Witness: an inspector sees in an inspection that a home for social care does not keep the prescribed records (čl. 231 st. 1) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton 10**, Zakon o socijalnoj skrbi, čl. 205 st. 1 (Narodne novine Hercegbosanske županije 5/98, 6/23) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf)
+  > Inspektor u provedbi inspekcijskih poslova ima pravo i dužnost:
+- **Canton 10**, Zakon o socijalnoj skrbi, čl. 205 st. 1 (Narodne novine Hercegbosanske županije 5/98, 6/23) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf)
+  > podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne skrbi
+- **Federation of BiH**, Zakon o prekršajima, čl. 53 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu
+- **Federation of BiH**, Zakon o prekršajima, čl. 3 st. 1 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > nadležni inspekcijski organi
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
+
+### BIH-4133 · Social care inspector who finds a misdemeanour for which the minimum fine is enough: has the right and duty to file a request to start misdemeanour proceedings (Posavski kanton: Zakon o socijalnoj zaštiti čl. 152 st. 1 tač. 2) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Witness: an inspector sees in an inspection that a home for social protection does not keep the prescribed records (čl. 161 st. 1 tač. 2) and decides that the minimum fine of 500 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). The cantonal law makes it the inspector's 'pravo i dužnost' to file the request whenever they judge that the law was broken and the breach is a misdemeanour; it names no order. Shape of BIH-2395 and BIH-2506. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. 'Ako ocijeni' leaves the inspector to judge whether the law was broken, not whether to file. A second doubt: 'pravo i dužnost' may be read as a list of powers. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).
+
+- **Canton Posavski**, Zakon o socijalnoj zaštiti, čl. 152 st. 1 (Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > Inspektor u provedbi inspekcijskih poslova ima pravo i dužnost:
+- **Canton Posavski**, Zakon o socijalnoj zaštiti, čl. 152 st. 1 tač. 2 (Narodne novine Županije Posavske 5/04, 7/09, 13/19, 18/25) [source](https://drive.proton.me/urls/H1RAMJGET8#YPeRivbQPWqx)
+  > podnijeti zahtjev za pokretanje prekršajnog postupka ako ocijeni da je povrijeđen zakon ili drugi propis iz djelatnosti socijalne zaštite
+- **Federation of BiH**, Zakon o prekršajima, čl. 53 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona.
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:
+- **Federation of BiH**, Zakon o prekršajima, čl. 54 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu
+- **Federation of BiH**, Zakon o prekršajima, čl. 3 st. 1 tač. 1 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > nadležni inspekcijski organi
+- **Federation of BiH**, Zakon o prekršajima, čl. 113 st. 2 (Službene novine Federacije BiH 63/14, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm)
+  > U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon.
 
 ## Rejected candidates
 

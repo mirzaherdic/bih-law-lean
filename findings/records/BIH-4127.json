@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4127",
+  "title": "Canton, city or municipality that does not carry out its duties to veterans, Unsko-sanski kanton: fined 3.000–10.000 KM for a misdemeanour (Zakon o dopunskim pravima branilaca čl. 57 st. 1 and 2) vs none of them can be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+      "article": "čl. 57 st. 1",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+      "quote": "kaznit će se za prekršaj kanton, grad, općina i druge institucije, javna preduzeća i druga pravna lica koja ne izvršavaju obaveze iz člana 32."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branilaca i članova njihovih porodica",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 31/20, 9/23, 27/23, 15/25, 13/26",
+      "article": "čl. 57 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=526",
+      "quote": "kaznit će se za prekršaj kanton, grad, općina i druge institucije, javna preduzeća i druga pravna lica koja ne izvršavaju obaveze"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Čl. 57 names the canton, the city and the municipality as offenders; čl. 10 of the federal law names the same three as those that cannot be liable. Witness: a municipality charges a veteran who is exempt under čl. 32 for the arrangement of building land. The cantonal law says the municipality shall be fined 3.000 to 10.000 KM, the federal law that it cannot be liable. No open term is involved. The other offenders of čl. 57 (public companies, other legal persons) and the responsible person (st. 4) are not affected. Shape of BIH-1512 and BIH-2138, here without any need to read a general word. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubt: none on the overlap; the defect may also be described as a rule that cannot be applied to these three. Text: the law of 31/20 with four amending laws applied in the corpus, no official consolidated text. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}

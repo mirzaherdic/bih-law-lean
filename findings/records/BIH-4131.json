@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4131",
+  "title": "Inspector who finds a misdemeanour of a federal social protection institution for which the minimum fine is enough: must file a request to start misdemeanour proceedings (FBiH Zakon o ustanovama socijalne zaštite čl. 82 st. 1) vs the request is filed only where a misdemeanour order cannot be issued (FBiH Zakon o prekršajima čl. 53 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o ustanovama socijalne zaštite Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 64/22",
+      "article": "čl. 82 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/98090831-b9be-4e14-80d3-872682bea259",
+      "quote": "Ako nadležni federalni i kantonalni inspektori posumnjaju da je povredom propisa učinjen prekršaj ili krivično djelo obavezni su"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 53 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Zahtjev za pokretanje prekršajnog postupka podnijet će se samo u slučajevima kada ne postoje uvjeti za izdavanje prekršajnog naloga određeni u članu 54. ovog zakona."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Ovlašteni organ izdat će prekršajni nalog ukoliko ustanovi da je prekršaj iz njegove nadležnosti utvrđen na jedan od sljedećih načina:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 54 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršajni nalog može se izdati samo u slučajevima kada odgovarajući zakon ili drugi propis određuje fiksnu novčanu kaznu, kada novčana kazna može biti izračunata korištenjem matematičke formule, ili kada ovlašteni organ odluči izreći minimalnu novčanu kaznu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 3 st. 1 tač. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "nadležni inspekcijski organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Witness: an inspector sees that a federal institution keeps no record of the persons placed there (čl. 83 tač. d) and decides that the minimum fine of 2.000 KM is enough. The conditions of a misdemeanour order are met (čl. 54 st. 1 and 2), so the order is to be issued and no request may be filed (čl. 53 st. 2, 'samo'). Čl. 82 st. 1 obliges the same inspector to 'podnijeti zahtjev za pokretanje prekršajnog' postupka within 15 days of the end of the inspection and names no order. Twin of the certified BIH-2506, with the same words in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). The inspector avoids the clash by not choosing the minimum fine; the finding is about the case where it was chosen. Doubt: the provision may only mean that proceedings must be started, in the form the procedural law gives; its words name the request, which čl. 53 st. 1 of the misdemeanour law uses for the second way only. Text: 64/22, gazette pages. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}

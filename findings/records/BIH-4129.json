@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4129",
+  "title": "Municipal social protection service that denies a parent caregiver their rights: the 'nadležni prvostepeni organ' is fined 10.000–15.000 KM (FBiH Zakon o roditeljima njegovateljima čl. 28 st. 1) vs a municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 28 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
+      "quote": "Novčanom kaznom od 10.000,00 do 15.000,00 KM kaznit će se nadležni prvostepeni organ ako:"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 28 st. 1 tač. b",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
+      "quote": "korisniku, suprotno odredbama ovog zakona, uskrati ili ograniči prava koja mu pripadaju"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o roditeljima njegovateljima u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 75/21",
+      "article": "čl. 15 st. 1",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2021/Zakon%20o%20roditeljima%20njegovateljima%20(B).pdf",
+      "quote": "u prvom stepenu rješava centar za socijalni rad, odnosno općinska služba za socijalnu zaštitu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 2 st. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Prekršaj mogu počiniti fizička i pravna lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "The first-instance body is a centre for social work or the municipal social protection service (čl. 15 st. 1). Čl. 28 st. 1 fines that body, st. 2 its responsible person; the title of the article calls it a misdemeanour. Witness: a municipal service refuses the status of parent caregiver to a parent who meets the conditions. The service is a part of the municipality, which is the legal person (Zakon o principima lokalne samouprave čl. 6) and cannot be liable (čl. 10); the service itself is no person (čl. 2 st. 6). Twin of the certified BIH-2507 (support to families with children) in another law. Priority: the law is later than 63/14 and special for its field, while čl. 113 st. 2 says the misdemeanour law applies where other laws in the Federation contradict it; the two point opposite ways, so the pair is not settled (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: as in BIH-2507, a centre that is a legal person can be fined, so nothing collides there; read strictly, 'organ' might mean only such centres. Text: 75/21 as adopted by the Parliament; its gazette page was not read. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}

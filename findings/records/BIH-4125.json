@@ -1,0 +1,67 @@
+{
+  "id": "BIH-4125",
+  "title": "Municipality that does not keep its records as prescribed, Kanton Sarajevo: the 'imalac i stvaralac' is fined 1.500–5.000 KM (Zakon o arhivskoj djelatnosti čl. 50 st. 1, with čl. 2 and 14) vs a canton, city or municipality cannot be liable for a misdemeanour (FBiH Zakon o prekršajima čl. 10)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 50/16",
+      "article": "čl. 50 st. 1",
+      "url": "https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf",
+      "quote": "Novčanom kaznom od 1.500 do 5.000 KM kaznit će se za prekršaj imalac i stvaralac ako:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 50/16",
+      "article": "čl. 2 st. 1 tač. i",
+      "url": "https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf",
+      "quote": "stvaralac arhivske i registraturne građe je pravno ili fizičko lice čijim delovanjem ona nastaje"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 50/16",
+      "article": "čl. 14 st. 1",
+      "url": "https://web.archive.org/web/20220724175042id_/https://propisi.ks.gov.ba/sites/propisi.ks.gov.ba/files/zakon_o_arhivskoj_djelatnosti_50-16.pdf",
+      "quote": "Javna arhivska i registraturna građa nastaje djelovanjem i radom organa vlasti i drugih institucija, službi jedinica lokalne samouprave i uprave"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 10",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Za prekršaj ne mogu biti odgovorni Federacija, kanton, grad, općina i mjesne zajednice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o principima lokalne samouprave u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 49/06, 51/09",
+      "article": "čl. 6",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2006/zakoni/34bos.htm",
+      "quote": "Jedinica lokalne samouprave ima svojstvo pravnog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "The creator of records is the legal or natural person whose work they come from (čl. 2 tač. i), and public records come from the work of the authorities and of the municipal services (čl. 14 st. 1). The legal person whose work that is, is the municipality (Zakon o principima lokalne samouprave čl. 6) or the canton. Čl. 15 binds it to keep its records in order and čl. 50 st. 1 fines it. Witness: a municipality does not select its archival material each year (čl. 15 st. 2 tač. c, čl. 50 st. 1 tač. d). The cantonal law says the creator shall be fined; the federal law says a municipality cannot be liable. Čl. 51 fines 'drugo pravno lice' (another legal person) separately, which shows that čl. 50 means public bodies too. Shape of BIH-1512, BIH-2507 and BIH-2588. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubts: (1) a penal provision is read strictly, and the holder or creator to be fined may be only one that can be liable under the federal law; then nothing collides; (2) the defect may also be described as a rule that cannot be applied to a municipality. The responsible person's fine is not affected (čl. 6 of the federal law). Other cantons and the Federation (45/02 čl. 43) fine only the responsible person of the holder, which keeps to čl. 10. Text: 50/16 as published. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4122",
+  "title": "Minimum fine for the archive and for a public institution or company that creates records: 100 KM (USK Zakon o arhivskoj djelatnosti čl. 48 st. 2) vs no fine for a legal person may be prescribed below 500 KM (FBiH Zakon o prekršajima čl. 22 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+      "article": "čl. 48 st. 2",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+      "quote": "Novčanom kaznom od 100,00 KM do 3.000,00 KM kaznit će se za prekršaj:"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+      "article": "čl. 48 st. 2 alineja 1",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+      "quote": "stvaralac javne arhivske i registraturne građe koji o osnivanju, promjeni djelatnosti i ustrojstva ne izvijesti Arhiv"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o arhivskoj djelatnosti",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 6/99, 10/03",
+      "article": "čl. 5 st. 1",
+      "url": "https://fmks.gov.ba/kultura/legislativa/kantoni/us/3.pdf",
+      "quote": "javnih ustanova i javnih preduzeća, trgovačkih društava i drugih osoba koje obavljaju javnu službu"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 22 st. 4",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Novčana kazna za fizičko lice ne može se propisati u iznosu nižem od 30,00 KM, za odgovornu osobu u pravnom licu u iznosu nižem od 50,00 KM, za pravno lice u iznosu nižem od 500,00 KM"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "propisana kazna može se ublažiti tako što će se izreći kazna ispod najmanje mjere kazne propisane za taj prekršaj, ali ne ispod najmanje zakonske mjere te vrste kazne"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 12 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Organi ovlašteni za donošenje propisa o prekršajima mogu propisivati samo kazne i zaštitne mjere predviđene ovim zakonom i u granicama koje određuje ovaj zakon."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 113 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "U slučaju da su drugi zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon."
+    }
+  ],
+  "explanation": "Who: the authorised body or the court fining a public company, a public institution or the archive. Witness: a public company, a legal person, does not tell the archive of its reorganisation (čl. 5 st. 2) and is fined 100 KM. The cantonal law allows that; under the federal law a fine for a legal person cannot be below 500 KM. The responsible person has a fine of their own (čl. 48 st. 3: 500 to 2.000 KM), so st. 2 is for the creator and the archive themselves; its fifth item (the director) is a natural person and is left out. The law never says that the archive is a legal person, only that archives are institutions (čl. 3 st. 6), so the witness is the public company. Shape of BIH-1776 and BIH-2793. Priority: the cantonal and the federal law belong to different legal orders; čl. 113 st. 2 of the federal law names the law to apply, which for a cantonal law leaves a finding (docs/method/conflicts--fines-and-penalties.md, 'Čl. 113'). Doubt: if čl. 22 st. 4 and čl. 19 bound the legislator only, nothing would collide. Text: 6/99 transcribed by hand from a scan, with 10/03 applied; no other amendment found. Found in MH-2846 (documentation/leads/mh-2846-penal-provisions-later-acts.md).",
+  "found_in": "MH-2846",
+  "found_at": "2027-01-02"
+}
