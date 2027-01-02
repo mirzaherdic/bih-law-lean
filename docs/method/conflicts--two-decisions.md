@@ -14,3 +14,9 @@ other reading as a control.
   životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
   prescribers is a conflict (BIH-1194).
 - **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.
+
+## The Ministry and its Minister
+
+One act sends an appeal to the Ministry, the act above it to the Minister (house rules of the prison in Zenica čl. 133, law on the execution of sanctions čl. 99; MH-3685, BIH-4245, rejected). In
+the FBiH the head of a body of administration makes its individual acts (Zakon o organizaciji organa uprave 35/05 čl. 56, 70), so the Minister's ruling is the Ministry's and honours both. An
+inference: prove as a control the reading where the Ministry means an official and not the Minister. It does not reach an act that names the official, nor two ministries.

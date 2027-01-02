@@ -28,6 +28,12 @@ def sarajevo (article : String) : Source :=
     act := "Pravilnik o kućnom redu Kazneno popravnog zavoda poluotvorenog tipa Sarajevo"
     gazette := "not in the gazette: website of the prison in Sarajevo, broj 01-02-275-3/24 of 4. 10. 2024", article }
 
+/-- The house rules of the prison in Zenica (MH-3685). -/
+def zenica (article : String) : Source :=
+  { jurisdiction := .fbih, rank := .bylaw
+    act := "Pravilnik o kućnom redu Kazneno-popravnog zavoda zatvorenog tipa Zenica"
+    gazette := "not in the gazette: website of the prison in Zenica, broj 01-02-5103/17 of 7. 12. 2017", article }
+
 variable {S C : Type} {law rules : Norm S C} {s : S}
 
 /-- A bylaw that collides with a law is in genuine conflict with it, where neither gives way in words. -/
@@ -41,15 +47,15 @@ theorem law_prevails (h : Collide law rules s) (ho : SameOrder law rules)
     (hyl : ¬ law.yields rules.source) (hout : ¬ rules.outranks law.source) : Prevails law rules s :=
   (superior_beats_posterior ho (by rw [hl, hr]; decide) hyl hout h.1 h.2.1).2
 
-/-- The law read as leaving the question to the house rules. -/
-def leftToHouseRules (law : Norm S C) : Norm S C :=
-  { law with yields := fun src => src.act = (sarajevo "").act }
+/-- The law read as leaving the question to the house rules titled `act`. -/
+def leftTo (act : String) (law : Norm S C) : Norm S C :=
+  { law with yields := fun src => src.act = act }
 
 /-- On that reading the house rules prevail and nothing is left to report. -/
-theorem settled_if_left (hl : law.source.rank = .law) (hr : rules.source.rank = .bylaw)
-    (ha : rules.source.act = (sarajevo "").act) (hyr : ¬ rules.yields law.source) :
-    Settled rules (leftToHouseRules law) := by
-  have hne : (leftToHouseRules law).source.rank ≠ rules.source.rank := by
+theorem settled_if_left_to {act : String} (hl : law.source.rank = .law) (hr : rules.source.rank = .bylaw)
+    (ha : rules.source.act = act) (hyr : ¬ rules.yields law.source) :
+    Settled rules (leftTo act law) := by
+  have hne : (leftTo act law).source.rank ≠ rules.source.rank := by
     show law.source.rank ≠ rules.source.rank
     rw [hl, hr]; decide
   refine ⟨⟨.express, rfl, Or.inl ha⟩, ?_⟩
@@ -63,9 +69,22 @@ theorem settled_if_left (hl : law.source.rank = .law) (hr : rules.source.rank = 
     | inl h => exact hyr h
     | inr h => exact hne h.2.2
 
+theorem not_genuine_if_left_to {act : String} (hl : law.source.rank = .law) (hr : rules.source.rank = .bylaw)
+    (ha : rules.source.act = act) (hyr : ¬ rules.yields law.source) :
+    ¬ GenuineConflict (leftTo act law) rules :=
+  fun ⟨_, h⟩ => h.2.2 (settled_if_left_to hl hr ha hyr)
+
+/-- The same for the prison in Sarajevo. -/
+def leftToHouseRules (law : Norm S C) : Norm S C := leftTo (sarajevo "").act law
+
+theorem settled_if_left (hl : law.source.rank = .law) (hr : rules.source.rank = .bylaw)
+    (ha : rules.source.act = (sarajevo "").act) (hyr : ¬ rules.yields law.source) :
+    Settled rules (leftToHouseRules law) :=
+  settled_if_left_to hl hr ha hyr
+
 theorem not_genuine_if_left (hl : law.source.rank = .law) (hr : rules.source.rank = .bylaw)
     (ha : rules.source.act = (sarajevo "").act) (hyr : ¬ rules.yields law.source) :
     ¬ GenuineConflict (leftToHouseRules law) rules :=
-  fun ⟨_, h⟩ => h.2.2 (settled_if_left hl hr ha hyr)
+  not_genuine_if_left_to hl hr ha hyr
 
 end BihLaw.Patterns.HouseRules

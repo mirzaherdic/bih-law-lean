@@ -119,3 +119,8 @@ All are inferences; the other readings are proved as controls in the modules.
 
 Whether an internal act that is not published is a law in the sense of ECHR 8 st. 2 (S 50, 51; Ze 67, 68), and whether the visits of a lawyer under S 53 and 56 and Ze 69
 are enough under ECHR 6 and 8. Both need case law that is not in `corpus/`. The discipline rulebook of the Minister (15/99) and the rulebooks on classification were not available.
+
+## Decided in MH-3685
+
+BIH-4243, 4244 and 4246 proved once, each doubt a control. BIH-4245 rejected: the Minister heads the Ministry and makes its rulings (FBiH law on administration 35/05 čl. 56, 70), so one ruling honours both;
+an inference. The same wording in another prison's house rules is no candidate.

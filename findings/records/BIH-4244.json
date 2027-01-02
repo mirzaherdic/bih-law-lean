@@ -43,7 +43,19 @@
       "quote": "Za teške disciplinske prekršaje mogu se izreći kazne:\n1) novčana kazna;\n2) upućivanje u samicu do 20 dana."
     }
   ],
-  "explanation": "Who: the educator of a prisoner. Witness: a prisoner lends their telephone slot to another; the educator bans them from the telephone for two months. The house rules order that sanction; the law has every disciplinary penalty imposed by the commission, after the prisoner could defend themselves, and lists four penalties, none of them a ban on the telephone. Inference: 'sankcioniše se' makes the ban a penalty for a breach of the house rules, which is a disciplinary offence (law čl. 93 st. 1, 2). Doubts: (1) the law does not mention the telephone, and the ban may be a rule on how it is used (čl. 54, 100) or a limit on a privilege, not a penalty; then nothing collides: prove it as a control; (2) čl. 54 of the law has contact with the family made possible, which letters and visits still give. The Sarajevo rules make the same conduct a disciplinary breach (čl. 50 st. 13). Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "explanation": "Who: the educator of a prisoner. Witness: a prisoner lends their telephone slot to another; the educator bans them from the telephone for two months. The house rules order that sanction; the law has every disciplinary penalty imposed by the commission, after the prisoner could defend themselves, and lists four penalties, none of them a ban on the telephone. Inference: 'sankcioniše se' makes the ban a penalty for a breach of the house rules, which is a disciplinary offence (law čl. 93 st. 1, 2). Doubts: (1) the law does not mention the telephone, and the ban may be a rule on how it is used (čl. 54, 100) or a limit on a privilege, not a penalty; then nothing collides: prove it as a control; (2) čl. 54 of the law has contact with the family made possible, which letters and visits still give. The Sarajevo rules make the same conduct a disciplinary breach (čl. 50 st. 13). Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md. PROVED once in MH-3685 (conflict), if the educator finds a misuse (open term 'zloupotreba'): a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). St. 12 names the educator only for the length of the ban, not for imposing it; the conflict stays if the commission imposes it. The closed list alone is enough (conflict_list; that čl. 96 is closed is an inference, it has no 'samo'), and so is the commission's power alone, which covers the length of a penalty (conflict_commission), for light and serious offences. Readings not taken, each a control under which nothing is left to report: the ban is a rule on using the telephone and no penalty (no_collision_if_no_penalty); the law leaves further penalties to the house rules (no_conflict_if_left).",
   "found_in": "MH-2960",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4244",
+    "theorem": "BihLaw.Findings.Bih4244.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "Zloupotreba telefona i telefonske govornice",
+      "article": "čl. 67 st. 12",
+      "decided_by": "the educator who sets the ban",
+      "why": "the house rules do not say which use of the telephone is a misuse"
+    }
+  ]
 }

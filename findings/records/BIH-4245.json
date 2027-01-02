@@ -3,7 +3,7 @@
   "title": "Appeal of a prisoner against isolation: to the Federal Ministry of Justice (House rules of the prison in Zenica čl. 133 st. 1) vs to the federal minister (FBiH law on the execution of sanctions čl. 99 st. 7)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: the prison, which sends the appeal on, and the body that decides it. Witness: a prisoner appeals against a ruling on isolation. Under the house rules the Ministry decides; it is the body that gave the consent without which the ruling could not be made (čl. 132 of the house rules, čl. 99 st. 6 of the law). Under the law the Minister decides. The law keeps the two apart on purpose: the same split is in čl. 61 st. 2 and 3, where the Ministry decides and the appeal goes to the Minister. Doubt: the Minister heads and acts for the Ministry, so an appeal 'to the Ministry' may be one to the Minister; then nothing collides and the pair is only loose wording. Prove it as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give); the law with its amendments up to 39/24 applied in this project, no official consolidated text. 39/24 changed none of the provisions cited. Rank: the house rules are issued under the law (čl. 100), so the law prevails and the rule stays unlawful until changed. Lead: documentation/leads/mh-2960-prison-house-rules.md.",
   "found_in": "MH-2960",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4245",
+    "theorem": "BihLaw.Findings.Bih4245.not_genuine"
+  },
+  "rejected_reason": "The Minister's ruling honours both (BihLaw.Findings.Bih4245.not_genuine, MH-3685). The Minister heads the Ministry (FBiH Zakon o organizaciji organa uprave, Službene novine Federacije BiH 35/05, čl. 56 st. 1), and the rulings of a body of administration are made by its head ('Pojedinačne akte iz stava 1. ovog člana donosi rukovodilac organa uprave', čl. 70 st. 2), unless the head has authorised an official in writing (st. 3). So an appeal to the Ministry is decided by the Minister, as the law on execution asks, and the period of 15 days is the same. That čl. 133 means the Ministry acting through its head is an inference: the law on execution does keep the Ministry and the Minister apart (čl. 61 st. 2 and 3). If the house rules meant an official and not the Minister, the two would collide (conflict_if_apart), but they do not say so."
 }
