@@ -1,0 +1,23 @@
+{
+  "title": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 7/25",
+  "published": {
+    "issue": "7/25",
+    "date": "2025-04-02",
+    "source": "the issue's masthead ('Srijeda, 2. aprila 2025. … Godina XXIX – Broj 7')"
+  },
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/67ed7e832916f_07.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:02:59Z",
+  "consolidated": false,
+  "articles": 42,
+  "notes": [
+    "Issued on 26. 2. 2025 (Broj 10-02-3390-1/25) under čl. 47 st. (3) of the Zakon o visokom obrazovanju 26/24; in force from the day it was adopted (čl. 42 st. (1)), before publication on 2. 4. 2025. It ends the rulebook of 6/20, which was therefore not ingested.",
+    "The costs of the procedure (čl. 9 st. (4)) are fixed by a decision of the Government, 16/25 (item 782, 18. 6. 2025), not ingested.",
+    "Amendment check (2027-01-02): the contents (first page and last four pages) of every file of the gazette archive with a text layer, ids 1 to 742 (to 29/26, 23. 12. 2026), were searched for titles that amend, correct or replace this act; none was found. Files without a text layer (mostly 1995 to 2001, and 4/18) say nothing; the ids are in corpus/sources/canton-unsko-sanski--education.md.",
+    "Source: the whole issue in the gazette archive (7/25, id 686, SHA-256 d8c4c440dba4…), its text layer as extracted; running headers, the enacting clause, the title and the signature are left out. Every letter and digit was compared with the cut lines; 11 lines broken at a column or page end were rejoined. Recipe: scripts/corpus/usk_education_bylaws.py (MH-3210)."
+  ]
+}

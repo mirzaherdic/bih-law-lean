@@ -24,12 +24,41 @@ Older issues (to about 2006) have a broken font ('uèenik'). The Ministry's regi
 Main bylaws, all with a text layer in the archive (id), most also as PDFs on the Ministry's site:
 
 - **Staff** (all in the corpus since MH-3209, except the replaced ones): admission in primary and secondary schools 29/21 (556), replacing in subject the criteria of 7/17 (386) and 2/20 (495); admission in preschools 22/20 (517); surplus staff 13/19 (472), 16/20 (510), 15/24 (653); assessment and promotion, preschool and primary 18/25 (697), secondary 6/26 (716; older 20/18 (443), 9/20 (503)); professional exam 30/12 (112).
-- **Pupils**: assessment and promotion of pupils 7/05 (247, broken font), modular programmes 18/06 (239, broken font); matura, two rulebooks 16/20 (510); records of unacceptable behaviour 13/21 (540); support and treatment 20/21 (547); pupil of the generation 19/25 (698); practical teaching 18/21 (545); holiday practice 21/21 (548); excursions 21/13 (77), 7/17, 13/18 (436), 7/19 (466), 13/22 (577), 10/24 (648), 6/25 (685); fast advancement, school names, opening a school without enough pupils 7/05.
-- **Children with difficulties**: Pravilnik o praćenju i upućivanju djece s teškoćama ili invaliditetom, on the Ministry's site without a gazette number.
-- **Textbooks**: approval of workbooks and the standards for their review, both 15/09 (174). **Financing**: criteria for secondary schools 31/21 (558).
-- **Higher education**: standards 21/22 (585), 33/22 (604), 12/23 (620), 21/24 (659), also 4/22 (566, amends the older standards); accreditation 7/25 (686; older 6/20); founding and register of institutions 19/26 (729); titles 7/19 (466), 16/21 (543), 29/26 (739).
-- **Adult education**: nine rulebooks 25/22 (589, items 1084 to 1092).
+- **Pupils** (ingested by MH-3210, below, where not marked): assessment and promotion of pupils 7/05 (247, broken font), modular programmes 6/09 (165; replaced 18/06); matura, two rulebooks 16/20 (510); records of unacceptable behaviour 13/21 (540); support and treatment 20/21 (547); pupil of the generation 19/25 (698; not ingested); practical teaching 18/21 (545); holiday practice 21/21 (548); not ingested: excursions 21/13 (77), 7/17, 13/18 (436), 7/19 (466), 13/22 (577), 10/24 (648), 6/25 (685); fast advancement, school names, opening a school without enough pupils 7/05.
+- **Children with difficulties**: Pravilnik o praćenju i upućivanju djece s teškoćama ili invaliditetom, 13/25 (692, item 706); on the Ministry's site without a gazette number. Ingested by MH-3210.
+- **Textbooks**: approval of workbooks and the standards for their review, both 15/09 (174). **Financing**: criteria for primary and for secondary schools 31/21 (558). Ingested by MH-3210.
+- **Higher education**: standards 21/22 (585), 33/22 (604), 12/23 (620), 21/24 (659), also 4/22 (566, amends the older standards); accreditation 7/25 (686; older 6/20); founding and register of institutions 19/26 (729); titles 7/19 (466), 16/21 (543), 29/26 (739). Ingested by MH-3210.
+- **Adult education**: nine rulebooks 25/22 (589, items 1084 to 1092). Ingested by MH-3210.
 - No rulebook on discipline of workers, enrolment or school boards was found in the contents lists (they catch a title only where the line names a school or pupils).
+
+## Rulebooks on pupils, financing, higher and adult education (MH-3210)
+
+Ingested on 2027-01-02 with `scripts/corpus/usk_education_bylaws.py` from the gazette's own PDFs (address, archive id, file name and SHA-256 of each issue in `usk_education_bylaws_acts.py`): 26 acts, listed in `corpus/index/canton-unsko-sanski.md`.
+
+**Amendment check.** The first page and the last four pages (title page and contents) of every archive file, ids 1 to 742, were downloaded and searched for titles on these subjects, in both spellings of the issues with broken fonts.
+
+- No file: ids 1 to 8, 79, 145, 146, 159, 306 to 310, 340, 378, 379, 394 to 396, 402, 406, 409, 411, 412, 415, 474, 500, 514, 567, 568, 591 to 597, 740 to 742.
+- No text layer in those pages: ids 256, 311, 322 to 331, 333 to 339, 341, 342, 344 to 374 (1995 to 2001), 418 to 427 (4/18), 669 to 672 (1995 again).
+- The body of an issue was read only where an act of this list stands in it. An amendment hidden in the closing articles of another act would not be seen.
+
+**Found in the check, beyond the survey**
+
+- Modular assessment: 6/09 (165, item 159) replaced 18/06 (its čl. 23). 6/09 was ingested, 18/06 was not.
+- Children with difficulties: the text on the Ministry's site is 13/25, item 706.
+- Accreditation: 6/20 (499) and the older rulebooks are ended by 7/25 čl. 42. Costs of accreditation: decision of the Government 16/25 (695, item 782); not ingested.
+- Registers: Pravilnik o vođenju registra visokoškolskih ustanova i registra nastavnika i saradnika 30/12 (112, item 993); its subject is partly in 19/26, whose closing articles do not name it. Not ingested.
+- Public documents of higher education: Pravilnik o sadržaju javnih isprava koje izdaju visokoškolske ustanove 15/10 (153, item 409), amended by 9/12 (123, item 246). Not ingested; state unchecked.
+- Pravilnik o odgoju i obrazovanju, praćenju i ocjenjivanju djece sa teškoćama u razvoju 15/15 (35), 19/17 (as 31/21 cites it): named by the Zakon o osnovnom odgoju i obrazovanju čl. 23 st. (4) and (6), čl. 94 and čl. 118, and by the criteria of 31/21. Not ingested; filed as MH-3592.
+- Adult education: the rulebooks of 2013 (73) are older than the law of 15/21. The tenth rulebook its čl. 70 orders was not found.
+- 16/21, item 486, and 29/26 čl. 2 change the list of titles of 7/19. That list is ten page images (7/19, pages 23 to 32) and is not in the corpus.
+
+**Validity.** The secondary school law of 29/25 and the primary school law of 19/23 end the laws under which the rulebooks of 2005 to 2021 were issued. Both order new ones (29/25 čl. 194: twelve months; 19/23 čl. 165: six months) and keep the older rules only for procedures already begun. None of the successors was found. The notes of each act say so; a search that uses them must weigh it. The higher education law of 26/24 (čl. 144 st. (2)) keeps the older bylaws until new ones are issued.
+
+**Not available.** The forms that are part of several rulebooks are left out (see each `meta.json`).
+
+**Lint.** Twelve entries, each read against the text. Two (LINT-00653, LINT-00654) come from the change of law: the matura rulebooks of 2020 cite čl. 44 st. (6) of the secondary education law of 17/12, and čl. 44 of the law in force, 29/25, has four paragraphs.
+
+**Next.** Norms: MH-3582, MH-3584, MH-3586, MH-3588, MH-3590, MH-3591.
 
 ## Student standard, pupils' homes and school staff (MH-3209)
 

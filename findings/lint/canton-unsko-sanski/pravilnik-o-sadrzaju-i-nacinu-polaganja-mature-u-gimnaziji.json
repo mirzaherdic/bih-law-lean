@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00653",
+  "category": "broken_external_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-sadrzaju-i-nacinu-polaganja-mature-u-gimnaziji",
+  "article": "čl. 30",
+  "quote": "članom 44. stav (6) Zakona o srednjem obrazovanju",
+  "target": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 st. 6",
+  "target_act": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju",
+  "target_article": "čl. 44",
+  "target_paragraph": 6,
+  "evidence": "canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 has 4 paragraph(s) (numbered 1 to 4).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOSadrzajuINacinuPolaganjaMatureUGi.lint_00653",
+  "found_in": "MH-3210"
+ }
+]

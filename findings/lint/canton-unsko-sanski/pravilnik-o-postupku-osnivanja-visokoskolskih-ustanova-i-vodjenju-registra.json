@@ -1,0 +1,55 @@
+[
+ {
+  "id": "LINT-00647",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "article": "čl. 13",
+  "quote": "člana 11. stav (7) ovog Pravilnika",
+  "target": "čl. 11 st. 7",
+  "target_act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "target_article": "čl. 11",
+  "target_paragraph": 7,
+  "evidence": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 11 has 6 paragraph(s) (numbered 1 to 6).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00647",
+  "found_in": "MH-3210"
+ },
+ {
+  "id": "LINT-00648",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "article": "čl. 47",
+  "quote": "stava (1) tač. od a) do h) ovog člana",
+  "target": "čl. 47 st. 1 tač. a",
+  "target_act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "target_article": "čl. 47",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "a"
+  },
+  "evidence": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 47 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00648",
+  "found_in": "MH-3210"
+ },
+ {
+  "id": "LINT-00649",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "article": "čl. 47",
+  "quote": "stava (1) tač. od a) do h) ovog člana",
+  "target": "čl. 47 st. 1 tač. h",
+  "target_act": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra",
+  "target_article": "čl. 47",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "h"
+  },
+  "evidence": "canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 47 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point h. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00649",
+  "found_in": "MH-3210"
+ }
+]

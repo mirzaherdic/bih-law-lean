@@ -1,0 +1,23 @@
+{
+  "title": "Pravilnik o sadržaju, oblicima i načinu vođenja i čuvanja andragoške dokumentacije i evidencije i izdavanju javnih isprava",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 25/22",
+  "published": {
+    "issue": "25/22",
+    "date": "2022-08-25",
+    "source": "the issue's masthead ('Četvrtak, 25. augusta 2022. … Godina XXVI – Broj 25')"
+  },
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/6307f631ece70_25.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:03:06Z",
+  "consolidated": false,
+  "articles": 34,
+  "notes": [
+    "One of nine rulebooks on adult education published together in 25/22 (items 1084 to 1092); čl. 70 of the Zakon o obrazovanju odraslih 15/21 orders them. Issued on 8. 7. 2022, with the consent of the Government of 29. 6. 2022, under čl. 28 st. (5); in force from the day it was adopted (čl. 34), before publication on 25. 8. 2022. The tenth act that čl. 70 names, on examinations and the certification of prior learning, was not found in the gazette.",
+    "Left out: the forms (Obrazac OO1 and following), printed after the signature.",
+    "Amendment check (2027-01-02): the contents (first page and last four pages) of every file of the gazette archive with a text layer, ids 1 to 742 (to 29/26, 23. 12. 2026), were searched for titles that amend, correct or replace this act; none was found. Files without a text layer (mostly 1995 to 2001, and 4/18) say nothing; the ids are in corpus/sources/canton-unsko-sanski--education.md.",
+    "Source: the whole issue in the gazette archive (25/22, id 589, SHA-256 26f4c57b5d24…), its text layer as extracted; running headers, the enacting clause, the title and the signature are left out. Every letter and digit was compared with the cut lines; 5 lines broken at a column or page end were rejoined. Recipe: scripts/corpus/usk_education_bylaws.py (MH-3210)."
+  ]
+}

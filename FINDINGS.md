@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **248** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **91**
+Total: broken reference to another act: **9** · broken internal reference: **257** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **92**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49890,6 +49890,53 @@ broken internal reference: 1 · repeated word: 1
 repeated word: 1
 
 - LINT-00074 (certain, repeated word) čl. 30: “kabineta kabineta”. 'kabineta kabineta' in čl. 30 st. 2, the same word twice in a row. Checked: the gazette page of Službeni glasnik Unsko-sanskog kantona 20/24 (page 33, left column) prints 'plana rada Senzornog kabineta kabineta' on one line (the issue from www.sluzbeniglasnikusk.com, read in MH-444). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPedagoskiStandardiINormativiZaOsnovnoObrazo.lint_00074`
+
+### corpus/canton-unsko-sanski/pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih
+
+repeated word: 1
+
+- LINT-00643 (probable, repeated word) čl. 15: “ovog ovog”. 'ovog ovog' in čl. 15, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOFormiISadrzajuJavnihIspravaUObraz.lint_00643`
+
+### corpus/canton-unsko-sanski/pravilnik-o-koristenju-akademskih-titula-i-sticanju-naucnih-i-strucnih-zvanja
+
+broken internal reference: 1
+
+- LINT-00644 (probable, broken internal reference) čl. 9: “članom 6. stav (2) ovog Pravilnika” → čl. 6 st. 2. canton-unsko-sanski/pravilnik-o-koristenju-akademskih-titula-i-sticanju-naucnih-i-strucnih-zvanja čl. 6 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOKoristenjuAkademskihTitulaIStican.lint_00644`
+
+### corpus/canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana
+
+broken internal reference: 2
+
+- LINT-00645 (probable, broken internal reference) čl. 34: “člana 2. stava (1) tačke m) ovog Pravilnika” → čl. 2 st. 1 tač. m. canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana čl. 2 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point m. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikONacinuIOblikuProvodjenjaOdgojnoOb.lint_00645`
+- LINT-00646 (probable, broken internal reference) čl. 35: “člana 2. tačke n) ovog Pravilnika” → čl. 2 st. 1 tač. n. canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana čl. 2 st. 1 (čl. 2 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point n. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikONacinuIOblikuProvodjenjaOdgojnoOb.lint_00646`
+
+### corpus/canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra
+
+broken internal reference: 3
+
+- LINT-00647 (certain, broken internal reference) čl. 13: “člana 11. stav (7) ovog Pravilnika” → čl. 11 st. 7. canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 11 has 6 paragraph(s) (numbered 1 to 6). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00647`
+- LINT-00648 (probable, broken internal reference) čl. 47: “stava (1) tač. od a) do h) ovog člana” → čl. 47 st. 1 tač. a. canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 47 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point a. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00648`
+- LINT-00649 (probable, broken internal reference) čl. 47: “stava (1) tač. od a) do h) ovog člana” → čl. 47 st. 1 tač. h. canton-unsko-sanski/pravilnik-o-postupku-osnivanja-visokoskolskih-ustanova-i-vodjenju-registra čl. 47 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point h. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOPostupkuOsnivanjaVisokoskolskihUs.lint_00649`
+
+### corpus/canton-unsko-sanski/pravilnik-o-procjeni-pracenju-i-upucivanju-djece-s-teskocama-ili-invaliditetom
+
+broken internal reference: 3
+
+- LINT-00650 (certain, broken internal reference) čl. 29: “stava (1), (2), (3), (4) i (5) ovog člana” → čl. 29 st. 3. canton-unsko-sanski/pravilnik-o-procjeni-pracenju-i-upucivanju-djece-s-teskocama-ili-invaliditetom čl. 29 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOProcjeniPracenjuIUpucivanjuDjeceS.lint_00650`
+- LINT-00651 (certain, broken internal reference) čl. 29: “stava (1), (2), (3), (4) i (5) ovog člana” → čl. 29 st. 4. canton-unsko-sanski/pravilnik-o-procjeni-pracenju-i-upucivanju-djece-s-teskocama-ili-invaliditetom čl. 29 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOProcjeniPracenjuIUpucivanjuDjeceS.lint_00651`
+- LINT-00652 (certain, broken internal reference) čl. 29: “stava (1), (2), (3), (4) i (5) ovog člana” → čl. 29 st. 5. canton-unsko-sanski/pravilnik-o-procjeni-pracenju-i-upucivanju-djece-s-teskocama-ili-invaliditetom čl. 29 has 2 paragraph(s) (numbered 1 to 2). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOProcjeniPracenjuIUpucivanjuDjeceS.lint_00652`
+
+### corpus/canton-unsko-sanski/pravilnik-o-sadrzaju-i-nacinu-polaganja-mature-u-gimnaziji
+
+broken reference to another act: 1
+
+- LINT-00653 (certain, broken reference to another act) čl. 30: “članom 44. stav (6) Zakona o srednjem obrazovanju” → canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 st. 6. canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOSadrzajuINacinuPolaganjaMatureUGi.lint_00653`
+
+### corpus/canton-unsko-sanski/pravilnik-o-sadrzaju-i-nacinu-polaganja-mature-u-srednjim-tehnickim-i-srodnim-skolama-i-zavrsnog-ispita-u-srednjim-strucnim-skolama
+
+broken reference to another act: 1
+
+- LINT-00654 (certain, broken reference to another act) čl. 49: “članom 44. stav (6) Zakona o srednjem obrazovanju” → canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 st. 6. canton-unsko-sanski/zakon-o-srednjem-obrazovanju čl. 44 has 4 paragraph(s) (numbered 1 to 4). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOSadrzajuINacinuPolaganjaMatureUSr.lint_00654`
 
 ### corpus/canton-unsko-sanski/pravilnik-o-uvjetima-za-rad-kantonalne-bolnice
 

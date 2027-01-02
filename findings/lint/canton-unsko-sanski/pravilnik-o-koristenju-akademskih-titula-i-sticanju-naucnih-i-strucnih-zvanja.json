@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00644",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-koristenju-akademskih-titula-i-sticanju-naucnih-i-strucnih-zvanja",
+  "article": "čl. 9",
+  "quote": "članom 6. stav (2) ovog Pravilnika",
+  "target": "čl. 6 st. 2",
+  "target_act": "canton-unsko-sanski/pravilnik-o-koristenju-akademskih-titula-i-sticanju-naucnih-i-strucnih-zvanja",
+  "target_article": "čl. 6",
+  "target_paragraph": 2,
+  "evidence": "canton-unsko-sanski/pravilnik-o-koristenju-akademskih-titula-i-sticanju-naucnih-i-strucnih-zvanja čl. 6 has 1 paragraph(s) (a single paragraph, unnumbered). Text consolidated by scripts/corpus/amend.py; the provision was edited there.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOKoristenjuAkademskihTitulaIStican.lint_00644",
+  "found_in": "MH-3210"
+ }
+]

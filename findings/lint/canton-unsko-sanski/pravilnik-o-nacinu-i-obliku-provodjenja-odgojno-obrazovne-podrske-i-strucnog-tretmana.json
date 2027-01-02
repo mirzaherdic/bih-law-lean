@@ -1,0 +1,40 @@
+[
+ {
+  "id": "LINT-00645",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 34",
+  "quote": "člana 2. stava (1) tačke m) ovog Pravilnika",
+  "target": "čl. 2 st. 1 tač. m",
+  "target_act": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "target_article": "čl. 2",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "m"
+  },
+  "evidence": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana čl. 2 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point m. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikONacinuIOblikuProvodjenjaOdgojnoOb.lint_00645",
+  "found_in": "MH-3210"
+ },
+ {
+  "id": "LINT-00646",
+  "category": "broken_internal_ref",
+  "act": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "article": "čl. 35",
+  "quote": "člana 2. tačke n) ovog Pravilnika",
+  "target": "čl. 2 st. 1 tač. n",
+  "target_act": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana",
+  "target_article": "čl. 2",
+  "target_paragraph": 1,
+  "target_item": {
+   "kind": "letter",
+   "label": "n"
+  },
+  "evidence": "canton-unsko-sanski/pravilnik-o-nacinu-i-obliku-provodjenja-odgojno-obrazovne-podrske-i-strucnog-tretmana čl. 2 st. 1 (čl. 2 has a single paragraph) prints no lettered points at any level, as lines or in its text, so it has no point n. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikONacinuIOblikuProvodjenjaOdgojnoOb.lint_00646",
+  "found_in": "MH-3210"
+ }
+]

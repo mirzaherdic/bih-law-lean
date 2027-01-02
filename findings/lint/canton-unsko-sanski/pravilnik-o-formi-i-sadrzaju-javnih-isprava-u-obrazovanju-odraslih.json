@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00643",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/pravilnik-o-formi-i-sadrzaju-javnih-isprava-u-obrazovanju-odraslih",
+  "article": "čl. 15",
+  "quote": "ovog ovog",
+  "target": "'ovog' twice",
+  "word": "ovog",
+  "paragraph": 1,
+  "offset": 351,
+  "evidence": "'ovog ovog' in čl. 15, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiPravilnikOFormiISadrzajuJavnihIspravaUObraz.lint_00643",
+  "found_in": "MH-3210"
+ }
+]

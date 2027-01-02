@@ -1,0 +1,28 @@
+{
+  "title": "Pravilnik o korištenju akademskih titula i sticanju naučnih i stručnih zvanja na visokoškolskim ustanovama u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 7/19, 29/26",
+  "published": {
+    "issue": "7/19",
+    "date": "2019-04-05",
+    "source": "the issue's masthead ('Petak , 5. april 2019. … Godina XXIII - Broj 7')"
+  },
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/5ca745632eaa2_7.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/6b2e9cf620fd9_29.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:03:01Z",
+  "consolidated": false,
+  "articles": 13,
+  "notes": [
+    "**Not an official consolidated text**: the rulebook of 7/19 (issued 15. 3. 2019, in force from that day) with čl. 1 of the Pravilnik o izmjenama i dopunama 29/26 (23. 12. 2026) applied to čl. 9.",
+    "**The list of titles (Spisak akademskih titula …, čl. 10 and 12) is not here.** It fills ten pages of 7/19 (23 to 32) that are images without text. 16/21 (item 486) adds three bachelor titles of the programme 'Visoka poslovna škola 3+0' to it, and 29/26 čl. 2 replaces or adds entries of the Islamic pedagogical, the pedagogical and the technical faculty. Whoever needs the list must read those three issues.",
+    "**Validity.** Issued under the Zakon o visokom obrazovanju 24/17; čl. 144 st. (2) of the law of 26/24 keeps the bylaws in force until new ones are issued, and 29/26 amended this one under that law.",
+    "29/26 čl. 1 st. (2) describes the change of the mark for the doctorate in words: the letter i goes, a full stop follows c, the full stop after the quotation mark goes; the result is \"dr.sc.“. 29/26 replaces 'Mr' in tač. c) only; tač. d) keeps „Mr. ing.“.",
+    "čl. 7 and čl. 9 tač. f) refer to other articles than their content suggests ('člana 3. i 4.', 'članom 6. stav (2)'), as printed. čl. 11 ended the rulebook of 15/10, 18/10, 21/13.",
+    "Amendment check (2027-01-02): the contents (first page and last four pages) of every file of the gazette archive with a text layer, ids 1 to 742 (to 29/26, 23. 12. 2026), were searched for titles that amend, correct or replace this act; only 16/21 and 29/26. Files without a text layer (mostly 1995 to 2001, and 4/18) say nothing; the ids are in corpus/sources/canton-unsko-sanski--education.md.",
+    "Source: the whole issue in the gazette archive (7/19, id 466, SHA-256 938074286f17…; 29/26, id 739, SHA-256 890d2252d4fb…), its text layer as extracted; running headers, the enacting clause, the title and the signature are left out. Every letter and digit was compared with the cut lines; 0 lines broken at a column or page end were rejoined. Recipe: scripts/corpus/usk_education_bylaws.py (MH-3210).",
+    "Edits applied (2): 29/26 čl. 1 st. (1): replace čl. 9; 29/26 čl. 1 st. (2): replace čl. 9."
+  ]
+}

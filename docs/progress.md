@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3210 · Ingested 26 bylaws of Unsko-sanski kanton on pupils, workbooks, school financing, higher and adult education (scripts/corpus/usk_education_bylaws.py); 12 lint entries; norms filed as MH-3582, 3584, 3586, 3588, 3590, 3591, one more rulebook as MH-3592
 - 2027-01-02 · MH-3201 · Ingested the five standards and norms of Tuzlanski kanton with their amendments applied (227 articles and the primary schools' annex, 200 edits): preschool (8/19), primary and secondary (12/22), adult (15/15), higher education (8/15). The Ministry's decision of 18.9.2024 on primary čl. 27 is in no gazette and is not applied. Extraction: MH-3583, MH-3585, MH-3587; autism centre: MH-3589
 - 2027-01-02 · MH-3261 · Extracted the norms of three Brčko laws: civilian war victims 24/22 (117), demobilised soldiers 13/26 (64), families of fallen soldiers and war military invalids 26/04 (59); every paragraph and item linked. New leads in corpus/notes/brcko.md; the search is MH-3262.
 - 2027-01-01 · MH-3207 · Ingested the recognition law of Bosansko-podrinjski kanton Goražde (4/21) and 12 rulebooks on school staff, pupils and school records (459 articles; seven amended, 70 edits applied); the director rulebook and criteria 2/17 were ended by the law 8/23 and are recorded only; norms: MH-3573 to MH-3576

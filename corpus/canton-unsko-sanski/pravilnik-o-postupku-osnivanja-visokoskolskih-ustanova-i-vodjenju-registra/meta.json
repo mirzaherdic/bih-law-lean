@@ -1,0 +1,25 @@
+{
+  "title": "Pravilnik o postupku osnivanja visokoškolskih ustanova i vođenju registra visokoškolskih ustanova i studijskih programa u Unsko-sanskom kantonu",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 19/26",
+  "published": {
+    "issue": "19/26",
+    "date": "2026-07-31",
+    "source": "the issue's masthead ('Petak, 31. jula 2026. … Godina XXX – Broj 19')"
+  },
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/6a6fd4c4a6b45_19.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:03:00Z",
+  "consolidated": false,
+  "articles": 51,
+  "notes": [
+    "Issued on 12. 5. 2026 (Broj 10-02-6436-1/26) under čl. 36 st. (5) of the Zakon o visokom obrazovanju; in force on the eighth day after publication (čl. 51), reckoned 8. 8. 2026.",
+    "The preamble cites the law as 27/24 and it was published in 26/24; the title and the article cited leave no doubt which law is meant.",
+    "Left out: the forms of Prilog I to 5, printed after the signature.",
+    "Kept as printed: čl. 42 st. (3) tač. c) ends with a colon; 'nadleżnog' with a Polish ż.",
+    "Amendment check (2027-01-02): the contents (first page and last four pages) of every file of the gazette archive with a text layer, ids 1 to 742 (to 29/26, 23. 12. 2026), were searched for titles that amend, correct or replace this act; none was found. Files without a text layer (mostly 1995 to 2001, and 4/18) say nothing; the ids are in corpus/sources/canton-unsko-sanski--education.md.",
+    "Source: the whole issue in the gazette archive (19/26, id 729, SHA-256 be841d991108…), its text layer as extracted; running headers, the enacting clause, the title and the signature are left out. Every letter and digit was compared with the cut lines; 15 lines broken at a column or page end were rejoined. Recipe: scripts/corpus/usk_education_bylaws.py (MH-3210)."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Standardi i kriteriji za stručnu procjenu rukopisa radne sveske, dnevnika rada i radnih listova za osnovne i srednje škole",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 15/09",
+  "published": {
+    "issue": "15/09",
+    "date": "2009-09-15",
+    "source": "the issue's masthead ('Godina XIII - Broj 15; running header '15. septembra 2009.'')"
+  },
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2009/br_15_2009.pdf"
+  ],
+  "fetched_at": "2027-01-02T00:02:56Z",
+  "consolidated": false,
+  "articles": 3,
+  "notes": [
+    "Issued under čl. 10 of the rulebook on approval of workbooks, item 356 of the same issue. **The issue prints neither a date nor a signature nor an article on entry into force.**",
+    "It has no articles: the introduction is the entry `Uvod`; the three chapters are `čl. I` to `čl. III` with their titles as headings. The numbers are the chapters' own, the word 'čl.' is ours. Chapters I and III number no paragraphs: there st. N is the N-th printed paragraph.",
+    "**Validity**: shares the fate of the rulebook (see its notes).",
+    "The text layer reads '(1)' as '(l)'; corrected. Kept as printed: 'stručni ocjenu', 'Analiza ocjene i rukopisa', 'refundiranosti', 'smisaone', 'pomatranje', 'znaja'.",
+    "Amendment check (2027-01-02): the contents (first page and last four pages) of every file of the gazette archive with a text layer, ids 1 to 742 (to 29/26, 23. 12. 2026), were searched for titles that amend, correct or replace this act; none was found. Files without a text layer (mostly 1995 to 2001, and 4/18) say nothing; the ids are in corpus/sources/canton-unsko-sanski--education.md.",
+    "Source: the whole issue in the gazette archive (15/09, id 174, SHA-256 5c8e6045b0e8…), its text layer as extracted; running headers, the enacting clause, the title and the signature are left out. Every letter and digit was compared with the cut lines; 7 lines broken at a column or page end were rejoined. Recipe: scripts/corpus/usk_education_bylaws.py (MH-3210)."
+  ]
+}
