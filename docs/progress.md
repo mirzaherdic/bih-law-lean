@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3941 · Cross-check of BIH-2701: proved a second time (one physician of the Institute against a commission of two specialists); stays a candidate, because no clause says whether the composition of čl. 47 st. 1 binds the engaged Institute.
 - 2027-01-02 · MH-3828 · Kanton Sarajevo recognition and school hiring: BIH-4553 and 4554 proved, BIH-4555 proved on one reading (stays open), BIH-4552 rejected
 - 2027-01-02 · MH-3787 · Certify, West Herzegovina Canton social protection law against FBiH 60/23: BIH-4451, 4452, 4453, 4454 and 4464 proved once, on one reading settled for the batch (the cantonal chapter regulates the federal rights; the separate-rights reading is a control in each module); rule added to `docs/method/conflicts.md`; blind cross-check filed as MH-3965.
 - 2027-01-02 · MH-3949 · Cross-check of the Posavina law on officials' property: BIH-4265 (a relative's tax data) certified; BIH-4262 (five years against the FBiH limitation) and BIH-4264 (relatives' data on the web) proved twice, both stay candidates on a reference the text leaves open

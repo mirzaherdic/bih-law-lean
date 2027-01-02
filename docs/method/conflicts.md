@@ -183,6 +183,11 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
   Both laws then limit the person side by side. An inference: prove the rule as a free permission as a control.
 - **Show that some conduct within the activity keeps both**, not only that the person can stay away; if none does, say so and look again.
 
+## A body engaged to do the work of a commission
+
+- **A body engaged 'za vršenje poslova' of a commission whose composition the law fixes** (FBiH veterans' law čl. 47 st. 1, 8; MH-3941, BIH-2701, proved twice): whether the composition binds it or it replaces the commission decides the
+  result. Prove both; without words that decide, the finding stays a `candidate`.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):
