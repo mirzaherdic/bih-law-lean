@@ -12,6 +12,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The RS Banking Agency's decisions on bank restructuring (MH-3414) | `conventions/banking.md` |
 | The FBiH Banking Agency's acts on bank restructuring, part 1 (MH-3432: plans, resolvability, supervision, MREL) | `conventions/banking.md` |
 | The Banking Agency's decision on exchange offices (MH-1877) | `conventions/banking.md` |
+| The Banking Agency's decisions on liquidity, interest rate and currency risk (FBiH, MH-3427) | `conventions/banking.md` |
 | The Brčko laws on foreign exchange and payment transactions (MH-3430) | `conventions/banking.md` |
 | Payment laws (MH-3440, the RS law on payment services; for the other RS and the FBiH payment laws too; the FBiH ones had no norms yet) | `conventions/banking.md` |
 | The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882) | `conventions/banking.md` |
