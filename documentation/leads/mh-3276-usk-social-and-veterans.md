@@ -35,6 +35,8 @@ VB = Zakon o dopunskim pravima branilaca i članova njihovih porodica (31/20 to 
 | BIH-4303 | VB čl. 9 st. 1 vs 45 st. 1 | Health insurance already held on another ground | MH-3740 |
 | BIH-4304 | VB čl. 1 st. 4 vs 33/04 čl. 2 | Service between 23 April and 23 December 1996 | MH-3739 |
 
+**Certify MH-3737:** BIH-4285 to 4288 proved once, BIH-4293 rejected (as BIH-3994).
+
 **Certify MH-3738:** BIH-4289, 4291, 4292 and 4297 proved once, each with the other readings as controls; BIH-4290 rejected (the commissions of čl. 9 are read as the Institute's).
 
 ## 3. Compared and dropped

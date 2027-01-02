@@ -3,7 +3,7 @@
   "title": "Full social-care institution in Unsko-sanski kanton that turns away a person the Centre referred: fined 1.000–5.000 KM, no exception (USK Zakon o socijalnoj zaštiti čl. 127 st. 1 tač. 3) vs the institution may refuse when its capacity is full or its activity does not allow suitable services (FBiH Zakon o osnovama socijalne zaštite čl. 43 st. 3)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,28 @@
       "article": "čl. 43 st. 3",
       "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
       "quote": "Izuzetno od odredbe stava 2. ovog člana, ustanova može uskratiti prijem upućenog lica u slučaju popunjenosti kapaciteta, kao i u slučaju da, s obzirom na svoju djelatnost, nije u mogućnosti pružiti odgovarajuće usluge korisnika."
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 28",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+      "quote": "Pravo na smještaj u ustanove socijalne zaštite mogu ostvariti djeca i odrasle osobe na način i pod uvjetima predviđenim ovim i federalnim zakonom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o prekršajima",
+      "gazette": "Službene novine Federacije BiH 63/14, 19/25",
+      "article": "čl. 2 st. 3",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2014/zakoni/27.htm",
+      "quote": "Nema prekršaja ukoliko je isključena protivpravnost ili krivica iako postoje sva bitna obilježja prekršaja."
     }
   ],
-  "explanation": "Who: an institution whose places are all taken and a person the Centre refers to it. The federal law lets it refuse; the cantonal law fines it for not admitting the person and names no exception. The same shape as BIH-3994 (Kanton Sarajevo čl. 173). Main doubt: the exception may come in all the same, because an act that the federal law allows is not unlawful; then nothing collides. Against it: item 1 of the same paragraph is limited by 'protivno odredbama ovog Zakona', item 3 is not. The fine ranges of the two laws are not the point here (dropped as in BIH-0887). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "explanation": "Who: an institution whose places are all taken and a person the Centre refers to it. The federal law lets it refuse; the cantonal law fines it for not admitting the person and names no exception. The same shape as BIH-3994 (Kanton Sarajevo čl. 173). Main doubt: the exception may come in all the same, because an act that the federal law allows is not unlawful; then nothing collides. Against it: item 1 of the same paragraph is limited by 'protivno odredbama ovog Zakona', item 3 is not. The fine ranges of the two laws are not the point here (dropped as in BIH-0887). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a cross-order pair. Text: the official consolidated text 9/26 with the amendments of 13/26 applied in the corpus. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md). Decided in MH-3737: rejected, see rejected_reason.",
   "found_in": "MH-3276",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No conflict: the cantonal fine does not reach a refusal the federal law allows (BihLaw.Findings.Bih4293.not_genuine). Federal čl. 43 st. 3 lets a full institution, or one that cannot give suitable services, refuse a person the centre refers. By the FBiH Zakon o prekršajima there is no misdemeanour where unlawfulness is excluded (čl. 2 st. 3), and that law holds for cantonal misdemeanours too (čl. 1, 113 st. 2). Decided as BIH-3994 (Kanton Sarajevo). This canton has no clause that sends open questions to the federal law, as Kanton Sarajevo has; but it has no article on when an institution must admit a person, and its čl. 28 gives placement 'na način i pod uvjetima' of the federal law as well, which leads to the same result (not_genuine_by_reference). The item keeps its work where there is room (item_still_applies). This is an inference, as neither provision names the penal item, and item 1 of the same paragraph says 'protivno odredbama ovog Zakona' while item 3 does not; read alone, the item would collide with čl. 43 st. 3 (conflict_if_item_stands_alone)."
 }
