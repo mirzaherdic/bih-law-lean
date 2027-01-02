@@ -319,6 +319,8 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
 - **Supervision 7/18.** An act of a public institution of two cantons; the date it entered into force was not found.
 - **Norms of assessment, matura, make-up (MH-3521).** Two references to the secondary law keep the numbers of 12/04: čl. 83 in the assessment rulebook čl. 13 (4) (now čl. 82) and čl. 86 in the matura rulebook čl. 13 (now čl. 85); the
   norms quote them as printed with a condition. Čl. 54 of the primary law is right. Čl. 13 (4) and 14 (8) put the subject teacher on the committee and exclude the one whose grade is contested.
+- **Norms of supervision, advancement and discrimination (MH-3523).** Supervision 7/18 is, apart from printing slips, the same text as `canton-zapadnohercegovacki/pravilnik-o-strucno-pedagoskom-nadzoru` (15/18). Cited on the article: its čl. 14 item l), printed '1)'; of the
+  guidelines 7/24 the first paragraphs of čl. 5 and 12, printed '(l)'. Čl. 2 j) there is a further norm on item i); čl. 11 has no st. 10. In the advancement rulebook čl. 12 st. 4 prints nine points where its four activities give twelve.
 
 ## Adult education rulebooks (MH-3526)
 

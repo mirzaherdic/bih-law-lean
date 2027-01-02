@@ -81,6 +81,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Kanton 10 / Hercegbosanska županija preschool, adult education, recognition, education inspection and research laws (MH-827 …) | `conventions/education--cantons-zzh-k10.md` |
 | The Kanton 10 rulebooks on adult education (MH-3526: 3/22 (four), 4/22; text in scripts/corpus/hbz_adult_education_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The Kanton 10 rulebook on children with difficulties in development and instruction on educational support (MH-3522 …) | `conventions/education--cantons-zzh-k10.md` |
+| The Kanton 10 rulebooks on supervision and on advancement and the guidelines on discrimination in schools (MH-3523; 7/18, 4/18, 7/24; text in scripts/corpus/hbz_school_supervision_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The Kanton 10 bylaws on school standards, workload and class size (MH-3509: 9/02, 12/03, 7/06 (two), 5/21 (two); text in scripts/corpus/hbz_school_standards_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The secondary school standard of Zapadnohercegovački kanton (MH-3501: 1/09; text in scripts/corpus/zzh_secondary_standard_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) | `conventions/education--cantons-zzh-k10.md` |

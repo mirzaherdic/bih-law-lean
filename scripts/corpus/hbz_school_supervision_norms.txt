@@ -1,0 +1,356 @@
+# Norms of three Kanton 10 acts (MH-3523); format: ks_higher_education_rulebooks_norms.py. The supervision rulebook is the same act as the
+# Zapadnohercegovački kanton one (MH-3497): the norms have the same words, with the conditions that depend on the canton changed.
+@ canton-10/pravilnik-o-strucno-pedagoskom-nadzoru
+1 | d | RB | regulates professional-pedagogical supervision, the way and conditions of carrying it out, and the powers of the adviser or another person who carries it out
+2 | d | SUP | is the systematic and organised professional following of the carrying out of curricula, the organisation of teaching and other educational work in preschool institutions, primary and secondary schools ('institutions'), and of the professional and pedagogical work of educators, teachers, professional associates and heads
+3 | c | ZAV | carries out the supervision in educational institutions in Županija Zapadnohercegovačka and Hercegbosanska županija | c: the school laws of Kanton 10 name the 'Zavod za školstvo u Mostaru', the preschool law the Zavod za školstvo and the Ministry | r: LP čl. 94 st. 2;LS čl. 111 st. 1;LD čl. 71 st. 1 | q: Stručno-pedagoški nadzor obavlja...Hercegbosanskoj županiji
+3 | p | ZAV | carries out the supervision also in other cantons and municipalities | c: where needed;the Zavod signed a cooperation agreement with them | q: a po potrebi...ugovor o suradnji
+4.1 | c | ZDH | decide on carrying out the supervision | q: O provođenju...voditelj podružnice Zavoda
+4.1 | c | pedagogical institute (person authorised by the director and the head of the branch; ovlaštena osoba) | decides on carrying out the supervision | c: the director and the head of the branch are absent | q: a u njihovoj...oni ovlaste
+4.2.a | p | ZAV | carries out the supervision ex officio
+4.2.b | p | ZAV | carries out the supervision at the request of the ministry of education
+4.2.c | p | ZAV | carries out the supervision at the request of the educational inspection
+4.2.d | p | ZAV | carries out the supervision at the request of a school
+4.2.e | p | ZAV | carries out the supervision at the request of a teacher, parent or guardian
+4.2.f | p | ZAV | carries out the supervision in other cases in which the Zavod's professional council considers it necessary
+5.1 | c | ADV | carries out the supervision
+5.2 | p | EXT | carries out the supervision | c: the person is not an employee of the Zavod;the person meets the conditions for an adviser
+5.3 | c | ZD | decides on the choice of the external associate of st. (2) | r: čl. 5 st. 2
+5.4 | o | ZD | regulates in the decision of st. (3) and a contract the time of engagement, powers, rights and duties of the external associate | c: PASSIVE, st. (3) names the director for the decision | r: čl. 5 st. 3
+6 | d | ADV | the required education is set by the Zavod's rulebook on internal organisation and job classification | r: Pravilnik o unutarnjem ustrojstvu i sistematizaciji radnih mjesta Zavoda
+7.1 | o | ADV | carries out the supervision on the basis of an order (nalog) of the director of the Zavod and the head of its branch
+7.2 | o | ADV | answers for failing to carry out the supervision or for exceeding the powers set by the order
+8.1 | d | ADV | has a card (iskaznica) that proves the official capacity and powers
+8.2 | o | ZAV | keeps records of the issue, exchange and return of the advisers' official cards
+8.3 | x | ADV | uses the card for anything but the supervision within the adviser's competence
+8.4 | d | ADV | using the card for other purposes entails disciplinary and criminal liability
+8.5 | x | ADV | gives the card to another person | c: PASSIVE
+8.6 | c | ZD | prescribes the form of the card and the way of issuing it | r: čl. 8 st. 1
+9..a | o | ADV | carries out the supervision by inspecting the carrying out of the institution's annual plan and programme of work | c: BYADV
+9..b | o | ADV | carries out the supervision by following lessons and other educational work directly | c: BYADV
+9..c | o | ADV | carries out the supervision by inspecting pedagogical records and documents | c: BYADV
+9..d | o | ADV | carries out the supervision by talking to pupils, parents and educational staff | c: BYADV
+10..a | o | ADV | supervises the performance and carrying out of the institution's annual plan and programme of work
+10..b | o | ADV | supervises the planning, organising and holding of lessons and other educational work
+10..c | o | ADV | supervises the professional use of textbooks, teaching materials and aids
+10..d | o | ADV | supervises whether the pedagogical, didactic and methodical requirements of teaching are met
+10..e | o | ADV | supervises the keeping of professional and pedagogical documents
+10..f | o | ADV | supervises examinations and the way of following pupils' progress and grading them
+10..g | o | ADV | supervises the professional development of educational staff
+11..a | o | ADV | proposes measures to improve the educational system
+11..b | o | ADV | gives professional help to educators, teachers and professional associates and cares for their professional and pedagogical development
+11..c | o | ADV | follows the results of the institution's educational work and the level of knowledge and skills of children and pupils
+11..d | o | ADV | encourages pupils' competitions and follows experimental programmes
+11..e | o | ADV | assesses the functionality of premises and equipment and proposes measures to modernise them
+11..f | o | ADV | follows the work of the professional bodies of the institution
+12.1 | o | ADV | informs the director of the institution in good time of the time of the supervision | c: st. (2) makes an exception
+12.2 | p | ADV | carries out the supervision without notice | c: by way of exception;the purpose of the supervision requires it;PASSIVE | r: čl. 12 st. 1
+12.3 | o | director of the institution and the person whose work is supervised (ravnatelj ustanove i osoba čiji se rad nadzire) | give the adviser for inspection the documents and records asked for and other data and information needed, and ensure other conditions for undisturbed supervision
+13.1 | o | ADV | carries out general, special and individual supervision by inspecting the work of the institution, or of a teacher, director and assistant director
+13.2 | d | general supervision (opći nadzor) | is carried out by inspecting and evaluating the quality of the institution's work in achieving its aims and tasks and the curriculum
+13.3 | c | ZCO | carries out the general supervision of st. (2) | c: the commission has three members | v: count_members=3 | r: čl. 13 st. 2 | q: Opći nadzor...tri člana
+13.3 | c | ZD | forms the commission of three members for the general supervision | v: count_members=3 | q: povjerenstvo od tri člana koje formira ravnatelj Zavoda
+13.4 | d | special supervision (posebni nadzor) | is carried out on expressed need by inspecting and evaluating the institution's work in certain areas, aims and tasks, or the work of the director, assistant director and teachers | c: on expressed need
+13.5 | d | individual supervision (pojedinačni nadzor) | is carried out by inspecting and evaluating the work of individual teachers, directors and assistant directors, by being present at lessons, activities, examinations and other educational and professional work
+13.6 | c | ADV | carries out the individual supervision of st. (5) for the adviser's own subjects or areas | r: čl. 13 st. 5
++ part of the general supervision, which a commission of three carries out (čl. 13 st. (3))
+14..a | o | ZCO | follows educational work directly by coming to the institution or another place where it is carried out
+14..b | o | ZCO | is present at lessons, examinations and other educational work
+14..c | o | ZCO | is present at sessions of the professional and managing bodies and of the pupils' and parents' councils
+14..d | o | ZCO | inspects the teachers' preparations
+14..e | o | ZCO | inspects the grading and general success of pupils, classes and the school as a whole
+14..f | o | ZCO | examines the material and technical basis for educational work by modern pedagogical standards
+14..g | o | ZCO | inspects the work of the school library
+14..h | o | ZCO | inspects the data on the institution's self-evaluation
+14..i | o | ZCO | inspects the prescribed records and documents
+14..j | o | ZCO | collects data by questionnaires or talks with the director, teachers, pupils and parents or guardians
+14..k | o | ZCO | establishes the general, operational, staffing and material conditions of the institution's work | q: utvrđivanje općih, djelatnih, kadrovskih i materijalnih uvjeta djelatnosti ustanove
+14 | o | ZCO | establishes the overall quality of the institution's educational work | c: item l), printed '1)' | q: utvrđivanje ukupne kvalitete odgojno-obrazovne djelatnosti ustanove
++ part of the individual supervision, which advisers carry out (čl. 13 st. (6))
+15.1.a | o | ADV | inspects the education of teachers, directors and assistant directors
+15.1.b | o | ADV | inspects the preparation, planning and organisation of the work of teachers, directors and assistant directors
+15.1.c | o | ADV | inspects the work of teachers by being present at regular lessons and other educational work
+15.1.d | o | ADV | inspects the choice of teaching methods and forms and the use of teaching aids and textbooks
+15.1.e | o | ADV | inspects how far pupils mastered the content
+15.1.f | o | ADV | inspects the methods, forms and criteria of grading and the setting of final grades
+15.1.g | o | ADV | inspects the professional and pedagogical development of teachers, directors and assistant directors
++
+15.2 | p | ADV | gives a professional consultation during the supervision, for professional help and instruction | c: at the request of a teacher;PASSIVE
+16.1 | o | ADV | draws up minutes (zapisnik) of the supervision carried out
+16.2 | o | ADV | discusses the established state with the director, teacher or professional body of the institution on the basis of the minutes
+17.1 | o | ADV | draws up a finding (nalaz) on the basis of the minutes of čl. 16 | r: čl. 16 | q: Na osnovu zapisnika...sastavlja nalaz
+17.1 | o | ADV | draws up a clear finding | q: Nalaz mora biti jasan
+17.2 | d* | finding (nalaz) | consists of a text and a general assessment of the state, and contains: a description of the established state; the measures to be taken in the institution to remove irregularities and shortcomings; the measures proposed to the competent bodies of the institution; the time limits for the measures | q: Nalaz o stručno-pedagoškom...te sadrži
+17.3 | o | pedagogical institute (chair of the supervision commission; predsjednik povjerenstva) | draws up the finding on general supervision and delivers it to the supervised institution and its managing body | c: general supervision
+17.4 | o | ADV | draws up the finding and delivers it to the director of the institution and to the member of staff whose work was supervised | c: special and individual supervision;the adviser who carried out the supervision
+17.5 | o | IDIR | acquaints the teachers' council and the managing body of the institution with the general supervision carried out and the finding delivered | c: general supervision
+17.6 | c | ZD | adopts the standardised form of the finding from which the general assessment of the state is drawn
+18.1 | d* | general assessment of the state (opća ocjena stanja) | is expressed in words and by the grades: does not satisfy (ne zadovoljava); satisfies (zadovoljava); successful (uspješan); very successful (vrlo uspješan); excellent (izvrstan) | v: grades_count=5 | q: Opća ocjena stanja...i ocjenama
+18.2 | o | ADV | delivers the finding within 15 days of the day of the supervision | c: PASSIVE, čl. 17 st. (3) and (4) name the chair of the commission (general supervision) and the adviser (special and individual) | v: deadline_days=15, deadline_from=day of the supervision | r: čl. 17 st. 3;čl. 17 st. 4
+19.1 | o | commission or adviser (povjerenstvo ili savjetnik) | sets in the finding a time limit by which the shortcomings are to be removed | c: greater shortcomings are found in the institution's work or in the work of a teacher, director or assistant director;PASSIVE
+19.2 | x | commission or adviser (povjerenstvo ili savjetnik) | sets a time limit longer than six months | c: PASSIVE | v: deadline_months_max=6 | r: čl. 19 st. 1
+20.1 | o | IGB | considers the finding, takes suitable measures to remove the shortcomings and submits a written report on it to the Zavod within 30 days | c: the finding was delivered to it;the text says 'the institution, or the managing body' (ustanova, odnosno organ upravljanja) and names no start of the period | v: deadline_days=30 | q: Ustanova, odnosno organ...izvješće Zavodu
+20.1 | c | ZVC | considers the report and decides to accept it or that the supervision has to be repeated | q: Ovo izvješće razmatra...ponavljanja nadzora
+20.2 | o | ZAV | delivers the finding to the competent bodies for further action | c: the repeated supervision establishes that the shortcomings were not corrected
+21.1 | p | supervised person or institution (osoba i ustanova nad kojom je izvršen nadzor) | files objections to the adviser's finding with the director of the Zavod within 15 days of receiving the finding | v: deadline_days=15, deadline_from=receipt of the finding
+21.2 | p | supervised person or institution (osoba i ustanova nad kojom je izvršen nadzor) | files an objection to the decision of the director of the Zavod with the Ministry of Education, Science, Culture and Sport within 15 days of receiving it | c: the text does not say of which canton, and čl. 22 gives a ministry of this name to Županija Zapadnohercegovačka and names that of Kanton 10 Ministarstvo znanosti, prosvjete, kulture i športa | v: deadline_days=15, deadline_from=receipt of the decision of the director of the Zavod | r: čl. 21 st. 1
+22.1 | d | RB | enters into force on the day it is posted on the Zavod's notice board, after the consent of the ministries of education of Županija Zapadnohercegovačka and Hercegbosanska županija | c: the day of posting is not known | q: Pravilnik stupa...oglasnoj ploči Zavoda
+22.1 | o | ZAV | publishes the Rulebook in the gazettes of Županija Zapadnohercegovačka and Hercegbosanska županija | c: PASSIVE | q: bit će objavljen...Hercegbosanske županije
+
+@ canton-10/pravilnik-o-ocjenjivanju-i-napredovanju-odgojitelja-i-strucnih-suradnika
+1 | d | RB | sets the procedure and conditions of assessing and advancing educators and professional associates in preschool institutions, and teachers and professional associates in primary and secondary schools in the canton, to the titles mentor and adviser (savjetnik) | r: LP čl. 71 st. 3;LS čl. 104 st. 3;LD čl. 40 st. 2
+2 | d | RB | its purpose is to set the elements, criteria and procedure of following, evaluating and assessing the work of educators, teachers and professional associates for advancement to the titles mentor and adviser, of those who achieve exemplary results in work with children and pupils, in activities outside teaching and in professional work outside teaching, and who contribute to the improvement of teaching and education in the canton
+3.1.a | p | STAFF | may advance to the titles educator mentor and educator adviser | c: an educator;meets the elements and criteria of assessment of this Rulebook
+3.1.b | p | STAFF | may advance to the titles teacher mentor and teacher adviser | c: a teacher;meets the elements and criteria of assessment of this Rulebook
+3.1.c | p | STAFF | may advance to the titles professional associate mentor and professional associate adviser | c: a professional associate;meets the elements and criteria of assessment of this Rulebook
++ the conditions of items a) to c) apply together
+3.2.a | p | STAFF | may be assessed if in employment for a definite or indefinite period | c: PASSIVE
+3.2.b | p | STAFF | may be assessed if having the profile of education set by law or the curricula | c: PASSIVE
+3.2.c | p | STAFF | may be assessed if having passed the professional examination (stručni ispit), which gives the right to do educational work independently | c: PASSIVE
++
+3.3 | o | INST | assesses the educator, teacher or professional associate after the professional examination for doing educational work independently is passed | c: in the sense of st. (1);PASSIVE | r: čl. 3 st. 1
+4.1.a | d | EE | success in direct educational work with preschool children
+4.1.b | d | EE | professional work outside teaching
+4.1.c | d | EE | professional development
+4.2.a | d | TE | success in direct educational work with pupils
+4.2.b | d | TE | professional work outside teaching
+4.2.c | d | TE | professional development
+4.3.a | d | AE | success in professional-pedagogical work
+4.3.b | d | AE | professional work outside teaching
+4.3.c | d | AE | professional development
++ an element of success in direct educational work with preschool children
+5.1.a | d | EE | methodical creativity in educational work, in finding procedures that best achieve its goals
+5.1.b | d | EE | use of modern forms and methods of work and of modern sources of knowledge to encourage the child's general psychophysical development
+5.1.c | d | EE | results achieved in educational work with children
+5.1.d | d | EE | promoting human rights, in particular the rights of the child, and care for a healthy environment
+5.1.e | d | EE | cooperation with educators, professional associates, parents and representatives of the kindergarten's social environment, agencies and non-governmental organisations that help improve the life of preschool children
+5.1.f | d | EE | the report of the adviser for professional-pedagogical supervision
++
+5.2 | o | COM | values each element of st. (1) on a scale from 0 to 6 | c: BYCOM | v: points_min=0, points_max=6 | r: čl. 5 st. 1
+5.3 | o | COM | grades the elements and enters them on Obrazac 2 - 02 | c: BYCOM;the form is named as annexed, the gazette pages do not print it
++ an element of the teacher's success in direct educational work with pupils
+6.1.a | d | TE | carrying out the curriculum: 1) plans the content by the curriculum and carries it out in full and on time; 2) works out the yearly and monthly plan in time and has a suitable preparation for each lesson; 3) shows methodical creativity with modern forms and methods of work; 4) sets educational, instructional and functional goals suited to the abilities, interests and needs of the pupils | v: elements_count=4
+6.1.b | d | TE | results in educational work with pupils: 1) supports their progress in learning; 2) uses different methods of evaluation and motivating assessment; 3) achieves communication and activity of pupils; 4) trains them for independent learning and lifelong education; 5) has a measured, sufficiently flexible, democratic pedagogical attitude of accepted, not imposed authority; 6) gives understandable and precise instruction that stimulates creative activity and interest in the content | v: elements_count=6
+6.1.c | d | TE | promoting human rights and care for a healthy environment: 1) treats children in line with the Convention on the Rights of the Child; 2) works with pupils on promoting human rights; 3) promotes care for a healthy environment by example and in work with pupils | v: elements_count=3
+6.1.d | d | TE | responsibility and discipline at work: 1) is not late for a lesson and does not leave it early; 2) keeps the prescribed pedagogical documents neatly and on time; 3) regularly attends the sessions of the professional bodies; 4) builds a partnership with pupils and a stimulating environment; 5) leads at least one free activity and takes part in public or school performances | v: elements_count=5
+6.1.e | d | TE | cooperation with teachers, parents and the school's social environment: 1) with teachers and parents, successfully and continuously; 2) contributes to the work of the parents' and pupils' councils; 3) with institutions outside the school (centre for social work, police, non-governmental organisations); 4) on pupils' vocational guidance; 5) is persistent in helping pupils and parents in difficulty | v: elements_count=5
+6.1.f | d | TE | the report of the adviser for professional-pedagogical supervision
++
+6.2 | o | COM | values each element of st. (1) on a scale from 0 to 6 | c: BYCOM | v: points_min=0, points_max=6 | r: čl. 6 st. 1
+6.3 | o | COM | grades the elements and enters them on Obrazac 3 - 03 | c: BYCOM;the form is named as annexed, the gazette pages do not print it
++ an element of the professional associate's success in professional-pedagogical work
+7.1.a | d | AE | planning and programming: 1) has a plan and programme of educational work and records of its carrying out; 2) takes part in programming and in planning the institution's development strategy; 3) cooperates in the programmes of the professional groups; 4) cooperates actively in the institution's yearly programme of work; 5) helps and takes part in the plans and programmes of the educational group or class | v: elements_count=5
+7.1.b | d | AE | advisory work with children or pupils, educators, teachers and parents: 1) advises and supports children or pupils in overcoming difficulties in learning and participation; 2) trains them for independent learning and good use of free time; 3) attends demonstration lessons of teachers and educators and of trainees; 4) directs teachers and educators to modern forms and methods and professional literature; 5) attends class or group lessons and helps teachers and educators in cooperation with parents; 6) takes part in preparing parents' meetings and attends them; 7) plans and carries out the education of parents and cooperates with the parents' council | v: elements_count=7
+7.1.c | d | AE | analysis and improvement of educational work: 1) analyses success in learning and conduct and proposes measures of improvement; 2) helps and takes part in introducing modern forms and methods of teaching; 3) carries out research within teaching and works on removing the problems seen | v: elements_count=3
+7.1.d | d | AE | work in professional bodies and on pedagogical documents: 1) takes part in the professional groups; 2) regularly takes part in the professional bodies; 3) regularly keeps notes of advisory work; 4) regularly follows the keeping and use of class registers or records to collect data on children or pupils and follow the course of educational work | v: elements_count=4
+7.1.e | d | AE | cooperation with teachers, parents and the school's social environment: 1) with children or pupils, teachers, educators and parents, successfully and continuously; 2) with institutions outside the school (centre for social work, police, non-governmental organisations); 3) on vocational guidance; 4) is persistent in helping children or pupils, parents, teachers and educators who face difficulties | v: elements_count=4
+7.1.f | d | AE | the report of the adviser for professional-pedagogical supervision
++
+7.2 | o | COM | values each element of st. (1) on a scale from 0 to 6 | c: BYCOM | v: points_min=0, points_max=6 | r: čl. 7 st. 1
+7.3 | o | COM | grades the elements and enters them on Obrazac 4 - 04 | c: BYCOM;the form is named as annexed, the gazette pages do not print it
+8..a | d | GR | the elements of čl. 5, 6 and 7 are graded 'izvrstan' (excellent) | v: grade_rank=1 | r: čl. 5;čl. 6;čl. 7
+8..b | d | GR | the elements of čl. 5, 6 and 7 are graded 'vrlo uspješan' (very successful) | v: grade_rank=2 | r: čl. 5;čl. 6;čl. 7
+8..c | d | GR | the elements of čl. 5, 6 and 7 are graded 'uspješan' (successful) | v: grade_rank=3 | r: čl. 5;čl. 6;čl. 7
+8..d | d | GR | the elements of čl. 5, 6 and 7 are graded 'zadovoljava' (satisfies) | v: grade_rank=4 | r: čl. 5;čl. 6;čl. 7
+8..e | d | GR | the elements of čl. 5, 6 and 7 are graded 'ne zadovoljava' (does not satisfy) | v: grade_rank=5 | r: čl. 5;čl. 6;čl. 7
+9..a | d | GR | 'izvrstan' is the grade of an educator, teacher or professional associate with 31 to 36 points | v: grade_rank=1, points_min=31, points_max=36 | r: čl. 8
+9..b | d | GR | 'vrlo uspješan' is the grade of an educator, teacher or professional associate with 25 to 30 points | v: grade_rank=2, points_min=25, points_max=30 | r: čl. 8
+9..c | d | GR | 'uspješan' is the grade of an educator, teacher or professional associate with 19 to 24 points | v: grade_rank=3, points_min=19, points_max=24 | r: čl. 8
+9..d | d | GR | 'zadovoljava' is the grade of an educator, teacher or professional associate with 12 to 18 points | v: grade_rank=4, points_min=12, points_max=18 | r: čl. 8
+9..e | d | GR | 'ne zadovoljava' is the grade of an educator, teacher or professional associate with 0 to 11 points | v: grade_rank=5, points_min=0, points_max=11 | r: čl. 8
+10 | c | IDIR | sets the grade of work of educators, teachers and professional associates by a decision (rješenje), by the elements of čl. 5, 6 and 7 | c: on the proposal of the commission for assessment, advancement and acquiring the titles mentor and adviser | r: čl. 5;čl. 6;čl. 7
+11.1 | c | IDIR | appoints the assessment commission for two years | c: on the proposal of the teachers' council (primary or secondary school) or of the educators' council (preschool institution) | v: term_years=2
+11.2 | o | COM | explains the grade, taking into account the finding, report or grade of the adviser for professional-pedagogical supervision
+11.3 | d | COM | has five members in primary and secondary schools: three permanent ones, the director, the pedagogue and a representative of the teachers' council, and two whom the director appoints, a representative of the professional group and one of the narrower profession or subject of the person assessed | v: count_members=5, count_permanent=3, count_appointed_by_director=2
+11.4 | d | COM | has five members in preschool institutions: three permanent ones, the director, the pedagogue and a representative of the educators' council, and two whom the director appoints, a representative of the professional group and one of the narrower profession of the person assessed | v: count_members=5, count_permanent=3, count_appointed_by_director=2
+11.5 | c | person authorised for professional-pedagogical supervision of religious education | gives an opinion on the proposed grade of a religious education teacher (vjeroučitelj) | c: appointed with the consent of the church or religious community recognised by law
+12.1 | d | OUT | its success is valued with one to five points | v: points_min=1, points_max=5
+12.2 | d | OUT | the activities of items a) to g) give one point each, seven in all | v: points=1, points_total=7 | q: ^
++ EACH
+12.2.a | d | OUT | one point for a demonstration activity with children, or a demonstration lesson, held for a professional meeting at municipal or cantonal level or wider | v: points=1
+12.2.b | d | OUT | one point for a lecture at a professional meeting at cantonal level at least | v: points=1
+12.2.c | d | OUT | one point for leading a professional meeting in a kindergarten, or a lecture at or leading of a professional meeting in the school, municipality or canton during the pedagogical or school year | v: points=1
+12.2.d | d | OUT | one point for preparing a thematic exhibition open to the public | v: points=1
+12.2.e | d | OUT | one point for preparing a public cultural event in the kindergarten or the primary or secondary school | v: points=1
+12.2.f | d | OUT | one point for leading a professional society, club or section, for each pedagogical or school year | v: points=1
+12.2.g | d | OUT | one point for preparing a competition at the level of the kindergarten or the primary or secondary school | v: points=1
++
+12.3 | d | OUT | the activities of items a) to f) give two points each, twelve in all | v: points=2, points_total=12 | q: ^
++ EACH
+12.3.a | d | OUT | two points for mentoring a student | v: points=2
+12.3.b | d | OUT | two points for mentoring children or pupils who take part in research projects outside school | v: points=2
+12.3.c | d | OUT | two points for organising a competition and taking part in the commission for competitions, events, meetings and festivals at municipal, cantonal, entity or state level | v: points=2
+12.3.d | d | OUT | two points for a professional article published in a professional journal or paper | v: points=2
+12.3.e | d | OUT | two points for a paper at an entity or state congress or conference (seminar) | v: points=2
+12.3.f | d | OUT | two points for carrying out education at school level | v: points=2
++
+12.4 | d | OUT | the activities of items a) to d) give three points each, nine in all | c: four activities of three points make twelve, the text prints nine | v: points=3, points_total=9, activities_count=4 | q: ^
++ EACH
+12.4.a | d | OUT | three points for mentoring a trainee until the professional examination | v: points=3
+12.4.b | d | OUT | three points for taking part in drawing up the plan and programme of preschool education, or the curricula of primary and secondary schools | v: points=3
+12.4.c | d | OUT | three points for carrying out education at municipal or cantonal level | v: points=3
+12.4.d | d | OUT | three points for reviewing a textbook or professional book | v: points=3
++
+12.5 | d | OUT | the activities of items a) to c) give four points each, twelve in all | v: points=4, points_total=12 | q: ^
++ EACH
+12.5.a | d | OUT | four points for the education of preschool children who take part in an international competition | v: points=4
+12.5.b | d | OUT | four points for mentoring pupils who win one of the first three places at a cantonal, entity or state competition, or an award at an international one | v: points=4
+12.5.c | d | OUT | four points for translating manuals and books for educational work, or a textbook, a book for teaching or a multimedia educational programme (software) | v: points=4
++
+12.6 | d | OUT | the activities of items a) to c) give five points each, fifteen in all | v: points=5, points_total=15 | q: ^
++ EACH
+12.6.a | d | OUT | five points for authorship of manuals or other professional books connected with educational work | v: points=5
+12.6.b | d | OUT | five points for a published research paper of the profession that contributes to the improvement of educational work | v: points=5
+12.6.c | d | OUT | five points for taking part as a researcher in a scientific research project that contributes to the development of education in Bosnia and Herzegovina | v: points=5
++
+12.7 | o | COM | values the professional work outside teaching and enters it on Obrazac 5 - 05 | c: the form is named as annexed, the gazette pages do not print it | r: čl. 11
+12.8 | o | STAFF | obtains the documentation of the professional-pedagogical work (certificates, decisions, awards, written materials) and hands it in for the file in the institution | c: for the valuing and scoring under čl. 12
+13.1 | o | STAFF | continuously trains and develops professionally | c: the text makes it a right and a duty ('imaju pravo i obvezu')
+13.2 | d | DEV | individual and organised development in the basic science and in pedagogy, didactics, educational psychology, methodology, information and communication technologies, advisory work, management, educational policy and other areas relevant to effective, high-quality educational work | r: čl. 13 st. 1
+13.3.a | d | DEV | element: taking part in professional development organised by the ministry or the institution
+13.3.b | d | DEV | element: taking part in professional development carried out by professional institutions and associations
+13.3.c | d | DEV | element: following modern professional literature and journals, established by a statement and a list of bibliographic units | c: the text names the statement of the educator or professional associate, not of the teacher
+13.4.a | d | DEV | is valued 'redovito' (regular), with at least ten points in all: 1) regular taking part in professional meetings organised by the ministry, or by the institution with the ministry's consent (two points per proof); 2) regular taking part in development carried out by professional institutions and associations (one point per proof); 3) regular, systematic following of professional literature and journals (one point) | v: grade_rank=1, points_min=10, points_per_proof_meetings=2, points_per_proof_institutions=1, points_literature=1
+13.4.b | d | DEV | is valued 'povremeno' (occasional), with at least four points in all: 1) occasional taking part in professional meetings organised by the ministry or the institution (two points per proof); 2) occasional taking part in development carried out by professional institutions and associations (one point per proof); 3) occasional following of professional literature and journals (one point) | c: occasional absence through one's own fault | v: grade_rank=2, points_min=4, points_per_proof_meetings=2, points_per_proof_institutions=1, points_literature=1
+13.4.c | d | DEV | is valued 'izostaje' (absent), with no points: 1) constant absence from the professional meetings organised by the ministry or the institution; 2) constant absence from development carried out by professional institutions and associations; 3) not following professional literature and journals | c: constant absence through one's own fault | v: grade_rank=3, points=0
+14.1 | o | COM | values the professional development of čl. 13 and enters it on Obrazac 6 - 06 | c: the form is named as annexed, the gazette pages do not print it | r: čl. 13;čl. 11
+14.2 | o | STAFF | obtains the documentation or certificates of other forms of professional development attended and a list of the bibliographic units read, and hands them in for the file in the institution | c: for the valuing and scoring under čl. 14
+14.3 | o | IDIR | plans in the yearly programme of work and organises the compulsory professional development in the institution, and brings it in line with that organised by the ministry | c: in cooperation with the institution's professional bodies
++ the conditions of items a) to d) apply together
+15..a | p | STAFF | may acquire the title mentor with at least 6 years of work experience in the profession after graduation or of work in an educational institution, in teaching or professional-pedagogical work | v: work_experience_years_min=6
+15..b | p | STAFF | may acquire the title mentor with the grades 'vrlo uspješan' or 'izvrstan' | v: grade_min=vrlo uspješan, points_min=25 | r: čl. 5;čl. 6;čl. 7;čl. 9
+15..c | p | STAFF | may acquire the title mentor with at least 15 points for professional work outside teaching | v: points_min=15 | r: čl. 12
+15..d | p | STAFF | may acquire the title mentor with regular professional development, at least 10 points | v: points_min=10 | r: čl. 13
+16..a | p | STAFF | may acquire the title adviser with at least 11 years of work experience in an educational institution in the profession after graduation or of work in an educational institution, in teaching or professional-pedagogical work | v: work_experience_years_min=11
+16..b | p | STAFF | may acquire the title adviser with the grade 'izvrstan' | v: grade_min=izvrstan, points_min=31 | r: čl. 5;čl. 6;čl. 7;čl. 9
+16..c | p | STAFF | may acquire the title adviser with at least 30 points for professional work outside teaching | v: points_min=30 | r: čl. 12
+16..d | p | STAFF | may acquire the title adviser with regular professional development, at least 10 points | v: points_min=10 | r: čl. 13
++
+17 | c | director of the institution, or the educator, teacher or professional associate (ravnatelj ili odgojitelj, nastavnik i stručni suradnik) | proposes the start of the advancement procedure, on Obrazac 1 - 01 | c: in the primary and secondary schools the laws have the teachers' council establish the proposal for advancement | r: LP čl. 87 st. 3;LS čl. 69 st. 2
++ to start the advancement procedure
+18.1.a | o | INST | delivers to the ministry the proposal for advancement (Obrazac 1 - 01)
+18.1.b | o | INST | delivers to the ministry a copy of the diploma
+18.1.c | o | INST | delivers to the ministry a copy of the employment record book (radna knjižica)
+18.1.d | o | INST | delivers to the ministry the curriculum vitae of the educator, teacher or professional associate, with data on specialisations, specific interest and pedagogical ability for shaping programmes and textbooks, and methodical creativity
+18.1.e | o | INST | delivers to the ministry the grades of work, on forms 02, 03, 04, 05 and 06, given by the commission of čl. 10 and 11 | r: čl. 10;čl. 11
++
+18.2 | o | IDIR | answers for the timely and orderly keeping of the individual files and the order and accuracy of the data
+19.1 | c | MR | appoints the commission that examines the documentation for advancement | c: the text calls the minister that of education, science, culture and sport (ministar obrazovanja, znanosti, kulture i športa) | q: povjerenstvo, koje imenuje ministar
+19.1 | o | MCOM | establishes whether the documentation delivered is complete and valid for advancement, and proposes to the minister to accept or reject the director's proposal | r: čl. 18
+20 | c | MR | gives the decision (rješenje) on advancement to a title
+21.1 | p | STAFF | files an objection with the assessment commission within three days of being informed of the grade | c: is dissatisfied with the grade;the commission of čl. 11 also proposed the grade | v: deadline_days=3, deadline_from=the day of being informed of the grade | r: čl. 11
+21.2 | o | COM | answers the objection within 15 days of receiving it | v: deadline_days=15, deadline_from=receipt of the objection | r: čl. 21 st. 1
+21.3 | p | STAFF | files an objection with the ministry | c: is dissatisfied with the answer to the objection;the text sets no time limit | r: čl. 21 st. 2
+21.4 | c | MIN | decides finally on the objection | r: čl. 21 st. 3 | q: Odluka Ministarstva...konačna je
+21.4 | o | MIN | informs the person who filed the objection of the decision | c: PASSIVE | q: o čemu se obavještava podnositelja prigovora
+22 | o | STAFF | works part of the working time for the ministry on professional-pedagogical supervision, mentoring of trainees, professional development and other tasks | c: with the title mentor or adviser;by the minister's decision;the text makes it a right and a duty ('i pravo i obveza')
+23.1 | d | title mentor or adviser (zvanje mentor odnosno savjetnik) | is given for five years | v: period_years=5 | q: Odgojitelje, nastavnike...na pet godina
+23.1 | p | STAFF | may be elected again to the same title | q: mogu biti ponovno izabrani u isto zvanje
+23.2 | o | INST | delivers to the ministry the grades of work in the past period of everyone elected to the title mentor or adviser, at least six months before the five years end | v: deadline_months=6, deadline_from=counted back from the end of the five years of st. (1) | r: čl. 23 st. 1
+23.3 | o | INST | delivers to the ministry a report on every mentor who is not graded 'vrlo uspješan' or 'izvrstan', and every adviser who is not graded 'izvrstan', in the last assessment period | q: Odgojno-obrazovna ustanova dužna je...ocjenjivačkom razdoblju
+23.3 | d | STAFF | loses the title acquired | c: with the title mentor, not graded 'vrlo uspješan' or 'izvrstan', or with the title adviser, not graded 'izvrstan', in the last assessment period | q: te izgube stečeno zvanje
+23.3 | c | MR | gives the decision on the loss of the title | q: o čemu ministar donosi rješenje
+23.4 | x | INST | advances the educator, teacher or professional associate while the disciplinary procedure lasts and until it ends | c: a disciplinary procedure for a serious breach of duty is started against the person, or the person is suspended from duty;PASSIVE
+24.1 | p | INST | starts the procedure of advancement to the title adviser at the earliest 5 years after the election to the title mentor | c: PASSIVE, čl. 17 names who proposes it;st. (2) makes an exception | v: waiting_period_years=5
+24.2 | p | STAFF | may advance to the higher title before the time set by this Rulebook ends | c: graded 'izvrstan' twice in succession under čl. 8 and 9;has the points of čl. 12 for professional work outside teaching;regular professional development under čl. 13;on the proposal of the institution | v: count_consecutive=2, grade_min=izvrstan | r: čl. 8;čl. 9;čl. 12;čl. 13
+25 | d | forms O1 to O6 (tiskanice) | concern čl. 5, 6, 7, 12, 13 and 18 and are part of this Rulebook | c: the gazette pages do not print them | r: čl. 5;čl. 6;čl. 7;čl. 12;čl. 13;čl. 18
+26.1 | o | INST | starts the assessment of all educators, teachers and professional associates under this Rulebook | c: from the day the Rulebook enters into force
+26.2 | o | MR | starts the procedure of choosing a certain number of temporary advisers by a public call within three months of the entry into force | c: in cooperation with the institutions;to organise the supervision and assessment under this Rulebook | v: deadline_months=3, deadline_from=entry into force of the Rulebook
+26.3 | c | MR | prescribes the criteria for choosing temporary advisers by a special decision
+26.4 | o | STAFF | goes through the regular election procedure of this Rulebook, the election being temporary | c: chosen as a temporary adviser under st. (2) | r: čl. 26 st. 2
+26.5 | o | INST | assesses educators, teachers and professional associates at least once in two years | c: PASSIVE, st. (1) names the institutions | v: count_min=1, period_years=2
+27 | d | RB | ends the earlier rulebook on the assessment, advancement and professional development of teachers and professional associates in primary and secondary schools | c: on the day this Rulebook enters into force;the text cites it as published in 9/07, the gazette printed it in 9/05 | r: Pravilnik o ocjenjivanju, napredovanju i stručnom usavršavanju nastavnika, profesora i stručnih suradnika u osnovnom i srednjem školstvu
+28 | d | RB | enters into force on the day of its adoption | c: adopted on 2018-03-19, published on 2018-04-27 (4/18) | v: in_force_days_after_adoption=0 | q: Ovaj Pravilnik stupa na snagu danom donošenja
+28 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: objavit će se...Hercegbosanske županije
+
+@ canton-10/smjernice-za-prevenciju-prepoznavanje-i-zastitu-od-diskriminacije-u-osnovnim-i-srednjim-skolama
+1.1 | d | GL | set detailed criteria for preventing, recognising and protecting from discrimination in primary and secondary schools in the canton, in line with the Guidelines for recognising discrimination in education in BiH
+1.2 | d | GL | terms in the masculine gender are neutral and cover the male and the female gender equally
+2..a | d | GL | school (škola): an institution of primary and secondary education
+2..b | d | GL | participant in education (sudionik u procesu odgoja i obrazovanja): a pupil, parent, teacher, other employee and school body
+2..c | d | GL | parent (roditelj): a parent or guardian and an adoptive parent
+2..d | d | GL | teacher (učitelj ili nastavnik): a person qualified for educational work with children and adults, who should have a broad and thorough general education, know the discipline taught well, and know the psychological, pedagogical and methodical bases of teaching and education
+2..e | d | GL | other employee (drugi zaposlenik): a professional associate (pedagogue, psychologist, social worker, speech therapist, special educator, health worker, librarian) and any other employee of the school
+2..f | d | GL | school body (školsko tijelo): the school board, director, parents' council, pupils' council and the professional bodies (teachers' council, class council and professional group)
+2..g | d | GL | third person (treća osoba): a lecturer, trainee, trainer, leader, instructor, security worker or other person with a contract with the institution, a family member, personal escort, member of a managing body, inspector, adviser, textbook author, publisher or other person who is on the institution's premises or present at educational work on any other ground
+2..h | d | GL | personal characteristics or affiliation (osobna svojstva ili pripadnost): race, skin colour, language, religion, ethnic affiliation, national or social origin, connection with a national minority, political or other conviction, property, membership of a trade union or other association, education, social position and sex, and every other circumstance
+2..i | d | GL | exclusion (isključivanje): a person or group is denied access to certain rights and freedoms and others are not | c: GROUNDS | q: isključivanje postoji...a drugima nije
+2..i | d | GL | (tač. j, printed on the line of tač. i) restriction (ograničavanje): a person or group is allowed the enjoyment of certain rights and freedoms, but with restrictions | c: GROUNDS | q: ograničavanje postoji...s ograničenjima
+2..k | d | GL | preference (davanje prednosti): a person or group is in a privileged position without the legal conditions for it
+3.1 | d | GL | discrimination (diskriminacija): every different treatment, including every exclusion, restriction or preference, on real or presumed grounds, towards a person or group and those related or otherwise connected to them, because of race, skin colour, language, religion, ethnic affiliation, disability, age, national or social origin, connection with a national minority, political or other conviction, property, membership of a trade union or other association, education, social position and sex, sexual orientation, gender identity, sex characteristics, and every other circumstance | c: its purpose or effect is to prevent or endanger the recognition, enjoyment or exercise, on an equal footing, of rights and freedoms in any area of life | r: ZZD čl. 2 st. 1
+3.2 | x | ANY | discriminates at school on grounds of race, skin colour, language, religion, ethnic affiliation, national or social origin, connection with a national minority, political or other conviction, property, membership of a trade union or other association, education, social position and sex or other status | c: st. (1) also names disability, age, sexual orientation, gender identity and sex characteristics, here only under 'other status';PASSIVE
+4 | d | GL | legal measures and acts in education that amount to different treatment are not discriminatory | c: they are based on objective and reasonable justification;they pursue a legitimate aim;there is a reasonable relation of proportionality between the means used and the aim | r: ZZD čl. 5
+5 | d | GL | direct discrimination (neposredna diskriminacija): every different treatment, or act or omission, by which a person or group is, was or could be put in a less favourable position than another person or group in similar situations | c: on the grounds of čl. 3 st. (1);the first paragraph, its number printed '(l)' | r: čl. 3 st. 1;ZZD čl. 3 st. 1 | q: Neposredna diskriminacija...sličnim situacijama
+5.2 | d | GL | indirect discrimination (posredna diskriminacija): every situation in which an apparently neutral provision, criterion or practice has or would have the effect of putting a person or group in an unfavourable or less favourable position than others | c: on the grounds of čl. 3 st. (1) | r: čl. 3 st. 1;ZZD čl. 3 st. 2 | q: Posredna diskriminacija...druge osobe
+6.1 | d | GL | harassment and degrading treatment (uznemiravanje i ponižavajuće postupanje) in or in connection with education is discrimination where treatment connected with the grounds of čl. 3 st. (1) has the purpose or effect of violating dignity and creating an intimidating, hostile, degrading, humiliating or offensive environment | c: GROUNDS | r: čl. 3 st. 1;ZZD čl. 4 st. 1
+6.2 | d | GL | sexual harassment (seksualno uznemiravanje): every form of unwanted verbal, non-verbal or physical behaviour of a sexual nature whose aim or effect is the violation of dignity, in particular where it creates an intimidating, hostile, degrading, humiliating or offensive environment | r: ZZD čl. 4 st. 2
+6.3 | d | GL | segregation (segregacija): an act by which a natural or legal person separates other persons on one of the grounds of čl. 3 st. (1), in line with the definition of discrimination of čl. 3 | r: čl. 3 st. 1;ZZD čl. 4 st. 4
+6.4 | d | GL | ordering others to discriminate, helping others in discrimination and inciting to discrimination are a form of discrimination | r: ZZD čl. 4 st. 5
+6.5 | d | GL | a more serious form of discrimination: against a person on several grounds of čl. 3 st. (1) (multiple), committed several times (repeated) and lasting a longer time (prolonged) | r: čl. 3 st. 1;ZZD čl. 4 st. 6
+6.6 | d | GL | association for discrimination (udruživanje radi vršenja diskriminacije) exists where associations and groups with the aims of items a) to c) are formed in or in connection with education | q: ^
+6.6.a | d | GL | (association) provoking and spreading national, racial, religious and other hatred and intolerance towards a participant in education | c: GROUNDS
+6.6.b | d | GL | (association) preventing a participant from taking part in education because of racial, national or religious affiliation or any other personal characteristic or affiliation
+6.6.c | d | GL | (association) every other case where association, contrary to the Constitution and the law, aims at discrimination
+7 | d | GL | hate speech (govor mržnje): every form of spreading ideas, information and opinions that incites discrimination, hatred and violence against a person or group, with any connection with education or the work of the school, in particular as in items a) to d) | c: GROUNDS | q: ^
+7..a | d | GL | (hate speech) writing messages or symbols on the school building or in its immediate vicinity that incite discrimination, hatred and violence | c: GROUNDS
+7..b | d | GL | (hate speech) using textbooks, magazines and other media, websites and other means of communication with messages of hate
+7..c | d | GL | (hate speech) using other content in education that speaks negatively and disparagingly of a person or group | c: GROUNDS
+7..d | d | GL | (hate speech) a participant in education publicly expressing ideas, information and opinions that call for unequal treatment or violence | c: GROUNDS
+8 | x | ANY | makes a participant in education suffer any consequences for seeking or intending to seek protection from discrimination, or for offering or intending to offer evidence of discriminatory treatment, in particular those of items a) to d) | c: the text says that no participant in education may suffer them | r: ZZD čl. 18 | q: ^
++ PROT
+8..a | x | teacher (učitelj/nastavnik) | gives a pupil unjustifiably lower grades or assesses the pupil's work differently | c: PASSIVE
+8..b | x | ANY | threatens or blackmails a pupil, parent, teacher, other employee or school body | c: PASSIVE
+8..c | x | ANY | puts a pupil, parent, teacher, other employee or school body in a less favourable position than another in the same or a similar situation | c: PASSIVE
+8..d | x | ANY | humiliates and ridicules a pupil, parent, teacher, other employee or school body, or ignores their remarks and requests | c: PASSIVE
++
+9.1 | p | ANY | reports discrimination | c: has knowledge of discrimination
+9.2 | o | ANY | submits the report to the school through its registry or by post, on the form of Prilog 1 or in writing with a short description of the case | c: makes a report;PASSIVE | r: Prilog 1
+9.3 | p | SCH | conducts the procedure also on the basis of another way of learning of possible discrimination | c: PASSIVE
+9.4 | o | EMP | notifies the director and the school board at once | c: on learning of possible discrimination
+10.1 | o | DIR | appoints a working body for each case: the school secretary, the pedagogue and/or psychologist, a member of the teachers' council and the president of the parents' council, or the deputy in the president's absence | q: Ravnatelj škole dužan je imenovati...u njegovom odsustvu
+10.1 | o | DIR | notifies the parents or guardians of the pupil whom the procedure concerns | c: respecting the principles of the law on conflict of interest in the bodies of government in the Federation (70/08) | r: Zakon o sukobu interesa u organima vlasti u Federaciji Bosne i Hercegovine | q: Poštujući principe...postupak odnosi
+10.2 | o | SCH | starts the procedure urgently and ends it in the shortest possible time | c: on a report or on learning of discrimination;PASSIVE
+11.1 | o | SCH | urgently gives help and support to a pupil who experiences or was earlier exposed to discrimination, acting with special care and respecting the pupil's dignity | c: on a report or on learning of discrimination in another way;NEED
+11.2 | o | SCH | informs the parents of a pupil who is a victim of discrimination of the pupil's situation and of possible advisory and professional help at school and outside it, and makes an official note of it (Prilog 2) | c: NEED | r: Prilog 2
+11.3 | o | PED | collects information from the pupil and makes an official note of it | q: Uloga pedagoga...službenu zabilješku
+11.3 | o | PED | questions and hears the pupil who may be the victim, the pupil who may have discriminated and the witness, and informs that pupil's parent of the talk | c: the text asks for no prior consent of the parent here, as it does for the working body | q: Pedagog/ psiholog ispituje...roditelja tog učenika
+11.3 | x | WB | questions a pupil without the prior written consent and the presence of the pupil's parent | q: Radno tijelo može ispitati...roditelja učenika
+11.4 | o | WB | collects information on the discrimination and establishes all circumstances of the form, intensity, gravity and duration of the treatment | q: Radno tijelo dužno je...odnosi na diskriminaciju
+11.4 | d | cooperation of parents and the school or competent institutions (suradnja) | is very important to avoid situations that may make the victim relive the experience | q: Suradnja roditelja...iskustava žrtve
+11.5 | o | WB | makes a report with a detailed, objective description without assessments and interpretations, minding the privacy of pupils and others, with minutes and a proposal of further measures to prevent and stop the repetition of the unlawful acts
+11.6 | o | WB | hands the report of st. (5) to the director for further action | c: PASSIVE | r: čl. 11 st. 5
+11.7 | o | DIR | considers the working body's report, acquaints the school board with it, and takes certain measures to prevent discrimination and stop further unequal treatment, by the circumstances established in the report
+11.8 | o | SEC | informs the person who made the report, or the possible victim where the discrimination was learned of in another way, of the measures taken, and advises that they may start other procedures for protection (administrative and/or court) and turn to the Ombudsman of BiH
+11.9 | o | SCH | consults the competent professional of the school to help other pupils | c: the discriminatory treatment is of an especially serious form or intensity or lasts longer and may have negative effects on other pupils who were present or witnesses;NEED
+11.11 | o | SCH | urgently starts and carries out pedagogical work with the child who discriminated, and informs the parents of the behaviour | c: NEED | q: Potrebno je žurno...diskriminacijskom ponašanju
+11.11 | o | SCH | shows the child that the behaviour is unacceptable and harmful, encourages a change, and takes all measures for reconciliation and tolerant, friendly behaviour in the institution | c: NEED | q: Potrebno je ukazati...odgojno-obrazovnoj ustanovi
+11.12 | o | SCH | notifies other competent institutions, at once on learning of it, of the information it has, and gives the pupil or victim adequate support | c: the discrimination is committed by a parent or a third person
+12 | o | PED | keeps records of cases of discrimination at the school, with data on the kind of reported discrimination and the measures taken | c: the first paragraph, its number printed '(l)' | q: Kako bi se osigurala...poduzetim mjerama
+12.2 | x | PED | puts personal data in the records of st. (1) | r: čl. 12 | q: Evidencija iz stavka...osobne podatke
+12.3 | o | SCH | informs the ministry of the records of st. (1) | c: to prevent discrimination | r: čl. 12 | q: U cilju prevencije...stavka (1) ovog članka
+12.3 | o | SCH | organises the necessary education of participants in education | c: in cooperation with the ministry and the competent Zavod za odgoj i obrazovanje | q: organizirati, u suradnji...procesa odgoja i obrazovanja
+13.1 | c | OMB | is the central institution competent for protection from discrimination | r: ZZD
+13.2 | c | OMB | receives individual and group complaints about discrimination, and informs the complainants of their rights and duties and of court and other protection
+13.3 | c | OMB | gives opinions and recommendations to prevent and combat discrimination, and proposes legal and other solutions to competent institutions
+13.4 | o | competent institutions in BiH (nadležne institucije) | cooperate with the Ombudsman and give written answers and notices within the time limit the Ombudsman sets, and on the effect of recommendations to remove discrimination
+14.1 | p | EXP | seeks protection of their rights in existing court and administrative proceedings | c: they consider that they were discriminated against
+14.2 | p | EXP | starts court proceedings for protection from discrimination in spite of an appeal in administrative proceedings or an administrative dispute seeking annulment of the administrative act | c: the breach of the right to equal treatment arises from an administrative act | r: čl. 14 st. 1
+14.3 | o | court (sud) and other bodies | take all necessary measures so that proceedings on claims of discrimination are carried out urgently and ended in the shortest possible time | c: in line with the general rules of procedure
++ exposed to any form of discrimination
+15..a | p | EXP | sues for a finding that the defendant breached the right to equal treatment, or that an act or omission may directly lead to its breach | r: ZZD čl. 12 st. 1 tač. a
+15..b | p | EXP | sues for a ban on acts that breach or may breach the right to equal treatment, or for acts that remove discrimination or its consequences | r: ZZD čl. 12 st. 1 tač. b
+15..c | p | EXP | sues for compensation of material and non-material damage caused by the breach of rights protected by law | r: ZZD čl. 12 st. 1 tač. c
+15..d | p | EXP | sues for the publication in the media, at the defendant's cost, of the judgment that established the breach of the right to equal treatment | r: ZZD čl. 12 st. 1 tač. d
++
+16.1 | o | PART | respects the right to equal treatment and equality in the exercise of rights and duties | q: Svaki sudionik...prava i obveza
+16.1 | o | PART | refrains in education from every act or omission that may lead to a breach of the right to equal treatment and equality | q: se u procesu odgoja...ravnopravnost.
+16.2 | o | SCH | informs parents of the duties and responsibilities of participants in education as to the prohibition of discrimination, and develops a partnership with them on the prohibition and prevention of discrimination
+16.3 | o | SCH | informs pupils of the duties and responsibilities of participants in education as to the prohibition of discrimination, and works on their continuous education on equal treatment of everyone and the prohibition of discrimination
+17.1 | o | PART | respects the provisions on the prohibition of discrimination and equality in rights and duties of the constitutions, the laws named and these Guidelines | r: Ustav Bosne i Hercegovine;Ustav Federacije Bosne i Hercegovine;Ustav Hercegbosanske županije;ZZD;Okvirni zakon o osnovnom i srednjem obrazovanju u Bosni i Hercegovini;KZF;LP;LS | q: Svaki sudionik...i ovim Smjernicama
+17.1 | o | PART | refrains in education from every act or omission that may lead to discrimination and inequality | q: da se u procesu...neravnopravnosti
+18.1 | d | PART | a breach of the prohibition of discrimination in education is subject to criminal, disciplinary and other responsibility under the law, school rulebooks and other acts
+18.2 | o | PART | reports the commission of a criminal offence | c: the text gives as reason that failure to report a criminal offence is itself an offence under the criminal code of the Federation, which punishes it only for the offences named in its čl. 345 | r: KZF čl. 345
+19 | c | educational inspector (županijski prosvjetni inspektor) | supervises the application of these Guidelines
+20.1 | o | SCH | brings its internal acts in line with these Guidelines within six months of their entry into force | v: deadline_months=6, deadline_from=entry into force of the Guidelines (2024-08-21)
+20.2 | o | SCH | organises education of secretaries and pedagogues on the proper application of these Guidelines | c: in cooperation with the ministry
+21 | d | GL | enter into force on the eighth day after publication in the canton's gazette | c: published on 2024-08-13 (7/24), in force 2024-08-21 | v: in_force_days_after_publication=8
