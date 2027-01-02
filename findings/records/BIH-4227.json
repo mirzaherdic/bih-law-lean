@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4227",
+  "title": "Leave of six days granted to a prisoner who lives far away: may be extended by the time for the journey (RS house rules for prison sentences 58/20 čl. 59 st. 2) vs up to six days in a year (RS law on the execution of sanctions čl. 141 st. 1 tač. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о кућном реду за издржавање казне затвора",
+      "gazette": "Službeni glasnik Republike Srpske 58/20",
+      "article": "čl. 59 st. 2",
+      "url": "https://kpzbanjaluka.net/paviljon/",
+      "quote": "Погодности које се користе ван круга установе, а које се одобравају на дане, у оправданим случајевима, могу се продужити за вријеме које је потребно за путовање затвореника од установе до мјеста у ком ће користити погодност."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 141 st. 1 tač. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "dopust do šest dana u toku jedne godine koji se dodjeljuje isključivo kao nagrada za dobro vladanje i ponašanje"
+    }
+  ],
+  "explanation": "Who: the prison director. Witness: a prisoner has the whole six days of leave and gets one more day for the journey. The house rules allow it; the law sets six days a year as the most. The same holds for the other benefits the law counts in days (čl. 141 st. 1 tač. 4, 5, 6). Doubt: the days may be read as days at the place of stay, without the journey; the law's words are 'slobodan izlaz van kruga Ustanove' for some of them, which starts at the gate, and 'dopust' for this one, which says less. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "found_in": "MH-2964",
+  "found_at": "2027-01-02"
+}

@@ -36159,6 +36159,187 @@
       "known": []
     },
     {
+      "id": "rs-kucni-red-52",
+      "title": "RS house rules for prison sentences čl. 52 st. 1, 2 and 4: pay of a working prisoner during sick leave, by its cause",
+      "module": "BihLaw.Discovery.RsKucniRed52",
+      "rules": 3,
+      "features": [
+        {
+          "field": "workRelated",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 52 st. 1 tač. 1"
+        },
+        {
+          "field": "selfInflicted",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 52 st. 4"
+        }
+      ],
+      "assignments": 4,
+      "exceptions": [
+        {
+          "rule": "čl. 52 st. 1 tač. 1",
+          "exception": "čl. 52 st. 4",
+          "when": {
+            "selfInflicted": true
+          },
+          "reading": "st. 4 takes self-inflicted injuries out of st. 1 and 2, which between them cover every sick leave; otherwise st. 4 would never decide a case"
+        },
+        {
+          "rule": "čl. 52 st. 2",
+          "exception": "čl. 52 st. 4",
+          "when": {
+            "selfInflicted": true
+          },
+          "reading": "st. 4 takes self-inflicted injuries out of st. 1 and 2, which between them cover every sick leave; otherwise st. 4 would never decide a case"
+        }
+      ],
+      "outside": [
+        {
+          "article": "čl. 52 st. 3",
+          "status": "not a case",
+          "why": "says how the average is taken for a prisoner who has worked less than three months, not what share is paid"
+        },
+        {
+          "article": "čl. 52 st. 5",
+          "status": "not a case",
+          "why": "pay during an escape and during solitary confinement, not sick leave"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        },
+        {
+          "name": "noexc",
+          "kind": "reading",
+          "overlaps": "found",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 52 st. 2",
+                "čl. 52 st. 4"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "workRelated": false,
+                  "selfInflicted": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "workRelated": false,
+                  "selfInflicted": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 3,
+                "features": {
+                  "workRelated": true,
+                  "selfInflicted": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            },
+            {
+              "pair": [
+                "čl. 52 st. 1 tač. 1",
+                "čl. 52 st. 4"
+              ],
+              "witness": {
+                "assignment": 3,
+                "features": {
+                  "workRelated": true,
+                  "selfInflicted": true
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "workRelated": true,
+                  "selfInflicted": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "workRelated": false,
+                  "selfInflicted": true
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [
+        {
+          "pair": [
+            "čl. 52 st. 2",
+            "čl. 52 st. 4"
+          ],
+          "witness": {
+            "assignment": 1,
+            "features": {
+              "workRelated": false,
+              "selfInflicted": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        },
+        {
+          "pair": [
+            "čl. 52 st. 1 tač. 1",
+            "čl. 52 st. 4"
+          ],
+          "witness": {
+            "assignment": 3,
+            "features": {
+              "workRelated": true,
+              "selfInflicted": true
+            },
+            "point": []
+          },
+          "verdict_without": "genuine"
+        }
+      ],
+      "known": []
+    },
+    {
       "id": "rs-kz-225",
       "title": "RS Krivični zakonik čl. 225 and 232: penalty bands by the value, gain, damage or tax",
       "module": "BihLaw.Discovery.RsKz225",
@@ -39111,7 +39292,14 @@
                   "scope": "intra_act"
                 }
               ],
-              "related": []
+              "related": [
+                {
+                  "id": "BIH-4224",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "law_vs_bylaw"
+                }
+              ]
             }
           ]
         }

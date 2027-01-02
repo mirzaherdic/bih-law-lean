@@ -1,0 +1,187 @@
+{
+ "issue": "MH-2964",
+ "kind": "sweep",
+ "title": "RS house rules for prison sentences (58/20) and for the correctional home for juveniles (31/12), within themselves and against the laws they carry out",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora",
+   "fingerprint": "908c3882a412b3509f527e8efa3289c1b7ed5d4a0913e06627a219ee55a8a8fe",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/pravilnik-o-kucnom-redu-za-izvrsenje-vaspitne-mjere-upucivanja-u-vaspitno-popravni-dom",
+   "fingerprint": "011c6783fc8b1a57d0dec292558e04a581ee4cd05ad6b89bdf3d3f81ebd571bb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "Both rulebooks read whole, within themselves and against the articles of the execution law, the law on juveniles, the RS Constitution and the European Convention listed in the leads file. The criminal code and the law on infectious diseases were searched by word, and the paragraphs found were read. Not compared, as not in corpus/: the rulebooks on discipline (101/10, 67/19) and on classification (59/19). Every dropped pair has its reason in the leads file.",
+    "findings": [
+     "BIH-4204",
+     "BIH-4205",
+     "BIH-4206",
+     "BIH-4207",
+     "BIH-4208",
+     "BIH-4209",
+     "BIH-4210",
+     "BIH-4211",
+     "BIH-4212",
+     "BIH-4213",
+     "BIH-4214",
+     "BIH-4215",
+     "BIH-4216",
+     "BIH-4217",
+     "BIH-4218",
+     "BIH-4219",
+     "BIH-4220",
+     "BIH-4221",
+     "BIH-4222",
+     "BIH-4223",
+     "BIH-4224",
+     "BIH-4225",
+     "BIH-4226",
+     "BIH-4227"
+    ],
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20 čl. 52 st. 1, 2, 4"
+    ],
+    "note": "Pay during sick leave by its cause. No gap. The two collisions of st. 4 with st. 1 and 2 disappear once st. 4 is read as their exception, which is an inference (variant noexc shows them).",
+    "evidence": [
+     "scripts/discovery/schedules/rs-kucni-red-52.json",
+     "BihLaw/Discovery/RsKucniRed52.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-kucni-red-52"
+    ],
+    "acts": [
+     "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons of a rulebook with a law",
+     "58/20 čl. 47, 48",
+     "31/12 čl. 105, 109"
+    ],
+    "note": "One schedule takes one act. The job categories and the groups turn on open terms and on the head's choice. Compared by hand (leads file)."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "58/20 čl. 23, 32, 42, 56, 58, 59",
+     "31/12 čl. 45, 71, 109, 110, 113"
+    ],
+    "note": "Hours, days and shares that are added up, computed from the sentence or compared with a law. Compared by hand; the differences are candidates or dropped pairs in the leads file."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "Read for conditions that exclude each other. Looked at closely: 58/20 čl. 52 st. 4 (an exception to st. 1 and 2, so not empty) and 58/20 čl. 49 and 51 (a slip in the formula, recorded as the conflict BIH-4223).",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "Looked at closely: the longest time between meals (58/20 čl. 6, 36; 31/12 čl. 22, 45), which would fail at night if it did not speak of the meals of one day; and the three months' notice before release (31/12 čl. 113).",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "2 definitions, 8 short names, no circle and no term defined twice.",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora corpus/rs/pravilnik-o-kucnom-redu-za-izvrsenje-vaspitne-mjere-upucivanja-u-vaspitno-popravni-dom"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "Looked at closely: 58/20 čl. 42 st. 4 and 5 (less than a year of work), 58/20 čl. 47 and 48 (no coefficient for a job of the third category with higher education), 31/12 čl. 96 st. 4 (damage up to 300 KM). Each has an outcome or no case (leads file).",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "58/20, all articles",
+     "31/12, all articles"
+    ],
+    "note": "Both rulebooks have one version. The execution law was compared as amended by 55/23 and 29/26 and the law on juveniles as amended by 61/13 and 68/20; where the law's rule is later than the rulebook, the finding says so (BIH-4218: E čl. 98 st. 4).",
+    "whole_act": true,
+    "evidence": [
+     "documentation/leads/mh-2964-rs-house-rules.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "note": "No quotas or shares of one whole."
+   }
+  ]
+ }
+}

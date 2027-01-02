@@ -64,7 +64,7 @@ Acts: `rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora` (P, 58/20), `rs/
   - P čl. 41 st. 4 (two hours a day of unpaid work beside working hours), čl. 45 st. 1 (base of at least 20% of the lowest wage) and čl. 52 beside the law's rules on work and pay.
   - P čl. 58: no benefits outside for a prisoner who has not agreed to work, beside the law's conditions for benefits.
 - **BIH-3677**: J čl. 48, 51, 75, 103 and 110 were read for it; what they show is in its explanation.
-- **Norms** (MH-2963): P 234, J 398, no unit unread; written in `scripts/corpus/rs_house_rules_norms.txt` and built by the script of that name. Candidate search: MH-2964. The three passages of P without a label are cited by their article (`#cl-13`, `#cl-58`) or, in čl. 47, with item 1).
+- **Norms** (MH-2963): P 234, J 398, no unit unread; written in `scripts/corpus/rs_house_rules_norms.txt` and built by the script of that name. Candidate search: MH-2964 (`documentation/leads/mh-2964-rs-house-rules.md`: what became of each lead below and above). The three passages of P without a label are cited by their article (`#cl-13`, `#cl-58`) or, in čl. 47, with item 1).
   In J a place where the page lost a number has no value for it, its condition says so and the quote leaves it out.
 - **More leads, seen when extracting, not searched or decided:**
   - P čl. 32 st. 2 gives a prisoner in solitary confinement at least one hour a day in the fresh air; the execution law's čl. 164 st. 2 'najmanje do dva sata', its čl. 137 st. 5 at least two hours for prisoners in closed rooms;

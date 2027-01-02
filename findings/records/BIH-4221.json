@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4221",
+  "title": "Time in the open air of a prisoner in solitary confinement: one hour a day is enough (RS house rules for prison sentences 58/20 čl. 32 st. 2) vs two hours a day (RS law on the execution of sanctions čl. 164 st. 2, čl. 137 st. 5)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о кућном реду за издржавање казне затвора",
+      "gazette": "Službeni glasnik Republike Srpske 58/20",
+      "article": "čl. 32 st. 2",
+      "url": "https://kpzbanjaluka.net/paviljon/",
+      "quote": "Затвореницима који издржавају дисциплинску казну упућивања у самицу или мјеру усамљења омогућује се шетња и боравак на свјежем ваздуху у кругу установе на посебно одређеном мјесту, уз обавезан надзор припадника службе обезбјеђења установе и траје најмање један час дневно."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 164 st. 2",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Za vrijeme izvršenja disciplinske kazne upućivanja u samicu, zatvoreniku se obezbjeđuje boravak na svježem vazduhu van zatvorenih prostorija, u trajanju najmanje do dva sata dnevno."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 137 st. 5",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Zatvorenicima koji borave ili rade u zatvorenom prostoru omogućava se boravak na otvorenom prostoru u trajanju od najmanje dva sata dnevno."
+    }
+  ],
+  "explanation": "Who: the prison. Witness: a prisoner in solitary confinement is taken out for one hour a day and no longer. The house rules are content with that; the law asks for two hours for everyone kept indoors (čl. 137 st. 5) and speaks of two hours for solitary confinement (čl. 164 st. 2). Doubts: (1) both are minimums, and a prison that gives two hours keeps both; the pair collides only if čl. 32 st. 2 is read as allowing the prison to stop at one hour, which is what setting a lower minimum for these prisoners does in practice. If it only adds a duty, the finding is to be rejected; (2) 'najmanje do dva sata' is unclear and may be an upper limit; then čl. 164 st. 2 would be the special rule that displaces čl. 137 st. 5, and one hour would do. Isolation (usamljenje), which čl. 32 st. 2 also covers, has no rule of its own in the law, so there čl. 137 st. 5 stands alone. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "found_in": "MH-2964",
+  "found_at": "2027-01-02"
+}

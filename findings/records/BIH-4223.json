@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4223",
+  "title": "Monthly pay of a prisoner graded excellent or very good: the base increased by 10% or 5% (RS house rules for prison sentences 58/20 čl. 49) vs the product multiplied by that percentage, a tenth or a twentieth of it (čl. 51)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о кућном реду за издржавање казне затвора",
+      "gazette": "Službeni glasnik Republike Srpske 58/20",
+      "article": "čl. 49",
+      "url": "https://kpzbanjaluka.net/paviljon/",
+      "quote": "накнада затвореницима утврђује се процентом увећања основице за обрачун према оцјени рада (радној оцјени) коју је затвореник добио за мјесец за који се утврђује накнада за рад"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о кућном реду за издржавање казне затвора",
+      "gazette": "Službeni glasnik Republike Srpske 58/20",
+      "article": "čl. 51",
+      "url": "https://kpzbanjaluka.net/paviljon/",
+      "quote": "МН = О/ФС • ЕР • К • ПРО … ПРО – проценат по основу радне оцјене према члану 49. овог правилника"
+    }
+  ],
+  "explanation": "Who: the prison, when it works out the pay. Witness: a prisoner works full hours on a job with coefficient 1 and is graded excellent. By čl. 49 the base is increased by 10%, so the pay is 1.10 of the base; by the formula of čl. 51 the base is multiplied by PRO, 'the percentage under čl. 49', which is 10%, so the pay is 0.10 of it. A grade below very good has no percentage in čl. 49, so the formula gives no result for it. Doubt: PRO is surely meant as the increase factor (110%, 105%, and 100% for other grades); on that reading nothing collides, and this is a slip in the formula. The act does not say so. A lawyer may well prefer to reject it as a slip. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read.",
+  "found_in": "MH-2964",
+  "found_at": "2027-01-02"
+}

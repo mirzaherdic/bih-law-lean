@@ -1,0 +1,145 @@
+{
+ "act_dir": "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora",
+ "act": "Правилник о кућном реду за издржавање казне затвора",
+ "jurisdiction": "rs",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik Republike Srpske 58/20",
+ "version": "58/20, as the site of the prison in Banja Luka reprints it",
+ "id": "rs-kucni-red-52",
+ "module": "RsKucniRed52",
+ "title": "RS house rules for prison sentences čl. 52 st. 1, 2 and 4: pay of a working prisoner during sick leave, by its cause",
+ "situation": {
+  "name": "SickLeave52",
+  "doc": "The sick leave of a prisoner who works, by whether an injury at work or an occupational disease caused it and whether the prisoner injured themself."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "workRelated",
+   "kind": "bool",
+   "name": "the sick leave follows an injury at work or an occupational disease (st. 1 item 1)",
+   "evidence": {
+    "article": "čl. 52 st. 1 tač. 1",
+    "quote": "за вријеме боловања усљед повреде на раду или професионалног обољења стеченог у установи"
+   }
+  },
+  {
+   "field": "selfInflicted",
+   "kind": "bool",
+   "name": "the prisoner is on sick leave for an injury the prisoner caused to themself (st. 4)",
+   "evidence": {
+    "article": "čl. 52 st. 4",
+    "quote": "због самоповређивања"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "SickPay52",
+  "doc": "the pay during the sick leave, as a share of the average monthly pay of the last three months",
+  "values": [
+   {
+    "ctor": "p100",
+    "label": "100%"
+   },
+   {
+    "ctor": "p80",
+    "label": "80%"
+   },
+   {
+    "ctor": "nothing",
+    "label": "не остварује право на накнаду"
+   }
+  ]
+ },
+ "domain": {
+  "when": [],
+  "doc": "every sick leave of a working prisoner: st. 2 takes every one that st. 1 does not",
+  "evidence": {
+   "article": "čl. 52 st. 2",
+   "quote": "За боловање настало у околностима које нису предвиђене ставом 1. овог члана"
+  }
+ },
+ "rules": [
+  {
+   "cite": "čl. 52 st. 1 tač. 1",
+   "norm": "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora#cl-52-1-t1",
+   "given": [
+    [
+     "workRelated",
+     true,
+     "за вријеме боловања усљед повреде на раду или професионалног обољења стеченог у установи"
+    ]
+   ],
+   "when": [],
+   "out": "p100",
+   "evidence": "за вријеме боловања усљед повреде на раду или професионалног обољења стеченог у установи",
+   "unless": [
+    {
+     "field": "selfInflicted",
+     "is": true,
+     "cite": "čl. 52 st. 4",
+     "words": "Затвореник не остварује право на накнаду за вријеме боловања на којем се налази због самоповређивања",
+     "reading": "st. 4 takes self-inflicted injuries out of st. 1 and 2, which between them cover every sick leave; otherwise st. 4 would never decide a case"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 52 st. 2",
+   "norm": "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora#cl-52-2",
+   "given": [
+    [
+     "workRelated",
+     false,
+     "које нису предвиђене ставом 1. овог члана"
+    ]
+   ],
+   "when": [],
+   "out": "p80",
+   "evidence": "За боловање настало у околностима које нису предвиђене ставом 1. овог члана затворенику припада накнада у висини од 80% од просјечно остварене мјесечне накнаде у посљедња три мјесеца рада у установи.",
+   "unless": [
+    {
+     "field": "selfInflicted",
+     "is": true,
+     "cite": "čl. 52 st. 4",
+     "words": "Затвореник не остварује право на накнаду за вријеме боловања на којем се налази због самоповређивања",
+     "reading": "st. 4 takes self-inflicted injuries out of st. 1 and 2, which between them cover every sick leave; otherwise st. 4 would never decide a case"
+    }
+   ]
+  },
+  {
+   "cite": "čl. 52 st. 4",
+   "norm": "rs/pravilnik-o-kucnom-redu-za-izdrzavanje-kazne-zatvora#cl-52-4",
+   "given": [
+    [
+     "selfInflicted",
+     true,
+     "због самоповређивања"
+    ]
+   ],
+   "when": [],
+   "out": "nothing",
+   "evidence": "Затвореник не остварује право на накнаду за вријеме боловања на којем се налази због самоповређивања."
+  }
+ ],
+ "readings": [
+  "st. 4 takes self-inflicted injuries out of both paragraphs before it: every case of st. 4 would otherwise be a case of st. 1 or 2, and the rule would never apply. An inference: the article has no 'osim'. The variant `noexc` shows the two raw collisions without it.",
+  "The law on the execution of sanctions čl. 118 st. 2 makes the same exception ('osim u slučaju samopovređivanja')."
+ ],
+ "outside": [
+  {
+   "article": "čl. 52 st. 3",
+   "quote": "као просјек узима се накнада за рад остварена у посљедњем мјесецу рада у установи",
+   "status": "not a case",
+   "why": "says how the average is taken for a prisoner who has worked less than three months, not what share is paid"
+  },
+  {
+   "article": "čl. 52 st. 5",
+   "quote": "који издржавају дисциплинску казну упућивања у самицу",
+   "status": "not a case",
+   "why": "pay during an escape and during solitary confinement, not sick leave"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4217",
+  "title": "All visits to prisoners during an epidemic: the director may forbid them for as long as it lasts (RS house rules for prison sentences 58/20 čl. 18 st. 1) vs a right to two family visits a month, and no limit that a law does not provide (RS law on the execution of sanctions čl. 97 st. 1, čl. 3 st. 3)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Правилник о кућном реду за издржавање казне затвора",
+      "gazette": "Službeni glasnik Republike Srpske 58/20",
+      "article": "čl. 18 st. 1",
+      "url": "https://kpzbanjaluka.net/paviljon/",
+      "quote": "У случају појаве епидемије или из безбједносних разлога, директор установе може привремено да забрани посјете док трају разлози који су довели до такве забране."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 97 st. 1",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Zatvorenici imaju pravo da primaju posjetu članova uže porodice dva puta u toku mjeseca"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o izvršenju krivičnih i prekršajnih sankcija Republike Srpske",
+      "gazette": "Službeni glasnik Republike Srpske 63/18, 55/23, 29/26",
+      "article": "čl. 3 st. 3",
+      "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon%20o%20izvrsenju%20krivicnih%20sankcija_la.zip",
+      "quote": "Licima iz stava 2. ovog člana neće biti nametnuto nijedno ograničenje koje nije predviđeno zakonom"
+    }
+  ],
+  "explanation": "Who: the prison director. Witness: an epidemic breaks out, no health authority has ordered measures on visits, and the director forbids all visits for two months. The house rules allow it. The law gives two family visits a month and forbids limits not provided by law; the limit it does provide, čl. 96 st. 4, is for reasons of security only, and the house rules name the epidemic beside the security reasons, not among them. Doubts: (1) an epidemic in a prison may be a reason of security in the sense of čl. 96 st. 4; then the ban has its ground in the law and nothing collides; (2) čl. 97 st. 6 leaves the time and manner of visits to the house rules; a ban for months is more than that; (3) measures ordered under the law on infectious diseases (čl. 43, 44) would be a ground of their own. The ban for security is not at issue. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "found_in": "MH-2964",
+  "found_at": "2027-01-02"
+}
