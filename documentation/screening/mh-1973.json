@@ -1,0 +1,131 @@
+{
+ "issue": "MH-1973",
+ "kind": "sweep",
+ "title": "Certify MH-1973, FBiH environmental law batch 1: one pair found while deciding BIH-2734, the closing of a plant (the search of the law is MH-1640)",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "fbih/zakon-o-zastiti-okolisa",
+   "fingerprint": "f56493a0c5f105e1bb409be2537e87514c573c54e9e251f64fe92bdf5ab1e415",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "The two fines for not reporting that a plant closes, read with the duties they name when BIH-2734 was decided. Nothing else of the law was searched again here.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ],
+    "findings": [
+     "BIH-4596"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "The conditions are yes/no facts, but the result turns on whether there is one misdemeanour and which rule is special, which the search does not decide. Formalized by hand in BihLaw/Findings/Bih4596.lean.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "No amounts or periods among the conditions; the two ranges are compared in the Lean module.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "The conditions of each provision read together: each can be met. Čl. 141 st. 5 cites čl. 95 for the duty of čl. 96, a wrong reference.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "The notice can be given when the plant stops, and one notice meets both duties.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "Operater, pogoni i postrojenja and opasna supstanca are each defined once (čl. 4); closing and stopping are not defined.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "Penal provisions have no express domain that every case must fall in.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "Provisions of one act, unamended, in force together.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "ZZO čl. 96 st. 1, 104 st. 3, 141 st. 5, 142 st. 1 tač. b, st. 3"
+    ],
+    "note": "No duties on parts of one whole.",
+    "evidence": [
+     "documentation/leads/mh-1640-environment-search.md"
+    ]
+   }
+  ]
+ }
+}

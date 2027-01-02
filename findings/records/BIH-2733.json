@@ -25,7 +25,19 @@
       "quote": "Federalno i kantonalno ministarstvo na zahtjev javnosti, u roku od 15 dana, dostavlja informacije o okolišu ili ih čini javno dostupnim putem internet stranice ministarstva o čemu podnosioca zahtjeva obavještava u pisanom obliku."
     }
   ],
-  "explanation": "Who: the federal or a cantonal ministry asked for environmental information. Witness: a resident asks for all emission reports of a steelworks for ten years; the ministry extends the time because of the volume and gives them on the 25th day. Čl. 38 st. 3 allows that; čl. 41 st. 1 sets 15 days with no exception. Doubts: (1) čl. 38 st. 3 and 4 are detailed rules on the time, and čl. 41 may only repeat the basic one, so that the extension applies to it too (main objection); (2) čl. 41 st. 2 lists the information it means (the proposed activity, the study), so it can be read as the special rule for a file in a procedure; then the overlap is a complex request for such a file, and čl. 41 governs it as the narrower rule.",
+  "explanation": "Who: the federal or a cantonal ministry asked for environmental information. Witness: a resident asks for all emission reports of a steelworks for ten years; the ministry extends the time because of the volume and gives them on the 25th day. Čl. 38 st. 3 allows that; čl. 41 st. 1 sets 15 days with no exception. Doubts: (1) čl. 38 st. 3 and 4 are detailed rules on the time, and čl. 41 may only repeat the basic one, so that the extension applies to it too (main objection); (2) čl. 41 st. 2 lists the information it means (the proposed activity, the study), so it can be read as the special rule for a file in a procedure; then the overlap is a complex request for such a file, and čl. 41 governs it as the narrower rule. Formalized and proved in MH-1973 (BihLaw.Findings.Bih2733.conflict : GenuineConflict), if the body determines that the request is complex (open term); the theorem also takes that the same request to another body would be complex and that a request for one report is not. The extension and čl. 41 st. 1 cross: other bodies of čl. 38 st. 1 have the extension and no čl. 41, and a simple request to a ministry has čl. 41 and no extension. Readings not taken, proved as controls: čl. 38 st. 3 compared whole, when čl. 41 is the narrower rule and a ministry has no extension (settled_if_whole); čl. 41 as a repetition of the basic time, which the extension then reaches (no_collision_if_repeated), for which speaks that čl. 38 st. 1 names the ministries first; čl. 41 as a rule on the file of a proposed activity only (apart_if_file_only), when the overlap is a complex request for such a file. No words of the act decide. Text: the law as adopted, from the Parliament's PDF, not compared with the gazette.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2733",
+    "theorem": "BihLaw.Findings.Bih2733.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "sadržaj i složenost datih informacija opravdava produženje ovoga roka",
+      "article": "čl. 38 st. 3",
+      "decided_by": "the body that holds the information; on a remedy, the second-instance body or the court (čl. 42 st. 2)",
+      "why": "the law gives no measure of content or complexity"
+    }
+  ]
 }

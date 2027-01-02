@@ -290,6 +290,14 @@ Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939
 - **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
 - **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.
 
+## One act with a strict and a mild answer to one failure
+
+FBiH environmental law (15/21; MH-1973, BIH-2731 to 2733, proved once). Each turns on what is compared, and no words decide: prove the readings; without words that decide, the finding stays a `candidate`.
+
+- **'Odbaciti' against 'odbiti' for an application not completed in time**: where the second article adds another ground (inaccurate data), compare the grounds one by one; compared whole, the dismissal is the special rule. Unlike BIH-3904 and 3924, where one list is narrower.
+- **Amend a permit, or end it, for one breach**: see whether 'prestane da ispunjava' means every breach (then the rule on the one breach is special) or a lasting one (then the conditions cross).
+- **A time with an extension in one article, without it in another**: the extension compared alone crosses with the rule for some bodies; the whole rule on time is the wider one. Prove too the second article as a repetition of the basic time.
+
 ## Words that take a class out of a right
 
 Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)

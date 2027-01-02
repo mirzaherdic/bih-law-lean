@@ -192,6 +192,8 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   decide. Prove all three; the finding stays a `candidate`, also after a cross-check. ŽP's definition of a fight 'uz pomoć pogodnih predmeta' and the higher range for insolence in Kanton 10 are signs, no clause.
 - **A fine on 'imalac' beside one on 'pravno lice' in the state animal welfare law** (čl. 41, 42; MH-2011, BIH-2845, proved once): the definition puts legal persons under both. Whether čl. 41 still means individuals, no words decide: prove both; the finding stays a
   `candidate`, also after a cross-check.
+- **Two duties to report beside one change** (FBiH environmental law čl. 141, 142; MH-1973): a notice of the change planned, for the permit, and one of the state changed, for the danger of an accident, are two rules, each broken alone (BIH-2734, rejected). Two
+  notices that both follow the same fact, to the same body (the closing of a plant, BIH-4596, proved once), are read as one. Inferences: prove the other number of misdemeanours as a control.
 - Čl. 19 lets a fine go below the minimum in mitigating circumstances: use a witness without them, or one above a ceiling.
 - **Fines of state acts** (state Zakon o prekršajima, 41/07 to 65/20; MH-1466): the same tests. Čl. 21 has the rule of čl. 24 and binds the courts of both
   entities and Brčko (čl. 8 st. 2). All state fines come from laws of BiH or decisions of the Council of Ministers (čl. 4), so two state laws are 'two laws of

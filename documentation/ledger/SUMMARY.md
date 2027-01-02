@@ -14,13 +14,13 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | semantic | 21 | 618 | 570 | 315 | 4 | 0 | 2 | 593 | 1524 |
 | finite_case | 14 | 618 | 634 | 253 | 47 | 156 | 357 | 44 | 1519 |
-| threshold_grid | 27 | 618 | 643 | 259 | 69 | 236 | 248 | 23 | 1547 |
+| threshold_grid | 27 | 618 | 643 | 258 | 69 | 236 | 249 | 23 | 1546 |
 | dead_rule | 19 | 618 | 531 | 292 | 0 | 0 | 7 | 656 | 1460 |
 | impossible_duty | 20 | 618 | 525 | 309 | 0 | 0 | 8 | 643 | 1472 |
-| definition_defect | 17 | 0 | 1153 | 119 | 0 | 0 | 121 | 713 | 1289 |
-| gap | 20 | 618 | 534 | 390 | 0 | 0 | 16 | 545 | 1562 |
-| temporal_scope | 21 | 618 | 527 | 471 | 3 | 0 | 47 | 436 | 1637 |
-| joint_compliance | 12 | 618 | 639 | 85 | 24 | 51 | 685 | 9 | 1354 |
+| definition_defect | 17 | 0 | 1153 | 119 | 0 | 0 | 122 | 712 | 1289 |
+| gap | 20 | 618 | 534 | 390 | 0 | 0 | 17 | 544 | 1562 |
+| temporal_scope | 21 | 618 | 527 | 471 | 3 | 0 | 48 | 435 | 1637 |
+| joint_compliance | 12 | 618 | 639 | 84 | 24 | 51 | 686 | 9 | 1353 |
 | amendment_regression | 3 | 0 | 592 | 2 | 0 | 174 | 1247 | 105 | 597 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 | health | 17 | 872 | 334 | 131 | 8 | 40 | 207 | 271 | 1354 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 24 | 115 | 77 | 0 | 8 | 40 | 58 | 224 |
-| other | 93 | 2520 | 3103 | 1113 | 74 | 301 | 1533 | 2233 | 6829 |
+| other | 93 | 2520 | 3103 | 1111 | 74 | 301 | 1538 | 2230 | 6827 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -58,7 +58,7 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 | canton-unsko-sanski | 0 | 320 | 157 | 92 | 7 | 21 | 123 | 150 | 569 |
 | canton-zapadnohercegovacki | 19 | 352 | 331 | 96 | 7 | 43 | 179 | 213 | 798 |
 | canton-zenicko-dobojski | 3 | 376 | 340 | 50 | 10 | 21 | 130 | 160 | 769 |
-| fbih | 60 | 872 | 1082 | 575 | 19 | 132 | 558 | 792 | 2589 |
+| fbih | 60 | 872 | 1082 | 573 | 19 | 132 | 563 | 789 | 2587 |
 | rs | 14 | 712 | 1201 | 542 | 11 | 77 | 307 | 376 | 2469 |
 | state | 53 | 336 | 1422 | 525 | 8 | 134 | 596 | 796 | 2336 |
 
@@ -689,7 +689,7 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 | `fbih/zakon-o-zastiti-od-buke` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
 | `fbih/zakon-o-zastiti-od-klevete-federacije-bosne-i-hercegovine` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-od-pozara-i-vatrogastvu` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
-| `fbih/zakon-o-zastiti-okolisa` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
+| `fbih/zakon-o-zastiti-okolisa` | searched | partial | not_applicable | searched | searched | not_applicable | not_applicable | not_applicable | not_applicable | not_applicable |
 | `fbih/zakon-o-zastiti-osoba-sa-dusevnim-smetnjama` | searched | searched | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-prirode` | searched | partial | partial | searched | searched | searched | searched | searched | not_applicable | pending |
 | `fbih/zakon-o-zastiti-zraka` | searched | partial | partial | searched | searched | searched | searched | searched | partial | not_applicable |
@@ -1261,6 +1261,7 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 - `documentation/screening/mh-194.json (MH-194)`
 - `documentation/screening/mh-1947.json (MH-1947)`
 - `documentation/screening/mh-1970.json (MH-1970)`
+- `documentation/screening/mh-1973.json (MH-1973)`
 - `documentation/screening/mh-198.json (MH-198)`
 - `documentation/screening/mh-1995.json (MH-1995)`
 - `documentation/screening/mh-1999.json (MH-1999)`
@@ -1523,4 +1524,4 @@ Acts: 2123 (1505 with extracted norms). Techniques: 10. Pairs: 21230.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3969.
+Findings named by `searched` entries (new or related): 3970.

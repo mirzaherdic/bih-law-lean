@@ -3,7 +3,7 @@
   "title": "Not reporting a change in the operation of a plant with dangerous substances: fine of 20,000 to 200,000 KM (FBiH Zakon o zaštiti okoliša čl. 141 st. 1 tač. g, čl. 95) vs 5,000 to 15,000 KM (čl. 142 st. 1 tač. b, čl. 104 st. 3)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: the court or body that fines a company. Witness: a chemical plant with a federal environmental permit and dangerous substances above the thresholds of čl. 102 changes its process so that the danger of a major accident grows, and tells the Federal Ministry nothing. Čl. 141 st. 1 tač. g allows no fine below 20,000 KM, čl. 142 st. 1 tač. b none above 15,000 KM; no amount keeps both. The more dangerous case has the lighter fine. The bands for the responsible person do overlap (1,000 to 20,000, čl. 141 st. 3; 1,000 to 1,500, čl. 142 st. 3). For the closing of a plant they do not: 5,000 to 15,000 KM (čl. 141 st. 5, also citing čl. 95) against 1,000 to 1,500 KM. Doubts: (1) čl. 104 st. 3 concerns plants with dangerous substances and may be the special rule for them, which settles it for the lighter fine (main objection); against it, čl. 95 is limited to a permit in force and to planned changes, čl. 104 is not, so neither set of cases contains the other; (2) two notices with two aims may be two offences, each fined by itself.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2734",
+    "theorem": "BihLaw.Findings.Bih2734.not_genuine"
+  },
+  "rejected_reason": "Two duties to report, so two misdemeanours, each with its own fine; proved in Lean (MH-1973): BihLaw.Findings.Bih2734.not_genuine. Čl. 141 st. 1 tač. g names čl. 95: the operator reports a change it plans, with the design, so that the ministry can decide whether a new permit is needed. Čl. 142 st. 1 tač. b names čl. 104 st. 3: the operator reports the changed state of a plant with dangerous substances, for the danger of a major accident. Each can be broken alone: the plan reported and the change made not (only_state), the change reported only once it is made (only_plan). Points that punish breaches of different rules are two misdemeanours, though by one act (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'); a fine is fixed for each (FBiH Zakon o prekršajima čl. 24 st. 1) and each range bounds its own (no_collision). An inference from the two articles: no words say how many misdemeanours there are. The reading not taken, proved as a control: as one misdemeanour the conditions cross and the conflict is genuine (genuine_if_one), unless čl. 104 st. 3 is only the form the duty of čl. 95 takes in such plants, when it is the narrower rule and prevails (settled_if_one_and_within). The closing of a plant, where both notices follow the same fact, is BIH-4596."
 }

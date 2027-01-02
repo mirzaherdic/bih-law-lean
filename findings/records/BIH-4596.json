@@ -1,0 +1,62 @@
+{
+  "id": "BIH-4596",
+  "title": "Not reporting the permanent closing of a plant with dangerous substances: fine of the responsible person of 5,000 to 15,000 KM (FBiH Zakon o zaštiti okoliša čl. 141 st. 5, čl. 96 st. 1) vs 1,000 to 1,500 KM (čl. 142 st. 3, st. 1 tač. b, čl. 104 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "article": "čl. 141 st. 5",
+      "quote": "Posebno će se za prekršaj kazniti odgovorno lice kaznom od 5.000,00 KM do 15.000,00 KM ukoliko ne obavijesti Federalno ministarstvo o prestanku rada postrojenja (član 95.)."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "article": "čl. 96 st. 1",
+      "quote": "Kada pogon i postrojenje koje posjeduje okolinsku dozvolu prestane sa radom, operater je dužan da o tome obavijesti nadležno ministarstvo u pisanoj formi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "article": "čl. 142 st. 3",
+      "quote": "Za prekršaje iz stava (1) ovoga člana kaznit će se i odgovorno lice u pravnom licu novčanom kaznom od 1.000,00 KM do 1.500,00 KM."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "article": "čl. 142 st. 1",
+      "quote": "ne postupi u skladu sa odredbom člana 104. stav (3) ovoga Zakona;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti okoliša",
+      "gazette": "Službene novine Federacije BiH 15/21",
+      "url": "https://parlamentfbih.gov.ba/v2/userfiles/file/Usvojeni%20materijali_2020/Zakon%20o%20zastiti%20okolisa%20%20bosanski%20jezik.pdf",
+      "article": "čl. 104 st. 3",
+      "quote": "trajnog zatvaranja postrojenja, operater obavještava Federalno ministarstvo o promjeni stanja."
+    }
+  ],
+  "explanation": "Who: the court or body that fines the responsible person of a company. Witness: a chemical plant with a federal environmental permit and dangerous substances above the quantities of čl. 102 is closed for good, and nobody tells the Federal Ministry. Čl. 141 st. 5 allows no fine below 5,000 KM, čl. 142 st. 3 none above 1,500 KM. The company itself has only the fine of čl. 142 st. 1. Formalized and proved in MH-1973 (BihLaw.Findings.Bih4596.conflict : GenuineConflict); split off from BIH-2734, where it was only mentioned. One act, and the conditions cross: čl. 96 needs a permit and covers every stop, čl. 104 st. 3 needs the dangerous substances and a permanent closing and also covers stores and plants without a permit. Čl. 141 st. 5 cites čl. 95, which has no duty about stopping; read as a slip for čl. 96, since the item names the duty in words. Doubts, each proved as a control: (1) one misdemeanour or two: read as one, since both duties arise when the plant stops, for the same operator, towards the same ministry, about the same fact; as two, each range bounds its own fine (no_collision_if_two); (2) if čl. 141 st. 5 is taken on its words, without the permit of čl. 96, čl. 142 is the narrower rule and the lighter range applies (settled_if_permit_not_needed); (3) the sentence of čl. 104 st. 3 is badly built and may speak of changes that raise the danger of a closing, not of a closing (apart_if_only_danger_of_closing). Mitigation (Zakon o prekršajima čl. 19) is left out of the witness. Text: the law as adopted, from the Parliament's PDF, not compared with the gazette.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4596",
+    "theorem": "BihLaw.Findings.Bih4596.conflict"
+  },
+  "found_in": "MH-1973",
+  "found_at": "2027-01-02"
+}
