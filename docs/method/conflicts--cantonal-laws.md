@@ -138,6 +138,15 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal decree that leaves one of two ways a federal law gives every legal person** (own guards or an agency, FBiH 78/08 čl. 37 st. 1; MH-3543, BIH-4044, proved once): take a school whose founder is not the canton, so that the founder's direction
   decides nothing. Prove as a control that nothing collides if the decree regulates only whoever chose that way.
 
+### Norms for higher education in Kanton Sarajevo
+
+41/26, decided in MH-3643. No words decide either pair: prove the readings; without words that decide, the finding stays a `candidate`.
+
+- **A limit for one teacher at the end of a paragraph on several groups taught together** (čl. 7 st. 5, 6; BIH-4102, proved once): it may speak of every exercise, or only of joined groups. Prove too the special number put in the table's place, and the
+  permission compared for one teacher alone, where it is the narrower rule.
+- **A definition that names a class of persons** ('sistem edukacije samofinansirajućih studenata', the law čl. 3 tač. lll; BIH-4103, proved once): it may limit who takes part, or only give a meaning. Look for an article that uses the term to
+  regulate access or payment. A bylaw's 'ako za to postoje uslovi' is an `OpenTerm`.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

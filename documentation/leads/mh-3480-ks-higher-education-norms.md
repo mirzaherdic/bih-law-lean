@@ -11,6 +11,8 @@ The two findings are listed in `documentation/screening/mh-3480.json`.
 1. N čl. 7 st. 5 (groups of 50 in the social sciences) against čl. 7 st. 6 (one teacher: no more than the table's number, 25). Open: whether the last sentence of st. 6 only speaks of several groups taught together.
 2. N čl. 8 st. 5 (students move to distance study without additional conditions) against ZVO čl. 3 tač. lll (distance study is for self-financing students). Open: whether a definition forbids anything.
 
+Both were proved once in MH-3643 and stay candidates: no words decide either question, and both readings are proved (`BihLaw/Findings/Bih4102.lean`, `Bih4103.lean`).
+
 ## Dropped, with the reason
 
 - **Entry into force before publication** (adopted and in force 1. 10. 2026, published 15. 10. 2026). The cantonal Constitution čl. 21 st. 3 keeps 'propisi' from entering into force before they are published, but st. 1 of that

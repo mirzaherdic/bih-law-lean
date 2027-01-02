@@ -34,7 +34,19 @@
       "quote": "\"studij na daljinu\" znači formalizovan sistem edukacije samofinansirajućih studenata"
     }
   ],
-  "explanation": "Who: a student of a public higher education institution whose tuition is paid from the cantonal budget (Zakon o visokom obrazovanju čl. 32 st. 2) and who wants to move to, or enrol in, a distance study programme. The Norms let students move from one form of study to the other without additional conditions (čl. 8 st. 5) and want enrolment in distance study under the same conditions as in traditional programmes (čl. 9 st. 1). The law defines distance study as an education system of self-financing students, so the budget-financed student could be in it only by becoming self-financing, a condition the Norms exclude. The Norms also widen the case: under čl. 8 st. 4 every programme with at least a third of its hours online is distance study. Priority: the Norms carry out the law (čl. 172a) and stand below it, which names the norm to apply and does not cure the bylaw. Doubts, which is why this is a candidate: (1) the law's words stand in a definition, not in a rule on who may enrol or pay, so whether they forbid budget-financed distance students is a reading; (2) 'ako za to postoje uslovi' in čl. 8 st. 5 may leave room for the law's condition; (3) 'uslovi' of enrolment in čl. 9 st. 1 may mean entry qualifications and not who pays, and 'treba' is weaker than a duty; (4) the law leaves details of distance study to the institution's statute, which is not in the corpus.",
+  "explanation": "Who: a student of a public higher education institution whose tuition is paid from the cantonal budget (Zakon o visokom obrazovanju čl. 32 st. 2) and who wants to move to distance study in the academic year 2026/27. The Norms treat distance study as the traditional form and let students move from one to the other without additional conditions, if the conditions for it exist (čl. 8 st. 5); čl. 9 st. 1 wants enrolment in distance study under the same conditions as in traditional programmes. The law defines distance study as an education system of self-financing students, so the student could be in it only by becoming self-financing, an additional condition the Norms exclude. Under čl. 8 st. 4 every programme with at least a third of its hours online is distance study. The result rests on an open term: the Norms do not say which conditions must exist. Priority: the Norms carry out the law (čl. 172a) and stand below it, so the law is the norm to apply (law_prevails), which does not cure the bylaw. No words decide the following readings, so the finding stays a candidate; each is proved as a control in the module. (1) Nothing collides if the definition only gives the meaning of a term (no_collision_if_only_meaning). For this: čl. 3 is an article of definitions and leaves the details to the statute; no article of the law says who may enrol in distance study or who pays for it; čl. 3 tač. iii lists learning at a distance as one of three ways any student studies; čl. 31 and 32, on tuition and budget places, do not mention distance study. Against: 'samofinansirajućih' makes the payer part of what distance study is and would otherwise say nothing. (2) Nothing collides if the conditions that must exist include the law's own (no_collision_if_conditions_include_payer). (3) Nothing collides if 'bez dodatnih uslovljavanja' excludes only further conditions of study and leaves the payer to the law (no_collision_if_study_conditions_only). A student who already finances their own study moves without a collision (no_collision_self_financing). Čl. 9 st. 1 supports the reading but is not formalized: 'treba da se omogući' is weaker than a duty and 'uslovi' may mean entry qualifications. Not checked: the statutes of the institutions, which the law lets regulate distance study, are not in the corpus. Formalized in MH-3643 (GenuineConflict).",
   "found_in": "MH-3480",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4103",
+    "theorem": "BihLaw.Findings.Bih4103.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "ako za to postoje uslovi",
+      "article": "čl. 8 st. 5",
+      "decided_by": "the higher education institution that lets the student change the form of study",
+      "why": "the Norms do not say which conditions must exist"
+    }
+  ]
 }
