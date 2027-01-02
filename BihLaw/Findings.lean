@@ -5084,8 +5084,11 @@ import BihLaw.Findings.Bih4107
 import BihLaw.Findings.Bih4107CrossCheck
 import BihLaw.Findings.Bih4110
 import BihLaw.Findings.Bih4189
+import BihLaw.Findings.Bih4189CrossCheck
 import BihLaw.Findings.Bih4190
+import BihLaw.Findings.Bih4190CrossCheck
 import BihLaw.Findings.Bih4191
+import BihLaw.Findings.Bih4191CrossCheck
 import BihLaw.Findings.Bih4200
 import BihLaw.Findings.Bih4201
 import BihLaw.Findings.Bih4201CrossCheck

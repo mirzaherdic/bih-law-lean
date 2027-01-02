@@ -97,7 +97,7 @@ Decided in MH-3546 on the confiscation of property (BIH-4053, rejected):
 
 ## A power the Constitution gives an organ without words on its limits
 
-Decided in MH-3673 on pardons (RS čl. 80 st. 1 tač. 5 against the pardon law; BIH-4191, proved once):
+Decided in MH-3673 and MH-3940 on pardons (RS čl. 80 st. 1 tač. 5 against the pardon law; BIH-4191, proved twice, left a candidate: no clause decides, and čl. 68 tač. 10 speaks for the other reading):
 
 - **'Daje pomilovanja'** can give the decision itself or only name the organ. Look at the neighbouring items: where they refer to a law ('utvrđena zakonom', 'u skladu sa Ustavom i zakonom') and this one does not, that is a sign for the first. An
   inference: prove as a control that nothing collides if only the organ is named. Foreign constitutional courts may be read for the arguments; they bind nobody here.

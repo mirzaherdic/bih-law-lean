@@ -55,7 +55,9 @@ Record: `documentation/screening/mh-2913.json`.
 
 ## Certification of BIH-4189, 4190 and 4191 (MH-3673)
 
-Each proved once; the reasons and the case law read are in the findings. BIH-4189 and 4190 rest on necessity as an open term, BIH-4191 on reading čl. 80 as the President's own power.
+Cross-checked in MH-3940: BIH-4189 and 4190 certified, BIH-4191 proved twice and left a candidate (no clause decides what čl. 80 gives).
+
+Each proved once in MH-3673; the reasons and the case law read are in the findings. BIH-4189 and 4190 rest on necessity as an open term, BIH-4191 on reading čl. 80 as the President's own power.
 Left aside: the retroactive reach of R (čl. 3 st. 2, 4) after U-50/20, which a report on the Court's session describes (paragraf.ba, 28 May 2021); it is the open point below.
 
 ## Not decided for want of a text
