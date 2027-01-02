@@ -97,9 +97,9 @@ def quote(entry: dict, article: str, choice: str) -> str:
     return re.sub(r"^(\(\d+\)|[a-z]\)|\d+\)) ", "", check_norms.norm_ws(text))
 
 
-def main() -> int:
+def main(source: Path = Path(__file__).with_suffix(".txt"), issue: str = ISSUE) -> int:
     norms, records, entries, seen, act, always = {}, {}, {}, {}, "", ""
-    for line in Path(__file__).with_suffix(".txt").read_text(encoding="utf-8").splitlines():
+    for line in source.read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
         if line.startswith("@ "):
@@ -115,7 +115,7 @@ def main() -> int:
             unit, note = line[2:].split(" | ", 1)
             named = unit if unit.startswith("čl.") else writer.cite(unit)
             base = re.sub(r" ¶\d+$", "", named)
-            record = {"provision": named, "status": "covered" if line[0] == "=" else "no_norm", "note": "Read: " + note, "issue": ISSUE}
+            record = {"provision": named, "status": "covered" if line[0] == "=" else "no_norm", "note": "Read: " + note, "issue": issue}
             if line[0] == "=":
                 record["norms"] = [n["id"] for n in norms[act] if n["article"] == base or n["article"].startswith(base + " ")]
             records[act].append(record)
@@ -135,9 +135,11 @@ def main() -> int:
             "quote": quote(entries[article.split(" st. ")[0].split(" tač. ")[0]], article, extra.get("q", ""))})
         if mod.endswith("*"):
             records[act].append({"provision": article, "status": "covered", "norms": [ident],
-                                 "note": "Read: the action names every item of the list.", "issue": ISSUE})
+                                 "note": "Read: the action names every item of the list.", "issue": issue})
     for name, lines in norms.items():
         for file, rows in (("norms", lines), ("coverage", records[name])):
+            if not rows:
+                continue
             (writer.CORPUS / name / f"{file}.jsonl").write_text("".join(json.dumps(n, ensure_ascii=False) + "\n" for n in rows), encoding="utf-8")
         print(name, len(lines), "norms,", len(records[name]), "records")
     return 0

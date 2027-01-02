@@ -95,6 +95,12 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   `count_max`, with a condition that the table does not name the figures. Citation by printed number: the notes on the acts. Further addressees: `pupils' home (učenički dom)`, `trade union
   representative (predsjednik; …)`. Value keys: `hours_per_week_subtotal` (lessons, preparation and marking together), `hours_total`, `hours_<task>`, `management_count`, `staff_count_per_class`
   (a post the text does not name), `<post>_count_per_group`, `classes_above`, `groups_above`, `classes_min_per_kind`, `books_min`, `journals_min`.
+- The Srednjobosanski kanton higher education standards and the rulebook on the founding commission (MH-3514: 11/13 and 9/13, Croatian; text in
+  `scripts/corpus/sbk_higher_education_standards_norms.txt`) use the MH-193 addressees with the Croatian words (`registrar commission (povjerenstvo matičara)`, `university (sveučilište)`) and the
+  forms and value keys of MH-3183 (one norm per table row, one per column for a division of the 40-hour week). An 'optimum' number is a `definition`. What the text states as a fact ('ima',
+  'osigurava') is an `obligation` with a condition saying so. The European standards of čl. 3 to 6 are norms with a condition on whom they bind. Further keys: `students_per_line_years_1_2` /
+  `_other_years` (`_max_…` where the row says 'do'), `hours_teaching_max` (no unit of time printed), `hours_per_week_overtime_max`, `hours_per_week_teaching_and_preparation`,
+  `librarian_secondary_count`, `head_of_student_service_count`, `clerk_count`, `area_m2_per_reader`, `library_units_per_student_min`, `copies_min`. Leads: `documentation/leads/mh-3514-sbk-higher-education-standards.md`.
 - Cantonal education laws of Hercegovačko-neretvanski kanton (MH-202: Zakon o visokom obrazovanju u
   Hercegovačko-neretvanskom kantonu 4/12, as published, the Bosnian edition, Latin script; the primary school
   law was ingested from an unofficial consolidation, MH-778, `corpus/notes/canton-hercegovacko-neretvanski.md`; the secondary
