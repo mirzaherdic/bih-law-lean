@@ -29,3 +29,5 @@
 - **Negative decision on a first application (register čl. 4): dropped.** The applicant was never a potential carer (law čl. 2 h), so there is nothing to delete and the duty does not reach the case.
 - **Carers of the old system (law čl. 57) and housing čl. 1: dropped.** They could continue to 23. 3. 2019 at most under a transitional rule of higher rank; the conditions of law čl. 17, which the rulebook fills in, met them at their new application (čl. 57 st. 2).
 - **Exceptions within the housing rulebook** (čl. 3 st. 1 and 2; čl. 4 st. 1 a and st. 2) name the rule they depart from. No collision.
+
+Decided in MH-3069: BIH-2632 proved once, BIH-2633 rejected (the duty presupposes that the centre knew or had to know of the change).

@@ -85,6 +85,10 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     where there is none (BIH-2023, 2111, 3958, rejected). An inference: prove the duty without the relation as a control. It does not reach a duty owed in every case, such as a tax, that only lacks a way to perform it (BIH-0608, 0612, 0613, certified).
   - **A right to one's own data, and an article of the same act under which data are given 'samo na osnovu ovlaštenja' of someone who no longer exists** (Uputstvo 27/00 čl. 5, 7; MH-2172, BIH-2357, proved twice): if the authorisation also
     holds for the person's own data, the duty is impossible; if the right is the special rule, it prevails and can be met. Prove both; without words that decide, the finding stays a `candidate`.
+  - **A duty to enter or report a change within days 'od dana nastale promjene'** (MH-1575, BIH-2140; MH-3069, BIH-2633, rejected) is owed by whoever knew or had to know of the change while the days ran: lack of knowledge is no lack of a
+    way to comply. An inference: prove the duty for unknown changes as a control. It does not reach a form that must hold a finding not yet made (BIH-1993, certified).
+  - **A threshold printed wrong in a paragraph that names what the duty is for** ('rashodi prelaze 10% … prihoda', a plan to cover 'višak rashoda nad prihodima'; MH-3069, BIH-2603, rejected): the duty is owed where there is such an
+    excess, when the paragraphs around it are about nothing else. An inference: prove the printed threshold alone as a control.
   - **Something to be returned by a day, and 'ne vraća se' on a ground that arises later** (the second-ranked bidder's deposit, RS rulebook 91/20 čl. 55; MH-3676, BIH-4202, rejected): in one article the second paragraph is an
     exception, and where its cases come after the day it also covers the time until the ground is known. No impossible duty. An inference: prove the paragraphs side by side as a control.
   - **A list 'čuva se do isteka' a time, and a later duty to take someone from it** (reserve list, state civil service law čl. 28 st. 5, 29 st. 5; MH-2290, BIH-2485, proved twice): the end of the list, or the least time of keeping it. With

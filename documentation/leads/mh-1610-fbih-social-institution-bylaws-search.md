@@ -61,3 +61,5 @@ framework law on higher education čl. 5. It settles the leads of `mh-1565-fbih-
 
 `definitions.py`: two definitions, no circle, no term defined twice. `triage.py`: three groups in 96/23 (čl. 40, 45, 91), none in the decrees. A grid schedule for čl. 40 was tried and removed: the tool does not read the first amount of
 'najmanje puna četiri do najviše 12 sati'. Čl. 40, 45 and 48 were read by hand.
+
+Decided in MH-3069: BIH-2720 proved once.

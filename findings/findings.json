@@ -142462,10 +142462,14 @@
         "quote": "osim u situacijama kada odgovorno lice procijeni da postoji neposredna opasnost da će korisnik svojim ponašanjem ugroziti svoj ili život drugog lica ili otuđiti, uništiti ili teže oštetiti imovinu veće vrijednosti"
       }
     ],
-    "explanation": "Addressee: a federal institution of social protection and its staff. Čl. 39 to 41 govern the restraint of persons with an intellectual disability, čl. 42 that of persons with severe mental disorders; the institutions house persons with combined disorders (čl. 13, 14 and 16, st. 2 item d), and the law does not say which set governs them. Witness: a resident with an intellectual disability and a severe mental disorder is about to destroy costly equipment, endangering nobody. Čl. 42 st. 1 lifts the ban on restraint for that danger; čl. 39 st. 2 allows restraint only where it is the sole means against a high risk of physical injury to the resident or another person. The two sets also differ on who decides (a psychiatrist, or in an emergency a health worker in consultation with one, čl. 40; the 'odgovorno lice', čl. 42 st. 1), and the institution is fined under either (čl. 83 items f and g). Priority: one law, one date; neither group contains the other and no clause orders the two sets. Doubts: (1) 'neposredna opasnost koja proizlazi iz ponašanja lica, odnosno visoki stepen rizika od fizičkog povređivanja' is read as one condition, the second part explaining the first; if 'odnosno' means 'or', a danger to property may be enough under čl. 39 too; (2) čl. 42 st. 1 is read as allowing restraint in the excepted cases (st. 2 says how it is then applied), not only as leaving it unforbidden; (3) a stricter protective rule may be held to prevail for the resident's benefit, which the law does not say. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
+    "explanation": "Addressee: a federal institution of social protection and its staff. Čl. 39 to 41 govern the restraint of persons with an intellectual disability, čl. 42 that of persons with severe mental disorders; the institutions house persons with combined disorders (čl. 13, 14 and 16, st. 2 item d), and the law does not say which set governs them. Witness: a resident with an intellectual disability and a severe mental disorder is about to destroy costly equipment, endangering nobody. Čl. 42 st. 1 lifts the ban on restraint for that danger; čl. 39 st. 2 allows restraint only where it is the sole means against a high risk of physical injury to the resident or another person. The two sets also differ on who decides (a psychiatrist, or in an emergency a health worker in consultation with one, čl. 40; the 'odgovorno lice', čl. 42 st. 1), and the institution is fined under either (čl. 83 items f and g). Priority: one law, one date; neither group contains the other and no clause orders the two sets. Doubts: (1) 'neposredna opasnost koja proizlazi iz ponašanja lica, odnosno visoki stepen rizika od fizičkog povređivanja' is read as one condition, the second part explaining the first; if 'odnosno' means 'or', a danger to property may be enough under čl. 39 too; (2) čl. 42 st. 1 is read as allowing restraint in the excepted cases (st. 2 says how it is then applied), not only as leaving it unforbidden; (3) a stricter protective rule may be held to prevail for the resident's benefit, which the law does not say. Proved once in MH-3069 (BihLaw/Findings/Bih2599.lean). In the witness every other condition of čl. 39 and 40 is met (sole means, other measures tried, the psychiatrist's decision), so only the kind of danger is in question. On doubt (1): čl. 39 names no property, čl. 42 of the same law does; if 'odnosno' means 'or', nothing collides in the witness (no_collision_if_any_danger_suffices). On doubt (2): čl. 27 st. 1 lets coercion be used 'u slučajevima i na način propisan ovim zakonom' and čl. 42 st. 2 speaks of the measure 'utvrđena u stavu (1)', which points to a permission; if čl. 42 is only a limit, using no restraint keeps both (no_conflict_if_only_a_limit). No clause decides either. The Zakon o zaštiti osoba sa duševnim smetnjama allows physical force also against the violent destruction of property of greater value (čl. 45 st. 1), but only in a health institution. Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
     "status": "candidate",
     "found_in": "MH-1566",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2599",
+      "theorem": "BihLaw.Findings.Bih2599.conflict"
+    }
   },
   {
     "id": "BIH-2600",
@@ -142669,9 +142673,14 @@
       "why_impossible": "The plan must fix how the excess of expenditure over income is covered. With a surplus there is no such excess, so no plan can have the content the paragraph requires."
     },
     "explanation": "Addressee: every federal institution of social protection. Čl. 69 st. 8 is triggered when expenditure exceeds 10 % of the total income ('prelaze 10% ukupno ostvarenih prihoda'), which any working institution reaches, also one with a surplus. What is meant is plainly expenditure more than 10 % higher than income, the continuation of st. 7 ('do 10% viši od ukupno ostvarenih prihoda'). An institution that does not adopt the plan is fined 2.000 to 10.000 KM (čl. 83 item j), and the proposal goes to the Government with two opinions (st. 9). Between 100 % and 110 % of the income st. 7 is the special rule and displaces st. 8, so the overlap of the two paragraphs is no conflict; what is left is the institution with no loss at all. Doubt: a court would probably correct the slip from the context (st. 6 and 7, the words 'viška rashoda nad prihodima' and čl. 83 item j, 'plan pokrivanja viška rashoda'), and then the paragraph does not reach the surplus and nothing is defective. St. 9 to 11 also cite the wrong paragraphs (recorded in the act's meta.json). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-1566",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2603",
+      "theorem": "BihLaw.Findings.Bih2603.not_defect"
+    },
+    "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3069): BihLaw.Findings.Bih2603.not_defect (¬ ImpossibleDuty). Čl. 69 st. 8 is owed where there is an excess of expenditure over income to cover: the paragraph names that excess as what the plan is for, st. 6 and 7 are about nothing else, a surplus has its own rule in st. 5, and čl. 83 item j calls the plan one 'pokrivanja viška rashoda nad prihodima'. An institution with a surplus owes no plan. The same holds if the threshold is what was plainly meant, expenditure more than 10 % higher than the income (not_defect_over_110). This is an inference, not a clause: the words 'prelaze 10% ukupno ostvarenih prihoda' are a drafting slip that stays in the text. Taken alone, they would make the duty impossible for an institution with a surplus (control impossible_if_surplus_governed)."
   },
   {
     "id": "BIH-2604",
@@ -144263,16 +144272,28 @@
         "quote": "Stambeni prostor koji hranitelj koristi za stanovanje i prostor za smještaj hranjenika moraju predstavljati jednu građevinsku cjelinu sa zajedničkim ulazom."
       }
     ],
-    "explanation": "Who: a foster carer who keeps living in their own home and looks after, say, an old or disabled person in that person's own flat in another building, where the centre finds this to be in the person's best interest. Law čl. 16 allows it as an exception. The rulebook, which sets the housing conditions every carer must meet (čl. 1), requires that the space the carer uses for living and the space where the person in care is placed form one building unit with a shared entrance, without an exception for čl. 16. The two spaces are then in different buildings, so what the law allows the rulebook forbids. Effect: such a carer does not meet the conditions of law čl. 17 st. 1 i) and could be refused the decision (čl. 24 st. 3, čl. 25 st. 5) or fined KM 1.200 to 4.000 (čl. 55 a). The law names the housing conditions as the Minister's to prescribe, but nothing in čl. 17 st. 1 i) lets the rulebook remove the exception of čl. 16; the law is of higher rank. Doubts for the certify session: (1) if the carer moves into the flat of the person in care, the carer uses that flat for living and čl. 3 st. 4 is met; the collision needs a carer who does not move in, and the definition of foster care as placement 'u hraniteljskoj porodici' (čl. 2 d) may be read to presuppose living together; (2) čl. 3 st. 4 may be read as speaking only of the carer's own housing ('stambeni prostor hranitelja', st. 1), so that the case of čl. 16 lies outside the rulebook; its words 'prostor za smještaj hranjenika' are not so limited; (3) 'najbolji interes' is an open term the centre decides. Not claimed: čl. 3 st. 1 (ownership, co-ownership or lease of the carer's home), which speaks of the carer's housing only. Both texts were read whole; no amendment of either was found in the act lists (MH-1548).",
+    "explanation": "Who: a foster carer who keeps living in their own home and looks after, say, an old or disabled person in that person's own flat in another building, where the centre finds this to be in the person's best interest. Law čl. 16 allows it as an exception. The rulebook, which sets the housing conditions every carer must meet (čl. 1), requires that the space the carer uses for living and the space where the person in care is placed form one building unit with a shared entrance, without an exception for čl. 16. The two spaces are then in different buildings, so what the law allows the rulebook forbids. Effect: such a carer does not meet the conditions of law čl. 17 st. 1 i) and could be refused the decision (čl. 24 st. 3, čl. 25 st. 5) or fined KM 1.200 to 4.000 (čl. 55 a). The law names the housing conditions as the Minister's to prescribe, but nothing in čl. 17 st. 1 i) lets the rulebook remove the exception of čl. 16; the law is of higher rank. Doubts for the certify session: (1) if the carer moves into the flat of the person in care, the carer uses that flat for living and čl. 3 st. 4 is met; the collision needs a carer who does not move in, and the definition of foster care as placement 'u hraniteljskoj porodici' (čl. 2 d) may be read to presuppose living together; (2) čl. 3 st. 4 may be read as speaking only of the carer's own housing ('stambeni prostor hranitelja', st. 1), so that the case of čl. 16 lies outside the rulebook; its words 'prostor za smještaj hranjenika' are not so limited; (3) 'najbolji interes' is an open term the centre decides. Not claimed: čl. 3 st. 1 (ownership, co-ownership or lease of the carer's home), which speaks of the carer's housing only. Both texts were read whole; no amendment of either was found in the act lists (MH-1548). Proved once in MH-3069 (BihLaw/Findings/Bih2632.lean), if the centre finds care in the person's home to be in their best interest; the law prevails as the higher norm (law_prevails). Each of the first two doubts is a control: a carer who moves in keeps both (no_collision_if_moved_in), and nothing ever collides if čl. 16 presupposes one household (no_conflict_if_household_required; for it law čl. 2 d and čl. 4 st. 2, against it that čl. 16 sets the two homes against each other) or if čl. 3 st. 4 is about the carer's own home only (no_conflict_if_only_carers_home; against it that st. 4 names two spaces and makes no exception, while st. 2 of the same article does). No clause decides.",
     "found_in": "MH-1574",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2632",
+      "theorem": "BihLaw.Findings.Bih2632.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "u najboljem interesu hranjenika",
+        "article": "čl. 16",
+        "decided_by": "the centre for social work, under review of the cantonal ministry",
+        "why": "the law gives no test for when care in the person's own home serves them best"
+      }
+    ]
   },
   {
     "id": "BIH-2633",
     "title": "Change the centre learns of only after eight days: must be entered in the foster care database and notified within eight days from the day it occurred (FBiH Pravilnik 35/18 čl. 3 st. 5)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -144301,7 +144322,12 @@
     },
     "explanation": "Who: the centre for social work that keeps the data on a carer or a person in care. The duty covers 'sve promjene' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The centre depends on others for the data: law čl. 26 st. 2 has the carer report a change within five days 'od nastanka, odnosno saznanja', so by the law itself a report made in time can reach the centre long after the change, and a late or missing report does so all the more. Doubts for the certify session: (1) 'promjena' may be read as a change in the data the centre itself makes (a new decision, a revision, a contract, the end of a placement), of which it always knows; paragraph 4 counts from such acts; then the duty can be met and the finding is to be rejected; (2) a duty to enter a change may be read as presupposing knowledge of it; (3) that an entry needs knowledge is a fact of the world, shown in the text only by law čl. 51 st. 2 and čl. 26 st. 2, by which data come from reports. Effect: small; neither act fines a late entry (law čl. 56). Same shape as BIH-2140 (beneficiaries under 14/09 čl. 24) and BIH-1993. The time limits that count from the centre's own decision or contract (čl. 3 st. 4; law čl. 51 st. 3) can be met.",
     "found_in": "MH-1574",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2633",
+      "theorem": "BihLaw.Findings.Bih2633.not_defect"
+    },
+    "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3069): BihLaw.Findings.Bih2633.not_defect (¬ ImpossibleDuty), on the reading that a duty to enter and notify a change presupposes that the centre knew or had to know of it while the eight days ran. Most of the register's data come from the centre's own acts (decisions, revisions, contracts, the start and end of a placement), which it knows at once. No provision makes the entry impossible, only the centre's lack of knowledge does, and neither act fines a late entry (law čl. 56). Decided like BIH-2140 and BIH-0931; BIH-1993 differs, since there the prescribed form must hold a finding that does not exist yet. This is an inference, not a clause: čl. 3 st. 5 does not say 'odnosno saznanja', as law čl. 26 st. 2 does, and a carer's report made in time under that article can reach the centre after the eighth day. The duty is impossible only if it governs unknown changes and knowledge is added as a condition of compliance (control impossible_if_unknown_governed)."
   },
   {
     "id": "BIH-2634",
@@ -148648,9 +148674,18 @@
         "article": "čl. 5 st. 2",
         "url": "https://www.hea.gov.ba/Content/Open/105",
         "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "article": "čl. 5 st. 1",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "quote": "stečenog nakon najmanje tri i najviše četiri godine redovnog studija nakon sticanja svjedočanstva o završenoj srednjoj školi, koji se vrednuje sa najmanje 180 odnosno 240 ECTS bodova"
       }
     ],
-    "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+    "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Proved once in MH-3069 (BihLaw/Findings/Bih2720.lean). On doubt (1): the theorem rests on reading 'adekvatan program' as one that gives the qualification of the post, an inference from the article's subject and from st. 5 ('uspješno usklađivanje s uslovima utvrđenim ovim Pravilnikom'); if any suitable course would do, the duty can be met (possible_if_any_programme). On doubt (3): whoever lacks 120 ECTS or less can comply (possible_with_half_the_credits). On doubt (4): by the framework law čl. 5 st. 1 a first cycle degree comes after three years of study at the least, which alone exceeds the two years (defect_by_three_year_floor). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
     "status": "candidate",
     "found_in": "MH-1610",
     "found_at": "2026-12-25",
@@ -148658,6 +148693,10 @@
       "duty_norm": 1,
       "situation": "On 14. 12. 2023 a worker with secondary education has for years done the work of a social worker in a federal institution, and there is no post there to which the worker can be moved.",
       "why_impossible": "The adequate programme is the one that gives the qualification of čl. 69 item a, a first cycle of 240 ECTS. A semester carries 30 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 2), so it takes eight semesters, four years; within the two years at most of čl. 99 st. 2 it cannot be both begun and completed."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih2720",
+      "theorem": "BihLaw.Findings.Bih2720.defect"
     }
   },
   {

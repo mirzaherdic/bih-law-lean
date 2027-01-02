@@ -3,7 +3,7 @@
   "title": "Change the centre learns of only after eight days: must be entered in the foster care database and notified within eight days from the day it occurred (FBiH Pravilnik 35/18 čl. 3 st. 5)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -32,5 +32,10 @@
   },
   "explanation": "Who: the centre for social work that keeps the data on a carer or a person in care. The duty covers 'sve promjene' and its time limit runs 'od dana nastale promjene', with no word on learning of it. The centre depends on others for the data: law čl. 26 st. 2 has the carer report a change within five days 'od nastanka, odnosno saznanja', so by the law itself a report made in time can reach the centre long after the change, and a late or missing report does so all the more. Doubts for the certify session: (1) 'promjena' may be read as a change in the data the centre itself makes (a new decision, a revision, a contract, the end of a placement), of which it always knows; paragraph 4 counts from such acts; then the duty can be met and the finding is to be rejected; (2) a duty to enter a change may be read as presupposing knowledge of it; (3) that an entry needs knowledge is a fact of the world, shown in the text only by law čl. 51 st. 2 and čl. 26 st. 2, by which data come from reports. Effect: small; neither act fines a late entry (law čl. 56). Same shape as BIH-2140 (beneficiaries under 14/09 čl. 24) and BIH-1993. The time limits that count from the centre's own decision or contract (čl. 3 st. 4; law čl. 51 st. 3) can be met.",
   "found_in": "MH-1574",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2633",
+    "theorem": "BihLaw.Findings.Bih2633.not_defect"
+  },
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3069): BihLaw.Findings.Bih2633.not_defect (¬ ImpossibleDuty), on the reading that a duty to enter and notify a change presupposes that the centre knew or had to know of it while the eight days ran. Most of the register's data come from the centre's own acts (decisions, revisions, contracts, the start and end of a placement), which it knows at once. No provision makes the entry impossible, only the centre's lack of knowledge does, and neither act fines a late entry (law čl. 56). Decided like BIH-2140 and BIH-0931; BIH-1993 differs, since there the prescribed form must hold a finding that does not exist yet. This is an inference, not a clause: čl. 3 st. 5 does not say 'odnosno saznanja', as law čl. 26 st. 2 does, and a carer's report made in time under that article can reach the centre after the eighth day. The duty is impossible only if it governs unknown changes and knowledge is added as a condition of compliance (control impossible_if_unknown_governed)."
 }

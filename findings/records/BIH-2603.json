@@ -30,7 +30,12 @@
     "why_impossible": "The plan must fix how the excess of expenditure over income is covered. With a surplus there is no such excess, so no plan can have the content the paragraph requires."
   },
   "explanation": "Addressee: every federal institution of social protection. Čl. 69 st. 8 is triggered when expenditure exceeds 10 % of the total income ('prelaze 10% ukupno ostvarenih prihoda'), which any working institution reaches, also one with a surplus. What is meant is plainly expenditure more than 10 % higher than income, the continuation of st. 7 ('do 10% viši od ukupno ostvarenih prihoda'). An institution that does not adopt the plan is fined 2.000 to 10.000 KM (čl. 83 item j), and the proposal goes to the Government with two opinions (st. 9). Between 100 % and 110 % of the income st. 7 is the special rule and displaces st. 8, so the overlap of the two paragraphs is no conflict; what is left is the institution with no loss at all. Doubt: a court would probably correct the slip from the context (st. 6 and 7, the words 'viška rashoda nad prihodima' and čl. 83 item j, 'plan pokrivanja viška rashoda'), and then the paragraph does not reach the surplus and nothing is defective. St. 9 to 11 also cite the wrong paragraphs (recorded in the act's meta.json). Found in MH-1566 (documentation/leads/mh-1566-fbih-social-institutions-search.md).",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-1566",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2603",
+    "theorem": "BihLaw.Findings.Bih2603.not_defect"
+  },
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3069): BihLaw.Findings.Bih2603.not_defect (¬ ImpossibleDuty). Čl. 69 st. 8 is owed where there is an excess of expenditure over income to cover: the paragraph names that excess as what the plan is for, st. 6 and 7 are about nothing else, a surplus has its own rule in st. 5, and čl. 83 item j calls the plan one 'pokrivanja viška rashoda nad prihodima'. An institution with a surplus owes no plan. The same holds if the threshold is what was plainly meant, expenditure more than 10 % higher than the income (not_defect_over_110). This is an inference, not a clause: the words 'prelaze 10% ukupno ostvarenih prihoda' are a drafting slip that stays in the text. Taken alone, they would make the duty impossible for an institution with a surplus (control impossible_if_surplus_governed)."
 }

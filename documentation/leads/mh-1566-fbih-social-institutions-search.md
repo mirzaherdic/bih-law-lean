@@ -46,3 +46,5 @@ RBiH decree on institutions (whole); the appointments law 12/03 (čl. 1–20); Z
 
 Čl. 12 st. 1 cites 'član 3. tačka g)' for the individual plan, which is in item h): a wrong reference, not listed in the act's `meta.json`. Not a finding.
 The bylaws 95/22, 96/23 and 50/24 are MH-1610's.
+
+Decided in MH-3069: BIH-2599 proved once, BIH-2603 rejected (the plan is owed where there is an excess of expenditure to cover).

@@ -31,9 +31,18 @@
       "article": "čl. 5 st. 2",
       "url": "https://www.hea.gov.ba/Content/Open/105",
       "quote": "Jedan semestar studija nosi 30 ECTS bodova u svakom ciklusu."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "article": "čl. 5 st. 1",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "quote": "stečenog nakon najmanje tri i najviše četiri godine redovnog studija nakon sticanja svjedočanstva o završenoj srednjoj školi, koji se vrednuje sa najmanje 180 odnosno 240 ECTS bodova"
     }
   ],
-  "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
+  "explanation": "Addressee: workers found on a post whose conditions they do not meet on the day the rulebook entered into force (14. 12. 2023) and for whom there is no other post. They keep the work with the duty to enrol in and complete an adequate programme within two years at most. Who has only secondary education and works on a post of čl. 69 needs a first cycle of 240 ECTS, eight semesters under the state framework law on higher education. Whoever refuses the programme is dismissed (st. 4). Doubts: (1) 'adekvatan program' may be read as one that can be completed in two years, but only a programme that leads to the prescribed qualification is adequate, which is the purpose of the article; (2) st. 5 leaves the time limits to a contract with the worker, though within the two years of st. 2; (3) a worker who already has 120 ECTS or more, or a requalification for a post with secondary education, can meet the time limit; (4) a study faster than 30 ECTS a semester is not ruled out expressly. Whether such workers were found in the institutions is a question of fact. Proved once in MH-3069 (BihLaw/Findings/Bih2720.lean). On doubt (1): the theorem rests on reading 'adekvatan program' as one that gives the qualification of the post, an inference from the article's subject and from st. 5 ('uspješno usklađivanje s uslovima utvrđenim ovim Pravilnikom'); if any suitable course would do, the duty can be met (possible_if_any_programme). On doubt (3): whoever lacks 120 ECTS or less can comply (possible_with_half_the_credits). On doubt (4): by the framework law čl. 5 st. 1 a first cycle degree comes after three years of study at the least, which alone exceeds the two years (defect_by_three_year_floor). Found in MH-1610 (documentation/leads/mh-1610-fbih-social-institution-bylaws-search.md).",
   "status": "candidate",
   "found_in": "MH-1610",
   "found_at": "2026-12-25",
@@ -41,5 +50,9 @@
     "duty_norm": 1,
     "situation": "On 14. 12. 2023 a worker with secondary education has for years done the work of a social worker in a federal institution, and there is no post there to which the worker can be moved.",
     "why_impossible": "The adequate programme is the one that gives the qualification of čl. 69 item a, a first cycle of 240 ECTS. A semester carries 30 ECTS (Okvirni zakon o visokom obrazovanju čl. 5 st. 2), so it takes eight semesters, four years; within the two years at most of čl. 99 st. 2 it cannot be both begun and completed."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2720",
+    "theorem": "BihLaw.Findings.Bih2720.defect"
   }
 }
