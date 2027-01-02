@@ -20,6 +20,8 @@ other reading as a control.
 - **Who prescribes a form**: first see whether the two laws mean one paper. Compare what it certifies and when it is needed, not its name ('pasoš za
   životinje': a health paper in one law, a part of the identification system in the other: BIH-2870, rejected). One paper with two
   prescribers is a conflict (BIH-1194; within one act BIH-2773).
+- **A federal rulebook that hands the cantonal minister what its law gives the federal minister** (recognition of an internship done abroad, FBiH health law čl. 146, rulebook 70/12 čl. 5; MH-3701, BIH-0802, certified): no exception of the law where the law lets it
+  regulate only 'uslove i način'. FBiH Zakon o upravnom postupku čl. 20 st. 2 asks for an 'izričito zakonsko ovlaštenje' to pass a matter on. An inference: prove the rulebook as an exception, and two rulings side by side, as controls.
 - **An order to the entities to align a named law** within a time limit (34/02 čl. 99) is no clause on which norm applies: it sets no `yields`.
 - **Two paragraphs of one article, one body 'ustanovljava', another 'naređuje' the same thing 'iz stava 1.'** (closed season for fish, FBiH freshwater fishing law čl. 37; MH-1990, BIH-2769, rejected): two steps, both can be taken. An inference: prove one decision
   for two bodies as a control. It does not reach two articles that use one verb for one named act (BIH-0267).

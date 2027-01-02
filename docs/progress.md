@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3701 · Cross-check: BIH-0798, 0799, 0801 and 0802 certified (health care law of West Herzegovina Canton against the federal one); BIH-0165 proved twice, stays a candidate (who 'lice' is in čl. 90 of the Brčko health insurance law).
 - 2027-01-02 · MH-3698 · Cross-check: BIH-3098, 3099, 3100 and 3107 (pupil assessment in Srednjobosanski kanton) proved a second time, blind; all four stay candidates, each on a reading the words leave open and both modules prove
 - 2027-01-02 · MH-3703 · BIH-4279, BIH-4280 (school boards in Kanton 10) and BIH-4281 (certificate of a pupil who moves) rejected with Lean proofs; BIH-4282 (general success of a first-grade pupil) proved once, stays a candidate for its cross-check
 - 2027-01-02 · MH-3700 · Cross-check of BIH-3826 and BIH-3827 (extension of an involuntary placement due 15 or 7 days before its end; FBiH, Brčko): both proved twice as impossible duties, stay candidates, because each act's own fine words the duty as 'u roku od … dana prije isteka', on which it can always be met
