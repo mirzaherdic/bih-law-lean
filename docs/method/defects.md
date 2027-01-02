@@ -79,6 +79,10 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.
   - **A certificate of a fact the definition asks for only in some kinds of a thing** ('potvrda o onesposobljenosti' for a trophy sabre, weapons law of Kanton Sarajevo čl. 34 st. 3; MH-2046, BIH-2933, rejected) is owed for those
     kinds. An inference: prove the letter of the duty as a control.
+  - **One list of papers for several kinds of founder** (Unsko-sanski kanton, higher education law čl. 36 st. 1, registration and existing programmes asked of a natural person; MH-3216, BIH-3989, rejected): a paper that proves a condition is
+    asked where the law makes it a condition for that founder. Look at the bylaw on the procedure, which may ask founder by founder. An inference: prove the list asked of everyone as a control.
+  - **'Dokaz o postojanju' of study programmes for a university not yet founded** (the same law čl. 36 st. 2; BIH-3990, rejected): read the act's definition; where a programme is a set of subjects, it exists once written. An inference: prove programmes already
+    carried out as a control. Not for 'dokaz o akreditaciji' (BIH-0844, certified).
   - **A last hour for a ban that a late report itself brings about** ('mora se donijeti najkasnije 24 sata prije', RS law on public assembly čl. 13; MH-2658, MH-2729, BIH-3801, proved twice): a duty that remains, or the limit of the
     power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
   - **A period that runs back from the use of a right** ('najkasnije 30 dana prije početka korištenja prava', FBiH Zakon o advokaturi čl. 45 st. 2; MH-1979, BIH-2757, rejected) is no impossible duty for a sudden event where the person

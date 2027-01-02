@@ -3,7 +3,7 @@
   "title": "Education institution founding a university in Unsko-sanski kanton: must enclose proof that at least five university study programmes exist (Zakon o visokom obrazovanju čl. 36 st. 2), though čl. 35 st. 2 admits founders that are not higher education institutions",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,13 +34,18 @@
       "quote": "Univerzitet je visokoškolska ustanova koja provodi najmanje pet različitih akademskih studijskih programa iz najmanje tri naučne oblasti"
     }
   ],
-  "explanation": "Who: an institution registered in education for ten years, such as an adult education centre, that wants to found a university. Čl. 35 st. 2 names it as a founder beside higher education institutions. Čl. 36 st. 2 obliges it to enclose proof that at least five study programmes for the university exist, in line with čl. 30, which speaks of programmes a university carries out. The founder carries out none and the university does not exist yet. Mirror of BIH-0844 (Kanton Sarajevo), which asks for proof of accreditation; the text here is weaker. Doubts: (1) the main one: 'postojanje' of programmes may mean that they are drafted and adopted by the founder in the elaborate; then the duty can be met and there is no defect. (2) Programmes of another institution might do. (3) The rulebook of čl. 36 st. 5 is not in corpus/ and was not read. Found in MH-3021 (documentation/screening/mh-3021.json).",
-  "explanation_bs": "Osnivač koji nije visokoškolska ustanova mora dokazati da postoji pet studijskih programa univerziteta koji još nije osnovan.",
+  "explanation": "Who: an institution registered in education for ten years, such as an adult education centre, that wants to found a university. Čl. 35 st. 2 names it as a founder beside higher education institutions. Čl. 36 st. 2 obliges it to enclose proof that at least five study programmes for the university exist, in line with čl. 30, which speaks of programmes a university carries out. The founder carries out none and the university does not exist yet. Mirror of BIH-0844 (Kanton Sarajevo), which asks for proof of accreditation; the text here is weaker. Doubts: (1) the main one: 'postojanje' of programmes may mean that they are drafted and adopted by the founder in the elaborate; then the duty can be met and there is no defect. (2) Programmes of another institution might do. (3) The rulebook of čl. 36 st. 5 has since been ingested (19/26) and was read in MH-3216; its čl. 8 st. 8 repeats the words of the law. Found in MH-3021 (documentation/screening/mh-3021.json). Decided in MH-3216: see rejected_reason.",
+  "explanation_bs": "Osnivač univerziteta mora priložiti dokaz da postoji najmanje pet studijskih programa. Studijski program je po zakonu skup predmeta (čl. 2 tač. bbb, čl. 57) i postoji čim je izrađen, i prije izvođenja, pa taj dokaz može priložiti i osnivač koji nije visokoškolska ustanova. Prijedlog nalaza je odbijen.",
   "found_in": "MH-3021",
   "found_at": "2026-12-29",
   "defect": {
     "duty_norm": 1,
     "situation": "An adult education institution registered for twelve years applies to found a private university (čl. 35 st. 2).",
     "why_impossible": "Proof is due with the application that at least five study programmes for the university exist in line with čl. 30. The founder is not a higher education institution and carries out no academic programmes, and the university that would carry them out is founded only after the application."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih3990",
+    "theorem": "BihLaw.Findings.Bih3990.not_impossible"
+  },
+  "rejected_reason": "The duty can be met, proved in Lean (MH-3216): BihLaw.Findings.Bih3990.not_impossible (¬ ImpossibleDuty). The law defines a study programme as a set of subjects that leads to a qualification (čl. 2 tač. bbb, čl. 57 st. 1, 2), so it exists once it is written, before anyone carries it out. The law keeps the two apart: a university 'provodi' its programmes (čl. 30 st. 1), and the start of 'izvođenje' needs a licence (čl. 45 st. 4, 5). The commission that assesses the application reports on the 'predloženi studijski program' (čl. 37 st. 7), so the programmes must be in the file, while the elaborate gives only their expected number (čl. 38 tač. e). Any founder can have five programmes written 'za univerzitet'. This is an inference from the definition and no clause. Against it: st. 1 speaks of 'postojećih' programmes and čl. 37 of 'predloženi'; and under the rulebook 19/26 čl. 12 st. 4 tač. a the founding commission adopts the curriculum only after the Assembly's consent, so what the founder files is a draft. If the programmes had to be carried out already, a founder that is not a higher education institution could not comply (control: impossible_if_carried_out), while a higher education institution could (carried_out_met_by_higher_education). It differs from the certified BIH-0844, where Kanton Sarajevo asks for proof of accreditation, a decision only a higher education institution can obtain."
 }

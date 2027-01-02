@@ -57,4 +57,8 @@ BIH-3981 to 3993. Some of these pairs were dropped by MH-474 and are recorded no
 
 - The discovery engine has no way to cite the four alternatives of VIS čl. 35 st. 2 apart (it splits a sentence only at ", a", ", niti",
   ", odnosno"), nor to read "do navršene 70-te godine" (NIR čl. 32 st. 9). Both were read by hand.
-- The rulebook of VIS čl. 36 st. 5 and the statutes of the institutions are not in `corpus/`.
+- The statutes of the institutions are not in `corpus/`. The rulebook of VIS čl. 36 st. 5 (19/26) was not either at the time; MH-3210 ingested it, and MH-3216 read it.
+
+## Decided in MH-3216
+
+BIH-3989 and 3990 rejected, BIH-3991 proved once; reasons and the readings not taken are in each finding.
