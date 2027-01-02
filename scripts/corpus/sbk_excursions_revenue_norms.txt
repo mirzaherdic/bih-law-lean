@@ -1,0 +1,393 @@
+# Norms of four acts of Srednjobosanski kanton, written by hand after reading each article (MH-3519).
+# Format: scripts/corpus/sbk_school_standards_norms.py; codes: scripts/corpus/sbk_excursions_revenue_norms.py.
+@ canton-srednjobosanski/pravilnik-o-organizovanju-i-izvodjenju-skolskih-izleta-i-skolskih-ekskurzija
+1.1 | d | RB | prescribes the manner and conditions of organising school day trips (izlet), school excursions (ekskurzija) and other educational activities outside school (field teaching, school in nature, swimming school, visits to or participation in cultural and sports events) that serve the curriculum and the school's annual plan, in primary and secondary schools of the Canton | q: Ovim Pravilnikom propisuju se načini i uvjeti...izvan škole … u osnovnim i srednjim školama
+1.1 | d | RB | the activities it governs are organised and carried out within working days | c: čl. 8 st. 1 says 'as a rule' (u pravilu) of out-of-classroom teaching, and čl. 8 st. 7 foresees activities planned in pupils' holidays | r: čl. 8 st. 1; čl. 8 st. 7 | q: koje se organizuju i izvode u okviru radnih dana
+1.2 | x | S | carry out trips whose only purpose is pupils' entertainment and recreation | c: trips that do not serve the curriculum and the school's annual plan; without written approval of the Ministry
+2.1 | d | RB | gendered terms cover the male and the female gender equally
+2.2.a | d | RB | out-of-classroom teaching (vanučionička nastava): teaching in which planned programme content is realised outside school; it covers school day trips, school excursions, field teaching and school in nature
+2.2.b | d | RB | school day trip (školski izlet): a half-day or whole-day joint outing of pupils and teachers, in the school's place or outside it, organised by the school for set educational aims and tasks
+2.2.c | d | RB | school excursion (školska ekskurzija): a journey of several days to natural, cultural, historical, sports and technical centres, organised by the school for set educational aims and tasks
+2.2.d | d | RB | field teaching (terenska nastava): out-of-classroom teaching carried out in the original reality to get to know it, in which research methods may be used
+2.2.e | d | RB | school in nature (škola u prirodi): teaching of several days outside the place of residence, in a natural setting with conditions suited to learning and teaching indoors and outdoors | q: Škola u prirodi oblik je višednevne nastave...otvorenom prostoru
+2.2.e | o | S | organise school in nature for pupils of the third and/or fourth grade of primary school, or in accordance with the developmental abilities of pupils with developmental difficulties | c: as a rule (u pravilu); PASSIVE; čl. 8 st. 6 names the fourth and fifth grade | v: grade_min=3, grade_max=4 | r: čl. 8 st. 6 | q: U pravilu, organizira se...teškoćama u razvoju
+2.2.f | d | RB | other educational activities outside school: swimming school, visits to or participation in cultural and sports events, and other activities serving the educational aims and the cultural and public activity of the school
+2.2.g | d | RB | swimming school (škola plivanja): a specific compulsory form of physical and health education, carried out as a rule with pupils of the third or fourth grade of primary school | v: grade_min=3, grade_max=4
+2.2.h | d | RB | visit (posjeta): a special form of educational activity outside school, at a locality of special value or in institutions (museum, gallery, theatre, cinema, factory, power plant, fire station etc.), for set educational aims and tasks
+3.1 | d | RB | users of services (korisnici usluga): pupils who take part in out-of-classroom teaching and their parents / guardians / foster parents, teachers, professional associates and school directors
+3.2 | d | RB | service providers (davaoci usluga): tourist agencies, cultural or public institutions and other legal and natural persons who may take part in carrying out out-of-classroom teaching
+4.1 | o | S | plan out-of-classroom teaching in the annual plan and programme of work for each grade / class / educational group | c: PASSIVE
+4.2 | p | teacher, professional associate, school director, pupils' council, parents' council and parent | propose out-of-classroom teaching for pupils of one or more grades | c: in accordance with the curriculum; in agreement with pupils and parents
+4.3 | o | S | set in the annual plan and programme of work the destination, duration, persons responsible, manner of realisation and evaluation, and funds needed for out-of-classroom teaching of each grade | c: PASSIVE
+4.4 | c | SB | take a subsequent decision on preparing and carrying out out-of-classroom teaching that was not planned or has changed | c: exceptionally; for justified reasons it was not planned at the start of the school year, or changes occur; on the proposal of a person or body of čl. 4 st. 2; with the opinion of the parents' council | r: čl. 4 st. 2
+4.5 | o | S | plan other educational activities outside school in the annual plan and programme of work | c: PASSIVE
+5.1 | o | TC | inform parents of the proposed plan of out-of-classroom teaching and of other educational activities outside school that can be planned in advance | c: at the start of the school year; before the school curriculum and the annual plan and programme are adopted
+5.2 | o | S | ask parents for written consent to the child's participation in out-of-classroom teaching | v: deadline_days=7, deadline_from=counted back from the activity (at least seven days before it)
+5.3 | o | S | ask parents for written consent to a visit | c: PASSIVE; except a visit of two or more days | v: deadline_days=3, deadline_from=counted back from the visit | q: Za posjetu je potrebno zatražiti pisanu saglasnost roditelja tri dana prije njezina izvođenja
+5.3 | o | S | ask parents for written consent under čl. 5 st. 2 and the Ministry for written approval of a visit of two or more days | c: PASSIVE | v: visit_days_min=2, deadline_days=7, deadline_from=counted back from the visit (the parents' consent) | r: čl. 5 st. 2 | q: osim u slučaju da se planira dvodnevna ili višednevna posjeta...odobrenje Ministarstva
+6.1 | d | RB | by duration, out-of-classroom teaching may be half-day, one-day or of several days
+6.2 | p | S | carry out out-of-classroom teaching in the place of residence, the nearer home region, the Canton, another part of Bosnia and Herzegovina or abroad | c: PASSIVE; abroad under the conditions of čl. 7 | r: čl. 7
+6.3 | o | S | contract out-of-classroom teaching of several days at least on half-board, that is, with at least two meals secured for users of services | c: PASSIVE | v: meals_min=2
+6.4 | o | S | align the place and duration of each out-of-classroom teaching with the pupils' age and the prescribed curriculum | c: PASSIVE
+7.1 | o | S | organise out-of-classroom teaching for pupils of class teaching, first to fifth grade of primary school, in the territory of Bosnia and Herzegovina | c: PASSIVE; except under čl. 7 st. 3 | v: grade_min=1, grade_max=5 | r: čl. 7 st. 3
+7.2 | p | S | organise out-of-classroom teaching for pupils of the sixth to ninth grade of primary school and of secondary schools in the territory of Bosnia and Herzegovina | c: PASSIVE; with parents' written consent; with a decision of the governing board | q: Vanučionička nastava za učenike predmetne nastave...odluku upravnog odbora škole
+7.2 | p | S | organise out-of-classroom teaching for pupils of the sixth to ninth grade of primary school and of secondary schools abroad | c: PASSIVE; with parents' written consent; with a decision of the governing board; with the consent of the Ministry | r: čl. 18 st. 2 tač. a | q: Vanučionička nastava za učenike predmetne nastave...srednjih škola organizuje se … a u inozemstvu uz pisanu saglasnost...Ministarstva
+7.3 | p | S | organise out-of-classroom teaching for pupils of the first to fifth grade of primary school also abroad | c: exceptionally, as an exception from čl. 7 st. 1; PASSIVE; with parents' written consent; with a decision of the governing board; the text names no consent of the Ministry, which čl. 18 st. 2 tač. a requires for every activity planned outside Bosnia and Herzegovina | v: grade_min=1, grade_max=5 | r: čl. 7 st. 1; čl. 18 st. 2 tač. a
+8.1 | o | S | organise and carry out out-of-classroom teaching within working days | c: as a rule (u pravilu); PASSIVE
+8.2 | p | S | organise out-of-classroom teaching of up to six hours for all pupils regardless of age | c: PASSIVE | v: hours_max=6
+8.3 | p | S | organise also whole-day out-of-classroom teaching or such teaching of several days for pupils from the fifth grade of primary school to the final grade of secondary school | c: PASSIVE | v: grade_min=5
+8.4 | p | S | organise out-of-classroom teaching under čl. 8 st. 3 (whole-day or of several days) also for pupils of the first to fifth grade of primary school | c: as an exception from čl. 8 st. 2; in schools with a smaller number of pupils, a number the text does not give; PASSIVE | v: grade_min=1, grade_max=5 | r: čl. 8 st. 2; čl. 8 st. 3
+8.5 | p | S | out-of-classroom teaching of several days lasts up to five teaching days for primary school pupils | v: teaching_days_max=5 | q: Višednevna vanučionička nastava može za učenike osnovne škole trajati do pet nastavnih dana
+8.5 | p | SS | out-of-classroom teaching of several days lasts up to seven teaching days for secondary school pupils | v: teaching_days_max=7 | q: Višednevna vanučionička nastava može … za učenike srednje škole do sedam nastavnih dana
+8.6 | o | S | organise out-of-classroom teaching of several days for pupils of the fourth and fifth grade of primary school as school in nature | c: as a rule (u pravilu); PASSIVE; čl. 2 st. 2 tač. e names the third and/or fourth grade, and čl. 8 st. 3 permits several days only from the fifth grade | v: grade_min=4, grade_max=5 | r: čl. 2 st. 2 tač. e; čl. 8 st. 3 | q: U pravilu se višednevna vanučionička nastava organizuje...kao škola u prirodi
+8.6 | o | S | organise out-of-classroom teaching of several days for pupils of the final grades of primary and secondary school as a school excursion | c: as a rule (u pravilu); PASSIVE | q: U pravilu se višednevna vanučionička nastava organizuje … za učenike završnih razreda osnovne i srednje škole kao školska ekskurzija
+8.7 | o | S | take care that pupils' religious and other rights are respected | c: where out-of-classroom teaching is planned in pupils' holidays, public holidays or religious feasts
+9.1 | o | S | have the prior written consent of at least two thirds of the parents of the pupils of the grade for every form of out-of-classroom teaching | c: PASSIVE; 'razred' also stands for a class or an educational group (čl. 4 st. 1) | v: fraction_min=2/3 | r: čl. 4 st. 1
+9.2 | o | teachers and pupils of a primary or secondary school | take part in out-of-classroom teaching or another educational activity outside school | c: as a rule (u pravilu); the activity is foreseen for the aims of the syllabus; except those who cannot for health reasons or who are not obliged on the basis of rights and freedoms guaranteed by the constitution and other regulations | r: čl. 22 st. 2 tač. d
+10.1 | o | TC | plan and organise out-of-classroom teaching in accordance with the regulations on education, transport, services in tourism and other regulations | c: as a rule (u pravilu)
+10.2 | o | S | appoint the teacher or professional associate who plans, arranges and organises out-of-classroom teaching as leader (nastavnik vodilac), and the other teachers or professional associates as accompanying teachers (nastavnik pratilac) | c: PASSIVE; the director appoints under čl. 16 st. 1 tač. j | r: čl. 16 st. 1 tač. j
+10.3 | o | TC | help the leader prepare the out-of-classroom teaching and take part in it as accompanying teacher | c: the leader is not the class teacher
+10.4 | o | S | appoint only one teacher or professional associate as leader | c: several classes take part in the out-of-classroom teaching; PASSIVE | v: count=1
+10.5 | o | TE | be a member of the class council of the grade for which the out-of-classroom teaching is organised, or a professional associate of the school | c: except under čl. 10 st. 6 | r: čl. 10 st. 6
+10.6 | p | teacher (subject teacher; predmetni nastavnik) | accompany pupils of class teaching | c: exceptionally; the teacher can take part in the activities foreseen for the pupils
+10.7 | o | TL | draw up, for each form of out-of-classroom teaching, an implementation plan and programme with educational aims, learning outcomes, course of activities and ways of monitoring and evaluating the aims and outcomes achieved
+10.8 | o | TL | draw up, for field teaching, an implementation plan and programme covering educational aims, learning outcomes, teaching aids, forms of work, methods, techniques and research procedures, ways and forms of monitoring, and elements and criteria of evaluation
+10.9 | d | RB | the educational aims and learning outcomes of field teaching derive from the syllabus of the individual subjects, under the approved curriculum
+10.10 | o | S | enter the forms of out-of-classroom teaching carried out in the school's pedagogical documentation and records | c: PASSIVE
+11.1 | d | leader, accompanying teacher and school director | are responsible for carrying out out-of-classroom teaching
+11.2 | o | S | appoint an accompanying teacher besides the leader for every out-of-classroom teaching | c: PASSIVE; printed 'imenovati u nastavnika pratioca' | v: count_min=1
+11.3 | o | S | organise the accompaniment of pupils with difficulties in accordance with the law and the pedagogical standards | c: PASSIVE
+11.4 | d | S | need not secure an accompanying person for other educational activities carried out in the school yard or close to the school | c: except where a pupil with difficulties needs help
+12.1 | p | S | organise a school day trip or a visit on its own or by engaging a service provider | c: in accordance with the regulations on transport, services in tourism and other regulations
+12.2 | p | S | organise for its own pupils, on its own, half-day or one-day out-of-classroom teaching or a visit as a combination of at least two individual services consisting of transport or other tourist and catering services | v: services_min=2
+12.3 | o | S | arrange the services needed directly with the service providers | c: the case of čl. 12 st. 2 | r: čl. 12 st. 2
+12.4 | o | S | engage a service provider in accordance with the regulations on transport, services in tourism and other regulations | c: out-of-classroom teaching that combines at least two individual services (transport, accommodation or other tourist and catering services) forming a whole; the services last longer than 24 hours or include at least one overnight stay; the price must be set in advance; except under čl. 12 st. 5 | v: hours_above=24, nights_min=1, services_min=2 | r: čl. 12 st. 5
+12.5 | p | S | not engage a service provider for the transport of pupils alone | c: exception from čl. 12 st. 4; schools that carry out education under special programmes for children with developmental difficulties; the school has its own means of transport adapted to the children's needs | r: čl. 12 st. 4
+12.6 | o | S | publish a public call for offers on the school's website | c: a service provider is engaged for the out-of-classroom teaching
+12.7 | d | form (obrazac Poziv za organizovanje jednodnevne / višednevne vanučioničke nastave) | the forms of the call for one-day and for several-day out-of-classroom teaching are available on the websites of the school and the Ministry | c: čl. 13 st. 3 calls the form part of the Rulebook, but the gazette prints none | r: čl. 13 st. 3
+13.1 | p | BID | submit an offer on the public call | c: a tourist agency or another natural or legal person; it meets the conditions of the regulations on services in tourism or of special regulations
+13.2 | x | BID | answer the public call | c: R26; the bidder is the head or responsible person of the school publishing the call, or a member of that person's close family; or the bidder has engaged an employee of that school as tourist escort or guide
+13.3 | o | S | publish a public call for each out-of-classroom teaching planned for pupils of a grade, classes or educational groups, under an offer number, on the form that is part of this Rulebook | c: PASSIVE; the gazette prints no form
+13.4 | o | S | publish the public call for one-day out-of-classroom teaching or a visit no later than one month before the planned realisation | v: deadline_months=1, deadline_from=counted back from the planned realisation | q: Javni poziv za jednodnevnu vanučioničku nastavu ili posjetu škola objavljuje najkasnije mjesec dana
+13.4 | o | S | publish the public call for out-of-classroom teaching of several days no later than two months before the planned realisation | c: čl. 13 st. 5 where it is carried out at the start of the school year | v: deadline_months=2, deadline_from=counted back from the planned realisation | r: čl. 13 st. 5 | q: za višednevnu vanučioničku nastavu najkasnije dva mjeseca prije predviđene realizacije
+13.4 | o | S | keep the public call on the school's website until the deadline of the call expires | q: mora biti objavljen na mrežnim stranicama škole do isteka roka za javni poziv
+13.5 | o | S | publish the public call no later than 30 days before the end of the preceding teaching year | c: out-of-classroom teaching of several days is carried out at the start of the school year | v: deadline_days=30, deadline_from=counted back from the end of the preceding teaching year
+13.6 | o | BID | submit offers by the deadline given in the form, in a closed envelope marked 'Javni poziv – ne otvaraj' and with the offer number
+13.7 | p | BID | answer for one, several or all of the offers the school asks for, with the offer number on the form
+13.8 | p | BID | submit the separate envelopes of čl. 13 st. 6 in one envelope marked 'Javni poziv – ne otvaraj' and with the numbers of all offers | c: the bidder answers for several offers | r: čl. 13 st. 6
+13.9 | o | K | consider the only offer received | c: only one offer arrives in time and meets the prescribed conditions; PASSIVE; printed 'nju će se razmatrati'
+13.10 | x | K | consider offers that arrived after the deadline of the public call | c: PASSIVE
+13.11 | o | S | repeat the call for one-day out-of-classroom teaching no later than 15 days before the planned realisation | c: no bidder answered the public call; PASSIVE | v: deadline_days=15, deadline_from=counted back from the planned realisation | q: U slučaju da se na javni poziv ne javi nijedan ponuđač...najkasnije 15 dana
+13.11 | o | S | repeat the call for out-of-classroom teaching of several days no later than 30 days before the planned realisation | c: no bidder answered the public call; PASSIVE | v: deadline_days=30, deadline_from=counted back from the planned realisation | q: poziv se ponavlja … za višednevnu vanučioničku nastavu najkasnije 30 dana prije predviđene realizacije
+13.11 | o | S | keep the repeated call on the school's website until the deadline of the call expires | c: PASSIVE | q: mora biti objavljen na mrežnim stranicama škole do isteka roka za javni poziv
+14.1 | o | S | appoint for each out-of-classroom teaching a separate committee for the public call and the choice of the best offer | c: PASSIVE; the director appoints under čl. 14 st. 4 | r: čl. 14 st. 4 | q: Za svaku vanučioničku nastavu imenuje se posebna komisija...najpovoljnije ponude
+14.1 | d | K | consists of the director, the class teacher, the leader and a representative of the parents | v: count=4 | q: a čine ju direktor, razrednik, nastavnik vodilac, predstavnik roditelja
+14.1 | d | K | includes also a representative of the pupils | c: for pupils of the sixth to ninth grade of primary school and of secondary school | q: za učenike od šestog do devetog razreda osnovne škole te za učenike srednje škole, i predstavnik učenika
+14.2 | o | S | appoint to the committee the class teacher, a parent and a pupil of each class / educational group | c: the same out-of-classroom teaching is planned for several classes / groups; PASSIVE
+14.3 | p | P | take part in the committee's work and give an opinion | c: pupils appointed to the committee | q: Učenici imenovani u komisiju učestvuju u radu komisije, imaju pravo davanja mišljenja
+14.3 | x | P | decide in the committee | c: pupils appointed to the committee; čl. 15 st. 5 has the members of the committee vote, without naming this exception | r: čl. 15 st. 5 | q: nemaju pravo odlučivanja
+14.4 | c | SD | appoint the committee on the proposal of the teachers' council | c: after the annual plan and programme is adopted | v: deadline_days=7, deadline_from=counted back from the publication of the public call
+14.5 | o | K | have an odd number of members | q: Broj članova komisije mora biti neparan
+14.5 | o | S | appoint one accompanying teacher or professional associate to the committee | c: the number of members is even; PASSIVE | v: count=1 | q: U slučaju da je broj članova paran...pratilac
+14.6 | o | K | work at meetings of which minutes are kept | q: Komisija radi na sastancima na kojima se vodi zapisnik
+14.6 | o | KM | elect a president among themselves at the first meeting | q: Članovi komisije na prvom sastanku između sebe biraju predsjednika
+14.6 | x | SD | be president of the committee | q: predsjednika koji ne može biti direktor školske ustanove
+14.7.a | o | K | decide on the date and content of the public call
+14.7.b | o | K | check the offer form
+14.7.c | o | K | set the date and time of the public opening of offers
+14.7.d | o | K | choose the offer
+14.7.e | o | K | inform the governing board, the parents' council and the parents of the class's pupils of the chosen offer
+14.7.f | o | K | ask that the result of the choice be published on the school's website
+15.1 | o | KP | open the offers received on the public call at a meeting of the committee
+15.2 | o | KP | read all offers aloud in public, the data of the offers being entered in the minutes
+15.3 | p | BID | have representatives present at the opening of offers | c: without the right to take part
+15.4 | o | K | put to the vote all offers that meet the conditions
+15.5 | o | KM | vote in secret | c: appointed pupils have no right to decide (čl. 14 st. 3) | r: čl. 14 st. 3 | q: Članovi komisije glasaju tajno
+15.5 | d | K | the committee's decision is final | q: Odluka komisije konačna je
+15.6 | o | K | analyse the offers once more and repeat the vote on them | c: two or more offers get the same highest number of votes
+15.7 | o | S | publish the results of the choice on the school's website | c: PASSIVE
+16.1.a | o | SD | secure for pupils and teachers the organisation and realisation of out-of-classroom teaching or other educational activities outside school in accordance with the syllabus and this Rulebook
+16.1.b | o | SD | encourage teachers and professional associates to carry out out-of-classroom teaching
+16.1.c | o | SD | enable teachers to take part in professional meetings on planning and carrying out out-of-classroom teaching
+16.1.d | o | SD | enable teachers, professional associates, pupils and parents to propose out-of-classroom teaching and other educational activities outside school
+16.1.e | o | SD | enable publication of the public call for the choice of offer
+16.1.f | o | SD | secure the lawfulness of the choice of offer and respect for this Rulebook
+16.1.g | o | SD | appoint the committees | r: čl. 14 st. 4
+16.1.h | o | SD | secure the teaching aids needed for out-of-classroom teaching in accordance with the planned activities
+16.1.i | o | SD | secure accompaniment of pupils in accordance with regulations
+16.1.j | o | SD | appoint the leader and the accompanying teacher in accordance with the planned aims and this Rulebook
+16.1.k | o | SD | issue travel orders and secure funds for the costs of out-of-classroom teaching and the daily allowances of teachers and/or professional associates and of persons accompanying children with difficulties | c: in accordance with regulations; čl. 25 st. 1 has the founder secure the school's funds for daily allowances and accommodation, and čl. 28 has parents pay all costs of several-day activities | r: čl. 25 st. 1; čl. 28
+16.1.l | o | SD | secure a replacement for teachers who are on out-of-classroom teaching so that work in the school goes on undisturbed
+16.1.m | o | SD | organise teaching for pupils who do not take part in the out-of-classroom teaching
+16.1.n | o | SD | inform parents of possible problems during out-of-classroom teaching
+16.1.o | o | SD | enable pupils and teachers to exhibit works from out-of-classroom teaching in the school, or pupils' works to be published on its website | c: in accordance with regulations
+16.1.p | o | SD | ask the service provider for a statement, or for action in accordance with regulations | c: failures in the out-of-classroom teaching were noticed
+16.1.q | o | SD | submit a report on the year's out-of-classroom teaching to the governing board, the parents' council, the teachers' council and the founder
+16.2.a | p | SD | ask the teacher for a written report on each out-of-classroom teaching and, if needed, for additions | r: čl. 19 st. 1 tač. g
+16.2.b | p | SD | send to professional training a teacher who, by the report, did not achieve the planned aims and tasks or did not act in accordance with this Rulebook
+16.2.c | p | SD | refuse the purchase of, and unjustified expenses for, teaching aids planned for out-of-classroom teaching | c: they do not accord with the planned activities
+16.2.d | p | SD | exercise other rights prescribed by this Rulebook
+17.1.a | o | STC | consider proposals for out-of-classroom teaching
+17.1.b | o | STC | analyse the annual report on out-of-classroom teaching | r: čl. 16 st. 1 tač. q
+17.2.a | p | STC | reject a proposal for out-of-classroom teaching | c: čl. 18 st. 1 has the governing board decide on the proposals | r: čl. 18 st. 1
+17.2.b | c | STC | decide on a pedagogical measure against a pupil who did not keep to the prescribed provisions during out-of-classroom teaching
+17.2.c | p | STC | propose that out-of-classroom teaching be postponed | c: exceptional circumstances require it
+18.1 | o | SB | analyse the proposals for out-of-classroom teaching and decide on carrying them out when adopting the annual plan and programme | c: in accordance with this Rulebook
+18.2.a | c | SB | approve out-of-classroom teaching planned outside the borders of Bosnia and Herzegovina | c: with the prior consent of the Ministry | r: čl. 7 st. 2; čl. 7 st. 3
+18.2.b | c | SB | refuse out-of-classroom teaching that for objective reasons was not planned in the annual plan and programme | r: čl. 4 st. 4
+19.1.a | o | TL | draw up, in agreement with accompanying teachers and pupils, a detailed plan of activities with care for pupils' safety and health
+19.1.b | o | TL | inform parents of the aims, tasks, expected activities, achievements and manner of the out-of-classroom teaching and of the rights and duties of pupils and parents
+19.1.c | o | TL | arrange the activities, time of arrival and duration with the service provider, institution or persons taking part
+19.1.d | o | TL | give the necessary data to the tourist escort engaged by the service provider
+19.1.e | o | TL | inform parents and the director at once of damage and/or violence | c: established damage and/or violence by pupils during the out-of-classroom teaching
+19.1.f | o | TL | inform the pupil's parent of illness, injury or accident | q: u slučaju bolesti učenika, ozljeđivanja ili nesreće, obavijestiti učenikova roditelja
+19.1.f | o | TL | inform the director of a longer delay in returning | q: u slučaju duljeg kašnjenja u povratku, obavijestiti direktora
+19.1.g | o | TL | submit to the director a written report on the out-of-classroom teaching
+19.2 | p | TL | act in accordance with regulations in case of violence, respecting the specific conditions | q: u slučaju nasilja postupiti u skladu s propisima poštujući specifične uvjete
+19.2 | p | TL | propose, together with the accompanying teachers, pedagogical measures for a pupil who broke this Rulebook or the school's house rules | r: čl. 17 st. 2 tač. b | q: u saradnji s učiteljima pratiocima predložiti pedagoške mjere...kućnoga reda škole
+20.1.a | o | TLE | propose the plan and programme and the destination of the out-of-classroom teaching
+20.1.b | o | TLE | propose activities for pupils
+20.1.c | o | TLE | take part in preparing and carrying out the planned activities with pupils
+20.1.d | o | TLE | help pupils and give them information on the planned activities
+20.1.e | o | TLE | check that all pupils have arrived at the agreed place
+20.1.f | o | TLE | secure time for pupils' rest and consider proposals and/or complaints
+20.1.g | o | TLE | take care of the protection of pupils' rights and of their safety
+20.1.h | o | TLE | take care of the teaching aids needed for the planned activities
+20.2.a | p | TLE | take part in the committee's work | c: čl. 14 st. 1 makes only the leader a member, čl. 14 st. 5 an accompanying one where the number is even | r: čl. 14 st. 1; čl. 14 st. 5
+20.2.b | p | TLE | ask for and get help of the director and professional associates in preparing and carrying out the out-of-classroom teaching
+20.2.c | p | TLE | inform the director that the bidder does not keep the contract
+20.2.d | p | TLE | have accommodation costs covered | c: out-of-classroom teaching of several days
+20.2.e | p | TLE | receive a daily allowance for official travel | c: in accordance with regulations; not under čl. 20 st. 3 | r: čl. 20 st. 3
+20.3 | d | T | has no right to a daily allowance | c: the activity takes place during regular teaching in the territory of the Canton (e.g. a visit, swimming school)
+21.1.a | o | P | take part in activities before, during and after out-of-classroom teaching or other educational activities as planned
+21.1.b | o | P | carry out responsibly the tasks and duties taken on
+21.1.c | o | P | come to agreed meetings in time
+21.1.d | o | P | not leave the class or group without permission of the leader or accompanying teacher
+21.1.e | o | P | behave suitably and decently at all places of the out-of-classroom teaching, in means of transport, catering and accommodation facilities and institutions visited, respecting their house rules and/or other regulations
+21.1.f | o | P | take care of their own health and safety and not endanger the health, safety and integrity of other participants
+21.1.g | x | P | take alcohol, tobacco products, intoxicants and/or other forbidden substances or encourage other pupils to consume them | c: worded as a duty not to take; printed 'ili ne poticati'
+21.1.h | o | P | report every problem and difficulty to the teacher
+21.2.a | p | P | be included in time in the choice of destination and the planning of activities
+21.2.b | p | P | receive timely information on the out-of-classroom teaching
+21.2.c | p | P | take part safely in the out-of-classroom teaching
+21.2.d | p | P | receive help from the teacher and/or tourist escort
+22.1.a | o | PAR | confirm participation in out-of-classroom teaching with the chosen service provider by signing the contract | r: čl. 28
+22.1.b | o | PAR | inform the leader of the pupil's health or other difficulties and specific needs
+22.1.c | o | PAR | give the teacher a telephone and/or mobile number for contact in case of need
+22.1.d | o | PAR | instruct the child and warn it of norms of socially acceptable behaviour, possible dangers, the ban on alcohol, opiates, nicotine and narcotics, and the need to respect the teacher's decisions during the out-of-classroom teaching
+22.1.e | o | PAR | accept the duty to come for the child in case of illness or serious breaches of certain rules
+22.1.f | o | PAR | bear financial responsibility for damage that the teacher established was caused intentionally by the child
+22.2.a | p | PAR | propose the destination of the out-of-classroom teaching in accordance with the syllabuses
+22.2.b | p | PAR | confirm by signing consent that the child takes part in out-of-classroom teaching or another educational activity | r: čl. 5 st. 2
+22.2.c | p | PAR | receive in time information on the out-of-classroom teaching, and the necessary information during it or in other justified cases
+22.2.d | p | PAR | ask the class teacher in writing to exempt the child from compulsory out-of-classroom teaching | c: health difficulties of the child or other justified reasons | r: čl. 9 st. 2
+22.2.e | p | PAR | put a question and get an answer about shortcomings noticed in organising and carrying out out-of-classroom teaching and other educational activities
+22.2.f | p | PAR | receive reimbursement of costs and damages from the service provider | c: damage suffered because of failures in organising and carrying out the out-of-classroom teaching | r: čl. 23 st. 1 tač. c
+23.1.a | o | PRO | give users of services all necessary information
+23.1.b | o | PRO | provide services in accordance with the contract and the special regulations on services in tourism and the transport of children
+23.1.c | o | PRO | reimburse costs and damages to the pupil and the parents | c: damage suffered because of failures in organising and carrying out the out-of-classroom teaching and/or action contrary to the contract
+23.2.a | p | PRO | make information on offers available to schools by promotional materials, presentation etc.
+23.2.b | p | PRO | deny travel to a pupil whose parents did not pay for the trip by the deadline of the travel contract
+23.2.c | p | PRO | ask for and get from the school information needed for good realisation of the trip (certified lists of pupils, data on pupils' specific needs, on teachers etc.)
+23.2.d | p | PRO | correct the price of the offer in agreement with the committee | c: the number of participants changes by 10 % or more | v: percent_min=10
+24.1.a | o | OTH | submit a plan and programme with clearly worked out aims, activities, expected outcomes and planned aids | c: at the school's request
+24.1.b | o | OTH | adapt the programme offered to the pupils' needs and specific features | c: at the leader's request
+24.2 | p | OTH | offer educational programmes to schools | r: čl. 24 st. 1
+25.1 | o | F | secure for the school funds for teachers' daily allowances and accommodation for out-of-classroom teaching | c: in accordance with regulations; except under čl. 25 st. 2 | r: čl. 25 st. 2
+25.2 | d | F | is not obliged to secure funds for daily allowances and accommodation | c: exception from čl. 25 st. 1; the funds are secured within a certain project or programme | r: čl. 25 st. 1
+25.3.a | p | F | take part in out-of-classroom teaching in the place of the school or in the territory for which it is competent | c: at the request of a teacher or the director
+25.3.b | p | F | propose and finance projects carried out in out-of-classroom teaching or other educational activities in accordance with the syllabuses
+25.3.c | p | F | receive the annual report on out-of-classroom teaching | r: čl. 16 st. 1 tač. q
+26.1 | x | S | choose a destination or manner of transport that endangers pupils' health or safety | c: PASSIVE
+26.2 | o | S | give pupils and parents a list of suitable footwear, clothing or equipment | c: the programme requires it; 'trebaju dobiti'; the text does not name who gives it
+26.3 | c | SB | forbid the out-of-classroom teaching, proposing another manner of realisation where possible | c: political unrest, terrorist attacks, natural disasters, epidemics or other circumstances that would endanger the health and safety of pupils and teachers; after a thorough assessment of the degree of danger and a recommendation of the competent institutions of Bosnia and Herzegovina and the Canton
+26.4 | o | S | use for the transport of pupils only means of transport that accord with the regulations on the safe transport of children | c: PASSIVE
+26.5 | o | T | one of the teachers goes with the pupil and informs the parent at once of the child's whereabouts (hospital etc.) and the nature of the illness or injury | c: the pupil has to be taken to a doctor | v: count_min=1
+27.1 | x | ANY | take part in out-of-classroom teaching or another educational activity | c: persons who are not pupils or employees of the school, that is, whom the teachers did not name in connection with the planned aims; except under čl. 27 st. 2 | r: čl. 27 st. 2
+27.2 | p | person accompanying a pupil with difficulties | take part in the activities of čl. 27 st. 1 | c: exceptionally; the director, the class teacher and the school's professional associates decide | r: čl. 27 st. 1
+28 | o | PAR | sign the contract for out-of-classroom teaching or a visit of several days with the service provider whose offer the committee chose, and pay all costs directly under the contract | c: printed 'komisije škole'; teachers' daily allowances and accommodation: čl. 25 st. 1 | r: čl. 25 st. 1
+29 | d | RB | enters into force from the school year 2014/2015 and is to be published in the Službene novine Srednjobosanskog kantona | c: adopted on 9. 10. 2014, after that school year had begun | v: applies_from_school_year=2014/2015
+
+@ canton-srednjobosanski/pravilnik-o-vrsti-vlastitih-i-ostalih-prihoda-osnovnih-i-srednjih-skola
+1 | d | RB | sets the kinds of own and other revenue of primary and secondary schools and the manner and deadlines of their distribution
+2.1.a | d | OR | rent for the school's premises and equipment leased out | c: earned by a primary or secondary school in accordance with the law | r: čl. 6
+2.1.b | d | OR | fees for forms in the issue of certificates and other documents from the school's official records | c: earned by a primary or secondary school in accordance with the law; not in the list of 6/24 čl. 5 st. 1 tač. a | r: čl. 16
+2.1.c | d | OR | revenue from the education of adults (external candidates; vanredni kandidati) | c: earned by a primary or secondary school in accordance with the law | r: čl. 13
+2.1.d | d | OR | revenue from the sale of goods and services on the market, from production in school workshops and school farms and from services in practical teaching | c: earned by a primary or secondary school in accordance with the law | r: čl. 18 st. 1
+2.1.e | d | OR | pupils' enrolment fee (upisnina – participacija) | c: secondary schools only | r: čl. 17
+2.1.f | d | OR | revenue from the sale of intellectual services | c: earned by a primary or secondary school in accordance with the law | r: čl. 18 st. 1
+2.1.g | d | OR | revenue from the publication of a school newspaper | c: earned by a primary or secondary school in accordance with the law | r: čl. 18 st. 1
+2.1.h | d | OR | compensation from co-financing the admission of trainees | c: earned by a primary or secondary school in accordance with the law; not in the list of 6/24 čl. 5 st. 1 tač. a | r: čl. 18 st. 1
+2.1.i | d | OR | revenue from other sources in accordance with the law | c: only with the prior consent of the Ministry (čl. 18 st. 4) | r: čl. 18 st. 4
+2.2 | p | school (primary music, ballet, dance, art and sports school) | acquire revenue also by a fee from parents | c: the amount is set by the governing board with the consent of the Ministry
+3..a | d | OTR | revenue from performing the school's basic activity prescribed by the primary and secondary school laws, for which a set fee is prescribed | r: ZOS; ZSS
+3..b | d | OTR | revenue for services the school provides to a legal or natural person | c: 6/24 čl. 2 st. 1 counts revenue of secondary activities on the market as own revenue
+3..c | d | OTR | revenue in internal dealings between schools and users of the cantonal budget
+3..d | d | OTR | earmarked revenue: donations of legal and natural persons and humanitarian organisations or grants; revenue from legacies, gifts and estates
+3..e | d | OTR | funds that parents / guardians pay for established material damage in the school
+4.1 | o | S | pay the revenue of čl. 2 st. 1 to the deposit accounts of public revenue of the cantonal budget | c: PASSIVE; in accordance with the FBiH rulebook on the manner of payment of public revenue (41/09, 46/09, 56/09) and the cantonal instruction 11/04 | r: čl. 2 st. 1; Pravilnik o načinu uplate javnih prihoda budžeta i vanbudžetskih fondova na teritoriji Federacije Bosne i Hercegovine; Uputa o načinu uplaćivanja i trošenja prihoda budžetskih korisnika | q: Prihodi iz stava (1) člana 2. ovoga pravilnika uplaćuju se na depozitne račune javnih prihoda Budžeta Kantona
+4.2 | o | S | record cash payments of own revenue and pay them to the deposit account of the cantonal budget | c: PASSIVE; the text sets no deadline, 6/24 čl. 4 st. 2 sets the next day
+5.1 | o | S | plan, on the basis of planned own revenue, the expenditure it will cover from it
+5.2 | o | S | use the revenue of čl. 2 to cover expenses of the activities that earned it, and the rest for the school's current and capital expenses | r: čl. 2
+5.3 | d | OR | may be used only during the fiscal year; the unused part becomes public revenue of the cantonal budget
+5.4 | o | S | show revenue and expenditure under this Rulebook in gross amounts | c: PASSIVE
+6.1.a | p | S | lease out premises and equipment of the school | c: the lease does not hinder the realisation of the curriculum
+6.1.b | o | S | pay the rent every month, in KM, to the deposit account of the cantonal budget | c: where it leases out premises and equipment | v: interval_months=1
+6.1.c | o | S | keep suitable records of the lease contracts concluded, besides the prescribed bookkeeping | c: where it leases out premises and equipment
+6.1.d | o | S | report to the Ministry every month on rent invoiced and collected and on its spending by purpose | c: where it leases out premises and equipment | v: interval_months=1 | r: čl. 21
+6.2 | c | MIN | the rent the lessee pays is set by the lease prices of premises and equipment that the Ministry set for the same and similar purposes
+7.1 | p | S | lease out premises and equipment where no rent is set at the level of the Canton or the municipality | c: no rent for premises and equipment is set at the level of the Canton or of the municipality of the school's seat; the rent covers all current expenses of the lease; the rent is paid into the cantonal budget, organisational code of the school; the rent is not lower than the amounts of čl. 7 st. 1 tač. a to o; except under čl. 7 st. 2 | r: čl. 7 st. 2 | q: Ako na nivou Kantona ili općine na čijem je području sjedište škole nije utvrđen iznos...ne može biti niži
++ where no rent is set at the level of the Canton or the municipality (čl. 7 st. 1), except under čl. 7 st. 2
+7.1.a | x | S | lease office space for less than 5.00 KM per m2 a month | v: amount_km_min=5.00
+7.1.b | x | S | lease a computer classroom with equipment for less than 50.00 KM an hour | v: amount_km_min=50.00
+7.1.c | x | S | lease a classic classroom for foreign language and other theoretical teaching for less than 5.00 KM an hour | v: amount_km_min=5.00
+7.1.d | x | S | lease space for serving hot and cold food and drinks and soft drinks for less than 15.00 KM per m2 a month | v: amount_km_min=15.00
+7.1.e | x | S | lease a sports hall of up to 150 m2 for less than 10.00 KM an hour | v: amount_km_min=10.00, area_m2_max=150
+7.1.f | x | S | lease a sports hall of 151 m2 to 300 m2 for less than 20.00 KM an hour | v: amount_km_min=20.00, area_m2_min=151, area_m2_max=300
+7.1.g | x | S | lease other sports halls for less than 50.00 KM an hour | v: amount_km_min=50.00
+7.1.h | x | S | lease an open sports facility for less than 15.00 KM an hour | v: amount_km_min=15.00
+7.1.i | x | S | lease an asphalt playground (handball, basketball, volleyball, tennis etc.) for less than 5.00 KM an hour | v: amount_km_min=5.00
+7.1.j | x | S | lease a football pitch for less than 25.00 KM an hour | v: amount_km_min=25.00
+7.1.k | x | S | lease an asphalt football pitch for less than 15.00 KM an hour | v: amount_km_min=15.00
+7.1.l | x | S | lease a football pitch with another surface for less than 10.00 KM an hour | v: amount_km_min=10.00
+7.1.m | x | S | lease a fitness room (trim-kabinet) for less than 10.00 KM an hour | v: amount_km_min=10.00
+7.1.n | x | S | lease space with electricity connections for a vending machine for less than 150.00 KM a month per machine | v: amount_km_min=150.00
+7.1.o | x | S | lease open space for a kiosk or similar use for less than 5.00 KM per m2 a month, overheads not included | v: amount_km_min=5.00
++
+7.2 | p | S | lease premises and equipment to the local community in the school's seat for less than the amounts of čl. 7 st. 1 | c: with the consent of the Ministry; for the programme of public needs of the local community | r: čl. 7 st. 1
+8.1.a | o | S | obtain the prior consent of the Ministry with an opinion on the legal validity of the lease contract | c: before concluding a lease contract on premises and equipment
+8.1.b | o | S | obtain a decision of the governing board on the lease | c: before concluding a lease contract on premises and equipment
+8.1.c | o | S | carry out a public competition | c: before concluding a lease contract on premises and equipment; except leases of up to 10 hours a day | q: provesti javni konkurs
+8.1 | p | S | not publish a public competition | c: exceptionally; the premises and equipment are leased temporarily, up to 10 hours a day per lessee | v: hours_per_day_max=10 | q: Iznimno, osnovne i srednje škole nisu dužne objaviti javni konkurs...po zakupcu
+8.2 | c | SD | conclude the lease contract on premises and equipment of the school | q: Ugovor o davanju u zakup prostora i opreme škole sklapa direktor škole
+8.2 | o | SD | send the Ministry a copy of the lease contract | c: after concluding the contract | q: direktor škole koji, nakon sklapanja ugovora o zakupu, Ministarstvu dostavlja kopiju ugovora
+9.1 | o | LC | be concluded for at most one year | v: period_years_max=1 | q: Ugovor o zakupu sklapa se najdulje na godinu dana
+9.1.a | o | LC | contain data on the business premises or equipment
+9.1.b | o | LC | contain data on the lessee's activity
+9.1.c | o | LC | contain the amount of the rent
+9.1.d | o | LC | contain deadlines of payment
+9.1.e | o | LC | contain the period for which it is concluded
+9.1.f | o | LC | contain a provision forbidding sublease of the premises or equipment
+9.1.g | o | LC | contain provisions on termination and notice periods
+9.1.h | o | LC | contain a provision on covering the costs of damage to the premises or equipment
+9.2 | d | LC | is void | c: concluded without the consent of the Ministry and without the opinion on its legal validity | r: čl. 8 st. 1 tač. a
+9.3 | d | LC | stays in force until the period for which it was concluded expires | c: concluded before this Rulebook entered into force
+9.4 | x | S | lease out premises and equipment of the school for political activity and promotion of political parties | c: PASSIVE
+10 | o | S | set the price of services and products only at the level that covers the expenses | c: the school gives premises or equipment to help and accommodate citizens (lodging, food etc.); the governing board decides
+11.1.a | o | CAN | receive 30 % of the revenue from leasing out premises and equipment of the school | c: PASSIVE; LATER | v: percent=30 | r: RB624 čl. 5 st. 2; RB624 čl. 6
+11.1.b | p | S | receive 70 % of the revenue from leasing out premises and equipment of the school | c: PASSIVE; LATER | v: percent=70 | r: RB624 čl. 5 st. 2; RB624 čl. 6
+12.1 | p | S | educate adults by the procedures, conditions and manner of a special regulation of the Ministry
+12.2 | o | AL | bear the costs of schooling, or have them borne by the employer, the employment service etc. | c: the text lists the person educated, the employer, the employment service 'i dr.'
+12.3 | c | SB | decide on carrying out adult education and appoint the commission for its organisation and implementation | c: on the proposal of the director | q: Upravni odbor škole, na prijedlog direktora škole...obrazovanja odraslih lica, koju čine
+12.3.a | d | AEC | has a president: the director or the assistant director
+12.3.b | d | AEC | has a member: a teacher or the school's pedagogue | c: čl. 15 st. 2 tač. b describes the member as a teacher of the same or related field or a pedagogue | r: čl. 15 st. 2 tač. b
+12.3.c | d | AEC | has an administrative worker: the secretary or an administrative worker
+12.4 | c | SD | appoint one or more examination committees, depending on the programme | c: on the proposal of the teachers' council | v: count_min=1 | q: Direktor škole, na prijedlog nastavničkog vijeća škole...u sastavu
+12.4.a | d | EXC | has a president: a teacher of the same or a related educational field
+12.4.b | d | EXC | has an examiner: the subject teacher
+12.4.c | d | EXC | has a permanent member: a teacher of the same or a related educational field
+13.1 | o | AL | pay an enrolment fee of 100.00 KM for adult education | v: amount_km=100.00
+13.2 | o | AL | pay 80.00 KM for one subject with instruction and the written and oral part of the examination | v: amount_km=80.00
+13.3 | o | AL | pay 60.00 KM for one subject with instruction and the oral part of the examination | v: amount_km=60.00
+13.4 | o | AL | pay 350.00 KM for the final examination in three-year secondary education | v: amount_km=350.00, study_years=3 | q: Cijena koju kandidat plaća za završni ispit u srednjem obrazovanju trogodišnjeg trajanja iznosi 350,00 KM
+13.4 | o | AL | pay 400.00 KM for the final examination in four-year secondary education | v: amount_km=400.00, study_years=4 | q: 400,00 KM za završni ispit u srednjem obrazovanju četverogodišnjeg trajanja
+13.5 | o | AL | pay an additional 50 % of the price of čl. 13 st. 2, 3 or 4, depending on the examination | c: the candidate did not pass and was sent to take the examination before a committee | v: percent=50 | r: čl. 13 st. 2; čl. 13 st. 3; čl. 13 st. 4
+14.1 | d | OR | the enrolment fee of čl. 13 st. 1 is wholly revenue of the school and is paid to the deposit account, organisational code of the school, for its current and capital expenses | v: percent=100 | r: čl. 13 st. 1
+14.2.a | o | CAN | receive 30 % of the revenue of čl. 13 st. 2, 3 and 4 | c: PASSIVE; LATER; the distribution of the additional 50 % of čl. 13 st. 5 is not named | v: percent=30 | r: čl. 13 st. 2; čl. 13 st. 3; čl. 13 st. 4; RB624 čl. 5 st. 1 tač. a; RB624 čl. 6
+14.2.b | p | S | receive 70 % of the revenue of čl. 13 st. 2, 3 and 4 | c: PASSIVE; LATER; the distribution of the additional 50 % of čl. 13 st. 5 is not named | v: percent=70 | r: čl. 13 st. 2; čl. 13 st. 3; čl. 13 st. 4; RB624 čl. 5 st. 1 tač. a; RB624 čl. 6
+15.1 | p | commission for adult education and examination committee (komisija iz čl. 12 st. 3 i ispitna komisija iz čl. 12 st. 4) | receive a net fee for the work done | c: paid out of the part of the revenue of čl. 13 st. 2, 3 and 4 | r: čl. 12 st. 3; čl. 12 st. 4; čl. 13
++ net; for carrying out primary education of adults (osnovno obrazovanje odraslih lica), as čl. 15 st. 2 says
+15.2.a | p | AEC | the president receives 4.00 KM per examination held and 20.00 KM per final examination held | v: amount_km=4.00, amount_km_final_exam=20.00 | r: čl. 12 st. 3
+15.2.b | p | AEC | the member receives 3.00 KM per examination held and 15.00 KM per final examination held | v: amount_km=3.00, amount_km_final_exam=15.00 | r: čl. 12 st. 3
+15.2.c | p | AEC | the administrative worker receives 2.00 KM per examination held and 10.00 KM per final examination held | v: amount_km=2.00, amount_km_final_exam=10.00 | r: čl. 12 st. 3
++ net
+15.3.a | p | EXC | the president receives 3.00 KM per examination held and 20.00 KM per final examination held | v: amount_km=3.00, amount_km_final_exam=20.00 | r: čl. 12 st. 4
+15.3.b | p | EXC | the examiner receives 20.00 KM per examination held for a subject with instruction, the written or practical part and the oral part | v: amount_km=20.00 | r: čl. 12 st. 4; čl. 13 st. 2
+15.3.c | p | EXC | the examiner receives 15.00 KM per examination held for a subject with instruction and the oral part | v: amount_km=15.00 | r: čl. 12 st. 4; čl. 13 st. 3
+15.3.d | p | teacher (mentor; nastavnik-mentor) | receive 60.00 KM for mentoring during the preparation and taking of the final examination, and 20.00 KM per final examination held | v: amount_km=60.00, amount_km_final_exam=20.00
+15.3.e | p | EXC | the permanent member receives 3.00 KM per examination held and 15.00 KM per final examination held | v: amount_km=3.00, amount_km_final_exam=15.00 | r: čl. 12 st. 4
++
+15.4 | c | SD | issue the ruling on payment of fees under čl. 15 and submit it to the Ministry for payment
+16.1 | o | S | issue certificates and other documents from its official records at the price of 10.00 KM | c: except documents of čl. 16 st. 2; the criteria 4/16 exempt all primary school pupils and some secondary school pupils from the fee | v: amount_km=10.00 | r: čl. 16 st. 2; Kriteriji oslobađanja učenika od plaćanja naknade i upisnine – participacije čl. 2 | q: Osnovne i srednje škole izdaju uvjerenja...10,00 KM
+16.1 | d | RB | the issue and charging of copies of certificates or rulings and of duplicates of documents is regulated by the law on cantonal administrative fees | r: Zakon o kantonalnim administrativnim taksama; čl. 19 st. 3 | q: Izdavanje i naplaćivanje prijepisa uvjerenja...taksama
+16.2 | x | S | charge regular pupils for educational documents issued at the end of a grade or on completion of schooling | c: PASSIVE
+16.3 | d | OR | the revenue of čl. 16 st. 1 is wholly revenue of the school and is paid to its organisational code for its current and capital expenses | v: percent=100 | r: čl. 16 st. 1
+17.1 | p | SS | acquire revenue from the enrolment fee (upisnina – participacija) of enrolled regular pupils | c: secondary schools only; on a decision of the governing board; not more than 30.00 KM | v: amount_km_max=30.00 | r: ZSS čl. 120
+17.2 | d | RB | exemption from the enrolment fee is regulated by the criteria on exempting pupils from it | r: čl. 17 st. 1; Kriteriji oslobađanja učenika od plaćanja naknade i upisnine – participacije čl. 3
+17.3 | d | OR | the revenue from the enrolment fee is wholly revenue of the school and is paid to its organisational code for its current and capital expenses | c: the text cites 'stav (2)', the exemption, where the revenue is that of st. 1 | v: percent=100 | r: čl. 17 st. 1
+17.4 | x | S | take contributions from pupils or parents for current and capital expenses, equipping and maintaining school premises and equipment and other expenses of the school | c: except on a voluntary basis, with a written statement of the child's parent / guardian
+18.1 | d | OR | the sale of goods and services from school workshops, school farms and practical teaching, the sale of intellectual services, the publication of a school newspaper and the compensation from co-financing the admission of trainees are own revenue of the school | q: Ostali vlastiti prihodi škola...vlastiti su prihodi škole
+18.1 | c | SB | set the amount and the manner of distribution of the revenue of čl. 18 st. 1 | c: on the proposal of the director | q: čiji iznos i način raspodjele utvrđuje upravni odbor škole na prijedlog direktora škole
+18.2 | o | S | use the own revenue of čl. 18 st. 1 to cover expenses of the activities that earned it, and the rest for current and capital expenses | r: čl. 18 st. 1
+18.3 | o | S | have a decision of the governing board on the own revenue of čl. 18 and keep bookkeeping records in the school
+18.4 | p | S | acquire own revenue from other sources not named in the Rulebook | c: in accordance with the law; only with the prior consent of the Ministry
+19.1 | o | S | sign a contract with the donor on a donation or other help and submit a written report on the spending of the financial support received
+19.2 | o | S | direct the whole revenue to improving its activity | c: the donor or a natural or legal person does not set the purpose of the donation or other help
+19.3 | d | RB | the issue and charging of copies of certificates or rulings and of duplicates of a document is regulated by the law on cantonal administrative fees | r: Zakon o kantonalnim administrativnim taksama; čl. 16 st. 1
+20.1 | o | S | collect claims from own revenue in time and take all measures for their realisation in accordance with the law
+20.2 | o | S | book data by kinds of revenue and receipts and of expenditure and expenses | c: for the activities this Rulebook governs
+21 | o | S | submit to the Ministry monthly reports on kinds of own revenue, proof of payment to the deposit account and the manner of distribution to the school's economic codes | v: interval_months=1
+22.1 | d | RB | the Instruction on own and other revenue of primary and secondary schools, Broj: 01-14-207/08-2 of 31. 3. 2008, and its amendments 01-14-207/08-3 of 16. 4. 2008 and 01-14-207/08-4 of 18. 8. 2008 cease to be in force when it enters into force | q: Stupanjem na snagu Pravilnika prestaje važiti Instrukcija...od 31. marta 2008. godine
+22.2 | o | S | align their rulebooks or adopt their own rulebooks and acts in accordance with this Rulebook | v: deadline_days=30, deadline_from=the day the Rulebook is adopted
+23 | d | RB | enters into force on the day of adoption and is to be published in the Službene novine Srednjobosanskog kantona | c: adopted on 29. 10. 2015, published on 18. 12. 2015 | v: in_force_days_after_adoption=0
+
+@ canton-srednjobosanski/kriteriji-oslobadjanja-ucenika-od-placanja-naknade-i-upisnine-participacije
+1 | d | CR | set the conditions for exempting primary and secondary school pupils from the fees and enrolment fees defined in the rulebook on own and other revenue of schools (13/15) | r: Pravilnik o vrsti vlastitih i ostalih prihoda te načinu i rokovima njihove raspodjele u osnovnim i srednjim školama čl. 16; Pravilnik o vrsti vlastitih i ostalih prihoda te načinu i rokovima njihove raspodjele u osnovnim i srednjim školama čl. 17
+2.1 | p | PP | be exempt from the fee for certificates and other documents from the school's official records | c: every primary school pupil to whom they are issued | r: Pravilnik o vrsti vlastitih i ostalih prihoda te načinu i rokovima njihove raspodjele u osnovnim i srednjim školama čl. 16 st. 1
++ a secondary school pupil to whom certificates and other documents from the school's official records are issued
+2.2 | p | PS | be exempt from the fee for certificates and other documents: child of killed and missing fighters and of war invalids of the Defensive-Liberation War (Odbrambeno-oslobodilački rat) | q: ^ … ~dijete poginulih
+2.2 | p | PS | be exempt from the fee for certificates and other documents: child of unemployed fighters of the Defensive-Liberation War | q: ^ … ~dijete nezaposlenih
+2.2 | p | PS | be exempt from the fee for certificates and other documents: child whose parents receive social assistance | q: ^ … ~dijete čiji
+2.2 | p | PS | be exempt from the fee for certificates and other documents: only one pupil of a family, the oldest, pays | c: two or more children of the same family are in schooling; the text does not say in which schools | v: children_min=2, paying_count=1 | q: ^ … ~ako se iz iste porodice
++ a pupil who enrols in a secondary school as a regular pupil
+3 | p | PR | be exempt from the enrolment fee: child of killed and missing fighters and of war invalids of the Defensive-Liberation War (Odbrambeno-oslobodilački rat) | q: ^ … ~dijete poginulih
+3 | p | PR | be exempt from the enrolment fee: child of unemployed fighters of the Defensive-Liberation War | q: ^ … ~dijete nezaposlenih
+3 | p | PR | be exempt from the enrolment fee: child whose parents receive social assistance | q: ^ … ~dijete čiji
+3 | p | PR | be exempt from the enrolment fee: only one pupil of a family, the oldest, pays | c: two or more children of the same family are in schooling; the text does not say in which schools | v: children_min=2, paying_count=1 | q: ^ … ~ako se iz iste porodice
++
+4 | d | CR | enter into force on the day of adoption and are to be published in the Službene novine Srednjobosanskog kantona | c: adopted on 2. 2. 2016 | v: in_force_days_after_adoption=0
+
+@ canton-srednjobosanski/pravilnik-o-vrstama-vlastitih-javnih-prihoda
+1 | d | RB | sets own revenue, its kinds and the manner of its use by users of the cantonal budget
+2.1 | d | OR | revenue that budget users earn by performing secondary activities and other work on the market
+2.2 | d | OR | does not cover revenue that budget users earn by performing the basic activity prescribed by law or another founding regulation, for which regulations set the fee for the service to legal and natural persons, nor revenue in internal dealings between budget users of the same level of government
+3 | d | OR | is public revenue of the cantonal budget and is distributed in accordance with this Rulebook | r: čl. 6
+4.1 | o | BU | pay the revenue of čl. 2 st. 1 to the deposit account of the cantonal budget; it may also be collected in cash | c: PASSIVE | r: čl. 2 st. 1
+4.2 | o | BU | pay own revenue earned in cash to the deposit account no later than the next day after it was paid | v: deadline_days=1, deadline_from=the payment | q: Budžetski korisnik dužan je vlastite prihode...izvršene uplate
+4.2 | x | BU | use cash collected to settle current liabilities | q: naplaćena gotovina se ne može koristiti za podmirenje tekućih obaveza
+4.3 | o | BU | pay and record own revenue in accordance with the FBiH rulebook on the payment, allocation and distribution of public revenue and the instruction on executing the budget from the Single Treasury Account (34/16) | c: PASSIVE | r: Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine; Uputstvo o izvršavanju budžeta s Jedinstvenog računa Trezora
++ budget users in the field of education, science, youth, culture and sport
+5.1.a | d | OR | (item 1) revenue from the education of adults (external candidates) | q: ~1) 
+5.1.a | d | OR | (item 2) revenue from the sale of goods and services on the market from production in school workshops and school farms and services in practical teaching | q: ~2) 
+5.1.a | d | OR | (item 3) revenue from the enrolment fee (secondary schools), pupils' contribution | q: ~3) 
+5.1.a | d | OR | (item 4) revenue from the sale of intellectual services | q: ~4) 
+5.1.a | d | OR | (item 5) revenue from the publication of a school newspaper | q: ~5) 
+5.1.a | d | OR | (item 6) fee borne by the candidate for the professional examination of educators, teachers, professors and professional associates | q: ~6) 
+5.1.a | d | OR | (item 7) fee borne by the candidate for the examination for drivers of motor vehicles | q: ~7) 
+5.1.a | d | OR | (item 8) fee in the procedure of acquiring the licence of an examiner for the oral and practical part of the driving examination | q: ~8) 
+5.1.a | d | OR | (item 9) fee in the procedure of acquiring the title of driving instructor | q: ~9) 
++
+5.1.b | d* | OR | in the field of justice and administration: fee for the professional administrative examination (stručni upravni ispit) | q: ~1) 
+5.1.c | d* | OR | in the field of internal affairs: fees for escorting oversized cargo and 'B' materials (explosives), for issuing a record of an inspection of a traffic accident, for securing public gatherings, from the coffee kitchen, from the sale of old paper (registry material destroyed under regulations), for additional costs of issuing a travel document sooner than prescribed, and revenue from the sale of old registration plates | q: ^
+5.1.d | d* | OR | in the field of the Cantonal Archive: revenue from issuing confirmations / certificates, copies and other documents, taking over archival material from holders and creators, depositing archival material and archival activity, professional help to registries (arranging archival material), use of archival fonds and collections (research of data), professional supervision, selection of archival material, separation of worthless registry material and drawing up lists of categories with retention periods, scientific research and publishing, and professional-educational content | q: ^
++ budget users of all fields
+5.2.a | p | BU | earn own revenue from renting out land
+5.2.b | p | BU | earn own revenue from renting out business premises
+5.2.c | p | BU | earn own revenue from renting out other real estate
+5.2.d | p | BU | earn own revenue from renting out vehicles and equipment
+5.2.e | p | BU | earn own revenue from giving tender documentation in public procurement procedures
+5.2.f | p | BU | earn own revenue from copying and binding written material
+5.2.g | p | BU | earn own revenue from advertising services
++
+5.3 | d* | OR | is classified by kinds of revenue with codes: 1 services to natural persons 722611, 2 to legal persons 722612, 3 to others 722613, 4 scientific research 722613, 5 sale of goods to convicted persons 722615, 6 services to other levels of government 722621, 7 the same for detained persons 722622, 8 the same as refund for printing registers and other forms 722623, 9 renting out land 722641, 10 business premises 722642, 11 other real estate 722643, 12 vehicles 722644, 13 equipment 722645, 14 sale of services, access and use 722651, 15 scientific research, studies, evaluations, equivalence, expert opinions and other professional services 722652, 16 professional-educational activities and public appearances 722653, 17 advertising 722654, 18 distribution and sale of publications, materials and forms 722655, 19 cyclical education, school in nature, extended stay in schools, tuition and enrolment fees etc. 722656, 20 sale of objects made in workshops for educational and occupational activities and practical teaching, and promotional material 722657, 21 other activities 722659 | c: in the sense of this Rulebook and of the FBiH rulebook on the payment, allocation and distribution of public revenue; code 722613 is printed twice, for items 3 and 4 | r: Pravilnik o načinu uplate, pripadnosti i raspodjele javnih prihoda u Federaciji Bosne i Hercegovine | q: ^
+6 | d | OR | the own revenue of čl. 5 is 100 % revenue of the budget users that earned it | c: the earlier school rulebook 13/15 gives the cantonal budget 30 % of rent and of adult education examination fees (its čl. 11 and 14), and this Rulebook repeals nothing in words | v: percent=100 | r: čl. 5; Pravilnik o vrsti vlastitih i ostalih prihoda te načinu i rokovima njihove raspodjele u osnovnim i srednjim školama čl. 11; Pravilnik o vrsti vlastitih i ostalih prihoda te načinu i rokovima njihove raspodjele u osnovnim i srednjim školama čl. 14
+7.1 | o | BU | plan, on the basis of own revenue, also the expenditure it will cover from it
+7.2 | o | BU | use the own revenue of čl. 5 to cover expenses of the activities that earned it, and the rest for current and capital expenses | r: čl. 5
+7.3 | d | OR | may be used only during the fiscal year; the unspent part becomes part of the Budget
+8.1 | o | budget user (within the section of a ministry; budžetski korisnik iz razdjela ministarstva) | adopt a special act on the use of own revenue | c: it earns own revenue of čl. 5; with the opinion and consent of the Ministry of Finance | v: deadline_days=30, deadline_from=the entry into force of the Rulebook | r: čl. 5
+8.2 | o | MBU | adopt a special act on the use of own revenue | c: they earn own revenue of čl. 5; with the opinion and consent of the Ministry of Finance | v: deadline_days=30, deadline_from=the entry into force of the Rulebook | r: čl. 5
+9.1 | o | BU | regularly follow the maturity and collection of own revenue through the reports of the Ministry of Finance
+9.2 | o | BU | is responsible for the complete and timely payment of own revenue to the deposit account of the Canton
+9.3 | o | BU | distribute own revenue earned and collected to expenditure in its monthly plans of budget execution
+10 | c | MRF | prescribe by an instruction the manner of recording, using and returning own revenue
+11 | d | RB | enters into force on the day after its publication in the Službene novine Srednjobosanskog kantona | c: published on 29. 5. 2024, in force 30. 5. 2024 | v: in_force_days_after_publication=1

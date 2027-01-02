@@ -84,6 +84,8 @@ Pedagogical standards for preschool, primary and secondary schools: MH-3010. The
 
 ### Srednjobosanski kanton
 
+Excursions, own revenue and fee exemption (MH-3191): norms MH-3519 (done: 206, 116, 11 and 39 norms); search MH-3853.
+
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
 | `canton-srednjobosanski/pravilnik-o-dopunama-pravilnika-o-pracenju-napredovanja-provjeravanju-i-ocjenjivanju-ucenika-u-osnovnoj-skoli-7-16` | 7/16 | 5 | 1 / 0 / 0 | none |

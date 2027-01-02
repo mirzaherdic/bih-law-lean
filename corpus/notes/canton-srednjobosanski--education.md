@@ -191,6 +191,9 @@ Acts: `canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-o
 - **Leads** of these five: `documentation/leads/mh-3520-sbk-special-needs-preschool.md`.
 - **Own revenue, two rulebooks**: 13/15 (Ministry of Education) leaves 30 % to the cantonal budget (čl. 11, 14); 6/24 (Ministry of Finance, later,
   all budget users) gives the users 100 % (čl. 6) and repeals nothing in words. The decree 13/15 rests on is no longer in force.
+- **Norms of the excursions, own revenue and fee exemption acts (MH-3519)**: 13/14 čl. 7 st. 3 names no consent of the Ministry for the first to fifth grade abroad, čl. 18 st. 2
+  tač. a does; 13/15 čl. 11 and 14 st. 2 carry the condition that 6/24 leaves the users 100 %. In 6/24 čl. 5 st. 1 tač. a has one norm per numbered item, the other fields one each.
+  Leads: `documentation/leads/mh-3519-sbk-excursions-revenue.md`.
 - **Supervision**: after 5/22 čl. 5 asks for no years of experience; čl. 6 st. (4) and (5) still refer to them.
 - **Norms of supervision, boards and experimental programmes (MH-3517).** In the boards rulebook čl. 20 and čl. 23 print '(2)' twice: the second one is cited `čl. 20` and `čl. 23`, with a condition giving its position. Supervision čl. 12
   st. (1) 'iz članova 9. i 10.' means čl. 10 and 11, čl. 6 st. (2) 'u članu 7.' means čl. 5, boards čl. 24 st. (5) 'u stavu (4)' means st. (5): kept as printed, the norm says so. A passive provision names the body of a neighbouring one in a condition.

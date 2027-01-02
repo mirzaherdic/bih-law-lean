@@ -82,6 +82,12 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   programme. A document is the addressee of its own form and contents (`main register of children (matična knjiga)`), one norm with every item. An instruction annexed as `Naputak`
   is cited whole (`#naputak`, `.2` …), as is the list `Prilog 1`, '(point N)' at the start of `action`. Value keys: `visual_acuity_max` (`_below`), `visual_field_degrees_max`, `hearing_loss_db_min` / `_max`,
   `iq_min` / `_max`, `deadline_months_before`, `minutes_per_day`, `starts_on_latest`, `page_from_<language>` / `page_to_<language>`, `format_cm`.
+- Excursions, own revenue of schools and exemption from fees in Srednjobosanski kanton (MH-3519: 13/14 with 5/26, 13/15, 4/16, 6/24; text in `scripts/corpus/sbk_excursions_revenue_norms.txt`)
+  use the addressees of the canton's school laws and: `teacher (leader of the activity; nastavnik vodilac)`, `teacher (accompanying; nastavnik pratilac)`, `selection committee (komisija za provođenje
+  javnoga poziva …)`, `bidder (ponuđač)`, `service provider (davalac usluga)`, `budget user (budžetski korisnik)`, `own revenue (vlastiti prihod)` for what counts as such, `lease contract (ugovor o zakupu)`,
+  `commission for adult education (…)`, `canton (Kanton; its budget)` for its share. 'Obaveze … su' are an `obligation` and 'Prava … su' a `permission` per item; a lowest rent is a `prohibition` with
+  `amount_km_min`, its unit in `action`. Value keys: `visit_days_min`, `meals_min`, `services_min`, `nights_min`, `hours_above`, `fraction_min`, `applies_from_school_year`, `interval_months`,
+  `amount_km_final_exam`, `children_min`, `paying_count`.
 - The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) uses the MH-193 and MH-767
   bodies and: `teacher or professional associate (nastavnik i stručni saradnik)`, also `… with the title <title>`; `school (assessment
   commission; komisija)`, `appointments commission (komisija za imenovanja)`, `special commission (posebna komisija)`, `cantonal expert group
