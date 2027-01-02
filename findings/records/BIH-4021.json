@@ -3,7 +3,7 @@
   "title": "Applicant for free legal aid in Kanton 10 against a family member of means in the same household: not a person of poor means (čl. 14 st. 3) vs that member's income and property are left out of account (čl. 14 st. 4)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Found in MH-2951 (documentation/leads/mh-2951-free-legal-aid-posavina-k10.md). Addressee: the director of the legal aid institute, who decides the application. Witness: a wife without income or property sues for divorce; she still lives with her husband, the opposing party, who could pay a lawyer. By st. 3 she is not a person of poor means because of what he owns; by st. 4 his income and property may not be taken into account, so she meets st. 2. The conditions cross: st. 3 also covers members who are not opponents, st. 4 also opponents of modest means, such as those whose income only raises the average per member. Discovery schedule k10-zpbpp-14 finds the collision and no priority rule between the two. Doubts: (1) st. 4 can be taken as the exception to st. 3 as well, which is what it is for, since counting an opponent's wealth defeats the aid; but it names only st. 2, and no clause extends it; (2) st. 3 can be read as resting on a duty of the member to support the applicant, which an opponent would not fulfil; the text asks only whether the member is able to pay. If (1) is right the pair is settled and is to be rejected. Severity high: divorce and maintenance cases between people who still share a home.",
   "found_in": "MH-2951",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4021",
+    "theorem": "BihLaw.Findings.Bih4021.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3537): BihLaw.Findings.Bih4021.not_genuine. Čl. 14 st. 4 is read as limiting st. 3 too. It governs 'utvrđivanje lošeg imovinskog stanja' as a whole, one finding under čl. 12 st. 2 and čl. 14 st. 1, of which st. 3 is the negative part; 'građanin iz stavka 2' names the person. It also leaves out the members' property ('imovina'), which within čl. 14 only st. 3 counts: st. 2 asks only for the applicant's own. So an applicant whose opponent in the household is the only member of means can be of poor means, while st. 3 keeps every adult member of means who is not an opponent (bar_keeps_field). This is an inference, no clause; the law of Županija Posavska (čl. 13 st. 2) has the same words without a paragraph like st. 3. On the other reading, that st. 4 reaches only the income test of st. 2, the applicant is refused under st. 3, but nothing collides either (not_genuine_if_only_st2): st. 2 is found met without the opponent's means and st. 3 is a separate bar. The two collide only if st. 4 reaches the whole finding and yet does not limit st. 3 (conflict_side_by_side, a control). The text is unclear on a point that decides the result for the applicant, which is a fault of drafting and not a conflict of two norms."
 }

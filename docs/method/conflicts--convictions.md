@@ -1,0 +1,28 @@
+# Method: what counts as a conflict: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts
+
+Part of `docs/method/conflicts.md`, which names the other parts; moved here word for word.
+
+## The state criminal code's limits on what follows from a conviction
+
+State Krivični zakon (in force 1 March 2003) čl. 113 to 117: consequences only by law, none after a fine or a suspended sentence, a ban on acquiring rights for ten years at most. Decided in MH-2538:
+
+- **A bylaw with such a bar** collides, whatever its date (BIH-3586, certified). A bar written as a condition of the right is still one where the text calls it a right: an inference, so prove the other reading as a control.
+- **An older state law with such a bar** (BIH-3584, 3585, candidates): the result turns on what is compared. The bar is narrower only if convictions under the laws of BiH alone are taken; as written it also covers the entity codes, which čl. 13 st. 1 leaves
+  out, and the conditions cross, so the later code prevails. Čl. 113 st. 2 has the kind of sentence as a condition: keep it in `scope`. Prove both, and leave the finding a `candidate`, also after a cross-check.
+- **The person's record**: a conviction may be erased before the ten years end (čl. 121). Take one that is not: over five years of prison is erased after fifteen.
+
+## The RS criminal code's limits on what follows from a conviction
+
+RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code, but a ban on acquiring rights lasts five years at most. Decided in MH-2555:
+
+- **An older RS law with such a bar** (BIH-3495 to 3498, candidates): the question of BIH-3584. The bar is narrower only if convictions under other codes are left out, which čl. 16 leaves outside the general part; as written it covers them, the conditions
+  cross and the later code prevails. A chapter title of the RS code in the bar ('protiv privrede i platnog prometa') is a sign for the first comparison, no clause.
+- **A bylaw with such a bar** collides (BIH-3499, certified), unless a law lays the same bar down. Read that law's list with its earlier text: in the school law čl. 102 st. 4 'za krivična djela …' belongs to the convictions too (41/18, before 55/23).
+- **The witness**: čl. 9 st. 4 applies the law in force at the time of the offence to its consequences too, so take an offence after 18 July 2017 and a sentence that can have been served since.
+
+## The FBiH criminal code's limits on what follows from a conviction
+
+FBiH Krivični zakon (in force 1 August 2003) čl. 117 to 121: as in the state code, ten years at most. An older federal law with such a bar (BIH-2217, candidate, proved twice in MH-1942) raises the question of BIH-3584 and is treated
+alike; a bylaw (BIH-2218) and a cantonal law (another legal order: BIH-2184, 2196, 2210) do not raise it.
+
+The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it.

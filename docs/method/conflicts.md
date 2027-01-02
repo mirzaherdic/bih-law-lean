@@ -10,6 +10,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--data-protection.md`: the state data protection law of 2025 against older acts, and against the property laws.
 `docs/method/conflicts--two-decisions.md`: two laws that each ask for the decision, consent or form of another body.
 `docs/method/conflicts--pay-and-collective-agreements.md`: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws.
+`docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
 
 ## What counts as a conflict
 
@@ -284,31 +285,6 @@ RS Zakon o doprinosima. Decided in MH-2441 (BIH-3591, 3594 to 3596, rejected). A
 - **Which bodies a law on administrative disputes covers** ('Pod organom … podrazumijevaju se'): before reading the list as closed, look for bodies the same law treats as covered though the list leaves them out (FBiH čl. 11: BIH-1854;
   Brčko čl. 7 and 19, the Appeals Commission: BIH-3522). Then it is read by function: whoever rules in an administrative matter in the exercise of public powers.
 
-## The state criminal code's limits on what follows from a conviction
-
-State Krivični zakon (in force 1 March 2003) čl. 113 to 117: consequences only by law, none after a fine or a suspended sentence, a ban on acquiring rights for ten years at most. Decided in MH-2538:
-
-- **A bylaw with such a bar** collides, whatever its date (BIH-3586, certified). A bar written as a condition of the right is still one where the text calls it a right: an inference, so prove the other reading as a control.
-- **An older state law with such a bar** (BIH-3584, 3585, candidates): the result turns on what is compared. The bar is narrower only if convictions under the laws of BiH alone are taken; as written it also covers the entity codes, which čl. 13 st. 1 leaves
-  out, and the conditions cross, so the later code prevails. Čl. 113 st. 2 has the kind of sentence as a condition: keep it in `scope`. Prove both, and leave the finding a `candidate`, also after a cross-check.
-- **The person's record**: a conviction may be erased before the ten years end (čl. 121). Take one that is not: over five years of prison is erased after fifteen.
-
-## The RS criminal code's limits on what follows from a conviction
-
-RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code, but a ban on acquiring rights lasts five years at most. Decided in MH-2555:
-
-- **An older RS law with such a bar** (BIH-3495 to 3498, candidates): the question of BIH-3584. The bar is narrower only if convictions under other codes are left out, which čl. 16 leaves outside the general part; as written it covers them, the conditions
-  cross and the later code prevails. A chapter title of the RS code in the bar ('protiv privrede i platnog prometa') is a sign for the first comparison, no clause.
-- **A bylaw with such a bar** collides (BIH-3499, certified), unless a law lays the same bar down. Read that law's list with its earlier text: in the school law čl. 102 st. 4 'za krivična djela …' belongs to the convictions too (41/18, before 55/23).
-- **The witness**: čl. 9 st. 4 applies the law in force at the time of the offence to its consequences too, so take an offence after 18 July 2017 and a sentence that can have been served since.
-
-## The FBiH criminal code's limits on what follows from a conviction
-
-FBiH Krivični zakon (in force 1 August 2003) čl. 117 to 121: as in the state code, ten years at most. An older federal law with such a bar (BIH-2217, candidate, proved twice in MH-1942) raises the question of BIH-3584 and is treated
-alike; a bylaw (BIH-2218) and a cantonal law (another legal order: BIH-2184, 2196, 2210) do not raise it.
-
-The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it.
-
 ## Profit tax: income with its own treatment, and two statuses of one company
 
 Decided in MH-2583:
@@ -367,3 +343,11 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 
 - **A hunt according to the hunting law** is an exception from the general bans of čl. 4: čl. 13 tač. a names that law for killing game, čl. 22 leaves the manner of hunting to special rules. Not from a ban that says 'u lovu' (tač. j).
 - **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service.
+
+## Free legal aid in the cantons
+
+Decided in MH-3537 for Kanton 10 and Županija Posavska; other cantons have the same model text (BIH-4027, 4178, 4182; BIH-4031, 4032, 4174). Compare each law's own words first:
+
+- **Means of a household member who is the opponent** (Kanton 10 čl. 14 st. 3, 4; BIH-4021, rejected): the paragraph that leaves them out limits the bar for members of means too, since only the bar counts a member's property. An inference. If
+  it reached only the income test, the bar would stand beside it and nothing would collide either. Prove both, and the two side by side as a control.
+- **Repayment from improved means against no repayment after a lost case** (BIH-4023, 4024, proved once): losing may only give no duty by itself, or free the loser from every duty. The words point to neither for certain. Prove both as controls.
