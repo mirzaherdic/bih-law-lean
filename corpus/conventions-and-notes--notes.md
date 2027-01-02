@@ -306,6 +306,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Laws on scientific research and on innovation (MH-3126) | `notes/rs--education.md` |
 | Quality assurance in higher education, the Agency and titles (MH-3163) | `notes/rs--education.md` |
 | Bylaws on primary schools and adult education (MH-3465) | `notes/rs--education.md` |
+| Statute and bylaws of the Agency for Higher Education, and the List of titles (MH-3468) | `notes/rs--education.md` |
 | Zakon o zaštiti prirode: norms (MH-2902) | `notes/rs--environment.md` |
 | Закон о привредним друштвима Републике Српске (MH-303) | `notes/rs--finance.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku (MH-2322) | `notes/rs--finance.md` |
