@@ -5620,6 +5620,9 @@ import BihLaw.Findings.Bih4244CrossCheck
 import BihLaw.Findings.Bih4245
 import BihLaw.Findings.Bih4246
 import BihLaw.Findings.Bih4246CrossCheck
+import BihLaw.Findings.Bih4247
+import BihLaw.Findings.Bih4248
+import BihLaw.Findings.Bih4249
 import BihLaw.Findings.Bih4250
 import BihLaw.Findings.Bih4250CrossCheck
 import BihLaw.Findings.Bih4251

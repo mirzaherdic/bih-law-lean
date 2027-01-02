@@ -3,7 +3,7 @@
   "title": "Parcel sent by post without the sender's name and with forbidden objects: must be returned to the sender (House rules of the prison in Zenica čl. 74 st. 5)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -16,12 +16,17 @@
       "quote": "Ako je paket osuđenoj osobi stigao poštom, a podaci pošiljaoca nisu navedeni i nažnačeni na paket te kada sadrži nedozvoljene predmete, isti se vraća pošiljaocu o trošku osuđene osobe"
     }
   ],
-  "explanation": "Who: the guard in the parcel office. Witness: a parcel arrives by post with no sender's name or address on it and a forbidden object in it; the prisoner does not know who sent it. The rule orders the parcel returned to the sender, in exactly the case in which the sender is not stated. Doubts: (1) 'te kada sadrži' may begin a second, separate case (forbidden objects, sender known); the first case alone is then still one in which the sender is not stated; (2) the post may know the sender from its own records, or the parcel can be handed back to the post, which returns it or treats it as undeliverable; if that counts as 'vraća pošiljaocu', the duty can be met; (3) the method rejects a duty towards a recipient described by a relation where there is none (docs/method/defects.md, BIH-2023); here the rule names the missing data as its own condition, which is the difference. Prove (2) as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give)). Lead: documentation/leads/mh-2960-prison-house-rules.md.",
+  "explanation": "Who: the guard in the parcel office. Witness: a parcel arrives by post with no sender's name or address on it and a forbidden object in it; the prisoner does not know who sent it. The rule orders the parcel returned to the sender, in exactly the case in which the sender is not stated. Doubts: (1) 'te kada sadrži' may begin a second, separate case (forbidden objects, sender known); the first case alone is then still one in which the sender is not stated; (2) the post may know the sender from its own records, or the parcel can be handed back to the post, which returns it or treats it as undeliverable; if that counts as 'vraća pošiljaocu', the duty can be met; (3) the method rejects a duty towards a recipient described by a relation where there is none (docs/method/defects.md, BIH-2023); here the rule names the missing data as its own condition, which is the difference. Prove (2) as a control. Text: the house rules of 7. 12. 2017 from the prison's site (an internal act, not in the gazette; in force since the Minister's consent, a day the text does not give)). Lead: documentation/leads/mh-2960-prison-house-rules.md. Decided in MH-3686: see rejected_reason.",
   "found_in": "MH-2960",
   "found_at": "2027-01-02",
   "defect": {
     "duty_norm": 1,
     "situation": "a parcel arrives by post without any data on the sender and with a forbidden object in it, and nobody in the prison knows who sent it",
     "why_impossible": "the sender to whom it must be returned is not stated on the parcel, which is the very condition of the rule, and no provision of the house rules gives another way to find out"
+  },
+  "rejected_reason": "The duty can be met wherever it governs, proved in Lean (MH-3686): BihLaw.Findings.Bih4249.not_defect (¬ ImpossibleDuty), whether 'te kada sadrži' adds a condition or opens a second case. The condition of čl. 74 st. 5 is that the sender's data are not on the parcel, not that nobody knows the sender: the prisoner is present at the inspection (st. 1), and only close family, or others with the director's approval, may send (st. 2 to 4). Where the sender can be found out, the parcel must go back to them (keeps_cases). Where nobody can say who it is, there is no one to return it to, and the article's last words leave the things taken, with a receipt ('potvrda o oduzetim stvarima'). BIH-2023 and BIH-3958 read a duty towards a recipient described by a relation in the same way. This is an inference: st. 5 has no words for the unknown sender, and read as owing the return in every case, to the sender in person, the duty could not be met (impossible_if_unconditional). It could be met even so if handing the parcel back to the post is the return (meetable_through_post); the postal law is not in the corpus, so the rejection does not rest on that.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4249",
+    "theorem": "BihLaw.Findings.Bih4249.not_defect"
   }
 }

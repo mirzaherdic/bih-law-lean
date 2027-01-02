@@ -126,3 +126,10 @@ BIH-4243, 4244 and 4246 proved once, each doubt a control. BIH-4245 rejected: th
 an inference. The same wording in another prison's house rules is no candidate.
 
 Cross-check (MH-3946): BIH-4237 and 4238 certified. BIH-4239 and 4241 proved twice and left candidates: whether L 41 st. 2 protects the beard or only the means to care for it, and whether the items of S 95 are compared whole, no words decide.
+
+## Decided in MH-3686
+
+- **BIH-4247 (proved once).** The seventh day collides if 'do šest dana' is a limit. Law čl. 91 st. 2 ('druge pogodnosti') and house rules čl. 165 st. 3 are controls.
+- **BIH-4248 (proved once, stays a candidate, also after a cross-check).** Two open doubts: whether Ze 195 ('ukoliko nisu u suprotnosti sa' 7/14) also means Ze 193, and whether the Government's decree
+  11/18 has displaced Ze 193. L 102, 120 and 232 give way to 7/14 (čl. 11, 179 st. 2) and are no ground for the department.
+- **BIH-4249 (rejected).** The data are missing on the parcel, which does not mean that nobody knows the sender; where nobody does, there is no one to return it to, and the things taken stay with a receipt.

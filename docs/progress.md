@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3686 · BIH-4247 and BIH-4248 proved once (house rules of the prison in Zenica: reward leave, juvenile department; the second stays a candidate); BIH-4249 rejected (parcel without the sender's name).
 - 2027-01-02 · MH-3680 · RS prison house rules (58/20): BIH-4220 (religious signs, open term) and BIH-4222 (pay sent to the family) proved once, stay candidates; BIH-4219, BIH-4221 and BIH-4223 rejected with theorems
 - 2027-01-02 · MH-3669 · Free legal aid in three cantons: BIH-4174 and BIH-4181 proved once (cross-check MH-4059), BIH-4178 and BIH-4182 rejected as BIH-4021 and 4027
 - 2027-01-02 · MH-3668 · BIH-4168, 4169, 4171 and 4172 (FBiH health records law and its rulebooks) proved once, with a control for each open reading; they stay candidates. BIH-4170 rejected (ten years is a least period).
