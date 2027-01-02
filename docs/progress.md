@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3689 · Cross-check: BIH-2898, BIH-2901, BIH-2965 and BIH-2971 certified (two fine ranges for one act in the public order laws of ŽZH, HNK and Kanton 10)
 - 2027-01-02 · MH-3749 · BIH-4342, 4343 and 4348 (Herzegovina-Neretva veterans law) each proved once and left candidates, with the other reading proved as a control; cross-check filed
 - 2027-01-02 · MH-3742 · Posavina social protection law: BIH-4311 rejected (two upper limits, 'najviše'); BIH-4305, 4312 and 4324 proved once, each with the readings on which nothing collides
 - 2027-01-02 · MH-3741 · BIH-4306, 4307, 4308, 4309 and 4310 (Posavina Canton: who is refused maintenance help, and which income counts) proved once; BIH-4308 rests on one of two readings of 'u skladu sa propisima o radu' and stays a candidate
