@@ -1,0 +1,54 @@
+[
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 18",
+  "paragraph": 1,
+  "old": "са 31.12.2023. године",
+  "new": "sa 31.03.2024. godine"
+ },
+ {
+  "op": "insert_article",
+  "by": "9/24 čl. 1",
+  "after": "čl. 10",
+  "article": {
+   "article": "čl. 10a",
+   "heading": "(Уплата накнаде за издавање е-легитимације)",
+   "paragraphs": [
+    "Осигурано лице је обавезно уз захтјев за издавање е-легитимације приложити доказ о извршеној уплати накнаде за издавање е-легитимације у складу са Одлуком Управног одбора Завода здравственог осигурања Тузланског кантона."
+   ]
+  }
+ },
+ {
+  "op": "replace_article",
+  "by": "9/24 čl. 2",
+  "article": "čl. 14",
+  "paragraphs": [
+   "У случају замјене е-легитимације усљед губитка, оштећења, промјене података или истека рока важења е-легитимације, осигурано лице подноси захтјев у складу са чланом 10. и чланом 10а. овог упуства."
+  ]
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "16/26 čl. 1",
+  "article": "čl. 8",
+  "after": 2,
+  "expect": "(2) У случају",
+  "text": "(3) Ukoliko je prethodno prebivalište/boravište osiguranika bilo van Bosne i Hercegovine, odnosno Tuzlanskog kantona, potrebno je dostaviti dokaz o odjavi sa zdravstvenog osiguranja iz mjesta prethodnog prebivališta/boravišta."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "16/26 čl. 2",
+  "article": "čl. 11",
+  "after": 3,
+  "expect": "(3) Изузетно",
+  "text": "(4) Rok za obradu i izradu e-legitimacije je 10 dana od dana podnošenja zahtjeva osiguranog lica za izdavanje e-legitimacije, a rok za izdavanje/reizdavanje osiguranom licu je 30 dana od dana dostavljanja e-legitimacija u poslovnicu zdravstvenog osiguranja."
+ },
+ {
+  "op": "replace_article",
+  "by": "16/26 čl. 3",
+  "article": "čl. 14",
+  "paragraphs": [
+   "U slučaju zamjene e-legitimacije usljed gubitka, oštećenja, promjene podataka ili isteka roka važenja e-legitimacije, osigurano lice podnosi zahtjev u skladu sa članom 10. ovog uputstva te uz isti prilaže izjavu o razlogu zamjene e-legitimacije i dokaz o uplati naknade iz člana 10a. ovog uputstva."
+  ]
+ }
+]

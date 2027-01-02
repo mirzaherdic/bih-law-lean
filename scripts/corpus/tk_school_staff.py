@@ -44,6 +44,8 @@ import yu_font  # noqa: E402
 from fetch_act import check_sequence, count_articles, split_articles  # noqa: E402
 
 READ = "2027-01-01"
+# what the notes of an act name; a recipe that reuses this one sets its own (tk_health_insurance_bylaws.py)
+RECIPE, ISSUE = "tk_school_staff.py", "MH-3200"
 DATA = json.loads((HERE / "tk_school_staff_acts.json").read_text(encoding="utf8"))
 ISSUES, ACTS = DATA["issues"], DATA["acts"]
 END = re.compile(r"^(Б ?о ?с ?н ?а и|B ?o ?s ?n ?a i|БОСНА И|BOSNA I) ?[ХHхh]")
@@ -53,10 +55,15 @@ RUNNING = re.compile(r"Broj \d+ ?[-–] ?Strana \d+|SLU.BENE NOVINE TUZLANSKOG K
 AGENT = "Mozilla/5.0 (X11; Linux x86_64) corpus-fetcher/1.0"
 
 
+def url(number: str) -> str:
+    """The issue's file on the Assembly's site, or the full address where the recipe gives one ("url")."""
+    return ISSUES[number].get("url") or tk.SITE + ISSUES[number]["file"]
+
+
 def fetch(number: str, folder: Path, offline: bool) -> bytes:
     path = folder / "raw" / tk.raw_name(number)
     if not offline:
-        request = urllib.request.Request(tk.SITE + ISSUES[number]["file"], headers={"User-Agent": AGENT})
+        request = urllib.request.Request(url(number), headers={"User-Agent": AGENT})
         with urllib.request.urlopen(request, timeout=300) as response:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(response.read())
@@ -73,7 +80,8 @@ def page_lines(number: str, raw: bytes, first: int, end: int) -> list:
         return spatial.some_pages(raw, first, end)
     pdf_text = usk.pdf_text
     reader = pdf_text.pypdf.PdfReader(io.BytesIO(raw))
-    interpreter = pdf_text.PageReader(reader, None, read != "drawn")
+    interpreter = (tk.GlyphReader(reader, None, False) if read == "glyph"   # fonts without letters (4/16, 1/17; MH-3401)
+                   else pdf_text.PageReader(reader, None, read != "drawn"))
     pages = []
     for page in reader.pages[first:end]:
         pieces = interpreter.page(page)
@@ -96,15 +104,27 @@ def act_lines(issue: dict, folder: Path, offline: bool) -> tuple[list[str], list
     lines, hyphens = usk.joined_lines(pages)
     lines, _, joined = usk.rejoin(lines, hyphens)
     lines = [unicodedata.normalize("NFC", line) for line in lines]
+    for first, last in issue.get("cut", []):   # another act's lines that the layout step runs into this one (MH-3401)
+        a = next(i for i, line in enumerate(lines) if first in line)
+        b = next(i for i in range(a, len(lines)) if last in lines[i])
+        lines[a:b + 1] = [f"{lines[a][:lines[a].index(first)].rstrip()} {lines[b][lines[b].index(last) + len(last):].lstrip()}"]
     start = next(i for i, line in enumerate(lines) if line.startswith(issue["start"]))
-    end = next(i for i in range(start, len(lines)) if END.match(lines[i]))
+    if "signature" in issue:   # the signature stands on the last line of the act's text
+        i = next(i for i in range(start, len(lines)) if issue["signature"] in lines[i])
+        text_end, signature = lines[i].split(issue["signature"], 1)
+        lines[i:i + 1] = [text_end.rstrip(), issue["signature"] + signature]
+    over = re.compile(issue["end"]) if "end" in issue else END   # "end": a signature that END does not match, or a seal's text that it does
+    end = next(i for i in range(start, len(lines)) if over.match(lines[i]))
     opening = [lines[start][lines[start].index(issue["on_title"]):]] if "on_title" in issue else issue.get("open", [])
     text = "\n".join(opening + lines[start + 1:end])
-    text = re.sub(r"(?m)^([IVX]+)$", r"Član \1.", text) if issue.get("points") else text
+    text = re.sub(r"(?m)^([IVX]+)\.?$", r"Član \1.", text) if issue.get("points") else text
     for old, new in issue.get("fixes", []) + [[word, word.replace("-", "", 1)] for word in issue.get("divided", [])]:
         if text.count(old) != 1:
             raise SystemExit(f"{number}: {old!r} found {text.count(old)} times")
         text = text.replace(old, new)
+    if issue.get("lists"):   # '1.) … 2.) …' printed in one line
+        text = re.sub(r" (?=\d\.\) )", "\n", text)
+
     def of_this_act(pair: str) -> bool:   # not a break in another act on the same pages
         before, after = re.fullmatch(r"['\"](.*)['\"] / ['\"](.*)['\"]", pair).groups()
         return f"{before} {after}" in text or before + after in text
@@ -113,13 +133,16 @@ def act_lines(issue: dict, folder: Path, offline: bool) -> tuple[list[str], list
     return text.split("\n"), joined, sorted({f"{a}-{b}" for a, b in hyphens if f"{a}-{b}" in text})
 
 
-def build(slug: str, act: dict, offline: bool) -> None:
+def build(slug: str, act: dict, offline: bool, annexes=None) -> None:
+    """`annexes`: a function (act, folder, offline) -> the entries put after the articles."""
     folder = ROOT / "corpus" / tk.JURISDICTION / slug
     first, *later = act["issues"]
     numbers = [issue["number"] for issue in act["issues"]]
     lines, joined, kept = act_lines(first, folder, offline)
     articles = usk.unmask(split_articles(usk.mask(lines), line_paragraphs=bool(act.get("paragraphs_by_position"))))
     tk.latin_ids(articles)
+    for article in articles:   # "␤" in a fix: a line end that the splitter is not to read (a list whose items look like titles)
+        article["paragraphs"] = [paragraph.replace("␤", "\n") for paragraph in article["paragraphs"]]
     if act.get("paragraphs_by_position"):   # numbered items that begin with a capital letter (3/02 čl. 19) belong to the paragraph before
         for article in articles:
             article["paragraphs"] = re.split(r"\n\n(?!\d+\. )", "\n\n".join(article["paragraphs"]))
@@ -127,18 +150,26 @@ def build(slug: str, act: dict, offline: bool) -> None:
     for article in articles:   # a Cyrillic first division after a Roman numeral without a stop is not read as a title
         if "first_part" in act and "part" not in article:
             article.update({"part": act["first_part"], "paragraphs": article.pop("paragraphs")})
+    for article in articles:   # "starts": unnumbered paragraphs that follow another; "divisions": a title that holds two levels (MH-3401)
+        for start in act.get("starts", []):
+            article["paragraphs"] = [part for paragraph in article["paragraphs"] for part in re.split(rf"\n(?={start})", paragraph)]
+        if article.get("part") in act.get("divisions", {}):
+            part, section = act["divisions"][article["part"]]
+            rest = {key: article.pop(key) for key in ("heading", "paragraphs") if key in article}
+            article.update({"part": part, "section": section, **rest})
     if check_sequence(articles) or count_articles(articles) != act["expected"]:
         raise SystemExit(f"{slug}: {count_articles(articles)} articles, {check_sequence(articles)}")
     written = re.sub(r"\s", "", json.dumps(articles, ensure_ascii=False).replace("\\n", "").replace('\\"', '"'))
     for line in lines:   # nothing lost by the splitter
-        if line != act.get("first_part") and not re.fullmatch(r"(Član|Članak|Члан) (\d+|[IVX]+)\.?", line) and re.sub(r"\s", "", line) not in written:
+        if line != act.get("first_part") and not re.fullmatch(r"(Član|Članak|Члан) (\d+|[IVX]+)\.?", line) and re.sub(r"[\s␤]", "", line) not in written:
             raise SystemExit(f"{slug}: line lost: {line!r}")
     log = []
     if later:
         edits = json.loads((HERE / "amendments" / f"{tk.JURISDICTION}-{slug}.json").read_text(encoding="utf8"))
         usk.check_inserted(edits, {i["number"]: " ".join(" ".join(act_lines(i, folder, offline)[0]).split()) for i in later})
         log = amend.apply(articles, edits)
-    urls = [tk.SITE + ISSUES[n]["file"] for n in numbers]
+    articles += annexes(act, folder, offline) if annexes else []
+    urls = [url(n) for n in numbers]
     meta = {
         "title": act["title"], "jurisdiction": tk.JURISDICTION, "rank": act["rank"],
         "gazette": f"{tk.GAZETTE_NAME} {', '.join(numbers)}",
@@ -147,9 +178,9 @@ def build(slug: str, act: dict, offline: bool) -> None:
         "fetched_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": count_articles(articles),
         "notes": act["notes"] + [
-            f"Source: the whole issues of {tk.GAZETTE_NAME} on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'): "
-            + "; ".join(f"{n} of {ISSUES[n]['date']}, SHA-256 {ISSUES[n]['sha256']}" for n in numbers) + f". Read {READ}. (MH-3200)",
-            "Text as extracted (scripts/corpus/tk_school_staff.py): running headers dropped, the enacting clause and title above "
+            act.get("source", f"Source: the whole issues of {tk.GAZETTE_NAME} on the Assembly's site (skupstinatk.gov.ba, 'Službene novine TK'): ")
+            + "; ".join(f"{n} of {ISSUES[n]['date']}, SHA-256 {ISSUES[n]['sha256']}" for n in numbers) + f". Read {READ}. ({ISSUE})",
+            f"Text as extracted (scripts/corpus/{RECIPE}): running headers dropped, the enacting clause and title above "
             "the articles, the signature and the forms after it left out. Words divided at a line end, joined: "
             + (", ".join(first.get("divided", [])) or "none") + "; line-end hyphens kept as a compound's: "
             + (", ".join(kept) or "none")

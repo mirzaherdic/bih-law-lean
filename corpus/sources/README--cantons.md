@@ -200,4 +200,5 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Zeničko-dobojski kanton: health insurance bylaws ingested (MH-3398) | canton-zenicko-dobojski--health |
 | BPK Goražde: health insurance bylaws (MH-3399) | canton-bosansko-podrinjski--health |
 | Tuzlanski kanton: co-payment, medical devices and sick pay (MH-3400) | canton-tuzlanski--health |
+| Tuzlanski kanton: health insurance bylaws, the rest (MH-3401) | canton-tuzlanski--health |
 | Unsko-sanski kanton: health insurance and health care bylaws, ingested (MH-3402) | canton-unsko-sanski--health |

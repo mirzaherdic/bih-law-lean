@@ -1,0 +1,26 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "2/24 čl. 1",
+  "article": "čl. 2",
+  "after": 1,
+  "expect": "(1) Osigurana lica",
+  "text": "(2) Pravo na naknadu troškova prijevoza ostvaruju i osigurane osobe kojima su pružene zdravstvene usluge koje se financiraju iz sredstava fonda solidarnosti Federacije BiH."
+ },
+ {
+  "op": "replace",
+  "by": "2/24 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 3,
+  "old": "(2) Pravo",
+  "new": "(3) Pravo"
+ },
+ {
+  "op": "replace",
+  "by": "2/24 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "old": ", odnosno Saglasnost za liječenje osiguranog lica na teret sredstava fonda solidarnosti F BiH",
+  "new": ""
+ }
+]

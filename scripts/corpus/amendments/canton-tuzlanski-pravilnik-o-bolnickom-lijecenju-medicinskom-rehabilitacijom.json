@@ -1,0 +1,151 @@
+[
+ {
+  "op": "replace",
+  "by": "18/21 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "old": "ambulantne rehabilitacije.",
+  "new": "ambulantne rehabilitacije a na osnovu jasno utvrđene dijagnoze po savremenim dijagnostičkim procedurama i potrebnim skorovima.",
+  "words": "a na osnovu jasno utvrđene dijagnoze po savremenim dijagnostičkim procedurama i potrebnim skorovima."
+ },
+ {
+  "op": "insert_article",
+  "by": "18/21 čl. 2",
+  "after": "čl. 8",
+  "article": {
+   "article": "čl. 8a",
+   "paragraphs": [
+    "(1) Pod obnovom rehabilitacije podrazumijeva se medicinska rehabilitacija koja se pruža osiguranim licima kao nastavak medicinske rehabilitacije iz prethodne godine odnosno perioda utvrđenog Listom indikacija.",
+    "(2) Pravo na obnovu rehabilitacije imaju osigurana lica:\na) koja ispunjavaju uslove utvrđene Listom indikacija, a pravo na prethodno obavljenu medicinsku rehabilitaciju ostvarili su na teret sredstava obaveznog zdravstvenog osiguranja i\nb) koja ispunjavaju uslove utvrđene Listom indikacija, a pravo na prethodno obavljenu medicinsku rehabilitaciju ostvarili su na teret sredstava obaveznog zdravstvenog osiguranja po prethodnom propisu koji je regulisao ovo pravo osiguranog lica u periodu utvrđenom Listom indikacija za obnovu rehabilitacije."
+   ]
+  }
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/21 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 2,
+  "expect": "(2) Komisiju",
+  "text": "(2) Komisiju iz stava (1) ovog člana, čine devet članova, i to predsjednik komisije, dva zamjenika predsjednika komisije i šest članova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/21 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 3,
+  "expect": "(3) Sjednice",
+  "text": "(3) Komisija zasijeda u vijećima od tri člana kojom predsjedava predsjednik ili zamjenik predsjednika naizmjenično."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "18/21 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "expect": "(4) Komisija zasjeda",
+  "text": "(4) Administrativne i tehničke poslove Komisije vršit će sekretar Komisije, odnosno zamjenik sekretara koje će imenovati direktor Zavoda."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 1",
+  "article": "čl. 6",
+  "after": 1,
+  "expect": "Lista indikacija sadrži",
+  "text": "(2) Ukoliko je u Listi indikacija, u dijelu medicinske dokumentacije iz stavka (1) točke c) ovog članka, navedena otpusna lista, ista se mora odnositi na bolest za koju se osigurana osoba upućuje na medicinsku rehabilitaciju, odnosno mora ukazivati da je osigurana osoba za vrijeme bolničkog liječenja liječena od bolesti odnosno dijagnoze radi koje se upućuje na bolničko liječenje medicinskom rehabilitacijom."
+ },
+ {
+  "op": "replace_article",
+  "by": "4/24 čl. 2",
+  "article": "čl. 8",
+  "paragraphs": [
+   "Medicinsku rehabilitaciju osigurana osoba može koristiti samo u rokovima propisanim Listom indikacija."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "4/24 čl. 3",
+  "article": "čl. 8a",
+  "paragraphs": [
+   "(1) Pod obnovom rehabilitacije podrazumijeva se medicinska rehabilitacija koja se pruža osiguranim osobama kao nastavak medicinske rehabilitacije, nakon proteka perioda utvrđenog Listom indikacija.",
+   "(2) Pravo na obnovu rehabilitacije imaju osigurane osobe koje ispunjavaju uvjete utvrđene Listom indikacija, a pravo na prethodno obavljenu medicinsku rehabilitaciju su ostvarili na teret sredstava obveznog zdravstvenog osiguranja i sukladno odredbama ovog Pravilnika."
+  ]
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/24 čl. 4",
+  "article": "čl. 11",
+  "paragraph": 4,
+  "expect": "(4) Administrativne",
+  "text": "(4) Administrativne i tehničke poslove vrši radnik Zavoda u čijem opisu poslova je utvrđeno obavljanje navedenih poslova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "4/24 čl. 5",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "expect": "(1) Komisija cijeni",
+  "text": "(1) Komisija cijeni opravdanost zahtjeva na temelju priložene medicinske dokumentacije i po potrebi dokumentacije iz integriranog zdravstvenog informacionog sustava, te će isti odbiti uz obrazloženje i to u sljedećim slučajevima:\na) ako ne postoje medicinske indikacije za odobravanje produžene medicinske rehabilitacije,\nb) ako iz medicinske dokumentacije i utvrđenog medicinskog stanja po ocjeni komisije ne postoje indikacije za odobravanje produžene medicinske rehabilitacije,\nc) ako postoje kontraindikacije za njeno sprovođenje."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 6",
+  "article": "čl. 13",
+  "after": 2,
+  "expect": "(2) Pravo",
+  "text": "(3) Pratitelj osigurane osobe koja je upućena na medicinsku rehabilitaciju može biti samo osoba koja je sposobna i u mogućnosti da pruža neophodnu pomoć i asistenciju osiguranoj osobi za vrijeme boravka u ugovornoj zdravstvenoj ustanovi."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 6",
+  "article": "čl. 13",
+  "after": 3,
+  "expect": "(3) Pratitelj",
+  "text": "(4) Ukoliko ugovorna zdravstvena ustanova ocijeni da pratnja osigurane osobe ne može pružiti neophodnu pomoć i asistenciju iz prethodnog stavka ovog članka ima pravo ne prihvatiti tu osobu kao pratnju, o čemu je dužna obavijestiti Zavod pismenim putem ili putem e-maila."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "4/24 čl. 6",
+  "article": "čl. 13",
+  "after": 4,
+  "expect": "(4) Ukoliko",
+  "text": "(5) Ukoliko je osiguranoj osobi određena pratnja na medicinsku rehabilitaciju, a osigurana osoba je nije mogla osigurati ili u slučaju iz stavka (4) ovog članka, ugovorna zdravstvena ustanova je dužna osiguranu osobu primiti i pružiti medicinsku rehabilitaciju i bez pratnje i osigurati joj adekvatnu pomoć i asistenciju za vrijeme boravka u toj ustanovi."
+ },
+ {
+  "op": "insert_article",
+  "by": "4/24 čl. 7",
+  "after": "čl. 14",
+  "article": {
+   "article": "čl. 14a",
+   "paragraphs": [
+    "(1) Medicinska rehabilitacija se može realizirati samo u roku do 90 dana od dana dostavljanja popisa osiguranih osoba kojima je odobreno sprovođenje medicinske rehabilitacije zdravstvenoj ustanovi, te je zdravstvena ustanova dužna u ovom roku, omogućiti i realizirati liječenje osiguranoj osobi.",
+    "(2) Nakon proteka roka utvrđenog u stavku (1) ovog članka, osigurana osoba neće moći realizirati medicinsku rehabilitaciju na teret obveznog zdravstvenog osiguranja."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 8",
+  "article": "čl. 15",
+  "paragraph": 1,
+  "old": "iz opravdanih razloga",
+  "new": "iz opravdanih razloga (medicinski razlozi koji utječu na započinjanje medicinske rehabilitacije i smrt člana obitelji - bračnog/izvanbračnog druga, majke, oca, djece, unuka, brata, sestre)",
+  "words": "(medicinski razlozi koji utječu na započinjanje medicinske rehabilitacije i smrt člana obitelji - bračnog/izvanbračnog druga, majke, oca, djece, unuka, brata, sestre)"
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 8",
+  "article": "čl. 15",
+  "paragraph": 3,
+  "old": "(3) Odgoda, odnosno novi termin korištenja medicinske rehabilitacije mora biti u toku iste kalendarske godine.",
+  "new": "(3) Novi termin korištenja medicinske rehabilitacije mora biti zakazan u roku od 90 dana od dana prethodno zakazanog, a odgođenog termina.",
+  "words": "Novi termin korištenja medicinske rehabilitacije mora biti zakazan u roku od 90 dana od dana prethodno zakazanog, a odgođenog termina."
+ },
+ {
+  "op": "replace",
+  "by": "4/24 čl. 8",
+  "article": "čl. 15",
+  "paragraph": 5,
+  "old": "ne može se nastaviti.",
+  "new": "ne može se nastaviti osim ako se radi o smrti člana obitelji (bračnog/ izvanbračnog druga, majke, oca, djece, unuka, brata, sestre).",
+  "words": "osim ako se radi o smrti člana obitelji (bračnog/ izvanbračnog druga, majke, oca, djece, unuka, brata, sestre)."
+ }
+]

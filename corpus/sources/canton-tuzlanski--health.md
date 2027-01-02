@@ -121,17 +121,18 @@ Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' con
 | Medical devices | Decree | 11/22 (item 487, p. 1220), changes 17/22 (item 897), 2/24 (item 108, p. 166), 3/26 (item 262, p. 265); earlier 13/18, 18/13 | In the corpus (MH-3400) |
 | Medical devices, list | List for 2026 | 1/26 (item 27, p. 19); earlier 18/13, 14/14, 15/15, 5/17, 14/18, 11/19, 1/22, 2/23, 16/23, 2/24 (corrected 3/24), 1/25 | In the corpus (MH-3400) |
 | Sick pay | Rulebook | 7/22 (item 390, p. 713), changes 19/23 (item 1123, p. 2758; not 17/23, MH-3400), 8/25 (item 503, p. 1036), 18/25 (item 1053, p. 2574); control 17/17 (item 747) | In the corpus (MH-3400), with the lowest-pay decision of 28. 4. 2022: 10/22 (item 478, p. 1207), not site only |
-| Rehabilitation | Rulebook | 7/21 (item 431, p. 969), changes 18/21 (p. 2234), 4/24 (p. 755, corrected 5/24) | Readable |
-| Co-financing of services | Decision | 2/24 (item 233, p. 271) | Readable |
-| Transport costs | Decision | 18/18 (p. 1926), change 2/24 (item 232) | Readable |
-| Treatment abroad | Instruction of 2017, change 3/25 (p. 238); pupils and students 7/22 (item 389, p. 712); foreign insurance 11/22 (item 540) | as named | Readable |
-| CT, MR, eye tests, screening | Decisions | 4/23 (from item 411), 18/23, 16/26 (pp. 1788–1791) | Readable; 16/26 at the institute's site |
-| Control of contracted institutions | Rulebook | 7/21 (item 432), 2/23 (p. 217) | Readable |
-| Medical commission of second instance | Rulebook | 4/16 (item 337) | Readable |
+| Rehabilitation | Rulebook | 7/21 (item 431, p. 969), changes 18/21 (p. 2234), 4/24 (p. 755, corrected 5/24) | In the corpus (MH-3401) |
+| Co-financing of services | Rulebook | 2/24 (item 233, p. 271) | In the corpus (MH-3401) |
+| Transport costs | Rulebook | 18/18 (item 1098, p. 1926), change 2/24 (item 232) | In the corpus (MH-3401) |
+| Treatment abroad | Instruction 1/17 (item 69, p. 33), change 3/25 (item 254, p. 238); pupils and students 7/22 (item 389, p. 712); foreign insurance 11/22 (item 540) | as named | In the corpus (MH-3401) |
+| CT, MR, eye tests, screening | Instructions | 4/23 (items 411, 412), 18/23 (item 1074), 16/26 (items 1320, 1321, pp. 1788–1791) | In the corpus (MH-3401); 16/26 from the institute's site |
+| Control of contracted institutions | Rulebook | 7/21 (item 432), 2/23 (item 317, p. 217) | In the corpus (MH-3401) |
+| Medical commission of second instance | Rulebook | 4/16 (item 337) | In the corpus (MH-3401) |
 | Pharmacies | Locations, each year | 5/26 (item 397) | Readable |
-| Medicines | Decree on lists of medicines | probably 10/22 (page headed 20. 5. 2022) | Readable (`2022/06/Uredba-o-lijekovima…`); check the number |
+| Medicines | Decree on lists of medicines | 10/22 (item 439, p. 1137) | In the corpus (MH-3401) |
 | Veterans | Wider rights 11/20 with 17/23, 9/24; rehabilitation and devices 9/24, 1/25 | as named | Readable |
-| Other | Contributions 14/22 (item 679, p. 1535); own insurance 17/22 (p. 1802); electronic card 12/22, 1/24, 9/24, 16/26 (item 1319); health council 17/22, 12/23; statute 4/16 (item 338, p. 381) | as named | Readable |
+| Other | Contributions 14/22 (item 679, p. 1535); health council 17/22, 12/23 | as named | Readable |
+| Other | Own insurance 17/22 (item 982, p. 1802); electronic card 12/22 (item 575), 1/24, 9/24, 16/26 (item 1319); statute 4/16 (item 338, p. 381) | as named | In the corpus (MH-3401) |
 
 - **Assisted reproduction**: 2/22 and an earlier decision, repealed by 11/23.
 - **Site only**: procedure for services in short supply (20. 6. 2025).
@@ -147,3 +148,21 @@ Read on 2027-01-02. Eight acts ingested by `scripts/corpus/tk_health_insurance.p
 - **Annexes.** The co-payment price list and the list of devices are ruled tables, read by their lines. The text layer of 1/26 calls the table's letters white and holds rows cut off at a page's foot a second time; the recipe drops them by height (`BOTTOM`).
 - **Not ingested.** Lists of devices before 1/26 and the decree of 13/18, ended and not needed by a later act; the forms after the signatures (11/22, 11/23); the yearly agreement between the Government and the institute on the premium (co-payment decision čl. 4), which is not in the gazette under its own title.
 - **Called for, not found.** The managing board's decision on permanent medical conditions (devices decree čl. 15a st. (2), added by 3/26) is not in the issues to 14/26 or on the institute's pages.
+
+## Tuzlanski kanton: health insurance bylaws, the rest (MH-3401)
+
+Read on 2027-01-02. The acts marked 'In the corpus (MH-3401)' above, 16 in all, are in the corpus in the version in force. `meta.json` of each gives its
+issues, files and what was not applied.
+
+- **Later changes**: the chronological registers of 2016 to 2025 and the titles in the issues 1/26 to 14/26 were searched. The Assembly's
+  site answers 404 for 15/26 to 18/26; the institute posts pages 1788 to 1791 of 16/26 and no page of the others.
+- **Numbers found**: the survey did not have the issue of the instruction on care abroad (1/17, item 69, from the register of 2017) and
+  was not sure of the decree on medicines (10/22, item 439). Every act of the issue has a gazette number.
+- **Treatment abroad**: who is sent abroad is settled by the federal rulebook that the co-financing rulebook names; the canton's
+  own acts are those on care during a stay abroad (1/17, 3/25, 7/22) and on co-financing (2/24).
+- **Lists of indications** for rehabilitation: only the list in force (4/24) is ingested, as `Prilog`; those of 7/21 and 18/21 are not.
+- **Recipe**: `scripts/corpus/tk_health_insurance_bylaws.py`. 1/17 and 4/16 are read from glyph numbers; in 2/23 and 12/22 the layout runs
+  another act into an article, which the recipe cuts out ("cut").
+- **Seen on the institute's site, not ingested**: the rulebook on the free choice of a doctor, the contributions decision 14/22, the
+  decisions on prenatal tests.
+- **Next**: norms in MH-3636 and MH-3637, then the search for contradictions in MH-3638.
