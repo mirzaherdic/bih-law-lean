@@ -11,11 +11,14 @@ State Zakon o plaćama i naknadama u institucijama BiH (50/08) čl. 58: until it
 
 ## Decisions of the Council of Ministers against the state pay law
 
-Decided in MH-3884 (BIH-2541 to 2544, 2606, proved once). All are inferences: say so, and prove the other reading as a control.
+Decided in MH-3884 (BIH-2541 to 2544, 2606) and MH-3885 (BIH-2539, 2540, 2607), all proved once. All are inferences: say so, and prove the other reading as a control.
 
 - **A higher upper limit in the decision** collides only as a permission, where the decision also gives the power to set the amount; as a bare limit it does not.
 - **An order of the law to align the bylaws** (čl. 57a), or a new text of the law the decision repeated, ends no decision by itself.
 - **'Izuzetno od člana 7. ovog zakona' (čl. 7c)** settles a pair inside the law (BIH-2514), not one with a decision that orders another base for the same posts.
+- **The reward is part of the 'netoplaća'** (pay law čl. 5 st. 3) unless the article leaves it out ('izuzimajući nagrade', čl. 31). Where no act says which month's salary is multiplied, give both norms the same month.
+- **Čl. 30 st. 2 and 36 st. 3 leave the Council 'način i postupak', 'obračun i isplata'**, not the amount or the right. Labour law čl. 50 st. 6 is read as covering only what the pay law leaves open (as in BIH-2575).
+- **Two rates that may meet in one hour** (čl. 36 st. 1): ask of the law only what the sum and the highest rate share, at least each item's own rate.
 
 ## A collective agreement against a law
 
@@ -31,6 +34,8 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   against: 'produžava se važenje' and the time limit of st. 4. Make it an `OpenTerm`; without words that decide, the finding stays a `candidate`.
 - **An agreement that gives less than the labour law, for staff with a law of their own** (ŽZH, seven days of paid leave in all against a donor's day; MH-2751, BIH-2573, proved twice): the labour law reaches them only where the staff law does not say otherwise.
   Whether a yearly maximum there ('do sedam radnih dana', no ground named) covers the day too decides the result. Prove both; without words that decide, the finding stays a `candidate`.
+- **A right 'neovisno od stavka (1)' against a yearly total 'iz prethodnih stavaka … osim iz slučaja iz stavka (5)'** (ŽZH police agreement čl. 22; MH-3885, BIH-2526, rejected): a total limits the rights it adds up, and it names its only exception. An inference; prove
+  the paragraphs side by side as a control: there the right is the narrower rule and prevails, so nothing is genuine either way.
 
 ### The agreement for the institutions of BiH (14/25)
 

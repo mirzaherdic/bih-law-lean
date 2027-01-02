@@ -26,7 +26,7 @@ Models: `mh-1053-…`, `mh-1817-…`, `mh-1825-bpk-police-agreement.md`. The can
 | čl. 33 (1) f: overtime 40% | ZPS čl. 90 b: 30% from 7 to 22 (to 31. 5. 2026) | **BIH-2523**, twin of BIH-1546 |
 | čl. 35 (4): over 16 hours a month, free time | ZPS čl. 90: an increased salary | **BIH-2524** |
 | čl. 22 (1), (7): paid leave, seven days | ZPS čl. 102 st. 1: three, five in a year | **BIH-2525**, twin of BIH-2445 |
-| čl. 22 (4): leave for giving blood 'neovisno' | čl. 22 (7): seven in all | **BIH-2526** |
+| čl. 22 (4): leave for giving blood 'neovisno' | čl. 22 (7): seven in all | **BIH-2526**, rejected in MH-3885 |
 | čl. 47 (1): over 60 km from home only with consent | ZPS čl. 64: the commissioner's order | **BIH-2527** |
 | čl. 55 (4), 56: no transfer of a union officer | ZPS čl. 64 st. 1 | **BIH-2528**, twin of BIH-2449 |
 | čl. 8 (2): probation prolonged by absence | ZPS čl. 63 st. 1: six months in all | **BIH-2529**, twin of BIH-2451 |
