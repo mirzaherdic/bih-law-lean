@@ -1,6 +1,6 @@
 {
   "id": "BIH-2626",
-  "title": "Request for the status of the special category of civilian victims of war at the place of stay ('boravište'): decided by the body of the residence or the stay (FBiH Zakon o zaštiti civilnih žrtava rata čl. 38), which must send it to the Commission (Uputstvo 6/24 point 8), vs the procedure before the Commission is started by the body of the residence ('prebivalište') only (Pravilnik o radu Komisije čl. 4 st. 2)",
+  "title": "Survivor of wartime sexual violence, a foreign citizen, who stays ('boravište') in the Federation without residence there: the body of the stay decides on the status on the basis of the Commission's opinion (FBiH Zakon o zaštiti civilnih žrtava rata čl. 38, čl. 41 st. 1) vs the procedure before the Commission is started by the body of the residence ('prebivalište') only (Pravilnik o radu Komisije čl. 4 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -26,12 +26,21 @@
     },
     {
       "jurisdiction": "fbih",
-      "rank": "bylaw",
-      "act": "Uputstvo o postupku za priznavanje statusa civilne žrtve rata",
-      "gazette": "Službene novine Federacije BiH 6/24",
-      "article": "čl. 8",
-      "url": "https://api.fmrsp.gov.ba/files/9ca1768a-8aa4-4790-91ea-664cda233cb8",
-      "quote": "za kategoriju osoba iz tačke 7. b) ovog Uputstva, u skladu sa odredbama Pravilnika o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata, Komisiji za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata"
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 12 st. 7",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "O ostvarivanju prava iz stava (4) ovog člana, rješava nadležni općinski organ prema mjestu posljednjeg prebivališta stranog državljanina u Federaciji."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zaštiti civilnih žrtava rata u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 60/23",
+      "article": "čl. 41 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
+      "quote": "Osim dokaza iz člana 40. st. (1), (2) i (3), status posebne kategorije civilnih žrtava rata i djece posebne kategorije civilnih žrtava rata utvrđuje se i na osnovu stručnog mišljenja Komisije"
     },
     {
       "jurisdiction": "fbih",
@@ -47,12 +56,25 @@
       "rank": "bylaw",
       "act": "Pravilnik o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata",
       "gazette": "Službene novine Federacije BiH 5/24",
+      "article": "čl. 5 st. 2",
+      "url": "https://api.fmrsp.gov.ba/files/f1b2825c-3189-44e0-9726-18ace93579f5",
+      "quote": "Minimum dokumentacije koja se prilaže uz Obrazac Z1 čine dokumenti navedeni u stavu (1) tač. a), b), f) i g) ovog člana."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o radu Komisije za davanje stručnog mišljenja radi utvrđivanja statusa posebne kategorije civilnih žrtava rata",
+      "gazette": "Službene novine Federacije BiH 5/24",
       "article": "čl. 5 st. 1 tač. b",
       "url": "https://api.fmrsp.gov.ba/files/f1b2825c-3189-44e0-9726-18ace93579f5",
       "quote": "prijavu mjesta prebivališta"
     }
   ],
-  "explanation": "Who: the municipal body of the place where the applicant stays but does not have residence. The law lets that body decide on the status (čl. 38, repeated in point 3 of the instruction 6/24), and the instruction obliges it to send the complete case to the Commission without delay (point 8). The rulebook has the Commission's procedure started by the body in whose area the applicant 'ima prebivalište', returns the opinion to that body (čl. 13 st. 3) and puts the registration of residence into the minimum file (čl. 5 st. 1 item b with st. 2 and 3). Witness A: an applicant with residence in Mostar who stays in Sarajevo and files there: the Sarajevo body is competent and must send the case, but under the rulebook only the Mostar body may start the Commission's procedure. Witness B: a foreign citizen injured in the same events, who stays in the Federation: the law gives them the rights (čl. 12 st. 4), but no body in the Federation answers the rulebook's description and the registration of residence cannot be produced. A bylaw against its law is not settled. Doubts: (1) čl. 38 may offer 'boravište' only for persons without residence (as ZUP čl. 21 st. 1 item 4 does) or for čl. 12 st. 3 to 5; then witness A falls and witness B stays; (2) for a foreign citizen čl. 12 st. 7 names the body of the last residence in the Federation, which is not the rulebook's body either ('ima'); (3) čl. 12 st. 4 speaks of bodily damage: a survivor without it may be outside it; (4) 'prebivalište' in the rulebook may be loose for both, though čl. 5 asks for its registration; (5) point 8 sends the case 'u skladu sa odredbama Pravilnika', which may import its rule. Record: documentation/leads/mh-1572-civilian-victims-bylaws.md.",
+  "explanation": "Who: a survivor who stays in the Federation but has no residence there, and the municipal body that has to decide on the status. The Law lets the body of the residence or of the stay decide (čl. 38) and has the status established also on the basis of the Commission's opinion (čl. 41 st. 1). The rulebook has the Commission's procedure started by the body in whose area the applicant 'ima prebivalište', and puts the registration of residence into every minimum file (čl. 5 st. 2 with st. 1 item b; st. 3 keeps it also with a judgment). Witness: a survivor with bodily damage who lived in Zenica in the war, is now a foreign citizen without rights on that ground elsewhere, and has temporary stay in Zenica. The Law gives the rights (čl. 12 st. 4); the body in Zenica is competent both by the stay (čl. 38) and by the last residence (čl. 12 st. 7); a foreigner on temporary stay registers a 'boravište', not a 'prebivalište' (state Zakon o strancima čl. 102 st. 1, 2). So no body answers the rulebook's description and the opinion cannot be asked for. Proved in Lean (MH-3071; conflict) for every admitted applicant without residence in the Federation (collide_without_residence). A bylaw against its law is not settled. Narrowed in MH-3071: an applicant with residence elsewhere in the Federation, the first witness of the search, is no conflict (no_collision_with_residence), since the body of the residence can start the procedure while the body of the stay decides; point 8 of the instruction 6/24 sends the case to the Commission 'u skladu sa odredbama Pravilnika', so it takes over the rulebook's rule and gives no second duty, and it is no longer cited. The proof rests on two readings, both inferences, each with the other one as a control. (1) Čl. 4 st. 2 says who starts the procedure in every case. It may be silent on applicants without residence and leave them to čl. 38, and then nothing collides (no_collision_if_only_residents); this is the main doubt (compare BIH-2023, a duty towards a recipient who does not exist). Against it stands čl. 5 st. 2, which asks everyone for the registration of residence. (2) The opinion is needed for the status; if it is one more means of proof, nothing collides (no_collision_if_opinion_optional). Further doubts: čl. 12 st. 4 speaks of bodily damage, so a foreign survivor without it may be outside it; 'prebivalište' in the rulebook may be loose for both. Record: documentation/leads/mh-1572-civilian-victims-bylaws.md.",
   "found_in": "MH-1572",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2626",
+    "theorem": "BihLaw.Findings.Bih2626.conflict"
+  }
 }

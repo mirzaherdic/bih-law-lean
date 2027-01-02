@@ -53,3 +53,8 @@ BIH-2625 and BIH-2628 both rest on how closed the list of evidence in čl. 40 of
 
 - **Second instance**: 63/21 čl. 27 st. 2 gives the Institute 60 days on appeal, ZUP čl. 244 st. 1 has the appeal decided within 30. For MH-1587, which takes 63/21; the same shape as BIH-2627.
 - **Orthopaedic allowance 41/04 čl. 1** against the veterans' law čl. 15 ('oba oka', disease): for MH-1587 or MH-1608.
+
+## Certify (MH-3071)
+
+BIH-2625, 2626, 2628 and 2630 are proved once, each with the other readings as controls. BIH-2626 is narrowed to an applicant without residence in the Federation: with a residence elsewhere in it, the body of the residence can start
+the Commission's procedure while the body of the stay decides, and point 8 of 6/24 sends the case 'u skladu sa odredbama Pravilnika', so it adds no duty of its own.

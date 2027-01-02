@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3071 · Civilian victims of war (FBiH 60/23, 5/24, 6/24): BIH-2625, 2626, 2628, 2630 proved once, each with the other readings as controls; BIH-2626 narrowed to an applicant without residence in the Federation; blind cross-check filed
 - 2027-01-02 · MH-2122 · Certify, entry and stay rulebook batch 4: BIH-3065 (border visa without insurance) and BIH-3067 (school trip without certified consent) proved once; BIH-3064 (identity card of a minor) rejected with a theorem; cross-check filed.
 - 2027-01-02 · MH-2120 · State rulebook on the entry and stay of foreigners against the aliens law, batch 2: BIH-3054, 3055, 3056, 3057 and 3060 proved once (3056 and 3060 on an open term); cross-check filed
 - 2027-01-02 · MH-3070 · Foster care (FBiH law, Kanton Sarajevo, training programme 2026): BIH-2621, BIH-2622 and BIH-2623 proved once, BIH-2624 and BIH-2730 rejected; blind cross-check filed.
