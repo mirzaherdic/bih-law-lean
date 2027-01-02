@@ -25,8 +25,12 @@
       "quote": "Dodatna, dopunska i fakultativna nastava 1,5 sat Slobodne aktivnosti i drugi poslovi utvrđeni godišnjim programom rada 1,5 sat Rad u stručnim organima, stručno usavršavanje i inovacije 2,5 sati Dežurstvo izvan nastave 2,0 sata e-škola/digitalizacija 1 sat"
     }
   ],
-  "explanation": "Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.",
+  "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3976.conflict, GenuineConflict; one paragraph, the same condition, no clause on priority). Tač. f is read as the parts of row 3 of the table, as tač. c gives the parts of row 2, which add up to its three hours exactly: an inference from the structure. If the figures of f were only the most that can be recorded for each task, six hours could be picked and nothing collides (no_collision_if_maxima); the secondary standards say that in words, this act does not. Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.",
   "explanation_bs": "Tabela u čl. 9 st. 2 ostalim poslovima nastavnika daje šest sati u 40-satnoj sedmici. Tačka f) nabraja te poslove sa satima koji zajedno iznose osam i po. Ko izvrši sve stavke, radi 42,5 sata.",
   "found_in": "MH-3020",
-  "found_at": "2026-12-29"
+  "found_at": "2026-12-29",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3976",
+    "theorem": "BihLaw.Findings.Bih3976.conflict"
+  }
 }

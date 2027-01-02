@@ -22,6 +22,9 @@ without a clause such as 'unless contrary to this law'.
 | BIH-3979 | Primary standards čl. 35 st. 3 vs čl. 37 st. 1 tač. c: support plan, at least or at most six months |
 | BIH-3980 | Secondary law čl. 135 st. 7 vs čl. 137 st. 4: end or rest of employment |
 
+Decided in MH-3213: BIH-3976, 3978 and 3980 proved once; 3977 (two deliveries meet both) and 3979 (drawing up and issuing are two steps; the rulebook 13/25 has the
+assessment start before the entry in the register) rejected.
+
 ## Dropped: preschool
 
 | Pair | Reason |

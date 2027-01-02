@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3213 · Certify, Unsko-sanski kanton primary and secondary schools: BIH-3976, 3978, 3980 proved once (cross-check filed); BIH-3977 and 3979 rejected with a proof that both duties can be met
 - 2027-01-02 · MH-3212 · Unsko-sanski kanton preschool law against the standards it keeps in application: BIH-3972 to BIH-3975 proved once (BIH-3973 narrowed to technical staff; BIH-3974 rests on an open reading of the daily range)
 - 2027-01-02 · MH-3203 · Ingested 17 Tuzlanski kanton bylaws on higher and adult education (accreditation and its costs, licensing, matičari, titles, public documents, registers; conditions, programmes, records and training in adult education), amendments applied to three; applied 14/26 to the higher education standards, missed in MH-3201. LINT-00681. Filed MH-3705 to 3707 (norms) and MH-3708 (pay coefficients).
 - 2027-01-02 · MH-2845 · Finite cases, thresholds, gaps and treaties in the sixteen cantonal laws on gatherings and public events: 30 schedules, 27 candidates (BIH-4134 to BIH-4158, BIH-4164, BIH-4165), certify MH-3663, MH-3664, MH-3666

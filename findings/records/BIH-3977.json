@@ -3,7 +3,7 @@
   "title": "Yearly full report of a centre for inclusive practice in Unsko-sanski kanton: to the director in August (Pedagoški standardi i normativi za osnovno obrazovanje čl. 29 st. 2) vs in June (čl. 29 st. 4 tač. d)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -28,5 +28,10 @@
   "explanation": "Addressee: the coordinator (head) of the centre. Both provisions have the coordinator hand the director one full report on the centre's work a year; st. 2 says in August, st. 4 tač. d in June. Witness: the report for 2025/2026. Handed over once, in June, it is not handed over in August, and the reverse. Doubts: (1) 'jednom godišnje' in tač. d stands before 'te dostavljanje' and may belong to collecting the cabinets' reports; the report is still to be delivered in June; (2) a coordinator who files it twice meets both dates, though not 'jednom godišnje'. St. 7 tač. d (yearly reports in December and June) sides with June; st. 4 tač. e puts the plan, not the report, in August. Lead: documentation/leads/mh-3020-usk-education.md.",
   "explanation_bs": "Isti cjelovit godišnji izvještaj o radu Centra voditelj po čl. 29 st. 2 predaje direktoru u augustu, a po st. 4 tač. d) u junu.",
   "found_in": "MH-3020",
-  "found_at": "2026-12-29"
+  "found_at": "2026-12-29",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3977",
+    "theorem": "BihLaw.Findings.Bih3977.not_genuine"
+  },
+  "rejected_reason": "Proved in Lean (MH-3213): BihLaw.Findings.Bih3977.not_genuine. Both provisions order a delivery in their month and neither forbids another one, so a coordinator who hands the director a full report in June and one in August, with the plan, honours both. 'Jednom godišnje' in st. 2 says how often the August duty falls due; st. 2 itself has the coordinator report on the centre's work to the same director in June too. This is an inference from the words, no clause. On the other reading, a single full report a year and no more, the two would collide (conflict_if_exactly_once). What remains is an untidy text, not duties that exclude each other."
 }

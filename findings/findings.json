@@ -215399,17 +215399,21 @@
         "quote": "Dodatna, dopunska i fakultativna nastava 1,5 sat Slobodne aktivnosti i drugi poslovi utvrđeni godišnjim programom rada 1,5 sat Rad u stručnim organima, stručno usavršavanje i inovacije 2,5 sati Dežurstvo izvan nastave 2,0 sata e-škola/digitalizacija 1 sat"
       }
     ],
-    "explanation": "Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3976.conflict, GenuineConflict; one paragraph, the same condition, no clause on priority). Tač. f is read as the parts of row 3 of the table, as tač. c gives the parts of row 2, which add up to its three hours exactly: an inference from the structure. If the figures of f were only the most that can be recorded for each task, six hours could be picked and nothing collides (no_collision_if_maxima); the secondary standards say that in words, this act does not. Addressee: a teacher with a full teaching norm. The table gives 31 hours to teaching with its preparation and support, 3 to the class-teacher's work and 6 to other tasks, 40 in all. Item f lists the same other tasks with their hours: 1,5 + 1,5 + 2,5 + 2,0 + 1 = 8,5. Witness: a class teacher of mathematics with 16 lessons; doing every item of f gives 42,5 hours, and a week of 40 leaves 2,5 of them undone. The secondary standards have the same shape but cap the sum at six hours (čl. 13 st. 9), which this act does not. Doubt: item a has the other tasks recorded 'kao prosječan broj sati sedmično'; an average of each item still adds up to an average of 8,5. A reading of f as the maximum of each item, from which the school picks six, would remove the collision, but nothing in the text says so. Lead: documentation/leads/mh-3020-usk-education.md.",
     "explanation_bs": "Tabela u čl. 9 st. 2 ostalim poslovima nastavnika daje šest sati u 40-satnoj sedmici. Tačka f) nabraja te poslove sa satima koji zajedno iznose osam i po. Ko izvrši sve stavke, radi 42,5 sata.",
     "found_in": "MH-3020",
-    "found_at": "2026-12-29"
+    "found_at": "2026-12-29",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3976",
+      "theorem": "BihLaw.Findings.Bih3976.conflict"
+    }
   },
   {
     "id": "BIH-3977",
     "title": "Yearly full report of a centre for inclusive practice in Unsko-sanski kanton: to the director in August (Pedagoški standardi i normativi za osnovno obrazovanje čl. 29 st. 2) vs in June (čl. 29 st. 4 tač. d)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -215434,7 +215438,12 @@
     "explanation": "Addressee: the coordinator (head) of the centre. Both provisions have the coordinator hand the director one full report on the centre's work a year; st. 2 says in August, st. 4 tač. d in June. Witness: the report for 2025/2026. Handed over once, in June, it is not handed over in August, and the reverse. Doubts: (1) 'jednom godišnje' in tač. d stands before 'te dostavljanje' and may belong to collecting the cabinets' reports; the report is still to be delivered in June; (2) a coordinator who files it twice meets both dates, though not 'jednom godišnje'. St. 7 tač. d (yearly reports in December and June) sides with June; st. 4 tač. e puts the plan, not the report, in August. Lead: documentation/leads/mh-3020-usk-education.md.",
     "explanation_bs": "Isti cjelovit godišnji izvještaj o radu Centra voditelj po čl. 29 st. 2 predaje direktoru u augustu, a po st. 4 tač. d) u junu.",
     "found_in": "MH-3020",
-    "found_at": "2026-12-29"
+    "found_at": "2026-12-29",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3977",
+      "theorem": "BihLaw.Findings.Bih3977.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-3213): BihLaw.Findings.Bih3977.not_genuine. Both provisions order a delivery in their month and neither forbids another one, so a coordinator who hands the director a full report in June and one in August, with the plan, honours both. 'Jednom godišnje' in st. 2 says how often the August duty falls due; st. 2 itself has the coordinator report on the centre's work to the same director in June too. This is an inference from the words, no clause. On the other reading, a single full report a year and no more, the two would collide (conflict_if_exactly_once). What remains is an untidy text, not duties that exclude each other."
   },
   {
     "id": "BIH-3978",
@@ -215481,17 +215490,21 @@
         "quote": "Za učenike sa teškoćama u razvoju besplatan prijevoz organizira i potrebna sredstva osigurava osnivač, neovisno od njihovog mjesta stanovanja i škole koju pohađaju."
       }
     ],
-    "explanation": "Addressee: the founder of a primary school. The law frees the founder from the cost of transporting a pupil who lives more than three kilometres away and enrols outside the school area; its exception for pupils with greater mobility problems or a greater disability concerns the distance and binds the school. The standards bind the founder for every pupil with developmental difficulties, whatever the home and the school. Witness: a pupil with a speech disorder, without mobility problems or a greater disability, lives five kilometres from a school outside the area and attends it: the law lets the founder refuse the cost, the standards forbid refusing. Doubts: (1) 'nije dužan' only removes the law's own duty, and a bylaw may add one; it is read as a permission not to pay, as elsewhere in this project; (2) the standards' rule is narrower in persons, but specialis does not reach across ranks. The standards' 1 km of čl. 50 st. 1 against the law's 3 km is not claimed: the law does not deny transport to nearer pupils. Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3978.conflict, GenuineConflict, a permission against a duty; law_prevails: the law is the norm to apply). It rests on reading 'nije dužan snositi' as leaving the founder free to refuse: čl. 107 st. 2 takes the case out of the right of st. 1, and st. 5 leaves a subsidy to the founder's choice. If the sentence only says that čl. 107 creates no duty and leaves room for one from another act, nothing collides (no_collision_if_room_left). Čl. 38 st. 2 tač. l lets the standards regulate 'učenički standard'; it is no clause by which čl. 107 gives way. Čl. 107 st. 3 is written as an exception of st. 2 (the founder provides those funds, st. 8), in favour of no conflict. Addressee: the founder of a primary school. The law frees the founder from the cost of transporting a pupil who lives more than three kilometres away and enrols outside the school area; its exception for pupils with greater mobility problems or a greater disability concerns the distance and binds the school. The standards bind the founder for every pupil with developmental difficulties, whatever the home and the school. Witness: a pupil with a speech disorder, without mobility problems or a greater disability, lives five kilometres from a school outside the area and attends it: the law lets the founder refuse the cost, the standards forbid refusing. Doubts: (1) 'nije dužan' only removes the law's own duty, and a bylaw may add one; it is read as a permission not to pay, as elsewhere in this project; (2) the standards' rule is narrower in persons, but specialis does not reach across ranks. The standards' 1 km of čl. 50 st. 1 against the law's 3 km is not claimed: the law does not deny transport to nearer pupils. Lead: documentation/leads/mh-3020-usk-education.md.",
     "explanation_bs": "Zakon osnivača oslobađa troškova prijevoza učenika koji se upiše u školu izvan školskog područja. Standardi osnivača obavezuju da učenicima sa teškoćama u razvoju osigura besplatan prijevoz neovisno o mjestu stanovanja i školi koju pohađaju.",
     "found_in": "MH-3020",
-    "found_at": "2026-12-29"
+    "found_at": "2026-12-29",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3978",
+      "theorem": "BihLaw.Findings.Bih3978.conflict"
+    }
   },
   {
     "id": "BIH-3979",
     "title": "Personal support plan for a child with difficulties in Unsko-sanski kanton: drawn up at most six months after entry in the register (Pedagoški standardi i normativi za osnovno obrazovanje čl. 37 st. 1 tač. c) vs issued only after at least six months of assessment (čl. 35 st. 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -215516,7 +215529,12 @@
     "explanation": "Addressee: the expert body that assesses the child. The plan must be drawn up by the end of the sixth month after registration, and may be issued only after six months of assessment. Witness: a child is registered on 1 March and the assessment starts on 1 April; the plan must be drawn up by 1 September, when five months of assessment have passed. If the assessment starts on the day of registration, the two leave a single day. Doubts: (1) 'izrada' and 'izdavanje' may be two steps, a plan drawn up in time and issued later; then both can be met, though a plan is finished before the assessment it rests on; (2) an assessment begun before registration avoids the collision; čl. 37 st. 1 lists registration first (tač. a), the assessment after it (tač. b). Lead: documentation/leads/mh-3020-usk-education.md.",
     "explanation_bs": "Plan podrške mora biti izrađen najkasnije šest mjeseci nakon upisa djeteta u registar, a izdaje se tek nakon najmanje šest mjeseci procjene. Kada procjena počne poslije upisa, oba roka se ne mogu poštovati.",
     "found_in": "MH-3020",
-    "found_at": "2026-12-29"
+    "found_at": "2026-12-29",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3979",
+      "theorem": "BihLaw.Findings.Bih3979.not_genuine"
+    },
+    "rejected_reason": "Proved in Lean (MH-3213): BihLaw.Findings.Bih3979.not_genuine. Two separate reasons. (1) Drawing up the plan ('izrada', čl. 37 st. 1 tač. c) has a latest day and issuing it ('izdaju', čl. 35 st. 3) an earliest one: a plan drawn up in time and issued once six months of assessment have passed honours both. (2) Even as one act they meet (no_collision_single_act), because the assessment does not start after the entry in the register: the Pravilnik o procjeni, praćenju i upućivanju djece s teškoćama ili invaliditetom (Službeni glasnik Unsko-sanskog kantona 13/25), on the work of the same body, has it start with the first detection of a risk by an expert, who then informs the body (čl. 4), and calls the register the record of children 'koja su u procesu procjene' (čl. 30). So at the end of the sixth month after the entry at least six months of assessment have passed. Both are inferences from the words, no clause. The collision needs one act and an assessment that starts after the entry (conflict_if_single_act_and_late_start). The rulebook repeats both rules (čl. 21 st. 3, čl. 24 st. 1 tač. 3); the same reasons hold there. It was ingested after the candidate was found."
   },
   {
     "id": "BIH-3980",
@@ -215563,10 +215581,14 @@
         "quote": "kao i djela za koje se može izreći kazna zatvora u trajanju od tri mjeseca i više, škola je obavezna donijeti odluku o suspenziji tih lica do okončanja krivičnog postupka"
       }
     ],
-    "explanation": "Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or other employee finally convicted of an offence of st. 5, which takes in every offence for which three months of prison or more can be imposed. Čl. 137 st. 4–5 has it issue a decision that the rights of an employee serving up to three months rest, so the employment goes on. The first looks at the penalty that can be imposed, the second at the one being served. Witness: a teacher indicted and finally sentenced to two months of prison for an offence punishable by up to one year begins serving it: the school must end the employment and must let it rest. Doubts: (1) čl. 137 st. 4 may be read as covering only persons still employed after čl. 135 st. 7, such as those convicted of an offence with a lower maximum; then it is almost empty; (2) čl. 135 st. 7 may be the special rule for school staff, but st. 4 too speaks only of school employees, and neither circle holds the other. Kin: BIH-2659 (čl. 135 st. 7 against the Krivični zakon). Lead: documentation/leads/mh-3020-usk-education.md.",
+    "explanation": "Proved once in MH-3213 (BihLaw.Findings.Bih3980.conflict, GenuineConflict, two duties of one act with crossing conditions). Two questions the text leaves open decide the result, so the finding stays a candidate, also after a cross-check that proves it, unless words are found that decide them. (1) When must the school end the employment? Čl. 135 st. 7 names no day. The theorem reads it as due once the judgment is final, since the suspension of st. 5 lasts only 'do okončanja krivičnog postupka'. If the school may wait until the sentence is served, it can let the rights rest first and end the employment later (no_collision_if_it_may_wait). (2) Whose offences? Čl. 135 st. 5 is broken as printed and names only the Krivični zakon of the Federation, where čl. 142, 145, 151 and 154 of the same law name the code of BiH beside it; then a short sentence under another code falls under čl. 137 st. 4 alone and the conditions cross. If its last words take in the offences of every code, čl. 137 st. 4 is strictly narrower and prevails: the rights rest (rest_settled_if_any_code). That would end the employment of a teacher who was fined and keep that of one in prison. Offences are taken as punishable by three months or more: the lowest greatest sentence found in the Krivični zakon is three months (čl. 236 st. 2, čl. 307 st. 3). Once the employment has ended nothing collides (no_collision_once_ended). Addressee: the school. Čl. 135 st. 7 has it end the employment of a teacher or other employee finally convicted of an offence of st. 5, which takes in every offence for which three months of prison or more can be imposed. Čl. 137 st. 4–5 has it issue a decision that the rights of an employee serving up to three months rest, so the employment goes on. The first looks at the penalty that can be imposed, the second at the one being served. Witness: a teacher indicted and finally sentenced to two months of prison for an offence punishable by up to one year begins serving it: the school must end the employment and must let it rest. Doubts: (1) čl. 137 st. 4 may be read as covering only persons still employed after čl. 135 st. 7, such as those convicted of an offence with a lower maximum; then it is almost empty; (2) čl. 135 st. 7 may be the special rule for school staff, but st. 4 too speaks only of school employees, and neither circle holds the other. Kin: BIH-2659 (čl. 135 st. 7 against the Krivični zakon). Lead: documentation/leads/mh-3020-usk-education.md.",
     "explanation_bs": "Škola mora prekinuti radni odnos uposleniku koji je pravosnažno osuđen za djelo za koje se može izreći najmanje tri mjeseca zatvora. Istom uposleniku, ako izdržava kaznu do tri mjeseca, prava iz radnog odnosa po čl. 137 samo miruju, pa radni odnos traje.",
     "found_in": "MH-3020",
-    "found_at": "2026-12-29"
+    "found_at": "2026-12-29",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3980",
+      "theorem": "BihLaw.Findings.Bih3980.conflict"
+    }
   },
   {
     "id": "BIH-3981",
