@@ -73,6 +73,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `MREL (MREL zahtjev)`). A list of contents, criteria or excluded liabilities is one norm whose `action` names every item and whose `quote` holds the whole list; items that are conditions of eligibility, prohibitions or reporting dates have a norm each. `deadline_working_days`
   counts working days (radni dani), never converted to `deadline_days`; `document_age_months_max` is how old a submitted document may be. Words of a provision that name the wrong paragraph are a condition "reference as printed: …".
 
+- The FBiH Banking Agency's acts on bank restructuring, part 1 (MH-3432: plans, resolvability, supervision, MREL) follow the RS decisions of MH-3414, so that norms compare: the same addressees (`business reorganisation plan (…)`, `MREL (MREL zahtjev)`, `management organs of the bank or
+  appointed person(s) (…)`), one norm for a list of contents or criteria. They add `loss absorption amount (iznos za pokriće gubitka)`, `recapitalisation amount (iznos za dokapitalizaciju)`, `bank or parent bank of a banking group (nadređena banka)`, `Agency employee (ovlaštenik po zaposlenju)` for off-site and
+  `Agency employee (authorised person; ovlašteno lice)` for on-site supervision, and `Agency's second-instance commission (Drugostepena komisija Agencije)`. `threshold_percent_over` is a share that must be exceeded; `reference_date` the day (`MM-DD`) the reported data show. A ceiling the Agency must keep ('ne može biti duži od 4 godine') is a prohibition with `period_years_max`.
+
 - The Banking Agency's decision on exchange offices (MH-1877) adds the addressees `exchange dealer (mjenjač: bank or authorised exchange office)`, the decision's own term for both, and `authorised exchange office
   (ovlašteni mjenjač)` where the text names it alone. `notice_hours_min` is the notice a buyer gives. Items printed "1." or with dashes are further norms on the paragraph, or one norm listing them with a `coverage.jsonl` record.
 

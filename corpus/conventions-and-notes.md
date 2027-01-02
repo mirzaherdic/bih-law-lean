@@ -10,6 +10,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Banking and AML bylaws (MH-120) | `conventions/banking.md` |
 | The RS Banking Agency's acts on bank customers and the ombudsman (MH-3423) | `conventions/banking.md` |
 | The RS Banking Agency's decisions on bank restructuring (MH-3414) | `conventions/banking.md` |
+| The FBiH Banking Agency's acts on bank restructuring, part 1 (MH-3432: plans, resolvability, supervision, MREL) | `conventions/banking.md` |
 | The Banking Agency's decision on exchange offices (MH-1877) | `conventions/banking.md` |
 | The Brčko laws on foreign exchange and payment transactions (MH-3430) | `conventions/banking.md` |
 | The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882) | `conventions/banking.md` |

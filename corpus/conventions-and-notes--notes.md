@@ -139,6 +139,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o slobodi pristupa informacijama u FBiH (MH-2331) | `notes/fbih.md` |
+| Restructuring of banks, part 1: norms (MH-3432) | `notes/fbih--banking.md` |
 | Complaints, the ombudsman, guarantors, interest and customers' information (MH-3416) | `notes/fbih--banking.md` |
 | Recovery plans, external audit, disclosure and temporary limits (MH-3420) | `notes/fbih--banking.md` |
 | Credit, sale of placements, support measures, financial inclusion, insolvency, declaration of assets (MH-3417) | `notes/fbih--banking.md` |

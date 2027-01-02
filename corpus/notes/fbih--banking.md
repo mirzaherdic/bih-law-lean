@@ -2,6 +2,16 @@
 
 Part of `corpus/notes/fbih.md`, which names the other parts. Norm conventions: `corpus/conventions/banking.md`; sources: `corpus/sources/fbih--banking.md`.
 
+## Restructuring of banks, part 1: norms (MH-3432)
+
+Six acts of MH-3139 (`corpus/sources/fbih--bank-restructuring.md`) are extracted, 296 norms: the MREL Metodologija, the decisions on MREL, reorganisation plans, data for restructuring plans, resolvability and supervision. Conventions: `corpus/conventions/banking.md`.
+
+- Metodologija: a numbered point is cited as a paragraph (3.4 is `čl. 3 st. 4`; 4.3.1, 4.3.2 and 4.4 are `čl. 4 st. 4`, `st. 5` and `st. 6`). Point 5.3 breaks off and states nothing, so it has a `no_norm` record; the formula of point 5.5 takes the combined buffer in full.
+- Metodologija points 3.1 and 4.1 cite čl. 34 and 37 of the capital calculation decision 81/17. Decision 98/23 replaced it, and its čl. 34 and 37 regulate other matters (minority interests, qualifying capital of subsidiaries): a condition "reference as printed" says so.
+- Supervision decision čl. 19 st. 1 gives an appeal against the decision 'iz odredbe člana 16.' (the written warning; the decision is that of čl. 17): a condition says so. Its čl. 18 st. 1 joins the two grounds for a reprimand with 'i'; the action keeps the word.
+- Reorganisation plans čl. 10: each item of st. 3, 5 and 6 and of st. 4 has its own norm, because some bind or empower the Agency; points "1)" inside an item are in that item's norm.
+- To compare in the candidate search: Metodologija 7.3 (no reduction of MREL for a possible contribution of the deposit insurance fund) with Zakon o bankama čl. 205 st. 2 tač. e, which makes the estimated amount of that fund a criterion.
+
 ## Complaints, the ombudsman, guarantors, interest and customers' information (MH-3416)
 
 Acts in `corpus/fbih/`: `odluka-o-uslovima-i-nacinu-podnosenja-prigovora-klijenata-…` (complaints decision, 46/23), `pravila-o-uslovima-i-nacinu-postupanja-ombudsmena-…` (ombudsman's rules, 46/23), `odluka-o-uslovima-i-nacinu-postupanja-po-zahtjevu-ziranta-…` (guarantor decision, 31/18), `pravilnik-o-ombudsmenu-…` (46/18, 26/22), `odluka-o-izuzecima-od-cuvanja-bankarske-tajne` (81/17), `odluka-o-dodatnim-elementima-standardnog-informacionog-lista` (73/25), `odluka-o-minimalnim-zahtjevima-u-pogledu-sadrzaja-…` (62/14), `odluka-o-jedinstvenom-nacinu-obracuna-…-efektivne-kamatne-stope-…` (81/17).
