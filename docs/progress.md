@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3571 · Extracted the norms of the Zeničko-dobojski kanton pedagogical standards of primary (163) and secondary schools (203) and of the criteria for hiring school staff (67), full coverage; search filed as MH-3908.
 - 2027-01-02 · MH-3519 · Extracted 372 norms of four Srednjobosanski kanton acts: school excursions (206), own and other revenue of schools (116), exemption from fees (11), own public revenue (39); every paragraph and item read. Leads in documentation/leads/mh-3519-sbk-excursions-revenue.md; candidate search filed as MH-3853.
 - 2027-01-02 · MH-3564 · Unsko-sanski kanton, norms of three rulebooks on surplus staff (218) and hiring in schools (103) and preschools (68): 389 norms, every paragraph and item read; leads in `documentation/leads/mh-3564-usk-school-staff.md`; candidate search MH-3868
 - 2027-01-02 · MH-3522 · Extract norms: Kanton 10 rulebook on pupils with difficulties (8/17 with 3/22, 1/24, 3/24; 185 norms, 34 of them from the list of kinds and degrees in Privitak 1) and instruction on educational support (7/21; 126 norms); every paragraph and item linked; check_norms.py reads 'Privitak N'; leads in documentation/leads/mh-3522-kanton-10-difficulties-support.md, search filed as MH-3858

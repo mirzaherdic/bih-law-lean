@@ -281,3 +281,10 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   `traineeship commission (povjerenstvo za stažiranje)`, `examination board (ispitno povjerenstvo)`, `examiner in methods (…)`, `educational institution (odgojno-obrazovna ustanova)`,
   `pedagogical institute (adviser; prosvjetni savjetnik)`, `specially authorised person (posebno ovlaštena osoba)`, `leader (voditelj)`, `head of the school practicum (…)`. Value keys: `consecutive_marks_min`,
   `count_total_min`, `service_years_above`, `age_years_above`, `hours_teaching` / `_preparation` / `_other`, `classes_above`, `hours_per_class`. A 40-hour table with one column per group of teachers is one norm per column.
+- Pedagogical standards of primary and secondary schools of Zeničko-dobojski kanton and the criteria for hiring school staff (MH-3571: 18/24 with 22/24 and 22/26; 8/25; text in
+  `scripts/corpus/zdk_school_standards_norms.txt`) use the MH-175 bodies and the MH-3182 rules for tables: one norm per row of a class-size, staffing or teaching-norm table, one per 40-hour week (every task with its
+  hours in `action`, `hours_per_week` with the condition that the table prints no total), one per list of tasks. Who may hold a post ('poslove … mogu obavljati lica') is a `definition` of the post. Staff that
+  'se priznaje' is an `obligation`, the word in the action. The table for the music school without a number (secondary čl. 10) is cited on `čl. 10` with a condition. Criteria: points are an `obligation` of
+  `school (public, primary or secondary; …)`, sub-points '1)' to '5)' inside a letter further norms on it. Addressees added: `school (commission for scoring candidates; Komisija za bodovanje)`, `candidate for employment
+  (…)`, `school (secondary, with a school swimming pool; …)`, `professional associate (coordinator of practical teaching; …)`. Value keys: `lessons_per_week`, `preparation_hours_per_week`, `correction_hours_per_week`,
+  `classes_above`, `<post>_count_per_class` / `_per_group`, `education_level_min`, `study_years_min`, `points`, `points_per_month`, `points_<ground>`, `percent_increase`, `residence_months_min`.
