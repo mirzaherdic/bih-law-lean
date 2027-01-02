@@ -61,7 +61,11 @@
       "quote": "radno iskustvo od 13 do 18 godina – 2 boda;"
     }
   ],
-  "explanation": "Found by the grid search of the schedules bih-pvstv-54d-a, -b and -c (overlaps at 8, 10 and 13 years, no gap) and reread. Addressee: a member of the interview commission, who gives the points. Witness: a candidate for a municipal court with exactly eight years since the bar exam. The first band gives one point, the second two. The points decide the rank (čl. 57) and whether the candidate reaches the minimum (čl. 59a). Priority: one paragraph, one date; neither band contains the other. Doubt: 'od 8 do 12' may be read as opening where 'do 8' ends, so that the higher step applies, or 'do 8' as ending before eight; the text does not say, and experience counted to the day meets the point only on one day. Text: the law from the Parliamentary Assembly's unofficial consolidated text (January 2025), the rules of procedure from the project's text of all 26 gazette issues. Found in MH-1805 (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md).",
+  "explanation": "Found by the grid search of the schedules bih-pvstv-54d-a, -b and -c (overlaps at 8, 10 and 13 years, no gap) and reread. Addressee: a member of the interview commission, who gives the points. Witness: a candidate for a municipal court with exactly eight years since the bar exam. The first band gives one point, the second two. The points decide the rank (čl. 57) and whether the candidate reaches the minimum (čl. 59a). Priority: one paragraph, one date; neither band contains the other. Doubt: 'od 8 do 12' may be read as opening where 'do 8' ends, so that the higher step applies, or 'do 8' as ending before eight; the text does not say, and experience counted to the day meets the point only on one day. Text: the law from the Parliamentary Assembly's unofficial consolidated text (January 2025), the rules of procedure from the project's text of all 26 gazette issues. Found in MH-1805 (documentation/leads/mh-1805-judicial-council-rules-of-procedure.md). Proof (MH-2198): 'do' and 'od' include the number they name; the last step begins 'preko 12 godina', so exactly twelve years get points only if 'od 8 do 12' includes twelve, and the same 'do' stands in the first step. With 'do 8 godina' as less than eight nothing collides (apart_if_exclusive). The steps are alternatives: added up they would give 3 points at eight years, as many as above twelve. Also proved at 10 and 13 years (other_posts).",
   "found_in": "MH-1805",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3188",
+    "theorem": "BihLaw.Findings.Bih3188.conflict"
+  }
 }

@@ -16,6 +16,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--cantonal-laws.md`: cantonal laws beside a federal law: rights, conditions and bases, bars on criminal proceedings, appeal periods, free legal aid.
 `docs/method/conflicts--treaties.md`: treaties against laws: a treaty that binds only the state, a fixed ban against a treaty freedom with limits ('necessary in a democratic society').
 `docs/method/conflicts--obligations-and-property.md`: bankruptcy, obligations and pledges, real rights and land registers.
+`docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
 
 ## What counts as a conflict
 
@@ -272,16 +273,6 @@ FBiH environmental law (15/21; MH-1973, BIH-2731 to 2733, proved once). Each tur
 
 Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)
 and the special law that governs them. An inference: prove the a contrario reading as a control.
-
-## The state law on conflict of interest
-
-Zakon o sprečavanju sukoba interesa (18/24), within itself and beside the Council law (Zakon o VSTV-u). Decided in MH-2178 (BIH-3156 to 3160, rejected). All are inferences: say so, and prove the other reading as a control.
-
-- **Does it cover judges, prosecutors and members of the Council?** On the words yes (čl. 4 tač. a, m), for the state level only; čl. 35 st. 8 with čl. 4 tač. k ('organ vlasti': legislative and executive) is a sign against. Look first whether the result depends on it.
-- **A freedom the act gives from its own duty or ban** ('ne treba ga prijaviti', 'Izuzetno od stava (1)') is no right against another law's duty; čl. 5 st. 3 has the office-holder keep the other laws. Read as such a right, the conditions cross with the Council law's rule and the later law prevails.
-- **Dates**: 18/24 is in force since 23. 3. 2024 and the Council law's čl. 82 to 86k (63/23) since 23. 9. 2023, but čl. 86 to 86e apply only from 28. 2. 2025.
-- **'U vezi s' and 'radi' obavljanja funkcije**: two conditions; the ban on the gift 'radi' is the special one, also for small gifts.
-- **A body that may ask for the very act** (Council rules čl. 32u st. 4; MH-2179, BIH-3163, proved once) gives more than a waiver; the waiver is the control.
 
 ## The state animal welfare law and hunting
 

@@ -108,6 +108,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--cantonal-laws.md` | Its part on cantonal laws beside a federal law, and free legal aid in the cantons: read it too when a norm is of a cantonal law |
 | `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |
 | `docs/method/conflicts--lists-of-documents.md` | Its part on a bylaw's list of papers to enclose: read it too when a norm says what is enclosed with a request |
+| `docs/method/conflicts--judicial-council.md` | Its part on the Judicial Council (its law and rules of procedure) and the state law on conflict of interest: read it too when a norm is of one of these |
 | `docs/method/conflicts--convictions.md` | Its part on what a criminal code lets follow from a conviction: bars on rights and posts |
 | `docs/method/conflicts--pay-and-collective-agreements.md` | Its part on collective agreements and the state pay law: read it too when a norm is of a collective agreement or sets pay in the institutions of BiH |
 | `docs/method/candidates.md` | Applicable analysis in every candidate search; the coverage ledger; bulk runs; the retrospective sweep |

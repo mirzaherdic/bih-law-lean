@@ -4001,7 +4001,12 @@ import BihLaw.Findings.Bih3184
 import BihLaw.Findings.Bih3185
 import BihLaw.Findings.Bih3186
 import BihLaw.Findings.Bih3187
+import BihLaw.Findings.Bih3188
+import BihLaw.Findings.Bih3189
+import BihLaw.Findings.Bih3190
+import BihLaw.Findings.Bih3191
 import BihLaw.Findings.Bih3192
+import BihLaw.Findings.Bih3193
 import BihLaw.Findings.Bih3194
 import BihLaw.Findings.Bih3194CrossCheck
 import BihLaw.Findings.Bih3195

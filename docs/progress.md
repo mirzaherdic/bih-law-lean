@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2198 · Certify: rules of procedure of the High Judicial and Prosecutorial Council: BIH-3188, 3189 (points at shared limits), 3190 (who suspends for incapacity), 3193 (proof of lost capacity) proved once; BIH-3191 rejected (the decision is published without personal data, so the warning is not made public); cross-check filed; docs/method/conflicts--judicial-council.md split off.
 - 2027-01-02 · MH-2015 · Certify: FBiH veterinary, fishing and medicines laws vs the state laws 25/09 and 34/02: BIH-2863 (foreign fish in an artificial lake), BIH-2873 (emergency slaughter in a case the Council of Ministers has not named) and BIH-2878 (control of veterinary medicines) proved once; BIH-2859 (removal of strays) and BIH-2877 (fines for cruelty: two misdemeanours) rejected with theorems; rulebook 103/12 recorded as a source, its ingest refused while the domain is paused
 - 2027-01-02 · MH-2270 · Cross-check of BIH-2420 and BIH-2421 (BPK police pay: seniority rate 0,6% against 0,5%, floor 50% against 70%): both proved twice, both stay candidates on the open term 'usklađen' (FBiH 45/10 čl. 31 st. 1)
 - 2027-01-02 · MH-2269 · Cross-check certifies BIH-2419, 2422, 2423, 2424 and 2432 (police pay decree of Bosansko-podrinjski kanton against the cantonal and federal law, and within itself)

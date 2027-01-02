@@ -22,6 +22,7 @@ A special bylaw does not settle a clash with a law (`docs/method/formalizing.md`
 | BIH-3193 | duty_conflict | Lost capacity: medical documents (ZV čl. 88 st. 1 tač. f) vs a final decision of another body (PV čl. 117 st. 2) |
 
 BIH-3184 to 3187 and 3192 are proved once (MH-2197), each with the reading that would remove the collision as a control.
+BIH-3188, 3189, 3190 and 3193 are proved once (MH-2198), likewise with such controls. BIH-3191 is rejected (MH-2198): the decision is published without personal data, so the warning of the judge is not made public.
 
 ## The leads of the notes, čl. 1–67
 
