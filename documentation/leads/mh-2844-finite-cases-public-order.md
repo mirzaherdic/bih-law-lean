@@ -16,7 +16,7 @@ recorded in one canton was looked for in the others.
 | BIH-4059 | K10 čl. 33 st. 3 (epidemic measures, 400–600 KM) vs st. 5 (order closing a place, broken in a group, 800–1.200 KM) | duty conflict |
 | BIH-4060 | HNK čl. 11 st. 3 (a ban must follow the breach of a ban) vs FBiH ZP čl. 32 st. 3 (the court may) | permission conflict, two legal orders |
 
-BIH-4056 to BIH-4058 are the question of BIH-2900, 2963, 2964, 2968 and 2969 (proved once in MH-2850), which the earlier readings had not asked of USK and TK. Certify batch of all five: MH-3548. BIH-4059 is that of BIH-2799 and 2800 (proved once in MH-2848); MH-1681 had dropped only st. 2 with st. 3, whose
+BIH-4056 to BIH-4058 are the question of BIH-2900, 2963, 2964, 2968 and 2969 (proved once in MH-2850), which the earlier readings had not asked of USK and TK. Certify batch of all five: MH-3548 (each proved once; BIH-4056 to 4058 stay candidates on the question of the twins. For TK čl. 4 tač. 3 also takes the shouting of tač. 1 to exposed places). BIH-4059 is that of BIH-2799 and 2800 (proved once in MH-2848); MH-1681 had dropped only st. 2 with st. 3, whose
 ranges are the same. BIH-4060 is the twin that BIH-2960 names in its explanation.
 
 ## Schedules
