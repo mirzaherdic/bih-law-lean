@@ -21,6 +21,8 @@
 | BIH-4043 | school decree čl. 7 st. 4 vs school laws čl. 31a, 34a | Physical protection: must vs may |
 | BIH-4044 | school decree čl. 7 st. 4, 8 st. 1 vs agencies law čl. 37 st. 1 | Agency only vs own guard service or agency |
 
+MH-3543: BIH-4042 to 4044 proved once; the readings they rest on are in each `explanation`.
+
 ## 3. Compared and dropped
 
 ### Law and register decree

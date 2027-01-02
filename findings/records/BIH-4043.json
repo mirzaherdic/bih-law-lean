@@ -42,8 +42,12 @@
       "quote": "Школа може имати одговарајућу техничку и физичку заштиту."
     }
   ],
-  "explanation": "Situation: a school decides not to engage a guard. The laws say a school may have physical protection; the decree says it must run the procurement and conclude a framework agreement, with no condition on money (unlike čl. 6 st. 4 and 7 st. 5). Doubts: (1) the decree's own čl. 7 st. 1 says the school 'može' conclude a contract with an agency, so st. 4 may only say how a school that chose protection proceeds; then nothing collides. Against it: st. 3 says protection 'vrši se' in all the listed buildings, and st. 5 is an exception only 'do okončanja postupka iz stava (4)'; (2) st. 2 of the articles of the laws lets the Government regulate details, as for technical protection. Separate from the candidate on technical protection: other provision, other doubts. Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
+  "explanation": "Situation: a school decides not to engage a guard for its main building. The laws say a school may have physical protection; the decree says it must run the procurement and conclude a framework agreement, with no condition on money (unlike čl. 6 st. 4 and 7 st. 5). Proved once in MH-3543, for primary and secondary schools. The proof rests on two readings that no words decide, so the finding stays a candidate. On the laws, as in BIH-4042: 'може имати' is taken as the school's choice; if it only allows protection, or if st. 2 lets the Government say whether a school must have it, nothing is left to find (no_collision_if_power, settled_if_delegated). On the decree: čl. 7 st. 4 is taken to bind every school; if, because čl. 7 st. 1 says the school 'može' conclude a contract with an agency, st. 4 only says how a school that chose protection proceeds, nothing collides (no_collision_if_only_if_chosen). For the reading taken: čl. 6 st. 6 says 'može zaključiti ugovor … isključivo sa agencijom' beside the express duty of čl. 6 st. 4, so there 'može' names the partner, not whether there is a contract; čl. 7 st. 3 says where protection 'vrši se'; st. 4 has no condition, and st. 5 only allows a contract in the meantime. Against it: čl. 7 st. 1 has no 'isključivo' and states an aim ('U cilju …'). Found in MH-2999 (documentation/leads/mh-2999-tuzla-property-schools.md).",
   "status": "candidate",
   "found_in": "MH-2999",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4043",
+    "theorem": "BihLaw.Findings.Bih4043.conflict"
+  }
 }

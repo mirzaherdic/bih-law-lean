@@ -123,6 +123,12 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **An item in a list of a board's powers against a federal ban on the act** ('odlučuje o korištenju zajmova i kredita', Zenica Institute čl. 20 tač. p, FBiH debt law 45/25 čl. 14 st. 1; MH-3124, BIH-2008, proved twice): the item may allow the act, or only say which
   body decides where the law allows it. No words decide. Prove both; the finding stays a `candidate`. A federal clause on collisions (čl. 14 st. 3) names the law to apply and does not settle a pair with a cantonal law.
 
+- **A cantonal law under which a school 'може имати' something, and a Government decree under it that says 'dužne su'** (protection of schools, Tuzlanski kanton čl. 31a, 34a; MH-3543, BIH-4042, 4043, proved once): the words may leave the school the choice, only allow
+  the thing, or leave also the whether to the 'ближи пропис' of the next paragraph. No words decide. Prove all three; the finding stays a `candidate`. Where the decree itself also says 'može', compare its other articles: beside an express duty and
+  'isključivo' the word names the partner of the contract, not whether there is one.
+- **A cantonal decree that leaves one of two ways a federal law gives every legal person** (own guards or an agency, FBiH 78/08 čl. 37 st. 1; MH-3543, BIH-4044, proved once): take a school whose founder is not the canton, so that the founder's direction
+  decides nothing. Prove as a control that nothing collides if the decree regulates only whoever chose that way.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

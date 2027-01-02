@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3543 · BIH-4042, 4043 and 4044 (Tuzla decree on the protection of schools against the school laws and the FBiH security agencies law) proved once; cross-check filed.
 - 2027-01-02 · MH-3545 · Proved BIH-4045 and BIH-4046 once (boards of exactly three in municipal health institutions, FBiH and Tuzlanski kanton, vs 40 % of each sex): čl. 20 st. 1 of the gender equality law is a duty and no one-third rule covers these boards; cross-check MH-4037
 - 2027-01-02 · MH-3542 · BIH-4039, 4040 and 4041 (Tuzla law on officials' property: gifts defined twice, relatives' data on the web, relatives' tax data) proved once; cross-check filed
 - 2027-01-02 · MH-3530 · Proved BIH-4004 to 4008 (weapon papers and approvals after a conviction in KS, BPK, SBK, ŽZH, Posavina) once; the question of the legal consequence answered as for BIH-3999 to 4003; cross-check filed
