@@ -229,3 +229,22 @@ Act: `canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci` (1/12 with 26/14
 | Fees (takse) | exemption included, čl. 2 st. 3 | included, čl. 2 st. 3 | court and administrative fees not included, čl. 6 st. 3; none on the request, čl. 20 st. 3 |
 | Return of awarded costs | on the institute's request, no time limit, čl. 20 | not regulated | 30 days from finality, čl. 23 |
 | Representative's experience after or with the bar exam | 3 years, čl. 26 | director 5, assistant 3, čl. 30, 32 | 5 and 5, čl. 33, 35 |
+
+## Veterans' law, day workshops decree and instruction on amounts: norms (MH-3296)
+
+Acts: `canton-sarajevo/zakon-o-dopunskim-pravima-boraca-branitelja-bosne-i-hercegovine` (31/22, 8/24, 13/25; 258 norms), `canton-sarajevo/uredba-o-realizaciji-dnevne-radno-okupacione-radionice-i-pruzanja-podrske-osobama-sa-invaliditetom` (39/24, 41/25; 7),
+`canton-sarajevo/instrukcija-o-iznosima-novcanih-davanja-po-zakonu-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` (20/26; 56). Every paragraph and item is linked or reviewed; conventions: `corpus/conventions/social-protection.md` (MH-3296). Leads read in the text, not searched or decided (the search is MH-3300):
+
+- **The decree ran out.** It carries the services only to 31. 12. 2026 (čl. 2 st. 1), and every norm but the final provision says so. No issue of 2027 was listed on 2027-01-02: check for an extension before using it as current law.
+- **Floor and ceiling of the subsistence allowance**: čl. 59 st. 4 forbids an amount below the previous year's; čl. 61 st. 3 keeps the total within the budget line by a coefficient that depends on the number of beneficiaries. More beneficiaries with the same budget cannot satisfy both.
+  Čl. 47 st. 2 (funerals) and čl. 55 st. 4 (child allowance) have the same floor beside 'u skladu sa raspoloživim budžetskim sredstvima'.
+- **Čl. 59 st. 3** lets the coefficient only raise the amount ('može biti po potrebi i veći'); st. 4 and čl. 61 st. 2 presuppose that it lowers it.
+- **Residence**: čl. 4 st. 2 asks ten unbroken years for čl. 51, 57 and 63; čl. 57 st. 2 itself only residence in the Canton. Čl. 53 and 54 (the same payments as čl. 51) are not in the list. Čl. 4 st. 2 sets its condition aside for čl. 29 and 35.
+- **Income at exactly 50 %** of the minimum pension: the veteran needs less (čl. 57 st. 2), the wife not more (st. 3), and the right ends only above it (čl. 60 st. 2 tač. b). Čl. 57 st. 4 leaves the care allowance out of the income of st. 2 only, not of st. 3.
+- **Fixed-term work**: čl. 60 st. 2 tač. b ends the right, st. 3 suspends it ('izuzetno'); evidence is due 'odmah' (st. 5), a change within 15 days (st. 7, čl. 75).
+- **Čl. 54**: st. 1 until employment, st. 2 at most two years and to the age of 35; the federal čl. 21c it cites has no two-year limit.
+- **Referral to rehabilitation**: čl. 20 binds the municipal service to refer; čl. 21 st. 1 speaks of an invalid the Ministry refers on its proposal.
+- **Čl. 23 st. 3** leaves penal provisions to a regulation of the Government.
+- **Wrong or open references**: čl. 26 st. 5 cites st. 3, the number st. 4 had before 13/25, and neither names the institutions (st. 1 does). Čl. 2 defines the demobilised veteran twice, by two federal laws (st. 1 tač. e, st. 5). Čl. 80 cites 'član 6. tač. …' without its st. 1.
+- **Instruction**: the increase of the child allowance by čl. 136 st. 4 and 5 together (92.40 KM) is compounded (84 × 1.1); adding both increases to 56 KM gives 89.60. Čl. 2 st. 1 tač. c prints permanent assistance as 240 KM, where čl. 19 st. 1 of the law gives the difference from
+  household income. Čl. 4 st. 4 leaves out čl. 150a st. 5 of the law. The other amounts agree with the law's percentages.

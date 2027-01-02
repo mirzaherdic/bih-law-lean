@@ -93,6 +93,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o radu u Kantonu Sarajevo (MH-2326) | `notes/canton-sarajevo.md` |
 | Register of officials' property (MH-2921) | `notes/canton-sarajevo.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2945) | `notes/canton-sarajevo.md` |
+| Veterans' law, day workshops decree and instruction on amounts: norms (MH-3296) | `notes/canton-sarajevo.md` |
 | Subsidies for places in kindergartens (MH-1520) | `notes/canton-sarajevo--education.md` |
 | Implementing acts on schools (MH-3008) | `notes/canton-sarajevo--education.md` |
 | Rulebooks on pupils: norms (MH-3177) | `notes/canton-sarajevo--education.md` |
