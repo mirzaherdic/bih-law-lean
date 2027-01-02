@@ -122,6 +122,9 @@ prove the range written for that case as a control.
 So too a minimum 'ako … nije propisano drugačije' against a ban with 'samo' in one act (SBK pupil assessment rulebooks; MH-3698, BIH-3098, 3107, proved twice): the proviso as a condition, as an exception, and 'samo' as one rule for all cases
 give three results. Prove all three; the finding stays a `candidate`.
 
+So too in two articles of one act: a municipal institution may start on the mayor's decision, and a fine falls on any institution that starts before the Ministry's finding (Zeničko-dobojski kanton čl. 69, 138; MH-3748, BIH-4338, rejected). The mayor's power is
+the exception, or it never has an effect. An inference: prove the two side by side as a control.
+
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, MH-3978, BIH-2783, proved once, BIH-2956, proved twice): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control. Without words that decide, the finding stays a `candidate`, also after a cross-check.
 **Without such a proviso** (a weapon in categories B and C, Srednjobosanski kanton čl. 7; MH-3978, BIH-2949, certified): the rules on the two whole categories cross. See what the wider item would keep if the narrower description took its weapons out: almost
