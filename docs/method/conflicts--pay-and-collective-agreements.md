@@ -55,6 +55,8 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   lets an agreement give more than **that** law only; another law needs its own clause (as the USK police law has, BIH-0392).
 - **A clause of the law** that agreements apply 'ukoliko nije drugačije određeno ovim zakonom' names the norm to apply. For an agreement made for the
   very persons that law governs it is read like čl. 113 (`conflicts--fines-and-penalties.md`): the lower rule stays a finding. Prove the other reading (an exception) as a control.
+- **A case the law does not name, inside its general rule** (unpaid leave to serve a prison sentence, the transfer of a union representative; BPK police agreement čl. 26, 63; MH-2275, BIH-2446, 2449, proved once; twin BIH-2528): the law's rule on every
+  officer or every leave on request covers it, so that clause does not let the agreement in. Look for places where the law does make the exception in question (consent, the union's opinion) or knows the case. An inference: prove the law as silent on the case as a control.
 - **Where the law's figure is a minimum**, or the law gives more than the agreement, nothing collides.
   Where the law gives more, an agreement with a clause for the most favourable right itself gives way: write the clause as an `Exception` (BPK police agreement čl. 3 st. 2; BIH-2443 and, in MH-2274, BIH-2447, rejected).
 - **Free time in an agreement where the law raises the pay for overtime** (ŽZH police agreement čl. 35 st. (4) against the police law čl. 90; MH-1885, BIH-2524, proved once): prove as controls the officer's choice, both given together, free

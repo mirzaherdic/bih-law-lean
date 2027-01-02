@@ -84,3 +84,10 @@ Certify batches: MH-1838 (pay and severance), MH-1839 (the rest).
 - Rejected: BIH-2443. KU čl. 3 st. 2 gives way where the federal law gives more, and the 70% is always more than the 50% or the product. The decree has no such clause, so BIH-2421 stands.
 - 'Radni staž' in ZPS čl. 104 is time in employment: the act counts 12 months as 16 only as 'staž osiguranja' (čl. 115). BIH-2450 rests on this.
 - No successor of KU known on 26. 12. 2026 (gazette read to 15/26; the site then asked for a human verification and was not read; a web search found none).
+
+## Decided in MH-2275 (first formalization; not yet cross-checked)
+
+- Proved: BIH-2446, 2449. ZPS čl. 108 does not let KU in for a case the law does not name when the law's general rule covers it (čl. 114: every unpaid leave on request; čl. 70: every officer, 'bez saglasnosti'). An inference; the law read as silent is the control.
+- KU čl. 7 st. 1 (transfers 'u skladu sa propisima koji regulišu ova pitanja, kolektivnim ugovorom') names KU beside the laws and does not put čl. 63 aside; the other reading is a control.
+- No successor of KU in the gazette to 16/26 (28. 12. 2026). The term ended on 31. 12. 2026; KU is applied to 31. 3. 2027 at most. **A cross-check after that day must look for a new agreement first.**
+- The ŽZH twin BIH-2528 gets the same answer on its čl. 97; its doubt on 'zbog obavljanja sindikalne aktivnosti' is its own.

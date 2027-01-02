@@ -149,6 +149,9 @@ are images (only the running heads have a text layer), typed by eye from page th
 Amendment check (2026-12-25): the text of 3/26 to 15/26, in both scripts, was searched for 'kolektivn': no amendment, correction or repeal; 3/26 prints contract forms for cadets that refer to a collective agreement. Not covered: pages
 printed as images only; issues after 15/26.
 
+Successor check (2027-01-02, MH-2275): the archive's list has one new issue, 16/26 (28. 12. 2026, `media/images/2011/07/novine-16-26.pdf`, SHA-256 `477db5535c12b008f64fe56df09d277285514718767a4635b0603aaeda70fb37`, 60 pages, all with text). Its text was
+searched for 'kolektiv', 'sindika' and 'policij' in both scripts: no new agreement, extension, amendment or repeal. A web search found none either. By čl. 71 st. (3) the agreement is applied to 31. 3. 2027 at most.
+
 ### BPK Goražde: yearly pay bases, 2024 to 2026 (MH-1853)
 
 | Act | Gazette | File on bpkg.gov.ba | Base |
