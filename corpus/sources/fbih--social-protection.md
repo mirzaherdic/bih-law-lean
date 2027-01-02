@@ -123,6 +123,8 @@ Built by `scripts/corpus/fbih_medical_assessment.py` (the List's table by `fbih_
   17/13 (4. 3. 2013) and 34/18 (4. 5. 2018) amend the rulebook on the percentage of military disability.
 - **Seen, not ingested** (Wayback Machine): `FMBI/2004/05/Pravilnik-o-utvrdjivanju-procenta-invaliditeta-i-Lista-procenta.pdf` (41/04; the list whose points čl. 2 of the care allowance rulebook names; ingested in MH-1586, next section) and `Pravilnik-o-radu-ljekarskih-komisija.pdf`,
   `FMBI/2004/06/ZAKON-O-PRAVIMA-BRANILACA-1.pdf` (33/04; ingested in MH-1589). By title only: rulebooks on assessing damage to the organism of persons with disabilities 78/21 (1. 10. 2021) and 41/25 (4. 6. 2025); the law on the Institute 70/07, 26/14, 40/18, 25/22.
+- **78/21 and 41/25 looked for again** (MH-3072, 2. 1. 2027), **not found**: the Ministry's lists of files under 13/25 (only the law), 36/99 and the Institute's law (`https://api.fmrsp.gov.ba/api/posts/<slug>`), three web searches. Seen, not ingested: the rulebook 73/10, which List čl. 1 names, at
+  `http://www.podaci.net/_gBiH/propis/Pravilnik_o_ocjenjivanju/P-oookli04v1073.html` (a private database; seven articles). 17/13 and 34/18: one web search, again only the titles and the notice on `gradzivinice.ba`.
 - **Check of the table.** Every word of the parsed List was compared with the plain text layer of the PDF: the same words, none missing.
 
 ## The law on the Institute for medical assessment (70/07 to 25/22) (MH-1954)

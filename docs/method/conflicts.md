@@ -225,6 +225,11 @@ Decided in MH-2379 and MH-2660. Both are inferences: say so, and prove the other
   over the rule on the whole (also BIH-0795). It does not reach two provisions that name the same rule in the same words (BIH-0267).
 - **'Potvrđuje da je državljanstvo upisano'** (Brčko law on entity citizenship čl. 5 st. 4; BIH-3810, rejected) confirms an entry the entity's law makes and orders none, where the next paragraph says what is done when nothing was entered.
 
+## An annex with its own rule on whom it covers
+
+FBiH rulebook 63/21 čl. 41 st. 2 against čl. 1 of its Lista invaliditeta (MH-3072, BIH-2640, rejected): where the act calls the annex its 'sastavni dio', applying the act applies the annex's own rule on older cases too. Write it as an `Exception`. An inference: prove
+the two side by side as a control.
+
 ## Two laws that each claim priority
 
 Two laws of one legal order and rank, each with a clause that it applies where other laws are contrary to it. Decided in MH-1711 (BIH-2284):

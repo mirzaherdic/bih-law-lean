@@ -3,7 +3,7 @@
   "title": "Person who had a disability right before 10 September 2021 and asks for a new assessment after it: the new rulebook and its List apply to every later request (FBiH Pravilnik o medicinskom vještačenju 63/21 čl. 41 st. 2, 18 st. 1) vs the earlier rulebooks and the List 32/10 stay in use 'u svim postupcima' (Lista invaliditeta 63/21 čl. 1 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -32,9 +32,19 @@
       "article": "čl. 1 st. 1",
       "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
       "quote": "Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 42",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "Sastavni dio ovog Pravilnika čini Lista invaliditeta broj U.O. 10/21 od 20.05.2021. godine."
     }
   ],
   "explanation": "Who: the Institute's physician and a beneficiary whose right dates from before 10 September 2021 (30 days after 11 August 2021), for example a person assessed under the List 32/10 who asks for a new assessment in 2022 because the condition got worse. The rulebook goes by the date of the request: a request filed after its entry into force is assessed under the rulebook, so by the List U.O. 10/21 (čl. 41 st. 2, 18 st. 1). The List goes by the person: for whoever had acquired rights, all earlier rulebooks stay in use in all procedures, the List 32/10 named among them. One percentage has to be given, by one list. Rulebook čl. 43 even ends the List 32/10 that List čl. 1 keeps in use. Same body, same day, same rank, and the List is part of the rulebook (čl. 6 st. 3, 42). Neither rule is the narrower one: čl. 41 st. 2 also covers first applicants, List čl. 1 st. 1 also requests filed earlier. Doubts: (1) čl. 1 may be read as the special rule for earlier beneficiaries, with čl. 41 st. 2 left for the rest (List čl. 1 st. 3); then the pair is settled; (2) čl. 41 st. 2 may mean the rules of procedure only, but 'odredbe ovog Pravilnika' has no such limit. The reverse case, a first request filed before that day (čl. 41 st. 1 against List čl. 1 st. 3), is weaker and not claimed. Record: documentation/leads/mh-1587-medical-assessment.md.",
   "found_in": "MH-1587",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in MH-3072: BihLaw.Findings.Bih2640.not_genuine. The List is a part of the rulebook (rulebook čl. 6 st. 3, 18 st. 1, 42; List čl. 14), so 'odredbe ovog Pravilnika', which čl. 41 st. 2 applies to later requests, take in the List's own čl. 1, and an assessment 'prema Listi' follows its rule on whom it covers: for a person who had the right before 10 September 2021 the earlier rules stay in use. The rulebook's rule keeps the first applicants (first_applicants_left) and the procedure. This is an inference from the List being a part of the rulebook, not a clause 'osim ako'. It is supported by čl. 41 st. 1: requests filed earlier go by the earlier rules anyway, so List čl. 1 st. 1 adds something only for later requests, and compared there it is the special rule and prevails (settled_for_later_requests). Read side by side with no link the two would be a genuine conflict (conflict_without_link). Čl. 43, which ends the List 32/10, is no obstacle: an ended act can be kept for older cases."
 }

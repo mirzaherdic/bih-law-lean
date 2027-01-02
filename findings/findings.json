@@ -144093,7 +144093,7 @@
     "title": "Person who had a disability right before 10 September 2021 and asks for a new assessment after it: the new rulebook and its List apply to every later request (FBiH Pravilnik o medicinskom vještačenju 63/21 čl. 41 st. 2, 18 st. 1) vs the earlier rulebooks and the List 32/10 stay in use 'u svim postupcima' (Lista invaliditeta 63/21 čl. 1 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -144122,11 +144122,21 @@
         "article": "čl. 1 st. 1",
         "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
         "quote": "Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o jedinstvenim kriterijima i pravilima postupka medicinskog vještačenja zdravstvenog stanja",
+        "gazette": "Službene novine Federacije BiH 63/21",
+        "article": "čl. 42",
+        "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+        "quote": "Sastavni dio ovog Pravilnika čini Lista invaliditeta broj U.O. 10/21 od 20.05.2021. godine."
       }
     ],
     "explanation": "Who: the Institute's physician and a beneficiary whose right dates from before 10 September 2021 (30 days after 11 August 2021), for example a person assessed under the List 32/10 who asks for a new assessment in 2022 because the condition got worse. The rulebook goes by the date of the request: a request filed after its entry into force is assessed under the rulebook, so by the List U.O. 10/21 (čl. 41 st. 2, 18 st. 1). The List goes by the person: for whoever had acquired rights, all earlier rulebooks stay in use in all procedures, the List 32/10 named among them. One percentage has to be given, by one list. Rulebook čl. 43 even ends the List 32/10 that List čl. 1 keeps in use. Same body, same day, same rank, and the List is part of the rulebook (čl. 6 st. 3, 42). Neither rule is the narrower one: čl. 41 st. 2 also covers first applicants, List čl. 1 st. 1 also requests filed earlier. Doubts: (1) čl. 1 may be read as the special rule for earlier beneficiaries, with čl. 41 st. 2 left for the rest (List čl. 1 st. 3); then the pair is settled; (2) čl. 41 st. 2 may mean the rules of procedure only, but 'odredbe ovog Pravilnika' has no such limit. The reverse case, a first request filed before that day (čl. 41 st. 1 against List čl. 1 st. 3), is weaker and not claimed. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in MH-3072: BihLaw.Findings.Bih2640.not_genuine. The List is a part of the rulebook (rulebook čl. 6 st. 3, 18 st. 1, 42; List čl. 14), so 'odredbe ovog Pravilnika', which čl. 41 st. 2 applies to later requests, take in the List's own čl. 1, and an assessment 'prema Listi' follows its rule on whom it covers: for a person who had the right before 10 September 2021 the earlier rules stay in use. The rulebook's rule keeps the first applicants (first_applicants_left) and the procedure. This is an inference from the List being a part of the rulebook, not a clause 'osim ako'. It is supported by čl. 41 st. 1: requests filed earlier go by the earlier rules anyway, so List čl. 1 st. 1 adds something only for later requests, and compared there it is the special rule and prevails (settled_for_later_requests). Read side by side with no link the two would be a genuine conflict (conflict_without_link). Čl. 43, which ends the List 32/10, is no obstacle: an ended act can be kept for older cases."
   },
   {
     "id": "BIH-2641",
@@ -144164,7 +144174,7 @@
         "quote": "Za lica korisnike prava u Federaciji Bosne i Hercegovine koji su svoja prava stekli do dana stupanja na snagu ove Liste invaliditeta u svim postupcima u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta"
       }
     ],
-    "explanation": "Who: the Institute and a person who gained the disability benefit under the earlier law (36/99) before 10 September 2021 and is assessed again under the law 13/25, for example after two years or a worsening (čl. 35). The law wants one set of rules for all persons with disabilities and names the List that is part of the rulebook on unified criteria. The List itself keeps the List 32/10 and the rulebook 73/10 for this person 'u svim postupcima'. The two lists are different acts, and only one can give the percentage on which the 90 % threshold of čl. 16 is judged. A bylaw against a later law is not settled. Doubts: (1) the law refers to the List as it stands, so its čl. 1 may come along with the reference, and čl. 1 then sends back to the older list by the law's own will; against it stands 'jedinstvenih … za sva lica'; (2) 'bez obzira na uzrok' may show that st. 1 only removes differences by cause; (3) the text of the List 32/10 is not in the corpus, so no percentage is compared. **Not read: the rulebooks 78/21 and 41/25 on assessing the damage to the organism of persons with disabilities, known by title only; 41/25 is later than the law and may settle the point.** Read them before certifying. Record: documentation/leads/mh-1587-medical-assessment.md.",
+    "explanation": "Who: the Institute and a person who gained the disability benefit under the earlier law (36/99) before 10 September 2021 and is assessed again under the law 13/25, for example after two years or a worsening (čl. 35). The law wants one set of rules for all persons with disabilities and names the List that is part of the rulebook on unified criteria. The List itself keeps the List 32/10 and the rulebook 73/10 for this person 'u svim postupcima'. The two lists are different acts, and only one can give the percentage on which the 90 % threshold of čl. 16 is judged. A bylaw against a later law is not settled. Doubts: (1) the law refers to the List as it stands, so its čl. 1 may come along with the reference, and čl. 1 then sends back to the older list by the law's own will; against it stands 'jedinstvenih … za sva lica'; (2) 'bez obzira na uzrok' may show that st. 1 only removes differences by cause; (3) the text of the List 32/10 is not in the corpus, so no percentage is compared. **Not read: the rulebooks 78/21 and 41/25 on assessing the damage to the organism of persons with disabilities, known by title only; 41/25 is later than the law and may settle the point.** Read them before certifying. Record: documentation/leads/mh-1587-medical-assessment.md. MH-3072 (2. 1. 2027): left open without a Lean module. The rulebooks 78/21 and 41/25 were looked for again and not found (corpus/sources/fbih--social-protection.md). 41/25 decides whether there is a collision at all: it is later than both the law and the List and by its title has the assessment of persons with disabilities as its subject, so if it says which list applies to earlier beneficiaries, List čl. 1 st. 1 may no longer govern them. Doubt (1) has also grown: in BIH-2640 čl. 1 was read as a part of the rulebook that goes wherever the rulebook is applied, and čl. 32 st. 2 of the law names the same rulebook 'i Liste invaliditeta, koja je njegov sastavni dio'. Against it stands 'jedinstvenih pravila … za sva lica'. Take it up again when 41/25 can be read.",
     "found_in": "MH-1587",
     "found_at": "2026-12-25"
   },
@@ -144173,7 +144183,7 @@
     "title": "First application for the status of war invalid after 10 September 2021: the percentage is set by the rulebook 41/04 and its Lista procenta vojnog invaliditeta (FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta čl. 2) vs the Lista invaliditeta applies to first applicants 'u bilo kojoj oblasti invaliditeta' (Lista invaliditeta 63/21 čl. 1 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "high",
     "norms": [
       {
@@ -144193,11 +144203,21 @@
         "article": "čl. 1 st. 3",
         "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
         "quote": "Za lica koja prvi put podnose zahtjev za ostvarivanje prava u bilo kojoj oblasti invaliditeta primjenjuje se ova Lista invaliditeta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Lista invaliditeta",
+        "gazette": "Službene novine Federacije BiH 63/21",
+        "article": "čl. 1 st. 1",
+        "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+        "quote": "u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta i to: Pravilnik o utvrđivanju procentu vojnog invaliditeta (\"Službene novine Federacije BiH\", br. 41/04, 17/13 i 34/18), Lista vojnog invaliditeta"
       }
     ],
     "explanation": "Who: whoever assesses a veteran who applies for the first time. The lists give different figures for the same damage: one hand amputated is 70 % in the military List (point 36) and 60 % in the List 63/21 (point 2 a), one lost eye 50 % (point 156) and 40 % (point 88). The groups of the veterans' law, and with them the amount, go by the percentage. List 63/21 čl. 1 st. 1 names the military rulebook among those that stay for earlier beneficiaries, so st. 3 clearly means veterans too (rulebook 63/21 čl. 1, 'boračko-invalidske zaštite'). Both are bylaws: the later one is general, the earlier one special, so the two rules of priority point opposite ways. The rulebook 41/04 rests on the veterans' law čl. 55 and was made by the Minister; the List was made by the Institute's Management Board with that ministry's consent. The scope 'law_vs_bylaw' is used as for other pairs of bylaws; both norms have the rank of a bylaw. **Do not certify yet: the amendments 17/13 and 34/18 of the rulebook 41/04 were not found, and the text is the Ministry's copy, not the gazette page.** Doubts: (1) the later List may be meant to replace the older one for new cases by its own words, which would settle the pair; (2) a board of the Institute may lack the power to displace a minister's rulebook. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Settled for the List 63/21, proved in MH-3072: BihLaw.Findings.Bih2642.settled (not_genuine). Two bylaws of one legal order, neither issued under the other. The List is the later one and speaks of the rulebook 41/04 by name: čl. 1 st. 1 keeps it, with the military List, for persons who acquired their rights before, and st. 3 puts the List 63/21 in its place for first applicants 'u bilo kojoj oblasti invaliditeta'. Reading the two paragraphs together as a clause that overrides the older rulebook is an inference, not a clause 'bez obzira na'. The later date alone gives the same result (settled_by_date), since rulebook čl. 2 also covers recognised invalids who ask for a new percentage (čl. 16) and so is not the narrower rule. Compared for first applicants only, and with the List's words on the rulebook left out, the earlier special rule would stand against the later general one and the conflict would be genuine (conflict_if_only_first_applicants). The amendments 17/13 and 34/18 were looked for again and not found; the result does not rest on them, since both are older than the List, which names them. The doubt on the power of the Institute's board: the law on the Institute (70/07 čl. 7, 8, 14, 20) gives it the criteria of assessment also for the protection of veterans. Whether the List keeps to čl. 55 of the veterans' law, which leaves the percentage of military disability to the Minister, is another question, not claimed here. The later rulebooks on the veterans' medical commissions (62/23, 21/24) are not in the corpus; a rule of theirs on the list to be used would be a different norm."
   },
   {
     "id": "BIH-2643",
@@ -144253,7 +144273,7 @@
     "title": "Adult with epilepsy whose assessment gives a disability benefit: a check-up may be set only for a child up to 18 (FBiH law 13/25 čl. 33 st. 1) vs the condition of adults must be reviewed five years after the last assessment (Lista invaliditeta 63/21, point 81)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -144286,7 +144306,8 @@
     ],
     "explanation": "Who: the Institute and an adult with uncontrolled generalised seizures (point 81 e: 100 %), who has the benefit under the law 13/25. If a check-up is set, the decision becomes temporary and payment stops on its date (čl. 33 st. 2). The law gives the possibility of a check-up for a child up to 18 only; for an adult the assessment is lasting (čl. 32 st. 3). The List, which the Institute must apply (čl. 32 st. 2), requires the state of an adult with epilepsy to be reviewed after five years. The List's own rule (čl. 4) also makes the percentage permanent and allows a check-up only where a special regulation provides it. A bylaw against a later law is not settled. Doubts: (1) čl. 33 st. 1 is read a contrario; read as a rule for children that leaves adults open, there is no clash; (2) 'revizija funkcionalnog stanja' may be a new assessment on the person's request (law čl. 35) and not a 'kontrolni pregled'; the sentence before it uses 'kontrolne preglede' for children, so the words differ. **The rulebook 41/25 (title only) was not read** and may regulate check-ups. Record: documentation/leads/mh-1587-medical-assessment.md.",
     "found_in": "MH-1587",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in MH-3072: BihLaw.Findings.Bih2644.not_genuine. Even read a contrario, čl. 33 st. 1 of the law bars one thing for an adult: a 'kontrolni pregled' set in the assessment, which makes the decision temporary (st. 2). Point 81 asks for another: a review of the condition five years after the last assessment. It writes 'kontrolne preglede' for children and 'reviziju funkcionalnog stanja' for adults in neighbouring sentences, and the List's own čl. 4 st. 2 allows a 'kontrolni pregled' only where a special regulation provides it. The review can be a new assessment at the request of the person or of the competent body (law čl. 32 st. 5, čl. 35), with no check-up set before it, so both are kept (both_kept). That the review is no set check-up is an inference from these words; if it could be done only as one, the bylaw would collide with the law (conflict_if_review_is_check_up). The rulebook 41/25 was looked for again and not found; a rule of it on check-ups for adults would be a different norm."
   },
   {
     "id": "BIH-2645",

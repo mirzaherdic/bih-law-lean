@@ -3328,8 +3328,11 @@ import BihLaw.Findings.Bih2636
 import BihLaw.Findings.Bih2637
 import BihLaw.Findings.Bih2638
 import BihLaw.Findings.Bih2639
+import BihLaw.Findings.Bih2640
+import BihLaw.Findings.Bih2642
 import BihLaw.Findings.Bih2643
 import BihLaw.Findings.Bih2643CrossCheck
+import BihLaw.Findings.Bih2644
 import BihLaw.Findings.Bih2654
 import BihLaw.Findings.Bih2655
 import BihLaw.Findings.Bih2655CrossCheck

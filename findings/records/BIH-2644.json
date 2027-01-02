@@ -3,7 +3,7 @@
   "title": "Adult with epilepsy whose assessment gives a disability benefit: a check-up may be set only for a child up to 18 (FBiH law 13/25 čl. 33 st. 1) vs the condition of adults must be reviewed five years after the last assessment (Lista invaliditeta 63/21, point 81)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the Institute and an adult with uncontrolled generalised seizures (point 81 e: 100 %), who has the benefit under the law 13/25. If a check-up is set, the decision becomes temporary and payment stops on its date (čl. 33 st. 2). The law gives the possibility of a check-up for a child up to 18 only; for an adult the assessment is lasting (čl. 32 st. 3). The List, which the Institute must apply (čl. 32 st. 2), requires the state of an adult with epilepsy to be reviewed after five years. The List's own rule (čl. 4) also makes the percentage permanent and allows a check-up only where a special regulation provides it. A bylaw against a later law is not settled. Doubts: (1) čl. 33 st. 1 is read a contrario; read as a rule for children that leaves adults open, there is no clash; (2) 'revizija funkcionalnog stanja' may be a new assessment on the person's request (law čl. 35) and not a 'kontrolni pregled'; the sentence before it uses 'kontrolne preglede' for children, so the words differ. **The rulebook 41/25 (title only) was not read** and may regulate check-ups. Record: documentation/leads/mh-1587-medical-assessment.md.",
   "found_in": "MH-1587",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in MH-3072: BihLaw.Findings.Bih2644.not_genuine. Even read a contrario, čl. 33 st. 1 of the law bars one thing for an adult: a 'kontrolni pregled' set in the assessment, which makes the decision temporary (st. 2). Point 81 asks for another: a review of the condition five years after the last assessment. It writes 'kontrolne preglede' for children and 'reviziju funkcionalnog stanja' for adults in neighbouring sentences, and the List's own čl. 4 st. 2 allows a 'kontrolni pregled' only where a special regulation provides it. The review can be a new assessment at the request of the person or of the competent body (law čl. 32 st. 5, čl. 35), with no check-up set before it, so both are kept (both_kept). That the review is no set check-up is an inference from these words; if it could be done only as one, the bylaw would collide with the law (conflict_if_review_is_check_up). The rulebook 41/25 was looked for again and not found; a rule of it on check-ups for adults would be a different norm."
 }

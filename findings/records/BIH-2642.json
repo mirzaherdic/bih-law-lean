@@ -3,7 +3,7 @@
   "title": "First application for the status of war invalid after 10 September 2021: the percentage is set by the rulebook 41/04 and its Lista procenta vojnog invaliditeta (FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta čl. 2) vs the Lista invaliditeta applies to first applicants 'u bilo kojoj oblasti invaliditeta' (Lista invaliditeta 63/21 čl. 1 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -23,9 +23,19 @@
       "article": "čl. 1 st. 3",
       "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
       "quote": "Za lica koja prvi put podnose zahtjev za ostvarivanje prava u bilo kojoj oblasti invaliditeta primjenjuje se ova Lista invaliditeta."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "bylaw",
+      "act": "Lista invaliditeta",
+      "gazette": "Službene novine Federacije BiH 63/21",
+      "article": "čl. 1 st. 1",
+      "url": "https://api.fmrsp.gov.ba/files/67983146-3365-4ab3-b9db-c0b9210c4f40",
+      "quote": "u primjeni ostaju svi pravilnici koji su bili na snazi do donošenja ove Liste invaliditeta i to: Pravilnik o utvrđivanju procentu vojnog invaliditeta (\"Službene novine Federacije BiH\", br. 41/04, 17/13 i 34/18), Lista vojnog invaliditeta"
     }
   ],
   "explanation": "Who: whoever assesses a veteran who applies for the first time. The lists give different figures for the same damage: one hand amputated is 70 % in the military List (point 36) and 60 % in the List 63/21 (point 2 a), one lost eye 50 % (point 156) and 40 % (point 88). The groups of the veterans' law, and with them the amount, go by the percentage. List 63/21 čl. 1 st. 1 names the military rulebook among those that stay for earlier beneficiaries, so st. 3 clearly means veterans too (rulebook 63/21 čl. 1, 'boračko-invalidske zaštite'). Both are bylaws: the later one is general, the earlier one special, so the two rules of priority point opposite ways. The rulebook 41/04 rests on the veterans' law čl. 55 and was made by the Minister; the List was made by the Institute's Management Board with that ministry's consent. The scope 'law_vs_bylaw' is used as for other pairs of bylaws; both norms have the rank of a bylaw. **Do not certify yet: the amendments 17/13 and 34/18 of the rulebook 41/04 were not found, and the text is the Ministry's copy, not the gazette page.** Doubts: (1) the later List may be meant to replace the older one for new cases by its own words, which would settle the pair; (2) a board of the Institute may lack the power to displace a minister's rulebook. Record: documentation/leads/mh-1587-medical-assessment.md.",
   "found_in": "MH-1587",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled for the List 63/21, proved in MH-3072: BihLaw.Findings.Bih2642.settled (not_genuine). Two bylaws of one legal order, neither issued under the other. The List is the later one and speaks of the rulebook 41/04 by name: čl. 1 st. 1 keeps it, with the military List, for persons who acquired their rights before, and st. 3 puts the List 63/21 in its place for first applicants 'u bilo kojoj oblasti invaliditeta'. Reading the two paragraphs together as a clause that overrides the older rulebook is an inference, not a clause 'bez obzira na'. The later date alone gives the same result (settled_by_date), since rulebook čl. 2 also covers recognised invalids who ask for a new percentage (čl. 16) and so is not the narrower rule. Compared for first applicants only, and with the List's words on the rulebook left out, the earlier special rule would stand against the later general one and the conflict would be genuine (conflict_if_only_first_applicants). The amendments 17/13 and 34/18 were looked for again and not found; the result does not rest on them, since both are older than the List, which names them. The doubt on the power of the Institute's board: the law on the Institute (70/07 čl. 7, 8, 14, 20) gives it the criteria of assessment also for the protection of veterans. Whether the List keeps to čl. 55 of the veterans' law, which leaves the percentage of military disability to the Minister, is another question, not claimed here. The later rulebooks on the veterans' medical commissions (62/23, 21/24) are not in the corpus; a rule of theirs on the list to be used would be a different norm."
 }
