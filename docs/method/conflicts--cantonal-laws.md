@@ -91,6 +91,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **'Ne utječe na … ostala prava' (war honours law čl. 11 st. 2) against an income test** (MH-3953, BIH-4406, proved twice): whether the supplement may be counted is open. Prove both; the finding stays a `candidate`. The same words stand in
   BIH-2819, 2979, 4296, 4302, 4346, 4405 and 4485: give them one answer, unless a text of their own decides.
 
+- **A cantonal rule in the words of a federal article that was later replaced** (carry-over of appropriations, Bosansko-podrinjski kanton čl. 24 st. 3, FBiH budgets law čl. 58 st. 3; MH-2297, BIH-2499, certified): read the federal article as first
+  published before asking whether the canton's term means the one the federal law now defines. Where the canton kept the older words and the amendment brought in another term with its own definition, it does not. An inference: prove the federal term as a control.
+
 - **Property of a dead beneficiary** (Srednjobosanski kanton social protection law čl. 178 against Zakon o nasljeđivanju čl. 7, 21; MH-3981, BIH-4378, proved twice): 'pravo na … imovinu' up to the money spent may be the property itself or a
   claim the municipality pays as heir (čl. 172). No clause decides. Prove both; the finding stays a `candidate`.
 - **A time for a commission and a time for the service that waits for it, in one act** (the same canton's veterans' law čl. 24, 25; MH-3981, BIH-4380, proved twice): see whether the one rule names only a part of the persons of the other (then

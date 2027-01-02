@@ -23,6 +23,9 @@ such a pair is left open. The canton's clause reaches the acts of the canton; it
 31 December meets both laws), BIH-2502 (čl. 20 st. 2 speaks of the 'next' month or quarter, and the first ones had begun when the law came into force) and BIH-2505 (the federal budgets law, which
 prevails over the courts law, gives the cantonal governments the same power). The clauses of 'Priority' above belong to two legal orders, so 'the later clause counts' does not settle BIH-2499.
 
+**Cross-checked in MH-2297**: BIH-2499, BIH-2501 and BIH-2503 certified. BPK26 čl. 24 st. 3 repeats B čl. 58 st. 3 as first published in 102/13 (the page of the Government of FBiH was read), before 25a/22 brought in the
+term 'višegodišnja kapitalna ulaganja' with its definition; so the canton's 'projekti' are not those investments.
+
 ## Read and dropped
 
 Article numbers are those of BPK26. BPK25 has the same numbers. BPK24 has the same to čl. 43 and one lower from 45 on; it has no čl. 44.

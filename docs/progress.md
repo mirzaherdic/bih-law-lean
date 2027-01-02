@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2297 · Cross-check certifies BIH-2499 (carry-over of appropriations below 500.000 KM in Bosansko-podrinjski kanton), BIH-2501 and BIH-2503 (first operational plans due before the law was in force)
 - 2027-01-02 · MH-2295 · Cross-check: BIH-2498 certified; BIH-2496 and BIH-2497 proved twice and left candidates (whether the Government chooses the holiday allowance or only states the 50% of the pay law is open)
 - 2027-01-02 · MH-2293 · Cross-check: BIH-2476 and BIH-2477 certified (quarterly plans due before the budget execution laws for 2026 and 2025 were in force); BIH-2481 proved twice, stays a candidate (debt law čl. 19 st. 1 and the reach of čl. 50 leave the result open)
 - 2027-01-02 · MH-2289 · Cross-check of the state civil service law: BIH-2483 (refused oath) certified; BIH-2482 (new advertisement after an annulled one) proved twice, stays a candidate
