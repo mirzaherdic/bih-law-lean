@@ -42,7 +42,10 @@ Decided in MH-2460 on the labour laws of two cantons:
   so take a victim only the cantonal law covers (a terrorist attack after the war, čl. 103 st. 1 tač. 4).
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 - **A cantonal law that has the Government set a base, against a federal law that fixes it** (West Herzegovina Canton, 60/23 čl. 16; MH-3788, BIH-4456, rejected): it names who sets it, not how high; only a decision with another figure can collide.
-  An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, proved once): give the base the federal level in the witness.
+  An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, certified): give the base the federal level in the witness.
+
+- **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
+  decides. Prove both; the finding stays a `candidate`. It does not reach a rule that gives less (BIH-4455) or only names another payer or recipient (BIH-4459, 4460, certified). Read a federal amount as a floor there: cantons may give more.
 
 - **A cantonal paragraph 'pravo … imaju osobe koje ispunjavaju uvjete iz članka …' after one that opens the same place to more persons ('mogu ostvariti')** (West Herzegovina čl. 70, a place in a social care institution; MH-3970, BIH-4470, proved
   twice): a further condition, or a second group beside the first. No clause decides. Look at the canton's bylaw on the institutions for whom it takes in. Prove both; the finding stays a `candidate`.

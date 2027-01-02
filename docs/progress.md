@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3967 · Cross-check: BIH-4455, BIH-4459 and BIH-4460 certified; BIH-4463 proved twice, stays a candidate (60/23 čl. 4 may cover the milder cantonal rule)
 - 2027-01-02 · MH-3970 · Cross-check: BIH-4469 certified (student of 22, permanent cash support, West Herzegovina Canton); BIH-4470 proved twice, stays a candidate (čl. 70 st. 2 may be a second group, not a further condition).
 - 2027-01-02 · MH-3963 · Cross-check of four Srednjobosanski kanton social protection findings: BIH-4367 and BIH-4369 certified; BIH-4368 and BIH-4370 proved twice and left candidates, each on a reading no words decide
 - 2027-01-02 · MH-3961 · Cross-check: BIH-4329 and BIH-4330 certified; BIH-4331 and BIH-4332 proved twice and left candidates, since no words decide what 'u skladu sa posebnim zakonom' (FBiH Zakon o radu čl. 68) leaves to the canton
