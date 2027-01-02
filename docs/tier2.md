@@ -4,6 +4,24 @@ Tier 2 covers every domain in `corpus/legal-domains.json`. Check the state, FBiH
 where each domain applies. The initial inventory for each domain is a workstream in Linear. The existing `BiH-Law`
 runner picks up its issues in the normal delivery queue.
 
+## Current limits
+
+Owner's decision, 2 January 2027: settle what is already found, finish the domains already started, and then pause for
+a lawyer's review (`documentation/legal-review/README.md`) before deciding whether to go on. `scripts/queue.py` enforces it
+(`scripts/backlog/tier2.py`, `STARTED` and `limits`):
+
+- **No new domain.** Only the eight inventoried domains go on: constitutional law and elections, personal data,
+  misdemeanours, criminal law, pensions and social security, education, health, banking. The other inventories are parked in
+  Backlog. Certify and cross-check work on findings already recorded is filed in every domain.
+- **Proof work first.** Certify and cross-check issues are filed at P2, or P1 when a finding has high severity; ingesting,
+  extraction and searches at P3.
+- **Laws, and a bylaw only when needed.** An ingest names the law or treaty it takes up (`--primary-law "<title>"`). Work
+  on bylaws alone needs a live candidate that cannot be decided without them (`--needed-for BIH-0123`); that a law refers
+  to the bylaw is not enough. Otherwise file nothing: name the bylaw in the lead file or the source notes. An issue on a law
+  may still compare it with bylaws that are in the corpus with their norms.
+
+A refusal is final: do not reword a title to pass it. Where the sections below ask for more, these limits apply.
+
 ## What to cover
 
 - Inventory current primary legislation and implementing acts that materially affect the rules being checked.

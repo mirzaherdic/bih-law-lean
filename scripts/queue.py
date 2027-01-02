@@ -12,6 +12,8 @@
       Or for Tier 2:
         --tier2-domain NAME                 domain from corpus/legal-domains.json
         --tier2-act ORDER/ACT               corpus act in the domain (repeat for a batch)
+        --primary-law TITLE                 for an ingest: the law or treaty it ingests
+        --needed-for BIH-0123               for a bylaw: the live finding that cannot be decided without it
   queue.py seed-tier2 [--parent MH-123] [--dry-run]
                                       files the initial inventory for each registered domain once
   queue.py check MH-123               may this issue run? (step 1 of the deliver skill; reads only)
@@ -135,10 +137,13 @@ def add_issue(args) -> int:
         if any((args.core_act, args.core_gap, args.core_finding, args.dependency)):
             return refuse(["use either a Tier 1 or a Tier 2 reference"])
         ref = {"domain": args.tier2_domain, "acts": args.tier2_act}
-        problems = tier2.problems(guard, title, **ref)
-        reference = tier2.block(**ref)
-    elif args.tier2_act:
-        return refuse(["--tier2-act requires --tier2-domain"])
+        problems = tier2.problems(guard, title, **ref) or tier2.limits(
+            guard, title, **ref, needed_for=args.needed_for, primary_law=args.primary_law, filing=True)
+        reference = tier2.block(**ref, needed_for=args.needed_for)
+        if args.primary_law:
+            body = f"{body.rstrip()}\n\nPrimary law: {args.primary_law}\n"
+    elif args.tier2_act or args.primary_law or args.needed_for:
+        return refuse(["--tier2-act, --primary-law and --needed-for require --tier2-domain"])
     else:
         try:
             dependencies = [json.loads(Path(f).read_text(encoding="utf8")) for f in args.dependency]
@@ -174,20 +179,22 @@ def add_issue(args) -> int:
         problems += guard.over_limit(title, ref, guarded())
         if problems:
             return refuse(problems)
+    level = tier2.priority(guard, title) if args.tier2_domain else priority(title, FOLLOW_UP_DEFAULT)
     if args.dry_run:
-        print(f"Would add at priority {priority(title, FOLLOW_UP_DEFAULT)}: {title}")
+        print(f"Would add at priority {level}: {title}")
         return 0
     # Looked up before anything is created, so a wrong --blocked-by leaves no unblocked issue behind.
     blocker = None
     if args.blocked_by:
         blocker = gql("query($id: String!) { issue(id: $id) { id } }", {"id": args.blocked_by})["issue"]["id"]
-    create_issue(ids(), title, body.rstrip() + reference, blocker=blocker)
+    create_issue(ids(), title, body.rstrip() + reference, blocker=blocker, level=level)
     return 0
 
 
-def create_issue(i: dict, title: str, description: str, blocker: str | None = None, parent: str | None = None) -> None:
+def create_issue(i: dict, title: str, description: str, blocker: str | None = None, parent: str | None = None,
+                 level: int | None = None) -> None:
     payload = {"teamId": i["team"], "stateId": i["state"], "labelIds": [i["label"]], "title": title,
-               "description": description, "priority": priority(title, FOLLOW_UP_DEFAULT)}
+               "description": description, "priority": level or priority(title, FOLLOW_UP_DEFAULT)}
     if i["project"]:
         payload["projectId"] = i["project"]
     if parent:
@@ -202,6 +209,8 @@ def create_issue(i: dict, title: str, description: str, blocker: str | None = No
 
 def seed_tier2(parent_identifier: str | None, dry_run: bool) -> int:
     """Create the starting inventories once, including across retries after a partial launch."""
+    if tier2.PAUSED and not dry_run:
+        return refuse(["the remaining domains are paused (docs/tier2.md, \"Current limits\")"])
     existing = issues({"description": {"contains": tier2.MARKER}}, "description")
     filed = {(normal(issue["title"]), ref["domain"]) for issue in existing
              if (ref := tier2.parse(issue["description"]))}
@@ -279,7 +288,9 @@ def admission(issue: dict, guard: tier1.Guard, known: list[dict]) -> list[str]:
         tier2_ref = tier2.parse(body)
         if tier2_ref is None or tier1.MARKER in body:
             return ["no valid Tier 2 reference in its body"]
-        return tier2.problems(guard, issue["title"], **tier2_ref)
+        needed_for = tier2_ref.pop("needed_for", [])
+        return (tier2.problems(guard, issue["title"], **tier2_ref)
+                or tier2.limits(guard, issue["title"], **tier2_ref, needed_for=needed_for))
     ref = tier1.parse(body)
     return ["no valid core reference in its body"] if ref is None else guard.problems(issue["title"], ref)
 
@@ -387,7 +398,8 @@ def main() -> int:
     add.add_argument("--blocked-by")
     add.add_argument("--dry-run", action="store_true")
     add.add_argument("--tier2-domain")
-    for option in ("--core-act", "--core-gap", "--core-finding", "--dependency", "--tier2-act"):
+    add.add_argument("--primary-law")
+    for option in ("--core-act", "--core-gap", "--core-finding", "--dependency", "--tier2-act", "--needed-for"):
         add.add_argument(option, action="append", default=[])
     lead = sub.add_parser("park")
     for option in ("--issue", "--title", "--reason"):

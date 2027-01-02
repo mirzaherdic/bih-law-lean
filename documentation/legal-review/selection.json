@@ -1,7 +1,7 @@
 {
   "issue": "MH-658",
-  "prepared": "2026-12-19",
-  "source_commit": "ea759cc3b85ac26aece45eccf9f022d923482e00",
+  "prepared": "2027-01-02",
+  "source_commit": "b3fc57d57a69c2b56e7b302978652f21792d3d72",
   "criteria": [
     "status certified: proved twice, the second time blind (lean.cross_check set)",
     "kind duty_conflict or permission_conflict: a conflict between norms, not a single-provision defect",
@@ -45,52 +45,12 @@
       "question_bs": "Da li nakon izmjena 50/24 Ured za razmatranje žalbi i Sud BiH računaju rok od objave (zakon) ili od prvog preuzimanja (Uputstvo)? Da li je član 9. stav 2. Uputstva još na snazi u ovom tekstu?"
     },
     {
-      "id": "BIH-0079",
-      "domain": "concessions",
-      "reason": "Two paragraphs of one article of the 2025 Brčko law, one binding the tenderer and one letting it withdraw, over the same days.",
-      "claim_bs": "Zakon o koncesijama u Brčko distriktu BiH čini ponudu obavezujućom za ponuđača do isteka roka iz stava 2, tj. roka za dostavu ponuda (čl. 21 st. 4), a istovremeno dozvoljava ponuđaču da u roku za dostavu ponude odustane od ponude (čl. 21 st. 6).",
-      "question_en": "Is 'roka iz stava 2' in čl. 21 st. 4 the deadline for tenders, or is it read as the tender's validity period (čl. 16 st. 2 tač. e), in which case the two paragraphs no longer overlap?",
-      "question_bs": "Da li je 'roka iz stava 2' u članu 21. stav 4. rok za dostavu ponuda, ili se tumači kao rok važenja ponude (član 16. stav 2. tačka e), u kojem slučaju se dva stava više ne preklapaju?"
-    },
-    {
-      "id": "BIH-0091",
-      "domain": "banking",
-      "reason": "The only law-against-law finding in the set: an earlier special law and a later general law of one legal order point in opposite directions (lex posterior generalis against lex prior specialis).",
-      "claim_bs": "Zakon o Agenciji za bankarstvo FBiH (čl. 39 st. 1–2) zabranjuje otkrivanje povjerljivih informacija iz supervizije osim u zbirnom ili sažetom obliku iz kojeg se ne mogu utvrditi pojedine banke, dok Zakon o bankama (čl. 165 st. 2) obavezuje Agenciju da za skupštinu koju sama saziva sačini izvještaj o poslovanju banke na osnovu obavljenog nadzora i učini ga dostupnim dioničarima.",
-      "question_en": "Is Zakon o bankama čl. 165 st. 2 read as an implied exception to the confidentiality of Zakon o Agenciji čl. 39 (lex specialis), although the Zakon o Agenciji is the later law? Is there a settled answer in BiH doctrine or practice to an earlier special law against a later general one?",
-      "question_bs": "Da li se član 165. stav 2. Zakona o bankama tumači kao prešutni izuzetak od povjerljivosti iz člana 39. Zakona o Agenciji (lex specialis), iako je Zakon o Agenciji kasniji zakon? Postoji li u domaćoj doktrini ili praksi ustaljen odgovor za odnos ranijeg posebnog i kasnijeg općeg zakona?"
-    },
-    {
-      "id": "BIH-0098",
-      "domain": "banking",
-      "reason": "A clear deadline and suspensive-effect difference (eight days without suspension in the law, 15 days with suspension in the Agency's decision) for the same appeal.",
-      "claim_bs": "Zakon o Agenciji za bankarstvo FBiH (čl. 12 st. 3–4) propisuje rok od osam dana za žalbu na akt o razrješenju članova uprave i nadzornog odbora banke i isključuje odgodno dejstvo žalbe, dok Odluka o superviziji banaka (čl. 21 st. 2, 3, 5) za taj akt ostavlja opći rok od 15 dana i odgodno dejstvo žalbe.",
-      "question_en": "Is the Agency's act under čl. 19 st. 5 of the Odluka (withdrawal of consent and a demand for dismissal) an act of 'razrješenja članova uprave i nadzornog odbora' within čl. 12 st. 3 of the Zakon o Agenciji?",
-      "question_bs": "Da li je akt Agencije iz člana 19. stav 5. Odluke (povlačenje saglasnosti i zahtjev za razrješenje) akt o razrješenju u smislu riječi 'razrješenja članova uprave i nadzornog odbora' iz člana 12. stav 3. Zakona o Agenciji?"
-    },
-    {
-      "id": "BIH-0106",
-      "domain": "banking",
-      "reason": "Dividends: a statutory ban against the Agency's restriction regime (maximum distributable amount); the same pattern in RS is BIH-0113, so one review informs both.",
-      "claim_bs": "Zakon o bankama FBiH (čl. 28 st. 1 tač. b, st. 2) zabranjuje isplatu dividende na obične dionice dok banka ne ispunjava stope kapitala i zaštitne slojeve kapitala propisane aktima Agencije, a Odluka o izračunavanju kapitala banke (čl. 45 st. 9, čl. 46) dopušta raspodjelu do najvećeg iznosa za raspodjelu (NRI) kada banka ne ispunjava kombinovani zahtjev za zaštitne slojeve kapitala.",
-      "question_en": "Is 'ne ispunjava stope kapitala i zaštitne slojeve kapitala' read as failing either the ratios or the buffers (the finding's reading) or only failing both? Do čl. 27 and čl. 28 st. 5 of the law let the Agency replace the statutory ban with a restriction regime?",
-      "question_bs": "Da li se 'ne ispunjava stope kapitala i zaštitne slojeve kapitala' tumači kao neispunjavanje stopa ili zaštitnih slojeva (tumačenje nalaza), ili samo kao neispunjavanje oboje? Da li član 27. i član 28. stav 5. Zakona ovlašćuju Agenciju da zakonsku zabranu zamijeni režimom ograničenja raspodjele?"
-    },
-    {
       "id": "BIH-0158",
       "domain": "health insurance",
       "reason": "A rulebook exempts pregnancy and family care from the statutory 45-day referral rule, which has no such exception; affects every family doctor in RS.",
       "claim_bs": "Zakon o obaveznom zdravstvenom osiguranju RS (čl. 74 st. 4) obavezuje izabranog doktora da osiguranika koji je u prethodnih šest mjeseci imao ukupno 45 ili više dana privremene spriječenosti za rad bez odlaganja uputi prvostepenoj ljekarskoj komisiji, bez izuzetka za trudnoću i njegu člana porodice, a Pravilnik o postupku utvrđivanja privremene spriječenosti za rad (čl. 6 st. 3) te slučajeve izuzima, pa doktor sam utvrđuje spriječenost.",
       "question_en": "Is the Pravilnik still applied after 67/26 replaced čl. 74 of the law, and has it been brought into line? Does the 45-day referral apply in practice to incapacity caused by pregnancy and to care of a sick family member?",
       "question_bs": "Da li se Pravilnik i dalje primjenjuje nakon što je izmjenom 67/26 zamijenjen član 74. Zakona, i da li je usklađen? Da li se u praksi upućivanje nakon 45 dana primjenjuje i na spriječenost zbog trudnoće i na njegu oboljelog člana porodice?"
-    },
-    {
-      "id": "BIH-0180",
-      "domain": "health insurance",
-      "reason": "Who pays for the first electronic health card: the law says the insured person at actual cost, the rulebook says the Fund for everyone.",
-      "claim_bs": "Prema Zakonu o obaveznom zdravstvenom osiguranju RS (čl. 26 st. 3–4) troškovi izdavanja elektronske zdravstvene kartice naplaćuju se u visini stvarnih troškova izrade i snosi ih osiguranik, a prema Pravilniku o postupku utvrđivanja svojstva osiguranog lica (…) i upotrebe elektronske zdravstvene kartice (čl. 26 st. 1) troškove izdavanja prve kartice za sva osigurana lica snosi Fond.",
-      "question_en": "Can 'snosi osiguranik' be read as leaving the Fund free to waive the charge (so that the rulebook only grants a benefit), or does the law make the charge mandatory?",
-      "question_bs": "Može li se 'snosi osiguranik' tumačiti tako da Fond može odustati od naplate (pa Pravilnik samo daje pogodnost), ili zakon naplatu čini obaveznom?"
     },
     {
       "id": "BIH-0190",
@@ -109,28 +69,12 @@
       "question_bs": "Da li je 'и' u članu 2. Pravilnika ('ако: а) … и б)') kumulativno, i da li Ministarstvo u praksi utvrđuje takva radna mjesta samo kada su ispunjena oba osnova?"
     },
     {
-      "id": "BIH-0219",
-      "domain": "land registers",
-      "reason": "Which rights are entered when a land register folio is established: the law admits every right proved by a public or certified private deed, the rulebook only deeds stemming from or acknowledged by the owner.",
-      "claim_bs": "Prema Zakonu o zemljišnim knjigama FBiH (čl. 69 st. 2) pri osnivanju zemljišnoknjižnog uloška upisuju se sva prijavljena prava dokazana javnom ili ovjerenom privatnom ispravom, a prema Pravilniku o postupanju u zemljišnoknjižnim stvarima (čl. 17 st. 2) samo prava dokazana javnim ispravama čiji sadržaj potiče od vlasnika ili koje vlasnik priznaje.",
-      "question_en": "When a folio is established, may a right proved by a final administrative decision (for example a servitude established in expropriation) be entered although the owner neither issued nor acknowledged it, as the rulebook requires?",
-      "question_bs": "Da li se pri osnivanju zemljišnoknjižnog uloška može upisati pravo dokazano konačnim upravnim aktom (npr. služnost ustanovljena u postupku eksproprijacije) iako ga vlasnik nije izdao niti priznao, kako to traži Pravilnik?"
-    },
-    {
       "id": "BIH-0232",
       "domain": "property",
       "reason": "Brčko unit ownership: unanimity for repairs against the manager's duty to follow the majority in regular administration; a common situation in every apartment building.",
       "claim_bs": "Prema Zakonu o vlasništvu i drugim stvarnim pravima Brčko distrikta BiH popravke zajedničkih dijelova zgrade u etažnom vlasništvu dopuštene su samo uz saglasnost svih etažnih vlasnika (čl. 100 st. 1), a upravitelj je dužan postupati po uputama većine u poslovima redovne uprave, koji obuhvataju redovno održavanje zajedničkih dijelova (čl. 112 st. 4, čl. 106).",
       "question_en": "Is 'popravke' in čl. 100 st. 1 read as every repair of a common part, or only as extraordinary repairs, leaving ordinary maintenance to the majority under čl. 106 (in which case the conflict would narrow or disappear)?",
       "question_bs": "Da li se 'popravke' u članu 100. stav 1. tumače kao svaka popravka zajedničkog dijela, ili samo kao vanredne popravke, dok redovno održavanje ostaje većini prema članu 106. (u kojem slučaju bi se sukob suzio ili nestao)?"
-    },
-    {
-      "id": "BIH-0274",
-      "domain": "adult education (Unsko-sanski canton)",
-      "reason": "The only cantonal finding in the set: one offence described in identical words in two articles with different fine ranges and protective measures.",
-      "claim_bs": "Zakon o obrazovanju odraslih Unsko-sanskog kantona za isti prekršaj, kada organizator obrazovanja odraslih ne obavlja djelatnost u skladu s programom obrazovanja (čl. 32), propisuje novčanu kaznu od 2.000 do 10.000 KM uz obaveznu trajnu zabranu izvođenja programa i brisanje iz Registra (čl. 65 st. 1 tač. b, st. 3) i novčanu kaznu od 1.000 do 5.000 KM uz mogućnost zabrane od jedne do tri godine (čl. 66 st. 1 tač. c, st. 3).",
-      "question_en": "How would a misdemeanour court choose between čl. 65 and čl. 66 for the same conduct (for example the more lenient provision)? Would that rule settle the collision in practice, or does the law remain defective?",
-      "question_bs": "Kako bi prekršajni sud za isto ponašanje izabrao između člana 65. i člana 66. (npr. blažu odredbu)? Da li bi to pravilo u praksi riješilo sukob, ili zakon ostaje manjkav?"
     },
     {
       "id": "BIH-0289",
@@ -149,14 +93,6 @@
       "question_bs": "Pored pitanja nadležnosti iz BIH-0289: da li upućivanje na proceduru u članu 52. stav 1. Okvirnog zakona ostavlja entitetu slobodu da samo imenovanje, nakon izbora koji provede školski odbor, povjeri Vladi?"
     },
     {
-      "id": "BIH-0487",
-      "domain": "tax enforcement",
-      "reason": "A plain number: the rulebook still protects 250 KM of a wage from seizure where the law, since 40/10, protects 300 KM.",
-      "claim_bs": "Zakon o Poreznoj upravi FBiH (čl. 43 st. 5, iznos povećan izmjenom 40/10) izuzima od prinudne naplate plaće do 300,00 KM mjesečno, a Pravilnik o procedurama prinudne naplate poreznih obaveza (čl. 30 st. 1 tač. 4, čl. 37 st. 1 tač. 1–2) štiti samo 250 KM i dopušta zapljenu polovine iznosa iznad 250 KM.",
-      "question_en": "Does the Porezna uprava FBiH apply 250 or 300 KM in practice, and has the Pravilnik been amended or replaced by a text that is not in this project's corpus?",
-      "question_bs": "Da li Porezna uprava FBiH u praksi primjenjuje 250 ili 300 KM, i da li je Pravilnik izmijenjen ili zamijenjen tekstom koji nije u korpusu ovog projekta?"
-    },
-    {
       "id": "BIH-0503",
       "domain": "VAT",
       "reason": "High severity: a 2025 statutory right to a VAT refund on the first home, cut down by the 2026 rulebook; the result rests on the scope of the law's delegation.",
@@ -171,6 +107,72 @@
       "claim_bs": "Zakon o akcizama u BiH propisuje za lož-ulje koje je stavljeno u promet bez propisanog bojenja i markiranja ili je korišteno kao pogonsko gorivo akcizu od 0,45 KM/l (čl. 32 st. 2 i 4) i putarinu od 0,15 + 0,25 KM/l (čl. 37 st. 1 i 2, uz čl. 35 st. 2), a Pravilnik o primjeni Zakona o akcizama (čl. 54 st. 1 i 2) za iste slučajeve akcizu od 0,30 KM/l i putarinu od 0,15 + 0,10 KM/l.",
       "question_en": "Does the UIO assess these cases at the law's amounts or at the rulebook's (čl. 54, text of 50/09)? Has čl. 54 been amended or replaced by a text that is not in this project's corpus?",
       "question_bs": "Da li UIO u ovim slučajevima obračunava iznose iz Zakona ili iz Pravilnika (član 54., tekst iz 50/09)? Da li je član 54. izmijenjen ili zamijenjen tekstom koji nije u korpusu ovog projekta?"
+    },
+    {
+      "id": "BIH-1850",
+      "domain": "tax procedure",
+      "reason": "High severity: a taxpayer's claim against a tax ruling is in time under one law and late under the other, so access to court depends on which one the court applies.",
+      "claim_bs": "Zakon o Poreznoj upravi FBiH (čl. 78 st. 2) daje 30 radnih dana za tužbu protiv drugostepenog poreznog rješenja, a Zakon o upravnim sporovima FBiH (čl. 18 st. 2) 30 dana, tako da je tužba podnesena, na primjer, 35. dana po jednom zakonu blagovremena, a po drugom se odbacuje.",
+      "question_en": "Which time limit do the cantonal courts apply, 30 working days or 30 days? Does the priority clause of čl. 2 of the Tax Administration Law decide it also against the later Law on Administrative Disputes?",
+      "question_bs": "Koji rok primjenjuju kantonalni sudovi, 30 radnih dana ili 30 dana? Da li klauzula o prioritetu iz člana 2. Zakona o Poreznoj upravi to rješava i u odnosu na kasniji Zakon o upravnim sporovima?"
+    },
+    {
+      "id": "BIH-2237",
+      "domain": "criminal law (Federation)",
+      "reason": "High severity, and it stands for a large family: one act that two articles of the same criminal code describe with different penalty bands. The answer on concurrence of offences decides how the whole family should be read.",
+      "claim_bs": "Ko kupi i sakrije stvar za koju zna da potiče iz krivičnog djela čini, prema tekstu Krivičnog zakona FBiH, i pranje novca (čl. 272 st. 1, šest mjeseci do pet godina) i prikrivanje (čl. 300 st. 1, novčana kazna ili zatvor do tri godine).",
+      "question_en": "How do courts separate money laundering (čl. 272) from concealment (čl. 300) when a person buys and hides a stolen thing: as apparent concurrence where one article absorbs the other, as two offences, or otherwise? If settled practice decides it, is it still useful to report such pairs as a defect of the law?",
+      "question_bs": "Kako sudovi razgraničavaju pranje novca (čl. 272) i prikrivanje (čl. 300) kada lice kupi i sakrije ukradenu stvar: kao prividni sticaj u kojem jedan član isključuje drugi, kao dva krivična djela ili drugačije? Ako to rješava ustaljena praksa, da li je i dalje korisno takve parove prikazivati kao nedostatak zakona?"
+    },
+    {
+      "id": "BIH-2549",
+      "domain": "labour and tax administration",
+      "reason": "High severity: the fine for the same unregistered worker differs so much between two laws of the Federation that no amount satisfies both on a first offence.",
+      "claim_bs": "Za pravno lice kod kojeg je zatečen jedan radnik bez ugovora o radu i bez prijave na osiguranje, prvi put, Zakon o Poreznoj upravi FBiH (čl. 94b st. 1 u vezi s čl. 66 st. 7) propisuje kaznu od 3.000 do 30.000 KM, a Zakon o radu FBiH (čl. 170 st. 1) od 500 do 2.000 KM.",
+      "question_en": "Is an employer with an unregistered worker fined under the Tax Administration Law, under the Labour Law, or under both? Are these two misdemeanours or one, and does the inspection that finds the worker decide which fine applies?",
+      "question_bs": "Da li se poslodavac kod kojeg je zatečen neprijavljen radnik kažnjava po Zakonu o Poreznoj upravi, po Zakonu o radu ili po oba? Da li su to dva prekršaja ili jedan, i da li visina kazne zavisi od toga koja inspekcija zatekne radnika?",
+      "priority_en": "Two laws of one legislator and rank, and the rules point opposite ways: the earlier Tax Administration Law contains a clause giving its rules on administrative fines for tax offences priority over other laws of the Federation (čl. 2 st. 1), while the Labour Law is the later one. Neither is the special rule, because each covers cases the other does not. If the clause did not bind the later legislator, the Labour Law would prevail and the conflict would be settled; the proofs show that too.",
+      "priority_bs": "Dva zakona istog zakonodavca i ranga, a pravila vode na suprotne strane: raniji Zakon o Poreznoj upravi sadrži klauzulu kojom svojim odredbama o administrativnim kaznama za porezne prekršaje daje prednost nad drugim zakonima u Federaciji (čl. 2 st. 1), dok je Zakon o radu kasniji. Nijedan nije posebno pravilo, jer svaki obuhvata slučajeve koje drugi ne obuhvata. Ako klauzula ne obavezuje kasnijeg zakonodavca, prednost bi imao Zakon o radu i sukob bi bio riješen; i to je u dokazima pokazano."
+    },
+    {
+      "id": "BIH-3229",
+      "domain": "VAT",
+      "reason": "High severity: every firm that sends staff on business trips deducts hotel VAT on the strength of the rulebook alone.",
+      "claim_bs": "Zakon o PDV (čl. 32 st. 6 tač. 2) ne dopušta odbitak ulaznog poreza na izdatke za poslovne zabave i smještaj, a Pravilnik o primjeni Zakona o PDV (čl. 63 st. 9) tu zabranu ograničava na smještaj za poslovne zabave, pa bi se PDV na hotel na službenom putu mogao odbiti.",
+      "question_en": "Does čl. 32 st. 6 tač. 2 of the law bar deduction on all accommodation, or only on accommodation that goes with business entertainment? Is the rulebook an explanation of the law or does it change it?",
+      "question_bs": "Da li član 32. stav 6. tačka 2. Zakona isključuje odbitak za svaki smještaj ili samo za smještaj uz poslovnu zabavu? Da li Pravilnik samo objašnjava Zakon ili ga mijenja?"
+    },
+    {
+      "id": "BIH-3527",
+      "domain": "criminal law (Republika Srpska)",
+      "reason": "High severity: the penalty for the sexual abuse of one's own child in Republika Srpska depends on which article is charged.",
+      "claim_bs": "Za obljubu roditelja s vlastitim djetetom Krivični zakonik RS propisuje jednu do pet godina zatvora kao rodoskvrnuće (čl. 193), a dvije do osam godina ako je dijete starije od petnaest godina i povjereno roditelju (čl. 173 st. 1), odnosno najmanje pet godina ako je mlađe (čl. 172 st. 2 i 3).",
+      "question_en": "Does čl. 193 apply at all when the victim is the offender's own child under 18, or do čl. 172 and 173 always displace it? Do you know judgments that applied the lower range of čl. 193 in such a case?",
+      "question_bs": "Da li se član 193. uopšte primjenjuje kada je žrtva vlastito dijete učinioca mlađe od 18 godina, ili ga članovi 172. i 173. uvijek isključuju? Da li su Vam poznate presude u kojima je u takvom slučaju primijenjen niži raspon iz člana 193?"
+    },
+    {
+      "id": "BIH-3740",
+      "domain": "elections (Federation)",
+      "reason": "High severity: the Constitution of the Federation and the state election law name different winners of the same seat; the same clash exists in seven cantonal constitutions, so one review answers a question for all of them.",
+      "claim_bs": "Ustav FBiH (čl. IV.A.3 st. 2) daje mandate u Predstavničkom domu osobama s vrha stranačke liste, a Izborni zakon BiH (čl. 9.8 st. 2 i 10.7 st. 2) najprije kandidatima koji su osvojili najmanje 20 % glasova liste, prema broju glasova.",
+      "question_en": "Is čl. IV.A.3 st. 2 of the Federation's Constitution still applied law beside the Election Law of BiH, or has it lost effect? On what basis, and has a court ruled on it?",
+      "question_bs": "Da li se član IV.A.3 stav 2. Ustava Federacije još primjenjuje uz Izborni zakon BiH ili je izgubio dejstvo? Na osnovu čega, i da li je o tome odlučivao neki sud?"
+    },
+    {
+      "id": "BIH-3764",
+      "domain": "elections (Republika Srpska)",
+      "reason": "High severity: whether a final prison sentence of six months or more ends the mandate of the President of Republika Srpska differs between the state election law and the entity's Constitution.",
+      "claim_bs": "Predsjedniku Republike Srpske osuđenom pravosnažnom presudom na šest mjeseci zatvora ili više mandat prestaje po Izbornom zakonu BiH (čl. 1.10 st. 1 tač. 4), dok Ustav Republike Srpske (čl. 87 st. 1) kao razloge prijevremenog prestanka navodi samo ostavku i opoziv.",
+      "question_en": "Is the list in čl. 87 st. 1 of the RS Constitution (resignation, recall) closed? If it is, which rule prevails, and has the Constitutional Court of BiH or the Court of BiH decided the question?",
+      "question_bs": "Da li je nabrajanje u članu 87. stav 1. Ustava RS (ostavka, opoziv) zatvoreno? Ako jeste, koje pravilo ima prednost, i da li je o tome odlučivao Ustavni sud BiH ili Sud BiH?"
+    },
+    {
+      "id": "BIH-3790",
+      "domain": "public assembly and elections (Republika Srpska)",
+      "reason": "High severity: a campaign rally that the state election law allows can be banned under the entity law on assembly; the Brčko and several cantonal laws raise the same question.",
+      "claim_bs": "Predizborni skup na otvorenom može se po Izbornom zakonu BiH (čl. 7.1b st. 2) održati uz obavještenje 24 sata ranije, a Zakon o javnom okupljanju RS (čl. 9 st. 2 i 4, čl. 13 st. 1 tač. b) traži prijavu najkasnije pet dana, izuzetno 48 sati ranije, i zabranu skupa koji nije blagovremeno prijavljen.",
+      "question_en": "Do the 24 hours of the Election Law replace the five days of the entity law for campaign rallies, or is it only a minimum beside them? What do the police do in practice?",
+      "question_bs": "Da li rok od 24 sata iz Izbornog zakona zamjenjuje rok od pet dana iz entitetskog zakona za predizborne skupove ili je to samo minimum uz njega? Kako policija postupa u praksi?"
     }
   ]
 }

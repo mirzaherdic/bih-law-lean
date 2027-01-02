@@ -281,7 +281,46 @@ class QueueTest(unittest.TestCase):
         body = "x" + tier1.block(ref(acts=[LABOUR]))
         self.assertEqual(self.add("Find candidates: x", "--core-act", LABOUR, body=body)[0], 2)
 
+    def lift_limits(self):
+        """Without the owner's limits of January 2027, as when the programme goes on with other domains."""
+        for patch in (mock.patch.object(tier2, "PAUSED", False), mock.patch.object(tier2, "limits", lambda *a, **k: [])):
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def test_tier2_limits_open_no_paused_domain(self):
+        self.assertEqual(self.run_cli("seed-tier2")[0], 2)
+        self.assertEqual(self.add("Tier 2 inventory: Sport", "--tier2-domain", "Sport")[0], 2)
+        code, out = self.add("Find candidates: police pay", "--tier2-domain", "Labour", "--tier2-act", OUTSIDE)
+        self.assertEqual(code, 2)
+        self.assertIn("paused", out)
+        self.linear.put("MH-9000", "Find candidates: police pay", description=tier2.block("Labour", [OUTSIDE]))
+        self.assertEqual(self.run_cli("check", "MH-9000")[0], 2)
+        self.assertEqual(self.add("Certify: BIH-0006", "--tier2-domain", "Labour")[0], 0)
+        self.assertEqual(self.linear.created[0]["priority"], 2)
+
+    def test_tier2_limits_take_a_bylaw_only_for_a_live_finding(self):
+        guard = tier1.Guard()
+        title, act = "Find candidates: x", "fbih/x"
+        with mock.patch.object(tier2, "is_bylaw", lambda g, a: a == act):
+            self.assertTrue(tier2.limits(guard, title, "Education", [act]))
+            self.assertEqual(tier2.limits(guard, title, "Education", [act, LABOUR]), [])
+            self.assertEqual(tier2.limits(guard, title, "Education", [act], needed_for=["BIH-0001"]), [])
+            self.assertTrue(tier2.limits(guard, title, "Education", [act], needed_for=["BIH-0005"]))
+        ingest = "Ingest the rulebook"
+        self.assertEqual(self.add(ingest, "--tier2-domain", "Education")[0], 2)
+        self.assertEqual(self.add(ingest, "--tier2-domain", "Education", "--needed-for", "BIH-0001")[0], 0)
+        body = self.linear.created[0]["description"]
+        self.assertEqual(tier2.parse(body), {"domain": "Education", "acts": [], "needed_for": ["BIH-0001"]})
+        self.assertEqual(self.linear.created[0]["priority"], 3)
+        self.linear.put("MH-9000", ingest, description=body)
+        self.assertEqual(self.run_cli("check", "MH-9000")[0], 0)
+
+    def test_tier2_priority_puts_high_severity_proofs_first(self):
+        guard = mock.Mock(findings={"BIH-0001": {**FINDINGS["BIH-0001"], "severity": "high"}})
+        self.assertEqual(tier2.priority(guard, "Cross-check: BIH-0001"), 1)
+
     def test_tier2_search_references_and_admission(self):
+        self.lift_limits()
         title = "Find candidates: police pay"
         domain = json.loads((tier1.ROOT / "corpus" / OUTSIDE / "domains.json").read_text())["domains"][0]
         self.assertEqual(self.add(title, "--tier2-domain", domain)[0], 2)
@@ -304,10 +343,10 @@ class QueueTest(unittest.TestCase):
     def test_tier2_uses_active_or_tier2_duplicates_but_not_legacy_backlog(self):
         title = "Ingest the current primary education acts, part 1"
         self.linear.put("MH-9001", title, "Backlog", kind="backlog")
-        self.assertEqual(self.add(title, "--tier2-domain", "Education")[0], 0)
+        self.assertEqual(self.add(title, "--tier2-domain", "Education", "--primary-law", "Zakon")[0], 0)
         self.assertEqual(len(self.linear.created), 1)
         self.linear.put("MH-9002", title, "Backlog", tier2.block("Education", []), "backlog")
-        self.assertIn("MH-9002 (Backlog)", self.add(title, "--tier2-domain", "Education")[1])
+        self.assertIn("MH-9002 (Backlog)", self.add(title, "--tier2-domain", "Education", "--primary-law", "Zakon")[1])
         self.assertEqual(len(self.linear.created), 1)
 
     def test_tier2_cross_check_partial_overlap_names_the_remaining_findings(self):
@@ -320,6 +359,7 @@ class QueueTest(unittest.TestCase):
         self.assertEqual(self.linear.created, [])
 
     def test_tier2_seed_covers_all_domains_and_skips_an_existing_inventory(self):
+        self.lift_limits()
         domain = "Education"
         self.linear.put("MH-2785", "Launch Tier 2", "Backlog", kind="backlog")
         self.linear.put("MH-9001", f"Tier 2 inventory: {domain}", "Done", tier2.block(domain, []), "completed")

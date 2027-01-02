@@ -189,7 +189,15 @@ def priority_lemmas(module: str, theorem: str) -> list[str]:
     path = ROOT / module_path(module)
     if not path.exists():
         return []
-    block = theorem_block(path.read_text(encoding="utf8"), theorem.rsplit(".", 1)[-1])
+    text = path.read_text(encoding="utf8")
+    local = set(re.findall(r"^(?:private )?theorem (\w+)", text, re.M))
+    todo, seen, block = [theorem.rsplit(".", 1)[-1]], set(), ""
+    while todo:    # the proof and the theorems of its own module that it uses, which may hold the priority step
+        name = todo.pop()
+        seen.add(name)
+        part = re.sub(r"--.*", "", theorem_block(text, name))
+        block += part
+        todo += (set(re.findall(r"\w+", part)) & local) - seen - set(todo)
     return [name for name in PRIORITY if re.search(rf"\b{name}\b", block)]
 
 
@@ -385,7 +393,10 @@ def render(f: dict, sel: dict, corpus: cf.Corpus, commit: str, number: int) -> s
         for name in priority_lemmas(module, theorem):
             if name not in lemmas:
                 lemmas.append(name)
-    if not lemmas:
+    own = (sel.get("priority_en"), sel.get("priority_bs"))    # a proof that settles the priority without a shared lemma
+    if not lemmas and all(own):
+        out += [f"- {own[0]}", f"- {own[1]}"]
+    elif not lemmas:
         raise SystemExit(f"{f['id']}: no priority lemma found in the proofs of {lean['theorem']} and {cross['theorem']}")
     for name in lemmas:
         en, bs = PRIORITY[name]

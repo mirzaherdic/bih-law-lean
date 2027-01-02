@@ -98,7 +98,7 @@ gazette, quote, and that `applies` encodes all of the article's conditions.
 
 ## 4. Close the issue's loose ends
 
-For Tier 2, follow `docs/tier2.md` and file the next runnable batches for the domain with
+For Tier 2, follow `docs/tier2.md` ("Current limits" first: no new domain, a bylaw only for a live finding) and file the next runnable batches for the domain with
 `python3 scripts/queue.py add --tier2-domain "<domain>"`. Record when a branch of work ends and why.
 For Tier 1, file only the unfinished core work with its core reference (`documentation/tier1-queue.md`).
 Keep leads outside the programme with `python3 scripts/queue.py park`.

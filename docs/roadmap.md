@@ -60,7 +60,8 @@ See [Tier 2 delivery](tier2.md) for what to file and how each workstream continu
 
 The owner authorized Tier 2 in MH-2785, covering all registered legal domains across the applicable legal orders.
 Each domain starts with an inventory and files the batches it needs through the existing runner, from source
-acquisition to independent proof checks. See [Tier 2 delivery](tier2.md).
+acquisition to independent proof checks. See [Tier 2 delivery](tier2.md). Since 2 January 2027 it is limited to the eight
+domains already started, with proof work first, and then pauses for a lawyer's review ("Current limits" there).
 
 ## The bounded queue
 
