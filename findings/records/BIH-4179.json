@@ -1,0 +1,85 @@
+{
+  "id": "BIH-4179",
+  "title": "Remedy against a refusal of free legal aid in Zeničko-dobojski kanton: an appeal within 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs a complaint to the Ministry within eight days (Zakon o pružanju besplatne pravne pomoći čl. 20 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 20 st. 5",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "Nezadovoljna stranka ima pravo, u roku od osam dana od dana prijema obavijesti iz stava (4) ovog člana, na istu izjaviti pritužbu Ministarstvu za pravosuđe i upravu Zeničko-dobojskog kantona."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 20 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "će odbiti zahtjev za besplatnu pravnu pomoć ili uskratiti dalje pružanje odobrene pravne pomoći, o čemu će pismeno obavijestiti podnosioca zahtjeva"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 20 st. 6",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "O pritužbi rješenjem odlučuje ministar navedenog ministarstva u roku od osam dana od dana podnošenja pritužbe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the minister, who decides whether the remedy is in time. Witness: the refusal is delivered on day 0 and the applicant complains on day 10: late under čl. 20 st. 5, in time under ZUP if the complaint is the appeal. First doubt, decisive by itself: the law calls the refusal a written notice and the remedy a 'pritužba', not a 'žalba'. For the 'prigovor' to the body that had decided, MH-944 held that ZUP čl. 227 does not set its period (BIH-1190, rejected). Here the remedy goes to another, higher body, which decides by 'rješenje', as on an appeal, so that reading is weaker; the refusal is one of a right under a cantonal law, and čl. 21 st. 3 of the law and čl. 14 st. 1 of the rulebook 2/14 call the decision that grants aid a 'rješenje'. Second doubt: if it is the appeal, the period. Priority: the open question of BIH-0381 and BIH-0396 (read the latter's explanation): ZUP čl. 227 st. 1 gives way where 'zakonom' another period is set, and whether a cantonal law is such a law is not settled. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2. For: čl. 222 st. 2. By docs/method/conflicts.md, 'Another appeal period in a cantonal law', such a pair stays a candidate without `lean` until a judgment or a lawyer's reading decides it: no certify issue is filed.",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

@@ -22621,6 +22621,67 @@
       }
     },
     {
+      "schedule": "ks-zbpp-21",
+      "pair": [
+        "čl. 21 st. 1",
+        "čl. 23"
+      ],
+      "witness": {
+        "assignment": 6,
+        "features": {
+          "lost": true,
+          "changed": true,
+          "won": false
+        },
+        "point": []
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.KsZbpp21",
+        "theorem": "BihLaw.Discovery.KsZbpp21.genuine_c21_1_c23"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4174",
+          "status": "candidate",
+          "kind": "permission_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "KS Zakon o pružanju besplatne pravne pomoći čl. 20, 21, 23: čl. 21 st. 1 and čl. 23 both apply at  (lost = true, changed = true, won = false)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+            "article": "čl. 21 st. 1",
+            "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+            "quote": "Kada se u toku postupka donese rješenje o otkazivanju besplatne pravne pomoći zbog zloupotrebe prava na besplatnu pravnu pomoć ili se utvrdi da su se finansijske prilike korisnika ili članova njegovog porodičnog domaćinstva bitno izmijenile tako da je isti u mogućnosti potpuno ili djelimično vratiti troškove za pruženu pravnu pomoć, korisnik je dužan vratiti u budžet Kantona sredstva utrošena na pružanje pravne pomoći, o čemu se donosi posebno rješenje."
+          },
+          {
+            "jurisdiction": "canton:Sarajevo",
+            "rank": "law",
+            "act": "Zakon o pružanju besplatne pravne pomoći",
+            "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+            "article": "čl. 23",
+            "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+            "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći."
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on ks-zbpp-21: at  (lost = true, changed = true, won = false) both čl. 21 st. 1 and čl. 23 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Izgubi spor' is losing it wholly; who succeeds in part has succeeded 'djelimično' and falls under the article on success. 'Troškove pravne pomoći' (čl. 23) and 'sredstva utrošena na pružanje pravne pomoći' (čl. 21) are the same money: both are what the aid cost the canton. Not modelled: čl. 21 st. 2 (a reference to the article on decisions, no outcome of its own).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-zps-97",
       "pair": [
         "čl. 97 st. 2 tač. b",

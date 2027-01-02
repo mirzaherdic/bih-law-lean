@@ -1,0 +1,85 @@
+{
+  "id": "BIH-4180",
+  "title": "Application form for free legal aid in Zeničko-dobojski kanton: certificates of the tax administration, the land survey office and others, obtained by the applicant (Pravilnik 2/14 Obrazac 2) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+      "article": "Obrazac 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+      "quote": "Uvjerenje Porezne uprave | Original ili ovjerene kopija | Nadležna ispostava Porezne uprave FBiH | Dokument pribavlja podnosilac zahtjeva"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+      "article": "čl. 3",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+      "quote": "Zahtjev za ostvarivanje prava na besplatnu pravnu pomoć podnosi se na obrascima koji su sastavni dio ovog pravilnika"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 16 st. 1",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se nadležnom organu na obrascu koji propisuje ministar"
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "bylaw",
+      "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+      "article": "Obrazac 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+      "quote": "Potpisom na obrascu, podnosilac zahtjeva potvrđuje saglasnost da se dokumentacija pribavlja po službenoj dužnosti ukoliko istom raspolaže kantonalni organ."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant for legal aid. The form, part of the rulebook, lists the documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva': certificates of the employment service, the municipal survey office and the tax administration, the household list, the pension slip. Witness: a poor person files the form without the certificate of the Federation's tax administration and does not have it. ZUP forbids requiring the party to obtain it and has the body obtain the data itself. Stronger than BIH-4036 to 4038, where the law only says 'dokazi': here the act names the document and who is to obtain it, as in BIH-1575 (certified). The last lines of the form have documents obtained ex officio, but only those a cantonal body holds; the tax administration is a federal one and the survey office a municipal one. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2). The ban was written by 61/22, after the rulebook. Doubts: (1) the boxes are ticked for what is enclosed, so the list may only name what the file can hold; the words on who obtains each document speak against it. (2) An applicant who already holds the document is outside the ban. (3) Law čl. 17 st. 2 has other bodies give the Institute their data at its request, to check the statement of means; if it may be used in place of the certificate the Institute has a way to keep ZUP, but not the form.",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4182",
+  "title": "Means of an adult family member who is the opponent in the case, free legal aid in Tuzlanski kanton: the applicant is not of poor means (Zakon o pružanju besplatne pravne pomoći čl. 16 st. 2) vs the member's income and property are not counted (čl. 16 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 16 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "Ne smatra se licem slabog imovnog stanja ono lice koje živi u zajedničkom domaćinstvu sa punoljetnim članom svoje porodice, koji je takvog imovnog stanja da je u mogućnosti da snosi njegove troškove advokatskih usluga."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 16 st. 3",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "Kod utvrđivanja slabog imovnog stanja lica iz stava (1) ovog člana, neće se uzimati u obzir ukupan prihod i imovina članova porodice korisnika besplatne pravne pomoći koji s njim žive u zajedničkom domaćinstvu, a protustranka su u postupku ili je njihov interes u suprotnosti sa interesom podnosioca zahtjeva."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 16 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "Licem slabog imovnog stanja se, po odredbama ovog zakona, smatra fizičko lice čija ukupna redovna primanja i prihodi po članu domaćinstva ne prelaze iznos od 40% prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Institute establishing the applicant's means. Witness: a wife without income or property sues for divorce and maintenance; she still lives in one household with her husband, the defendant, who earns enough to pay a lawyer for her. Under st. 3 his income is left out, so she is below the limit of st. 1 and of poor means; under st. 2 she is not, because she lives with an adult member of her family who could pay. In this case the Institute cannot do both. Priority: one article, one date. Doubts: (1) the later paragraph can be read as the exception for an opponent in both paragraphs, which its purpose suggests; but it names only 'lica iz stava (1)', and the paragraph on the adult member has no exception. (2) Is it narrower? It covers opponents of any age and means, the other adults of means who are opponents or not: the conditions cross. (3) The bar against the income limit alone is no finding: it is its written limit. The same shape as BIH-4027 and 4021 (other cantons).",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

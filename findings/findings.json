@@ -224211,5 +224211,757 @@
     ],
     "found_in": "MH-2859",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4173",
+    "title": "Who is of poor means in the legal aid law of Kanton Sarajevo: whoever cannot pay the costs without harm to necessary support (čl. 3 tač. d) vs whoever has no more than 40% of the average net pay per household member and no property to pay from (čl. 13 st. 1)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 3 tač. d",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Licem lošeg imovinskog stanja smatra se lice koje, prema svom opštem imovinskom stanju i stanju članova svog porodičnog domaćinstva, nema sredstava da plati punomoćnika i/ili radnje punomoćnika te troškove postupka bez štete za nužno izdržavanje sebe i članova svog porodičnog domaćinstva;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 13 st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Licem lošeg imovinskog stanja, koje ima pravo na besplatnu pravnu pomoć, smatra se lice čiji mjesečni prihodi po članu domaćinstva ne prelaze iznos od 40% prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine u prethodnoj kalendarskoj godini"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 11 st. 2",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Pravo na besplatnu pravnu pomoć ostvaruje i lice lošeg imovinskog stanja kada to utvrdi nadležni organ."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: an applicant just above the income limit whose case is dear. Čl. 11 st. 2 gives the right to aid to whoever is of poor means, and the act says twice who that is, by a test of need (čl. 3 tač. d) and by a fixed limit (čl. 13 st. 1). Čl. 14 (an applicant whose money is not enough for the costs bears a part of them) shows that the act has persons between the two tests in mind. Doubts: (1) the later article may be meant as the exact measure of the general definition (lex specialis within one act), so that only the limit counts; the heading of čl. 13 ('Utvrđivanje lošeg imovinskog stanja') speaks for that, but the text has no clause to that effect. MH-2951 read two sister laws so and recorded nothing; MH-2948 recorded the pair (BIH-4028 to 4030), and it is recorded here so that all are decided alike. (2) 'Bez štete za nužno izdržavanje' is an open term the Institute determines; where it finds that everyone above the limit can pay, nothing collides. Definitions that rest on an open term cannot be proved with BihLaw/Definitions.lean as they stand (docs/method/defects.md), so the finding may have to stay a candidate. scripts/corpus/definitions.py does not list the pair; found by reading.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02",
+    "defect": {
+      "term": "Licem lošeg imovinskog stanja",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A person in a household with slightly more than 40% of the average net pay per member, no property, and a case with costly expert evidence cannot pay the costs without harm to necessary support: of poor means under čl. 3 tač. d, not under čl. 13 st. 1. No meaning of the term agrees with both.",
+      "reading": "The second definition speaks of a person 'koje ima pravo na besplatnu pravnu pomoć'; since čl. 11 st. 2 gives the right to whoever is of poor means, this is read as describing the same persons, not a smaller group. Both definitions are read as full ones ('smatra se'), and not one as a guide to the other."
+    }
+  },
+  {
+    "id": "BIH-4174",
+    "title": "Cost of free legal aid in Kanton Sarajevo when the means improved during the proceedings and the case was then lost: the beneficiary returns it (Zakon o pružanju besplatne pravne pomoći čl. 21 st. 1) vs does not have to (the same law, čl. 23)",
+    "kind": "permission_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 21 st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "korisnik je dužan vratiti u budžet Kantona sredstva utrošena na pružanje pravne pomoći, o čemu se donosi posebno rješenje."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 23",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: a beneficiary of legal aid and the Institute that decides on the return of its cost. Čl. 21 st. 1 orders the return where aid is cancelled for abuse during the proceedings, or the means of the beneficiary or the household have changed so that the costs can be returned. Čl. 23 frees whoever loses the case from paying the costs of the legal aid, without an exception. Witness: a beneficiary inherits money during a lawsuit, does not pay at once, and loses the case: under čl. 21 st. 1 the cost of the aid is owed, under čl. 23 it is not. Found by the schedule ks-zbpp-21 and by reading. Priority: one act, one date (1/12; no later law touched either article); the conditions (means changed or abuse; case lost) cross, so neither is special. Doubts: (1) čl. 23 may only complete čl. 20, which has the winner return the aid out of the costs awarded: then it says that losing gives no ground of return, and leaves the ground of čl. 21 st. 1 alone. Its words are general and no clause says so. (2) Čl. 21 st. 1 speaks of a decision made during the proceedings, čl. 23 of their end: a debt already fixed by a final decision may be untouched by the later loss. The witness has the change established during the proceedings and the decision made after the loss, or still unpaid. The same shape as BIH-4031 and 4032 (other cantons).",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4175",
+    "title": "Appeal against a decision on free legal aid in Kanton Sarajevo: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt (Zakon o pružanju besplatne pravne pomoći čl. 18 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 18 st. 3",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Protiv rješenja iz stava (1) ovog člana korisnik ima pravo uložiti žalbu u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 18 st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "odlučuje rukovodilac nadležnog organa rješenjem, bez odgađanja, a najkasnije u roku od osam dana od dana podnošenja zahtjeva, odnosno utvrđivanja uslova za otkazivanje odobrene pravne pomoći, u skladu sa odredbama federalnog zakona kojim se reguliše upravni postupak."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the minister of justice, who decides whether an appeal is in time. Witness: a decision of the Institute is delivered on day 0 and the party appeals on day 10: late under the cantonal law, in time under ZUP. The Institute is an independent cantonal administrative organisation (čl. 38) and decides by 'rješenje' under ZUP itself (čl. 18 st. 1). Priority: the open question of BIH-0381 and BIH-0396 (read the latter's explanation): ZUP čl. 227 st. 1 gives way where 'zakonom' another period is set, and whether a cantonal law is such a law is not settled. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2. For: čl. 222 st. 2. By docs/method/conflicts.md, 'Another appeal period in a cantonal law', such a pair stays a candidate without `lean` until a judgment or a lawyer's reading decides it: no certify issue is filed. 'Korisnik' is by čl. 3 tač. c a person whose aid was approved; it is read here as the party, otherwise a refused applicant has the 15 days of ZUP. The shorter times for deciding are no conflict: ZUP čl. 216 and 244 allow a shorter period by 'posebnim propisom'.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4176",
+    "title": "Proof of a status for free legal aid in Kanton Sarajevo: by documents of the competent body, enclosed by the applicant (Zakon o pružanju besplatne pravne pomoći čl. 12, 16 st. 1) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 16 st. 1",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se nadležnom organu"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 12",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "Status lica iz člana 11. stav (1) ovog zakona dokazuje se odgovarajućim dokumentima izdatim od nadležnog organa kojima je utvrđen status tog lica."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+        "article": "čl. 11 st. 1 tač. d",
+        "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+        "quote": "korisnik stalne novčane pomoći ostvarene prema kantonalnom propisu o socijalnoj zaštiti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 14",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance, on the records of the centre for social work, files a request without the certificate and does not have it. The cantonal law has the status proved by documents of the competent body and the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The shape of BIH-1575 (certified) and BIH-4036 to 4038. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2), and the ban was written by 61/22. Doubts: (1) that the Institute must require the proof from the applicant is an inference from 'uz priložene dokaze'; where it may complete the file itself, nothing collides. (2) Čl. 158 st. 4 speaks of obtaining ('pribavljaju'): an applicant who already holds the document is outside it. (3) Čl. 17 st. 2 has other bodies give the Institute their data, but only on the facts in the statement of means, so it does not reach a status. (4) The decision is made 'u skladu' with ZUP (čl. 18 st. 1); this may be read as letting ZUP govern the proof too.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4177",
+    "title": "Who is of poor means in the legal aid law of Zeničko-dobojski kanton: whoever has no income or cannot pay the costs without harm to necessary support (čl. 4 st. 1 tač. c) vs whoever is under a limit of income counted from the average net pay and has no property open to enforcement (čl. 15 st. 2)",
+    "kind": "definition_defect",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 4 st. 1 tač. c",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Licem lošeg imovinskog stanja smatra se lice koje nema prihoda ili prema svom općem imovinskom stanju i stanju članova svog porodičnog domaćinstva, nema sredstava da plati punomoćnika i/ili radnje punomoćnika, te troškove postupka, bez štete za nužno izdržavanje sebe i svoje porodice;"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 15 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Licem lošeg imovinskog stanja se, po odredbama ovog Zakona, smatra lice čiji mjesečni prihod i ukupan mjesečni prihod članova njegovog porodičnog domaćinstva ne prelazi iznos od 30% prosječne isplaćene mjesečne neto plaće zaposlenih u Zeničko-dobojskom kantonu, u prethodnoj kalendarskoj godini za jednog člana, i po 10% za svakog narednog člana njegovog porodičnog domaćinstva, a nema nekretnine i/ili drugu imovinu koja može biti predmet izvršenja"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 15 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Pravo na besplatnu pravnu pomoć ostvaruje lice lošeg imovinskog stanja kada to odobri nadležni organ."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: an applicant without any income who owns something, or lives in a household just above the limit. Čl. 15 st. 1 gives the right to aid to whoever is of poor means, and the act says twice who that is, each time 'u ovom zakonu' or 'po odredbama ovog Zakona'. The first definition has two alternatives; the first of them ('nema prihoda') is a plain fact and no open term, so the two definitions part without any open term: a person with no income who owns a flat open to enforcement is of poor means under čl. 4 and not under čl. 15 st. 2. Doubts: (1) čl. 15 st. 2 may be meant as the exact measure of the general definition (lex specialis within one act); no clause says so. MH-2951 read two sister laws so and recorded nothing; MH-2948 recorded the pair (BIH-4028 to 4030), whose general definition lacks the alternative 'nema prihoda'. (2) 'Lice koje nema prihoda ili …' may be read with the rest of the sentence ('nema sredstava … bez štete'), so that no income is only the plainest case of need; the word 'ili' speaks against it. scripts/corpus/definitions.py does not list the pair; found by reading.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02",
+    "defect": {
+      "term": "Licem lošeg imovinskog stanja",
+      "definition_norms": [
+        1,
+        2
+      ],
+      "failure": "unsatisfiable",
+      "why": "A person without any income, alone in the household, who owns a second flat that can be sold in enforcement: of poor means under čl. 4 st. 1 tač. c ('nema prihoda'), not under čl. 15 st. 2, which also asks that there be no property open to enforcement. No meaning of the term agrees with both.",
+      "reading": "'Nema prihoda ili … nema sredstava' is read as two alternatives, each enough by itself. Both definitions are read as full ones ('smatra se'), for the whole act, and not one as a guide to the other."
+    }
+  },
+  {
+    "id": "BIH-4178",
+    "title": "Means of an adult family member who is the opponent in the case, free legal aid in Zeničko-dobojski kanton: the applicant is not of poor means (Zakon o pružanju besplatne pravne pomoći čl. 15 st. 3) vs the member's income and property are not counted (čl. 15 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 15 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Ne smatra se licem lošeg imovinskog stanja lice koje živi u zajedničkom domaćinstvu sa punoljetnim članom svoje porodice, a koji je takvog imovinskog stanja da je u mogućnosti da snosi njegove troškove advokatskih usluga."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 15 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Kod utvrđivanja slabog imovinskog stanja lica iz stava (2) ovog člana, neće se uzimati u obzir prihod i imovina članova njegove porodice, koji sa njim žive u zajedničkom domaćinstvu, a protivstranka su u postupku."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 15 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Licem lošeg imovinskog stanja se, po odredbama ovog Zakona, smatra lice čiji mjesečni prihod i ukupan mjesečni prihod članova njegovog porodičnog domaćinstva ne prelazi iznos"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Institute establishing the applicant's means. Witness: a wife without income or property sues for divorce and maintenance; she still lives in one household with her husband, the defendant, who earns enough to pay a lawyer for her. Under st. 4 his income is left out, so she is below the limit of st. 2 and of poor means; under st. 3 she is not, because she lives with an adult member of her family who could pay. In this case the Institute cannot do both. Priority: one article, one date. Doubts: (1) the later paragraph can be read as the exception for an opponent in both paragraphs, which its purpose suggests; but it names only 'lica iz stava (2)', and the paragraph on the adult member has no exception. (2) Is it narrower? It covers opponents of any age and means, the other adults of means who are opponents or not: the conditions cross. (3) The bar against the income limit alone is no finding: it is its written limit. The same shape as BIH-4027 and 4021 (other cantons).",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4179",
+    "title": "Remedy against a refusal of free legal aid in Zeničko-dobojski kanton: an appeal within 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs a complaint to the Ministry within eight days (Zakon o pružanju besplatne pravne pomoći čl. 20 st. 5)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 20 st. 5",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Nezadovoljna stranka ima pravo, u roku od osam dana od dana prijema obavijesti iz stava (4) ovog člana, na istu izjaviti pritužbu Ministarstvu za pravosuđe i upravu Zeničko-dobojskog kantona."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 20 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "će odbiti zahtjev za besplatnu pravnu pomoć ili uskratiti dalje pružanje odobrene pravne pomoći, o čemu će pismeno obavijestiti podnosioca zahtjeva"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 20 st. 6",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "O pritužbi rješenjem odlučuje ministar navedenog ministarstva u roku od osam dana od dana podnošenja pritužbe."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the minister, who decides whether the remedy is in time. Witness: the refusal is delivered on day 0 and the applicant complains on day 10: late under čl. 20 st. 5, in time under ZUP if the complaint is the appeal. First doubt, decisive by itself: the law calls the refusal a written notice and the remedy a 'pritužba', not a 'žalba'. For the 'prigovor' to the body that had decided, MH-944 held that ZUP čl. 227 does not set its period (BIH-1190, rejected). Here the remedy goes to another, higher body, which decides by 'rješenje', as on an appeal, so that reading is weaker; the refusal is one of a right under a cantonal law, and čl. 21 st. 3 of the law and čl. 14 st. 1 of the rulebook 2/14 call the decision that grants aid a 'rješenje'. Second doubt: if it is the appeal, the period. Priority: the open question of BIH-0381 and BIH-0396 (read the latter's explanation): ZUP čl. 227 st. 1 gives way where 'zakonom' another period is set, and whether a cantonal law is such a law is not settled. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2. For: čl. 222 st. 2. By docs/method/conflicts.md, 'Another appeal period in a cantonal law', such a pair stays a candidate without `lean` until a judgment or a lawyer's reading decides it: no certify issue is filed.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4180",
+    "title": "Application form for free legal aid in Zeničko-dobojski kanton: certificates of the tax administration, the land survey office and others, obtained by the applicant (Pravilnik 2/14 Obrazac 2) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+        "article": "Obrazac 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+        "quote": "Uvjerenje Porezne uprave | Original ili ovjerene kopija | Nadležna ispostava Porezne uprave FBiH | Dokument pribavlja podnosilac zahtjeva"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+        "article": "čl. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+        "quote": "Zahtjev za ostvarivanje prava na besplatnu pravnu pomoć podnosi se na obrascima koji su sastavni dio ovog pravilnika"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 16 st. 1",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se nadležnom organu na obrascu koji propisuje ministar"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+        "article": "Obrazac 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+        "quote": "Potpisom na obrascu, podnosilac zahtjeva potvrđuje saglasnost da se dokumentacija pribavlja po službenoj dužnosti ukoliko istom raspolaže kantonalni organ."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 14",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant for legal aid. The form, part of the rulebook, lists the documents and writes beside each 'Dokument pribavlja podnosilac zahtjeva': certificates of the employment service, the municipal survey office and the tax administration, the household list, the pension slip. Witness: a poor person files the form without the certificate of the Federation's tax administration and does not have it. ZUP forbids requiring the party to obtain it and has the body obtain the data itself. Stronger than BIH-4036 to 4038, where the law only says 'dokazi': here the act names the document and who is to obtain it, as in BIH-1575 (certified). The last lines of the form have documents obtained ex officio, but only those a cantonal body holds; the tax administration is a federal one and the survey office a municipal one. Priority: a cantonal rulebook against a federal law; only a special federal law may depart from ZUP (čl. 2). The ban was written by 61/22, after the rulebook. Doubts: (1) the boxes are ticked for what is enclosed, so the list may only name what the file can hold; the words on who obtains each document speak against it. (2) An applicant who already holds the document is outside the ban. (3) Law čl. 17 st. 2 has other bodies give the Institute their data at its request, to check the statement of means; if it may be used in place of the certificate the Institute has a way to keep ZUP, but not the form.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4181",
+    "title": "Statement of means of an applicant entitled to free legal aid by status in Zeničko-dobojski kanton: on a form that declares that the means to pay are lacking (Pravilnik 2/14 čl. 4, Obrazac 3) vs true data in the application (Zakon o pružanju besplatne pravne pomoći čl. 16 st. 2, 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+        "article": "čl. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+        "quote": "Ovjerena pisana izjava o imovinskom stanju prilaže se na obrascima koji su sastavni dio ovog pravilnika, i to: Obrazac 3"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 16 st. 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Za tačnost podataka navedenih u zahtjevu podnosilac zahtjeva odgovara krivično i materijalno."
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "bylaw",
+        "act": "Pravilnik o obrascima, načinu vođenja i sadržaju evidencija o pruženoj besplatnoj pravnoj pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 2/14",
+        "article": "Obrazac 3",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7343",
+        "quote": "ne posjedujem sredstva da platim punomoćnika i/ili radnje punomoćnika, te troškove postupka bez štete za nužno izdržavanje sebe i svojih članova porodičnog domaćinstva"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 16 st. 2",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "Podnosilac zahtjeva uz zahtjev prilaže svoju ovjerenu pisanu izjavu i ovjerenu pisanu izjavu punoljetnih članova svog porodičnog domaćinstva o imovinskom stanju"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+        "article": "čl. 13 tač. h",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+        "quote": "član porodice šehida, poginulog borca, ratni vojni invalid i dobitnik ratnog priznanja i odlikovanja u stvarima zaštite i ostvarivanju njegovih prava po tim osnovama"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: an applicant whose right rests on a status of čl. 13, for which the law asks no lack of means. Čl. 16 st. 2 has every applicant enclose a statement of means; the rulebook has it made on Obrazac 3, whose printed text declares, under full liability, that the applicant cannot pay a representative and has an income under a share of the average pay. Witness: a war invalid with a good income asks for aid in a matter of that status. The statement the form holds would be false; a true one is not the form. Priority: the rulebook stands below the law; lex superior says that the law is to be applied and does not settle the pair. Doubts: (1) čl. 16 st. 2 may be meant only for applicants of čl. 15 ('dokaze o ispunjavanju uslova'), and then an applicant by status files no statement and nothing collides; its words have no such limit, and Obrazac 2, used by both groups, does not say which enclosure is for whom. (2) The applicant may strike out or add words; whether a changed form is still the form is not said. (3) Čl. 16 st. 3 speaks of the data 'u zahtjevu' and of liability; that it orders true data, also in the enclosed statement, is an inference. The form also measures income by the average pay in the Federation per household member, with the percentage left blank, where čl. 15 st. 2 takes the pay in the canton and 30% and 10% for each further member: since the blank can be filled with any share, this alone is no collision.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4182",
+    "title": "Means of an adult family member who is the opponent in the case, free legal aid in Tuzlanski kanton: the applicant is not of poor means (Zakon o pružanju besplatne pravne pomoći čl. 16 st. 2) vs the member's income and property are not counted (čl. 16 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 16 st. 2",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "Ne smatra se licem slabog imovnog stanja ono lice koje živi u zajedničkom domaćinstvu sa punoljetnim članom svoje porodice, koji je takvog imovnog stanja da je u mogućnosti da snosi njegove troškove advokatskih usluga."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 16 st. 3",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "Kod utvrđivanja slabog imovnog stanja lica iz stava (1) ovog člana, neće se uzimati u obzir ukupan prihod i imovina članova porodice korisnika besplatne pravne pomoći koji s njim žive u zajedničkom domaćinstvu, a protustranka su u postupku ili je njihov interes u suprotnosti sa interesom podnosioca zahtjeva."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 16 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "Licem slabog imovnog stanja se, po odredbama ovog zakona, smatra fizičko lice čija ukupna redovna primanja i prihodi po članu domaćinstva ne prelaze iznos od 40% prosječne isplaćene mjesečne neto plaće zaposlenih u Federaciji Bosne i Hercegovine"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Institute establishing the applicant's means. Witness: a wife without income or property sues for divorce and maintenance; she still lives in one household with her husband, the defendant, who earns enough to pay a lawyer for her. Under st. 3 his income is left out, so she is below the limit of st. 1 and of poor means; under st. 2 she is not, because she lives with an adult member of her family who could pay. In this case the Institute cannot do both. Priority: one article, one date. Doubts: (1) the later paragraph can be read as the exception for an opponent in both paragraphs, which its purpose suggests; but it names only 'lica iz stava (1)', and the paragraph on the adult member has no exception. (2) Is it narrower? It covers opponents of any age and means, the other adults of means who are opponents or not: the conditions cross. (3) The bar against the income limit alone is no finding: it is its written limit. The same shape as BIH-4027 and 4021 (other cantons).",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4183",
+    "title": "Proof that a returnee was a displaced person, for free legal aid in Tuzlanski kanton: by a certificate of the municipal body, enclosed by the applicant (Zakon o pružanju besplatne pravne pomoći čl. 15 st. 2, 18 st. 1) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 15 st. 2",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "dokazuje se odgovarajućim uvjerenjem o ostvarenom statusu raseljenog lica izdatim od strane gradskog odnosno općinskog organa za upravu na čijem području je to lice ostvarilo status raseljenog lica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 158 st. 4",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 18 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se Zavodu."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 10 st. 1 tač. b",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "državljanin Bosne i Hercegovine - povratnik, koji je prije povratka u prijeratno mjesto stanovanja imao status raseljenog lica na području Kantona"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o pružanju besplatne pravne pomoći",
+        "gazette": "Službene novine Tuzlanskog kantona 17/23",
+        "article": "čl. 15 st. 1",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+        "quote": "Status lica iz člana 14. stav (2) ovog zakona dokazuje se odgovarajućom dokumentacijom izdatom od nadležnog organa kojim je utvrđen status tog lica."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 14",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant who returned to the pre-war home and had been a displaced person in the canton. Witness: the returnee, who does not hold the certificate, files a request without it; the municipal administration that recognised the status has it on record. The cantonal law names the certificate as the proof and has the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The same holds for a status of čl. 14 st. 2 (čl. 15 st. 1). The shape of BIH-1575 (certified); the law names the document, unlike BIH-4036 to 4038. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). The cantonal law (17/23) is later than the ban (61/22), which changes nothing between two legal orders. Doubts: (1) 'dokazuje se uvjerenjem' says what proves the status, and čl. 18 st. 1 who encloses it; that the Institute must require it from the applicant and may not obtain it itself is an inference. (2) An applicant who already holds the document is outside the ban. (3) That the municipal record of former displaced persons is an official record (ZUP čl. 169 st. 4) was not checked against the law on displaced persons. (4) Čl. 19 st. 2 has other bodies give their data only on the statement of means. (5) The decision is made 'shodno' ZUP (čl. 20 st. 1), which may be read as letting ZUP govern the proof too.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4184",
+    "title": "Appeal against a decision on free legal aid in Zapadnohercegovački kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt (Zakon o Županijskom zavodu za pravnu pomoć čl. 8a st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_law",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+        "article": "čl. 8a st. 2",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+        "quote": "Protiv rješenja iz stavka (1) ovoga članka podnositelj zahtjeva ima pravo uložiti žalbu u roku od osam dana od dana prijema rješenja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+        "article": "čl. 8a st. 1",
+        "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+        "quote": "O zahtjevu za pružanje pravne pomoći odlučuje posebnim rješenjem ravnatelj Zavoda, bez odgađanja, a najkasnije u roku od 15 dana od dana podnošenja zahtjeva."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Ministry of Justice and Administration, which decides whether an appeal is in time (čl. 8a st. 3). Witness: a refusal is delivered on day 0 and the applicant appeals on day 10: late under the cantonal law, in time under ZUP. The Institute is an independent cantonal administrative organisation (čl. 2) and decides by 'rješenje'. Priority: the open question of BIH-0381 and BIH-0396 (read the latter's explanation): ZUP čl. 227 st. 1 gives way where 'zakonom' another period is set, and whether a cantonal law is such a law is not settled. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2. For: čl. 222 st. 2. By docs/method/conflicts.md, 'Another appeal period in a cantonal law', such a pair stays a candidate without `lean` until a judgment or a lawyer's reading decides it: no certify issue is filed. MH-1040 had read this pair as settled by the clause of ZUP; MH-2662 later held that the clause leaves the question open, so it is recorded with the other laws of its kind.",
+    "status": "candidate",
+    "found_in": "MH-2946",
+    "found_at": "2027-01-02"
   }
 ]

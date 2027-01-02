@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4178",
+  "title": "Means of an adult family member who is the opponent in the case, free legal aid in Zeničko-dobojski kanton: the applicant is not of poor means (Zakon o pružanju besplatne pravne pomoći čl. 15 st. 3) vs the member's income and property are not counted (čl. 15 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 15 st. 3",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "Ne smatra se licem lošeg imovinskog stanja lice koje živi u zajedničkom domaćinstvu sa punoljetnim članom svoje porodice, a koji je takvog imovinskog stanja da je u mogućnosti da snosi njegove troškove advokatskih usluga."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 15 st. 4",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "Kod utvrđivanja slabog imovinskog stanja lica iz stava (2) ovog člana, neće se uzimati u obzir prihod i imovina članova njegove porodice, koji sa njim žive u zajedničkom domaćinstvu, a protivstranka su u postupku."
+    },
+    {
+      "jurisdiction": "canton:Zeničko-dobojski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Zeničko-dobojskog kantona 1/14",
+      "article": "čl. 15 st. 2",
+      "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7341",
+      "quote": "Licem lošeg imovinskog stanja se, po odredbama ovog Zakona, smatra lice čiji mjesečni prihod i ukupan mjesečni prihod članova njegovog porodičnog domaćinstva ne prelazi iznos"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Institute establishing the applicant's means. Witness: a wife without income or property sues for divorce and maintenance; she still lives in one household with her husband, the defendant, who earns enough to pay a lawyer for her. Under st. 4 his income is left out, so she is below the limit of st. 2 and of poor means; under st. 3 she is not, because she lives with an adult member of her family who could pay. In this case the Institute cannot do both. Priority: one article, one date. Doubts: (1) the later paragraph can be read as the exception for an opponent in both paragraphs, which its purpose suggests; but it names only 'lica iz stava (2)', and the paragraph on the adult member has no exception. (2) Is it narrower? It covers opponents of any age and means, the other adults of means who are opponents or not: the conditions cross. (3) The bar against the income limit alone is no finding: it is its written limit. The same shape as BIH-4027 and 4021 (other cantons).",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

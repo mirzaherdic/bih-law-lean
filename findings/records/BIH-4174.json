@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4174",
+  "title": "Cost of free legal aid in Kanton Sarajevo when the means improved during the proceedings and the case was then lost: the beneficiary returns it (Zakon o pružanju besplatne pravne pomoći čl. 21 st. 1) vs does not have to (the same law, čl. 23)",
+  "kind": "permission_conflict",
+  "scope": "intra_act",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+      "article": "čl. 21 st. 1",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+      "quote": "korisnik je dužan vratiti u budžet Kantona sredstva utrošena na pružanje pravne pomoći, o čemu se donosi posebno rješenje."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Kantona Sarajevo 1/12, 26/14, 40/17, 19/23",
+      "article": "čl. 23",
+      "url": "https://mpu.ks.gov.ba/sites/mpu.ks.gov.ba/files/2023-10/zakon_o_pruzanju_besplatne_pravne_pomoci.pdf",
+      "quote": "Kada korisnik izgubi spor za čije vođenje mu je odobrena besplatna pravna pomoć, nije dužan nadoknaditi troškove pravne pomoći."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: a beneficiary of legal aid and the Institute that decides on the return of its cost. Čl. 21 st. 1 orders the return where aid is cancelled for abuse during the proceedings, or the means of the beneficiary or the household have changed so that the costs can be returned. Čl. 23 frees whoever loses the case from paying the costs of the legal aid, without an exception. Witness: a beneficiary inherits money during a lawsuit, does not pay at once, and loses the case: under čl. 21 st. 1 the cost of the aid is owed, under čl. 23 it is not. Found by the schedule ks-zbpp-21 and by reading. Priority: one act, one date (1/12; no later law touched either article); the conditions (means changed or abuse; case lost) cross, so neither is special. Doubts: (1) čl. 23 may only complete čl. 20, which has the winner return the aid out of the costs awarded: then it says that losing gives no ground of return, and leaves the ground of čl. 21 st. 1 alone. Its words are general and no clause says so. (2) Čl. 21 st. 1 speaks of a decision made during the proceedings, čl. 23 of their end: a debt already fixed by a final decision may be untouched by the later loss. The witness has the change established during the proceedings and the decision made after the loss, or still unpaid. The same shape as BIH-4031 and 4032 (other cantons).",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

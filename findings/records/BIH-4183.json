@@ -1,0 +1,85 @@
+{
+  "id": "BIH-4183",
+  "title": "Proof that a returnee was a displaced person, for free legal aid in Tuzlanski kanton: by a certificate of the municipal body, enclosed by the applicant (Zakon o pružanju besplatne pravne pomoći čl. 15 st. 2, 18 st. 1) vs a party may not be required to obtain public documents on facts in official records (FBiH Zakon o upravnom postupku čl. 158 st. 4, 14)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 15 st. 2",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "dokazuje se odgovarajućim uvjerenjem o ostvarenom statusu raseljenog lica izdatim od strane gradskog odnosno općinskog organa za upravu na čijem području je to lice ostvarilo status raseljenog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 18 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "Zahtjev za pružanje besplatne pravne pomoći, uz priložene dokaze o ispunjavanju uslova propisanih ovim zakonom, podnosi se Zavodu."
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 10 st. 1 tač. b",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "državljanin Bosne i Hercegovine - povratnik, koji je prije povratka u prijeratno mjesto stanovanja imao status raseljenog lica na području Kantona"
+    },
+    {
+      "jurisdiction": "canton:Tuzlanski",
+      "rank": "law",
+      "act": "Zakon o pružanju besplatne pravne pomoći",
+      "gazette": "Službene novine Tuzlanskog kantona 17/23",
+      "article": "čl. 15 st. 1",
+      "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTK%20BR.17-20223.pdf",
+      "quote": "Status lica iz člana 14. stav (2) ovog zakona dokazuje se odgovarajućom dokumentacijom izdatom od nadležnog organa kojim je utvrđen status tog lica."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Who: the Institute and an applicant who returned to the pre-war home and had been a displaced person in the canton. Witness: the returnee, who does not hold the certificate, files a request without it; the municipal administration that recognised the status has it on record. The cantonal law names the certificate as the proof and has the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The same holds for a status of čl. 14 st. 2 (čl. 15 st. 1). The shape of BIH-1575 (certified); the law names the document, unlike BIH-4036 to 4038. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). The cantonal law (17/23) is later than the ban (61/22), which changes nothing between two legal orders. Doubts: (1) 'dokazuje se uvjerenjem' says what proves the status, and čl. 18 st. 1 who encloses it; that the Institute must require it from the applicant and may not obtain it itself is an inference. (2) An applicant who already holds the document is outside the ban. (3) That the municipal record of former displaced persons is an official record (ZUP čl. 169 st. 4) was not checked against the law on displaced persons. (4) Čl. 19 st. 2 has other bodies give their data only on the statement of means. (5) The decision is made 'shodno' ZUP (čl. 20 st. 1), which may be read as letting ZUP govern the proof too.",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}

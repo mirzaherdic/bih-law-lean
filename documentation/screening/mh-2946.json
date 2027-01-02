@@ -1,0 +1,271 @@
+{
+ "issue": "MH-2946",
+ "kind": "sweep",
+ "title": "Free legal aid in Kanton Sarajevo, Zeničko-dobojski, Tuzlanski and Zapadnohercegovački kanton: laws and rulebooks within themselves and against the FBiH procedure laws and the law on advocates",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "24f639dd535478fefecc4986e5ad5783523b7d2f3fde10769a10df078d332ae8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "961c27b9b9be7ec4787359feeea44c50917bdb94f17e6459f9e02c0c224067de",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-tuzlanski/zakon-o-pruzanju-besplatne-pravne-pomoci",
+   "fingerprint": "3f162ac9af846b1c718a31cbcb8b4e1ae90c232a9867aee5139717a1de5f323d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci",
+   "fingerprint": "a451b309f0be9278c0207b51e5ffe8eb80861279cf751009f990ce9ffd18d1cc",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zenicko-dobojski/pravilnik-o-obavljanju-uredovnih-dana-kantonalnog-zavoda-za-pravnu-pomoc",
+   "fingerprint": "2e4b9eb9c847f7df201ee986ff1e545e764d028919faf37aae455b38afbfec00",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc",
+   "fingerprint": "8d94e94469e1275a999ed3e382c95d1e1ec81384310d07cd934e7b475fbaef0d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci",
+   "fingerprint": "26b5160d87a23eb6356d75a1716e110997adcbcd7f0e324120b13361a3ca33c7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "every article and form of the seven acts",
+     "FBiH ZKP čl. 5, 53-64, 199-205",
+     "FBiH juvenile law čl. 5, 77, 115",
+     "FBiH ZPP čl. 300-312, 383-404",
+     "FBiH Zakon o advokaturi čl. 1-24, 34",
+     "FBiH ZUP čl. 1-3, 11, 12, 14, 139, 158, 160, 169, 200, 205, 216, 221-224, 227, 228, 244"
+    ],
+    "note": "Each act read whole, within itself, with its rulebooks and against the listed federal provisions. The ten leads of the issue and the pairs dropped are in the note with their reasons. Two leads on other acts (pay, party boards) are named there and were not searched.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4174",
+     "BIH-4175",
+     "BIH-4176",
+     "BIH-4178",
+     "BIH-4179",
+     "BIH-4180",
+     "BIH-4181",
+     "BIH-4182",
+     "BIH-4183",
+     "BIH-4184"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS čl. 20 st. 1, 21 st. 1, 23"
+    ],
+    "note": "Outcome of the case and change of means against the duty to return the cost: čl. 21 and 23 collide, unsettled.",
+    "evidence": [
+     "scripts/discovery/schedules/ks-zbpp-21.json",
+     "documentation/discovery/mh-394-results.json",
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "acts": [
+     "canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci"
+    ],
+    "related": [
+     "BIH-4174"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only ks-zbpp-21"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 7, 9, 11, 13 st. 2, 15, 29, 30",
+     "ZD čl. 8, 13, 15, 20, 21, 37, 38",
+     "ZR čl. 14, 28",
+     "TK čl. 8, 10, 13, 14, 16, 17, 42, 43",
+     "ŽL čl. 7a, 8, 9, 24, 25",
+     "ŽR čl. 2, 5, 7a"
+    ],
+    "note": "Lists with written exceptions, references to other laws, and grounds that rest on open terms (neopravdano vođenje postupka, zloupotreba, mogućnost plaćanja). That an opponent's means are not counted gives no outcome of its own for a schedule. Read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 13 st. 1",
+     "ZD čl. 15 st. 2",
+     "TK čl. 16 st. 1"
+    ],
+    "note": "The limit is a share of an average pay published each year, a computed value; one such limit in each law. Read by hand (BIH-4173, BIH-4177).",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "KS čl. 18, 26, 30",
+     "ZD čl. 18, 20, 30-32, 38",
+     "ZR Obrazac 2",
+     "TK čl. 20, 23, 24, 33-35, 43",
+     "ŽL čl. 8a, 9, 14, 25, 43, 44"
+    ],
+    "note": "Single time limits and years of work. The pairs with another act (eight and 15 days: form and law, canton and ZUP) lie in two acts, which a schedule does not take; read by hand.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article and form of the seven acts"
+    ],
+    "note": "Read for conditions that cannot hold together. The 30 days after the mandate is given up are oddly limited as printed (KS čl. 30, TK čl. 43, ŽL čl. 25), and TK čl. 13 st. 2 sends non-residents to a paragraph on residents, but each rule keeps cases on its sense.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "every article and form of the seven acts"
+    ],
+    "note": "Read for duties that depend on a later document or a time limit already past: the enclosures, the times for deciding and for returning the cost, the rulebooks, the forms. The statement on Obrazac 3 is a collision of two duties for applicants by status (BIH-4181), not a duty that cannot be met by anyone.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "found",
+    "provisions": [
+     "KS čl. 2, 3, 9, 13",
+     "ZD čl. 2, 4, 10, 15",
+     "TK čl. 4, 10, 16",
+     "ŽL čl. 8",
+     "ŽR čl. 2"
+    ],
+    "note": "The run lists one self-mention (besplatna pravna pomoć, ZD čl. 2: harmless) and three pairs of one term in one scope: 'korisnik' (KS čl. 3 and 9: the later says under which conditions) and 'pravo na besplatnu pravnu pomoć' (KS, ZD: the earlier article adds what the right covers), no defect. It does not list the two definitions of poor means, found by reading. TK defines poor means once.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true,
+    "findings": [
+     "BIH-4173",
+     "BIH-4177"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-zenicko-dobojski/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-tuzlanski/zakon-o-pruzanju-besplatne-pravne-pomoci corpus/canton-zenicko-dobojski/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci corpus/canton-zenicko-dobojski/pravilnik-o-obavljanju-uredovnih-dana-kantonalnog-zavoda-za-pravnu-pomoc corpus/canton-zapadnohercegovacki/zakon-o-zupanijskom-zavodu-za-pravnu-pomoc corpus/canton-zapadnohercegovacki/pravilnik-o-nacinu-i-uvjetima-pruzanja-pravne-pomoci"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 1, 11-23",
+     "ZD čl. 1, 13-21",
+     "ZR čl. 1",
+     "ZU čl. 1",
+     "TK čl. 1, 13-26",
+     "ŽL čl. 1, 7-9",
+     "ŽR čl. 1-9"
+    ],
+    "note": "Read from the scope articles: whoever has neither status nor poor means is refused, and each decision has a remedy, by the law or by ZUP. ZD čl. 21 names no remedy against the decision on payment; ZUP čl. 221 and 222 apply besides.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "KS čl. 47-49",
+     "ZD čl. 51, 52",
+     "ZR čl. 30",
+     "ZU čl. 7",
+     "TK čl. 53-56",
+     "ŽL čl. 43-46",
+     "ŽR čl. 10"
+    ],
+    "note": "One version of ZD, its rulebooks and TK; the amendments of KS and ŽL changed single articles without a clause that keeps an old text. TK čl. 54 keeps the repealed law for requests filed before, which is not compared. In each pair within a law both texts are in force today, and no collision turns on a date; the ban of ZUP čl. 158 st. 4 is of 61/22.",
+    "evidence": [
+     "documentation/leads/mh-2946-legal-aid-cantons.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas, shares of one whole or composition rules in the seven acts."
+   }
+  ]
+ }
+}

@@ -30396,6 +30396,109 @@
       "known": []
     },
     {
+      "id": "ks-zbpp-21",
+      "title": "KS Zakon o pružanju besplatne pravne pomoći čl. 20, 21, 23: whether the beneficiary returns the cost of the aid, by the outcome of the case and a change of means",
+      "module": "BihLaw.Discovery.KsZbpp21",
+      "rules": 3,
+      "features": [
+        {
+          "field": "lost",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 23"
+        },
+        {
+          "field": "changed",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 21 st. 1"
+        },
+        {
+          "field": "won",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 20 st. 1"
+        }
+      ],
+      "assignments": 8,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 21 st. 2",
+          "status": "unsupported",
+          "why": "a reference to the article on decisions, no outcome of its own"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 21 st. 1",
+                "čl. 23"
+              ],
+              "witness": {
+                "assignment": 6,
+                "features": {
+                  "lost": true,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 2,
+                "features": {
+                  "lost": false,
+                  "changed": true,
+                  "won": false
+                },
+                "point": []
+              },
+              "y_not_x": {
+                "assignment": 4,
+                "features": {
+                  "lost": true,
+                  "changed": false,
+                  "won": false
+                },
+                "point": []
+              },
+              "constraints_broken": [],
+              "duplicates": [
+                {
+                  "id": "BIH-4174",
+                  "status": "candidate",
+                  "kind": "permission_conflict",
+                  "scope": "intra_act"
+                }
+              ],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "ks-zds-50",
       "title": "Kanton Sarajevo Zakon o državnoj službi čl. 50: on which list of grounds a civil servant's unpaid leave may be granted, by its length",
       "module": "BihLaw.Discovery.KsZds50",

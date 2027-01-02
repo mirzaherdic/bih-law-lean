@@ -1,0 +1,76 @@
+{
+  "id": "BIH-4184",
+  "title": "Appeal against a decision on free legal aid in Zapadnohercegovački kanton: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days from receipt (Zakon o Županijskom zavodu za pravnu pomoć čl. 8a st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 227 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 8a st. 2",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "Protiv rješenja iz stavka (1) ovoga članka podnositelj zahtjeva ima pravo uložiti žalbu u roku od osam dana od dana prijema rješenja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o Županijskom zavodu za pravnu pomoć",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 5/08, 4/09, 20/13, 10/17, 26/24",
+      "article": "čl. 8a st. 1",
+      "url": "https://www.mpiuzzh.gov.ba/Dokumenti/ZPP/zakon-009-1.pdf",
+      "quote": "O zahtjevu za pružanje pravne pomoći odlučuje posebnim rješenjem ravnatelj Zavoda, bez odgađanja, a najkasnije u roku od 15 dana od dana podnošenja zahtjeva."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 1",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Po ovom zakonu dužni su postupati organi uprave Federacije Bosne i Hercegovine … i organi uprave kantona, kao i gradske i općinske službe za upravu i drugi organi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 1 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 222 st. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2946-legal-aid-cantons.md. Addressee: the Ministry of Justice and Administration, which decides whether an appeal is in time (čl. 8a st. 3). Witness: a refusal is delivered on day 0 and the applicant appeals on day 10: late under the cantonal law, in time under ZUP. The Institute is an independent cantonal administrative organisation (čl. 2) and decides by 'rješenje'. Priority: the open question of BIH-0381 and BIH-0396 (read the latter's explanation): ZUP čl. 227 st. 1 gives way where 'zakonom' another period is set, and whether a cantonal law is such a law is not settled. Against: čl. 2 (only a special federal law may depart) and čl. 1 st. 2. For: čl. 222 st. 2. By docs/method/conflicts.md, 'Another appeal period in a cantonal law', such a pair stays a candidate without `lean` until a judgment or a lawyer's reading decides it: no certify issue is filed. MH-1040 had read this pair as settled by the clause of ZUP; MH-2662 later held that the clause leaves the question open, so it is recorded with the other laws of its kind.",
+  "status": "candidate",
+  "found_in": "MH-2946",
+  "found_at": "2027-01-02"
+}
