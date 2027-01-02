@@ -1,4 +1,4 @@
-"""The `notes` of the acts fbih_health_workers.py ingests (MH-3091)."""
+"""The `notes` of the acts fbih_health_workers.py ingests (MH-3091, MH-3329)."""
 LISTS = ("the act lists of Službene novine FBiH 2010–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI "
          "--match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN; read 2026-12-29, MH-3091; issues whose page lists no act and whose "
          "PDF was not conclusive are not covered: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005). The lists give titles only, so a change "
@@ -64,4 +64,18 @@ CONSENT = [
     "Amendments: none found in " + LISTS,
     "Kept as printed: 'mogućnošću' (čl. 6, second dash), 'pravima iz zdravstvenog osiguranja' (čl. 6, last dash). Čl. 5 st. 1 is joined over a "
     "column break.",
+]
+COUNCIL = [
+    "Rulebook of the federal minister of health, 01-37-3695/13 of 4. 7. 2013, Službene novine Federacije BiH 55/13 of 17. 7. 2013, in force on the "
+    "eighth day after publication (čl. 14), 25. 7. 2013. Made under čl. 20 st. 3 of the Zakon o pravima, obavezama i odgovornostima pacijenata "
+    "(40/10). It ended the application of the rulebook of the same title 41/99 (čl. 13), which was not looked for.",
+    "Text: gazette pp. 29–30 posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba, node 7640), with a Unicode text layer "
+    "(scripts/corpus/fbih_health_workers.py): the Bosnian text, whole. The pages hold the Serbian text from the end of čl. 7 on; the script "
+    "checks that its čl. 8–14 have the same paragraphs, list items and numbers. The Croatian text (p. 28 or before) is not in the file.",
+    "Amendments: none found in the act lists of Službene novine FBiH 2013–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih "
+    "--match KONZILIJ --match LIJEČNI --match LJEKAR --match PACIJEN; read 2027-01-02, MH-3329; "
+    "issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). The lists give titles only, so a change inside another act would not show.",
+    "The titles '1. Redovni postupak' and '2. Hitni postupak' are in `section`; dashes are cited as 'alineja'. Čl. 6 st. 2 is joined over a "
+    "page break. Kept as printed: 'tim doktora … koji čine pored ordinirajućeg doktora, još najmanje tri doktora - specijalisti' (čl. 2; a dash inside "
+    "the sentence, no list item), 'Šef odjela, odnosno glavni dežurni doktor odmah … pozivaju' (čl. 7 st. 2).",
 ]

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the FBiH laws on patients' rights (40/10), on doctors (56/13) and on nursing and midwifery (43/13), and the rulebook on
-consent forms (95/13), Službene novine FBiH (MH-3091).
+"""Ingests the FBiH laws on patients' rights (40/10), on doctors (56/13) and on nursing and midwifery (43/13), the rulebook on
+consent forms (95/13) (MH-3091) and the rulebook on the medical consilium (55/13; MH-3329), Službene novine FBiH.
 
   python3 scripts/corpus/fbih_health_workers.py [--offline] [--dump] [--only SLUG]
 
@@ -9,6 +9,7 @@ consent forms (95/13), Službene novine FBiH (MH-3091).
 - 40/10: the Bosnian text of the whole gazette issue, whose text layer loses word spaces, with the spaces of a retyped copy; the two
   must agree letter for letter apart from list dashes (as fbih_pharmacy.py, from the same issue).
 - 95/13: gazette pages of the Ministry of Health of Kanton Sarajevo; its two forms are pictures, transcribed by hand.
+- 55/13: gazette pages 29-30, same ministry: the Bosnian text whole, compared with the Serbian one, which the pages hold from čl. 8.
 
 Python 3 standard library and the vendored pypdf.
 """
@@ -28,7 +29,7 @@ import pdf_text  # noqa: E402
 import yu_font  # noqa: E402
 from fbih_forests import fetch  # noqa: E402
 from fbih_health_records import logical, shape, split  # noqa: E402
-from fbih_health_workers_notes import CONSENT, DOCTORS, NURSES, PATIENTS  # noqa: E402
+from fbih_health_workers_notes import CONSENT, COUNCIL, DOCTORS, NURSES, PATIENTS  # noqa: E402
 from fbih_pharmacy_rulebooks import dump, fix_once  # noqa: E402
 from fetch_act import ARTICLE, ROOT, check_sequence, count_articles  # noqa: E402
 
@@ -52,6 +53,10 @@ ACTS = {
         "title": "Pravilnik o obrascu saglasnosti, odnosno pristanka pacijenta na predloženu medicinsku mjeru, te obrascu izjave o odbijanju "
                  "pojedine medicinske mjere", "issue": "95/13", "date": "2013-11-29", "articles": 9, "notes": CONSENT, "rank": "bylaw",
         "files": {"95-13.pdf": KS + "PRISTANAK%2520PAC%252095-13.pdf"}},
+    "pravilnik-o-postupku-i-nacinu-rada-lijecnickog-konzilija": {
+        "title": "Pravilnik o postupku i načinu rada liječničkog konzilija", "issue": "55/13", "date": "2013-07-17", "articles": 14,
+        "notes": COUNCIL, "rank": "bylaw", "source_issue": "MH-3329",
+        "files": {"55-13.pdf": KS + "lijecnicki%2520konzilij%252055-13.pdf"}},
 }
 # Lines as pdf_text gives them, set back to the page's (old, new); each must occur exactly once in the text of its version.
 FIXES = {
@@ -179,6 +184,30 @@ def consent(raw: bytes) -> list[dict]:
     return articles
 
 
+def council(raw: bytes) -> list[dict]:
+    text = "\n".join(pdf_text.pdf_lines(raw, ARTICLE))
+
+    def version(first: str, last: str, fixes=()) -> list[dict]:
+        start = text.index(first) + 1
+        return split(logical(re.sub(r"(?m)^([IVX]+) - (?=\S)", r"\1. ", fix_once(text[start:text.index(last, start)], list(fixes))).split("\n")))
+
+    # the running header of p. 30 stands inside čl. 6 st. 2; the two numbered titles would be read as list items
+    articles = version("\nI - OPĆE ODREDBE\nČlan 1.", "\nBroj 01-37-3695/13", [
+        (" Broj 55 - Stranica 30 SLUŽBENE NOVINE FEDERACIJE BiH Srijeda, 17. 7. 2013.\n", " "),
+        ("\n1. Redovni postupak\n", "\n"), ("\n2. Hitni postupak\n", "\n")])
+    serbian = version("\nЧлан 8.\n", "\nБрој 01-37-3695/13")
+    for a, b in zip(articles[7:], serbian, strict=True):
+        if a["article"] != b["article"] or shape(a) != shape(b):
+            raise SystemExit(f"55/13 {a['article']}: {shape(a)} / {shape(b)}")
+    out = []
+    for a in articles:
+        n = int(a["article"][4:])
+        section = "1. Redovni postupak" if n in (4, 5) else "2. Hitni postupak" if n in (6, 7, 8) else ""
+        out.append({"article": a["article"], "part": re.sub(r"^([IVX]+)\. ", r"\1 - ", a["part"]), **({"section": section} if section else {}),
+                    "paragraphs": a["paragraphs"]})
+    return out
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--offline", action="store_true", help="read the PDFs in raw/ instead of downloading them")
@@ -197,7 +226,8 @@ def main() -> int:
                 path.write_bytes(fetch(url)[0])
             raws.append(path.read_bytes())
         law = act.get("rank", "law") == "law"
-        articles = patients(*raws) if len(raws) == 2 else ministry(raws[0], act["issue"]) if law else consent(raws[0])
+        articles = patients(*raws) if len(raws) == 2 else ministry(raws[0], act["issue"]) if law else (
+            council if act["issue"] == "55/13" else consent)(raws[0])
         if args.dump:
             dump([{"part": "", **a} for a in articles])
             continue
@@ -212,7 +242,7 @@ def main() -> int:
             "consolidated": False, "articles": count_articles(articles), **({"paragraphs_by_position": True} if law else {}),
             "notes": act["notes"],
             "published": {"issue": act["issue"], "date": act["date"],
-                          "source": f"act list of Službene novine FBiH {act['issue']} on sluzbenilist.ba (gazette_toc.py, MH-3091)"},
+                          "source": f"act list of Službene novine FBiH {act['issue']} on sluzbenilist.ba (gazette_toc.py, {act.get('source_issue', 'MH-3091')})"},
         }
         (folder / "articles.jsonl").write_text("".join(json.dumps(a, ensure_ascii=False) + "\n" for a in articles), encoding="utf8")
         path.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf8")

@@ -196,6 +196,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Medicines, accreditation, tobacco, financial consolidation (MH-3093) | `notes/fbih--health.md` |
 | Law on protection from infectious diseases (MH-3106) | `notes/fbih--health.md` |
 | Law on patients' rights and rulebook on the consent forms (MH-3325) | `notes/fbih--health.md` |
+| Rulebook on the medical consilium (MH-3329) | `notes/fbih--health.md` |
 | Laws on doctors and on nursing and midwifery (MH-3326) | `notes/fbih--health.md` |
 | Zakon o stečaju and Zakon o likvidacionom postupku: norms (MH-2321) | `notes/fbih--insolvency.md` |
 | The four bankruptcy and liquidation laws of FBiH and Brčko: candidate search (MH-2351) | `notes/fbih--insolvency.md` |

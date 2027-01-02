@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3329 · FBiH rulebook on the medical consilium (55/13) ingested and extracted: 14 articles, 34 norms, no unread unit, no lint entry; its candidate search goes with MH-3327
 - 2027-01-02 · MH-3321 · Extracted the norms of the state rulebooks on the marketing authorisation of medicines 75/11 (289 norms, 79 articles) and on their classification 50/25 (53 norms, 16 articles and Aneks I); every paragraph and list item linked; conventions, notes and leads for the search MH-3324.
 - 2027-01-02 · MH-3309 · Ingested 20 West Herzegovina bylaws on social protection and veterans: the base decision (8/08 with seven amendments), the care-home rulebook 12/09 with its staffing standards, six veterans' rulebooks and twelve coefficient decisions. 1/26 is still closed to guests, and no health insurance rulebook under čl. 20 st. (2) was found. Follow-ups MH-3796 to MH-3799.
 - 2027-01-02 · MH-3276 · Una-Sana social protection law and veterans' supplementary-rights law searched with all techniques: 20 candidates, BIH-4285 to BIH-4304, filed for certification as MH-3737 to MH-3740

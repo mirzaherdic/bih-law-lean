@@ -284,6 +284,18 @@ Acts: `fbih/zakon-o-pravima-obavezama-i-odgovornostima-pacijenata` (40/10), `fbi
   - Mental disorders: 37/01 čl. 8 st. 1 asks for written consent to every medical procedure, čl. 18 st. 1 here lets it be oral (čl. 22 st. 3 applies 37/01 accordingly).
   - The notice of rulebook čl. 6 leaves out the discharge letter of čl. 11 item 10 of the law.
 
+## Rulebook on the medical consilium (MH-3329)
+
+Act: `fbih/pravilnik-o-postupku-i-nacinu-rada-lijecnickog-konzilija` (55/13), 14 articles, 34 norms by `scripts/corpus/fbih_medical_council_norms.py` (rerun it after a rebuild)
+
+- **Addressees.** Those of MH-125, and `council of doctors (liječnički konzilij)`. The passive provisions čl. 5 st. 3, 6 st. 1, 7 st. 3, 8, 10 st. 3 and 11 name no body: a condition says so, and where the addressee comes from a neighbouring provision, which one.
+- **Leads, not findings** (search: with the patients' law, MH-3327).
+  - Čl. 12 puts the costs on the applicant when the request is 'neosnovan'. No provision says who decides that, and čl. 5 st. 2 knows only a decision forming the council.
+  - Čl. 6 st. 2 takes emergency medical aid out of the 'hitna medicinska mjera' that needs a council; čl. 20 st. 2 of the law asks for the council's finding for any such measure in an institution when no representative can be reached, and st. 1 none where delay harms.
+  - Čl. 4 st. 1 lets the regular procedure start also for an unclear diagnosis; the patient can use it only when dissatisfied with the outcome (st. 3).
+  - Čl. 11 has parents or guardians informed in all urgent cases, also of an adult patient; čl. 28 st. 4 of the law releases from secrecy only with the patient's consent or under the procedure laws.
+  - Zakon o liječništvu čl. 36 st. 3 lets a doctor propose a council, st. 4 lets the doctors called refuse; čl. 9 here obliges the council to examine at once.
+
 ## Laws on doctors and on nursing and midwifery (MH-3326)
 
 Acts: `fbih/zakon-o-lijecnistvu` (56/13, 69 articles, 198 norms), `fbih/zakon-o-sestrinstvu-i-primaljstvu` (43/13, 53 articles, 163 norms)

@@ -62,9 +62,18 @@ Part of `corpus/sources/fbih.md`, which names the other parts; moved here word f
   same issue); `https://mz.ks.gov.ba/node/7620` has pages of 43/13, not needed. The Ministry's pages of the three laws link nothing but the law.
 - **Amendments**: none in the act lists 2010–2026 (`gazette_toc.py --gazette fbih --match PACIJEN --match LIJEČNI --match LJEKAR --match SESTRIN --match PRIMALJ --match PRISTAN`;
   the six usual issues not conclusive). Four ranges of years in parallel over a full cache take under two minutes.
-- **Bylaws of these laws seen there**: 55/13 (17. 7. 2013), the rulebook on the medical consilium (patients' law čl. 20 st. 3), posted at `https://mz.ks.gov.ba/node/7640`, not ingested (MH-3329);
+- **Bylaws of these laws seen there**: 55/13 (17. 7. 2013), the rulebook on the medical consilium (patients' law čl. 20 st. 3): ingested in MH-3329 (next section);
   11/20, consent forms for assisted reproduction (law 59/18); 15/26, two rulebooks of the chambers of doctors (MH-3095). No rulebook on the tasks of nurses and midwives (43/13 čl. 11 st. 6,
   čl. 51), on their further training (čl. 28 st. 4) or on their documentation (čl. 42 st. 3) shows under these words.
+
+## FBiH rulebook on the medical consilium (MH-3329)
+
+`corpus/fbih/pravilnik-o-postupku-i-nacinu-rada-lijecnickog-konzilija` (55/13 of 17. 7. 2013), built by `scripts/corpus/fbih_health_workers.py`. Probed on 2027-01-02.
+
+- **Text**: `https://mz.ks.gov.ba/node/7640`, file `https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/lijecnicki%2520konzilij%252055-13.pdf` (the `%25` is part of the name), SHA-256 `c318896e41d6…`: gazette pp. 29–30, Unicode
+  text layer. The Bosnian text is whole; the Serbian one starts at the end of čl. 7 (čl. 8–14 compared); the Croatian one is not in the file. The same pages hold a rulebook amending the one on specialisations (6/11), not used.
+- **Amendments**: none found in the act lists of Službene novine FBiH 2013–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match KONZILIJ --match LIJEČNI --match LJEKAR --match PACIJEN; read 2027-01-02, MH-3329; issues 2018/090, 2019/059, 061, 2022/004, 005 not conclusive). A full cache of the lists, with the year list of 2026 read anew, takes under two minutes.
+- **Not looked for**: the rulebook it replaced, 41/99 (act lists before 2001 are not free).
 
 ## FBiH bylaws on public health (MH-3094)
 
