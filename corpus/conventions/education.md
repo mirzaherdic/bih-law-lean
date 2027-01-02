@@ -8,7 +8,8 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/conventions/education--cantons-hnk-zzh-sbk-k10.md`: cantonal acts of Hercegovačko-neretvanski and Srednjobosanski kanton (Zapadnohercegovački kanton and Kanton 10, still in the file's name: the next part).
 `corpus/conventions/education--cantons-zzh-k10.md`: cantonal acts of Zapadnohercegovački kanton and Kanton 10.
 `corpus/conventions/education--cantons-ks-tk.md`: cantonal laws of Kanton Sarajevo and Tuzlanski kanton.
-`corpus/conventions/education--cantons-zdk-bpk-usk-zp.md`: cantonal laws of Zeničko-dobojski, Bosansko-podrinjski and Unsko-sanski kanton and Županija Posavska.
+`corpus/conventions/education--cantons-zdk-bpk-usk-zp.md`: cantonal laws of Bosansko-podrinjski and Unsko-sanski kanton and Županija Posavska (Zeničko-dobojski kanton, still in the file's name: the next part).
+`corpus/conventions/education--cantons-zdk.md`: cantonal laws, bylaws and standards of Zeničko-dobojski kanton.
 
 - Education laws (MH-144) use these addressees where they fit: `school` (škola; the kind follows where the text names
   one: `school (primary; osnovna škola)`, `school (secondary)`, `school (vocational; stručna škola)`, `school (music)`,

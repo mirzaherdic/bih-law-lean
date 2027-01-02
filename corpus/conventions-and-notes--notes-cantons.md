@@ -229,4 +229,5 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Free legal aid (MH-2945) | `notes/canton-zenicko-dobojski.md` |
 | Excursions and activities outside school, primary and secondary (MH-3569) | `notes/canton-zenicko-dobojski--education.md` |
 | Matura, modular assessment and recognition of certificates: norms (MH-3567) | `notes/canton-zenicko-dobojski--education.md` |
+| Documentation and records of schools and pupils' residences (MH-3568) | `notes/canton-zenicko-dobojski--education.md` |
 | Social protection; supplementary rights of veterans (MH-3283) | `notes/canton-zenicko-dobojski--social-protection.md` |

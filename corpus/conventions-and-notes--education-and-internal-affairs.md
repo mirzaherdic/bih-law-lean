@@ -52,16 +52,18 @@ Every block of the conventions for education, internal affairs, police and the c
 | The Tuzlanski kanton rulebooks on hiring in schools and on breaches of duty in secondary schools (MH-3560 …) | `conventions/education--cantons-ks-tk.md` |
 | The Tuzlanski kanton acts on recognition, cooperatives, the professional examination and the assessment of staff (MH-3559 …) | `conventions/education--cantons-ks-tk.md` |
 | The Tuzlanski kanton acts on school directors and school boards (MH-3561 …) | `conventions/education--cantons-ks-tk.md` |
+| Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk.md` |
+| Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk.md` |
+| Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition (MH-3567: 11/26; 9/20; 6/17; two of 5/21; 7/19; text in scripts/corpus/zdk_school_examinations_norms.txt) | `conventions/education--cantons-zdk.md` |
+| The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk.md` |
+| Zeničko-dobojski kanton rulebooks on excursions and activities outside school, primary and secondary (MH-3569: both 16/26; text in scripts/corpus/zdk_excursions_norms.txt) | `conventions/education--cantons-zdk.md` |
+| Zeničko-dobojski kanton rulebooks on school documentation and records (MH-3568: 11/18; 5/19 with 15/19, 15/20; text in scripts/corpus/zdk_school_documentation_norms.txt) | `conventions/education--cantons-zdk.md` |
+| Pedagogical standards of primary and secondary schools of Zeničko-dobojski kanton and the criteria for hiring school staff (MH-3571 …) | `conventions/education--cantons-zdk.md` |
 | Cantonal education laws (MH-148, the Unsko-sanski kanton laws on primary, secondary and higher education) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | The Unsko-sanski kanton law on student standard and rulebook on pupils' homes (MH-3563: 8/18 with 19/25; 3/18; text in scripts/corpus/usk_student_standard_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal pedagogical standards (MH-435, the USK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Županija Posavska (MH-157 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Županija Posavska laws on education inspection, recognition, textbooks and research, and the textbook standard (MH-3525 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| Cantonal education laws of Zeničko-dobojski kanton (MH-175 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| Cantonal preschool, adult education and research laws of Zeničko-dobojski kanton (MH-744 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| Zeničko-dobojski kanton rulebooks on matura, modular assessment and recognition (MH-3567: 11/26; 9/20; 6/17; two of 5/21; 7/19; text in scripts/corpus/zdk_school_examinations_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| The Zeničko-dobojski kanton University law (MH-745: Zakon o Javnoj ustanovi Univerzitet u Zenici, 1/18 – prečišćeni tekst with 10/18, 13/21 and 12/26; Bosnian, Latin) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| Zeničko-dobojski kanton rulebooks on excursions and activities outside school, primary and secondary (MH-3569: both 16/26; text in scripts/corpus/zdk_excursions_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Bosansko-podrinjski kanton Goražde (MH-184 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal preschool and adult education laws of Bosansko-podrinjski kanton Goražde (MH-759 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Standards of Bosansko-podrinjski kanton for secondary and higher education (MH-3183 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
@@ -69,7 +71,6 @@ Every block of the conventions for education, internal affairs, police and the c
 | Pedagogical standards for primary education of Bosansko-podrinjski kanton Goražde (MH-3182: 10/23 with 7/24 to 10/26; text in scripts/corpus/bpk_primary_standards_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Rulebooks of Unsko-sanski kanton on surplus staff and hiring in schools (MH-3564: 13/19 with 16/20 and 15/24; 29/21; 22/20; text in scripts/corpus/usk_school_staff_norms.txt) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Županija Posavska rulebooks on school staff (MH-3557 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
-| Pedagogical standards of primary and secondary schools of Zeničko-dobojski kanton and the criteria for hiring school staff (MH-3571 …) | `conventions/education--cantons-zdk-bpk-usk-zp.md` |
 | Cantonal education laws of Županija Zapadnohercegovačka / Zapadnohercegovački kanton (MH-211 …) | `conventions/education--cantons-zzh-k10.md` |
 | The Zapadnohercegovački kanton rulebooks on adult and higher education (MH-3504; 1/18, 23/17 (two), 15/12, 2/13, 6/13, 10/14, 14/09; text in scripts/corpus/zzh_adult_higher_education_norms.txt) | `conventions/education--cantons-zzh-k10.md` |
 | Cantonal preschool, adult education, recognition and education inspection laws of Zapadnohercegovački kanton (MH-795 …) | `conventions/education--cantons-zzh-k10.md` |

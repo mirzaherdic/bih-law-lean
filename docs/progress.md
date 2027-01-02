@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3568 · Extracted the norms of the two Zeničko-dobojski kanton rulebooks on school documentation and records (primary 11/18: 196 norms; secondary and pupils' residences 5/19, 15/19, 15/20: 291 norms), every paragraph and item read; leads recorded, candidate search filed
 - 2027-01-02 · MH-2011 · State animal welfare law within itself: BIH-2844 (ritual slaughter in a slaughterhouse) and BIH-2845 (two fines on a legal person that keeps an animal) proved once; BIH-2846 and BIH-2847 (who prescribes transport and zoo conditions) rejected with theorems
 - 2027-01-02 · MH-1987 · Weapons laws of Tuzlanski and Unsko-sanski kanton within themselves: BIH-2783 (one weapon in two categories), 2784, 2785, 2786 (two fine ranges for one omission) proved once in Lean, with the readings that would settle each as controls
 - 2027-01-02 · MH-2008 · FBiH nature protection law against the hunting and fishing laws, fines: BIH-2839, 2840, 2841, 2843 rejected (settled by lex posterior, proved with the readings not taken as controls); rule added to docs/method/conflicts--fines-and-penalties.md; no cross-check to file, this branch of work ends

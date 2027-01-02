@@ -25,3 +25,15 @@ from its `.txt` file; run it again after a rebuild. The forms (OŠN/E, SŠN/E) a
   foreign citizens and stateless persons. The norm takes the first reading and says so.
 - **Secondary school documents.** Čl. 3 st. (1) gives the nostrification of completed secondary education to the Federal Ministry; the canton's Ministry only
   does the equivalence of single grades (čl. 4).
+
+## Documentation and records of schools and pupils' residences (MH-3568)
+
+Acts: `canton-zenicko-dobojski/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-u-osnovnoj-skoli` (11/18; 196 norms) and
+`canton-zenicko-dobojski/pravilnik-o-sadrzaju-i-nacinu-vodjenja-dokumentacije-i-evidencije-u-srednjoj-skoli-i-domu-ucenika` (5/19, 15/19, 15/20; 291 norms). Every paragraph and item read; the forms (OŠ1 to OŠ27, SŠ 1 to SŠ 51) are not in the corpus.
+
+- **Citing.** Primary: no čl. 41; in čl. 5 the lines printed 'r)' and 's)' only complete items h) and i), their norms say so. Secondary: čl. 4 items aa) to jj) are further norms on `čl. 4 st. 1`; the second '(2)' of čl. 53 (cards kept four years) is
+  cited `čl. 53`, and 'prethodni stav' in its st. (3) means that paragraph.
+- **Printed slips, kept**: secondary čl. 32 and 33 st. (2) 'nastavničkog vijeća' (the councils of parents and of pupils); čl. 45 and 46 st. (1) 'popravni ispit' in the application for the matura; čl. 48 st. (1) 'maturski ispit' for the final examination.
+- **Amendments** touch only secondary čl. 65 st. (3) (15/19) and st. (4) and (5) (15/20, which exchanges forms SŠ 44 and SŠ 45).
+- **Who keeps.** Most entries are in the passive; the norm names the school, or the person a neighbouring paragraph names, and a condition says so.
+- Leads, not findings: `documentation/leads/mh-3568-zdk-school-documentation.md`.
