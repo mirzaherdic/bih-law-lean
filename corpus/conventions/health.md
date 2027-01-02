@@ -100,3 +100,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 - The FBiH rulebook on leasing the capacities of health care institutions (MH-1508, 28/12) adds `lessee (zakupac)`, `health care institution
   (lessor; zakupodavac)` and `Commission for selecting the most favourable bidder (Komisija)`; a contract both sides must conclude has both as
   addressee. Dash items are norms on their paragraph ("(item k) …"). An amount printed 'do najmanje 50.000 KM' is `amount_km_max` with a condition quoting it.
+
+- The RS laws on pharmacy and on health chambers (MH-3362) add `health worker (pharmacist; magistar farmacije)`, `health worker (pharmacy technician; farmaceutski tehničar)`, `health worker (pharmacy
+  worker; apotekarski radnik)` where both are meant, `pharmaceutical inspector (farmaceutski inspektor)`, `specialised shop`, `galenic laboratory`, and for the Chambers' bodies `chamber (assembly; …)`, `chamber
+  (executive board; …)`, `chamber (court of honour; …)`, `chamber member (član Komore)`. Items in Cyrillic letters and dash items are norms on their paragraph ("(item а) …", "(item 3) …"). Further keys: `hours_per_day_min`,
+  `hours_per_week_max`, `period_months_min`. Inspectors' measures 'ovlašćen je i dužan' are obligations.

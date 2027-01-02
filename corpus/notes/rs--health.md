@@ -22,13 +22,24 @@ Act: `rs/zakon-o-zastiti-mentalnog-zdravlja` (67/20, no amendment); all 68 artic
 
 ## Pharmacy, health documentation and health chambers (MH-3097)
 
-Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` (57/22), `rs/zakon-o-zdravstvenim-komorama` (35/03). Ingested, no norms.
+Acts: `rs/zakon-o-apotekarskoj-djelatnosti` (119/08, 1/12, 33/14, 90/23), `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` (57/22), `rs/zakon-o-zdravstvenim-komorama` (35/03). All articles of the pharmacy and the chambers law extracted in MH-3362 (220 and 71 norms); the documentation law has no norms yet (MH-3363).
 
 - **Bachelor pharmacists (180 ECTS)** were added by 1/12 and removed by 33/14; the text has no trace of them. čl. 21а, 33, 34 and 35 are deleted.
 - **Penalties of the pharmacy law** (čl. 49 to 52) were rewritten by 90/23; the numbers of items there follow the relettering.
 - **Wrong references as printed** are in each `meta.json`; two are linted: pharmacy čl. 51 (čl. 17 st. 3) and documentation čl. 55 (čl. 29 st. 4).
 - **Chambers law**: unnumbered paragraphs, counted by position; dash lists.
 - **Medicines and narcotic drugs**: `corpus/sources/rs--health-professions.md` says which RS laws may not be cited.
+- **Norms** of the pharmacy and the chambers law are written by `scripts/corpus/rs_pharmacy_chambers_norms.py`: edit its `.txt`, not `norms.jsonl`.
+- **Leads seen while reading in MH-3362, not findings; not searched** (the search is MH-3364).
+  - Pharmacy čl. 5 st. 1 has medicines issued with and without a prescription; čl. 31 (90/23) has medicines issued in a pharmacy on a prescription, order or issue slip, with no word on those sold without one.
+  - Čl. 2 item в) ties the issue slip to the hospital pharmacy and the pharmacy of a dom zdravlja; čl. 31 names also other health care institutions.
+  - Not displaying the working hours (čl. 29 st. 2) is fined twice: čl. 49 st. 1 item ж) cites st. 1, 2 and 3 (5,000 to 20,000 KM), čl. 50 st. 1 item г) st. 2 (2,000 to 5,000 KM). Item ж) speaks of not keeping to the hours, so its citation of st. 2 may mean only how they are set.
+  - Čl. 50 st. 2 fines the head of a pharmacy also for item б), one head in several pharmacies; čl. 51 st. 1 item б) fines the pharmacist for the same, citing a st. 3 that čl. 17 does not have. Both ranges are 1,000 to 3,000 KM.
+  - Čl. 23 st. 1 item д) asks for citizenship of BiH and RS; st. 2 lets foreign nationals work under this and other laws.
+  - Čl. 16 st. 2 places the control laboratory within the galenic laboratory; čl. 15 st. 1 lists it as an organisational unit of the pharmacy.
+  - No fine for a breach of čl. 30 (duty or stand-by), 40 (waste procedures) or 47 (duties towards the inspector).
+  - Chambers čl. 1 st. 3 obliges 'health workers' to join on entering employment; čl. 6 names only doctors of medicine, doctors of dentistry and graduate pharmacists.
+  - Chambers čl. 8 st. 1 renews the licence every fifth year by a check of knowledge; st. 4 holds the check only for members without continuous education. Čl. 5 item 8 has the Chambers set the prices of health services with the Fund: compare the insurance law.
 
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 
