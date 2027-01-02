@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3409 · Norms of the three conventions on money laundering and the financing of terrorism: UN 1999 (112), Council of Europe 141 (175) and 198 (297), every unit read; each duty says whether it binds the legislator, the authorities or only the relations between parties; further departures of the print from the English texts recorded in meta.json. Next: MH-3410
 - 2027-01-02 · MH-3465 · Norms of eight RS bylaws on primary schools and adult education (director, school board, hiring, excursions; choice of the organiser, examinations, Register, public documents): 503 norms, every paragraph and item linked; candidate search filed
 - 2027-01-02 · MH-3397 · Ingested 10 health insurance bylaws of Posavina Canton (co-payment with its price list of about 1,530 rows, refund, referral, sick pay, devices, rehabilitation, pharmacies, free choice of doctor, ambulance transport), four with later acts applied (82 edits); survey of MH-3105 corrected; 6 lint entries; follow-ups MH-3631 (norms), MH-3632 (candidates), MH-3633 (rest of the survey)
 - 2027-01-02 · MH-3401 · Ingested 16 Tuzla Canton health insurance bylaws (rehabilitation with its list of indications, transport, co-financing, care abroad, CT/MR, eye tests, mammography, papa test, control, medical commission, medicines decree, own insurance, electronic card, statute) in the version in force; norms MH-3636, MH-3637, search MH-3638.

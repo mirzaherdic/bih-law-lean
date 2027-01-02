@@ -10,6 +10,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Banking and AML bylaws (MH-120) | `conventions/banking.md` |
 | The Banking Agency's decision on exchange offices (MH-1877) | `conventions/banking.md` |
 | The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882) | `conventions/banking.md` |
+| Treaties on money laundering and the financing of terrorism (MH-3409: UN 1999, Council of Europe 141 and 198; written in scripts/corpus/aml_treaties_norms.txt) | `conventions/banking.md` |
 | The Banking Agency's acts on customers (FBiH, MH-3416) | `conventions/banking.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |

@@ -22,6 +22,8 @@ The database is `https://verdragenbank.overheid.nl/en/Treaty/Details/<number>_p`
 **The Aneks of 198 was amended** on 22 October 2014, in force on 25 October 2015 for all parties (`https://zoek.officielebekendmakingen.nl/trb-2016-5.html`, with the
 English and French text). The gazette text is the one of 2005; no Bosnian text of the amendment was seen in the act lists. The act's `meta.json` lists the changes.
 
+Norms: MH-3409 (`corpus/notes/state--money-laundering.md`), which also read the English texts.
+
 **Not settled: reservations of BiH to 198** (čl. 53). The Dutch database lists only the declaration on the central authority. Extracts a search engine gave of reports of the
 Conference of the Parties (C198-COP) point to declarations of BiH, but rm.coe.int refused the requests (403), and the treaty office of the Council of Europe refuses automated requests.
 
