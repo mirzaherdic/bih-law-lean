@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3245 · Ingested the 17 FBiH rulebooks on voluntary pension funds (97/17, 304 articles) from the Securities Commission's own texts; no amendment found to 101/26. Norms: MH-3729 to MH-3732; search: MH-3733.
 - 2027-01-02 · MH-3253 · Norms of the RS law on support for the unemployed parent of four or more children (63) and of four child protection rulebooks (91) extracted; every paragraph and item read; search is MH-3254
 - 2027-01-02 · MH-3206 · Ingested 21 bylaws of Zeničko-dobojski kanton on adult, higher and preschool education (norms: MH-3718 to MH-3722).
 - 2027-01-02 · MH-3244 · Extracted the norms of the FBiH law on voluntary pension funds (104/16): 874 norms on all 129 articles, every paragraph and item linked; conventions, notes and leads for the candidate search (MH-3249)
