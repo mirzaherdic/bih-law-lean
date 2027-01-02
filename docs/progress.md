@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2270 · Cross-check of BIH-2420 and BIH-2421 (BPK police pay: seniority rate 0,6% against 0,5%, floor 50% against 70%): both proved twice, both stay candidates on the open term 'usklađen' (FBiH 45/10 čl. 31 st. 1)
 - 2027-01-02 · MH-2269 · Cross-check certifies BIH-2419, 2422, 2423, 2424 and 2432 (police pay decree of Bosansko-podrinjski kanton against the cantonal and federal law, and within itself)
 - 2027-01-02 · MH-2267 · Cross-check: BIH-2416 certified; BIH-2412, 2413 and 2415 proved twice, stay candidates (open readings of 45/10 čl. 31, 33 and of USK police law čl. 97 st. 2)
 - 2027-01-02 · MH-2239 · Srednjobosanski kanton police collective agreement against the police pay law: BIH-3238, 3240, 3244 and 3245 proved once in Lean (3240 if the late extension counts as a new agreement); cross-check filed

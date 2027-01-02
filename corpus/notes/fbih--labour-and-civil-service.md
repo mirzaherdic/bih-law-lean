@@ -101,7 +101,8 @@ Acts: `fbih/zakon-o-placama-i-naknadama-policijskih-sluzbenika-federacije-bosne-
     ujednačen način za sve policijske službenike Federacije Bosne i Hercegovine i kantona'. Of čl. 34: the cantonal government sets amount and manner.
   - Reading: the first two passages favour 'only the elements bind'. But the Court never speaks of a rate, floor or ceiling, and upholds čl. 33 with its figures (90%, 80%)
     under the same description. This is an inference, not a holding: a finding that rests on 'usklađen' (BIH-1310, 1410, 1432, 1542, 1742 and their twins) stays a
-    candidate on that open term; do not certify or reject it on U-36/11 alone.
+    candidate on that open term; do not certify or reject it on U-36/11 alone. So too BIH-2420 and 2421 (MH-2270, proved twice). A higher
+    cantonal rate no longer collides if the federal figure is a minimum; a lower floor that the canton orders to be paid still does.
   - Later decisions on čl. 31–35: none in the operative parts of the Court's decisions MH-1152 and MH-1480 list (to October 2026), nor by a web search; the judgments
     in `documentation/maintenance/mh-1152-not-read.tsv` stay unread.
 - **The base (čl. 8)** is an amount: the lowest agreed net hourly wage times the month's working hours. 'Obračun plaće iz člana 8.' in the
