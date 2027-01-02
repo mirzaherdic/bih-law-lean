@@ -1,0 +1,73 @@
+[
+ {
+  "op": "replace",
+  "by": "16/21 čl. 1",
+  "article": "čl. 13",
+  "paragraph": 1,
+  "old": "60 dana",
+  "new": "90 dana"
+ },
+ {
+  "op": "insert_article",
+  "by": "16/21 čl. 2",
+  "added": "Stupanjem na snagu ovog Pravilnika stavlja se van snage Pravilnik o sudjelovanju i načinu plaćanja korisnika i drugih obveznika uzdržavanja u troškovima smještaja izvan vlastite obitelji («Narodne novine Županije Posavske», broj:7/04 i 2/12)",
+  "after": "čl. 14",
+  "article": {
+   "article": "čl. 14a",
+   "paragraphs": [
+    "Stupanjem na snagu ovog Pravilnika stavlja se van snage Pravilnik o sudjelovanju i načinu plaćanja korisnika i drugih obveznika uzdržavanja u troškovima smještaja izvan vlastite obitelji («Narodne novine Županije Posavske», broj:7/04 i 2/12)."
+   ]
+  }
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 1",
+  "article": "čl. 4",
+  "after": 2,
+  "text": "(3) Ugovor o poklanjanju imovine Županiji Posavskoj (u daljnjem tekstu:Ugovor) zaključuje Centar za socijalni rad koji obavlja smještaj korisnika (u daljnjem tekstu:Centar) i korisnik u formi notarski obrađene isprave."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "5/25 čl. 1",
+  "article": "čl. 4",
+  "after": 3,
+  "text": "(4) Troškove notarske obrade ugovora iz stavka (3) ovog članka i upis u zemljišne knjige snosi Ministarstvo.",
+  "added": "Troškove notarske obrade ugovora iz stavka (3) ovog članka i upis u zemljišne knjige snosi Ministarstvo",
+  "renumber": {
+   "clause": "Dosadašnji stavak (3) postaje stavak (5).",
+   "unit": "paragraph",
+   "from": [
+    3
+   ],
+   "to": [
+    5
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 5,
+  "old": "(3) Ako korisnik nema",
+  "new": "(5) Ako korisnik nema",
+  "added": "(5)"
+ },
+ {
+  "op": "replace",
+  "by": "5/25 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "za socijalni rad koji obavlja smještaj korisnika (u daljnjem tekstu:Centar) ",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "5/25 čl. 3",
+  "article": "čl. 13",
+  "expect": "Centar je dužan da",
+  "paragraphs": [
+   "Centar je dužan u roku od 60 dana od dana stupanja na snagu ovog Pravilnika obavit reviziju predmeta o smještaju korisnika u skladu s ovim Pravilnikom."
+  ]
+ }
+]

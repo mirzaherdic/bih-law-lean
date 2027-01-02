@@ -1,0 +1,97 @@
+[
+ {
+  "op": "replace",
+  "by": "3/25 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "5/04 i 7/09 )",
+  "new": "5/04, 7/09,13/19 )",
+  "added": "13/19"
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "1) Opći",
+  "new": "Opći"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "3/25 čl. 2",
+  "article": "čl. 2",
+  "paragraph": 2,
+  "expect": "2) Podnositelj"
+ },
+ {
+  "op": "replace_article",
+  "by": "3/25 čl. 3",
+  "article": "čl. 12",
+  "expect": "1) Dom koji osigurava cjelodnevni boravak i",
+  "paragraphs": [
+   "1) Dom koji osigurava cjelodnevni boravak do 15 korisnika mora uposliti:\n- jednu osobu medicinske struke\n- dva njegovatelja (osnovna škola i tečaj za njegu)\n- jedan kuhar.",
+   "2) Dom koji osigurava cjelodnevni boravak od 16 do 30 korisnika mora uposliti:\n- dvije osobe medicinske struke\n- tri njegovatelja (osnovna škola i tečaj za njegu)\n- jedan kuhar .",
+   "3) Domovi moraju uposliti jednu čistačicu (osnovna škola) na 500-700 m.²",
+   "4) Ravnatelj doma mora imati visoku stručnu spremu, najmanje tri godine radnog iskustva ili višu stručnu spremu sa pet godina radnog iskustva.",
+   "5) Broj djelatnika iz stavka 2) ovog članka povećava se za po jednog djelatnika za svakih deset novih korisnika smještaja, izuzev djelatnika iz alineje tri."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "3/25 čl. 4",
+  "article": "čl. 15",
+  "expect": "Zahtjev za utvrđivanje",
+  "paragraphs": [
+   "1) Zahtjev za utvrđivanje ispunjenosti uvjeta prostora, opreme i kadra za osnivanje doma kao ustanove socijalne zaštite podnosi se Ministarstvu zdravstva i socijalne politike Županije Posavske (u daljnjem tekstu:Ministarstvo).",
+   "2) Uz zahtjev iz stavka 1) ovog članka prilaže se sljedeća dokumentacija:\n- Odluka o osnivanju doma\n- uporabna dozvola za predmetni građevinski objekt vezana za poslovnu djelatnost koja će se obavljati u objektu\n- dokaz o vlasništvu prostora, odnosno ugovor o zakupu prostora\n- sanitarna suglasnost na prostor\n- popis opreme za rad ustanove (potpisan i ovjeren)\n- ovjerenu izjavu osnivača da će u ustanovi angažirati osobe sukladno ovom Pravilniku\n- Listu osoba koje će raditi u ustanovi (ime i prezime i stručna sprema djelatnika), dokaz da isti ispunjavaju uvjete kadra utvrđene ovim pravilnikom, i to uvjete stručne spreme i radnog iskustva (dokaz o položenom stručnom ispitu u struci i licencu izdanu od nadležne federalne ili županijske komore za zdravstvene djelatnike i dokaz o položenom tečaju za njegovatelja)\n- atest o ispravnosti elektroinstalacija u prostoru\n- Pravilnik o protupožarnoj zaštiti\n- dokaz o uplati naknade za rad stručnog povjerenstva"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 5",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "zdravstva, rada i",
+  "new": "zdravstva i"
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 5",
+  "article": "čl. 16",
+  "paragraph": 1,
+  "old": "Županije Posavske imenuje",
+  "new": "Županije Posavske (u daljnjem tekstu: Ministar) imenuje"
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 5",
+  "article": "čl. 16",
+  "paragraph": 4,
+  "old": " zdravstva, rada i socijalne politike",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 6",
+  "article": "čl. 19",
+  "paragraph": 1,
+  "old": " i poslova vođenja doma kojeg neposredno obavljaju isključivo zaposlenici ustanove",
+  "new": ""
+ },
+ {
+  "op": "repeal",
+  "by": "3/25 čl. 7",
+  "article": "čl. 21",
+  "expect": [
+   "1) Ministarstvo zdravstva"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "3/25 čl. 8",
+  "article": "čl. 22",
+  "expect": [
+   "Ovaj pravilnik stupa"
+  ]
+ }
+]

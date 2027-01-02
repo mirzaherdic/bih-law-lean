@@ -264,3 +264,30 @@ Readings of the amending laws: `meta.json`, `notes`. Leads for MH-3279, seen whi
   - čl. 9 st. (1) co-finances aids and medicines up to 50%, čl. 13 st. 1 finances or co-finances them; čl. 12 speaks of co-financing in st. 1 and of reimbursement in st. 2 and 3;
   - čl. 8 st. (6) and (7): a refusal of health insurance is a notice with the character of a 'zaključak'; čl. 19c gives an appeal only for the subsistence benefit;
   - čl. 2: the end of the war is 23. 12. 1996 in st. 1 and 23. 12. 1995 in st. 4 to 6.
+
+## Bylaws on families with children, veterans and social protection (MH-3277)
+
+Acts: `canton-posavski/pravilnik-o-postupku-ostvarivanja-prava-iz-zakona-o-zastiti-obitelji-s-djecom`, `canton-posavski/odluka-o-utvrdjivanju-visine-novcane-potpore-za-opremu-novorodjenog-djeteta`, `canton-posavski/odluka-o-utvrdjivanju-iznosa-doplatka-za-djecu`, `canton-posavski/pravilnik-o-nacinu-naknade-place-za-rad-s-polovinom-punog-radnog-vremena-nakon-isteka-porodiljnog-dopusta`, `canton-posavski/pravilnik-o-nacinu-naknade-place-zaposlenim-majkama-za-vrijeme-trajanja-porodiljnog-dopusta`, `canton-posavski/odluka-o-odredjivanju-novcanog-iznosa-egzistencijalne-novcane-naknade`, `canton-posavski/pravilnik-o-nacinu-i-uvjetima-za-ostvarivanje-prava-na-zdravstveno-osiguranje-branitelja`, `canton-posavski/pravilnik-o-ortopedskim-i-drugim-pomagalima-lijekovima-i-lijecenju`, `canton-posavski/pravilnik-o-visini-pomoci-i-postupku-za-odobravanje-pomoci-u-slucaju-smrti`, `canton-posavski/pravilnik-o-kriterijima-visini-i-postupku-za-odobravanje-jednokratne-novcane-pomoci`, `canton-posavski/pravilnik-o-sadrzaju-upisnika-ustanova-socijalne-zastite`, `canton-posavski/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-kucnu-njegu-i-pomoc-u-kuci`, `canton-posavski/odluka-o-osnovici-za-utvrdjivanje-visine-pomoci-za-uzdrzavanje`, `canton-posavski/pravilnik-o-vodjenju-evidencije-i-dokumentacije-u-domu-za-stare-i-nemocne-osobe`, `canton-posavski/pravilnik-o-sadrzaju-i-obliku-iskaznice-strucnih-djelatnika-centra-za-socijalni-rad`, `canton-posavski/pravilnik-o-sudjelovanju-i-nacinu-placanja-korisnika-u-troskovima-smjestaja-izvan-vlastite-obitelji`, `canton-posavski/pravilnik-o-uvjetima-sadrzaju-i-nacinu-provodjenja-pripravnickog-staza-i-polaganju-strucnog-ispita-u-djelatnosti-socijalne-zastite`, `canton-posavski/pravilnik-o-postupku-i-nacinu-ostvarivanja-prava-na-zdravstveno-osiguranje`, `canton-posavski/pravilnik-o-visini-naknade-za-udomitelja-i-naknade-za-izdrzavanje-udomljenika`, `canton-posavski/pravilnik-o-uvjetima-za-obavljanje-skrbi-izvan-vlastite-obitelji-do-deset-korisnika`, `canton-posavski/pravilnik-o-uvjetima-za-osnivanje-i-obavljanje-djelatnosti-domova-za-stare-i-nemocne-osobe`, `canton-posavski/odluka-o-uvjetima-postupku-i-nacinu-ostvarivanja-prava-na-jednokratnu-novcanu-pomoc`, `canton-posavski/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-druge-pomoci-iz-socijalne-zastite`, `canton-posavski/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-osposobljavanje-za-samostalan-zivot-i-rad`, `canton-posavski/pravilnik-o-uvjetima-glede-prostora-opreme-i-potrebnih-strucnih-i-drugih-djelatnika-centra-za-socijalni-rad`, `canton-posavski/odluka-o-odredjivanju-centra-za-socijalni-rad-orasje-kao-nadleznog-tijela`
+(sources: `corpus/sources/canton-posavski--social.md`). No norms yet (MH-3600: families, veterans; MH-3601: social protection); candidates: MH-3602. Leads seen while reading, **not findings**:
+
+- **General**: most of these acts enter into force on adoption, days or weeks before they are published; the child allowance decision of 21. 8. 2026 applies from 1. 8. 2026.
+- **Families**:
+  - maternity pay, čl. 5 st. (2): the papers stand under dashes, the last sentence cites them as points b) to g);
+  - the same, čl. 5 st. (3): 60 days from the start of the leave 'and at the latest' six months after its end, as čl. 27 of the law;
+  - maternity pay, čl. 2 (six months' average, cap at the FBiH average) and half-time work, čl. 2 (30% of the FBiH average): compare the law;
+  - procedure, čl. 3 st. (3) to (5): persons of čl. 32 st. (3) and (4) of the law.
+- **Veterans**:
+  - aids, čl. 5 st. (2) after 15/23: the rest of the cost up to the full amount; the law's čl. 9 st. (1) co-finances up to 50%, the rulebook's čl. 3 up to 50% and 2.000 KM;
+  - aids, čl. 5 st. (4): an aid's foreseen period, whose table 15/23 removed; čl. 14 st. (4): claims lapse in a year, by rulebook;
+  - help in case of death, čl. 3 st. (1): a common household, which čl. 25 st. 1 of the law does not ask for; čl. 4 st. (2): a year to claim, not in the law;
+  - health insurance, čl. 7 st. (1) to (3): each cites the paragraph it stands in; čl. 11 st. 4: cites čl. 1 for the statement of čl. 11 st. (1);
+  - no written answer to a claim: aids čl. 4 st. (6), death čl. 4 st. (3), one-off help čl. 7 st. (3).
+- **Social protection**:
+  - homes, čl. 16 st. 5): no appeal against the decision 'of st. 1', which appoints a committee; st. 4) has the decision;
+  - homes, čl. 12 after 3/25 (to 15 users: one medical worker, two carers, a cook) against care for up to ten users, čl. 6 (a manager, a professional, three workers, a cook, a cleaner): the smaller service needs more staff;
+  - the 2004 and 2005 acts cite the base of čl. 16 of the law, 70,00 KM since 2025: other help, one-off help, pay until employment (training, čl. 4 st. (3));
+  - share in costs, čl. 10 st. (3): an unpaid share ends the placement; čl. 5 and 7: a court's maintenance judgment and the 50% share;
+  - share in costs, čl. 7 and 11, against the FBiH family law on who owes maintenance;
+  - home care, čl. 3: the conditions of points a) to f) are not joined by 'and' or 'or';
+  - trainees, čl. 19 st. (1) cites 'čl. (1)'; čl. 21 cites čl. 136 and 137 of the law;
+  - centres, čl. 11 to 15: staff per case, against the law's čl. 73 and the decision for the Orašje centre.

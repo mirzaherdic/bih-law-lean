@@ -1,0 +1,41 @@
+[
+ {
+  "op": "replace_paragraph",
+  "by": "15/23 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 2,
+  "expect": "(2) To su slijedeća",
+  "text": "(2) Kada povjerenstvo iz stavka 1. ovog članka, ratnom vojnom invalidu, odobri nabavku ortopedskog pomagala po osnovu invalidnosti utvrđenoj temeljem Zakona o pravima branitelja i članova njihovih obitelji („Službene novine F BiH“ , broj 33/04, 56/05, 70/07, 9/10, 90/17, 29/22) i sufinasiranje nastalih troškova po tom osnovu, Ministarstvo će sufinasirati ostatak troška do punog iznosa ortopedskog pomagala."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/23 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 3,
+  "expect": "(3) Za pomagalo",
+  "text": "(3) Kada povjerenstvo iz stavka 1. ovog članka, ostalim osobama iz članka 1. Pravilnika ili ratnom vojnom invalidu za invalidnost stečeoj nakon Domovinskog rata, odobri nabavku ortopedskog pomagala i sufinasiranje nastalih troškova po tom osnovu, Ministarstvo će sufinasirati 50% ostatka troškova."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/23 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 4,
+  "expect": "(4) Ostale osobe",
+  "text": "(4) Iznimno proceduri iz stavka (2) i (3) ovog članka, a nakon proteka vremena predviđenog za rok trajnosti određenog ortopedskog pomagala, i ako postoji preporuka ovlaštenog liječnika, Ministar može odobriti sufinaciranje nastalih troškova u iznosu do 50%."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "15/23 čl. 2",
+  "article": "čl. 8",
+  "paragraph": 3,
+  "expect": "(3) Ministarstvo će",
+  "text": "(3) Kada ovlašteni liječnik odnosno liječničko povjerenstvo Zavoda zdravstvenog osiguranja odobri topličko i klimatsko liječenje i sufinanciranje nastalih troškova po tom osnovu Ministarstvo će sufinasirati do 50% ostatka troškova."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "15/23 čl. 3",
+  "article": "čl. 14",
+  "after": 3,
+  "text": "(4) Prava na sufinaciranje troškova po ovom Pravilniku zastarjevaju u roku od jedne godine od dana nastalog troška."
+ }
+]

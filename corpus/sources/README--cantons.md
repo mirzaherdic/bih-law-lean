@@ -152,7 +152,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | BPK Goražde: pedagogical standards for four levels of education (MH-3010) | canton-bosansko-podrinjski--education |
 | Education laws and bylaws not yet in the corpus (MH-3011) | canton-bosansko-podrinjski--education, canton-posavski--education, canton-tuzlanski--education, canton-unsko-sanski--education, canton-zenicko-dobojski--education |
 | Social protection law and the veterans' supplementary-rights law (MH-3045) | canton-unsko-sanski |
-| Županija Posavska: social protection, families with children, veterans (MH-3046) | canton-posavski |
+| Županija Posavska: social protection, families with children, veterans (MH-3046) | canton-posavski--social |
 | Tuzlanski kanton: social protection and veterans' laws (MH-3047) | canton-tuzlanski--social-protection |
 | Zeničko-dobojski kanton: social protection and veterans' supplementary rights (MH-3048) | canton-zenicko-dobojski |
 | BPK Goražde: social protection and veterans' supplementary rights (MH-3049) | canton-bosansko-podrinjski--social-protection |
@@ -189,4 +189,5 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | BPK Goražde: rulebooks on adult education, the fifth degree and higher education (MH-3208) | canton-bosansko-podrinjski--education |
 | Student standard, pupils' homes and school staff (MH-3209) | canton-unsko-sanski--education |
 | Rulebooks on pupils, financing, higher and adult education (MH-3210) | canton-unsko-sanski--education |
+| Županija Posavska: bylaws on families with children, veterans and social protection (MH-3277) | canton-posavski--social |
 | Tuzlanski kanton: bylaws on social protection and veterans not yet in the corpus (MH-3282) | canton-tuzlanski--social-protection |
