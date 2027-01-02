@@ -19,6 +19,11 @@ conviction alone and leaves the body nothing to weigh but whether the described 
 one that always needs a decision. An inference, no clause. The three open findings are open for other reasons: BIH-2217 for the priority between two federal laws, BIH-2656 because the law does not
 say that the council is bound, BIH-2664 because the penalty ends disciplinary proceedings. So look for a word of duty ('dužan', 'obavezan') and for a ground or proceeding beside the judgment.
 
+**Answer for BIH-3999 to 4003 (MH-3529, all proved once): yes**, for the same reasons, settled once for the batch. 'Ukinuti će se', 'oduzimaju se', 'oduzet će se' and 'odbit će' order the
+measure, and no body weighs the conviction. KZ čl. 118 st. 1 tač. c speaks of permits issued by a decision, which are also taken by one. The view that the condition is one of public safety is the
+main objection: each act has a separate ground for that, which the police may use. The refusal eleven years after prison stands on both readings. The shared model is in module `Bih3999`; BIH-4004 to 4008 (MH-3530) can use it
+(`loss`, `refusal`, `NotMet`), with another `NotMet` for the two laws that list offences.
+
 ## Candidates
 
 | Id | Act | Condition | Approval taken | Weapon and papers taken | Refusal |

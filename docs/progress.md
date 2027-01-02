@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3529 · Proved BIH-3999 to 4003 (weapon papers and approvals after a conviction in Kanton 10, TK, USK, HNK, ZDK) once; a loss or bar a body must carry out because of a conviction is read as a legal consequence of it; cross-check filed
 - 2027-01-02 · MH-3216 · BIH-3991 (USK, election at a college on a faculty council's draft) proved once; BIH-3989 and 3990 (founder's papers for a college or university) rejected in Lean, with the founding rulebook 19/26 read
 - 2027-01-02 · MH-3086 · Cross-check certifies BIH-2559, 2560, 2562 and 2563 (FBiH rulebook on applications in the unified system of contributions against its law)
 - 2027-01-02 · MH-3214 · BIH-3981, 3982, 3983, 3986 and 3987 proved once (Unsko-sanski kanton, higher education against the state framework law); blind cross-check filed

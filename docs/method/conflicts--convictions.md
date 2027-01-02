@@ -25,4 +25,8 @@ RS Krivični zakonik (in force 18 July 2017) čl. 86 to 89: as in the state code
 FBiH Krivični zakon (in force 1 August 2003) čl. 117 to 121: as in the state code, ten years at most. An older federal law with such a bar (BIH-2217, candidate, proved twice in MH-1942) raises the question of BIH-3584 and is treated
 alike; a bylaw (BIH-2218) and a cantonal law (another legal order: BIH-2184, 2196, 2210) do not raise it.
 
+**A loss or bar a body must carry out** (weapon papers and approvals in five cantons, BIH-3999 to 4003, MH-3529, proved once; before them BIH-2216, 2657, 4009): it is a legal consequence when the law attaches it to the conviction alone and leaves the
+body nothing to weigh; čl. 118 st. 1 tač. c itself names permits that only a decision can take. An inference: prove as controls that nothing collides if it is a mere condition of fitness, and that the bar after ten years stands even so (čl. 121 st. 1).
+Look for a word of duty and for a proceeding of its own beside the judgment (BIH-2656, 2664, left open).
+
 The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it.
