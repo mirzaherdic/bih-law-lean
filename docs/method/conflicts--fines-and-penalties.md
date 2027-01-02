@@ -160,8 +160,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   sides (BIH-1679 settled); a list that names one thing with its parts, or a class, is compared whole. Prove what the other division gives.
 - **Noise against music in the cantonal public order laws** (MH-2849). Ask which item is the class of all noise ('ili na drugi način') and compare that one whole:
   - the heavier item is the class and the lighter one names noise 'iz vozila': the lighter one is special and prevails (Kanton 10 čl. 8 st. 2 and 3, BIH-2967, rejected).
-  - the heavier item is on music 'bez odobrenja' (BIH-2899, 2962, proved once): only its limb on too loud recorded music is narrower than the item on noise. Take a live performance over loudspeakers, and prove the limbs one by one.
-  - the lighter item is the class and the other is on songs beside banners and graffiti (BIH-2896, proved once): the words may mean songs that disturb by their content. Prove both; the finding stays a `candidate`, also after a cross-check.
+  - the heavier item is on music 'bez odobrenja' (BIH-2899, 2962, certified): only its limb on too loud recorded music is narrower than the item on noise. Take a live performance over loudspeakers, and prove the limbs one by one.
+  - the lighter item is the class and the other is on songs beside banners and graffiti (BIH-2896, proved twice): the words may mean songs that disturb by their content. Prove both; the finding stays a `candidate`, also after a cross-check.
+- **Rockets fired without approval, under the item on pyrotechnic articles 'bez odobrenja' and the item on firing 'rakete ili sličan eksplozivan materijal' against the rules** (ŽP; MH-2849, MH-3541, BIH-2897, certified): one misdemeanour, and the
+  conditions cross (a fountain; a forbidden hour). An inference: prove as controls two misdemeanours, rockets as no pyrotechnic articles, and the firing of rockets cut out of the first item (it then prevails).
 - **Two penal items that cite one article of the same law** (ŽZH weapons law; MH-2039). Compare what each cites:
   - the same article in the same words: the conditions are equal (BIH-2887, proved once).
   - one item names a paragraph, the other the whole article ('postupi protivno odredbama članka 75.'): the article is a class, compared whole, and the item on the paragraph prevails (BIH-2888, rejected). An inference: prove the paragraph alone as a control.

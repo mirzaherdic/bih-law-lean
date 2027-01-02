@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3541 · Cross-check: BIH-2897, 2899 and 2962 certified; BIH-2896 proved twice, stays a candidate (no words decide whether songs that disturb only by loudness fall under čl. 8 st. 3 tač. l)
 - 2027-01-02 · MH-3538 · Free legal aid in three cantons: BIH-4025, 4031 and 4032 proved once (cross-check MH-4034); BIH-4026 and 4027 rejected with theorems.
 - 2027-01-02 · MH-3528 · BIH-3998 (Brčko, offences abroad: code čl. 13 against procedure law čl. 210) proved once, with the readings that settle or remove it as controls; both articles date from 1 July 2003; cross-check MH-4030
 - 2027-01-02 · MH-3078 · BIH-2709, 2710 and 2711 (FBiH rulebook 96/23 on institutions of social protection) proved once, cross-check filed; BIH-2712 and 2713 rejected with theorems
