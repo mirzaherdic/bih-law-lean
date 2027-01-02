@@ -102,6 +102,8 @@ Decided in MH-1834 on the Županija Posavska police agreement, signed by the Gov
 - **The agreement stands below the decree too.** Čl. 141 st. 1 names 'drugi propisi' beside the law. `Rank` has one level for both, so give the decree's norm `outranks` the agreement, sourced to that
   sentence. The agreement's clause (`overrides`) and later date point the other way: nothing settles the pair (`unsettled_of_outranks`). This is an inference: the agreement is not issued under the decree.
   Say so in `explanation` and prove the other reading (both equal, the agreement prevails) as a control; `BihLaw/Findings/Bih2426.lean` has both lemmas (not to be opened in the cross-check of BIH-2425 to 2428).
+  **After the cross-check** (MH-2271): BIH-2426 to 2428, proved twice, stay `candidate`s, since no clause says that an agreement which gives more than a decree breaches it (Zakon o radu čl. 19 speaks of that law only).
+  BIH-2425 is certified: there the law itself orders the figure. Treat another agreement against a decree alike.
 - **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
 - **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.
 
