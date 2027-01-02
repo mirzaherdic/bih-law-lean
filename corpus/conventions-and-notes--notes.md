@@ -84,6 +84,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Social security agreement with Austria and its implementing protocol (MH-3225) | `notes/state--labour.md` |
 | Social security agreement with Montenegro and its administrative agreement (MH-3221) | `notes/state--labour.md` |
 | Social security agreement with North Macedonia and its administrative agreement (MH-3223) | `notes/state--labour.md` |
+| Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita (MH-3313) | `notes/state--labour.md` |
 | The conventions on money laundering and the financing of terrorism (MH-3409) | `notes/state--money-laundering.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |

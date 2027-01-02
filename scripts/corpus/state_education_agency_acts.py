@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Ingests the state law on the Agency for preschool, primary and secondary education and six state education bylaws (MH-3006).
+"""Ingests the state law on the Agency for preschool, primary and secondary education and six state education bylaws (MH-3006), and
+the rulebook on social aid for persons under international protection (MH-3313).
 
   python3 scripts/corpus/state_education_agency_acts.py [--offline] [--only SLUG]        --offline: use the originals in raw/
 
@@ -155,7 +156,7 @@ def build(slug: str, offline: bool) -> None:
         "fetched_at": old["fetched_at"] if offline and old.get("fetched_at") else dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "consolidated": False, "articles": spec["articles"],
         "published": {"issue": spec["issue"], "date": ISSUES[spec["issue"]]["date"],
-                      "source": f"act list of Službeni glasnik BiH {spec['issue']} on sluzbenilist.ba (gazette_toc.py, MH-3006)"},
+                      "source": f"act list of Službeni glasnik BiH {spec['issue']} on sluzbenilist.ba (gazette_toc.py, {spec.get('in', 'MH-3006')})"},
         "notes": spec["notes"] + ([f"Amendments applied by amend.py (edits in scripts/corpus/amendments/state-{slug}.json): " + "; ".join(log) + "."]
                                   if log and len(log) < 20 else []),
     }
@@ -163,7 +164,7 @@ def build(slug: str, offline: bool) -> None:
     with (folder / "articles.jsonl").open("w", encoding="utf8") as out:
         for entry in entries:
             out.write(json.dumps(entry, ensure_ascii=False) + "\n")
-    (folder / "domains.json").write_text(json.dumps({"domains": spec["domains"], "reviewed_in": "MH-3006"}, ensure_ascii=False, indent=2) + "\n",
+    (folder / "domains.json").write_text(json.dumps({"domains": spec["domains"], "reviewed_in": spec.get("in", "MH-3006")}, ensure_ascii=False, indent=2) + "\n",
                                          encoding="utf8")
     print(f"corpus/state/{slug}: {len(entries)} entries, {len(log)} edits")
 

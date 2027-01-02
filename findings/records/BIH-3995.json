@@ -1,7 +1,7 @@
 {
   "id": "BIH-3995",
   "title": "Refugee or foreigner under subsidiary protection in need of social aid in Kanton Sarajevo: no rights for non-citizens (KS Zakon o socijalnoj zaštiti čl. 6) vs a right to social aid (state Zakon o azilu čl. 78 st. 1 tač. g)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "entity_vs_state",
   "severity": "high",
   "norms": [
@@ -40,10 +40,38 @@
       "article": "čl. 78 st. 4",
       "url": "https://www.sluzbenilist.ba/page/akt/inCqYohz4nh78h77PG4gI=",
       "quote": "osigurava Ministarstvo za ljudska prava i izbjeglice BiH."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 43/17",
+      "url": "https://www.sluzbenilist.ba/page/akt/rELQCohz4nh78h77AVZ5w=",
+      "article": "čl. 13 st. 1",
+      "quote": "ostvaruju prava i obaveze iz ovog pravilnika pod uslovima propisanim važećim zakonodavstvom prema mjestu prebivališta/boravišta i ovim pravilnikom izuzev onih uslova koje prema Zakonu ne mogu ispuniti."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 43/17",
+      "url": "https://www.sluzbenilist.ba/page/akt/rELQCohz4nh78h77AVZ5w=",
+      "article": "čl. 16 st. 1",
+      "quote": "O pravima iz ovog pravilnika, u prvom stepenu, rješava nadležni prvostepeni organ prema mjestu prebivališta/boravišta osoba iz člana 4. ovog pravilnika."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 43/17",
+      "url": "https://www.sluzbenilist.ba/page/akt/rELQCohz4nh78h77AVZ5w=",
+      "article": "čl. 20",
+      "quote": "Sredstva za finansiranje prava iz člana 7., 8. i 11. ovog pravilnika osiguravaju se u budžetu MLJPI-a."
     }
   ],
-  "explanation": "Who: a recognised refugee living in Kanton Sarajevo without income and unable to work, who asks the Centre for social work for the aid a citizen in the same position would get. The state law gives refugees and foreigners under subsidiary protection a right to social aid; the cantonal law excludes everyone who is not a citizen from every right it gives, and the articles that say otherwise (čl. 132 st. 3, 148a, 156 st. 2) do not name refugees; čl. 132 st. 2 lifts only the year of residence, for the child supplement. Main doubt: čl. 78 st. 4 has access to that right ensured by the state Ministry for Human Rights and Refugees; if the right is one the Ministry performs itself, by its own bylaw, the canton owes nothing and both laws can be kept. That bylaw (43/17, named in the FBiH law 52/22 čl. 9 st. 4) is not in the corpus and was not read. Against it: st. 4 says who ensures access, not that the aid is another one than that of the social protection regulations. The same bar stands in the FBiH law 36/99 čl. 7 st. 4. Related: BIH-2136, 2593 and 2623, the same cantonal article with other state rules. Priority: asylum is a competence of Bosnia and Herzegovina (Ustav BiH čl. III.1 f)), whose law is of the higher order; that names the norm to apply but does not settle a pair across legal orders.",
-  "status": "candidate",
+  "explanation": "Who: a recognised refugee living in Kanton Sarajevo without income and unable to work, who asks the Centre for social work for aid. The state law gives refugees and foreigners under subsidiary protection a right to social aid (čl. 78 st. 1 tač. g), access to which the state Ministry for Human Rights and Refugees ensures (st. 4); the cantonal law excludes everyone who is not a citizen from every right it gives (čl. 6). Found in MH-3064 without the Ministry's rulebook (43/17); MH-3313 found it free in the gazette, ingested it and decided the pair on it: see rejected_reason. Related: BIH-2136, 2593 and 2623 set the same cantonal article against other rules, which this rulebook does not touch.",
+  "status": "rejected",
   "found_in": "MH-3064",
-  "found_at": "2026-12-29"
+  "found_at": "2026-12-29",
+  "rejected_reason": "No conflict: both laws can be kept (BihLaw.Findings.Bih3995.not_genuine). The state rulebook on social aid for persons under international protection (Službeni glasnik BiH 43/17) makes the aid a right of its own: it lists the kinds and amounts (čl. 7, 8, 10–12), has the local body decide on it by the rulebook (čl. 3, 16), leaves out local conditions these persons cannot meet (čl. 13 st. 1), so also citizenship, and has the state Ministry pay (čl. 20, 21). Čl. 6 of the cantonal law denies only 'prava po ovom zakonu'. The Centre can grant the state's aid and no right of the cantonal law. The cantons may give more (čl. 24) and need not. This is an inference from the rulebook: if its čl. 4 ('pod istim uslovima kao i državljani BiH') or the asylum law gave a right to the canton's own aid, the two would collide (conflict_if_right_to_cantonal_aid). Whether the aid is paid in practice was not examined."
 }

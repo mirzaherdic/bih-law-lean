@@ -6,6 +6,7 @@ COMMISSION = "odluka-o-nacinu-formiranja-komisije-za-izbor-strucnjaka-za-ocjenu-
 CRITERIA = "odluka-o-kriterijima-za-izbor-strucnjaka-za-ocjenu-i-reviziju-kvaliteta-visokoskolskih-ustanova"
 COMPETITION = "pravilnik-o-nacinu-provodjenja-javnog-konkursa-za-izbor-strucnjaka-za-ocjenjivanje-i-reviziju-kvaliteta-visokoskolskih-ustanova"
 AGENCY = "zakon-o-agenciji-za-predskolsko-osnovno-i-srednje-obrazovanje"
+SOCIAL_AID = "pravilnik-o-nacinu-ostvarivanja-prava-na-socijalnu-pomoc-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini"
 PROTECTION = "pravilnik-o-nacinu-ostvarivanja-prava-na-obrazovanje-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini"
 
 ISSUES = {   # date of the issue; id of the act page on sluzbenilist.ba (by slug where an issue has several acts); yu: the PDF has a YU font
@@ -13,6 +14,7 @@ ISSUES = {   # date of the issue; id of the act page on sluzbenilist.ba (by slug
     "86/09": {"date": "2009-11-03"},
     "100/11": {"date": "2011-12-19", "akt": "h4A34rGMbG0=", "yu": True},
     "42/17": {"date": "2017-06-13", "akt": "jpmScYoTohz4nh78h77VI="},
+    "43/17": {"date": "2017-06-16", "akt": "rELQCohz4nh78h77AVZ5w="},
     "26/19": {"date": "2019-04-05", "akt": "MbpOT17hw3E="},
     "22/23": {"date": "2023-03-31", COMMISSION: "GvLvDWAsTPU=", CRITERIA: "OXkg6la7fohz4nh78h770=", COMPETITION: "ja3obdUVrxk="},
     "39/23": {"date": "2023-05-30", "akt": "2m2icgztz5k76kjn45hkom9s="},
@@ -124,6 +126,17 @@ ACTS = {
             "the rulebook of 67/08.",
             EDITION, "Printed so and kept: 'ostv arivanja', 'zakondavstvom', 'BiH. javne'.",
             LISTS.format(what="amendment", years="2017–2026"),
+        ],
+    },
+    SOCIAL_AID: {
+        "title": "Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita u Bosni i Hercegovini",
+        "issue": "43/17", "articles": 30, "domains": ["Pensions and social security", "Public administration, citizenship and asylum"], "in": "MH-3313",
+        "notes": [
+            "Bylaw of the Ministarstvo za ljudska prava i izbjeglice, 1. 6. 2017, under the Zakon o azilu čl. 78 st. 1 tač. g) and st. 4 and čl. 81 st. 6. It "
+            "repeals the rulebook of 3/09 and 5/10.",
+            EDITION,
+            "No amendment in the act lists of Službeni glasnik BiH 2017–2026 (gazette_toc.py, read 2027-01-02); the issues whose page lists no act and whose "
+            "PDF is not free are listed in corpus/sources/state--social-security.md.",
         ],
     },
 }

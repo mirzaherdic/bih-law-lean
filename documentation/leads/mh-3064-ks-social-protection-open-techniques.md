@@ -76,4 +76,12 @@ Read whole again; nothing new. BIH-2106, 2123 and 2124 stand.
 
 ## Not read
 
-The state bylaw on refugees' access to social aid (43/17, named in ZMPPD čl. 9 st. 4) is not in `corpus/`; it bears on BIH-3995.
+The state bylaw on refugees' access to social aid (43/17, named in ZMPPD čl. 9 st. 4) was not in `corpus/`; it bears on BIH-3995 (ingested in MH-3313, below).
+
+## Outcome (MH-3313, 2027-01-02)
+
+- **BIH-3994, rejected**: the cantonal law does not regulate when an institution may refuse, so its čl. 2 brings in 36/99 čl. 43 st. 3; and the FBiH misdemeanour law knows no misdemeanour
+  where unlawfulness is excluded (čl. 2 st. 3). Look at both before setting a cantonal fine against a federal permission.
+- **BIH-3995, rejected**: the bylaw 43/17 was free on sluzbenilist.ba and is now in `corpus/`. It makes the aid a right of its own, paid by the state Ministry.
+- **BIH-3996, proved once**: no words decide whether čl. 153 covers labour law čl. 69, whether 'u skladu sa zakonom' lets the canton end the compensation, or who else could owe it.
+- **BIH-3997, proved once**: resting on family law čl. 147 st. 2 with čl. 131 st. 1 (parental care is limited only for reasons that law lays down); čl. 150 st. 1 and 5 leave the other reading open.

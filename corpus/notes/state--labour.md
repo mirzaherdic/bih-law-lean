@@ -83,3 +83,11 @@ Part of `corpus/notes/state.md`, which names the other parts.
   2.', though st. 1 names no person. In the administrative agreement čl. 3 st. 1 names Ugovor čl. 7 and 8, not čl. 9; čl. 5 st. 5
   'Sporazuma' is the Ugovor; čl. 8 st. 1 'članom 5. ovog ugovora' is its own čl. 5.
 - The day of entry into force (1 April 2006) comes only from a liaison body's page; no norm carries it as a value.
+
+## Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita (MH-3313)
+
+Act: `state/pravilnik-o-nacinu-ostvarivanja-prava-na-socijalnu-pomoc-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini` (43/17). Norms are not extracted.
+
+- **A right of its own**: the rulebook sets the kinds and amounts (čl. 7, 8, 10–12), the local first-instance body decides (čl. 16), the Ministry for Human Rights and Refugees pays (čl. 20, 21).
+  A cantonal bar on non-citizens for 'prava po ovom zakonu' therefore does not meet it (BIH-3995, rejected). Read it before setting such a bar against Zakon o azilu čl. 78.
+- **Local conditions** apply 'izuzev onih uslova koje prema Zakonu ne mogu ispuniti' (čl. 13 st. 1), so not citizenship. More favourable cantonal treatment is allowed, not ordered (čl. 24).

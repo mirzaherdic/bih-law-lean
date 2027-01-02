@@ -68,3 +68,17 @@ Denmark, Norway, Italy and the United Kingdom differ in some 10 to 55 words, amo
 which amendments each text holds.
 
 **Next**: MH-3227 (Germany, Sweden, Norway), MH-3228 (Netherlands, Denmark, United Kingdom), MH-3229 (France, Italy, Poland, Bulgaria, Slovakia).
+
+## Social aid for persons under international protection (MH-3313)
+
+Recipe: `scripts/corpus/state_education_agency_acts.py --only pravilnik-o-nacinu-ostvarivanja-prava-na-socijalnu-pomoc-osoba-kojima-je-priznata-medjunarodna-zastita-u-bosni-i-hercegovini`.
+
+| Legal order | Act | Gazette | Source | Status |
+|---|---|---|---|---|
+| state | Pravilnik o načinu ostvarivanja prava na socijalnu pomoć osoba kojima je priznata međunarodna zaštita | 43/17 | act page `https://www.sluzbenilist.ba/page/akt/rELQCohz4nh78h77AVZ5w=`; free PDF of the issue | **Ingested** (30), for BIH-3995; norms not extracted |
+| state | The rulebook it repealed | 3/09, 5/10 | named in its čl. 30 st. 2 | Not ingested: replaced |
+| state | Pravilnik o načinu ostvarivanja prava na rad osoba kojima je priznata međunarodna zaštita | 52/17 | act list only | Not opened: no finding needs it |
+
+**Amendment check** (`gazette_toc.py`, act lists of Službeni glasnik BiH 2017–2026, read 2027-01-02, patterns `MEĐUNARODN. ZAŠTIT`, `SOCIJALN.. POMO`): no amendment.
+Issues whose page lists no act and whose PDF is not conclusive, so unchecked: 2017: 31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11,
+19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32, 34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
