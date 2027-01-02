@@ -81,3 +81,11 @@ Decided in MH-1834 on the Županija Posavska police agreement, signed by the Gov
   Say so in `explanation` and prove the other reading (both equal, the agreement prevails) as a control; `BihLaw/Findings/Bih2426.lean` has both lemmas (not to be opened in the cross-check of BIH-2425 to 2428).
 - **Where a law itself orders the decree's figure to be used** ('pomnoži sa koeficijentom … iz članka 93.'), the clash is with the law (`rank` `law`). A law that only leaves an amount to the Government does not raise the decree's rank.
 - **A condition for payment** (household, budget, consent) stands in the decree's amount (the sum, or none), not in its `scope`: otherwise the decree looks special only because it gives less often.
+
+## A fixed supplement that the minister sets by the post
+
+'Ima pravo na … dodatak na plaću od 30%' beside 'Dodatak iz stavka (1) … utvrđuje ministar … zavisno od rizika … na određenim radnim mjestima' (Kanton 10 police laws; BIH-0961 and, in MH-2095, BIH-2270, certified):
+
+- **The criteria belong to the whole supplement**, since the paragraph names that of st. 1 and the extra for single posts has a paragraph of its own ('Uz dodatak …'). An inference: prove as controls that the paragraph prevails if it covers some posts
+  only, and that nothing collides if the minister merely confirms the share. Whether two posts differ is an `OpenTerm`.
+- **With a ceiling ('do 30%') nothing collides**: look whether an amendment turned it into a fixed share.

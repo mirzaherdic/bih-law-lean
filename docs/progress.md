@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2095 · Cross-check certifies BIH-2270 (Kanton 10 police officers law čl. 96: supplement fixed at 30 % and set by the post)
 - 2027-01-02 · MH-2006 · FBiH nature protection law: BIH-2830, 2834, 2835 rejected (settled or no collision, proved in Lean); BIH-2831 and BIH-2832 (definition defects) proved once, stay candidates
 - 2027-01-02 · MH-2093 · Cross-check certifies BIH-2269, BIH-3016, BIH-3017 and BIH-3018 (an appeal against a disciplinary dismissal of an employee: it delays the head's decision under the laws of four cantons, not under the FBiH Zakon o namještenicima).
 - 2027-01-02 · MH-2047 · Weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton: BIH-2924 (air weapon in two categories) and BIH-2931 (fine without a prescribed time) proved once, stay candidates; BIH-2926, 2929 and 2930 rejected with theorems
