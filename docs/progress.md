@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3682 · Proved BIH-4228 to BIH-4232 once (house rules of the prison in Sarajevo on annual rest and letters against the FBiH law on the execution of sanctions), with a shared pattern `BihLaw/Patterns/HouseRules.lean`; they stay candidates until the cross-check.
 - 2027-01-02 · MH-3649 · Kanton Sarajevo, accreditation and founding of higher education institutions: BIH-4104 to 4107 proved once (4107 on an open term, 4104 with the one year counted from the entry in the Register), BIH-4110 rejected (čl. 34 means the binding refusal of čl. 29).
 - 2027-01-02 · MH-3546 · Certify the RS confiscation and anti-corruption batch: BIH-4051, 4052, 4054, 4055 proved once (cross-check MH-3937), BIH-4053 rejected
 - 2027-01-02 · MH-3075 · FBiH veterans' law: BIH-2691 and BIH-2700 proved once; BIH-2698, BIH-2699 and BIH-2706 rejected with theorems

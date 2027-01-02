@@ -26,6 +26,9 @@ contradiction (`docs/lexifina.md`).
 | Two ranges (fines "od … do …") | `within`, `clash_within_iff` | only if disjoint | BIH-0018 (rejected; overlapping ranges) |
 | A permitted period longer than a required one, in the same unit | `mayUpTo`, `atMost`, `clash_mayUpTo_atMost` | yes: the last permitted days are late under the other | BIH-0045 (one year against 30 days); BIH-0046 is this shape across working and calendar days, which the templates do not support (see Units) |
 
+Not numerical: `BihLaw/Patterns/HouseRules.lean` (MH-3682), a prison's house rules against the FBiH law on the execution of sanctions: the two sources, `genuine`, `law_prevails`, and the
+control `not_genuine_if_left` (the law leaves the question to the house rules). Used by BIH-4228 to 4232. For the prison in Zenica add its source and its act to `leftToHouseRules`.
+
 Shapes left for later issues: percentages of a base that itself varies, fractional floors ("jedna trećina
 … za svaku godinu", BIH-0057 keeps its own arithmetic), sums of parts against a whole (MH-352: `BihLaw/Patterns/Shares.lean`, `docs/collective.md`), date
 arithmetic and calendars (MH-347), searching a whole schedule for overlaps and holes (MH-351).
