@@ -11,13 +11,15 @@ State Zakon o plaćama i naknadama u institucijama BiH (50/08) čl. 58: until it
 
 ## Decisions of the Council of Ministers against the state pay law
 
-Decided in MH-3884 (BIH-2541 to 2544, 2606) and MH-3885 (BIH-2539, 2540, 2607), all proved once. All are inferences: say so, and prove the other reading as a control.
+Decided in MH-3884 (BIH-2541 to 2544, 2606) and MH-3885 (BIH-2539, 2540, 2607), proved once; BIH-2539, 2540 and 2607 certified in MH-3980. All are inferences: say so, and prove the other reading as a control.
 
 - **A higher upper limit in the decision** collides only as a permission, where the decision also gives the power to set the amount; as a bare limit it does not.
 - **An order of the law to align the bylaws** (čl. 57a), or a new text of the law the decision repeated, ends no decision by itself.
 - **'Izuzetno od člana 7. ovog zakona' (čl. 7c)** settles a pair inside the law (BIH-2514), not one with a decision that orders another base for the same posts.
-- **The reward is part of the 'netoplaća'** (pay law čl. 5 st. 3) unless the article leaves it out ('izuzimajući nagrade', čl. 31). Where no act says which month's salary is multiplied, give both norms the same month.
+- **The reward is part of the 'netoplaća'** (pay law čl. 5 st. 3) unless the article leaves it out ('izuzimajući nagrade', čl. 31). Where no act says which month's salary is multiplied, give both norms the same month,
+  and show that the conflict stays under any fixed rule on the month (BIH-2540).
 - **Čl. 30 st. 2 and 36 st. 3 leave the Council 'način i postupak', 'obračun i isplata'**, not the amount or the right. Labour law čl. 50 st. 6 is read as covering only what the pay law leaves open (as in BIH-2575).
+  For an allowance that st. 4 named before the pay law (retirement, tač. g) the pay law is also the later one; sick pay (tač. j) came in with 60/10.
 - **Two rates that may meet in one hour** (čl. 36 st. 1): ask of the law only what the sum and the highest rate share, at least each item's own rate.
 
 ## A collective agreement against a law

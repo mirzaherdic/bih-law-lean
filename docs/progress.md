@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3980 · Cross-check of the state pay decisions: BIH-2539, BIH-2540 and BIH-2607 certified; BIH-2605 (travel allowance at exactly 80 km) proved twice, stays a candidate because no words decide whether 'do 80' includes 80.
 - 2027-01-02 · MH-3968 · Cross-check: BIH-4457 certified (review of decisions for civilian war victims, West Herzegovina Canton); BIH-4458, 4461 and 4462 proved twice, stay candidates on open readings
 - 2027-01-02 · MH-3977 · Cross-checked BIH-4548 to 4551 (Kanton Sarajevo, enrolment in secondary schools): BIH-4549 and BIH-4551 certified; BIH-4548 and BIH-4550 proved twice, stay candidates on open readings
 - 2027-01-02 · MH-3976 · Cross-check: BIH-4553 (birth-register extract for recognition of a foreign school certificate, Kanton Sarajevo) and BIH-4554 (exams for exchange pupils) certified; BIH-4555 (school hiring without a competition) proved twice, stays a candidate: whether a cantonal law is a 'drugi zakon' of FBiH Zakon o radu čl. 1 is open.

@@ -189,6 +189,11 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
   Both laws then limit the person side by side. An inference: prove the rule as a free permission as a control.
 - **Show that some conduct within the activity keeps both**, not only that the person can stay away; if none does, say so and look again.
 
+## 'Do X' beside 'X i više'
+
+- **Certify a collision at exactly X only where the act shows that its 'do' includes the end**: classes that would otherwise leave a hole (BIH-0075), a last class 'preko' or 'više od' the same number (BIH-0270, 1308, 4431), other bands of
+  the act (BIH-1663). Without such a sign (travel allowance at 80 km; MH-3980, BIH-2605, proved twice) no words decide, and the finding stays a `candidate`. Prove the reading without the end as a control.
+
 ## A body engaged to do the work of a commission
 
 - **A body engaged 'za vršenje poslova' of a commission whose composition the law fixes** (FBiH veterans' law čl. 47 st. 1, 8; MH-3941, BIH-2701, proved twice): whether the composition binds it or it replaces the commission decides the
