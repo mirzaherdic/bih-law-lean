@@ -2,20 +2,24 @@
  "id": "BIH-4366",
  "source": {
   "title": "992cf03191065015",
-  "explanation": "ddfef60453167124",
+  "explanation": "3c90ba214ceb57b9",
   "defect.domain.0": "6b7b594d382f49e6",
   "defect.situation.0": "9208524fb2c5a7cd",
   "defect.searched.0": "8c56c309364f45ac",
   "defect.searched.1": "3465849f4106f684",
+  "defect.searched.2": "9471145547a2ede5",
+  "defect.searched.3": "e8f4f6d09c69fa96",
   "defect.not_discretion.0": "ee9c3a0fa00a99d7"
  },
  "text": {
   "title": "Civilna žrtva rata s tjelesnim oštećenjem između dvije grupe (na primjer 65 %) u Srednjobosanskom kantonu: žrtva od 60 % (SBK Zakon o socijalnoj zaštiti čl. 103 st. 1), ali čl. 105 i 108 imaju grupe i iznose samo za tačno 60, 70, 80, 90 i 100 %",
-  "explanation": "Čl. 103 čini žrtvom svakoga s oštećenjem 'od najmanje 60%'; čl. 105 razvrstava po pet tačnih procenata, a čl. 108 daje iznos po grupi. Nalaz od 65 % ispunjava čl. 103, a nijednu grupu. Ovo je pandan BIH-2598 u federalnom zakonu, s istim dvojbama: ukupni procenti mogu u praksi uvijek biti desetice, a prirodno tumačenje je da grupa seže do sljedeće. Nizak: omaška u izradi teksta s očiglednim tumačenjem. Samo kandidat: praznina nema predikat dokazivanja. Tekst: internetska kopija prečišćenog teksta 10/05 s kasnijim izmjenama koje je primijenio projekat; zakon o izmjenama 2/06 nije pronađen. Ovo je odredba koju nijedan kasniji zakon nije zamijenio, pa ju je 2/06 mogao izmijeniti: potvrditi samo prema tekstu kakav jeste.",
+  "explanation": "Čl. 103 žrtvom smatra svakoga ko ima oštećenje 'od najmanje 60%'; čl. 105 razvrstava po pet tačno određenih procenata, a čl. 108 daje iznos po grupi. Nalaz od 65 % ispunjava uslov iz čl. 103, a ne odgovara nijednoj grupi. Pandan je nalaza BIH-2598 u federalnom zakonu, s istim dvojbama: ukupni procenti u praksi se možda uvijek izražavaju deseticama, a prirodno je tumačenje da grupa seže do sljedeće. Nizak: redakcijski propust za koji postoji očigledno tumačenje. Samo kandidat: praznina nema predikat dokaza. Tekst: web-kopija prečišćenog teksta 10/05 s kasnijim izmjenama koje je primijenio projekat; zakon o izmjenama 2/06 nije pronađen. Ovo je odredba koju nijedan kasniji zakon nije zamijenio, pa ju je 2/06 mogao izmijeniti: potvrditi samo prema tekstu kakav jeste. Ispitano u MH-3775: ostavljen kao kandidat, kao i BIH-2598. Pravila o utvrđivanju procenta ne popunjavaju prazninu. Čl. 132 st. 1 upućuje na pravila za ratne vojne invalide: kod više oštećenja najveće se povećava 'za 10% do 30%' (41/04 čl. 4 st. 1), odnosno za do 20 (Lista invaliditeta 63/21 čl. 6), bez pravila da rezultat mora biti višekratnik broja deset. Čl. 105 st. 2 sužava slučaj: ako oštećenja proizlaze iz različitih okolnosti, grupa se određuje prema najvećem pojedinačnom oštećenju i ukupni procenat se ne utvrđuje. Za slučaj od 65 % stoga je potrebno više oštećenja iz jednog događaja ili jedno oštećenje za koje lista daje raspon. Dvojbe ostaju: u praksi se procenti možda uvijek određuju u deseticama, a grupa se može tumačiti tako da seže do sljedeće.",
   "defect.domain.0": "osobe s tjelesnim oštećenjem od najmanje 60 % usljed okolnosti iz čl. 103",
   "defect.situation.0": "tjelesno oštećenje utvrđeno u procentu od 65 %",
   "defect.searched.0": "SBK Zakon o socijalnoj zaštiti čl. 103 do 110, 132, 133, 138",
   "defect.searched.1": "FBiH Zakon o zaštiti civilnih žrtava rata čl. 18, 19, 23",
+  "defect.searched.2": "FBiH Pravilnik o utvrđivanju procenta vojnog invaliditeta 41/04 čl. 1 do 12 (pravila za ratne vojne invalide na koja upućuje SBK čl. 132 st. 1; njegove izmjene 17/13 i 34/18 nisu pronađene)",
+  "defect.searched.3": "FBiH Lista invaliditeta 63/21 čl. 1 do 12",
   "defect.not_discretion.0": "Procenat utvrđuje komisija, ali nijedna odredba ne dopušta ni njoj ni centru da biraju grupu: čl. 105 veže grupu za procenat, a čl. 108 iznos za grupu."
  }
 }
