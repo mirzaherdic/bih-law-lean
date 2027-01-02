@@ -3,7 +3,7 @@
   "title": "Unemployed veteran who once used the priority in employment and applies again in Zapadnohercegovački kanton: no priority (Zakon o dopunskim pravima branitelja čl. 32 st. 3) vs bodies, institutions and public companies must give veterans priority whenever they hire (FBiH law on demobilised veterans čl. 14 st. 2, FBiH veterans law čl. 28a st. 1)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -41,9 +41,32 @@
       "article": "čl. 14 st. 1",
       "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
       "quote": "Nezaposlena lica iz čl. 2. i 3. ovog zakona mogu ostvariti pravo na prednost prilikom zapošljavanja."
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 2",
+      "quote": "predstavljaju dopunu i nadogradnju osnovnih prava"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 49 st. 1",
+      "quote": "mogu ostvariti svoja prava samo pod uvjetom da ista ne mogu ostvariti po drugom osnovu."
     }
   ],
-  "explanation": "Who: a public institution founded by the canton that hires. Witness: a demobilised veteran got a fixed-term post through the priority in 2021, is unemployed again and applies under equal conditions with a person without veteran status. The federal laws bind cantonal and municipal bodies, institutions and public companies to give the veteran priority on hiring, without a limit to one use; the cantonal law says that whoever used it once cannot have it. Priority: two legal orders, no clause. Doubts: čl. 14 st. 4 and čl. 28a st. 3 of the federal laws have the employers adopt the rules on how priority is given, 'pod jednakim uslovima', which may be read to leave room for a limit to one use; but those rules are to secure the priority, not to end it. Employers whom only the cantonal law binds (legal persons financed by at least 25 %) raise no conflict. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "explanation": "Who: a public institution founded by the canton that hires. Witness: a demobilised veteran got a fixed-term post through the priority in 2021, is unemployed again and applies under equal conditions with a person without veteran status. The federal laws bind cantonal and municipal bodies, institutions and public companies to give the veteran priority on hiring, without a limit to one use; the cantonal law says that whoever used it once cannot have it. Priority: two legal orders, no clause. Doubts: čl. 14 st. 4 and čl. 28a st. 3 of the federal laws have the employers adopt the rules on how priority is given, 'pod jednakim uslovima', which may be read to leave room for a limit to one use; but those rules are to secure the priority, not to end it. Employers whom only the cantonal law binds (legal persons financed by at least 25 %) raise no conflict. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md). MH-3794 decided it: see rejected_reason.",
   "found_in": "MH-3311",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4484",
+    "theorem": "BihLaw.Findings.Bih4484.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3794): BihLaw.Findings.Bih4484.both_honoured, not_genuine and not_genuine_veterans_law. As in BIH-4396 (Tuzlanski kanton), the canton closes only its own priority. Čl. 32 st. 3 does not say 'pravo iz stavka (1)', but it names the right by the words of čl. 30 tač. b, which čl. 12 and 2 make a supplementary right of this law, an addition to the basic ones, and čl. 49 st. 1 gives the rights of this law only to those who cannot have them on another ground. So the federal priority stays, and an employer that gives it on the federal ground and none on the cantonal one honours both. This is an inference from these provisions; no clause says so in terms. On the reading not taken, that st. 3 forbids every priority, the pair would be a genuine conflict (genuine_if_every_priority)."
 }

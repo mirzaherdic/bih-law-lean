@@ -243077,11 +243077,24 @@
         "article": "čl. 9 st. 1",
         "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
         "quote": "Razvojačenim braniteljem smatra se pripadnik Oružanih snaga"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 26",
+        "quote": "Prava utvrđena člankom 25., ovog Zakona bit će regulirana posebnim propisima nadležnih tijela jedinica lokalne samouprave."
       }
     ],
-    "explanation": "Who: the canton's ministry for veterans and the municipal services, and a demobilised member of the Army of the Republic of BiH, a war invalid of it or the family of a fallen one, resident in the canton. The federal law counts members of the Army, the HVO and the police as defenders and orders that its definitions be used when rights of defenders are regulated at every level of government. The cantonal law names the HVO, the police and the HOS and leaves the Army out; its 'Oružane snage' are only those, and the war invalid (čl. 6), the demobilised defender (čl. 9) and the families (čl. 4, 5, 7) are all defined through them. So whoever applies the cantonal definition refuses a person whom the federal definition takes in. The same definition in the federal law on demobilised veterans (čl. 2), whose čl. 20 leaves those under 57 to the cantons. Differing treatment may also meet the state discrimination law; not needed here. Priority: two legal orders, no clause. Doubts: čl. 2 st. 5 tells whoever regulates, so the canton's legislator first of all; whether it also binds the body that decides is an inference. The second half of čl. 3 a) ('kao i osoba koja je sudjelovala u pripremi za obranu i u obrani … prije 18.09.1991.') reaches only persons engaged before that day. Adding the HOS raises no conflict. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+    "explanation": "Who: a municipal council of the canton that lays down the fee subsidies of čl. 25 and 26 of the cantonal law (or the cantonal ministry writing its rulebooks on one-off aid, čl. 16 and 31), and a demobilised member of the Army of the Republic of BiH, a war invalid of it or the family of a fallen one, resident in the canton. The federal law counts members of the Army, the HVO and the police as defenders and orders that its terms be used when rights of defenders are regulated at every level of government. The cantonal law names the HVO, the police and the HOS and leaves the Army out; its 'Oružane snage' are only those, and the war invalid (čl. 6), the demobilised defender (čl. 9) and the families (čl. 4, 5, 7) are all defined through them. So the rules on the canton's rights have to count this person as a defender and may not. Whom čl. 2 st. 5 binds (the first question of MH-3794): 'kod regulisanja' speaks of making rules; the three federal laws on veterans use 'regulisati' for what a regulation does and 'rješavati' for deciding a claim. That it also binds the body that decides ('koriste se i primjenjuju') is an inference. The proof does not need it, because the cantonal law leaves its rights to further rules, whose makers are bound by both laws. On the narrow reading a body that only decides claims has the cantonal duty alone (no_collision_for_deciding_body); on the wide one it is caught too (conflict_for_deciding_body). Remaining doubt: a rule-maker under the cantonal law may be seen as only executing it, so that st. 5 would speak to the Assembly of the canton alone; the words 'u svim … nivoima vlasti' do not say so, and čl. 26 itself says that the municipal rules regulate the rights. Of the federal duty only the inclusion is used and of the cantonal one only the exclusion, so adding the HOS raises no conflict (no_collision_for_others). The second half of cantonal čl. 3 a) ('kao i osoba koja je sudjelovala u pripremi za obranu i u obrani … prije 18.09.1991.') reaches only persons engaged before that day. The federal law on demobilised veterans has the same definition (čl. 2), and its čl. 20 leaves the allowance of those outside its čl. 19 to the cantons; not needed here. Differing treatment may also meet the state discrimination law; not examined. Priority: two legal orders, no clause. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus and the federal laws as consolidated by the project; none is an official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md), proved in MH-3794.",
     "found_in": "MH-3311",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4482",
+      "theorem": "BihLaw.Findings.Bih4482.conflict"
+    }
   },
   {
     "id": "BIH-4483",
@@ -243126,18 +243139,31 @@
         "article": "čl. 4",
         "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
         "quote": "Prava iz člana 3. tač. od 1. do 13. ovog Zakona propisat će kantoni prema posljednjem mjestu prebivališta korisnika prava"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 31 st. 1",
+        "quote": "imaju pravo na jednokratnu novčanu pomoć koju će sukladno osiguranim proračunskim sredstvima dodijeliti Ministarstvo branitelja."
       }
     ],
-    "explanation": "Who: the cantonal and municipal bodies that decide on priority in housing, schooling and employment (cantonal čl. 18, 22, 32). Čl. 8 defines the holder by a closed list of six honours: five of the HVO and the Medalja otpora. The federal law lists twenty, gives every holder all rights of the rules on veterans' protection, the cantonal ones included, and has the cantons lay down the rights of čl. 3 items 1 to 13 for the holders who live there. A holder of the 'Zlatni ljiljan', an order or a police medal is refused under čl. 8 and entitled under the federal law. Separate from the candidate on čl. 3 a) (same issue): a decorated member of the police is a defender under the cantonal law but not a holder of an honour if the honour is a police medal. Priority: two legal orders, no clause. Doubt: čl. 4 of the federal law leaves it to the canton to lay the rights down, so the cantonal law may be seen as incomplete and not as a refusal; but čl. 8 says who 'smatra se' a holder. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+    "explanation": "Who: the canton's ministry for veterans, and a holder of the 'Zlatni ljiljan' who served in the Army of the Republic of BiH, lives in the canton, and asks for the one-off aid for social need after a flood (cantonal čl. 31). Čl. 8 defines the holder of a war honour by a closed list of six: five orders of the HVO and the Medalja otpora. The federal law lists twenty and gives every holder all rights of the rules on veterans' protection, the cantonal ones included. So the ministry has to give the aid and may give it only to persons of čl. 1, among whom the holder is not: no honour of čl. 8, and no other group either, since those are defined through armed forces without the Army (BIH-4482). The same holds for a member of the police with a police medal and less than a year of service (čl. 9). The doubt first recorded, that čl. 4 of the federal law leaves the rights of čl. 3 items 1 to 13 to the canton, does not touch the proof: it rests on the opening words of čl. 3 ('sva prava regulirana … drugim propisima iz oblasti boračko-invalidske zaštite'), and the aid is in none of the items. Nor can the holder be sent to a federal right beside the cantonal one (the ground on which BIH-4484 and BIH-4396 are rejected): no such aid was found in the three federal laws on veterans. Readings, both inferences: (1) 'all rights' puts every federal holder among the persons entitled, under the other conditions of those rules; if it gave the rights only to the holders those rules name, it would give nothing, and nothing would collide (no_collision_if_only_as_named). (2) A right of the persons of čl. 1 bars the ministry from paying others. Holders of one of the six honours, and persons in another group of čl. 1, get the aid under both laws (no_collision_for_persons_of_article_one). Priority: two legal orders, no clause. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus and the federal laws as consolidated by the project; none is an official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md), proved in MH-3794.",
     "found_in": "MH-3311",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4483",
+      "theorem": "BihLaw.Findings.Bih4483.conflict"
+    }
   },
   {
     "id": "BIH-4484",
     "title": "Unemployed veteran who once used the priority in employment and applies again in Zapadnohercegovački kanton: no priority (Zakon o dopunskim pravima branitelja čl. 32 st. 3) vs bodies, institutions and public companies must give veterans priority whenever they hire (FBiH law on demobilised veterans čl. 14 st. 2, FBiH veterans law čl. 28a st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -243175,11 +243201,34 @@
         "article": "čl. 14 st. 1",
         "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
         "quote": "Nezaposlena lica iz čl. 2. i 3. ovog zakona mogu ostvariti pravo na prednost prilikom zapošljavanja."
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 2",
+        "quote": "predstavljaju dopunu i nadogradnju osnovnih prava"
+      },
+      {
+        "jurisdiction": "canton:Zapadnohercegovački",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+        "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+        "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+        "article": "čl. 49 st. 1",
+        "quote": "mogu ostvariti svoja prava samo pod uvjetom da ista ne mogu ostvariti po drugom osnovu."
       }
     ],
-    "explanation": "Who: a public institution founded by the canton that hires. Witness: a demobilised veteran got a fixed-term post through the priority in 2021, is unemployed again and applies under equal conditions with a person without veteran status. The federal laws bind cantonal and municipal bodies, institutions and public companies to give the veteran priority on hiring, without a limit to one use; the cantonal law says that whoever used it once cannot have it. Priority: two legal orders, no clause. Doubts: čl. 14 st. 4 and čl. 28a st. 3 of the federal laws have the employers adopt the rules on how priority is given, 'pod jednakim uslovima', which may be read to leave room for a limit to one use; but those rules are to secure the priority, not to end it. Employers whom only the cantonal law binds (legal persons financed by at least 25 %) raise no conflict. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+    "explanation": "Who: a public institution founded by the canton that hires. Witness: a demobilised veteran got a fixed-term post through the priority in 2021, is unemployed again and applies under equal conditions with a person without veteran status. The federal laws bind cantonal and municipal bodies, institutions and public companies to give the veteran priority on hiring, without a limit to one use; the cantonal law says that whoever used it once cannot have it. Priority: two legal orders, no clause. Doubts: čl. 14 st. 4 and čl. 28a st. 3 of the federal laws have the employers adopt the rules on how priority is given, 'pod jednakim uslovima', which may be read to leave room for a limit to one use; but those rules are to secure the priority, not to end it. Employers whom only the cantonal law binds (legal persons financed by at least 25 %) raise no conflict. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md). MH-3794 decided it: see rejected_reason.",
     "found_in": "MH-3311",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4484",
+      "theorem": "BihLaw.Findings.Bih4484.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3794): BihLaw.Findings.Bih4484.both_honoured, not_genuine and not_genuine_veterans_law. As in BIH-4396 (Tuzlanski kanton), the canton closes only its own priority. Čl. 32 st. 3 does not say 'pravo iz stavka (1)', but it names the right by the words of čl. 30 tač. b, which čl. 12 and 2 make a supplementary right of this law, an addition to the basic ones, and čl. 49 st. 1 gives the rights of this law only to those who cannot have them on another ground. So the federal priority stays, and an employer that gives it on the federal ground and none on the cantonal one honours both. This is an inference from these provisions; no clause says so in terms. On the reading not taken, that st. 3 forbids every priority, the pair would be a genuine conflict (genuine_if_every_priority)."
   },
   {
     "id": "BIH-4485",
