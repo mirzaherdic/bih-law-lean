@@ -68,6 +68,10 @@ Decided in MH-1070 on the Kanton Sarajevo police agreement (BIH-1543 to 1546):
   no cross-check until it is read. Look first for an older law that the agreement met before the amendment (BIH-2567).
 - **A percentage 'naknada osnovne plaće … uvećanom za postotak' left to a decree** (BIH-2565, 4597, proved once): look for the decree before proving; where it gives a fixed sum or excludes what the law joins, it has the same defect as the agreement or shows another reading. Prove
   the decree's power ('visina i način ostvarivanja') as a control.
+- **An agreement against the limits the federal police pay law sets a canton** (45/10 čl. 31, 33; MH-2267, BIH-2412, 2413, proved twice): whether an agreement is the canton's 'propis', and whether 'radni staž' takes in increased duration, decides the
+  result. Prove each; without words that decide, the finding stays a `candidate`. A floor in the canton's own law is its 'propis' (BIH-1270, certified).
+- **'Najpovoljnije pravo' in the law itself** (USK police law čl. 97 st. 2): it reaches what an officer gets (BIH-0392), not which official sets an amount (BIH-2416, certified). Whether a ground of surplus is such a right is open (BIH-2415, 1759).
+- **Who bears a cost**: where the law puts it on one body without asking, a split in the agreement ('Ministarstva, odnosno, Uprave') is no condition of the law's rule (BIH-2416).
 
 - **Look for a day in the agreement's own term before relying on a late extension, and date each paragraph of the law** (Srednjobosanski kanton police agreement against the pay law; MH-2239, BIH-3238, 3244, 3245, proved once): a clause that lets a decree go above the law's limit
   (čl. 17 st. 5, since 4. 8. 2026) does not reach earlier work. Where only the new text meets the agreement (čl. 20; BIH-3240, proved once), the extension is an `OpenTerm` of the theorem.
