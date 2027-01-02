@@ -56,3 +56,9 @@ BIH-4382 to BIH-4400, 19 (MH-3751: BIH-4382, 4384, 4385 proved once; BIH-4383, 4
 - BIH-4387, BIH-4388 proved once, for narrower claims: čl. 73 st. 2 sends the five allowances to the federal conditions and procedure, so only the other rights of čl. 73 st. 1 are left.
 - BIH-4389, BIH-4390 proved once.
 - Dates of the paragraphs: čl. 93, 100 and čl. 102 st. 3 are from 11/15 (7. 10. 2015); čl. 31 from 4/18; čl. 73 st. 2 in its present words from 7/24. The law of 2000 (12/00) already had such a reference for its items 1 to 5, and the consolidated text 5/12 for all items.
+
+## Certify (MH-3753)
+
+- BIH-4392, BIH-4400 proved once (ZUP čl. 158 st. 4), for a fact on an official record whose document the party does not hold: residence; the status of a war invalid who draws the disability allowance.
+- BIH-4393 proved once: voidness against annulment in the review; three other readings remove the collision.
+- BIH-4395 proved once, on the power alone: no regulation under B is in the corpus.
