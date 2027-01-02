@@ -89,6 +89,14 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   what a textbook is or must be. A passive clause that names no body is addressed to the body another provision names, with a
   condition saying so. A calendar limit repeated each year is `deadline_annual`; the two lists of requirements in čl. 12 and 18
   are one norm per item. Changes by 11/24 are marked as in MH-211. Leads: `documentation/leads/mh-865-zzh-textbooks.md`.
+- Zapadnohercegovački kanton rulebooks on school staff workload, school registers and compulsory textbooks (MH-3503: 4/20 (two), 23/20 (two, one with 12/26), 12/18 (three); text in
+  `scripts/corpus/zzh_school_staff_norms.txt`, one block for each pair of primary and secondary rulebooks) use the MH-211 addressees and the MH-3507 rules for tables: one norm per 40-hour week of a
+  profession, every task in `action`, its hours in `hours_<task>`. Tasks listed with sub-items '1)' under 'a)' are one norm per letter with a `covered` record; other listed tasks one norm per item, an
+  `obligation` with the condition "listed as a duty". 'Ima pravo na' is a `permission` of the school, 'ima' an `obligation`; a qualification for a post an `obligation`
+  of its holder. Where the law or the pedagogical standard has another number, a condition says so. Addressees added: `teacher (shift leader; …)`, `(head of a branch school; …)`, `(extended
+  stay; …)`, `teaching associate (suradnik u nastavi)`, `teaching assistant (pomoćnik u nastavi)`, `school employee (accountant; …)`, `(cleaner; …)`, `(caretaker; …)`, `(night watchman; …)`, `founder
+  (osnivač) or school`. Value keys: `hours_per_class`, `lessons_per_class`, `preparation_minutes_per_lesson`, `lessons_per_week_increase`, `lessons_missing_max`, `pupils_with_decision_above`,
+  `branch_classes_min`, `branch_schools_above`, `per_classes`, `caretaker_count` / `_additional`, `shifts_min`, `degree_min` / `_max`, `working_days_per_week_below`.
 - Cantonal education laws of Kanton 10 / Hercegbosanska županija (MH-229: Zakon o osnovnom školstvu and Zakon o
   srednjem školstvu, Narodne novine HBŽ 12/04 with their Zakon o izmjenama i dopunama 12/08 applied, and Zakon o visokom
   obrazovanju 9/09, as published; Croatian, ijekavian, Latin script; `canton-10/…`) use the MH-144, MH-148, MH-157 and

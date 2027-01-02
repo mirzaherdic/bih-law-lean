@@ -22,6 +22,15 @@ Acts: `canton-zapadnohercegovacki/pravilnik-o-tjednim-poslovima-ucitelja-i-struc
 - Advisory council (25/25): čl. 11 speaks of the end of the members' term, but no article sets the term; compare law 2/25.
 - Practical teaching (12/26): čl. 14 st. (2) sets the pupil's pay by the average net wage of the FBiH; compare law 2/25. Mentors (15/26): čl. 9 st. (2) adds up to 30 hours; čl. 14 is headed by the final task but rules an oral exam, 50 points at most.
 
+## Rulebooks on school workload, registers and textbooks: how they were read (MH-3503)
+
+- Norms of the seven acts are written from `scripts/corpus/zzh_school_staff_norms.txt`. The printed 40-hour tables (primary čl. 18, secondary čl. 16) each add up to 40.
+- Primary workload čl. 16 st. (3) and secondary čl. 14 st. (5) print the teaching hours without 'tjedno'; they are read as weekly, as the rulebooks' titles and čl. 12 st. (2) say.
+- Secondary workload čl. 12 st. (6) names 'pomoćnika u nastavi' among the 40-hour staff where the other paragraphs name 'suradnika u nastavi'; kept as printed. Čl. 11 st. (4) f) prints
+  'razredbenih ispita', perhaps for 'razrednih'. Čl. 19 is headed 'pedagog i psiholog' but rules only on the pedagogue.
+- Textbooks čl. 3 st. (2) sets a ceiling ('najviše'), čl. 4 st. (1) does not. Registers čl. 12 names no one who keeps the book: addressed to the Ministry, with a condition.
+- Leads: `documentation/leads/mh-3503-zzh-school-staff.md`.
+
 ## Rulebooks on exams, staff qualifications, gifted pupils and pupils with difficulties (MH-3498)
 
 Acts: `canton-zapadnohercegovacki/pravilnik-o-polaganju-predmetnih-i-razrednih-ispita-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-mature-i-zavrsnog-ispita`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-strucnog-ispita-u-osnovnoj-i-srednjoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-polaganju-strucnog-ispita-i-pripravnickom-stazu-u-predskolskim-ustanovama`, `canton-zapadnohercegovacki/pravilnik-o-nacinu-obrazovanja-pracenja-i-poticanja-darovitih-ucenika`, `canton-zapadnohercegovacki/pravilnik-o-odgoju-i-obrazovanju-ucenika-s-teskocama-u-razvoju`, `canton-zapadnohercegovacki/pravilnik-o-strucnoj-spremi-ucitelja-i-strucnih-suradnika-u-osnovnoj-skoli`, `canton-zapadnohercegovacki/pravilnik-o-strucnoj-spremi-nastavnika-i-strucnih-suradnika-u-srednjoj-skoli`.
