@@ -60,7 +60,7 @@ Act: `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` 
 
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 
-Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; norms only of the infectious diseases law, čl. 1 to 38 (MH-3365, next section).
+Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; norms only of the infectious diseases law (MH-3365 and MH-3369, next two sections).
 
 - **Infectious diseases: the decree's words** (42/20) come from the gazette's edition in the language of the Bosniak people. čl. 58 st. 3 to 5, čl. 61 st. 2 and čl. 63 have them. Do not quote them as the Serbian text.
 - **Infectious diseases: penalties lag behind the duties.** čl. 60 st. 1 t. 15 and čl. 61 st. 1 t. 12 cite čl. 55 st. 1 for the employer's hepatitis B vaccination; since 63/22 that paragraph is on the budget and the employer is in st. 2.
@@ -72,9 +72,9 @@ Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20
 
 ## Law on infectious diseases, čl. 1 to 38: norms (MH-3365)
 
-Act: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22). 385 norms; čl. 39 to 67 wait for MH-3369 (`norms_partial`).
+Act: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22). 385 norms; čl. 39 to 67 are in the next section (MH-3369).
 
-- **Written by** `scripts/corpus/rs_infectious_diseases_norms.py` from its `.txt`: edit the `.txt`, not `norms.jsonl`; part 2 adds its lines there.
+- **Written by** `scripts/corpus/rs_infectious_diseases_norms.py` from its `.txt`: edit the `.txt`, not `norms.jsonl`.
 - **No words of the decree 42/20 are left in čl. 1 to 38**: its only edit here, COVID-19 in čl. 6, was rewritten by 63/22. All quotes are the Serbian text.
 - **Provisions 63/22 wrote** have a condition with its day of publication (5. 7. 2022) and no `applies_from`: its final article, with the entry into force, is not in the corpus and could not be read again (web.archive.org answered 429).
 - **Leads seen while reading, not findings; not searched** (the search is MH-3370).
@@ -88,6 +88,25 @@ Act: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20,
   - Čl. 35 st. 9 and 10 set plans by July, st. 11 by June; čl. 16 st. 2 allows a joint plan for disinsection only, not rodent control.
   - Čl. 31 st. 3 gives the zoonoses Commission eight members: an even number; čl. 31 has no rule on a tie.
   - Quarantine (čl. 27 st. 3 to 5) is by an inspector's decision; its longest time is the incubation period, and čl. 27 gives no number of days and no word on an appeal. Compare čl. 58 and 59 and the administrative procedure law.
+
+## Law on infectious diseases, čl. 39 to 67: norms (MH-3369)
+
+Act: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22). 213 norms; with MH-3365 the whole law has 598 and is complete.
+
+- **The decree's words** (42/20, edition in the language of the Bosniak people) are in čl. 58 st. 3 to 5, čl. 59 item 26, čl. 61 st. 1 items 19 and 20, čl. 61 st. 2 and čl. 63. Their norms have a condition that says so: the `quote` is not the Serbian text. Čl. 43 st. 2 item 10 and čl. 50 st. 3 are in Serbian from other sources.
+- **Wrong references as printed** have a condition "reference as printed: …". Besides those in `meta.json`: čl. 61 st. 1 item 4 cites čl. 11 st. 2 (the cleanliness of equipment and hands is in st. 3); item 15 cites čl. 45 for measures set by acts of the minister and the local self-government unit (they are in čl. 44 st. 3 and 4); čl. 64 st. 1 item 12 cites čl. 41 st. 4 for the rulebook of st. 6.
+- **Čl. 59 and 59a name only the 'competent inspector'**: the addressee is `competent inspector`, since čl. 58 divides supervision among several inspectorates.
+- **Leads seen while reading, not findings; not searched** (the search is MH-3370).
+  - Čl. 52 st. 1 gives the yearly Programme to the Ministry, čl. 64 st. 2 to the minister.
+  - Čl. 42 st. 3 asks for the traveller's prior consent to the examination of st. 2 item 3. Čl. 63 st. 1 item 5 fines refusing data and the inspection of luggage or a vehicle, not refusing the examination.
+  - Čl. 60 st. 1 item 20 fines the institution where the traveller gave wrong data or did not come to the examinations (the traveller's duty: čl. 41 st. 5); čl. 63 st. 1 item 4 fines refusing health supervision or not respecting its measures, and no item names false data on one's health.
+  - Čl. 60 st. 1 items 11 and 23 say 'опасна', čl. 29 st. 3 and čl. 47 st. 4 'посебно опасна' infectious disease.
+  - Čl. 61 st. 1 item 20 punishes breach of the order only for the measures of čl. 43; since 63/22 the order of čl. 50a st. 3 also covers čl. 8 and 18.
+  - Čl. 50 st. 2 lists general, special and emergency measures, without the 'other' measures of chapter V; čl. 54 st. 3 names these too.
+  - Čl. 59 item 9 leaves out the persons of čl. 20 item 9, whom čl. 23 st. 2 obliges to special education.
+  - Čl. 61 st. 2 fines an entrepreneur 1,000 to 3,000 KM, čl. 62 st. 3 a veterinary entrepreneur 200 to 2,000 KM. Compare the ranges with the RS misdemeanour law.
+  - Čl. 48 st. 3 speaks of documentation issued by the local self-government unit and of conditions the inspector sets by decision. Čl. 48 st. 5 (one year) covers only yellow fever, plague and viral haemorrhagic fevers.
+  - Čl. 59a st. 1 makes its ban an exception to čl. 59, and st. 2 fixes its length (7 and 15 days). Compare the RS Law on Inspections.
 
 ## Smoking, tobacco advertising, tobacco and minors; spas (MH-3099)
 

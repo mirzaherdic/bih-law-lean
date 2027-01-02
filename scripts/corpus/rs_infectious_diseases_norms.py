@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes norms.jsonl and coverage.jsonl of the RS law on infectious diseases (90/17 to 63/22): čl. 1 to 38 (MH-3365).
+"""Writes norms.jsonl and coverage.jsonl of the RS law on infectious diseases (90/17 to 63/22): čl. 1 to 38 (MH-3365), čl. 39 to 67 (MH-3369).
 
   python3 scripts/corpus/rs_infectious_diseases_norms.py
 
@@ -9,7 +9,7 @@ of one paragraph, '8.t4'. '%' before a cite opens a list: its line gives the mod
 and values all items share, and each line '+ 2 | item | conditions | quote | further refs' after it is the norm of item 2. '*' before a cite
 or an item number writes a `covered` record (the norm names every item of the list inside it). A quote left out is the whole provision; 'a...b' runs
 from the words a to the words b of it. The provisions the quote cites become refs. PASS: the text names no actor; A: a provision the
-law 63/22 wrote. A later part of the law is added to the .txt. Run it again after a rebuild of the text: it overwrites both files.
+law 63/22 wrote; B: one 98/20 wrote; D: one whose words are the decree 42/20 in the edition in the language of the Bosniak people. Run it again after a rebuild of the text: it overwrites both files.
 """
 import json
 import re
@@ -22,10 +22,12 @@ import check_norms  # noqa: E402
 from rs_hunting_norms import refs_of, value  # noqa: E402
 from state_police_officers_norms import MODALITY, cut  # noqa: E402
 
-ACT, ISSUE = "rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti", "MH-3365"
+ACT = "rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti"
 FOLDER = HERE.parents[1] / "corpus" / ACT
 NOTES = {"PASS": "the text names no actor (passive)",
-         "A": "as written by the amending law 63/22 (published 5. 7. 2022)"}
+         "A": "as written by the amending law 63/22 (published 5. 7. 2022)",
+         "B": "as inserted by the amending law 98/20",
+         "D": "as written by the decree with the force of law 42/20: the quote is the gazette's edition in the language of the Bosniak people put in Cyrillic, not the Serbian text"}
 WHO = {
     "LAW": "this Law", "BODIES": "bodies of Republika Srpska and of local self-government units (republički organi i organi jedinice lokalne samouprave)",
     "LSG": "local self-government unit (jedinica lokalne samouprave)", "LSA": "Assembly of the local self-government unit (skupština jedinice lokalne samouprave)",
@@ -42,7 +44,19 @@ WHO = {
     "ZOO": "Commission for the control of zoonoses of Republika Srpska (Komisija za kontrolu zoonoza)",
     "LP": "legal person (pravno lice)", "ENT": "entrepreneur (preduzetnik)", "NP": "natural person (fizičko lice)", "ANY": "any person",
     "SICK": "person with an infectious disease (oboljelo lice)", "SUP": "person under sanitary supervision (lice pod sanitarnim nadzorom)",
+    "MIN": "ministry (Ministarstvo zdravlja i socijalne zaštite RS)", "MUP": "ministry (Ministarstvo unutrašnjih poslova RS)", "KP": "communal police (komunalna policija)",
+    "MAYOR": "mayor or head of municipality (gradonačelnik, odnosno načelnik opštine)", "HINSP": "health inspector (zdravstveni inspektor)",
+    "CI": "competent inspector (nadležni inspektor)", "HIN": "health inspectorate (zdravstvena inspekcija)", "FIN": "food inspectorate (inspekcija za hranu)",
+    "VIN": "veterinary inspectorate (veterinarska inspekcija)",
 }
+LETTERED = re.compile(r"\bчлан\w* (\d+)а\b\.?(?: став (\d+)\.?)?")
+
+
+def references(quote: str, art: str, texts: dict) -> list[str]:
+    """The provisions the quote cites: refs_of reads no lettered article ('члана 50а.'); 'члан 20. став 1. тачка 8)' of an
+    article with one unnumbered paragraph is čl. 20 tač. 8."""
+    out = [r.replace("čl. 999", f"čl. {art}") for r in refs_of(LETTERED.sub("", quote), "999")] + [f"čl. {n}a" + (f" st. {s}" if s else "") for n, s in LETTERED.findall(quote)]
+    return [re.sub(r" st\. 1(?= |$)", "", r) if not texts.get(r.split(" st.")[0].split(" tač.")[0], ["(1) "])[0].startswith("(1) ") else r for r in out]
 
 
 def rows_of(lines: list[str]) -> list[list[str]]:
@@ -85,7 +99,7 @@ def main() -> int:
         seen[base] = seen.get(base, 0) + 1
         nid = base + (f".{seen[base]}" if seen[base] > 1 else "")
         quote = re.sub(r"^\(\d+\) ", "", cut(unit, spec, cite)).strip()
-        refs = refs_of(quote, art) + [r.strip() for r in more.split(";") if r.strip()]
+        refs = references(quote, art, texts) + [r.strip() for r in more.split(";") if r.strip()]
         for ref in refs:
             r = re.fullmatch(r"(čl\. \d+a?)(?: st\. (\d+))?(?: tač\. (\d+))?", ref)
             if r:
@@ -97,8 +111,9 @@ def main() -> int:
                       "values": {k.strip(): value(v.strip()) for k, v in (p.split("=", 1) for p in values.split(";") if p.strip())},
                       "refs": [r for r in dict.fromkeys(refs) if r != key], "quote": quote})
         if cite.startswith("*"):
-            records.append({"provision": key, "status": "covered", "norms": [nid], "note": f"Read in {ISSUE}: the norm names every item of the list",
-                            "issue": ISSUE})
+            issue = "MH-3365" if int(re.match(r"\d+", art)[0]) < 39 else "MH-3369"
+            records.append({"provision": key, "status": "covered", "norms": [nid], "note": f"Read in {issue}: the norm names every item of the list",
+                            "issue": issue})
     order = {a: i for i, a in enumerate(texts)}
     norms.sort(key=lambda n: order[re.match(r"čl\. \d+a?", n["article"])[0]])
     for name, out in (("norms", norms), ("coverage", records)):
