@@ -30,6 +30,11 @@ Decided in MH-2460 on the labour laws of two cantons:
 
 - **A federal right whose conditions are left to the canton** ('Uvjeti i postupak … uređuju se propisom kantona', FBiH 36/99 čl. 26 st. 3; MH-3776, MH-3963, BIH-4370, proved twice): grant the canton all its ordinary conditions (income, no double right) in the federal
   norm's `scope`, and ask only whether one of them replaces the need the federal law itself names. An inference: prove as a control that nothing collides if any condition may be added; the finding stays a `candidate`.
+- **'Propisom kantona utvrđuju se iznosi' beside an article that says how the amount is found** (FBiH 36/99 čl. 27 st. 1, 25; MH-3951, BIH-4325; MH-3966, BIH-4382, certified): read as the figures that go into the method, since čl. 25 says
+  what the canton's figure is for and would else order nothing, and čl. 19 st. 2 leaves amounts to the canton only where the law does not regulate them. An inference: prove the amount left to the canton as a control.
+- **A canton with no rules at all on a federal right whose conditions are left to it** (čl. 26 st. 3; MH-3966, BIH-4385, proved twice): whether the right waits for them is open. Prove both; the finding stays a `candidate`.
+- **Closing words after a list** ('… dječiji dodatak i stipendije … ostvareni u skladu sa …', TK čl. 15 st. 4; MH-3966, BIH-4384, proved twice): test the plural against the last two items together, not only against the last one, before the
+  grammar is a ground. Where it fits both, prove both; the finding stays a `candidate`.
 - **'Ne može biti i korisnik nekog drugog oblika socijalne zaštite' against services open to everyone** (Srednjobosanski kanton čl. 26 st. 3, FBiH 36/99 čl. 46; MH-3776, MH-3963, BIH-4368, proved twice): whether services of social work are an 'oblik' decides the pair, and no words do.
   Prove both; the finding stays a `candidate`.
 - **A cantonal social protection law against a federal right** (MH-3746): a cantonal condition on a right whose conditions the federal law fixes itself collides (BIH-4329, as BIH-2125), unless the canton's payment is a further right of its own. Where the

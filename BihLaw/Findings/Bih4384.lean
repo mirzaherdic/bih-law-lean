@@ -15,8 +15,9 @@ import BihLaw.Defeasible
   damage to the body ('oštećenje organizma'). So it is an 'invalidnina za oštećenje organizma'.
 
 **What 'ostvareni u skladu sa …' belongs to** (`Limit`). Taken: to every item of the list. Grounds: (1) the participle stands once, after the whole list, in
-the plural that a list of nouns of different gender takes (with 'stipendije' alone it would be 'ostvarene'); (2) FZ, named first, was the source of a
-'lična invalidnina' and of the permanent allowance, not of a scholarship; (3) history: 11/15 čl. 4 wrote st. 4 with the same list and no such words, so a
+the plural that a list of nouns of different gender takes (with 'stipendije' alone it would be 'ostvarene'; with 'dječiji dodatak i stipendije' it
+fits too, so this does not decide); (2) FZ, named first, was the source of a 'lična invalidnina' and of the permanent allowance (but of the child
+allowance and of scholarships as well: its čl. 6 st. 2, corrected in MH-3966); (3) history: 11/15 čl. 4 wrote st. 4 with the same list and no such words, so a
 later law added them, and they were added to limit it; 5/12 and 12/00 too left out the disability benefit without naming a source; (4) otherwise st. 4 would
 take out of st. 1 item 4 the first benefit of a war invalid without a word on those rules. On the other reading (the words limit the last items only) the
 allowance is left out whatever its source and nothing collides: `no_collision_if_limit_on_last_items`.
