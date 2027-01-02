@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3420 · Extracted the norms of five FBiH Banking Agency decisions (340 norms, 76 articles, full coverage): recovery plans, external audit, disclosure, and the temporary decisions on exposures and on interest rates (the last not applied since 1. 7. 2026, said on each norm); search: MH-3422
 - 2027-01-02 · MH-3306 · Kanton 10 law on employment mediation, child and maternity allowance bylaws and the health insurance instruction searched: 24 candidates (BIH-4427 to 4450), schedule k10-zpu-29; certify: MH-3761 to MH-3766
 - 2027-01-02 · MH-3468 · Extracted the norms of the Statute and five bylaws of the RS Agency for Higher Education and of the List of titles (7 acts, 631 norms, every paragraph, item and row read); leads in corpus/notes/rs--education.md; search filed.
 - 2027-01-02 · MH-3366 · Extracted the norms of the RS law on infertility treatment (68/20): all 76 articles, 373 norms, every paragraph and list item linked; title of čl. 19 corrected; leads in corpus/notes/rs--health.md

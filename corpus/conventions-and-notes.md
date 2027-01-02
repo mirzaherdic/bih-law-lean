@@ -15,6 +15,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882) | `conventions/banking.md` |
 | Treaties on money laundering and the financing of terrorism (MH-3409: UN 1999, Council of Europe 141 and 198; written in scripts/corpus/aml_treaties_norms.txt) | `conventions/banking.md` |
 | The Banking Agency's acts on customers (FBiH, MH-3416) | `conventions/banking.md` |
+| The Banking Agency's decisions on recovery plans, external audit, disclosure and temporary limits (FBiH, MH-3420) | `conventions/banking.md` |
 | The Banking Agency's decisions on credit, the sale of placements, support measures, financial inclusion and banks' organs (FBiH, MH-3417; written in scripts/corpus/fbih_credit_inclusion_norms.txt) | `conventions/banking.md` |
 | The RS Banking Agency's acts on reports, the register, the statement of assets and the Investment-Development Bank (MH-3424) | `conventions/banking.md` |
 | The RS Banking Agency's decision on information systems and ICT risks (MH-3425) | `conventions/banking.md` |

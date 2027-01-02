@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers, credit and organs
+# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers, credit and organs, and on recovery plans, audit, disclosure and temporary limits
 
 Part of `corpus/notes/fbih.md`, which names the other parts. Norm conventions: `corpus/conventions/banking.md`; sources: `corpus/sources/fbih--banking.md`.
 
@@ -23,6 +23,40 @@ Acts in `corpus/fbih/`: `odluka-o-uslovima-i-nacinu-podnosenja-prigovora-klijena
 
 - The additional elements of the information sheet (73/25) apply from 31. 3. 2026: every norm of čl. 2 and 3 carries `applies_from`. The numbered elements under a letter of čl. 2 st. 1 have no `tač.` form; the norm on the letter lists them all.
 - The Metodologija has no numbered paragraphs, so its norms are `#metodologija`, `#metodologija.2`, … in the order of the text. `coverage.py` does not count an annex entry. It was compared by hand: outside the quotes stand only the titles, the lead-ins and the list of forms.
+
+## Recovery plans, external audit, disclosure and temporary limits (MH-3420)
+
+Acts in `corpus/fbih/`: `odluka-o-planovima-oporavka-banke-i-bankarske-grupe` (81/17, 48/21, 26/22), `odluka-o-eksternoj-reviziji-i-sadrzaju-revizije-u-banci` (81/17, 26/22), `odluka-o-objavljivanju-podataka-i-informacija-banke` (39/21), `odluka-o-privremenim-mjerama-za-ogranicavanje-izlozenosti-banke` (26/23 … 91/26), `odluka-o-privremenim-mjerama-za-ublazavanje-rizika-rasta-kamatnih-stopa` (79/22 … 98/25). The norms are written in `scripts/corpus/fbih_bank_decisions_norms.txt`.
+
+**What applies when**
+
+- **The interest-rate decision has not applied since 1. 7. 2026** (čl. 8 st. 3: until 30. 6. 2026; `validity.ends`). Every norm of it carries the condition 'no longer applies: applied until 30. 6. 2026'. Do not take its duties as current: a pair with another act needs a day before 1. 7. 2026 on which both applied.
+- The decision limiting exposures applies until 31. 12. 2027 or until revoked (čl. 4 st. 2); every norm of it says so.
+
+**References that no longer fit, recorded with a condition**
+
+- Recovery plans čl. 6 st. 10 cites čl. 27 st. 5 of the law on banks for the capital buffers. Since 22/25 st. 5 is on additional capital requirements and the buffers are in st. 6.
+- Audit čl. 2 st. 3 cites 'stav (1) tačka g)' for the ban on services, which 26/22 made tač. f). Audit čl. 2 st. 1 tač. g) cites čl. 16 beside čl. 13 for the information system audit; čl. 16 is on refusing the report.
+- Disclosure čl. 19 st. 2 cites 'stava (1) ove odluke' for st. 1 of the same article.
+- The interest-rate decision cites čl. 18 (stage 1), 19 (stage 2) and 20 (default) of the decision on credit risk. In the decision 100/25, applied from 30. 6. 2026, these are čl. 19, 20 and 21, so the numbers are read as those of its predecessor 44/19 (with 37/20, 35/25), which is not in `corpus/`. Its refs say '(44/19)'.
+
+**Readings**
+
+- Recovery plans: 'treba', 'trebaju', 'trebala' is an obligation with the condition 'the text says …: should'; 'mora' and 'dužna je' have none. What the plan must contain has the recovery plan as addressee.
+- Exposure limit čl. 3 st. 1: the sum may not exceed 'iznos izdvojene izloženosti koja se smatra značajnom', which by čl. 2 tač. a) is an exposure over 100% of recognised capital. Read as a ceiling of 100%.
+- Prilog 1 of the decision on recovery plans is cited as a whole (`#prilog-1`, …); `coverage.py` does not count an annex. Compared by hand: every indicator and footnote is in a norm. Prilog 2 to 5 are blank forms, not ingested.
+
+**Places to compare in the search MH-3422 (leads, not findings)**
+
+- Recovery plan every year (law čl. 132 st. 4 tač. a), at least every two years for a bank without critical functions (čl. 1 st. 5, under law čl. 132 st. 2), and by 30 September of the current year without an exception (čl. 20 st. 1).
+- Recovery plans čl. 1 st. 4 tač. d) lets the Agency ask for a revision on the basis of a) or b), law čl. 132 st. 4 tač. d) on that of b) or c): the same grounds under other letters. čl. 20 st. 2 (two months) cites the law's b) and c), so čl. 1 st. 4 tač. c), 'other changes', has no deadline.
+- Recovery plans čl. 18: the risk function coordinates the plan and does the stress tests (st. 1 tač. a), c)); the persons doing the one may not do the other (st. 2). Different persons of one function can satisfy both.
+- Revised plan: 'naloži' (čl. 21 st. 2) without a deadline; law čl. 134 st. 4 two months, one more with approval, after the bank was heard.
+- Assessment for the Agency's needs not accepted: the Agency 'može' have the auditor correct it or ask for another firm (audit čl. 16 st. 3); by law čl. 123 st. 3 it 'zahtijevati će' another firm. Report refused: only the law (čl. 122) lets the Agency appoint the auditor itself.
+- Consolidated statements: report to the Agency by 31 May (audit čl. 17 st. 1); publication in the statutory deadline (st. 10), nine months by law čl. 124 st. 6.
+- The same audit firm for three years (law čl. 119 st. 3) beside a yearly appointment by 30 September (audit čl. 4 st. 1).
+- Shortened audit report: 'jednom ili više dnevnih novina' on the whole territory of BiH (audit čl. 17 st. 7), 'u jednim od dnevnih novina' (st. 11).
+- Disclosure by 31 May (čl. 18 st. 4), audited statements within six months of the end of the year (audit čl. 17 st. 8).
 
 ## Credit, sale of placements, support measures, financial inclusion, insolvency, declaration of assets (MH-3417)
 
