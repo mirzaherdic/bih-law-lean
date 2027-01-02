@@ -111,6 +111,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   since the federal law itself lists the crediting of an earlier payment (čl. 91) among the exceptions of its ban. An inference: prove the set-off as a control. 'U skladu sa Zakonom o građevinskom zemljištu' in the article on the financing speaks of the
   sources of the money and does not bring the federal rules into the later articles (also BIH-2086, 2437): prove the other reading as a control.
 
+- **'Nadležni organ općine' against a cantonal centre for social work** (36/99 čl. 22 st. 2, Kanton Sarajevo čl. 4; MH-3066, BIH-2131, rejected): it names the body competent for the municipality of residence, which a centre founded by the canton can be (36/99 čl. 3, 48,
+  49; 60/23 čl. 12 st. 6 calls centre and municipal service alike 'nadležni općinski organ'). An inference: prove the body of the municipality itself as a control. It does not reach two bodies a law keeps apart (BIH-4459).
+- **Another canton's resident placed by the centre of the home and by the centre of the place** (Kanton Sarajevo čl. 58b st. 2; BIH-2129, proved once): the second decision may be the placement or only a consent to the admission. Prove both; the finding stays a `candidate`.
+- **'Novčana naknada za pomoć i njegu' in 36/99 čl. 27 st. 3** (BIH-2130, proved once): the name of one allowance, or every benefit for care, also the 'dodatak' of war invalids. No words decide. Prove both; the finding stays a `candidate`.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
