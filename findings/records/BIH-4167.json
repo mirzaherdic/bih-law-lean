@@ -3,7 +3,7 @@
   "title": "Adult of 22 tried for an offence committed at 15: an educational measure may be imposed (Brčko law on children in criminal proceedings čl. 69 st. 1) vs no trial allowed (čl. 68)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the court that tries an adult for an offence committed as a minor. Witness: a person who has turned 22 is brought to trial for an offence committed at 15. Čl. 68 forbids the trial: they have turned 21 and acted as a younger minor. Čl. 69 st. 1 allows a suitable educational measure for an adult who acted as a minor and had not turned 23 at the time of the trial. Conditions: čl. 68 asks for an offence as a younger minor and an age from 21 up; čl. 69 st. 1 asks for an offence as a minor of either kind and an age under 23. An older minor of 20 is only under čl. 69, a younger minor of 24 only under čl. 68, so they cross in the ages 21 and 22. Inference: a measure is imposed at the end of a trial, so who may not be tried may not be given one. 'Maloljetnik' is here a child of 14 to 18 at the time of the offence (čl. 2 st. 3), so čl. 69 st. 1 takes in the younger minor by definition. Doubts: (1) čl. 69 can be taken to presuppose a trial that the law allows, so that čl. 68, an absolute ban, goes first; čl. 69 does not say so and has no reservation for čl. 68. Juvenile imprisonment in st. 1 is only for older minors (čl. 50), so the overlap is the educational measures alone. The RS law has 'stariji maloljetnik' in its čl. 69 st. 1 and so no overlap, which suggests that a word is missing here. (2) The headings (čl. 68 'kao mlađi maloljetnici', čl. 69 'kao maloljetnici') can suggest that čl. 68 is the special rule by the kind of minor; by the age at the trial čl. 69 st. 1 is the narrower one, so neither contains the other. Found while comparing the FBiH law, its twin. Text: 44/11. Lead: documentation/leads/mh-2838-finite-cases-criminal-codes.md.",
   "found_in": "MH-2838",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision on the reading taken, proved in Lean (MH-3667): BihLaw.Findings.Bih4167.not_genuine. Čl. 69 st. 1 says which sanction may be imposed on an adult at a trial, čl. 68 when there may be no trial. Čl. 10 st. 2 applies the law to adults only 'kada im se sudi' for offences committed as minors and where the conditions the law lays down are met; čl. 68 is one of these conditions, so it is written as an exception of čl. 69 st. 1. Čl. 69 st. 1 keeps the older minors tried before the age of 23 and the younger ones tried before 21 (art69_keeps_its_field). The transitional rule, čl. 191 st. 3, points the same way: for a trial before 23 it names only whoever acted 'kao stariji maloljetnik'. This is an inference: čl. 69 has no reservation for čl. 68. Reading not taken: the two articles side by side, čl. 69 st. 1 as a power of its own; then the conditions cross and the conflict would be genuine (conflict_side_by_side).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4167",
+    "theorem": "BihLaw.Findings.Bih4167.not_genuine"
+  }
 }

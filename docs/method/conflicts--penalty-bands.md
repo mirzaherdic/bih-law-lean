@@ -86,3 +86,12 @@ band, and nothing collides. The KZ does not say when one act is several, so ask 
   beside the related law's (14 to 17). Where one makes the pair genuine and the other settles it, prove both and leave the finding a `candidate`.
 - **Čl. 377 of the Brčko code against offences of a company's responsible person** (MH-2646, MH-2726, BIH-3650, proved twice): 'službeni položaj' may leave out whoever holds no office, and čl. 235a, which has the same act without 'službeni' and gives
   way to every other offence, would have no case left if čl. 377 reached them all. Čl. 241 also goes beyond čl. 377 by the result alone. No words decide: prove the narrow reading as a control; the finding stays a `candidate`.
+
+## An adult tried for an offence committed as a minor
+
+Decided in MH-3667 (BIH-4159, 4166, 4167, rejected). Both are inferences: say so, and prove the other reading as a control.
+
+- **'Ne može se suditi' beside 'može se izreći … mjera'** (FBiH and Brčko laws on children in criminal proceedings čl. 68, 69 st. 1): a rule on the sanction presupposes a trial the act allows, where the act applies its rules to adults only 'kada im se sudi' and its
+  conditions are met (čl. 10 st. 2). Write the ban on the trial as an `Exception` of the sanction, and show what the sanction keeps.
+- **A paragraph that does not say at what age the offence was committed, between one on younger and one on older minors** (state Krivični zakon čl. 100 st. 1 to 3): it continues the paragraph before it, where by its words alone it would reach even offences
+  committed as an adult, and where a later paragraph's age limit (st. 4) would otherwise single out nobody.

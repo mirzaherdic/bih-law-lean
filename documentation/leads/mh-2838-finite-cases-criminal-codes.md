@@ -14,6 +14,8 @@ beside a permission, was listed from `norms.jsonl` and read (242 pairs, offences
 | BIH-4166 | J čl. 69 st. 1 (an adult under 23 at the trial who acted as a minor may get an educational measure) vs čl. 68 (who has turned 21 is not tried for an offence as a younger minor) | permission conflict, low |
 | BIH-4167 | the same two articles of the Brčko law on children in criminal proceedings (44/11), the twin of J | permission conflict, low |
 
+All three were rejected in MH-3667: S čl. 100 st. 2 continues st. 1 (younger minors), and čl. 68 is a condition of the trial čl. 69 presupposes (čl. 10 st. 2 of J and of the Brčko law).
+
 The RS law on children in criminal proceedings has 'stariji maloljetnik' in čl. 69 st. 1: no overlap. The Brčko law is not one of the acts of this issue; only its čl. 2, 3, 30, 31, 50, 68 and 69 were read here.
 
 ## Schedules (25, all new)

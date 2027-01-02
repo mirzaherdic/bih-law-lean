@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3667 · Rejected BIH-4159, BIH-4166 and BIH-4167 with Lean proofs of no genuine conflict (ages at the offence and at the trial in juvenile criminal law; the other readings proved as controls).
 - 2027-01-02 · MH-3665 · BIH-4160 to 4163 (FBiH foster care register against the state data protection and personal number laws) proved once, stay candidates; the three on special categories rest on open terms; cross-check MH-4054
 - 2027-01-02 · MH-3664 · BIH-4154, 4155, 4156 (events reported late in USK, TK, KS) and BIH-4157 (events in nature parks, USK) proved once against Convention čl. 10; BIH-4158 rejected, no dead rule
 - 2027-01-02 · MH-3661 · Proved BIH-4123 to BIH-4126 once (municipalities fined as creators or holders of records by the archive laws of ZDK, USK, Kanton Sarajevo and ŽZH, against FBiH Zakon o prekršajima čl. 10); ZDK čl. 55 recorded as a second doubt

@@ -3,7 +3,7 @@
   "title": "Adult of 20 tried for an offence committed at 17: juvenile imprisonment possible (state criminal code čl. 100 st. 3) vs only an institutional educational measure (čl. 100 st. 2)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the court that tries an adult for an offence committed as a minor. Witness: a person of 20 is tried for an offence committed at 17, with more than five years of prison prescribed and the conditions of juvenile imprisonment met. St. 3 allows juvenile imprisonment for what an adult did as an older minor; st. 2 says that an adult who has not turned 21 at the trial may be given only ('samo') an institutional educational measure. With an offence of at most five years the clash is wider: st. 2 forbids the trial, st. 3 still allows an institutional measure. Conditions: st. 2 asks for the age at the trial and does not say when or at what age the offence was committed; st. 3 asks for an offence as an older minor and does not limit the age at the trial. Each holds without the other, so they cross. St. 4 shows that st. 3 is not only for those over 21: it is an exception to st. 3 for those who have turned 21. Doubts: (1) the main one: st. 2 can be read as the continuation of st. 1, which is on offences committed as a younger minor ('mlađi maloljetnik', 14 to 16) and on adults who have turned 21; st. 2 would then be on the same offences where the adult has not turned 21, and st. 3 on older minors, and nothing would collide. The order of the paragraphs and the sanction (a younger minor gets only educational measures, čl. 80 st. 2) speak for it, but st. 2 does not say so, and taken by its words it would limit even the trial of an adult of 19 for an offence committed as an adult, which nobody can have meant. (2) If st. 2 is read for both kinds of minor, st. 3 can be called the special rule by the age at the offence. Found by reading the age limits; two features of a person beside each other, no schedule. Text: 37/03 with the amendments to 47/23 applied here; no official consolidated text. Lead: documentation/leads/mh-2838-finite-cases-criminal-codes.md.",
   "found_in": "MH-2838",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision on the reading taken, proved in Lean (MH-3667): BihLaw.Findings.Bih4159.not_genuine. St. 2 does not say as what the person acted, and by its words alone it would limit even the trial of an adult of 19 for an offence committed at 18, which the heading ('koja su učinile kao maloljetnici') leaves out and čl. 101 regulates. It is read as continuing st. 1, on offences committed as a younger minor: st. 1 and 2 divide the question whether the person may be tried at the age of 21; a younger minor may be given only educational measures (čl. 80 st. 2), as st. 2 says; and st. 4 takes those who have turned 21 out of st. 3, so st. 3 gives juvenile imprisonment to adults under 21 too. If st. 2 covered older minors as well, everyone who could get juvenile imprisonment under st. 3 would have turned 21 and the age in st. 4 would single out nobody (st4_age_idle_if_wide). St. 3 is on offences as an older minor, so the two paragraphs share no case. This is an inference: st. 2 has no word 'mlađi'. Reading not taken: st. 2 on every offence committed as a minor; then the conditions cross and the conflict would be genuine (conflict_if_any_minor).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4159",
+    "theorem": "BihLaw.Findings.Bih4159.not_genuine"
+  }
 }

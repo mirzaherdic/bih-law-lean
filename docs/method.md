@@ -97,7 +97,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/corpus-work.md` | Procedures for ingest and norm extraction (rules for texts: `corpus/README.md`; conventions per kind of act: `corpus/conventions/`; notes on single acts: `corpus/notes/`) |
 | `docs/method/conflicts.md` | What counts as a conflict (scopes, non-conflicts, `competence`) |
 | `docs/method/conflicts--fines-and-penalties.md` | Its part on fines, misdemeanour laws and penalties: read it too when a norm sets or limits a fine or a penalty |
-| `docs/method/conflicts--penalty-bands.md` | Its part on criminal penalties: two penalty bands for one act. Read it too when a norm sets or limits a penalty of a criminal code or a cantonal offence |
+| `docs/method/conflicts--penalty-bands.md` | Its part on criminal penalties: two penalty bands for one act, and the trial of an adult for an offence committed as a minor. Read it too when a norm sets or limits a penalty of a criminal code or a cantonal offence |
 | `docs/method/conflicts--companies-and-registration.md` | Its part on company laws and the registration of businesses |
 | `docs/method/conflicts--enforcement.md` | Its part on enforcement procedure laws |
 | `docs/method/conflicts--constitutions-and-elections.md` | Its part on constitutions and the election law: read it too when a norm is of a constitution or the election law |
