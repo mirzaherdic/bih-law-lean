@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3264 · Norms of the Brčko law on employment and rights during unemployment (1/23 to 38/26): 353 norms, every paragraph and list item linked or reviewed.
 - 2027-01-02 · MH-3255 · RS law on temporary maintenance of children (29/26, 23 articles) ingested and linted, no lint entry; the Government's decisions on child benefit bases and on the amount for the parent of four or more children found nowhere, searches recorded; norms MH-3735
 - 2027-01-02 · MH-3256 · Extracted the norms of the RS law on the rights of veterans, čl. 1 to 78 (299 norms, every paragraph and item read); leads for MH-3260 in corpus/notes/rs--social-protection.md
 - 2027-01-02 · MH-3245 · Ingested the 17 FBiH rulebooks on voluntary pension funds (97/17, 304 articles) from the Securities Commission's own texts; no amendment found to 101/26. Norms: MH-3729 to MH-3732; search: MH-3733.

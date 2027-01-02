@@ -228,7 +228,7 @@ Norms extracted in MH-3261 (117, 64 and 59; every paragraph and item linked). Le
 
 ## Employment and rights during unemployment in Brčko District (MH-3042)
 
-Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms yet (MH-3264). What the text shows on a first reading; leads, not findings:
+Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. Norms: `scripts/corpus/brcko_employment_norms.py` (MH-3264: 353, every paragraph and item read; conventions: `corpus/conventions/labour.md`). What the text shows; leads, not findings:
 
 - **References that look wrong**: čl. 10 st. 3 raises the fee 'iz stava 3 ovog člana', which st. 2 sets; čl. 54 st. 5 speaks of 'prava iz člana 53', the article on the benefit itself (the list of
   rights is čl. 52). The linter does not see them: the targets exist.
@@ -239,6 +239,9 @@ Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms
 - **Dismissal**: čl. 18 st. 9 and čl. 15 st. 3 make the decision final and open to an administrative dispute.
 - **Pensions**: čl. 63 needs an entity's pension law and does not say which (`corpus/sources/brcko--social-security.md`); čl. 72 st. 1 tač. h ends the record at 65.
 - **Two transitional rules, two dates**: 'ovog zakona' in čl. 81a is 31/24, in čl. 18a 38/26.
+- **Seen in the extraction (MH-3264)**: čl. 72 st. 1 tač. p ends the record for rights 'iz članova 53 i 62' gained on untrue data: čl. 62 is the health insurance of family members, the unemployed person's own is čl. 61.
+  Čl. 23 st. 1 tač. b has the department set the qualification of an agency's employees 'aktom iz stava 2', st. 2 the Government, on the department's proposal. Čl. 61 st. 3 pays the health contribution only from the day of the
+  decision on the benefit, while čl. 54 st. 2 gives the benefit from the first day after the employment ended; st. 1 has the Government pay for persons in the records, st. 2 the Institute for beneficiaries of the benefit.
 
 ## Bylaws of the Employment Institute of Brčko District (MH-3263)
 

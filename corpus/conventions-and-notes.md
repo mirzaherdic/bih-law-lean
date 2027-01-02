@@ -181,6 +181,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Employment mediation and unemployment benefits (MH-3055, the FBiH law 41/01) | `conventions/labour.md` |
 | Employment mediation and unemployment benefits in RS (MH-3250, the law 30/10 to 114/25 and the rulebook 6/26) | `conventions/labour.md` |
 | Cantonal employment mediation law (MH-3302, Kanton 10 1/13) | `conventions/labour.md` |
+| Brčko employment law (MH-3264, 1/23 to 38/26) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of scripts/corpus/legal_aid_zp_k10_norms.py) | `conventions/legal-profession.md` |
 | Cantonal laws on free legal aid (MH-2945: Kanton Sarajevo 1/12, Zeničko-dobojski 1/14 with its two rulebooks of 2/14, Tuzlanski 17/23) | `conventions/legal-profession.md` |

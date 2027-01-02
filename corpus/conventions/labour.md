@@ -96,3 +96,7 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 
 - Cantonal employment mediation law (MH-3302, Kanton 10 1/13) keeps the words and value keys of MH-3055 (`unemployed person (neuposlena osoba)`, `private agency (privatna agencija)`) and uses `Cantonal Employment Institute (Županijski zavod za upošljavanje)` with its organs in brackets
   (`governing board; Upravno vijeće`, `director; ravnatelj`) and `branch offices of the Cantonal Employment Institute (ispostave za upošljavanje)`. Further value keys: `percent_of_average_pay_over`, `consecutive_terms`.
+
+- Brčko employment law (MH-3264, 1/23 to 38/26) keeps the words and value keys of MH-3055 and MH-3250 (`unemployed person (nezaposleno lice)`, `private agency (Agencija za zapošljavanje)`, `percent_of_own_average_pay`) and uses `Employment Institute (Zavod za zapošljavanje Brčko distrikta)` with its organs
+  in brackets (`governing board; Upravni odbor`, `member of the governing board; član Upravnog odbora`, `director; direktor`), `Employment Institute and private agency (Zavod i Agencija)` and `competent department for labour (nadležno odjeljenje za rad i radne odnose)`. A ground on which a mandate ends is a
+  `definition`, one per item. Service 'od N godina i jedan dan' is `work_years_over` N. Further value keys: `percent_of_average_net_pay_min`, `duration_days_over`, `duration_months_over`, `amount_km_over`, `unpaid_months_over`, `break_days_under`, `waiting_years`, `consecutive_terms`.
