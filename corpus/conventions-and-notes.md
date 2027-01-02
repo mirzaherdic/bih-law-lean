@@ -246,6 +246,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Parent carers (MH-3243, FBiH 75/21) | `conventions/social-protection.md` |
 | Zenica-Doboj laws (MH-3283) | `conventions/social-protection.md` |
 | The Goražde law (MH-3286, BPK 8/22) | `conventions/social-protection.md` |
+| The West Herzegovina law (MH-3307, ŽZH 16/01 to 8/26) | `conventions/social-protection.md` |
 | Bylaws on child and maternity allowances and on health insurance of the uninsured (MH-3302, Kanton 10) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
