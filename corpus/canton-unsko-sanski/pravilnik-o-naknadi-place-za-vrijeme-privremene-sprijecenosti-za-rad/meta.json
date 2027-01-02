@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o uvjetima i načinu ostvarivanja prava na naknadu plaće odnosno novčanu naknadu, visini naknade plaće i najvišeg iznosa naknade plaće koja se isplaćuje na teret sredstava obaveznog zdravstvenog osiguranja za vrijeme privremene spriječenosti za rad osiguranika",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 2/10",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2010/sl_br_2_2010.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:25Z",
+  "consolidated": false,
+  "articles": 19,
+  "published": {
+    "issue": "2/10",
+    "date": "2010-02-25",
+    "source": "the issue's masthead ('25. februara 2010.')"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "Original text, the current version: Službeni glasnik USK 2/10 (25 February 2010, item 13; adopted by the management board (Upravni odbor) of the Zavod zdravstvenog osiguranja Unsko-sanskog kantona on 28. 1. 2010); in force on publication (čl. 19). Its čl. 18 ended the temporary decision 6/09, which had ended the decision 15/06 with its change 15/07; those earlier acts are not ingested. The highest amount is set by a decision of its own, odluka-o-najvisem-iznosu-naknade-place (29/12).",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'), so each line that is not a list item is a paragraph.",
+    "Printed as in the gazette: 'spriječnosti', 'posljedenjeg', 'nakandu', 'osiguranicama' for 'osiguranicima' (čl. 6), 'članom 6. stav 1. tačke 10. Zakona o doprinosima' (čl. 5).",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 2/10: id 139, sl_glasnik_2010/sl_br_2_2010.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: none. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (1): 'vac, s tim da se osnovica' / 'za naknadu određuje u odn'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 2/10 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (1): Unsko-sanskog.",
+    "Where the hyphen is printed again at the start of the next line ('nastavno-' / '-naučnog'), it was kept once (1): Unsko-sanskog; hyphens printed twice inside a line ('naučno- -nastavnom', 'nastavno- - umjetničko') are kept as printed.",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 3 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

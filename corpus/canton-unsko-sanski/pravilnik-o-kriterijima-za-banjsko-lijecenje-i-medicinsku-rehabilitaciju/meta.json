@@ -1,0 +1,30 @@
+{
+  "title": "Pravilnik o kriterijima za upućivanje osiguranih lica Zavoda zdravstvenog osiguranja Unsko-sanskog kantona na banjsko liječenje i medicinsku rehabilitaciju",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 3/20",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/5e3cad47bb1d9_03.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:26Z",
+  "consolidated": false,
+  "articles": 22,
+  "published": {
+    "issue": "3/20",
+    "date": "2020-02-06",
+    "source": "the issue's masthead ('Četvrtak, 6. februar 2020.')"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "Original text, the current version: Službeni glasnik USK 3/20 (6 February 2020, item 96; adopted by the management board (Upravni odbor) of the Zavod zdravstvenog osiguranja Unsko-sanskog kantona on 30. 10. 2019); in force on adoption (čl. 22).",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'), so each line that is not a list item is a paragraph.",
+    "Printed as in the gazette: 'primjenju je se' (čl. 22), 'rehabiltiaciju' (čl. 10), 'cerabralnom', 'nalazu operater' (čl. 9), 'starija od tri mjeseci' (čl. 9).",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 3/20: id 496, 5e3cad47bb1d9_03.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: none. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (1): 'od cijene usluge ugovorne' / 'zdravstvene ustanove za m'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 3/20 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (1): Unsko-sanskog.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (98×), 'Ĉ' to 'Č' (22×), 'ţ' to 'ž' (46×), 'Ċ' to 'đ' (11×) (no other character of these fonts is so mapped in the act; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje').",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 1 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

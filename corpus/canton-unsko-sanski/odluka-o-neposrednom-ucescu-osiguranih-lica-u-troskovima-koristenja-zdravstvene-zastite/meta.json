@@ -1,0 +1,26 @@
+{
+  "title": "Odluka o neposrednom učešću osiguranih lica u troškovima korištenja zdravstvene zaštite na teritoriji Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 2/24, 26/24",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/6298ab5392cb0_17.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/65a845f17994e_02.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/66eaba347ada9_26.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:22Z",
+  "consolidated": false,
+  "articles": 22,
+  "notes": [
+    "The consolidated text was established on 16. 5. 2022 by the Assembly's Komisija za Ustavna, zakonodavno-pravna i pitanja evropskih integracija (30th session, under čl. 156 of the Assembly's rules of procedure), item 760 of Službeni glasnik USK 17/22 (2 June 2022); it takes in the decision 17/05 and its changes up to 4/22, which its čl. 20 lists. Consolidated here by hand with the two later changes, both of čl. 4 st. (2): 2/24 (17 January 2024, item 10; adopted by the Assembly on 26. 12. 2023; in force on the day after publication), which has the premium paid in full by the last day of April, and 26/24 (18 September 2024, item 1247; adopted and in force on 9. 9. 2024), which puts October for April.",
+    "The premium itself is set each year by a decision of the Assembly under čl. 3; for 2025 it is 5,00 KM (2/25, item 7, not ingested). That decision does not change this act.",
+    "Printed as in the gazette: 'učestvuju', item 92 of čl. 6 without its full stop, 'labaratorijske', 'citoskopija', 'inicizije', 'od 81 do120 km'. Čl. 10a is headed '10a.' without the word 'Član', which was added. Čl. 17 (premium for 2006) and čl. 18 are rules of the first decision of 2005 that the consolidated text keeps. Čl. 9 st. (1) has lettered items only, though čl. 10 g) cites 'člana 9. tačka 4. Zakona o dopunskim pravima branilaca', another act.",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 17/22: id 581, 6298ab5392cb0_17.pdf; 2/24: id 640, 65a845f17994e_02.pdf; 26/24: id 664, 66eaba347ada9_26.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: 2/24 and 26/24 alone. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (15): 'druga lica iz stava (2) i' / '(3) ovog člana uplate pre'; 'rnoj zdravstvenoj zaštiti' / '3,00 KM'; 'jeta ljekara specijaliste' / '10,00 KM'; 'analize-po nalazu 2,00 KM' / '12.EKG sa očitovanjem 10,'; 'intigrafija jednog organa' / '40,00 KM'; '20. klirens PTA' / '40,00 KM'; '27. pletizmografija' / '15,00 KM'; ' pletizmografija 15,00 KM' / '28.spirometrija'; ' 15,00 KM 28.spirometrija' / '10,00 KM'; ' 28.spirometrija 10,00 KM' / '29.bronhoskopija'; '10,00 KM 29.bronhoskopija' / '30,00 KM'; 'a rezonanca sa kontrastom' / '150,00 KM'; 'a rezonanca bez kontrasta' / '120,00 KM'; 'ntna obrada rana 10,00 KM' / '92 ambulantna obrada veći'; 'oda u nabavci lijeka 100%' / '-po receptu 1,00 KM'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 17/22, 2/24, 26/24 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (2): Unsko-sanskog, nervno-mišićnih.",
+    "Edits applied: 2/24 čl. 1: replace_paragraph čl. 4; 26/24 čl. 1: replace čl. 4.",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 6 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

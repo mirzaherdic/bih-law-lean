@@ -1,10 +1,10 @@
-# Sources: Unsko-sanski kanton: health insurance and health care bylaws, to ingest
+# Sources: Unsko-sanski kanton: health insurance and health care bylaws
 
 Part of `corpus/sources/canton-unsko-sanski.md`, which names the other parts.
 
 ## Unsko-sanski kanton: health insurance bylaws not yet in the corpus (MH-3105)
 
-Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below are **not in the corpus** and may not be cited until ingested. 'Site only' means that no gazette number was found: the ingest looks for one first.
+Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; an act below is in the corpus only where the section on MH-3402 says so, and may not be cited before. MH-3402 read the acts and corrected the survey where that section differs. 'Site only' means that no gazette number was found: the ingest looks for one first.
 
 **Basis.** The canton has no health insurance law of its own; the federal one applies. The institute's site is `https://www.zzousk.ba`; the gazette's issues download without login from `https://www.sluzbeniglasnikusk.com/do.php?form=download&id=N` (the id is given in brackets). Ingest: MH-3402.
 
@@ -29,3 +29,24 @@ Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' con
 - **Text not found**: the institute's statute 12/15, 9/19 (cited only).
 - **Site only**: MammaPrint and prenatal tests (17. 4. 2026), glucagon (27. 6. 2024).
 - **Waiting lists**: no act of the canton found. The federal rules apply where they exist; nothing further to search.
+
+## Unsko-sanski kanton: health insurance and health care bylaws, ingested (MH-3402)
+
+Read on 2027-01-02 from the whole issues of Službeni glasnik USK (`https://www.sluzbeniglasnikusk.com/do.php?form=download&id=N`, no login; the id in brackets). Script: `scripts/corpus/usk_health_insurance.py`, notes in `usk_health_insurance_notes.py`; the edit lists are in `scripts/corpus/amendments/`. Every act has a gazette number, so none is taken from the institute's site. For later changes the contents pages up to 28/26 (738) and the text of 29/26 (739, 23 December 2026) were searched.
+
+| Subject | Act | Gazette | State |
+|---|---|---|---|
+| Co-payment | Odluka o neposrednom učešću osiguranih lica | 17/22 (581, item 760, official consolidated text), 2/24 (640, item 10), 26/24 (664, item 1247) | **Ingested**, the two changes applied. 2/25 (681, item 7) is not a change: it sets the premium for 2025 at 5,00 KM |
+| Medical devices, scope | Odluka o obimu prava na ortopedska i druga pomagala | 17/22 (581, item 761, official consolidated text of 8/10, 19/11, 11/21) | **Ingested**. 8/10 itself answers 404 and is not needed |
+| Medical devices, list | Odluka o jedinstvenoj listi | 22/21 (549, item 752), 16/26 (726, item 737) | **Ingested**. 16/26 replaces the whole list, so 31/21 (558) and 22/24 (660, correction item 1002) are superseded; 1/26 and 5/26 hold no change of it |
+| Medical devices, procedure | Uputstvo, 76 articles with forms | 29/18 (452, item 822); earlier 2/10, 5/17 | **Not ingested**: readable, filed as MH-3639. 16/26 čl. 3 orders a new instruction within 15 days; none was found to 29/26 |
+| Treatment outside the canton and abroad | Odluka o uvjetima i načinu korištenja | 27/19 (487, item 949) | **Ingested** |
+| Travel costs | Odluka o naknadi troškova prijevoza | 27/19 (487, item 950) | **Ingested**. It alone applies: its čl. 12 ended the decisions of 2013 and 2014 (15/13, 19/13, 4/14). Its forms are not printed |
+| Refund | Pravilnik o načinu i postupku povrata sredstava | 4/15 (24), 27/19 (487, item 951) | **Ingested**, the change applied. The survey's doubt is settled: 4/15 of 20 May 2015; it covers care in the canton, not abroad |
+| Sick leave, procedure | Odluka o postupku i rokovima, with the table of time limits | 12/07 (210, items 208 and 209), 16/07 (214, item 346) | **Ingested**, the change applied. The instruction on the forms (12/07 item 210, 16/07 item 347) holds only forms: not ingested |
+| Sick pay | Pravilnik o naknadi plaće | 2/10 (139, item 13) | **Ingested**. It ended 6/09, which had ended 15/06 and 15/07, the acts the survey names |
+| Sick pay, highest amount | Odluka o najvišem iznosu | 29/12 (111, item 969, not 970) | **Ingested** |
+| Rehabilitation in spas | Pravilnik o kriterijima | 3/20 (496, item 96) | **Ingested** |
+| Free choice of doctor | Pravilnik | 17/16 (375, item 907), 34/18 (457, item 980) | **Ingested**, the change applied. The form is not printed |
+| Pharmacies | Pravilnik o Registru verificiranih apoteka | 31/24 (673, item 1529) | **Ingested**. Contracts 16/08 and the yearly lists of locations: not ingested |
+| Examination of the dead | Odluka o mrtvozorničkoj službi | 25/26 (735, item 1319) | **Ingested**. It ended 10/23 with its changes |

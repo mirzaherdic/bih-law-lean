@@ -1,0 +1,40 @@
+{
+  "title": "Odluka o postupku i rokovima za utvrđivanje privremene spriječenosti za rad osiguranika Zavoda zdravstvenog osiguranja Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 12/07, 16/07",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2007/12_2007.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/sl_glasnik_2007/16_2007.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:25Z",
+  "consolidated": false,
+  "articles": 24,
+  "published": {
+    "issue": "12/07",
+    "date": "2007-06-20",
+    "source": "the issue's masthead ('20. juna 2007.')"
+  },
+  "paragraphs_by_position": true,
+  "repealed": {
+    "čl. 12": {
+      "by": "16/07 čl. 6",
+      "footnote": "Član 12. briše se."
+    }
+  },
+  "notes": [
+    "Consolidated by hand: Službeni glasnik USK 12/07 (20 June 2007, items 208 and 209; adopted by the management board (Upravni odbor) of the Zavod zdravstvenog osiguranja Unsko-sanskog kantona on 27. 3. 2007; in force on adoption) with 16/07 (10 September 2007, item 346; adopted on 30. 8. 2007; in force on publication). Čl. 24 applies it until the FBiH Government adopts its own rulebook on temporary incapacity for work; none is in corpus/fbih, and none was found in the survey of MH-3105.",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'), so each line that is not a list item is a paragraph. 16/07 čl. 1 adds two paragraphs to čl. 6 and renumbers 'stavovi (2), (3) i (4)', though čl. 6 had three paragraphs, not four; after the change it has five. Čl. 20 still cites 'člana 16, 17, 18, 19. i 20.', which 16/07 did not change, and čl. 12 is deleted without renumbering. 16/07 čl. 3 puts OB-4 for OB-5 in čl. 9 and leaves 'od kojih se po jedan uručuje osiguraniku, a drugi se odlaže'; its new words at the end of the second item close without a mark.",
+    "Prilog 1 is item 209, the table of the longest time limits by diagnosis, which čl. 2 calls Prilog 1: one row per paragraph, the cells joined by ' | ' (number, ICD-10 code, disease, time limit); group headings have empty first cells. Kept as printed: the number 233 twice, rows without a number (A20, A24, A25), 'do 7 dan' (335), '(N30-N39' (486), 'O00-008' (511), 'Mela noma', 'Bla stomikoza', 'OREMEĆAJIMA' and names of diseases cut short ('kod bolesti'). In row 505 the last letter of 'mensruacijskim' is drawn over the line of the table and was put back.",
+    "Also printed so: 'Izabrani doktor medi obavezan je' (čl. 9), 'transplatacije' (čl. 8). The instruction on the forms OB-1 to OB-5 (12/07 item 210, changed by 16/07 item 347) holds only forms and is not ingested.",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 12/07: id 210, sl_glasnik_2007/12_2007.pdf; 16/07: id 214, sl_glasnik_2007/16_2007.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: 16/07 alone. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (1): 'cine primarne zdravstvene' / 'zaštite zdravstvene ustan'.",
+    "The issue divides words at line ends; those the text layer joined with their hyphen were written without it: zdrav-stvenoj, spriječe-nosti. The hyphens of compounds (Unsko-sanskog) were kept.",
+    "Where the hyphen is printed again at the start of the next line ('nastavno-' / '-naučnog'), it was kept once (1): Unsko-sanskog; hyphens printed twice inside a line ('naučno- -nastavnom', 'nastavno- - umjetničko') are kept as printed.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'è' to 'č' (100×), 'æ' to 'ć' (26×), 'ð' to 'đ' (49×), 'È' to 'Č' (27×), 'Æ' to 'Ć' (1×), 'Ð' to 'Đ' (3×) (no other character of these fonts is so mapped in the act).",
+    "Edits applied: 16/07 čl. 1: insert_paragraph čl. 6; 16/07 čl. 1: insert_paragraph čl. 6; 16/07 čl. 2: replace čl. 8; 16/07 čl. 2: replace_paragraph čl. 8; 16/07 čl. 3: replace čl. 9; 16/07 čl. 3: replace čl. 9; 16/07 čl. 3: replace čl. 9; 16/07 čl. 3: replace čl. 9; 16/07 čl. 4: replace čl. 10; 16/07 čl. 5: replace čl. 11; 16/07 čl. 5: replace čl. 11; 16/07 čl. 5: replace čl. 11; 16/07 čl. 5: replace čl. 11; 16/07 čl. 5: replace čl. 11; 16/07 čl. 6: repeal čl. 12; 16/07 čl. 7: replace čl. 14; 16/07 čl. 8: replace čl. 22.",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 3 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

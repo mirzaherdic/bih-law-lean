@@ -1,0 +1,28 @@
+{
+  "title": "Odluka o utvrđivanju organizacije i rada mrtvozorničke službe na području Unsko-sanskog kantona",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 25/26",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/6ac93dc543a9c_25.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:26Z",
+  "consolidated": false,
+  "articles": 13,
+  "published": {
+    "issue": "25/26",
+    "date": "2026-10-09",
+    "source": "the issue's masthead ('Petak, 9. oktobra 2026.')"
+  },
+  "notes": [
+    "Original text, the current version: Službeni glasnik USK 25/26 (9 October 2026, item 1319; the Ministry of Health, under čl. 205 of the FBiH Zakon o zdravstvenoj zaštiti); in force on adoption, 22. 9. 2026 (čl. 13). Its čl. 12 ended the decision 10/23 with its changes up to 23/26, which are not ingested.",
+    "Čl. 3 appoints doctors by name, as the gazette publishes them for this public office.",
+    "Printed as in the gazette: 'Obrascu l. Pravilnika' (a letter for the figure 1, čl. 11), 'Arnautović dL Hamad' for 'dr.' (čl. 3), and the same title over čl. 6 and čl. 7. The heading of čl. 1, printed 'Član l.', is given as čl. 1.",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 25/26: id 735, 6ac93dc543a9c_25.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: none. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (4): 'čju Unsko-sanskog kantona' / 'Član l.'; 'o-sanskog kantona Član l.' / '(Predmet Odluke)'; ' Član l. (Predmet Odluke)' / 'Ovom Odlukom utvrđuje se '; 'aj o izvršenim uviđajima,' / 'odnosno uslugama mrtvozor'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 25/26 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (1): Unsko-sanskog.",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 5 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

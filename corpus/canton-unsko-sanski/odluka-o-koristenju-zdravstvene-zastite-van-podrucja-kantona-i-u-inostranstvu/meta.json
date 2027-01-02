@@ -1,0 +1,30 @@
+{
+  "title": "Odluka o uvjetima i načinu korištenja zdravstvene zaštite osiguranih lica Zavoda van područja Unsko-sanskog kantona i u inostranstvu",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "bylaw",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 27/19",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/5db8ad61af29c_27.pdf"
+  ],
+  "fetched_at": "2027-01-02T01:51:24Z",
+  "consolidated": false,
+  "articles": 30,
+  "published": {
+    "issue": "27/19",
+    "date": "2019-10-29",
+    "source": "the issue's masthead ('Utorak, 29. oktobar 2019.')"
+  },
+  "paragraphs_by_position": true,
+  "notes": [
+    "Original text, the current version: Službeni glasnik USK 27/19 (29 October 2019, item 949; adopted by the management board (Upravni odbor) of the Zavod zdravstvenog osiguranja Unsko-sanskog kantona on 26. 9. 2019); in force on adoption (čl. 30). It ended the decisions 01-37-1444/04 and 01-37-2728/14. The statement of reasons (Obrazloženje) printed after the signature is left out.",
+    "The act numbers no paragraph and cites them by position ('stava 1. ovog člana'), so each line that is not a list item is a paragraph. The bullets of čl. 6 and 9 are the Symbol font's private-use U+F0B7, read as '•'.",
+    "Printed as in the gazette: 'Federacije Bosne i („Službene novine' (čl. 1, a word missing), 'predhohodno', 'zdravstvenim ustanova' and, in čl. 21, 'u u najbližu'. Čl. 4 and 5 speak of the hospital's Stručni tim, čl. 7 and 9 also of a Stručni konzilij.",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, which downloads without a login through 'do.php?form=download&id=N' and redirects to the file (read 2027-01-02): 27/19: id 487, 5db8ad61af29c_27.pdf.",
+    "Amendment check (2027-01-02, MH-3402): the contents pages of the archive's issues up to 28/26 (id 738) and the text of 29/26 (id 739, 23 December 2026) were searched for the act's title and for changes and corrections to it: none. The whole texts of the other issues were not searched, so an act that changes it under another title could be missed.",
+    "Text as extracted (scripts/corpus/usk_health_insurance.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The running headers and page numbers were dropped. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (10): 'ine Federacije BiH“ broj:' / '30/97, 7/02, 70/08 i 48/1'; 'ine Federacije BiH“ broj:' / '41/01 i 7/02) i Sporazuma'; 'tenja zdravstvene zaštite' / 'osiguranih lica na terito'; 'brava pratioca osiguranom' / 'licu prilikom odobrenja l'; 'cije sa dodatnim nalazima' / '(laboratorijskim ili dija'; 'ijagnostičkim pretragama)' / 'ili dodatnim specijalisti'; 'ne ustanove van kantona i' / 'zbog nabavke i ugradnje o'; 'riji Bosne i Hercegovine,' / 'van područja entiteta odn'; 'd nadležnog doma zdravlja' / 'Prilikom odlučivanja o za'; 'aju, da je liječenje bilo' / 'planirano ili predvidivo,'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 27/19 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (6): Unsko-sanskog, Zavoda-sekretari, banjsko-klimatskim, banjsko-klimatsko, lica-podnosioca, pacijent-osigurano.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (253×), 'Ĉ' to 'Č' (40×), 'ţ' to 'ž' (107×), 'Ċ' to 'đ' (33×), 'Ţ' to 'Ž' (2×) (no other character of these fonts is so mapped in the act; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje').",
+    "Lines the text layer joins or breaks otherwise than the page were set right in 2 places (\"fixes\" in scripts/corpus/usk_health_insurance.py)."
+  ]
+}

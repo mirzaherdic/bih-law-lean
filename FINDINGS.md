@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **262** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **96**
+Total: broken reference to another act: **9** · broken internal reference: **263** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **98**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49896,6 +49896,24 @@ broken internal reference: 1 · repeated word: 1
 
 - LINT-00101 (probable, broken internal reference) čl. 153: “člana 21. stav (5) ovog zakona” → čl. 21 st. 5. canton-tuzlanski/zakon-o-visokom-obrazovanju čl. 21 has 4 paragraph(s) (numbered 1 to 4). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00101`
 - LINT-00102 (probable, repeated word) čl. 83: “člana člana”. 'člana člana' in čl. 83 st. 4, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiZakonOVisokomObrazovanju.lint_00102`
+
+### corpus/canton-unsko-sanski/odluka-o-koristenju-zdravstvene-zastite-van-podrucja-kantona-i-u-inostranstvu
+
+repeated word: 1
+
+- LINT-00678 (probable, repeated word) čl. 21: “u u”. 'u u' in čl. 21, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiOdlukaOKoristenjuZdravstveneZastiteVanPodru.lint_00678`
+
+### corpus/canton-unsko-sanski/odluka-o-neposrednom-ucescu-osiguranih-lica-u-troskovima-koristenja-zdravstvene-zastite
+
+broken internal reference: 1
+
+- LINT-00679 (certain, broken internal reference) čl. 17: “člana 3. stav (3) ove Odluke” → čl. 3 st. 3. canton-unsko-sanski/odluka-o-neposrednom-ucescu-osiguranih-lica-u-troskovima-koristenja-zdravstvene-zastite čl. 3 has 1 paragraph(s) (a single paragraph, unnumbered). Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiOdlukaONeposrednomUcescuOsiguranihLicaUTros.lint_00679`
+
+### corpus/canton-unsko-sanski/odluka-o-postupku-i-rokovima-za-utvrdjivanje-privremene-sprijecenosti-za-rad
+
+repeated word: 1
+
+- LINT-00680 (probable, repeated word) Prilog 1: “i i”. 'i i' in Prilog 1 st. 272, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiOdlukaOPostupkuIRokovimaZaUtvrdjivanjePrivr.lint_00680`
 
 ### corpus/canton-unsko-sanski/pedagoski-standardi-i-normativi-za-osnovno-obrazovanje
 

@@ -407,8 +407,16 @@ def join(a: str, b: str, hyphens: list[tuple[str, str]]) -> str:
     return pdf_text.join(a, b)
 
 
+def at_number(lines: list[str], number: str) -> int:
+    """The line of an item's number in the issue: a line of its own or, where the layout step joined it to the signature
+    of the act before ('… Bihać Fatka Kulenović ▐▐▐▐ 760.', 17/22; MH-3402), the first line that ends in it."""
+    if number in lines:
+        return lines.index(number)
+    return next(i for i, line in enumerate(lines) if line.endswith(" " + number))
+
+
 def cut(lines: list[str], act: dict) -> list[str]:
-    number = lines.index(act["number"])
+    number = at_number(lines, act["number"])
     start = next(i for i in range(number, len(lines)) if lines[i] == act["start"])
     # A consolidated text established by the Assembly's commission prints its chair's title before the number
     # ("Predsjedavajuća Komisije za ustavna, Broj: …", 27/24; MH-152): "end" names that line's start.
@@ -659,9 +667,12 @@ def amending_act_text(raw: bytes, amendment: dict) -> str:
         if line not in lines:
             raise SystemExit(f"{amendment['item']}: masthead line not found: {line!r}")
         lines.remove(line)
-    start = next(i for i, line in enumerate(lines) if line == amendment["item"]
-                 or line.startswith(amendment["item"] + " "))
-    end = next(i for i in range(start, len(lines)) if SIGNATURE.match(lines[i]))
+    start = next((i for i, line in enumerate(lines) if line == amendment["item"]
+                  or line.startswith(amendment["item"] + " ")), None)
+    if start is None or amendment.get("joined_number"):   # the number ends the line of the signature before it
+        start = at_number(lines, amendment["item"])
+    end = next(i for i in range(start + 1, len(lines)) if SIGNATURE.match(lines[i])
+               or ("end" in amendment and lines[i].startswith(amendment["end"])))
     return " ".join(" ".join(lines[start:end]).split())
 
 

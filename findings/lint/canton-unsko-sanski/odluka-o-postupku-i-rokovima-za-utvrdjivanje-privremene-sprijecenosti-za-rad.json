@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00680",
+  "category": "repeated_word",
+  "act": "canton-unsko-sanski/odluka-o-postupku-i-rokovima-za-utvrdjivanje-privremene-sprijecenosti-za-rad",
+  "article": "Prilog 1",
+  "quote": "i i",
+  "target": "'i' twice",
+  "word": "i",
+  "paragraph": 272,
+  "offset": 81,
+  "evidence": "'i i' in Prilog 1 st. 272, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonUnskoSanskiOdlukaOPostupkuIRokovimaZaUtvrdjivanjePrivr.lint_00680",
+  "found_in": "MH-3402"
+ }
+]
