@@ -53,7 +53,7 @@ Cross-checked in MH-3967: BIH-4455, 4459, 4460 certified; BIH-4463 proved twice 
 
 ## Certifying (MH-3787)
 
-BIH-4451 to 4454 and 4464 are proved once. 'Prava utvrđena ovim Zakonom' are read as the federal rights, with the other reading as a control; grounds in `BihLaw/Findings/Bih4452.lean` (not to be opened before
+BIH-4451 to 4454 and 4464 are proved twice (cross-check MH-3965): 4452, 4453 and 4454 are certified, 4451 and 4464 stay candidates. 'Prava utvrđena ovim Zakonom' are read as the federal rights, with the other reading as a control; grounds in `BihLaw/Findings/Bih4452.lean` (not to be opened before
 a cross-check of these findings). For the other pairs with 60/23, also of other cantons:
 
 - The canton regulates the federal rights and may only widen them (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove the separate right as a control.

@@ -37,11 +37,14 @@ Decided in MH-2460 on the labour laws of two cantons:
   clause such as čl. 6 st. 2 there, no right for who 'može koristiti' it under other rules, speaks against a further right), BIH-4331 and 4332 left candidates. Date the witness after 9 July 2025, when 52/22 čl. 46 stopped sending the compensation to the cantons' rules.
   So is whether the cantonal law is a 'drugi zakon' of its čl. 1, and, where the canton's article names only one group ('žena-majka', the time of the leave), whether its silence on the others refuses them or leaves a right
   not carried out (MH-3777, MH-3964, BIH-4376, 4377, proved twice, candidates): two more controls.
-- **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787, BIH-4451 to 4454, 4464, proved once; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
+- **A cantonal chapter with the rights of 60/23 on civilian victims of war under the same names** (West Herzegovina, MH-3787 and MH-3965, BIH-4452 to 4454, certified; Kanton Sarajevo BIH-2592, 2593): read as the federal rights, which
   the canton regulates and may only widen (60/23 čl. 3, 4, 6, 56). An inference, no clause decides: prove a separate cantonal right as a control. Items f) to m) are left to cantonal rules (čl. 11 st. 3): how they are carried
   out, not who has them; the same control. Choosing and dating the witness: `documentation/leads/mh-3310-zzh-social-protection.md`.
   Look for a clause that the cantonal right falls away for whoever meets the conditions of the same right elsewhere (Srednjobosanski kanton čl. 122 st. 1; MH-3964, BIH-4372, certified): by its words it ends the cantonal right in every case 60/23 covers,
   so take a victim only the cantonal law covers (a terrorist attack after the war, čl. 103 st. 1 tač. 4).
+  A clause that reaches only who already uses the right ('koriste po drugim propisima', West Herzegovina čl. 8 st. 1) does not end it for a first request.
+  The inference carries a certificate for the cash allowances, items a) to e) (čl. 11 st. 2: 'po ovom zakonu', 30 % from the cantonal budgets). It does not by itself where a second open reading is needed:
+  for items f) to m), who has the right (BIH-4451, whose cantonal employment law is also unread), and for čl. 20 st. 2, whether it only lifts the limit of st. 1 (BIH-4464). Both proved twice, left `candidate`.
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 - **A cantonal law that has the Government set a base, against a federal law that fixes it** (West Herzegovina Canton, 60/23 čl. 16; MH-3788, BIH-4456, rejected): it names who sets it, not how high; only a decision with another figure can collide.
   An inference: prove the free choice as a control. A fixed share of that base still collides with another federal share (BIH-4455, certified): give the base the federal level in the witness.
