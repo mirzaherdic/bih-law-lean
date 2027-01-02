@@ -32,6 +32,11 @@ page lists no act: 66 issues (2007/017, 025; 2013/016; 2014/091; 2015/015, 047, 
 2019/018, 031, 047, 049, 051, 057, 058, 067, 071; 2020/003, 005, 009, 011, 019, 037, 042, 050; 2021/037, 055, 072; 2022/002, 007, 009, 020, 032, 034,
 036, 048, 052, 058, 061, 063, 088; 2023/033, 067, 069, 073, 089; 2024/001, 030, 045, 076; 2025/019, 027, 055, 061, 080; 2026/001, 005).
 
+**Decided in MH-3649.** BIH-4104, 4105, 4106 and 4107 are proved once. The three, four and five years run from the ruling on the conditions for work; the one
+year of HEL čl. 49 st. 3 is counted from the entry in the Register, an inference. HEL čl. 81 st. 2 (the request 'u skladu s rokovima' of the Ministry's acts) was weighed as
+a clause by which the law gives way and not taken: it would leave čl. 49 st. 3 and čl. 78 st. 1 without effect. BIH-4110 is rejected: čl. 34 read with čl. 29 st. 2
+means the legally binding refusal.
+
 Next stage: MH-3649 (BIH-4104 to 4107, 4110) and MH-3650 (BIH-4108, 4109, 4111, 4113).
 
 ## Pairs dropped
