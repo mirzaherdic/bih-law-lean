@@ -237270,9 +237270,13 @@
         "quote": "Izuzetno od uslova propisanih stavom (1) ovog člana dijete poginulog, umrlog, nestalog branioca, ostvaruje i dalje prava utvrđena ovim Zakonom, bez obzira na godine života na način i pod uslovima propisanim ovim Zakonom, i to prava propisana u članu 7. tačka a), j), k), l), m), n), o), p) i š)."
       }
     ],
-    "explanation": "Who: the ministry that decides on spa treatment for the adult child of a fallen soldier, whose family benefit ended with schooling, and who needs to continue treatment of an illness. Čl. 3 st. 2 keeps the status, and every right given to a 'lice iz člana 3.' follows it; spa treatment (čl. 7 tač. i) is one. Čl. 46 st. 1 ends the rights with the status under the federal law, and the exception of st. 3 names nine rights without tač. i. The same holds for the other rights left out of the list that čl. 3 persons have. Priority: čl. 3 st. 2 was inserted by 27/23, which also amended the list in čl. 46 st. 3 (it added a and š), so neither is later; the list is narrower on rights but čl. 3 st. 2 is general, and a certify issue has to decide whether the list is the special rule. Main doubt: 'ostvaruje prava na način propisan Zakonom' may send to čl. 46 st. 3, which then only says which rights; the two would fit together and the status would add nothing of its own. Second doubt: čl. 46 st. 1 ends rights with the 'svojstvo'; if čl. 3 st. 2 keeps the status, st. 1 may never apply to the child, but then st. 3 would be empty. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4298.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the ministry that decides on spa treatment for the adult child of a fallen soldier, whose family benefit ended with schooling. Čl. 3 st. 2 keeps the status, and every right given to a 'lice iz člana 3.' follows it; spa treatment (čl. 7 item i, čl. 19 st. 1) is one. Čl. 46 st. 1 ends the rights with the status, and the exception of st. 3 names the rights the child keeps, without item i. The same holds for other rights of čl. 3 persons left out of the list, such as the costs of treatment (čl. 14) and legal aid (čl. 43). Priority: both are in one law, both rules are about the same child, and 27/23 wrote čl. 3 st. 2 and added to the list at the same time, so no rule decides. Readings: (1) 'na način propisan Zakonom' in čl. 3 st. 2 may bring in the list, and then nothing collides (no_collision_if_list_referred_to); that the same amending law added items a and š to the list speaks for it, that 'način' is the manner and not the extent speaks against. (2) If the child keeps the status, čl. 46 st. 1 may never reach them, and nothing collides (no_collision_if_status_kept); but then st. 3 would be empty. (3) Against čl. 46 st. 1 on every holder of a status, čl. 3 st. 2 is the narrower rule and prevails (settled_against_st1_whole); so does the right to spa treatment compared alone (settled_if_spa_alone). No words choose, so the finding stays a candidate. Federal law speaks for the child: čl. 20a of the FBiH veterans' law (33/04, inserted by 29/22) gives these children 'sva druga prava' of the cantonal laws. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4298",
+      "theorem": "BihLaw.Findings.Bih4298.conflict"
+    }
   },
   {
     "id": "BIH-4299",
@@ -237319,16 +237323,20 @@
         "quote": "Banjsko liječenje za lice iz člana 19. stav (2) i (4) ovog Zakona, podrazumijeva liječenje koje je neophodno kao nastavak liječenja od posljedica ranjavanja … ili kao nastavak bolničkog liječenja"
       }
     ],
-    "explanation": "Who: a veteran who is not a recognised invalid (those have st. 3) and whose specialist prescribes spa treatment to continue the out-patient treatment of a wound. St. 1 and 2 give the right as a continuation of treatment; čl. 20 st. 1 sets continued treatment and continued hospital treatment side by side with 'ili', and says so for the persons of st. 4 too. St. 4 gives the same persons the same thing, which st. 1 and 2 call 'medicinska rehabilitacija', 'isključivo' after a hospital. Priority: paragraphs of one article, same rank; st. 4 may be read as the narrower rule for a stay in a 'banjsko lječilište' against treatment in other institutions, and then it settles the pair. Doubts: (1) that reading leaves st. 1 and 2 with out-patient treatment and with 'druge zdravstvene ustanove', which is coherent; but st. 2 also names institutions that use a natural factor, that is spas; (2) st. 4 may be a second right for illnesses not caused by the war, which čl. 20 st. 1 would support with its last limb; then nothing collides, but the text of st. 4 does not say so. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4299.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: a veteran who is not a recognised invalid (those have st. 3) and whose specialist recommends a spa resort to continue the out-patient treatment of a wound. St. 1 and 2 give the right as a continuation of treatment. St. 4 gives the same persons rehabilitation in a spa resort 'isključivo' as a continuation of hospital treatment. Priority: one article, and the conditions cross: st. 2 also covers other institutions, st. 4 also other illnesses. Readings: (1) st. 4 may be a further right, after any hospital treatment, and then nothing collides (no_collision_if_further_right, no_collision_if_other_cases); čl. 20 st. 1 speaks for it, since for the persons of 'stav (2) i (4)' it names the continued treatment of a wound 'ili' the continuation of hospital treatment; 'isključivo' speaks against, and st. 4 does not say for which illness. (2) St. 4 may be the rule for spa resorts within the cases of st. 2, and then it prevails (settled_if_limit_within_st2), leaving st. 2 the other institutions; but st. 2 itself names institutions that use a natural factor. (3) The right of st. 2 in a spa resort compared alone prevails (settled_if_right_in_spa_alone). No words choose, so the finding stays a candidate. After a stay in hospital nothing collides. The federal laws on veterans may give the treatment on another ground; then neither paragraph gives it (čl. 45 st. 1). Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4299",
+      "theorem": "BihLaw.Findings.Bih4299.conflict"
+    }
   },
   {
     "id": "BIH-4300",
     "title": "Veteran in Unsko-sanski kanton building a 120 m² business building: exempt from fees up to 150 m² (Zakon o dopunskim pravima branilaca čl. 31 st. 2) vs exempt only up to 100 m² (čl. 33 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -237352,11 +237360,16 @@
     ],
     "explanation": "Who: the municipality that charges the fee for allotted land to a veteran who builds business premises of 120 m² for their own needs on a plot of 400 m². Čl. 31 st. 2 gives the exemption of st. 1 up to 150 m²; čl. 33 st. 1, which names the fees 'iz člana 31.', gives it with 'i to' for a business building up to 100 m². A dwelling of 200 m² on such a plot is a second case: čl. 31 sets no limit on its size, čl. 33 one of 150 m². Priority: 27/23 replaced both articles at once, so no order in time; neither is narrower for this fee. Doubts: (1) 'poslovni prostor' (premises) and 'poslovni objekat' (building) may be different things, the larger limit belonging to premises inside another building; (2) the 150 m² of čl. 31 may be the size of the plot, which the word order allows but the sense does not; (3) čl. 33 may be a further right and not a limit; 'i to' introduces a closed list, yet no word forbids more. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4300",
+      "theorem": "BihLaw.Findings.Bih4300.not_genuine"
+    },
+    "rejected_reason": "Settled, proved in Lean (MH-3740): BihLaw.Findings.Bih4300.settled and not_genuine. Čl. 31 st. 2 is the rule on one fee, the one for allotted land, on plots up to 500 m²; čl. 33 st. 1 covers that fee and all those of čl. 32 st. 1, for building and for legalisation. So even if čl. 33 st. 1 is read as a limit, čl. 31 st. 2 is the narrower rule and prevails: 120 m² of business premises are free of the land fee and not of the fees of čl. 32. Read as the right it is worded as, čl. 33 st. 1 forbids nothing and nothing collides (no_collision_if_only_right). This is an inference, no clause. Grounds: 27/23 wrote both articles at once, and if the 100 m² also bound the fee of čl. 31, the 150 m² of the same amending law would have no case above 100 m² left, while čl. 33 keeps cases of its own for that fee (legalisation, a dwelling with business premises); in 31/20 (gazette text) čl. 31 already had the 150 m² and čl. 33 spoke only of the fees of čl. 32. The same answer holds for a dwelling of 200 m². If a ban were drawn a contrario from čl. 33 for larger buildings alone, the conflict would be genuine (genuine_if_ban_above_size)."
   },
   {
     "id": "BIH-4301",
-    "title": "Veteran in Unsko-sanski kanton paid the monthly allowance through the authority's error: must return the amount (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs return only on named grounds and for at most three years, and the authority makes good its own error (čl. 52 st. 1, 2, 4)",
+    "title": "Veteran in Unsko-sanski kanton who drew the monthly allowance for five years on data they knew to be false: must return the amount received (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs at most what was paid in the last three years (čl. 52 st. 1, 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -237399,9 +237412,13 @@
         "quote": "Ukoliko je nepravilna isplata nastala kao posljedica greške organa koji je vodio postupak, isti organ je dužan nadoknaditi nepravilno isplaćena sredstva."
       }
     ],
-    "explanation": "Who: a veteran who gave true data and was granted the allowance of čl. 40 because the office miscounted the months of service. Čl. 40 st. 15 makes them return what was paid; none of the three grounds of čl. 52 st. 1 holds, and st. 4 puts the sum on the authority. A second case needs no reading of the list as closed: a veteran who knowingly gave false data and was paid for five years owes the whole amount under čl. 40 st. 15 and at most three years' under čl. 52 st. 2. Priority: both stood in 31/20, so no order in time. Čl. 40 st. 15 is narrower in the benefit (only this allowance) and may be the special rule, which would settle the pair; a certify issue has to decide that first. Against it: čl. 52 covers every benefit 'prema ovom Zakonu' and is narrower in the grounds and in time, so the conditions cross, and st. 15 says nothing of an exception. Doubt: st. 15 may only state the principle, with čl. 52 saying how it is carried out. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4301.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the office that orders the return, and a demobilised veteran who drew 200 KM a month for five years on false data about their income. Čl. 40 st. 15 asks for the amount received, 12.000 KM; čl. 52 st. 2 for at most that of the last three years, 7.200 KM. Payments that all fall within three years are returned in full under both. Priority: both stood in 31/20; čl. 40 st. 15 is on this allowance but on any reason, čl. 52 on every benefit but on three grounds, so the conditions cross. Readings: (1) čl. 40 st. 15 repeats the first words of čl. 52 st. 1 and may only state the principle that čl. 52 carries out; then nothing collides (no_collision_if_principle). (2) Čl. 52 compared for the allowance alone is narrower and prevails (settled_if_cap_for_allowance). (3) Čl. 52 as one rule on every undue payment is the wider one and čl. 40 st. 15 prevails (settled_if_art52_on_all). No words choose, so the finding stays a candidate. The case the finding was recorded for, an allowance granted because the office miscounted the months of service, needs one reading more: if the authority makes good its error (čl. 52 st. 4) in the recipient's place, the conflict is genuine too (genuine_by_error); if it is only a second debtor, nothing collides (no_collision_if_second_debtor). The title was changed in MH-3740 to the case that needs no such reading. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4301",
+      "theorem": "BihLaw.Findings.Bih4301.conflict"
+    }
   },
   {
     "id": "BIH-4302",
@@ -237461,7 +237478,7 @@
     "title": "Veteran in Unsko-sanski kanton who already has health insurance on another ground, e.g. through employment: has the right to health protection under the law (Zakon o dopunskim pravima branilaca čl. 9 st. 1, last limb) vs has none of its rights (čl. 45 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -237485,7 +237502,12 @@
     ],
     "explanation": "Who: the ministry, which pays the contribution (čl. 9 st. 2), and a veteran insured through an employer. The second condition of čl. 9 st. 1, joined by 'ili', is that the person 'has already obtained this right on another ground'; whoever meets it has the right again under this law. Čl. 45 st. 1 denies every right of the law to those who can obtain it on another ground. Priority: čl. 9 is the special article and may prevail over čl. 45, which would settle the pair with an absurd result; same rank, one law. Main doubt: the limb is probably a slip for 'niti je ovo pravo već ostvarilo', and with that reading nothing collides; the finding is about the text as written. Second doubt: the limb may mean those whose insurance on another ground is the one the ministry already pays. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4303",
+      "theorem": "BihLaw.Findings.Bih4303.not_genuine"
+    },
+    "rejected_reason": "No case falls under both, proved in Lean (MH-3740): BihLaw.Findings.Bih4303.no_common_case and not_genuine. The last limb of čl. 9 st. 1 ('ili da je ovo pravo već ostvarilo po drugom osnovu') has lost its negation: the right is given to whoever can not be insured on another ground and has not already obtained the right on one. This is an inference, no clause. Grounds: until 15/25 wrote the article again, the paragraph had the negation: 'pod uslovom da pravo ne ostvaruje po drugom osnovu' (31/20, gazette text); to the letter the ministry would pay the contribution for whoever is insured already and refuse it to whoever only could be; čl. 45 st. 1 and čl. 47 b shut out the same persons from every right of the law. To the letter the conflict would be genuine if the whole condition is compared (genuine_if_letter), and čl. 9 would prevail if the limb is compared alone (settled_if_limb_alone)."
   },
   {
     "id": "BIH-4304",
