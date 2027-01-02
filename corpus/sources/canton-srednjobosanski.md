@@ -9,7 +9,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/sources/canton-srednjobosanski--school-rulebooks.md`: the school and preschool rulebooks (supervision, boards, special needs, exams, excursions, own revenue).
 `corpus/sources/canton-srednjobosanski--government-and-pay.md`: the budget laws, appeals against the administration, the working bodies, the law on pay and fees and its bylaws, police allowances.
 `corpus/sources/canton-srednjobosanski--social-protection.md`: the social protection law and the law on supplementary rights of veterans.
-`corpus/sources/canton-srednjobosanski--health.md`: health insurance bylaws found by survey, to ingest (with the insurance law).
+`corpus/sources/canton-srednjobosanski--health.md`: the health insurance law, its bylaws (co-payment, sick pay, medical devices) and the insurance institute's statute.
 
 ## SBK: education (also preschool, adult, recognition), health care, internal affairs, interior law, police pay, spatial planning and construction (MH-193, MH-195, MH-197, MH-199, MH-767, MH-773, MH-977)
 
@@ -21,7 +21,7 @@ official text.** Searched on 2026-12-20.
 | Act | Gazette | Status |
 |---|---|---|
 | Zakon o zdravstvenoj zaštiti (Croatian edition: the same title, 'Kantona Središnja Bosna') | Službene novine Srednjobosanskog kantona 13/00, 13/02, 13/03, as the canton's own acts cite it in 2024–2026 (below) | **Not ingested**: the issues of 2000–2003 are on no free official site; **unavailable** (MH-3105) |
-| Zakon o zdravstvenom osiguranju | 13/00, 13/02, 11/04, 5/05, 12/09, 10/12, 12/15, 11/21 (as the 12/25 amending law cites it), Zakon o izmjeni 12/25 (item 1221, p. 4842; Assembly, XXIII session, 12. 11. 2025, Broj: 01-02-1219/25; read) | Not ingested: health insurance, not health care (as MH-168, MH-177 and MH-186 left the cantonal insurance laws); its base text is on the insurance institute's site since found (MH-3105), five changes are missing; ingest: MH-3394 |
+| Zakon o zdravstvenom osiguranju | 13/00, 13/02, 11/04, 5/05, 12/09, 10/12, 12/15, 11/21 (as the 12/25 amending law cites it), Zakon o izmjeni 12/25 (item 1221, p. 4842; Assembly, XXIII session, 12. 11. 2025, Broj: 01-02-1219/25; read) | **Ingested in MH-3394** from the insurance institute's copy with 12/15, 11/21 and 12/25; the five other changes are unavailable |
 
 How it was searched:
 

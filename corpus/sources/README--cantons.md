@@ -166,7 +166,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Decrees and rulebooks on health care and health insurance (MH-3104) | canton-sarajevo--health |
 | BPK Goražde: health insurance bylaws not yet in the corpus (MH-3105) | canton-bosansko-podrinjski--health |
 | Posavski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-posavski--health |
-| SBK: health insurance law and bylaws not yet in the corpus (MH-3105) | canton-srednjobosanski--health |
+| SBK: health insurance law and bylaws: the survey (MH-3105) | canton-srednjobosanski--health |
 | Tuzlanski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-tuzlanski--health |
 | Unsko-sanski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-unsko-sanski--health |
 | Zeničko-dobojski kanton: health insurance bylaws not yet in the corpus (MH-3105) | canton-zenicko-dobojski--health |
@@ -194,4 +194,5 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | Zeničko-dobojski kanton: bylaws on veterans' rights, maternity pay, health insurance, funeral costs (MH-3285) | canton-zenicko-dobojski--social-protection |
 | By-laws on veterans of Hercegovačko-neretvanski kanton, part 1 (MH-3292) | canton-hercegovacko-neretvanski--social-protection |
 | Kanton Sarajevo: bylaws under the veterans' law (MH-3297) | canton-sarajevo--social-protection |
+| SBK: health insurance law and bylaws ingested (MH-3394) | canton-srednjobosanski--health |
 | ŽZH: laws on the public health institute and the four health centres (MH-3395) | canton-zapadnohercegovacki--health-and-planning |

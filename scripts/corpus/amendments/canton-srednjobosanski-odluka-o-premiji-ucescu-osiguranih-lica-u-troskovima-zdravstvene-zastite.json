@@ -1,0 +1,4 @@
+[
+  {"op": "replace_paragraph", "by": "12/15 čl. 1", "article": "čl. 5", "paragraph": 2, "expect": "Lice koje se prvi put", "text": "Lice koje nije imalo status osiguranog lica u periodu uplate premije, premiju iz člana 3. ove odluke može uplatiti u roku od 30 dana od dana prijavljivanja na osiguranje."},
+  {"op": "insert_article", "by": "12/15 čl. 2", "after": "čl. 7", "article": {"article": "čl. 7a", "paragraphs": ["Djeca do navršenih 15 godina života, odnosno stariji maloljetnici do navršenih 18 godina života oslobođeni su učešća u troškovima zdravstvene zaštite."]}}
+]

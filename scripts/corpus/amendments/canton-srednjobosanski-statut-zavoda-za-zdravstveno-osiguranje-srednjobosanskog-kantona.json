@@ -1,0 +1,20 @@
+[
+  {"op": "replace", "by": "5/17 čl. 1", "article": "čl. 12", "paragraph": 7, "old": "na prijedlog direktora kantonalnoga", "new": "na prijedlog direktora i zamjenika direktora kantonalnoga"},
+  {"op": "replace", "by": "5/17 čl. 2", "article": "čl. 13", "paragraph": 1, "old": "zamjenici", "new": "zamjenik", "count": 2},
+  {"op": "replace", "by": "5/17 čl. 2", "article": "čl. 29", "paragraph": 1, "old": "zamjenicima", "new": "zamjenikom"},
+  {"op": "replace", "by": "5/17 čl. 3", "article": "čl. 14", "paragraph": 1, "old": "saglasnost obaju zamjenika", "new": "saglasnost zamjenika"},
+  {"op": "replace", "by": "5/17 čl. 3", "article": "čl. 26", "paragraph": 1, "old": "saglasnost obaju zamjenika", "new": "saglasnost zamjenika"},
+  {"op": "replace", "by": "5/17 čl. 3", "article": "čl. 33", "paragraph": 2, "old": "saglasnost obaju zamjenika", "new": "saglasnost zamjenika"},
+  {"op": "replace_article", "by": "5/17 čl. 4", "article": "čl. 25", "expect": "Kantonalnim Zavodom rukovodi", "paragraphs": ["Kantonalnim Zavodom rukovodi direktor.", "Direktor kantonalnog Zavoda ima zamjenika.", "Direktor i zamjenik direktora kantonalnog Zavoda ne mogu biti imenovani iz istog konstitutivnog naroda.", "Direktora i zamjenika direktora kantonalnog Zavoda imenuje i razrješuje Vlada Kantona na prijedlog kantonalnog ministra zdravstva i socijalne politike.", "Mandat direktora i zamjenika direktora kantonalnog Zavoda traje četiri godine.", "Nakon isteka mandata ista lica mogu, na osnovu javnog oglasa, ponovno biti imenovana direktorom ili zamjenikom direktora kantonalnog Zavoda, ali najviše za još jedan mandatni period.", "Direktor ili zamjenik direktora kantonalnog Zavoda obavljaju svoje funkcije u radnom odnosu."]},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 27", "paragraph": 1, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 27", "paragraph": 2, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 28", "paragraph": 1, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 30", "paragraph": 1, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 30", "paragraph": 2, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 48", "paragraph": 2, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 51", "paragraph": 1, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 5", "article": "čl. 56", "paragraph": 1, "old": "oba zamjenika direktora Zavoda", "new": "zamjenik direktora Zavoda"},
+  {"op": "replace", "by": "5/17 čl. 6", "article": "čl. 38", "paragraph": 1, "old": "19/06, 76/08, 5/09, 32/09, 51/09, 9/10, 36/10 i 45/10", "new": "102/13, 9/14, 13/14, 8/15, 91/15, 102/15 i 104/16"},
+  {"op": "replace", "by": "3/22 čl. 1", "article": "čl. 25", "paragraph": 6, "old": "ili zamjenikom direktora kantonalnog Zavoda, ali najviše za još jedan mandatni period.", "new": "ili zamjenikom direktora kantonalnog Zavoda."},
+  {"op": "insert_paragraph", "by": "1/24 čl. 1", "article": "čl. 11", "after": 1, "text": "Skraćeni naziv kantonalnoga Zavoda je: Zavod za zdravstveno osiguranje KSB / SBK."}
+]

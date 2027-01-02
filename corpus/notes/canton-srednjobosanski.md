@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/canton-srednjobosanski--education.md`: education laws and rulebooks.
 `corpus/notes/canton-srednjobosanski--government-and-pay.md`: the budget laws, the commission for appeals, the working bodies, the law on pay and fees and its bylaws, police allowances.
 `corpus/notes/canton-srednjobosanski--social-protection.md`: the social protection law and the law on supplementary rights of veterans.
+`corpus/notes/canton-srednjobosanski--health.md`: the health insurance law and its bylaws.
 
 ## Police officials law (MH-197)
 
