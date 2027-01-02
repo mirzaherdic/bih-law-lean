@@ -3,7 +3,7 @@
   "title": "Spouse or child of a survivor of wartime sexual violence in Zeničko-dobojski kanton: priority in employment not among the rights of the close family (Zakon o socijalnoj zaštiti čl. 87 st. 2) vs among them (FBiH Zakon o zaštiti civilnih žrtava rata čl. 11 st. 4)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the unemployed husband of a woman who survived wartime rape and has the status of the special category (federal čl. 10 st. 1 b). Federal čl. 11 st. 4 gives the close family of that category item j), priority in employment. The cantonal list for the close family has health care, funeral costs, training, housing, legal aid and schooling, and skips its own item h), priority in employment, between training and housing; the federal list has the first five and employment. Main doubt: čl. 11 st. 3 leaves these rights to cantonal rules; but the cantons regulate them, while st. 4 itself says who has them. Second doubt: silence is not a refusal, and čl. 86 has the rights carried out under the federal law 'i' this one, so the federal list may simply apply beside the cantonal one; then nothing collides. For it stands the exhaustive form of st. 2. For the close family of other civilian victims the federal law gives no such right, and the canton gives more than it must. Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
   "found_in": "MH-3284",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4334",
+    "theorem": "BihLaw.Findings.Bih4334.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3746): BihLaw.Findings.Bih4334.not_genuine. Čl. 87 st. 2 of the cantonal law gives the rights of its list to the close family of every civilian victim and has no 'samo': it gives priority in employment to none of them and refuses it to none (two articles that give rights never collide: not_genuine_if_open). Even read as a closed list it does not reach the family of the special category: čl. 86 has the rights of victims and of their families carried out under the federal law as well as this one, and in the amending law 8/24 it names the federal law on civilian war victims, 60/23 (meta.json of the act). So that family has the right of čl. 11 st. 4 beside the cantonal list, which keeps its work for the families of other victims. This is an inference, no clause 'osim ako'; the closed list without čl. 86 would collide (conflict_if_closed). What is left is a right the canton has not written into its own list (60/23 čl. 11 st. 3, 56), a matter of carrying out the federal law and no conflict of norms."
 }

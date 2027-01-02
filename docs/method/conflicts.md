@@ -199,6 +199,10 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal benefit for unemployed mothers beside the federal one** (52/22; MH-3743, BIH-4313 to 4315, proved once): where conditions, amount, time limit and centre are those of the federal law and the canton mentions no other benefit, it is the federal right (čl. 10 st. 2, 29
   st. 2, 45), not an additional one (čl. 10 st. 3). An inference: prove the other reading as a control. Where the canton gives more, it may be one. The agreements on social insurance that čl. 9 st. 2 asks for are in `corpus/state/`; whether one covers 'isto pravo' is an `OpenTerm`.
 
+- **A cantonal social protection law against a federal right** (MH-3746): a cantonal condition on a right whose conditions the federal law fixes itself collides (BIH-4329, as BIH-2125), unless the canton's payment is a further right of its own. Where the
+  federal law gives the right 'u skladu sa posebnim zakonom' (Zakon o radu čl. 68; BIH-3996, 4331, 4332), whether that law may leave a worker with nothing, and whether another payer may owe it, is open: prove each as a control. Each proved once.
+- **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
