@@ -32,6 +32,7 @@ support to families with children; DL = FBiH law on demobilised veterans; VL = F
 MH-3792 proved BIH-4474, 4475, 4476 and 4481 once; each rests on readings, with the others proved as controls (the findings' explanations). MH-3973 proved them again: 4475, 4476 and 4481 certified, 4474 a candidate (whether a cantonal special law is a 'drugi zakon' of Zakon o radu čl. 1).
 
 MH-3793: BIH-4477, 4479 and 4480 proved once; BIH-4478 rejected (N čl. 15 st. 2 states the law's condition itself).
+MH-3974 (cross-check): BIH-4479 certified; BIH-4477 and 4480 proved twice, stay candidates (readings no clause decides).
 
 ## 3. The leads of MH-3052 and MH-3308
 

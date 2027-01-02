@@ -5323,9 +5323,12 @@ import BihLaw.Findings.Bih4475CrossCheck
 import BihLaw.Findings.Bih4476
 import BihLaw.Findings.Bih4476CrossCheck
 import BihLaw.Findings.Bih4477
+import BihLaw.Findings.Bih4477CrossCheck
 import BihLaw.Findings.Bih4478
 import BihLaw.Findings.Bih4479
+import BihLaw.Findings.Bih4479CrossCheck
 import BihLaw.Findings.Bih4480
+import BihLaw.Findings.Bih4480CrossCheck
 import BihLaw.Findings.Bih4481
 import BihLaw.Findings.Bih4481CrossCheck
 import BihLaw.Findings.Bih4482

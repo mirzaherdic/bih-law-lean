@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3974 · Cross-check: BIH-4479 (papers on recorded facts with family benefit requests, Zapadnohercegovački kanton) certified; BIH-4477 and BIH-4480 proved twice, stay candidates because no clause decides their readings
 - 2027-01-02 · MH-3965 · Cross-check of the West Herzegovina rules on civilian victims of war against FBiH 60/23: BIH-4452, 4453 and 4454 certified; BIH-4451 and 4464 proved twice, stay candidates
 - 2027-01-02 · MH-3962 · Cross-check: BIH-4349, 4354, 4355, 4356 and 4364 (Srednjobosanski kanton against FBiH 60/23 on civilian victims of war) proved twice; all stay candidates, since no clause decides whether the cantonal chapter governs the federal rights or only the canton's own
 - 2027-01-02 · MH-3973 · Cross-check: BIH-4475, 4476 and 4481 certified (family support in Zapadnohercegovački kanton); BIH-4474 proved twice, stays a candidate (is a special cantonal law a 'drugi zakon' of Zakon o radu čl. 1).
