@@ -1,0 +1,320 @@
+# Norms of three Unsko-sanski kanton rulebooks on school staff, by hand after reading each article (MH-3565).
+# Format and codes: usk_staff_promotion_exam_norms.py.
+@ PROMOTION
+1 | d | RB | sets the levels and titles of [[educators, teachers, professional associates and associates in preschool institutions and primary schools||teachers, professional associates and associates in secondary schools]] ('odgojno-obrazovni radnik'), and the conditions and manner of their promotion to the titles | r: [[ZOOO čl. 119; ZOOO čl. 121; ZPOO čl. 51||ZSO čl. 134]]
+2.1 | d | RB | serves to set the elements, criteria and procedure for assessing and valuing the work of staff who achieve exceptional results in educational work, extracurricular activities, professional training and professional work and contribute to improving education
+S> 2.2 | d | promotion (napredovanje) | has the aim of improving the quality of educational work and professional development and strengthening the pedagogical and professional competences of secondary school staff
+[[2.2||2.3]] | o | E | support the development of the full potential of every child and pupil, starting from his or her level of development, abilities and needs and taking into account the aims and outcomes of learning and teaching
+3.1 | d | professional-pedagogical work (stručno-pedagoški rad) | is the work staff do with pupils or colleagues, in organising or running competitions, mentoring pupils, students and trainees, giving lectures, workshops and online training, in professional councils and groups, writing professional articles, making teaching materials and educational content, in projects and in improving the school and the education system
+3.2 | d | professional development (profesionalni razvoj) | is a continuous activity that includes processes such as training (online or live), practice and receiving and giving feedback, in which staff take responsibility for their own learning and the lifelong development of their competences | q: Profesionalni razvoj...kompetencija.
+P> 3.2 | c | MR | adopts the Standard of occupation for educators in preschool education and the Standard of occupation of teachers in primary schools | c: unnumbered sentence after st. 2; it does not name the Standard for professional associates that čl. 6 also cites | r: čl. 6 | q: Standard zanimanja za odgajatelje...kantona.
+4 | d | expressions with a gender meaning in this Rulebook | refer equally to the male and the female gender
+5 | p | E | may be promoted to the titles listed | c: appropriate level and kind of education; the pedagogical competences prescribed by law and other regulations[[||; the pedagogical-psychological and methodical-didactic education required]]; under the conditions of this Rulebook | q: Odgojno-obrazovni radnici koji imaju...slijedi:
+P> 5.1 | d* | titles of an educator (odgajatelj) | are: a) educator mentor (odgajatelj mentor); b) educator adviser (odgajatelj – savjetnik); c) educator senior adviser (odgajatelj – viši savjetnik) | v: count=3 | q: ALL
+P> 5.2 | d* | titles of a teacher (profesor/nastavnik) in a primary school | are: a) mentor; b) adviser (savjetnik); c) senior adviser (viši savjetnik) | v: count=3 | q: ALL
+P> 5.3 | d* | titles of a professional associate (stručni saradnik) in a preschool institution or primary school | are: a) independent professional associate (samostalni stručni saradnik); b) senior professional associate (viši stručni saradnik); c) professional associate adviser (stručni saradnik savjetnik) | c: the associates (saradnik) of čl. 1 have no title of their own here | v: count=3 | q: ALL
+S> 5.1 | d* | titles of a teacher (profesor/nastavnik) in a secondary school | are: a) mentor; b) adviser (savjetnik); c) senior adviser (viši savjetnik) | v: count=3 | q: ALL
+S> 5.2 | d* | titles of a professional associate (stručni saradnik) or associate (saradnik) in a secondary school | are: a) independent professional associate (samostalni stručni saradnik); b) senior professional associate (viši stručni saradnik); c) professional associate adviser (stručni saradnik savjetnik) | v: count=3 | q: ALL
+6.1 | p | E | may be promoted to the title of mentor or independent professional associate[[ (educator mentor for educators)||]] | c: appropriate level and kind of education; the general conditions of tač. a; the conditions of excellence of tač. b | r: čl. 5; čl. 15 st. 1 | q: U zvanje...sljedeće uvjete:
+6.1.a | o | E | have passed the professional examination | c: GENERAL; title of mentor or independent professional associate | q: položen stručni ispit
+6.1.a | o | E | have at least five years of work in the posts of [[educator, teacher or professional associate in preschool institutions and primary schools||teacher, professional associate or associate in secondary schools]] | c: GENERAL; title of mentor or independent professional associate | v: work_experience_years_min=5 | q: najmanje pet godina...školama
+6.1.a | o | E | have at least 80 hours of continuous professional development in the last five years | c: GENERAL; title of mentor or independent professional associate | v: hours_min=80, reference_period_years=5 | q: kontinuirani...posljednjih pet godina
+6.1.a | o | E | have fulfilled all the duties tied to the title under this Rulebook | c: GENERAL; title of mentor or independent professional associate; not at the first promotion | r: čl. 14 | q: izvršene sve...prvog napredovanja
+6.1.a | o | E | meet the conditions of excellence of tač. b too | c: title of mentor or independent professional associate | r: čl. 6 st. 1 tač. b | q: Uz opće uvjete...sljedeće uvjete:
+P> 6.1.b | o | E | have achieved the learning outcomes defined by the Standard of occupation for educators, for teachers in primary schools, or for professional associates | c: EXCEL; title of mentor or independent professional associate | r: čl. 3 st. 2 | q: usvojenost ishoda...osnovnim školama
+6.1.b | o | E | have at least 20 points from at least three categories, the category 'Unapređenje rada škole' (improving the work of the school) being compulsory | c: EXCEL; title of mentor or independent professional associate | v: points_min=20, categories_min=3 | r: čl. 7 | q: najmanje 20 bodova...škole”
+6.2 | p | E | may be promoted to the title of adviser or senior professional associate[[ (educator adviser for educators)||]] | c: appropriate level and kind of education; the general conditions of tač. a; the conditions of excellence of tač. b | r: čl. 5; čl. 15 st. 2 | q: U zvanje...sljedeće uvjete:
+6.2.a | o | E | have passed the professional examination | c: GENERAL; title of adviser or senior professional associate | q: položen stručni ispit
+6.2.a | o | E | have at least ten years of work in the posts of [[educator, teacher or professional associate||teacher, professional associate or associate]] | c: GENERAL; title of adviser or senior professional associate | v: work_experience_years_min=10 | q: najmanje deset godina...[[stručnog saradnika||/ saradnika]]
+6.2.a | o | E | have at least 130 hours of continuous professional development in the last five years | c: GENERAL; title of adviser or senior professional associate | v: hours_min=130, reference_period_years=5 | q: kontinuirani...posljednjih pet godina
+6.2.a | o | E | have spent at least five years in the title of mentor or independent professional associate | c: GENERAL; title of adviser or senior professional associate | v: years_in_lower_title_min=5 | r: čl. 12 st. 1 | q: najmanje pet godina...stručnog saradnika
+6.2.a | o | E | have fulfilled all the duties tied to the title under this Rulebook | c: GENERAL; title of adviser or senior professional associate | r: čl. 14 | q: izvršene sve...ovim Pravilnikom
+6.2.a | o | E | meet the conditions of excellence of tač. b too | c: title of adviser or senior professional associate | r: čl. 6 st. 2 tač. b | q: Uz opće uvjete...sljedeće uvjete:
+P> 6.2.b | o | E | have achieved the learning outcomes defined by the Standard of occupation for educators, for teachers in primary schools, or for professional associates | c: EXCEL; title of adviser or senior professional associate | r: čl. 3 st. 2 | q: usvojenost ishoda...osnovnim školama
+6.2.b | o | E | have at least 40 points from at least four categories, the category 'Unapređenje rada škole' (improving the work of the school) being compulsory | c: EXCEL; title of adviser or senior professional associate | v: points_min=40, categories_min=4 | r: čl. 7 | q: najmanje 40 bodova...škole”
+6.3 | p | E | may be promoted to the title of senior adviser or professional associate adviser[[ (educator senior adviser for educators)||, printed here 'stručni savjetnik saradnik']] | c: appropriate level and kind of education; the general conditions of tač. a; the conditions of excellence of tač. b | r: čl. 5; čl. 15 st. 3 | q: U zvanje...opće uvjete:
+6.3.a | o | E | have passed the professional examination | c: GENERAL; title of senior adviser or professional associate adviser | q: položen stručni ispit
+6.3.a | o | E | have at least fifteen years of work in the posts of [[educator, teacher and professional associate in preschool institutions and primary schools||teacher, professional associate or associate]] | c: GENERAL; title of senior adviser or professional associate adviser | v: work_experience_years_min=15 | q: najmanje petnaest godina...[[školama||/ saradnika]]
+6.3.a | o | E | have at least 180 hours[[ or points ('sati/bodova')||]] of continuous professional development in the last five years | c: GENERAL; title of senior adviser or professional associate adviser | v: hours_min=180, reference_period_years=5 | q: kontinuirani...posljednjih pet godina
+6.3.a | o | E | have spent at least five years in the title of adviser or senior professional associate | c: GENERAL; title of senior adviser or professional associate adviser | v: years_in_lower_title_min=5 | r: čl. 12 st. 1 | q: najmanje pet godina...stručnog saradnika
+6.3.a | o | E | have fulfilled all the duties tied to the title under this Rulebook | c: GENERAL; title of senior adviser or professional associate adviser | r: čl. 14 | q: izvršene sve...ovim Pravilnikom
+6.3.a | o | E | meet the conditions of excellence of tač. b too | c: title of senior adviser or professional associate adviser | r: čl. 6 st. 3 tač. b | q: Uz opće uvjete...sljedeće uvjete:
+P> 6.3.b | o | E | have achieved the learning outcomes defined by the Standard of occupation for educators, for teachers in primary schools, or for professional associates | c: EXCEL; title of senior adviser or professional associate adviser | r: čl. 3 st. 2 | q: usvojenost ishoda...osnovnim školama
+6.3.b | o | E | have at least 60 points from at least five categories, the category 'Unapređenje sistema obrazovanja' (improving the education system) being compulsory | c: EXCEL; title of senior adviser or professional associate adviser; the table of čl. 7 names the category 'Rad na unapređenju sistema obrazovanja' | v: points_min=60, categories_min=5 | r: čl. 7 | q: najmanje 60 bodova...obrazovanja”
+7 | d | professional-pedagogical work (stručno-pedagoški rad) | is valued in points, for the conditions of excellence, by criteria divided into categories | r: čl. 6 | q: Vrednovanje dijela...u kategorije.
+7 | d | professional-pedagogical work (stručno-pedagoški rad) | counts with every activity, whatever the field or subject in which it was carried out | q: Vrednuju se...ostvarena.
+7 | x | promotion commission or ministry (whoever values the work) | value one activity more than once | c: PASSIVE | v: count_max=1 | q: Svaka aktivnost može se vrednovati samo jednom.
+TABLE
+8.1 | c | MR | appoints the promotion commission of 5 to 9 members: 2 from the staff of the ministry, 2 from the Pedagogical Institute (JU Pedagoški zavod USK) and 1 on the proposal of the union | v: count_min=5, count_max=9, count_ministry=2, count_pedagogical_institute=2, count_union=1 | q: Komisiju za procjenu...Sindikata.
+8.1 | o | MIN | invite candidates for the other members by public call, on the basis of which they are appointed | c: members beyond the five named | q: Ostali članovi...Ministarstvo.
+8.2 | o | CP | be at the same time a member from the staff of the ministry | r: čl. 8 st. 1
+8.3 | d | CMM | has a term of five years | v: period_years=5
+8.4 | o | CC | be [[an educator, teacher, professional associate or director||a teacher, professional associate, associate or director]], or a representative of the Pedagogical Faculty of the University of Bihać, with at least 15 years of work in the professional title ('u stručnom zvanju') | c: member chosen by public call | v: work_experience_years_min=15 | r: čl. 8 st. 1
+8.5 | x | CMM | decide on his or her own request | c: the member becomes a candidate for promotion during the term | q: Član Komisije...zahtjevu.
+8.5 | d | Rules of procedure of the promotion commission (Poslovnik o radu Komisije) | regulate in detail how the commission works when a member is a candidate | r: čl. 8 st. 6 | q: Način rada...Komisije.
+8.6 | c | COM | adopts its rules of procedure (Poslovnik o radu)
+9.1 | d | promotion procedure (postupak za napredovanje) | is started at the request of the educational staff member
+9.2 | o | E | submit the request for promotion to the ministry from 1 September to 1 March for the current school year | v: period_from=09-01, period_until=03-01
+9.3 | d | request form (obrazac zahtjeva za napredovanje) | is part of this Rulebook and is available in electronic form on the web page of the ministry[[, e-vrtić||]] and e-škola | c: the form is not in the corpus text
+10.1 | o | MIN | establish whether the request is complete and all the documents needed to establish the general conditions were submitted | c: after receiving the request | r: čl. 6
+10.2 | o | MIN | ask the staff member to complete the request within 15 days of receiving the letter asking for it | c: the request is incomplete | v: deadline_days=15 | r: čl. 10 st. 1
+10.3 | o | MIN | reject the request (odbaciti) | c: the staff member did not complete it within the time of st. 2; PASSIVE | r: čl. 10 st. 2
+10.4 | o | MIN | establish whether the general conditions of promotion are met | c: after receiving a proper request | r: čl. 6
+10.5 | o | MIN | decide to refuse the request (odluka o odbijanju) | c: the general conditions are not met; čl. 11 st. 2 gives the decision to refuse to the minister | r: čl. 11 st. 2
+10.6 | o | MIN | send the request and documents to the promotion commission | c: the general conditions are met | r: čl. 8
+10.7 | o | CP | convene the commission to process the request within 15 days of receiving the request and documents | v: deadline_days=15, deadline_from=receipt of the request and documents | r: čl. 10 st. 6
+11.1 | o | COM | give its opinion on the promotion within 15 days and send it to the ministry | c: the text does not say from when the time runs | v: deadline_days=15
+11.2 | c | MR | decides on the promotion to the title or on refusing the request | c: after the opinion of the commission | r: čl. 11 st. 1
+11.3 | o | MIN | enter the data on the promotion in the Register it keeps | c: PASSIVE for the entry
+11.4 | p | E | has the rights and duties that follow from the promotion from the day of the decision to the end of the five years for which he or she was chosen | v: period_years=5 | r: čl. 11 st. 2; čl. 12 st. 1
+12.1 | d | title (zvanje) | is given for five years and is not tied to the post of the staff member | v: period_years=5 | r: čl. 5
+12.2 | p | [[COM||MR]] | may extend the time for which the staff member was chosen, depending on the length of the justified absence | c: exceptionally; justified longer absence from work; PASSIVE, [[the commission decides under st. 4||the minister decides under st. 5 on the opinion of the commission]] | r: čl. 12 st. 1; čl. 12 st. 4
+12.3 | o | E | ask the ministry to extend the time within 10 days of the circumstances of st. 2 arising | c: during the title; justified longer absence from work | v: deadline_days=10, deadline_from=the circumstances of st. 2 arising | r: čl. 12 st. 2 | q: Odgojno-obrazovni radnik dužan je u roku...stava (1) ovoga člana.
+12.3 | o | E | enclose documents from which the justified absence can be established | r: čl. 12 st. 2 | q: Uz zahtjev...rada.
+P> 12.4 | c | COM | decides on the request 'of st. (1) and (2)' | c: the request is that of st. 3, st. 1 and 2 speak of none; čl. 11 st. 2 gives the decision on promotion to the minister | r: čl. 12 st. 1; čl. 12 st. 2; čl. 12 st. 3
+S> 12.4 | o | COM | give an opinion on the request 'of st. (1) and (2)' and send it to the ministry | c: the request is that of st. 3, st. 1 and 2 speak of none | r: čl. 12 st. 1; čl. 12 st. 2; čl. 12 st. 3
+S> 12.5 | c | MR | decides on the promotion to the title or on refusing the request for promotion, on the basis of the opinion of st. 4 | c: the words speak of promotion, the opinion of st. 4 of the extension of the time | r: čl. 12 st. 4; čl. 11 st. 2
+[[12.5||12.6]] | p | E | acquires the title of senior adviser or professional associate adviser permanently | c: chosen to this title twice in succession | v: elections_min=2, retention=permanent | r: čl. 12 st. 1
+[[12.6||12.7]] | p | E | keeps the acquired title permanently | c: more than 35 years of work in education | v: service_years_above=35, retention=permanent | r: čl. 12 st. 1
+13 | o | MIN | complete the procedure of the new choice by the end of the time for which the staff member was chosen | c: a request for renewing the title, for renewing in a lower title or for promotion to a higher one, submitted at the latest 120 days before the title ends; PASSIVE | v: deadline_from=counted back from the end of the title, request_days_before_min=120 | r: čl. 12 st. 1; čl. 9 st. 2
+14.1 | o | E | give at least 3 hours a year of training to colleagues or students of teacher studies, share examples of good practice and give collegial support at any level from school to international (live or online) | c: title of mentor or independent professional associate; TITLE | v: hours_per_year_min=3 | q: najmanje 3 sata...(uživo ili online)
+14.1 | o | E | take part in the e-consultations on education documents | c: title of mentor or independent professional associate; TITLE | q: učestvovati na e-Savjetovanjima...obrazovanja
+14.1 | o | E | take part in at least one project a year at any level from school to international | c: title of mentor or independent professional associate; TITLE | v: projects_per_year_min=1 | q: učestvovati u najmanje jednom projektu...godišnje
+14.1 | o | E | publish at least one publicly and freely available digital educational content or professional article | c: title of mentor or independent professional associate; TITLE | v: publications_min=1 | q: objaviti...članak
+14.1 | o | E | accept the mentoring of trainees and students | c: title of mentor or independent professional associate; TITLE; when asked to | q: prihvatiti...zatraženo.
+14.2 | o | E | give at least 5 hours a year of training to colleagues or students of teacher studies, share examples of good practice and give collegial support at any level from school to international (live or online) | c: title of adviser or senior professional associate; TITLE | v: hours_per_year_min=5 | q: najmanje 5 sati...(uživo ili online)
+14.2 | o | E | take part in the e-consultations on education documents | c: title of adviser or senior professional associate; TITLE | q: učestvovati na e-Savjetovanjima...obrazovanja
+14.2 | o | E | take part in at least one project at any level from school to international | c: title of adviser or senior professional associate; TITLE; 'godišnje' (a year), which st. 1 and 3 have, is missing | v: projects_min=1 | q: učestvovati u najmanje jednom projektu...međunarodnom nivou
+14.2 | o | E | publish at least two publicly and freely available digital educational contents or professional articles | c: title of adviser or senior professional associate; TITLE | v: publications_min=2 | q: objaviti...članka
+14.2 | o | E | accept the mentoring of trainees and students | c: title of adviser or senior professional associate; TITLE; when asked to | q: prihvatiti...zatraženo.
+14.3 | o | E | give at least 7 hours a year of training to colleagues or students of teacher studies, share examples of good practice and give collegial support at any level from school to international (live or online) | c: title of senior adviser or professional associate adviser; TITLE | v: hours_per_year_min=7 | q: najmanje 7 sati...(uživo ili online)
+14.3 | o | E | take part in the e-consultations on education documents | c: title of senior adviser or professional associate adviser; TITLE | q: učestvovati na e-Savjetovanjima...obrazovanja
+14.3 | o | E | take part in at least one project a year at any level from school to international | c: title of senior adviser or professional associate adviser; TITLE | v: projects_per_year_min=1 | q: učestvovati u najmanje jednom projektu...godišnje
+14.3 | o | E | publish at least three publicly and freely available digital educational contents or professional articles | c: title of senior adviser or professional associate adviser; TITLE | v: publications_min=3 | q: objaviti...članka
+14.3 | o | E | accept the mentoring of trainees and students | c: title of senior adviser or professional associate adviser; TITLE; when asked to | q: prihvatiti...zatraženo.
+15.1 | p | E | acquires the title of mentor or independent professional associate[[ (educator mentor for educators)||]] on the basis of length of service | c: at least 20 years of service, of which 10 in education; professional examination passed | v: service_years_min=20, service_years_min_education=10 | r: čl. 6 st. 1
+15.2 | p | E | acquires the title of adviser or senior professional associate[[ (educator adviser for educators)||]] on the basis of length of service | c: at least 25 years of service, of which 15 in education; professional examination passed | v: service_years_min=25, service_years_min_education=15 | r: čl. 6 st. 2
+15.3 | p | E | acquires the title of senior adviser or professional associate adviser[[ (educator senior adviser for educators)||]] on the basis of length of service | c: at least 30 years of service, of which 20 in education; professional examination passed | v: service_years_min=30, service_years_min_education=20 | r: čl. 6 st. 3
+15.4 | o | E | justify the title within five years of acquiring it by the duties of čl. 14 | c: title acquired on the basis of length of service | v: deadline_years=5, deadline_from=acquiring the title | r: čl. 14 | q: [[Odgajatelji||Profesori]]...ovog Pravilnika
+15.4 | p | competent body (not named) | review the title under the prescribed procedures | c: the title was not justified within five years; PASSIVE | q: [[U||u]] suprotnom...procedurama.
+S> 15.5 | p | E | keeps the title acquired under the earlier rulebook | c: in service when this Rulebook enters into force; promoted under the rulebook 20/18, 9/20 | r: čl. 17 | q: Zatečeni...stečeno zvanje
+S> 15.5 | p | E | may be promoted further under the conditions of čl. 6 | c: holds a title acquired under the earlier rulebook; čl. 15 st. 1 to 3 is not named | r: čl. 6 | q: naredno napredovanje...Pravilnika.
+P> 16 | o | MIN | adopt Guidelines on the application of this Rulebook within 90 days of its entry into force | v: deadline_days=90, deadline_from=entry into force of this Rulebook | q: Nakon stupanja...kantona.
+P> 16 | o | COM | apply the Guidelines in its work | r: čl. 8 | q: Predmetne Smjernice...radu.
+S> 16.1 | o | MIN | adopt an Instruction on the application of this Rulebook within 90 days of its entry into force | v: deadline_days=90, deadline_from=entry into force of this Rulebook | q: Nakon stupanja...kantona.
+S> 16.1 | o | COM | apply the Instruction in its work | r: čl. 8 | q: Predmetno Uputstvo...radu.
+S> 16.2 | p | E | may submit a request for the title that corresponds to the length of service from the entry into force of this Rulebook to 31 March 2026 | c: school year 2025/2026; meets the conditions of service of čl. 15; the Rulebook was published on 17 March 2026 | v: deadline_date=2026-03-31 | r: čl. 15; čl. 9 st. 2
+S> 17 | d | rulebook on following and assessing work and acquiring professional titles in secondary schools (20/18, 9/20) | ceases to be in force on the day this Rulebook enters into force
+P> 17 | d | RB | enters into force on the day after its publication in the Official Gazette of the canton | v: in_force_days_after_publication=1
+S> 18 | d | RB | enters into force on the day it is adopted and is published in the Official Gazette of the canton | c: signed on 20 February 2026, published on 17 March 2026 (6/26)
+@ TABLE
+= 2 | Organizacija i/ili provedba takmičenja te mentorstvo učenicima, studentima i pripravnicima
+3 | mentoring pupils in projects outside school (per project): 5 points | v: points=5
+4 | work in a committee organising or running a competition or festival for pupils at school level (per event): 2 points | v: points=2
+5 | work in a committee organising or running a competition or festival for pupils at cantonal or state level (per event): 3 points | c: the federal level is not named | v: points=3
+6 | work in a committee organising or running a competition or festival for pupils at international level (per event): 4 points | v: points=4
+7 | work in a group making tasks for competitions or festivals (per test): 2 points | v: points=2
+8 | mentoring students of teacher studies (per year): 2 points | v: points=2
+9 | mentoring a trainee to the professional examination (per trainee): 3 points | v: points=3
+= 10 | Predavanja, radionice i edukacije
+11 | lecture, workshop or model lesson at school level (each, different ones, live or online): 2 points | c: at most twice a year for [[educators and teachers||teachers, professional associates and associates]] and four times for professional associates[[||, who are named in both groups]] | v: points=2, count_per_year_max=2, count_per_year_max_professional_associate=4
+12 | lecture, workshop or model lesson at municipal or city level (each, different ones, live or online): 3 points | c: positive evaluation by the participants; at most twice a year for [[educators and teachers||teachers, professional associates and associates]] and four times for professional associates[[||, who are named in both groups]] | v: points=3, count_per_year_max=2, count_per_year_max_professional_associate=4
+13 | lecture, workshop or model lesson at cantonal level (each, different ones, live or online): 4 points | c: positive evaluation by the participants; at most twice a year for [[educators and teachers||teachers, professional associates and associates]] and four times for professional associates[[||, who are named in both groups]] | v: points=4, count_per_year_max=2, count_per_year_max_professional_associate=4
+14 | lecture, workshop or model lesson at federal or state level (each, different ones, live or online): 5 points | c: positive evaluation by the participants; at most twice a year for [[educators and teachers||teachers, professional associates and associates]] and four times for professional associates[[||, who are named in both groups]] | v: points=5, count_per_year_max=2, count_per_year_max_professional_associate=4
+15 | lecture or workshop at international level (each, live and online): 5 points | c: positive evaluation by the participants; at most twice a year for [[educators and teachers||teachers, professional associates and associates]] and four times for professional associates[[||, who are named in both groups]] | v: points=5, count_per_year_max=2, count_per_year_max_professional_associate=4
+16 | sharing examples of good practice in innovative teaching methods (portals, e-škola/e-vrtić, books, collections, brochures), lesson preparations in line with the curriculum and presentations (per example): 3 points | c: not valued in the category of articles and materials; at most 2 examples a year for [[educators and teachers||teachers, professional associates and associates]] and 4 for professional associates[[||, who are named in both groups]] | v: points=3, count_per_year_max=2, count_per_year_max_professional_associate=4
+17 | individual training by following professional literature and journals, shown by proof, a list of works and a presentation in the professional bodies of the school, recorded by the pedagogue or director in the personal file: 2 points | c: at most 2 a year | v: points=2, count_per_year_max=2
+18 | taking part in training organised by the school and the professional group: 1 point | v: points=1
+19 | taking part in training organised by the Pedagogical Institute or the ministry (per training): 3 points | v: points=3
+20 | taking part in international workshops outside BiH (each workshop or mobility activity): 1 to 3 points by kind | v: points_min=1, points_max=3
+20+21 | structured courses at international workshops outside BiH: 1 point | c: certificate of participation | v: points=1
+20+22 | observing work in institutions abroad: 2 points | c: certificate of participation | v: points=2
+20+23 | teaching or exchange in institutions abroad and joint learning and teaching activities: 3 points | c: certificate of success | v: points=3
+24 | taking part in professional training at state level (each, different ones, live or online): 1 to 4 points by hours | c: 31 to 40 hours have no points of their own | v: points_min=1, points_max=4
+24+25 | training at state level of 5 to 10 hours: 1 point | v: points=1, hours_min=5, hours_max=10
+24+26 | training at state level of 11 to 20 hours: 2 points | v: points=2, hours_min=11, hours_max=20
+24+27 | training at state level of 21 to 30 hours: 3 points | v: points=3, hours_min=21, hours_max=30
+24+28 | training at state level of more than 40 hours: 4 points | v: points=4, hours_above=40
+29 | leading or mentoring training at state level (each, different ones, live or online): 3 to 6 points by hours | c: positive evaluation by the participants; 31 to 40 hours have no points of their own | v: points_min=3, points_max=6
+29+30 | leading training at state level of 5 to 10 hours: 3 points | c: positive evaluation by the participants | v: points=3, hours_min=5, hours_max=10
+29+31 | leading training at state level of 11 to 20 hours: 4 points | c: positive evaluation by the participants | v: points=4, hours_min=11, hours_max=20
+29+32 | leading training at state level of 21 to 30 hours: 5 points | c: positive evaluation by the participants | v: points=5, hours_min=21, hours_max=30
+29+33 | leading training at state level of more than 40 hours: 6 points | c: positive evaluation by the participants | v: points=6, hours_above=40
+34 | taking part in training at international level (each, different ones, live or online): 2 to 5 points by hours | c: 31 to 40 hours have no points of their own | v: points_min=2, points_max=5
+34+35 | training at international level of 5 to 10 hours: 2 points | v: points=2, hours_min=5, hours_max=10
+34+36 | training at international level of 11 to 20 hours: 3 points | v: points=3, hours_min=11, hours_max=20
+34+37 | training at international level of 21 to 30 hours: 4 points | v: points=4, hours_min=21, hours_max=30
+34+38 | training at international level of more than 40 hours: 5 points | v: points=5, hours_above=40
+39 | leading or mentoring training at international level (each, different ones, live or online): 4 to 7 points by hours | c: positive evaluation by the participants; 31 to 40 hours have no points of their own | v: points_min=4, points_max=7
+39+40 | leading training at international level of 5 to 10 hours: 4 points | c: positive evaluation by the participants | v: points=4, hours_min=5, hours_max=10
+39+41 | leading training at international level of 11 to 20 hours: 5 points | c: positive evaluation by the participants | v: points=5, hours_min=11, hours_max=20
+39+42 | leading training at international level of 21 to 30 hours: 6 points | c: positive evaluation by the participants | v: points=6, hours_min=21, hours_max=30
+39+43 | leading training at international level of more than 40 hours: 7 points | c: positive evaluation by the participants | v: points=7, hours_above=40
+44 | work in professional teams making individualised and adapted programmes: 1 point per pupil | v: points=1
+= 45 | Rad u stručnim vijećima/aktiva, stručnim zajednicama, udruženjima i slično
+46 | leading a professional council, group or community at school level (per school year): 2 points | c: at least 4 meetings a year; at least one lecture or workshop a year | v: points=2, meetings_min=4, lectures_min=1
+47 | leading a professional council, group or community at municipal or city level (per school year): 4 points | c: at least 4 meetings; at least one lecture or workshop a year | v: points=4, meetings_min=4, lectures_min=1
+48 | leading a professional council, group or community at cantonal level (per school year): 5 points | c: at least 4 meetings; at least one lecture or workshop a year | v: points=5, meetings_min=4, lectures_min=1
+49 | contributing to the profession by work in professional associations (per year): 1 point | v: points=1
+50 | leading a professional association tied to education at local level (per year): 2 points | v: points=2
+51 | leading a professional association tied to education at cantonal, federal or state level (per year): 1 point | c: fewer points than at local level | v: points=1
+52 | leading a professional society, club or section at school or municipal or city level (per year): 1 point | v: points=1
+53 | leading a professional society, club or section at cantonal, federal or state level (per year): 2 points | v: points=2
+54 | direct educational work with pupils with difficulties or gifted pupils outside the school, organised by institutions or civil society associations active in education: 3 points | c: at most 3 points a year | v: points=3, points_per_year_max=3
+= 55 | Stručni članci, nastavni materijali i obrazovni sadržaji
+56 | publishing a professional or scientific article in BiH, printed or online (per work): 2 points | c: up to three co-authors | v: points=2, coauthors_max=3
+57 | publishing a professional or scientific article outside BiH, printed or online (per work): 3 points | c: up to three co-authors | v: points=3, coauthors_max=3
+58 | writing a review of a curriculum, textbook, professional book, manual or article (each): 2 points | v: points=2
+59 | work in professional commissions appointed by the minister competent for education (per commission): 2 points | v: points=2
+60 | translating a textbook, professional literature, an educational computer programme and the like: 3 points | v: points=3
+61 | authorship or co-authorship of professional books, educational computer programmes, manuals, digital content for at least 10 lessons or online training of at least 20 hours (per publication): 2 to 6 points, 2 per author | c: up to three co-authors | v: points_min=2, points_max=6, points_per_author=2, coauthors_max=3, lessons_min=10, hours_min=20
+62 | authorship or co-authorship of professional books, educational computer programmes, manuals, digital content for at least 10 lessons or online training of at least 20 hours (per publication): 2 points per author | c: more than three co-authors | v: points=2, coauthors_above=3, lessons_min=10, hours_min=20
+63 | authorship or co-authorship of reviewed or approved digital educational content under the rules on textbooks (each): 6 points | v: points=6
+64 | authorship or co-authorship of online training of at least 10 hours (each): 5 points | c: training of at least 20 hours is also named in the rows on books and programmes | v: points=5, hours_min=10
+65 | language editing of textbooks, professional books, programmes, manuals, digital content and articles (per published item): 1 point | c: at most 5 a year | v: points=1, count_per_year_max=5
+66 | publishing model adaptations of methods, content or activities for pupils with difficulties (per work): 3 points | v: points=3
+67 | publishing model adaptations of methods, content or activities for gifted pupils (per work): 3 points | v: points=3
+68 | making and publishing educational content on portals, in manuals or on e-platforms (per item): 2 to 6 points by extent | v: points_min=2, points_max=6
+68+69 | published educational content for up to 10 lessons: 2 points | v: points=2, lessons_max=10
+68+70 | published educational content for 10 to 20 lessons: 4 points | c: 10 lessons fall in the row before too | v: points=4, lessons_min=10, lessons_max=20
+68+71 | published educational content for the larger part of a subject or a whole school year: 6 points | v: points=6
+= 72 | Projekti
+73+74 | preparing and writing a project at cantonal level (per project): 1 point, plus 1 if it is accepted | v: points=1, points_if_accepted_added=1
+75+76 | preparing and writing a project at federal level (per project): 2 points, plus 2 if it is accepted | v: points=2, points_if_accepted_added=2
+77+78 | preparing and writing a project at state level (per project): 3 points, plus 3 if it is accepted | v: points=3, points_if_accepted_added=3
+79+80 | preparing and writing a project at international level (per project): 4 points, plus 4 if it is accepted | v: points=4, points_if_accepted_added=4
+81 | leading or coordinating a project at school level (per project): 1 point | v: points=1
+82 | leading or coordinating a project of at least a year at school level (per project): 2 points | v: points=2, duration_years_min=1
+83 | leading or coordinating a project of at least a year at cantonal level (per project): 3 points | v: points=3, duration_years_min=1
+84 | leading or coordinating a project of at least a year at federal level (per project): 4 points | v: points=4, duration_years_min=1
+85 | leading or coordinating a project of at least a year at state level (per project): 5 points | v: points=5, duration_years_min=1
+86 | leading or coordinating a one-year project at international level (per project): 6 points | v: points=6, duration_years=1
+87 | leading or coordinating a project of several years at cantonal, federal, state and international level (per project): 7 points | v: points=7
+88 | taking part in and contributing to the results of a project at school level (per project): 1 point | v: points=1
+89 | taking part in and contributing to the results of a project at state level (per project): 2 points | c: the next row gives 3 points for the state level too | v: points=2
+90 | taking part in and contributing to the results of a project at cantonal, federal, state and international level (per project): 3 points | c: the row before gives 2 points for the state level | v: points=3
+= 91 | Unapređenje rada škole
+92 | taking part in the self-evaluation or external evaluation of the school (per year): 1 point | v: points=1
+93 | work in the school's quality team or quality commission (per year): 1 point | v: points=1
+94 | leading the school's quality team or work as coordinator of self-evaluation (per year): 2 points | v: points=2
+95 | editing the school's web page, paper or social media page (per year and publication): 1 point | v: points=1
+96 | preparing and organising a public event at school (per event): 1 point | v: points=1
+97 | preparing and organising a public event tied to education at municipal, cantonal or state level (per event): 2 points | v: points=2
+98 | leading or coordinating a public event tied to education at federal or state level (per event): 3 points | v: points=3
+99 | administering the school's e-learning platforms (per platform and year): 1 point | v: points=1
+= 100 | Rad na unapređenju sistema obrazovanja
+101 | professional-pedagogical supervision carried out at the lesson [[of an educator, teacher or professional associate||or in the work of a teacher, professional associate or associate]] at least twice in 5 years, recorded at the Pedagogical Institute: 10 points | v: points=10, count_min=2, reference_period_years=5
+102 | work in commissions, working groups or mentoring teams appointed by the ministry (per year): 1 point | v: points=1
+103 | work as coordinator for the International Classification of Functioning (MKF): 5 points | v: points=5
+104 | taking part in educational research at school or cantonal level (each): 1 point | v: points=1
+105 | taking part in educational research at federal, state or international level (each): 2 points | v: points=2
+106 | preparing and carrying out educational research at cantonal or federal level (each): 2 points | c: the work is published | v: points=2
+107 | preparing and carrying out educational research at state level (each): 3 points | c: the work is published | v: points=3
+108 | preparing and carrying out educational research at international level (each): 4 points | c: the work is published | v: points=4
+109 | taking part in working groups or commissions making strategic, legislative and similar documents at cantonal level (per group and year): 3 points | v: points=3
+110 | taking part in working groups making a curriculum (per subject area): 5 to 10 points | v: points_min=5, points_max=10
+110+111 | leader of a subject area in a working group making a curriculum: 10 points | v: points=10
+110+112 | member of a subject area in a working group making a curriculum: 5 points | v: points=5
+@ pravilnik-o-polaganju-strucnog-ispita-nastavnika-i-strucnih-saradnika | adopted under the Zakon o srednjem obrazovanju 17/12, which 29/25 čl. 197 st. 1 repealed from 2026-01-01, no new rulebook (29/25 čl. 194 st. 1 mm) was found, and 29/25 čl. 194 st. 3 keeps the earlier bylaws for procedures begun, if not contrary to it: whether it applies to others is open
+1.1 | o | T | take the professional examination after 6 months and at most one year of direct educational work | c: first employment in a secondary school | v: deadline_months_min=6, deadline_years=1 | r: ZSO čl. 129 st. 1
+1.2 | p | TV | prepare for the professional examination | c: consent of the school board and of the teachers' council of the school | r: ZSO čl. 129 st. 4
+1.3 | p | TV | take the professional examination after 6 months 'from the traineeship completed' (od obavljenog pripravničkog staža) | c: the teacher of st. 2 | v: waiting_months=6 | r: čl. 1 st. 2
+2.1 | o | T | pass the subjects of the pedagogical-psychological and didactic-methodical group not passed during the studies within one year of employment | c: the group was not passed during the studies | v: deadline_years=1, deadline_from=employment in the institution | r: ZSO čl. 129 st. 2
+2.2 | d | time for taking the professional examination | runs from the day the pedagogical-psychological and didactic-methodical group was passed | c: the teacher of st. 1 | r: čl. 2 st. 1; čl. 1 st. 1
+2.3 | p | T | take the professional examination for independent educational work | c: passed the pedagogical-psychological and didactic-methodical group; completed the traineeship of the prescribed length
+3 | o | T | prepare for the professional examination by the programme adopted by the teachers' council | c: the teacher of čl. 1 st. 1 and 2 | r: čl. 1 st. 1; čl. 1 st. 2; čl. 4
+4.1 | d | programme of preparation for the professional examination | has its extent and content in the Rules of the school (Pravila škole)
+4.2 | o* | TC | put in the programme: a) the Constitutions of BiH, FBiH and the canton; b) the Universal Declaration of Human Rights; c) the Convention against Discrimination in Education; d) the Convention on the Rights of the Child; e) laws and bylaws on education; f) the school duties and rights of teachers; g) planning educational content; h) organising, preparing and carrying out educational processes; i) use of teaching aids, textbooks, literature and other sources; j) communication with pupils and others in the process; k) following, valuing and assessing pupils' results; l) the work of a class teacher and cooperation with parents; m) pedagogical documents and records; n) the work of the school's management and professional bodies | c: PASSIVE, the council adopts the programme under čl. 3 | r: čl. 3 | q: ALL
+5.1 | o | T | choose one subject for the traineeship and the professional examination | c: completed a two-subject study | v: count=1
+5.2 | o | TH | carry out the traineeship programme for educators and professional associates in the residence, adopted by the professional council of the pupils' residence (Stručno vijeće đačkog doma)
+6.1 | d | TV | prepares for the professional examination as a volunteer | r: čl. 1 st. 2
+6.2 | o | S | conclude a volunteering contract with the volunteer, in line with the budget funds planned | r: ZSO čl. 129 st. 4
+6.3 | p | S | let a teacher not employed in a school prepare for the examination without a volunteering contract | c: no budget funds planned for engaging a volunteer; within the school's possibilities
+6.4 | d | TV | prepares for the professional examination as a volunteer also without a contract | r: čl. 6 st. 3
+7.1 | d | traineeship (pripravnički staž) | begins on the day the trainee is employed, or the volunteering contract is concluded
+7.2 | o | S | issue the trainee a decision on the traineeship with the time for taking the examination, and appoint a mentor | c: at once after the trainee starts work | r: ZOOO čl. 120 st. 2; ZPOO čl. 50 st. 4; čl. 11 st. 1
+8.1 | o | S | give the trainee or volunteer special help during the trainee or volunteer work
+8.2 | o | director, mentor and associates (direktor, mentor i saradnici) | take part in helping the trainee or volunteer | r: čl. 8 st. 1
+9 | o | DIR | follow the teacher's work, see to it that the programme for the examination is carried out, and keep a written record of it
+10.1 | o | MEN | be a teacher with the professional examination passed for work in educational institutions, of the same level and profile of qualification as the trainee, and with the title mentor or teacher adviser | r: ZSO čl. 129 st. 3
+10.2 | p | MEN | may be a teacher with at least five years of service in teaching and the professional examination passed | c: until the procedures for appointment to the titles mentor and adviser are adopted (now rulebooks 18/25 and 6/26) | v: work_experience_years_min=5 | r: čl. 10 st. 1
+11.1 | c | TC | appoints the mentor | r: čl. 7 st. 2
+11.2 | p | S | take a mentor from another school | c: the school has no teacher mentor for the subject
+12.1 | o | TR | attend at least 30 lessons of the mentor during the traineeship | v: lessons_min=30 | q: Pripravnici su obavezni...stažiranja
+12.1 | o | MEN | attend 10 lessons of the trainee | v: lessons=10 | q: mentor je obvezan...10 sati
+12.2 | o | VO | attend at least 30 lessons of the mentor | v: lessons_min=30 | q: Pripravnici volonteri...najmanje 30 sati
+12.2 | o | VO | hold 10 lessons independently in the mentor's presence | v: lessons=10 | q: samostalno...mentora
+12.3 | o | TR | attend lessons (hospitiranje) in all forms of work with pupils, spread evenly over the traineeship | c: worded 'treba'
+12.4 | o | TA | work with the mentor on tasks of the mentor's field for 60 hours during the traineeship | v: hours=60
+12.5 | o | VA | spend at least 60 hours with the mentor in the school on the work of a professional associate or educator during the traineeship | v: hours_min=60
+13.1 | c | MR | appoints the examination committee from the ministry, the advisers of the Pedagogical Institute, teachers of higher education institutions, teachers of primary and secondary schools and educators in preschool institutions | r: ZOOO čl. 120 st. 3
+13.2 | o | MIN | do the administrative and technical work for the committees
+14.1 | d | EXC | consists of a president, an examiner and a member | v: count=3
+14.2 | o | EXR | be a teacher with the professional examination passed for work in educational institutions, or a teacher of a higher education institution
+15 | p | EXM | is paid for the work in the amount the minister sets by decision
+16 | c | MR | appoints the secretary of the examination committees | q: Ministar imenuje...poslove:
+16..a | o | SEC | examine the documents needed
+16..b | o | SEC | see to the best professional and technical conditions for the examination and coordinate the work on it
+16..c | o | SEC | keep contact with the teachers who take the examination and the members of the committee and inform them of all details
+17 | o | CA | meet the conditions of items a) to e) to take the professional examination | c: worded 'treba ispuniti' | q: Za polaganje...uvjete:
+17..a | o | CA | have the qualification and profile the curriculum sets for the post for which the examination is taken | c: EXCOND
+17..b | o | CA | have passed the pedagogical-psychological and didactic-methodical group of subjects at a higher education institution for teachers | c: EXCOND; candidates who did not complete a teacher faculty | r: ZSO čl. 129 st. 2; čl. 2 st. 1
+17..c | o | CA | have the decision of the teachers' council or professional council that the programme of professional training and of preparation for the examination was completed | c: EXCOND
+17..d | o | CA | have at least 6 months and at most one year of direct educational work, or other appropriate professional work in the school | c: EXCOND | v: deadline_months_min=6, deadline_years=1 | r: čl. 1 st. 1
+17..e | o | CA | have the written observations of čl. 12 | c: EXCOND; čl. 12 itself names no written observations | r: čl. 12
+18 | o | applicant (the institution or the candidate) | submit the application for the professional examination to the ministry | q: Zahtjev...Ministarstvu
+18..a | p | INS | submit the application for the professional examination | r: čl. 18
+18..b | p | CA | submit the application for the professional examination | r: čl. 18
+19 | o | applicant (the institution or the candidate) | enclose the proofs of items a) to g) with the application (form 1) | c: the form is not in the corpus text | r: čl. 17; čl. 18 | q: Uz zahtjev...uvjeta:
+19..a | o | applicant (the institution or the candidate) | enclose a copy of the diploma | c: ENCLOSE
+19..b | o | applicant (the institution or the candidate) | enclose a copy of the certificate of passing the pedagogical-psychological and didactic-methodical group of subjects | c: ENCLOSE; teachers who did not complete a teacher faculty | r: čl. 17 tač. b
+19..c | o | applicant (the institution or the candidate) | enclose the decision of the teachers' council or professional council that the programmes were completed | c: ENCLOSE | r: čl. 17 tač. c
+19..d | o | applicant (the institution or the candidate) | enclose a certificate of work experience | c: ENCLOSE | r: čl. 17 tač. d
+19..e | o | applicant (the institution or the candidate) | enclose the record sheet on carrying out the trainee's plan of traineeship | c: ENCLOSE
+19..f | o | applicant (the institution or the candidate) | enclose the preparations and written observations of čl. 12 | c: ENCLOSE | r: čl. 12; čl. 17 tač. e
+19..g | o | applicant (the institution or the candidate) | enclose the mentor's opinion on the trainee | c: ENCLOSE
+20.1 | o* | MIN | notify the school or the teacher in writing of: a) the time and place of the examination; b) the duties on the content of the examination with the task of the practical part; c) the amount to be paid for the work of the committee | c: the conditions for the examination are met | q: ALL | r: čl. 17
+20.2 | o | MIN | deliver the written notice at the latest 15 days before the examination | v: deadline_days=15, deadline_from=counted back from the day of the examination | r: čl. 20 st. 1
+21.1 | o | MIN | organise two examination periods | c: PASSIVE | v: count_per_year=2 | q: Orgniziraju se dva ispitna roka:
+21.1.a | d | first examination period | lasts from 1 October to 1 November | v: period_from=10-01, period_until=11-01
+21.1.b | d | second examination period | lasts from 15 February to 15 March | v: period_from=02-15, period_until=03-15
+21.2 | o | applicant (the institution or the candidate) | submit the application 30 days before the examination period begins | v: deadline_days=30, deadline_from=counted back from the beginning of the examination period | r: čl. 18
+22.1 | o | INS | bear the costs of the first taking of the examination | c: the candidate is employed there | q: Troškove za prvo...zaposlen
+22.1 | o | CA | bear the costs of a repeated examination | c: a make-up examination is not a repeated one (čl. 25 st. 6) | r: čl. 25 st. 6 | q: troškove ponovljenog...kandidat
+22.2 | o | VO | bear the costs of the professional examination, as the volunteering contract sets out | r: čl. 6 st. 2
+22.3 | d | costs of the professional examination | are 180 KM | v: amount_km=180
+23.1 | d | PE | consists of a practical and an oral part | v: count=2
+23.2 | d | practical part of the examination | is eliminatory | r: čl. 25 st. 3
+24.1 | o | T | hold a lesson with a planned teaching unit in the practical part with methods, then take the oral examination in the methods of the subject: a review of the lesson and a general check on questions drawn on slips
+24.2 | d | practical part of the examination for a pedagogue or psychologist | consists of the parts a) and b) | q: Praktični dio...sastoji se od:
+24.2.a | o | PP | carry out an empirical study of a problem of education with at least one research method or technique (tests of ability, personality or knowledge, questionnaires, scales) on a sample of at least two classes | v: methods_min=1, classes_min=2
+24.2.b | o | PP | present a topic of pedagogy, psychology, mental hygiene or vocational guidance to pupils (at a class community lesson), teachers (at the teachers' council) or parents (at a class parents' meeting) | v: count=1
+24.3 | o | ED | hold a lesson with a planned teaching unit in the practical part with methods, then take the examination in the methods of teaching: a review of the lesson and a general check on questions drawn on slips
+24.4 | o | CA | answer questions on legislation and administrative rules in the oral part | c: the candidate of st. 1, 2 and 3 | r: čl. 24 st. 1; čl. 24 st. 2; čl. 24 st. 3
+24.5 | o | EXC | have five more question slips on methods and on legislation and administrative rules than there are candidates at the sitting | c: PASSIVE | v: count_above_candidates=5
+25.1 | o | EXC | mark each part of the examination separately 'položio' (passed) or 'nije položio' (not passed) | c: PASSIVE
+25.2 | o | EXC | set the mark by a majority of votes | v: majority=simple
+25.3 | x | TR | take the oral part | c: marked 'nije položio' in the practical part | r: čl. 23 st. 2
+25.4 | o | EXC | send the trainee to take the oral part again | c: the trainee did not satisfy in the oral part; PASSIVE
+25.5 | o | MIN | issue a certificate of the professional examination passed | c: both parts marked 'položio'; PASSIVE, the minister or ministry prescribes the certificate under čl. 28 | r: čl. 28
+25.6 | d | make-up examination (popravni ispit) | is not considered a repeated examination | r: čl. 22 st. 1; čl. 25 st. 4
+25.7 | p | CA | repeat the examination | c: did not pass the practical part or the make-up examination; no time or number of attempts is set | r: ZPOO čl. 50 st. 5
+25.8 | d | PE | is considered not taken | c: the candidate does not come, or withdraws before the practical part (the lesson) is carried out
+25.9 | d | PE | is considered not passed | c: the candidate withdraws from an examination already begun
+25.10 | p | EXC | may postpone an examination already begun | c: written request; the candidate is prevented from going on by illness or another justified reason; PASSIVE | r: čl. 25 st. 11
+25.11 | c | EXC | decides on postponing the examination by a majority of votes and informs the candidate | v: majority=simple | r: čl. 25 st. 10
+26.1 | o | T | take the practical part in an educational institution of the same level as the one where he or she is employed | c: the teacher of čl. 1 (printed 'članu (1)') | r: čl. 1
+26.2 | o | educational institutions of the canton (odgojno-obrazovne ustanove) | recognise a professional examination once passed under the criteria of this Rulebook | c: PASSIVE
+27.1 | o | EXC | keep a record of the examination on form 2, signed by the president, the examiner and the member, who is also the record keeper | c: PASSIVE for keeping it; the form is not in the corpus text
+27.2 | o | EXC | enclose with the record the candidate's application, a certified copy of the diploma and the decision of the teachers' council or professional council that the trainee programme was completed | c: PASSIVE; čl. 19 tač. a asks the candidate for a plain copy of the diploma | r: čl. 19; čl. 27 st. 1
+28 | o | MIN | issue the teacher who passed the examination the certificate it prescribes (form 3) | c: PASSIVE for the issue; the form is not in the corpus text | r: čl. 25 st. 5
+29.1 | o | MIN | keep a register of certificates issued (matična knjiga), of permanent value | c: PASSIVE | v: retention=permanent
+29.2 | o | MIN | keep the record of trainees who passed the professional examination
+29.3 | o | MIN | enter in the register: the candidate's name, year and place of birth, qualification, time of the examination, general mark, and the number, date and place of issue of the certificate | c: PASSIVE | r: čl. 29 st. 1
+30 | c | MR | determines the institutions where the professional examinations are held | r: čl. 26 st. 1
+31 | p | T | do educational work, or other professional work in the school, independently | c: after passing the professional examination
+32.1 | o | examination committee or ministry (not named) | recognise a professional examination passed under earlier regulations for an educator, a teacher or professional associate in a primary school, or a teacher in a secondary school | c: PASSIVE
+32.2 | d | RB | applies to teachers in preschool institutions and primary schools until a rulebook on the professional examination for preschool and primary education is adopted | c: none was found | r: ZOOO čl. 120 st. 4; ZPOO čl. 50 st. 6
+32.3 | o | T | finish the examination under the earlier rulebook 7/05 | c: began the preparation programme under that rulebook | r: čl. 33
+33 | d | rulebook on the professional examination (7/05) | ceases to be in force when this Rulebook enters into force
+34 | d | RB | enters into force on the eighth day after its publication in the Official Gazette of the canton | v: in_force_days_after_publication=8

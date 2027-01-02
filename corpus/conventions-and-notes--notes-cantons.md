@@ -176,6 +176,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Social protection; supplementary rights of veterans (MH-3275) | `notes/canton-unsko-sanski.md` |
 | Zakon o studentskom standardu and Pravilnik o radu doma učenika (MH-3563) | `notes/canton-unsko-sanski.md` |
 | Rulebooks on surplus staff and hiring in schools (MH-3564) | `notes/canton-unsko-sanski.md` |
+| Rulebooks on promotion and the professional exam of school staff (MH-3565) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |

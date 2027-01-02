@@ -238,3 +238,13 @@ Acts: `canton-unsko-sanski/pravilnik-o-kriterijima-za-prestanak-potrebe-za-radom
 - **Surplus rulebook after 15/24.** Čl. 29 st. 1 no longer orders a dismissal but a decision on assignment for the school year, with the contract unchanged for up to three years; st. 2 to 5, čl. 31 and čl. 33 still speak of termination. Čl. 23 st. 2 e)
   no longer sends the lists to the schools.
 - **Citations.** Čl. 10 and 21 print no '(1)' on their first paragraph: cited `čl. 10 tač. a` and `čl. 21`. Printed slips in references are kept in the quote; a condition names the provision meant.
+
+## Rulebooks on promotion and the professional exam of school staff (MH-3565)
+
+Acts in `corpus/canton-unsko-sanski/`: `pravilnik-o-ocjenjivanju-i-napredovanju-u-predskolskim-ustanovama-i-osnovnim-skolama` (18/25, 193 norms), `pravilnik-o-ocjenjivanju-i-napredovanju-u-srednjim-skolama` (6/26, 194),
+`pravilnik-o-polaganju-strucnog-ispita-nastavnika-i-strucnih-saradnika` (30/12, 102). Leads, not findings: `documentation/leads/mh-3565-usk-staff-promotion-exam.md`; candidate search: MH-3870.
+
+- **18/25 and 6/26** have nearly the same text. The table of points is part of čl. 7: its rows are norms `#cl-7.4` and following, in the order of the table, in both acts.
+- **6/26** calls the highest title of associates 'stručni saradnik savjetnik' in čl. 5 and 'stručni savjetnik saradnik' in čl. 6. Both are read as one title.
+- **30/12**: every norm has a condition that its base law was repealed and that its application after 1 January 2026 is open (29/25 čl. 194 st. 3). In it 'nastavnik' covers professional associates and associates too (čl. 1 st. 1).
+- The printed forms of the three acts are not in the corpus text.
