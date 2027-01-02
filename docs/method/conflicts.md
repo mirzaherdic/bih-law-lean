@@ -326,3 +326,8 @@ Decided in MH-3078 on the FBiH rulebook on institutions of social protection (96
 
 - **'Izuzetno … mogu biti opremljene s najviše pet ležajeva ukoliko su veće od 20 m2'** (čl. 48 st. 6; BIH-2712) lifts the limit on beds and leaves the floor area for each resident. Check the free permission too: it was the narrower rule of the same act, so settled.
 - **'Podrška … ne uključuje noćnu podršku'** (čl. 43 st. 4; BIH-2713) says what a service contains. It is no ban on the staff another article asks for.
+
+## A highest and a lowest amount of one payment
+
+'Najviši iznos … je 80%' of the earlier pay and 'najniži iznos … je najniža neto plaća … a ne više od iznosa koji je poslodavac isplatio' (sick pay rulebook of Kanton Sarajevo 42/24 čl. 6, 7; MH-3808, BIH-4492, rejected): where the floor would change
+nothing if the ceiling prevailed, it is the exception of the ceiling. Show that by computing where the floor lies above the ceiling. An inference: prove the two side by side as a control.

@@ -3,7 +3,7 @@
   "title": "Refund of sick pay to an employer whose worker earned less than 1.25 times the lowest net pay, Kanton Sarajevo: at most 80 % of the previous month's pay (Pravilnik 42/24 čl. 6 st. 1) vs at least the lowest net pay, up to the whole pay (čl. 7 st. 1)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the cantonal health insurance institute, working out the refund for a worker ill for longer than 42 days. Witness: the worker was paid exactly the lowest net pay L in the month before the illness. Čl. 6 st. 1 lets the institute refund at most 0.8 L; čl. 7 st. 1 makes the lowest refund L (it is not above what the employer paid). The two collide for every pay below 1.25 L and for no higher one. Priority: same act, same rank and date. Doubts: (1) čl. 7 may be read as the exception to čl. 6 for low pay, which is probably what was meant and agrees with the floor of the minimum pay in FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1; neither article says so, and čl. 6 calls its amount 'najviši'. (2) The self-employed whose base is below the lowest pay are outside čl. 7 (st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
   "found_in": "MH-3393",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4492",
+    "theorem": "BihLaw.Findings.Bih4492.not_genuine"
+  },
+  "rejected_reason": "No collision: čl. 7 is the exception of čl. 6 for low pay (theorem BihLaw.Findings.Bih4492.not_genuine, proved in MH-3808). This is an inference from the words, not a clause. For it: (1) the floor of čl. 7 is above 80 % of the earlier pay only where that pay is below 1.25 times the lowest pay (floor_matters_iff); above that a refund at 80 % meets it by itself (floor_idle), and the employer may not pay the worker less than 80 % of the base (čl. 5 st. 1; FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1), so if čl. 6 prevailed, čl. 7 would raise no refund; (2) čl. 7 has a ceiling of its own, the whole earlier pay ('a ne više od iznosa koji je poslodavac isplatio'), which could never be reached under the 80 % of čl. 6; (3) the same act and its law put the minimum pay as a floor beside the same 80 % (čl. 6 st. 2, čl. 5 st. 1, law čl. 47 st. 1). The reading not taken, two limits side by side with neither giving way, is the control conflict_side_by_side."
 }

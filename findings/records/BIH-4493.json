@@ -25,7 +25,11 @@
       "quote": "Naknada plaće utvrđuje se od osnovice za naknadu koju čini plaća isplaćena osiguraniku za mjesec koji prethodi mjesecu u kojem nastupi slučaj na osnovu kojeg se stiče pravo na naknadu."
     }
   ],
-  "explanation": "Who: the employer and the institute, working out the base. Witness: the employer pays each month's pay in the next month, and the worker falls ill in May after a raise from 1 April. The pay paid IN April is March's (old) pay; the pay paid FOR April is the new one. The bylaw takes the first as the base, the law the second. With the same pay in both months nothing collides. Priority: the law is above the bylaw made under it. Doubts: (1) the law itself speaks in čl. 46 st. 2 of a person who had no pay 'u mjesecu koji prethodi', so its st. 1 may have been meant the same way; (2) the bylaw's words may be a loose repetition of the law; čl. 6 and 7 and the forms of čl. 10 repeat them or name 'neto plaća za mjesec koji je prethodio', so the act is not consistent. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+  "explanation": "Who: the employer and the institute, working out the base. Witness: the employer pays each month's pay in the next month, and the worker falls ill in May after a raise from 1 April. The pay paid IN April is March's (old) pay; the pay paid FOR April is the new one. The bylaw takes the first as the base, the law the second. With the same pay in both months nothing collides. Priority: the law is above the bylaw made under it. Doubts: (1) the law itself speaks in čl. 46 st. 2 of a person who had no pay 'u mjesecu koji prethodi', so its st. 1 may have been meant the same way; (2) the bylaw's words may be a loose repetition of the law; čl. 6 and 7 and the forms of čl. 10 repeat them or name 'neto plaća za mjesec koji je prethodio', so the act is not consistent. Record: documentation/leads/mh-3393-ks-health-insurance.md. Formalized in MH-3808 (BihLaw.Findings.Bih4493.conflict): with pay of 1.500 KM for March, paid in April, and 1.800 KM for April, the rulebook takes 1.500 KM as the base and the law 1.800 KM. Wherever both govern they collide exactly when the two sums differ (collide_iff). The loose reading of doubt (2) is the control no_collision_if_same_month. For it: čl. 10 tač. c and d ask for the net pay and the payslip 'za mjesec koji je prethodio'. Against it: čl. 3, 6 and 7 all say 'u mjesecu', and the earlier rulebook (25/20 čl. 4 st. 1) had the law's own words, 'za mjesec', which were changed. No words decide.",
   "found_in": "MH-3393",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4493",
+    "theorem": "BihLaw.Findings.Bih4493.conflict"
+  }
 }

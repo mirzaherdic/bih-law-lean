@@ -28,6 +28,8 @@ Date: 2027-01-02. The record is `documentation/screening/mh-3393.json`.
 | BIH-4504 | U čl. 4 st. 2 vs state devices law čl. 103 | CE mark on devices made to order vs none needed | MH-3809 |
 | BIH-4505 | U čl. 54, 57, Lista E 5 | No strips rule for a child not on intensified therapy (gap) | none: no proof predicate for a gap |
 
+Decided in MH-3808: BIH-4492 rejected (čl. 7 is the exception of čl. 6 for low pay); BIH-4493 to 4496 proved once, candidates until the cross-check.
+
 ## 3. Compared and dropped: sick pay
 
 - **Refund capped at 80 %** (P čl. 6) beside the 100 % cases of P čl. 5 st. 3 and ZZO čl. 47 st. 2: ZZO čl. 47 st. 3 and 99 let the board set the highest amount the institute bears; the worker still gets 100 % from the employer. BIH-4495 is different: P20 čl. 5 fixes how the compensation itself is worked out.

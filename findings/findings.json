@@ -247686,7 +247686,7 @@
     "title": "Refund of sick pay to an employer whose worker earned less than 1.25 times the lowest net pay, Kanton Sarajevo: at most 80 % of the previous month's pay (Pravilnik 42/24 čl. 6 st. 1) vs at least the lowest net pay, up to the whole pay (čl. 7 st. 1)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -247710,7 +247710,12 @@
     ],
     "explanation": "Who: the cantonal health insurance institute, working out the refund for a worker ill for longer than 42 days. Witness: the worker was paid exactly the lowest net pay L in the month before the illness. Čl. 6 st. 1 lets the institute refund at most 0.8 L; čl. 7 st. 1 makes the lowest refund L (it is not above what the employer paid). The two collide for every pay below 1.25 L and for no higher one. Priority: same act, same rank and date. Doubts: (1) čl. 7 may be read as the exception to čl. 6 for low pay, which is probably what was meant and agrees with the floor of the minimum pay in FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1; neither article says so, and čl. 6 calls its amount 'najviši'. (2) The self-employed whose base is below the lowest pay are outside čl. 7 (st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4492",
+      "theorem": "BihLaw.Findings.Bih4492.not_genuine"
+    },
+    "rejected_reason": "No collision: čl. 7 is the exception of čl. 6 for low pay (theorem BihLaw.Findings.Bih4492.not_genuine, proved in MH-3808). This is an inference from the words, not a clause. For it: (1) the floor of čl. 7 is above 80 % of the earlier pay only where that pay is below 1.25 times the lowest pay (floor_matters_iff); above that a refund at 80 % meets it by itself (floor_idle), and the employer may not pay the worker less than 80 % of the base (čl. 5 st. 1; FBiH Zakon o zdravstvenom osiguranju čl. 47 st. 1), so if čl. 6 prevailed, čl. 7 would raise no refund; (2) čl. 7 has a ceiling of its own, the whole earlier pay ('a ne više od iznosa koji je poslodavac isplatio'), which could never be reached under the 80 % of čl. 6; (3) the same act and its law put the minimum pay as a floor beside the same 80 % (čl. 6 st. 2, čl. 5 st. 1, law čl. 47 st. 1). The reading not taken, two limits side by side with neither giving way, is the control conflict_side_by_side."
   },
   {
     "id": "BIH-4493",
@@ -247739,9 +247744,13 @@
         "quote": "Naknada plaće utvrđuje se od osnovice za naknadu koju čini plaća isplaćena osiguraniku za mjesec koji prethodi mjesecu u kojem nastupi slučaj na osnovu kojeg se stiče pravo na naknadu."
       }
     ],
-    "explanation": "Who: the employer and the institute, working out the base. Witness: the employer pays each month's pay in the next month, and the worker falls ill in May after a raise from 1 April. The pay paid IN April is March's (old) pay; the pay paid FOR April is the new one. The bylaw takes the first as the base, the law the second. With the same pay in both months nothing collides. Priority: the law is above the bylaw made under it. Doubts: (1) the law itself speaks in čl. 46 st. 2 of a person who had no pay 'u mjesecu koji prethodi', so its st. 1 may have been meant the same way; (2) the bylaw's words may be a loose repetition of the law; čl. 6 and 7 and the forms of čl. 10 repeat them or name 'neto plaća za mjesec koji je prethodio', so the act is not consistent. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the employer and the institute, working out the base. Witness: the employer pays each month's pay in the next month, and the worker falls ill in May after a raise from 1 April. The pay paid IN April is March's (old) pay; the pay paid FOR April is the new one. The bylaw takes the first as the base, the law the second. With the same pay in both months nothing collides. Priority: the law is above the bylaw made under it. Doubts: (1) the law itself speaks in čl. 46 st. 2 of a person who had no pay 'u mjesecu koji prethodi', so its st. 1 may have been meant the same way; (2) the bylaw's words may be a loose repetition of the law; čl. 6 and 7 and the forms of čl. 10 repeat them or name 'neto plaća za mjesec koji je prethodio', so the act is not consistent. Record: documentation/leads/mh-3393-ks-health-insurance.md. Formalized in MH-3808 (BihLaw.Findings.Bih4493.conflict): with pay of 1.500 KM for March, paid in April, and 1.800 KM for April, the rulebook takes 1.500 KM as the base and the law 1.800 KM. Wherever both govern they collide exactly when the two sums differ (collide_iff). The loose reading of doubt (2) is the control no_collision_if_same_month. For it: čl. 10 tač. c and d ask for the net pay and the payslip 'za mjesec koji je prethodio'. Against it: čl. 3, 6 and 7 all say 'u mjesecu', and the earlier rulebook (25/20 čl. 4 st. 1) had the law's own words, 'za mjesec', which were changed. No words decide.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4493",
+      "theorem": "BihLaw.Findings.Bih4493.conflict"
+    }
   },
   {
     "id": "BIH-4494",
@@ -247797,9 +247806,13 @@
         "quote": "Kantonalni zavod osiguranja obavezan je vratiti isplaćenu naknadu plaće iz stava 3. ovog člana u roku do 45 dana od dana prijema zahtjeva za povrat."
       }
     ],
-    "explanation": "Who: the cantonal health insurance institute. Witness: an employer pays a worker sick pay from the 43rd day, files the request for its refund, and owes one month's health contribution for that period, without an agreement with the tax administration. The law obliges the institute to refund within 45 days of receiving the request and sets no further condition; the bylaw refuses the right. The earlier rulebook 25/20 had the same condition and still governs illnesses begun before 1 November 2024 (42/24 čl. 13). Priority: the law is above the bylaw. Doubts: (1) the law lets the institute suspend the use of health care for unpaid contributions (čl. 87 st. 2), which may be thought to carry over; it does not name sick pay refunds. (2) The bylaw may be read as postponing the refund until payment, not refusing it; the 45 days pass all the same. (3) The institute could set off its claim if the contributions were owed to it, but it would then be paying, not refusing. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the cantonal health insurance institute. Witness: an employer pays a worker sick pay from the 43rd day, files the request for its refund, and owes one month's health contribution for that period, without an agreement with the tax administration. The law obliges the institute to refund within 45 days of receiving the request and sets no further condition; the bylaw refuses the right. The earlier rulebook 25/20 had the same condition and still governs illnesses begun before 1 November 2024 (42/24 čl. 13). Priority: the law is above the bylaw. Doubts: (1) the law lets the institute suspend the use of health care for unpaid contributions (čl. 87 st. 2), which may be thought to carry over; it does not name sick pay refunds. (2) The bylaw may be read as postponing the refund until payment, not refusing it; the 45 days pass all the same. (3) The institute could set off its claim if the contributions were owed to it, but it would then be paying, not refusing. Record: documentation/leads/mh-3393-ks-health-insurance.md. Formalized in MH-3808 (BihLaw.Findings.Bih4494.conflict for 42/24, conflict_old for 25/20), with a debt paid only on the 90th day after receipt. Controls: if the rulebook only lets the institute refuse, it still collides (conflict_if_power); if čl. 87 st. 2 of the law reached the refund, nothing would collide (no_collision_if_suspension), but it suspends 'korišćenje zdravstvene zaštite', and čl. 31 of the law lists health care and sick pay as two separate rights; a debt paid within the 45 days leaves room for both (no_collision_if_paid_in_time).",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4494",
+      "theorem": "BihLaw.Findings.Bih4494.conflict"
+    }
   },
   {
     "id": "BIH-4495",
@@ -247846,9 +247859,13 @@
         "quote": "završit će se po odredbama propisa koji je bio na snazi do stupanja na snagu ovog Pravlinka."
       }
     ],
-    "explanation": "Who: the employer, who works out and pays the compensation, and the institute, which bears it after 42 days. Witness: a worker ill from a complication of pregnancy from August 2024 for three months: on day 60 the bylaw has the compensation worked out at 80 % of the base, the law at 100 %. For other illnesses 80 % meets the law's minimum and nothing collides; an injury at work is borne by the employer (law čl. 58), so it is left out. The rulebook was repealed on 1 November 2024, but it still governs illnesses that began before (42/24 čl. 13); the new rulebook states the 100 % cases (čl. 5 st. 3). Priority: the law is above the bylaw. Doubts: (1) čl. 47 st. 3 lets the institute's board set 'visinu naknade plaće i najviši iznos' charged to the institute, which may be read as letting it go below 100 %; st. 2 names a fixed share without an exception. (2) Čl. 5 may be read as fixing only what the institute bears. Compare BIH-1526, BIH-1540 (certified, cantonal pay laws against the same čl. 47 st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the employer, who works out and pays the compensation, and the institute, which bears it after 42 days. Witness: a worker ill from a complication of pregnancy from August 2024 for three months: on day 60 the bylaw has the compensation worked out at 80 % of the base, the law at 100 %. For other illnesses 80 % meets the law's minimum and nothing collides; an injury at work is borne by the employer (law čl. 58), so it is left out. The rulebook was repealed on 1 November 2024, but it still governs illnesses that began before (42/24 čl. 13); the new rulebook states the 100 % cases (čl. 5 st. 3). Priority: the law is above the bylaw. Doubts: (1) čl. 47 st. 3 lets the institute's board set 'visinu naknade plaće i najviši iznos' charged to the institute, which may be read as letting it go below 100 %; st. 2 names a fixed share without an exception. (2) Čl. 5 may be read as fixing only what the institute bears. Compare BIH-1526, BIH-1540 (certified, cantonal pay laws against the same čl. 47 st. 2). Record: documentation/leads/mh-3393-ks-health-insurance.md. Formalized in MH-3808 (BihLaw.Findings.Bih4495.conflict): on a base of 1.500 KM, 1.200 KM against 1.500 KM. On doubt (1) the reading taken is that the board's power works inside st. 1 and 2: st. 1 leaves it a range ('najmanje 80%'), st. 2 names a fixed share ('iznosi 100%'), and the institute's next rulebook repeats the 100 % cases. If the board may go below st. 2, nothing collides (no_collision_if_board_may_lower). Doubt (2) is the control no_collision_if_share; against it, čl. 5 speaks of how the compensation is worked out and the cap has its own article (čl. 8). Doubt (3): čl. 12 of 25/20 admits for refund the compensation worked out 'u skladu sa članom 46. i 47. Zakona i odredbama ovog Pravilnika'; read as putting čl. 47 st. 2 in place of čl. 5 in these cases, it leaves no collision (no_collision_if_reference); it is read here as a clause that asks for conformity with both. No words decide these three.",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4495",
+      "theorem": "BihLaw.Findings.Bih4495.conflict"
+    }
   },
   {
     "id": "BIH-4496",
@@ -247895,9 +247912,13 @@
         "quote": "završit će se po odredbama propisa koji je bio na snazi do stupanja na snagu ovog Pravlinka."
       }
     ],
-    "explanation": "Who: the institute and the employer who pays on its account. Witness: a worker sent for assessment whose ruling on invalidity is not yet final, in a month in which the lowest pension is below the minimum pay. The bylaw caps what 'se isplaćuje' at the lowest pension; the law sets the minimum pay (and 80 % of the base) as the floor. The cap of st. 2 (the lowest pay, from the referral for assessment to its result) has the same fault towards 80 % of a higher base, but not towards the minimum pay. Priority: the law is above the bylaw. The rulebook was repealed on 1 November 2024 and still governs illnesses begun before (42/24 čl. 13). Doubts: (1) the two amounts are in neither act and were not looked up: the collision needs the lowest pension to be below the minimum pay, or below 80 % of the worker's base, which a high enough base always gives; (2) čl. 47 st. 3 lets the board set the highest amount borne by the institute, which may allow a cap, but not expressly one below the floor of st. 1; (3) after 14 months of illness the right rests on čl. 60 of the law, which does not set another amount. Record: documentation/leads/mh-3393-ks-health-insurance.md.",
+    "explanation": "Who: the institute and the employer who pays on its account. Witness: a worker sent for assessment whose ruling on invalidity is not yet final, in a month in which the lowest pension is below the minimum pay. The bylaw caps what 'se isplaćuje' at the lowest pension; the law sets the minimum pay (and 80 % of the base) as the floor. The cap of st. 2 (the lowest pay, from the referral for assessment to its result) has the same fault towards 80 % of a higher base, but not towards the minimum pay. Priority: the law is above the bylaw. The rulebook was repealed on 1 November 2024 and still governs illnesses begun before (42/24 čl. 13). Doubts: (1) the two amounts are in neither act and were not looked up: the collision needs the lowest pension to be below the minimum pay, or below 80 % of the worker's base, which a high enough base always gives; (2) čl. 47 st. 3 lets the board set the highest amount borne by the institute, which may allow a cap, but not expressly one below the floor of st. 1; (3) after 14 months of illness the right rests on čl. 60 of the law, which does not set another amount. Record: documentation/leads/mh-3393-ks-health-insurance.md. Formalized in MH-3808 (BihLaw.Findings.Bih4496.conflict) with assumed sums (base 700, minimum pay 600, lowest pension 580 KM). The norms collide exactly when the lowest pension is below the minimum pay or below 80 % of the base (collide_iff); a base above 1.25 times the lowest pension always gives the second, whatever the two sums are (conflict_by_share). Doubt (2) is the control no_collision_if_board_may_cap. It is stronger here than in BIH-4495, since čl. 47 st. 3 names a 'najviši iznos' and st. 1 a range; the reading taken is that the highest amount may not be set below the floor of st. 1. Doubt (4): the heading of čl. 8 speaks of what is paid on the institute's account, so st. 4 may cap only the institute's share and leave the rest to the employer (no_collision_if_share); against it, st. 4 caps 'naknada koja se isplaćuje', and after the 42nd day the law puts the whole compensation on the institute's account (čl. 56 st. 3, 4). No words decide (2) and (4).",
     "found_in": "MH-3393",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4496",
+      "theorem": "BihLaw.Findings.Bih4496.conflict"
+    }
   },
   {
     "id": "BIH-4497",
