@@ -82,6 +82,12 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   element; …)`, `grade (ocjena rada)`, `professional work outside teaching (vannastavni stručni rad)`). Value keys: `points`, `points_min`, `points_max`,
   `points_per_period_min`, `categories_min`, `activities_count`, `elements_count`, `service_years` (`_min`), `title_years_min`, `grade_min` (the
   grade's word), `grade_rank` (1 the best), `count_consecutive`, `period_months_above` / `_below`, `lessons_per_year_min`, `count_per_year_min`.
+- Accreditation acts of Srednjobosanski kanton (MH-3513: the rulebook 5/25, its authentic interpretation 12/25, the decision on costs 8/25; text in `scripts/corpus/sbk_accreditation_norms.txt`) use the MH-193
+  bodies, `ministry (Ministarstvo obrazovanja, nauke, mladih, kulture i sporta)`, and the MH-3508 forms: `accreditation commission (Komisija stručnjaka)` with `member`, `(…; president; …)`, `(…; secretary; …)`,
+  `reviewer (recenzent)`, `higher education institution (newly founded; …)`. Who sits on the commission is an `obligation` of the commission, one norm per category; an amount or fee is a `definition` with `amount_km`, one norm
+  per kind of member and, where the amount differs, per case with and without integrated programmes. A norm the interpretation binds says so in a condition. Value keys: `extension_months_max`, `waiting_years` (`_min`),
+  `deadline_months_before_min` / `_max`, `programmes_min` / `_max` / `_above`, `amount_km_increase_integrated`, `percent_reduction`, `fraction_above`, `count_absent_max`, `in_force_days_after_adoption`. Leads:
+  `documentation/leads/mh-3513-sbk-accreditation.md`.
 - The Srednjobosanski kanton textbook standard, criteria on redundant teachers and preschool standards (MH-3506; text in `scripts/corpus/sbk_school_standards_norms.txt`)
   use the addressees of the canton's school laws and of the MH-865 textbook law, and: `textbook (electronic textbook or electronic part; …)`, `textbook (printed; …)`,
   `expert commission (member; …)`, `educational partners (obrazovni partneri)`, `applicant for textbook assessment (…)`; `teacher (redundant; tehnološki višak)`, `teacher (short of part of

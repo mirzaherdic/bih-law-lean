@@ -22,6 +22,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Accreditation acts of Srednjobosanski kanton (MH-3513: the rulebook 5/25, its authentic interpretation 12/25, the decision on costs 8/25; text in scripts/corpus/sbk_accreditation_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton textbook standard, criteria on redundant teachers and preschool standards (MH-3506; text in scripts/corpus/sbk_school_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Standards of primary and secondary schools of Srednjobosanski kanton (MH-3507: 8/05, Croatian; 15/02, Bosnian; text in scripts/corpus/sbk_primary_secondary_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton higher education standards and the rulebook on the founding commission (MH-3514: 11/13 and 9/13, Croatian; text in scripts/corpus/sbk_higher_education_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |

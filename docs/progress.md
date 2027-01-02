@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3513 · Norms of the Srednjobosanski kanton acts on accreditation in higher education: the rulebook 5/25 (288), its authentic interpretation 12/25 (5) and the decision on costs 8/25 (57); every paragraph and item read. Leads on the law's čl. 37 and 39; search MH-3847.
 - 2027-01-02 · MH-3505 · Norms of four Zapadnohercegovački kanton rulebooks (professional teams 15/24, advisory councils 25/25, practical teaching 12/26, mentors 15/26): 54, 76, 144 and 65 norms, every paragraph and item read; search filed as MH-3845
 - 2027-01-02 · MH-3503 · Extracted 442 norms from seven Zapadnohercegovački kanton rulebooks (school staff workload, secretaries and auxiliary staff, school registers, compulsory textbooks; 116 articles, every paragraph and item read); leads in documentation/leads/mh-3503-zzh-school-staff.md; filed the candidate search
 - 2027-01-02 · MH-3490 · Searched the Bosansko-podrinjski kanton standards for secondary (10/23) and higher education (13/26): nine candidates, BIH-4571 to BIH-4579; certify MH-3834, MH-3835

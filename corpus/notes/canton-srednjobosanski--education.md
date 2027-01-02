@@ -146,6 +146,9 @@ Acts: `canton-srednjobosanski/pravilnik-o-postupku-akreditacije-visokoskolskih-u
 
 - **Two languages**: the standards 11/13 and the rulebook on the founding commission (matičari) 9/13 are the Croatian text, the others the Bosnian, like the law.
 - **Accreditation in three acts**: read the rulebook with its authentic interpretation (čl. I and II bind čl. 29 st. 7 and čl. 31 st. 1) and with the decision on costs.
+- **Accreditation, norms** (MH-3513): 288 in the rulebook, 5 in the interpretation, 57 in the decision. The first paragraph of čl. 14 is cited `čl. 14`; items lj), nj), š) of čl. 2 have no `tač.` form and are norms on
+  `čl. 2`; items '1)' under a) to c) of čl. 43 st. (1) are further norms on the letter. Čl. 43 st. (1) a) 1) joins a re-accreditation and a first procedure by 'i': read as two cases. The law of 2013
+  (čl. 37) sets other time limits and a shorter period of accreditation: `documentation/leads/mh-3513-sbk-accreditation.md`.
 - **Most acts are in force from adoption**, weeks before publication; the register alone waits for the eighth day after it.
 - **Forms and the list of titles are not in the text**: a norm may name them, a finding may not rest on what they say.
 - **Diploma**: čl. 9 st. 1 has the letters of 6/26; 'tač. h' is the record number, not the student's status.
