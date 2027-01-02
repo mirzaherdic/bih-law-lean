@@ -3,7 +3,7 @@
   "title": "Carrying a category B weapon without any document in Bosansko-podrinjski kanton: a fine of 1.000 to 3.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. a) vs 500 to 1.000 KM (čl. 75 st. 1 tač. e, čl. 34 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the misdemeanour court and a person stopped in the street with a pistol for which he has no document at all. He carries it 'bez odobrenja' and 'bez oružnog lista'. Witness: a fine of 2.000 KM, allowed by čl. 74 and above the ceiling of čl. 75. Read as two duties only, the ranges meet at exactly 1.000 KM (the doubt noted in BIH-0096). The confiscation differs too: čl. 74 st. 2 orders it for tač. a, čl. 75 st. 2 leaves tač. e out. One misdemeanour or two: both punish the same act against the one prohibition of carrying category B without a document (čl. 7 st. 3). Main doubt, specialis: if 'odobrenje' is only the approval to acquire (čl. 10, which tač. a cites), a carrier without it normally has no licence either, so tač. a is the narrower rule and settles the pair, and čl. 75 keeps those who have an approval but no licence. If 'odobrenje' stands for the document that allows holding and carrying, the two points describe the same case and nothing orders them. The certification must decide it.",
   "found_in": "MH-1673",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2922",
+    "theorem": "BihLaw.Findings.Bih2922.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2045): BihLaw.Findings.Bih2922.not_genuine. For a person with no document the two ranges collide (collide: 2.000 KM), but čl. 74 st. 1 tač. a is the narrower rule and prevails (settled): 1.000 to 3.000 KM. 'Odobrenje' there is the approval to acquire: tač. a cites čl. 10, which knows only that one, čl. 8 st. 1 lists it apart from the 'oružni list', and the penal items write 'oružni list' where they mean it (čl. 74 st. 1 tač. e, o; čl. 75 st. 1 tač. b, g). Tač. a is thus the carrier without approval and without licence, čl. 34 st. 1 every carrier without licence. Čl. 75 st. 1 tač. e keeps who acquired the weapon lawfully and carries it before the licence is issued (čl. 26 st. 1). That tač. a leaves out a carrier who has a licence but never had an approval is an inference: the act issues licences to such persons (a second user, čl. 27 st. 4; an heir, čl. 49 st. 7), and the licence is the document on which a weapon is carried (čl. 5 tač. b item 24). Readings not taken, proved as controls: tač. a by its letters alone, where the conditions cross (genuine_if_letters_only), and 'odobrenje' as the licence itself, where they are equal (genuine_if_approval_means_licence); in both the conflict would be genuine. As two misdemeanours nothing collides (no_collision_if_two)."
 }

@@ -157719,9 +157719,13 @@
         "quote": "\"obrtnik\" je fizičko lice koje obavlja djelatnost u svoje ime i za svoj račun"
       }
     ],
-    "explanation": "Who: the police or the misdemeanour court and a craftsman, a natural person with one legal personality. Witness: a craftsman who trades in weapons buys pistols for sale without the approval of čl. 63 st. 1. Čl. 79 st. 1 sets at least 10.000 KM, st. 2 at most 4.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i obrtnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the craftsman more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i obrtnik' may mean the responsible person in a legal person and the one employed by the craftsman; the words then need 'kod obrtnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 78 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
+    "explanation": "Proved in MH-2045 (BihLaw.Findings.Bih2920.conflict), alike with BIH-2921, the same construction in the other canton's law. Who: the police or the misdemeanour court and a craftsman, a natural person (čl. 5 st. 1 tač. d item 5). Witness: a craftsman with an approved gun shop buys pistols for sale without the approval of čl. 63 st. 1. Without mitigating circumstances čl. 79 st. 1 sets at least 10.000 KM and čl. 79 st. 2 at most 4.000 KM for that one misdemeanour, so no fine keeps both. St. 1 fines the misdemeanour of čl. 63 (tač. aa); st. 2 fines 'odgovorno lice u pravnom licu i obrtnik' for 'prekršaje iz stava (1)', the same ones. For a legal person the two paragraphs reach two persons; a craftsman is one person, so this is one misdemeanour described twice (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'). Priority: one act, no clause. The persons cross (only st. 1 has the legal person, only st. 2 its responsible person), and compared person by person the conditions are the same (genuine_if_persons_apart). Doubts, each with a control: (1) st. 2 could mean the responsible person in a legal person and at a craftsman; then nothing collides (no_collision_if_employee), but the text has 'obrtnik' in the nominative and the act writes 'kod obrtnika' (heading of čl. 22) where it means that; (2) 'i' could order a second fine beside the first, or there could be two misdemeanours; then nothing collides (no_collision_if_two_fines), but one person would be fined twice for one act; (3) if only st. 2 were divided by person, its rule on a craftsman would be special and the lower range would prevail (settled_if_only_second_divided); the method divides both sides or neither; (4) a mitigated fine (FBiH Zakon o prekršajima čl. 19) can keep both (no_collision_if_mitigated). Čl. 78 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2920",
+      "theorem": "BihLaw.Findings.Bih2920.conflict"
+    }
   },
   {
     "id": "BIH-2921",
@@ -157768,16 +157772,20 @@
         "quote": "“Самостални подузетник” је физичко лице које на основу посебних прописа обавља регистровану дјелатност"
       }
     ],
-    "explanation": "Who: the police or the misdemeanour court and an entrepreneur, a natural person. Witness: an entrepreneur brokers a sale of weapons without the approval of čl. 63 st. 1. Čl. 76 st. 1 sets at least 10.000 KM, st. 2 at most 3.000 KM. One paragraph fines the misdemeanour, the next fines 'odgovorno lice u pravnom licu i poduzetnik' for 'prekršaje iz stava (1)', the same ones. The offender, the act and the rule broken are the same, so there is one misdemeanour described twice (docs/method/conflicts.md, 'Two fine ranges for one act'), and the two ranges share no amount. Neither names the entrepreneur more narrowly, and both stand in one act. Doubts: (1) 'odgovorno lice u pravnom licu i poduzetnik' may mean the responsible person in a legal person and the one employed by the entrepreneur; the words then need 'kod poduzetnika'; (2) 'i' may order both fines together, which would punish one person twice for one misdemeanour; prove that nothing collides if both are imposed side by side; (3) a mitigated fine (Zakon o prekršajima čl. 19) can go below the minimum: take a witness without mitigating circumstances. If there were two misdemeanours nothing would collide (control). Čl. 77 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
+    "explanation": "Proved in MH-2045 (BihLaw.Findings.Bih2921.conflict), alike with BIH-2920, the same construction in the other canton's law. Who: the police or the misdemeanour court and an entrepreneur, a natural person (čl. 5 tač. b item 13). Witness: an entrepreneur with a registered trade also brokers sales of weapons without the approval of čl. 63 st. 1. Without mitigating circumstances čl. 76 st. 1 sets at least 10.000 KM and čl. 76 st. 2 at most 3.000 KM for that one misdemeanour, so no fine keeps both. St. 1 fines the misdemeanour of čl. 63 st. 1 (tač. cc); st. 2 fines 'odgovorno lice u pravnom licu i poduzetnik' for 'prekršaje iz stava (1)', the same ones. For a legal person the two paragraphs reach two persons; an entrepreneur is one person, so this is one misdemeanour described twice (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'). Priority: one act, no clause. The persons cross (only st. 1 has the legal person, only st. 2 its responsible person), and compared person by person the conditions are the same (genuine_if_persons_apart). Doubts, each with a control: (1) st. 2 could mean the responsible person in a legal person and at an entrepreneur; then nothing collides (no_collision_if_employee), but the text has 'poduzetnik' in the nominative and the act writes 'kod poduzetnika' (čl. 21 st. 1 tač. b, heading of čl. 41) where it means that; (2) 'i' could order a second fine beside the first, or there could be two misdemeanours; then nothing collides (no_collision_if_two_fines), but one person would be fined twice for one act; (3) if only st. 2 were divided by person, its rule on an entrepreneur would be special and the lower range would prevail (settled_if_only_second_divided); the method divides both sides or neither; (4) a mitigated fine (FBiH Zakon o prekršajima čl. 19) can keep both (no_collision_if_mitigated). Čl. 77 has the same construction: 5.000 to 10.000 KM (st. 1) against 1.000 to 3.000 KM (st. 2).",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2921",
+      "theorem": "BihLaw.Findings.Bih2921.conflict"
+    }
   },
   {
     "id": "BIH-2922",
     "title": "Carrying a category B weapon without any document in Bosansko-podrinjski kanton: a fine of 1.000 to 3.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 74 st. 1 tač. a) vs 500 to 1.000 KM (čl. 75 st. 1 tač. e, čl. 34 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -157828,14 +157836,19 @@
     ],
     "explanation": "Who: the misdemeanour court and a person stopped in the street with a pistol for which he has no document at all. He carries it 'bez odobrenja' and 'bez oružnog lista'. Witness: a fine of 2.000 KM, allowed by čl. 74 and above the ceiling of čl. 75. Read as two duties only, the ranges meet at exactly 1.000 KM (the doubt noted in BIH-0096). The confiscation differs too: čl. 74 st. 2 orders it for tač. a, čl. 75 st. 2 leaves tač. e out. One misdemeanour or two: both punish the same act against the one prohibition of carrying category B without a document (čl. 7 st. 3). Main doubt, specialis: if 'odobrenje' is only the approval to acquire (čl. 10, which tač. a cites), a carrier without it normally has no licence either, so tač. a is the narrower rule and settles the pair, and čl. 75 keeps those who have an approval but no licence. If 'odobrenje' stands for the document that allows holding and carrying, the two points describe the same case and nothing orders them. The certification must decide it.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2922",
+      "theorem": "BihLaw.Findings.Bih2922.not_genuine"
+    },
+    "rejected_reason": "Settled by lex specialis, proved in Lean (MH-2045): BihLaw.Findings.Bih2922.not_genuine. For a person with no document the two ranges collide (collide: 2.000 KM), but čl. 74 st. 1 tač. a is the narrower rule and prevails (settled): 1.000 to 3.000 KM. 'Odobrenje' there is the approval to acquire: tač. a cites čl. 10, which knows only that one, čl. 8 st. 1 lists it apart from the 'oružni list', and the penal items write 'oružni list' where they mean it (čl. 74 st. 1 tač. e, o; čl. 75 st. 1 tač. b, g). Tač. a is thus the carrier without approval and without licence, čl. 34 st. 1 every carrier without licence. Čl. 75 st. 1 tač. e keeps who acquired the weapon lawfully and carries it before the licence is issued (čl. 26 st. 1). That tač. a leaves out a carrier who has a licence but never had an approval is an inference: the act issues licences to such persons (a second user, čl. 27 st. 4; an heir, čl. 49 st. 7), and the licence is the document on which a weapon is carried (čl. 5 tač. b item 24). Readings not taken, proved as controls: tač. a by its letters alone, where the conditions cross (genuine_if_letters_only), and 'odobrenje' as the licence itself, where they are equal (genuine_if_approval_means_licence); in both the conflict would be genuine. As two misdemeanours nothing collides (no_collision_if_two)."
   },
   {
     "id": "BIH-2923",
     "title": "Unsafe keeping of a weapon by its owner in Kanton Sarajevo: a fine of 500 to 1.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1 tač. a) vs 1.000 to 2.000 KM (čl. 77 st. 1 tač. l, čl. 43 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -157886,7 +157899,12 @@
     ],
     "explanation": "Who: the misdemeanour court and an owner who has no metal cabinet and keeps a pistol in an unlocked drawer. He does not meet the conditions for safe keeping (tač. a) and keeps the weapon contrary to čl. 43 st. 1 (tač. l). Witness: a fine of 1.500 KM, allowed by čl. 77 and above the ceiling of čl. 76 (the ranges meet only at 1.000 KM, the doubt of BIH-0096). Čl. 77 st. 2 also orders confiscation, čl. 76 st. 2 does not for tač. a. Main doubt: one rule or two. Čl. 11 st. 5 tač. c is a condition for the approval, stated by the applicant, and čl. 43 the standing duty; if they are two rules there are two misdemeanours and nothing collides (control). For one rule: what must be met under both is the same safe keeping, and the bylaw of čl. 21 st. 7 describes it for both. Specialis does not order them: a person may lack a cabinet and have the weapon with a dealer, and an owner with a cabinet may leave the weapon out.",
     "found_in": "MH-1673",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2923",
+      "theorem": "BihLaw.Findings.Bih2923.not_genuine"
+    },
+    "rejected_reason": "Two rules, so two misdemeanours, each with its own fine; proved in Lean (MH-2045): BihLaw.Findings.Bih2923.not_genuine. Each point names its own rule: čl. 76 st. 1 tač. a the condition of čl. 11 st. 5 tač. c, which is about having the storage, and čl. 77 st. 1 tač. l the duty of čl. 43, which is about what is done with the weapon. Each can be broken alone: an owner with a cabinet who leaves the pistol out (only_keeping), an owner without one whose weapon lies with a dealer (only_storage). Points that punish breaches of different rules are two misdemeanours, though by one act (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'); a fine is fixed for each (FBiH Zakon o prekršajima čl. 24 st. 1) and each range bounds its own (no_collision). This is an inference from the articles cited: no words say how many misdemeanours there are. The reading not taken, proved as a control: as one misdemeanour the conditions cross and the conflict is genuine (genuine_if_one), unless tač. a reaches only an owner who keeps the weapon, when it is the narrower rule and prevails (settled_if_one_and_at_home). The bylaw on storage (čl. 21 st. 7) is not in the corpus; the storage is read as that of čl. 43 st. 1."
   },
   {
     "id": "BIH-2924",

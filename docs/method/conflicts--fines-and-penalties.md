@@ -151,6 +151,11 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   - one item names a paragraph, the other the whole article ('postupi protivno odredbama članka 75.'): the article is a class, compared whole, and the item on the paragraph prevails (BIH-2888, rejected). An inference: prove the paragraph alone as a control.
   - one item joins that article to another one, or to other persons (BIH-2889, proved once): compared one by one the conditions are equal, compared whole the other item prevails. Without words that decide, prove both; the finding stays a `candidate`, also after a cross-check.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
+  So a missing cabinet, a condition of the approval, and a weapon left within reach (MH-2045, BIH-2923, rejected): each can be broken alone. An inference: prove one misdemeanour as a control.
+- **'I odgovorno lice u pravnom licu i obrtnik' after a paragraph that already fines the craftsman** (MH-2045, BIH-2920, 2921, proved once): the craftsman is one natural person under both ranges, and the persons cross.
+  Prove as controls the responsible person *at* a craftsman, two fines side by side, and only the second paragraph divided by person.
+- **Carrying 'bez odobrenja' beside carrying 'bez oružnog lista'** (MH-2045, BIH-2922, rejected): where the first item cites the article on the approval to acquire, it is the narrower rule. Read which document each item means in the law's own list;
+  an inference, so prove the letters alone as a control.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - **Two points of one weapons law on one omission** (MH-1987, BIH-2784 to 2786, proved once). All are inferences: say so, and prove the other reading as a control. A point an amendment added beside an older one it does not mention: no *posterior* inside one act.
   'Ne zamijeni ispravu' beside 'ne podnese zahtjev za zamjenu': the same omission where the police replace the document on request and the act uses both for one thing. 'Ne izda potvrdu i o izdanoj potvrdi ne obavijesti': joined as printed, the

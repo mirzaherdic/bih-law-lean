@@ -3,7 +3,7 @@
   "title": "Unsafe keeping of a weapon by its owner in Kanton Sarajevo: a fine of 500 to 1.000 KM (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 76 st. 1 tač. a) vs 1.000 to 2.000 KM (čl. 77 st. 1 tač. l, čl. 43 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the misdemeanour court and an owner who has no metal cabinet and keeps a pistol in an unlocked drawer. He does not meet the conditions for safe keeping (tač. a) and keeps the weapon contrary to čl. 43 st. 1 (tač. l). Witness: a fine of 1.500 KM, allowed by čl. 77 and above the ceiling of čl. 76 (the ranges meet only at 1.000 KM, the doubt of BIH-0096). Čl. 77 st. 2 also orders confiscation, čl. 76 st. 2 does not for tač. a. Main doubt: one rule or two. Čl. 11 st. 5 tač. c is a condition for the approval, stated by the applicant, and čl. 43 the standing duty; if they are two rules there are two misdemeanours and nothing collides (control). For one rule: what must be met under both is the same safe keeping, and the bylaw of čl. 21 st. 7 describes it for both. Specialis does not order them: a person may lack a cabinet and have the weapon with a dealer, and an owner with a cabinet may leave the weapon out.",
   "found_in": "MH-1673",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2923",
+    "theorem": "BihLaw.Findings.Bih2923.not_genuine"
+  },
+  "rejected_reason": "Two rules, so two misdemeanours, each with its own fine; proved in Lean (MH-2045): BihLaw.Findings.Bih2923.not_genuine. Each point names its own rule: čl. 76 st. 1 tač. a the condition of čl. 11 st. 5 tač. c, which is about having the storage, and čl. 77 st. 1 tač. l the duty of čl. 43, which is about what is done with the weapon. Each can be broken alone: an owner with a cabinet who leaves the pistol out (only_keeping), an owner without one whose weapon lies with a dealer (only_storage). Points that punish breaches of different rules are two misdemeanours, though by one act (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'); a fine is fixed for each (FBiH Zakon o prekršajima čl. 24 st. 1) and each range bounds its own (no_collision). This is an inference from the articles cited: no words say how many misdemeanours there are. The reading not taken, proved as a control: as one misdemeanour the conditions cross and the conflict is genuine (genuine_if_one), unless tač. a reaches only an owner who keeps the weapon, when it is the narrower rule and prevails (settled_if_one_and_at_home). The bylaw on storage (čl. 21 st. 7) is not in the corpus; the storage is read as that of čl. 43 st. 1."
 }

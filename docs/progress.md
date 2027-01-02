@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2045 · Weapons laws of Kanton Sarajevo and Bosansko-podrinjski kanton, two fine ranges for one act: BIH-2920 and 2921 (craftsman, entrepreneur) proved once; BIH-2922 rejected (lex specialis), BIH-2923 rejected (two misdemeanours).
 - 2027-01-02 · MH-2178 · Rejected BIH-3156 to BIH-3160 (state law on conflict of interest, within itself and against the law on the High Judicial and Prosecutorial Council), each with a theorem and the other readings as controls; no cross-check issue needed.
 - 2027-01-02 · MH-2197 · BIH-3184, 3185, 3186, 3187 and 3192 (rules of procedure of the High Judicial and Prosecutorial Council against the law on the Council) proved once; cross-check filed
 - 2027-01-02 · MH-2273 · Cross-check: BIH-2440 (USK police supplement for special working conditions, rulebook 30% vs law 35%) proved by a second, blind module and certified
