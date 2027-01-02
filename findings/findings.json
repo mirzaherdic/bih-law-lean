@@ -232923,7 +232923,7 @@
     "title": "Prisoner who has already had the intimate visit of the month asks for a stay with the family in the room for children: may be approved (RS house rules for prison sentences 58/20 čl. 21 st. 1, 3) vs one or the other, once a month (RS law on the execution of sanctions čl. 98 st. 1)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -232956,7 +232956,12 @@
     ],
     "explanation": "Who: the prison director. Witness: in one month the director approves an intimate visit and then a stay with the children, or two stays with the children. The house rules limit the stay with the family only by the day ('do pet časova dnevno') and name no number a month, while čl. 19 st. 4 says 'jednom mjesečno' for the intimate visit alone; the law allows one of the two, once a month. Doubts: (1) 'ili' in the law may join two kinds of visit, each once a month; then only two family stays in a month collide; (2) the silence of čl. 21 on the number may leave the law's limit in place. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4219",
+      "theorem": "BihLaw.Findings.Bih4219.not_genuine"
+    },
+    "rejected_reason": "No collision: BihLaw.Findings.Bih4219.not_genuine (¬ GenuineConflict). Čl. 21 of the house rules says how long a stay with the family may last and nothing on how many there may be. Čl. 60 tač. 8 lists this stay among the benefits used inside the prison, and čl. 55 st. 1 speaks of the benefits a prisoner may use 'у складу са Законом'. So for the number the act itself sends the director to the law, whose 'jednom mjesečno' (čl. 98 st. 1) stays in force. This is an inference: čl. 19 st. 4 does write 'једном мјесечно' for the intimate visit, and if the silence of čl. 21 were leave for any number of stays, the two would collide (conflict_if_silence_allows). Even then the case of the title collides only if 'ili' in čl. 98 st. 1 gives one visit of either kind a month; if each kind has its own month, only a second family stay does (no_collision_if_each_kind_monthly, conflict_if_silence_allows_each_kind). The house rules are read from the site of the prison in Banja Luka, not from the gazette page. Decided in MH-3680."
   },
   {
     "id": "BIH-4220",
@@ -233003,16 +233008,28 @@
         "quote": "Sloboda manifestiranja svoje vjere ili svojih uvjerenja će podlijegati samo onim ograničenjima predviđenim zakonom i koja su neophodna u demokratskom društvu"
       }
     ],
-    "explanation": "Who: a prisoner. Witness: a prisoner alone in a room puts a small cross by the bed; nobody else sees it. The house rules allow religious signs only in the rooms for worship. The Convention gives everyone the freedom to manifest religion in private and public and allows only limits that are provided by law and necessary. It applies directly in BiH above all other law (Ustav BiH čl. II st. 2) and binds the entities. The law on the execution of sanctions has no rule on religious signs (čl. 104 gives the right to worship and leaves the time, duration and manner to the house rules) and itself forbids limits that no law provides (čl. 3 st. 3); Ustav RS čl. 28 also guarantees the freedom. Doubts: (1) whether the ban is necessary is an open term for the courts: peace between prisoners of several religions may justify it in shared rooms, less so for the witness; (2) 'predviđeno zakonom' in the Convention can also cover a published bylaw that rests on a law; (3) 'isticati' may mean showing to others, so that an object kept or worn unseen is not covered. Convention text: the unofficial translation published by the European Court of Human Rights; the gazette text (6/99) was not read. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read.",
+    "explanation": "Formalized and proved in MH-3680 (BihLaw.Findings.Bih4220.conflict : GenuineConflict, if the ban is not necessary in a democratic society in the case). Who: a prisoner. Witness: a prisoner who lives alone in a cell sets a small cross on the shelf by the bed; it disturbs nobody. The house rules allow religious signs only in the rooms for worship. The Convention gives everyone the freedom to manifest religion in private and public and allows only limits that are provided by law and necessary. It applies directly in BiH above all other law (Ustav BiH čl. II st. 2) and binds the entities. The law on the execution of sanctions has no rule on religious signs (čl. 104 gives the right to worship and leaves the time, duration and manner to the house rules) and itself forbids limits that no law provides (čl. 3 st. 3); Ustav RS čl. 28 also guarantees the freedom. Doubts: (1) whether the ban is necessary is an open term for the courts: peace between prisoners of several religions may justify it in shared rooms, less so for the witness; (2) 'predviđeno zakonom' in the Convention can also cover a published bylaw that rests on a law; (3) 'isticati' may mean showing to others, so that an object kept or worn unseen is not covered. Convention text: the unofficial translation published by the European Court of Human Rights; the gazette text (6/99) was not read. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. How the doubts were treated. (1) Necessity is a hypothesis of the theorem; nothing collides where the ban is necessary (no_collision_if_necessary) or if a clear general rule were enough by itself (no_collision_if_line_suffices). The European Court's Guide on Article 9 (5 March 2026) points both ways: prisoners keep the freedom (§ 295), the strict rules of a high-security prison do not exclude a weighing of the interests (§ 296), and a reprimand for prayer at night in an individual cell was a breach (§ 301, Korostelev v. Russia); but the Commission accepted in 1965 that a prisoner's prayer beads were kept in safe custody for the sake of order (§ 302, X. v. Austria). The Guide names no case on a sign in a cell; the judgments themselves were not read. The same conflict in a shared dormitory (conflict_shared) is weaker, because the rights of others weigh more. (2) The theorem supposes that a published rulebook can be a limit 'provided by law'; if a statute were needed, the conflict would rest on no open term (conflict_if_statute_needed). (3) An object kept unseen is not 'истакнут' and the ban does not reach it (unseen_is_allowed); the witness sets the cross on a shelf. (4) 'Просторије у којима могу да задовољавају своје вјерске потребе' are read as the rooms of čl. 29; čl. 28 st. 2 lets prisoners in solitary confinement or isolation meet religious needs where they are, and if a cell counted as such a room, a cross in a single cell would be allowed and only shared rooms would be left (no_collision_if_cell_counts). Priority: the Convention is the norm to apply (convention_superior), which does not cure the house rules.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4220",
+      "theorem": "BihLaw.Findings.Bih4220.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "neophodna u demokratskom društvu",
+        "article": "čl. 9 st. 2 (European Convention)",
+        "decided_by": "the prison and the courts, in the end the Constitutional Court of BiH and the European Court of Human Rights",
+        "why": "the article lists the aims and leaves the weighing of the restriction against them to the court"
+      }
+    ]
   },
   {
     "id": "BIH-4221",
     "title": "Time in the open air of a prisoner in solitary confinement: one hour a day is enough (RS house rules for prison sentences 58/20 čl. 32 st. 2) vs two hours a day (RS law on the execution of sanctions čl. 164 st. 2, čl. 137 st. 5)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -233045,7 +233062,12 @@
     ],
     "explanation": "Who: the prison. Witness: a prisoner in solitary confinement is taken out for one hour a day and no longer. The house rules are content with that; the law asks for two hours for everyone kept indoors (čl. 137 st. 5) and speaks of two hours for solitary confinement (čl. 164 st. 2). Doubts: (1) both are minimums, and a prison that gives two hours keeps both; the pair collides only if čl. 32 st. 2 is read as allowing the prison to stop at one hour, which is what setting a lower minimum for these prisoners does in practice. If it only adds a duty, the finding is to be rejected; (2) 'najmanje do dva sata' is unclear and may be an upper limit; then čl. 164 st. 2 would be the special rule that displaces čl. 137 st. 5, and one hour would do. Isolation (usamljenje), which čl. 32 st. 2 also covers, has no rule of its own in the law, so there čl. 137 st. 5 stands alone. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4221",
+      "theorem": "BihLaw.Findings.Bih4221.not_genuine"
+    },
+    "rejected_reason": "No collision: BihLaw.Findings.Bih4221.not_genuine (¬ GenuineConflict). Čl. 32 st. 2 of the house rules orders 'најмање један час дневно' and čl. 137 st. 5 of the law 'najmanje dva sata dnevno': two minimums, and a prison that gives two hours keeps both, also with čl. 164 st. 2 of the law, whether its 'najmanje do dva sata' is a minimum or a maximum (not_genuine_solitary_floor, not_genuine_solitary_ceiling). Čl. 32 st. 2 does not say that the prison may stop at one hour. This is an inference from its words: read as such leave, it would collide with the law (conflict_if_one_hour_is_enough). The rejection does not say that one hour is lawful: a prison that gives one hour breaks čl. 137 st. 5 of the law, and the lower figure in the house rules invites that. The house rules are read from the site of the prison in Banja Luka, not from the gazette page. Decided in MH-3680."
   },
   {
     "id": "BIH-4222",
@@ -233083,16 +233105,20 @@
         "quote": "Затвореник слободно располаже новцем оствареним од накнаде и награде за свој рад, изузев у случајевима прописаним Законом."
       }
     ],
-    "explanation": "Who: a prisoner and the director. Witness: a prisoner wants to send this month's pay, less the 5% of compulsory savings, to the family; the director does not approve. Čl. 44 st. 2 gives free disposal except where the law provides otherwise; čl. 27 st. 2 asks for approval for every use but the canteen and names the needs of the family as such a use. Pay goes on the deposit (čl. 25 st. 2, čl. 27 st. 1), so both cover it. The law does not decide: čl. 119 st. 1 takes only the 5%, and st. 2 leaves the rest to these very house rules. Neither article is the narrower one: čl. 27 covers money of every origin for other uses, čl. 44 only pay but for every use. Doubts: (1) čl. 44 may be read as the special rule for pay; (2) 'slobodno raspolaže' may only mean that the prisoner chooses the use, within the order of čl. 27. The same question for juveniles, there against the law, is a separate finding. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Formalized and proved in MH-3680 (BihLaw.Findings.Bih4222.conflict : GenuineConflict). Who: a prisoner and the director. Witness: a prisoner wants to send this month's pay, less the 5% of compulsory savings, to the family; the director does not approve. Čl. 44 st. 2 gives free disposal except where the law provides otherwise; čl. 27 st. 2 asks for approval for every use but the canteen and names the needs of the family as such a use. Pay goes on the deposit (čl. 25 st. 2, čl. 27 st. 1), so both cover it. The law does not decide: čl. 119 st. 1 takes only the 5%, and st. 2 leaves the rest to these very house rules. Neither article is the narrower one: čl. 27 covers money of every origin for other uses, čl. 44 only pay but for every use. Doubts: (1) čl. 44 may be read as the special rule for pay; (2) 'slobodno raspolaže' may only mean that the prisoner chooses the use, within the order of čl. 27. The same question for juveniles, there against the law, is a separate finding. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. How the doubts were treated. (1) The main one: if čl. 27 st. 2 is compared whole, canteen included, it covers all money on the deposit, and čl. 44 st. 2, if it speaks only of pay on the deposit, is the narrower rule and prevails (settled_if_compared_whole). If čl. 44 also covers pay paid out on release (čl. 26 st. 4), the conditions cross even then (conflict_compared_whole_with_released_pay). (2) If 'слободно' means only the choice of the use within the order of čl. 27, nothing collides (no_collision_if_within_order); against it, čl. 44 st. 2 names only cases prescribed by the Law as exceptions. No words decide either question, so the finding should stay a candidate unless such words are found. Nothing collides for money of another origin, in the canteen, for what the Law takes, or once the director approves (no_collision_elsewhere, no_collision_if_approved).",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4222",
+      "theorem": "BihLaw.Findings.Bih4222.conflict"
+    }
   },
   {
     "id": "BIH-4223",
     "title": "Monthly pay of a prisoner graded excellent or very good: the base increased by 10% or 5% (RS house rules for prison sentences 58/20 čl. 49) vs the product multiplied by that percentage, a tenth or a twentieth of it (čl. 51)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -233116,7 +233142,12 @@
     ],
     "explanation": "Who: the prison, when it works out the pay. Witness: a prisoner works full hours on a job with coefficient 1 and is graded excellent. By čl. 49 the base is increased by 10%, so the pay is 1.10 of the base; by the formula of čl. 51 the base is multiplied by PRO, 'the percentage under čl. 49', which is 10%, so the pay is 0.10 of it. A grade below very good has no percentage in čl. 49, so the formula gives no result for it. Doubt: PRO is surely meant as the increase factor (110%, 105%, and 100% for other grades); on that reading nothing collides, and this is a slip in the formula. The act does not say so. A lawyer may well prefer to reject it as a slip. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4223",
+      "theorem": "BihLaw.Findings.Bih4223.not_genuine"
+    },
+    "rejected_reason": "No collision: BihLaw.Findings.Bih4223.not_genuine (¬ GenuineConflict). The formula of čl. 51 takes PRO 'према члану 49', and čl. 49 gives a 'проценат увећања основице': the factor is 110% or 105%, and 100% for a grade without an increase. Both articles then give the same pay. This is an inference from the reference; the formula should say so, which is a matter of drafting. The literal product would pay nothing for a grade below very good (literal_formula_pays_nothing), against the right to pay in čl. 44 st. 1. As a rule for every grade it would give way to čl. 49, the narrower article of the same act (settled_if_literal_for_all); only if the formula spoke of the grades of čl. 49 alone would the conflict be genuine (conflict_if_literal_for_graded). A slip of the reprint in the formula cannot be excluded. The house rules are read from the site of the prison in Banja Luka, not from the gazette page. Decided in MH-3680."
   },
   {
     "id": "BIH-4224",

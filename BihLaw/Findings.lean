@@ -5581,6 +5581,11 @@ import BihLaw.Findings.Bih4210
 import BihLaw.Findings.Bih4211
 import BihLaw.Findings.Bih4212
 import BihLaw.Findings.Bih4213
+import BihLaw.Findings.Bih4219
+import BihLaw.Findings.Bih4220
+import BihLaw.Findings.Bih4221
+import BihLaw.Findings.Bih4222
+import BihLaw.Findings.Bih4223
 import BihLaw.Findings.Bih4228
 import BihLaw.Findings.Bih4228CrossCheck
 import BihLaw.Findings.Bih4229

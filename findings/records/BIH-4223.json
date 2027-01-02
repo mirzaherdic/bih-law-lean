@@ -3,7 +3,7 @@
   "title": "Monthly pay of a prisoner graded excellent or very good: the base increased by 10% or 5% (RS house rules for prison sentences 58/20 čl. 49) vs the product multiplied by that percentage, a tenth or a twentieth of it (čl. 51)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: the prison, when it works out the pay. Witness: a prisoner works full hours on a job with coefficient 1 and is graded excellent. By čl. 49 the base is increased by 10%, so the pay is 1.10 of the base; by the formula of čl. 51 the base is multiplied by PRO, 'the percentage under čl. 49', which is 10%, so the pay is 0.10 of it. A grade below very good has no percentage in čl. 49, so the formula gives no result for it. Doubt: PRO is surely meant as the increase factor (110%, 105%, and 100% for other grades); on that reading nothing collides, and this is a slip in the formula. The act does not say so. A lawyer may well prefer to reject it as a slip. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4223",
+    "theorem": "BihLaw.Findings.Bih4223.not_genuine"
+  },
+  "rejected_reason": "No collision: BihLaw.Findings.Bih4223.not_genuine (¬ GenuineConflict). The formula of čl. 51 takes PRO 'према члану 49', and čl. 49 gives a 'проценат увећања основице': the factor is 110% or 105%, and 100% for a grade without an increase. Both articles then give the same pay. This is an inference from the reference; the formula should say so, which is a matter of drafting. The literal product would pay nothing for a grade below very good (literal_formula_pays_nothing), against the right to pay in čl. 44 st. 1. As a rule for every grade it would give way to čl. 49, the narrower article of the same act (settled_if_literal_for_all); only if the formula spoke of the grades of čl. 49 alone would the conflict be genuine (conflict_if_literal_for_graded). A slip of the reprint in the formula cannot be excluded. The house rules are read from the site of the prison in Banja Luka, not from the gazette page. Decided in MH-3680."
 }
