@@ -14,6 +14,11 @@ Zapadnohercegovačka that the cross-check MH-2306 parked (`out-of-scope/mh-2306.
 **Open question.** Is a loss or bar that a body must carry out because of a conviction a legal consequence of the conviction? BIH-2217, 2656 and 2664 wait for it, and it may decide all
 twelve candidates here. Each says so. On the answer 'no' every case after a fine or suspended sentence falls. A bar more than ten years after prison can still rest on KZ čl. 121 st. 1: the first case of BIH-4010 and the second case of the weapons findings.
 
+**Answer for BIH-4009 and 4010 (MH-3531, both proved once): yes**, as decided for BIH-1792, 2177, 2216 and 2657 to 2659. A loss or bar is a legal consequence when the law attaches it to the
+conviction alone and leaves the body nothing to weigh but whether the described condition is met; the decision only carries the law out. KZ čl. 118 names such losses by content, and its st. 1 tač. c
+one that always needs a decision. An inference, no clause. The three open findings are open for other reasons: BIH-2217 for the priority between two federal laws, BIH-2656 because the law does not
+say that the council is bound, BIH-2664 because the penalty ends disciplinary proceedings. So look for a word of duty ('dužan', 'obavezan') and for a ground or proceeding beside the judgment.
+
 ## Candidates
 
 | Id | Act | Condition | Approval taken | Weapon and papers taken | Refusal |

@@ -131,6 +131,10 @@ inductive Post where
   | primarySchoolEmployee
   /-- Educator or other employee of a pupils' home (BIH-2212). -/
   | pupilsHomeEmployee
+  /-- Head ('direktor') of a social care institution (BIH-4010). -/
+  | socialCareHead
+  /-- Chair or member of the governing or supervisory board of a social care institution (BIH-4010). -/
+  | socialCareBoard
   deriving Repr, DecidableEq
 
 /-- A person once convicted, by a final judgment under the criminal law of the Federation, who seeks a post. -/

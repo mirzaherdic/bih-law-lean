@@ -43,6 +43,8 @@ inductive Offence where
   | seriousBodilyInjury
   /-- KZ čl. 173 st. 1. -/
   | lightBodilyInjury
+  /-- KZ čl. 384 (BIH-4010). -/
+  | embezzlementInService
   | other
   deriving Repr, DecidableEq
 
