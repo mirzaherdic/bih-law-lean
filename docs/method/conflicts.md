@@ -17,6 +17,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--treaties.md`: treaties against laws: a treaty that binds only the state, a fixed ban against a treaty freedom with limits ('necessary in a democratic society').
 `docs/method/conflicts--obligations-and-property.md`: bankruptcy, obligations and pledges, real rights and land registers.
 `docs/method/conflicts--judicial-council.md`: the law on the High Judicial and Prosecutorial Council and its rules of procedure, and the state law on conflict of interest: read it too when a norm is of one of these.
+`docs/method/conflicts--veterans.md`: FBiH laws on veterans: the supplement for a war honour and income limits, a floor beside a coefficient, final payments, the day of payment, who pays.
 
 ## What counts as a conflict
 
@@ -305,15 +306,6 @@ State Zakon o zaštiti i dobrobiti životinja (25/09) against the FBiH Zakon o l
 - **'Ukloniti' a dog or cat** names a result, not killing: it is met through the hygiene service. So too 'neškodljivo uklanjanje … lutalica' in the FBiH veterinary law (MH-2015, BIH-2859, rejected).
 - **Against the older state laws on animals and plants** (MH-2013): 25/09 is the later law and looks general, but compare the scopes before counting on *specialis*. A rule on all sick animals sent to slaughter crosses with the ban on carrying
   those suspected of infection, so the later ban prevails (BIH-2855, rejected). Čl. 14 st. 1 (euthanasia) can be one rule for every animal or a ban for those in no listed case; that decides *specialis*. Prove both; the finding stays a `candidate` (BIH-2856).
-
-## A day of payment, and two rules on who pays
-
-FBiH law on the early retirement of veterans (MH-3082). All are inferences: say so, and prove the other reading as a control.
-
-- **'Isplata … za lica koja ostvare pravo …, pripada od 01.01.2014'** (čl. 14 st. 6; BIH-2975, rejected) presupposes the right: where the right begins later, payment begins with it.
-- **A ceiling on yearly increases beside a later article that adjusts them by another law** (čl. 16 st. 7, 16a; BIH-2973, proved once): prove the reference within the ceiling and the ceiling as a rule for the budget plan.
-- **A rule in two limbs (half until a day, the difference after) beside one rule for all** (čl. 16 st. 1, 2; BIH-2974, proved once): compared whole the conditions are equal; the first limb alone is the narrower rule, but the
-  other rule would then have no case left. Without words that decide, both findings stay a `candidate`.
 
 ## A waiver of the act's own duty
 

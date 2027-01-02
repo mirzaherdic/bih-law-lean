@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3081 · BIH-2816 (exactly 18 months of war service: 1 or 2 more days of leave) proved once, stays a candidate until its cross-check. BIH-2818 (two quantities), BIH-2819 and BIH-2820 (the later federal law prevails) rejected, each with a theorem and the other reading as a control. Rule for the twins in docs/method/conflicts.md.
 - 2027-01-02 · MH-3074 · Certify: FBiH Lista invaliditeta (63/21), values on the border of two ranges: BIH-2649 to BIH-2653 proved once in Lean, each resting on the shared number being in both ranges; blind cross-check filed.
 - 2027-01-02 · MH-3532 · BIH-4011 (state ZIKS čl. 162, rest of prisoners) proved once; the three readings on which nothing collides proved as controls; stays a candidate; cross-check filed
 - 2027-01-02 · MH-3529 · Proved BIH-3999 to 4003 (weapon papers and approvals after a conviction in Kanton 10, TK, USK, HNK, ZDK) once; a loss or bar a body must carry out because of a conviction is read as a legal consequence of it; cross-check filed

@@ -3,7 +3,7 @@
   "title": "Decorated demobilised veteran: the monthly supplement for a war honour does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs a monthly benefit under federal rules that brings the income over 50 % of the lowest pension ends the subsistence allowance (FBiH Zakon o pravima demobiliziranih branilaca čl. 26 st. 1 item b)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: the municipal service that decides on the end of the subsistence allowance (čl. 23, 26 st. 4). Witness: a demobilised veteran of 65 who receives the allowance and has a small other income below the limit is awarded the supplement for a war honour (50 % of the base for most honours, honours law čl. 5), and the two together pass 50 % of the lowest pension. The veterans' law ends the allowance, because the supplement is a monthly benefit under federal rules and čl. 21 st. 2 leaves only one benefit, a care allowance, out of the income; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 19 st. 1–3). Priority: the conditions cross (many recipients have no honour, many holders of honours no allowance). The law of 2019 is later than that of 2005, which may settle the pair by date; the honours law is special for this supplement, which may keep it. A certify issue has to decide that first. Doubts: (1) the later law lists what is not counted, which speaks for counting the rest; (2) 'ne utječe na … prava' may be read as addressed to rights already held in 2005; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. The honours law's paragraphs are cited by position. The search of the honours law itself is MH-1682. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
   "found_in": "MH-1656",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2819",
+    "theorem": "BihLaw.Findings.Bih2819.not_genuine"
+  },
+  "rejected_reason": "Settled for the later law, proved in Lean (MH-3081): BihLaw.Findings.Bih2819.not_genuine (settled). Both are federal laws without a clause on priority. The conditions cross: čl. 11 st. 2 of the honours law (in force 23. 12. 2005, never amended) is on every right under other rules, čl. 26 of the law on demobilised veterans (in force 8. 8. 2019) on every recipient over the limit, with or without an honour. So neither is special and the law of 2019 prevails; it also dealt with the question, since its čl. 21 st. 2 (81/23) names a care allowance as not counted in the income, and not the supplement. This is an inference from how the scopes are compared: cut down to this allowance and to cases in which the supplement alone passes the limit, the earlier rule would be special and the conflict genuine (genuine_if_cut_down), but čl. 11 st. 2 does not name the allowance. If 'ne utječe' did not speak of income tests, nothing would collide either. The pairs with cantonal laws (BIH-4302, 4346, 4405, 4485) are of two legal orders and are not decided by this."
 }

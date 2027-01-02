@@ -3,7 +3,7 @@
   "title": "Veteran's benefits paid on a fictitious record of service: to be returned in full (FBiH Zakon o pravima branilaca čl. 61) vs all payments made before 30. 12. 2009 are definitive and final (FBiH law on the control of the legality of veterans' rights čl. 18)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: a beneficiary whose certificate of membership in the armed forces turns out, in the revision, to be fictitious, and the body that would reclaim the money. Witness: benefits paid from 2005 to 2012, the fiction found in a revision in 2015. The veterans' law obliges the beneficiary to return the full amount; the law on the control says that what was paid before it came into force is definitive and final, so the part to the end of 2009 may be kept. Priority: both are federal laws. The control law is later (2009 vs 2004), but čl. 18 is general, on all payments, while čl. 61 covers only those on fictitious service found in the revision; it also reaches payments after 2009, so the conditions cross on the date of payment. A certify issue has to say whether the later law settles it or čl. 61 stays as the special rule. For čl. 61: the control law was made to find such cases, and čl. 61 stayed in force through the five amendments of its law made since. Doubts: (1) 'definitivne i konačne' may mean only that lawful payments are not computed anew, not that fraud is forgiven; the heading of čl. 18 is on the beginning and duration of payment; (2) čl. 56 st. 3 of the veterans' law caps a return at the last three years, so few cases of before 2010 remain, but čl. 61 asks for the full amount. Text: both laws consolidated by the project from the Ministry's copies, not official consolidated texts. Record: documentation/leads/mh-1656-veterans-laws.md.",
   "found_in": "MH-1656",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2820",
+    "theorem": "BihLaw.Findings.Bih2820.not_genuine"
+  },
+  "rejected_reason": "Settled for the later law, proved in Lean (MH-3081): BihLaw.Findings.Bih2820.not_genuine (settled). Both are federal laws without a clause on priority. The conditions cross: čl. 61 (in force 20. 6. 2004; 56/05 only took out 'RBiH') also covers a beneficiary paid only after 2009, čl. 18 (in force 30. 12. 2009) covers 'sve isplate', also those on a true record. So neither is special and the law of 2009 prevails for payments before its day. Čl. 61 keeps its use for payments since then (later_payments_returned), so its staying in the law shows nothing against čl. 18. If čl. 18 meant lawful payments only, nothing would collide at all (no_collision_if_lawful_only). This is an inference from how the scopes are compared: čl. 61 cut down to beneficiaries also paid before that day would be special and the conflict genuine (genuine_if_cut_down), but it has no such condition."
 }

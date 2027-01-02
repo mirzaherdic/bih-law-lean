@@ -153782,9 +153782,13 @@
         "quote": "učešće u odbrambeno-oslobodilačkom/domovinskom ratu više od 30 mjeseci – iznosi 3 dana"
       }
     ],
-    "explanation": "Who: the employer that sets the annual leave of an employed demobilised veteran. Witness: a veteran with exactly 18 months of service falls under both bands, one giving 1 day and the other 2. The amounts are fixed ('iznosi'), so the employer cannot grant both. Priority: items of one paragraph published together in 54/19; neither condition is narrower (12 months is only in item a, 24 only in item b), so nothing settles it. The bands count their ends: item c begins above 30, so 30 belongs to item b, and by the same drafting 18 belongs to item a as well as to b. Found by reading and by the grid search of the schedule fbih-zdb-31. Doubts: (1) a band '12-18' may be read as ending when the 19th month begins or just before 18, which the text does not say; (2) a benefit rule may be read for the veteran, giving 2 days; that is a rule of interpretation, not a text of this law. St. 4 (the maximum of the leave) limits both items alike. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
+    "explanation": "Who: the employer that sets the annual leave of an employed demobilised veteran. Witness: a veteran with exactly 18 months of service falls under both bands, one giving 1 day and the other 2. The amounts are fixed ('iznosi'), so the employer cannot grant both. Priority: items of one paragraph published together in 54/19; neither condition is narrower (12 months is only in item a, 24 only in item b), so nothing settles it. The bands count their ends: item c begins above 30, so 30 belongs to item b, and by the same drafting 18 belongs to item a as well as to b. Found by reading and by the grid search of the schedule fbih-zdb-31. Doubts: (1) a band '12-18' may be read as ending when the 19th month begins or just before 18, which the text does not say; (2) a benefit rule may be read for the veteran, giving 2 days; that is a rule of interpretation, not a text of this law. St. 4 (the maximum of the leave) limits both items alike. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md. Proved once in MH-3081 (conflict): both bands with their ends, the days as fixed numbers, and st. 4 as the limit of what the employer can grant, so the witness has at least two days left below the maximum leave; with one day or none left nothing collides (same_if_no_room). Exactly 18 months is the only shared length (only_at_18). Both doubts are proved as controls: apart_if_exclusive (the first band ends below 18) and no_clash_if_minimum (the days as least amounts).",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2816",
+      "theorem": "BihLaw.Findings.Bih2816.conflict"
+    }
   },
   {
     "id": "BIH-2817",
@@ -153872,7 +153876,7 @@
     "title": "Subsistence allowance of demobilised veterans when the budget does not suffice: the last adjusted amount shall not be lowered (FBiH Zakon o pravima demobiliziranih branilaca čl. 22 st. 5) vs a lowering coefficient shall be applied (čl. 27 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -153914,14 +153918,19 @@
     ],
     "explanation": "Who: the Government of the Federation, which sets the coefficient and the amount each quarter (čl. 27 st. 3). Witness: the amount was adjusted under čl. 22 st. 3, and in the next quarter the adjusted amounts times the number of beneficiaries exceed the budget. Čl. 27 st. 2 and 3 order a coefficient that brings the amount down to the budget; čl. 22 st. 5 orders that the last adjusted amount is not lowered. Priority: one act, its amendments included (st. 5 has its present words from 60/24), so date gives no order; neither condition is narrower: there are adjusted amounts with a sufficient budget, and a shortage before any adjustment. Main doubt: st. 5 may protect only the adjusted basic amount against a negative adjustment, the coefficient acting on the payment. For it: st. 5 refers to st. 3, and the veterans' law 33/04 čl. 57 st. 4 and 5 keeps the base and the payment apart. Against it: st. 2 and st. 5 use the same words, 'iznos mjesečne novčane egzistencijalne naknade', and st. 2 says that this amount becomes lower by the coefficient. A proof has to state both readings. The reference in čl. 27 st. 2 to a sum in st. 1, deleted by 81/23, is a leftover; st. 3 names the budget. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2818",
+      "theorem": "BihLaw.Findings.Bih2818.not_genuine"
+    },
+    "rejected_reason": "Nothing collides, proved in Lean (MH-3081): BihLaw.Findings.Bih2818.not_genuine. Čl. 22 st. 5 protects the amount 'utvrđen u skladu sa stavom (3)', and st. 3 adjusts the amount 'iz stava (1)', the KM for each month of service; the coefficient of čl. 27 works on the calculation of what is paid. So the amount stays while the payment fits the budget. Grounds: 81/23 wrote both sides in one law (its čl. 3 added st. 3 to 5, its čl. 5 rewrote čl. 27 st. 3), and its st. 5 was a floor 'u slučaju negativnog kretanja potrošačkih cijena i realnog bruto društvenog proizvoda', for the adjustment; 60/24 changed the index and kept the reference to st. 3. The budgets law čl. 54 st. 2 and 3 also keeps the calculated sum and the coefficient apart, and BIH-2983 was decided alike. If both spoke of one sum, the coefficient would be the exception and prevail (settled_if_one_quantity): every amount is subject to adjustment since 1. 7. 2024, so the floor would otherwise leave it no use. These are inferences, not a clause: st. 2 and st. 5 use the same words for the amount. The reading not taken is proved as a control (conflict_if_side_by_side)."
   },
   {
     "id": "BIH-2819",
     "title": "Decorated demobilised veteran: the monthly supplement for a war honour does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2) vs a monthly benefit under federal rules that brings the income over 50 % of the lowest pension ends the subsistence allowance (FBiH Zakon o pravima demobiliziranih branilaca čl. 26 st. 1 item b)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -153963,14 +153972,19 @@
     ],
     "explanation": "Who: the municipal service that decides on the end of the subsistence allowance (čl. 23, 26 st. 4). Witness: a demobilised veteran of 65 who receives the allowance and has a small other income below the limit is awarded the supplement for a war honour (50 % of the base for most honours, honours law čl. 5), and the two together pass 50 % of the lowest pension. The veterans' law ends the allowance, because the supplement is a monthly benefit under federal rules and čl. 21 st. 2 leaves only one benefit, a care allowance, out of the income; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 19 st. 1–3). Priority: the conditions cross (many recipients have no honour, many holders of honours no allowance). The law of 2019 is later than that of 2005, which may settle the pair by date; the honours law is special for this supplement, which may keep it. A certify issue has to decide that first. Doubts: (1) the later law lists what is not counted, which speaks for counting the rest; (2) 'ne utječe na … prava' may be read as addressed to rights already held in 2005; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. The honours law's paragraphs are cited by position. The search of the honours law itself is MH-1682. Text: 54/19 consolidated by the project with every change to 59/26, not an official consolidated text. Record: documentation/leads/mh-1656-veterans-laws.md.",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2819",
+      "theorem": "BihLaw.Findings.Bih2819.not_genuine"
+    },
+    "rejected_reason": "Settled for the later law, proved in Lean (MH-3081): BihLaw.Findings.Bih2819.not_genuine (settled). Both are federal laws without a clause on priority. The conditions cross: čl. 11 st. 2 of the honours law (in force 23. 12. 2005, never amended) is on every right under other rules, čl. 26 of the law on demobilised veterans (in force 8. 8. 2019) on every recipient over the limit, with or without an honour. So neither is special and the law of 2019 prevails; it also dealt with the question, since its čl. 21 st. 2 (81/23) names a care allowance as not counted in the income, and not the supplement. This is an inference from how the scopes are compared: cut down to this allowance and to cases in which the supplement alone passes the limit, the earlier rule would be special and the conflict genuine (genuine_if_cut_down), but čl. 11 st. 2 does not name the allowance. If 'ne utječe' did not speak of income tests, nothing would collide either. The pairs with cantonal laws (BIH-4302, 4346, 4405, 4485) are of two legal orders and are not decided by this."
   },
   {
     "id": "BIH-2820",
     "title": "Veteran's benefits paid on a fictitious record of service: to be returned in full (FBiH Zakon o pravima branilaca čl. 61) vs all payments made before 30. 12. 2009 are definitive and final (FBiH law on the control of the legality of veterans' rights čl. 18)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -154003,7 +154017,12 @@
     ],
     "explanation": "Who: a beneficiary whose certificate of membership in the armed forces turns out, in the revision, to be fictitious, and the body that would reclaim the money. Witness: benefits paid from 2005 to 2012, the fiction found in a revision in 2015. The veterans' law obliges the beneficiary to return the full amount; the law on the control says that what was paid before it came into force is definitive and final, so the part to the end of 2009 may be kept. Priority: both are federal laws. The control law is later (2009 vs 2004), but čl. 18 is general, on all payments, while čl. 61 covers only those on fictitious service found in the revision; it also reaches payments after 2009, so the conditions cross on the date of payment. A certify issue has to say whether the later law settles it or čl. 61 stays as the special rule. For čl. 61: the control law was made to find such cases, and čl. 61 stayed in force through the five amendments of its law made since. Doubts: (1) 'definitivne i konačne' may mean only that lawful payments are not computed anew, not that fraud is forgiven; the heading of čl. 18 is on the beginning and duration of payment; (2) čl. 56 st. 3 of the veterans' law caps a return at the last three years, so few cases of before 2010 remain, but čl. 61 asks for the full amount. Text: both laws consolidated by the project from the Ministry's copies, not official consolidated texts. Record: documentation/leads/mh-1656-veterans-laws.md.",
     "found_in": "MH-1656",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2820",
+      "theorem": "BihLaw.Findings.Bih2820.not_genuine"
+    },
+    "rejected_reason": "Settled for the later law, proved in Lean (MH-3081): BihLaw.Findings.Bih2820.not_genuine (settled). Both are federal laws without a clause on priority. The conditions cross: čl. 61 (in force 20. 6. 2004; 56/05 only took out 'RBiH') also covers a beneficiary paid only after 2009, čl. 18 (in force 30. 12. 2009) covers 'sve isplate', also those on a true record. So neither is special and the law of 2009 prevails for payments before its day. Čl. 61 keeps its use for payments since then (later_payments_returned), so its staying in the law shows nothing against čl. 18. If čl. 18 meant lawful payments only, nothing would collide at all (no_collision_if_lawful_only). This is an inference from how the scopes are compared: čl. 61 cut down to beneficiaries also paid before that day would be special and the conflict genuine (genuine_if_cut_down), but it has no such condition."
   },
   {
     "id": "BIH-2821",
