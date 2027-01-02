@@ -114,6 +114,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   BIH-2819, 2979, 4296, 4302, 4346, 4405 and 4485: give them one answer, unless a text of their own decides.
   Against a later *federal* income limit the later law prevails, since the conditions cross (MH-3083, BIH-2979, rejected, as BIH-2819 in MH-3081); that does not decide the pairs with a canton's law.
 
+- **A federal order of precedence that does not name a group the canton ranks** (housing of veterans, FBiH veterans' law čl. 29 st. 2, Hercegovačko-neretvanski kanton čl. 24; MH-3750, BIH-4345, proved once; the same pair in BIH-4486): the group comes after those named, or
+  its place is left to the canton. No clause decides. Prove both; the finding stays a `candidate`.
+- **Two laws that say what one notice must tell** (the same laws, čl. 27 st. 5 and 36; MH-3750, BIH-4347, rejected): without 'samo' the shorter list is met by a notice with the longer one. An inference: prove the closed list as a control.
 - **Unsko-sanski kanton, five pairs proved once** (MH-3739). Each rests on a reading no words decide: prove the readings; without words that decide, the finding stays a `candidate`.
   - A lower pay compensation after a stillbirth against 'sva prava po osnovu porođajnog odsustva' (Zakon o radu čl. 66; BIH-4294): the amount, or only some compensation, and what 'u skladu sa posebnim zakonom' leaves to the canton.
   - 'Nije prijavio nastale promjene' without words on knowledge (BIH-4295), beside an item of the same paragraph that asks for knowledge: the closed list is read as in BIH-2139 (certified); that the silence means any change is an inference.

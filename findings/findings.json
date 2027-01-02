@@ -239877,9 +239877,13 @@
         "quote": "smatra se prednost pod jednakim uvjetima u okviru boračke kategorije kojoj pripada lice iz člana 2. ovog Zakona (demobilizirani borci, ratni vojni invalidi, članovi porodice poginulog, umrlog ili nestalog borca)."
       }
     ],
-    "explanation": "Addressee: the canton's Ministry, which grants the aid. Witness: one grant is left, and two persons meet all other conditions: a war invalid of 40 % and a demobilised veteran with a war honour and no disability. Čl. 24 ranks the holder of the honour third (tač. c) and the invalid fourth (tač. d), so the holder gets it. The federal veterans law orders housing aid 'po pravu prvenstva' and names the other war invalids as its fourth group; the honours law gives the holder priority only among those of the same category, here the demobilised veterans, whom čl. 29 does not name. So federal law puts the invalid first. Priority: two legal orders, no clause. Doubts: (1) čl. 29 st. 2 does not say that persons it does not name come after those it names; that is an inference from 'po pravu prvenstva'; (2) čl. 4 of the honours law leaves the rights of čl. 3 to cantonal rules, which might be read to include their rank, though čl. 3 st. 2 itself defines it. A holder of an honour who is also an invalid of 70 % or more, and two war invalids, raise no conflict. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+    "explanation": "Proved once in Lean (MH-3750, BihLaw.Findings.Bih4345.conflict : GenuineConflict), on the reading that the federal order covers the housing aid of all veterans and that whoever it does not name comes after those it names. That is an inference from 'po pravu prvenstva': the article has no group for the others and no word on them. If it orders only the groups it names, nothing collides (no_collision_if_silent). For that second reading speak čl. 4 of the honours law and čl. 32 and 34 of the law on demobilised veterans (54/19), which leave the housing of these persons to cantonal rules and criteria; against it speaks čl. 3 st. 2 of the honours law, which itself confines the priority to the holder's own category, and that a right of precedence says little if others can be put before those who have it. No clause decides. The canton's rulebook on housing (12/25) čl. 2 repeats the cantonal order and adds nothing to the question. Two war invalids, with or without an honour, never collide (no_collision_between_invalids). BIH-4486 is the same pair in Zapadnohercegovački kanton and should get the same answer. As recorded when found: Addressee: the canton's Ministry, which grants the aid. Witness: one grant is left, and two persons meet all other conditions: a war invalid of 40 % and a demobilised veteran with a war honour and no disability. Čl. 24 ranks the holder of the honour third (tač. c) and the invalid fourth (tač. d), so the holder gets it. The federal veterans law orders housing aid 'po pravu prvenstva' and names the other war invalids as its fourth group; the honours law gives the holder priority only among those of the same category, here the demobilised veterans, whom čl. 29 does not name. So federal law puts the invalid first. Priority: two legal orders, no clause. Doubts: (1) čl. 29 st. 2 does not say that persons it does not name come after those it names; that is an inference from 'po pravu prvenstva'; (2) čl. 4 of the honours law leaves the rights of čl. 3 to cantonal rules, which might be read to include their rank, though čl. 3 st. 2 itself defines it. A holder of an honour who is also an invalid of 70 % or more, and two war invalids, raise no conflict. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4345",
+      "theorem": "BihLaw.Findings.Bih4345.conflict"
+    }
   },
   {
     "id": "BIH-4346",
@@ -239926,16 +239930,20 @@
         "quote": "ima pravo na: mjesečni novčani dodatak"
       }
     ],
-    "explanation": "Addressee: the municipal service that rules on the end of the allowance (čl. 39b st. 1, 39c st. 3). Witness: an unemployed demobilised veteran of 54 receives the cantonal allowance and has a small other income below the limit; the supplement for a war honour is then granted, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, as the supplement is a monthly benefit under federal rules; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 39a st. 1 d). The cantonal counterpart of BIH-2819. Priority: here the two laws belong to different legal orders, so the later date of the cantonal law does not settle the pair as it may in BIH-2819. Doubt: 'ne utječe na … prava' might be read as leaving the means test of another law alone; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+    "explanation": "Proved once in Lean (MH-3750, BihLaw.Findings.Bih4346.conflict : GenuineConflict), on the reading that 'ne utječe' means: the other right is had as it would be without the supplement. It collides whatever the lowest pension is (collides_whatever_the_limit), and also on entry, where čl. 39a st. 1 d counts every monthly income (conflict_on_entry). Three readings remove the collision or settle it, and no clause decides them: (1) the supplement is only no bar as such and an income test may count it (no_collision_if_only_no_bar); (2) the supplement, a 'dodatak', is no 'mjesečna naknada' of čl. 39c st. 1 b, since the honours law keeps the two words apart in čl. 5 st. 1 (no_collision_if_supplement_is_no_naknada); this touches the end of the allowance only, not the entry; (3) čl. 20 of the law on demobilised veterans (54/19), which has the cantons lay down the conditions of this allowance for those under 57, lets the canton count the supplement (settled_if_conditions_are_cantonal). BIH-2819 was settled for the later federal law; that is a rule within one legal order and does not reach this pair. BIH-4302, 4405, 4406 and 4485 turn on the same words and should get the same answer. As recorded when found: Addressee: the municipal service that rules on the end of the allowance (čl. 39b st. 1, 39c st. 3). Witness: an unemployed demobilised veteran of 54 receives the cantonal allowance and has a small other income below the limit; the supplement for a war honour is then granted, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, as the supplement is a monthly benefit under federal rules; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 39a st. 1 d). The cantonal counterpart of BIH-2819. Priority: here the two laws belong to different legal orders, so the later date of the cantonal law does not settle the pair as it may in BIH-2819. Doubt: 'ne utječe na … prava' might be read as leaving the means test of another law alone; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4346",
+      "theorem": "BihLaw.Findings.Bih4346.conflict"
+    }
   },
   {
     "id": "BIH-4347",
     "title": "Notice on priority without waiting in hospitals, courts and offices, Hercegovačko-neretvanski kanton: for 'heavier' war invalids and parents of the fallen (Zakon o dopunskim pravima branilaca čl. 36) vs for war invalids and the families of the fallen (FBiH veterans law čl. 27 st. 5)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -239959,7 +239967,12 @@
     ],
     "explanation": "Both laws order the competent bodies to have a notice put up in the same places and lay down what it says, in the same words but for the persons: the cantonal one names only 'teži' war invalids and the parents, the federal one every war invalid and the whole family. Witness: the notice in a health centre in Mostar, and a war invalid of 20 % or a widow of a fallen soldier at its counter. With the cantonal text they have no priority, with the federal one they have. Priority: two legal orders, no clause. Main doubt: if the cantonal text only names a minimum, a notice with the federal wording honours both and nothing collides; the conflict rests on reading each text as the whole content of the notice. 'Teži' is not defined in the law. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4347",
+      "theorem": "BihLaw.Findings.Bih4347.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3750): BihLaw.Findings.Bih4347.not_genuine. Each law says what the notice must tell, and one notice can do both: heavier war invalids are war invalids, and the parents belong to the family of a fallen soldier (FBiH veterans law čl. 17 st. 1 tač. 3), so a notice with the federal wording also tells what čl. 36 of the cantonal law asks for. Čl. 36 has no 'samo' and does not say that the others wait, and čl. 2 of the cantonal law calls its rights a 'dopuna i nadogradnja osnovnih prava'. This is an inference, no clause says that the list is open; if the notice might name nobody else, the two would collide (conflict_if_exhaustive). What is left: a notice with the cantonal wording alone would not meet the federal law, a matter of carrying out that law and no conflict of norms."
   },
   {
     "id": "BIH-4348",

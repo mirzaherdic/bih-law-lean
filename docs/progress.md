@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3750 · Proved BIH-4345 (order of precedence for housing aid) and BIH-4346 (honour supplement and subsistence allowance) once; rejected BIH-4347 (one notice meets both laws): HNK veterans law.
 - 2027-01-02 · MH-3748 · BIH-4335, 4336, 4337 and 4339 proved once (4336 narrowed to rights only the canton gives, since 36/99 čl. 7 st. 1 has the same bar); BIH-4338 rejected with a Settled theorem; cross-check filed
 - 2027-01-02 · MH-3755 · BIH-4401, 4404, 4405, 4407 and 4408 (Kanton Sarajevo veterans' law: subsistence allowance, definitions) proved once, none rejected; the open readings are proved as controls.
 - 2027-01-02 · MH-3762 · BIH-4432, 4433 and 4443 (pay compensation during maternity leave, Kanton 10) proved once and sent to a cross-check; BIH-4434 rejected (the doctor's certificates follow month by month).
