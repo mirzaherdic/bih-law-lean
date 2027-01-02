@@ -49,6 +49,9 @@ Proved once in MH-3772: BIH-4350 to 4353 (amounts). They stay candidates: the sh
 
 Proved once in MH-3779: BIH-4378 to 4381. For 4378 (property or claim), 4379 (right or payment) and 4380 (*lex specialis* within the act) both readings are proved; they stay candidates. Proved twice in MH-3981: BIH-4381 certified, the other three stay candidates.
 
+MH-3774: BIH-4357, 4358, 4361 and 4363 proved once, on the reading that the canton's chapter III governs the federal benefits; BIH-4362 rejected (čl. 161 lets in sources under rules of the Federation).
+Not established: whether the Institut has been engaged for the commission for war invalids in this canton (BIH-4357).
+
 ## Leads of the issue and how they ended
 
 - **Group IV twice, no VI (SOC čl. 105, 108)**: a misprint of the web copy, mechanical. The gap between the groups (65 %) is the last candidate on the civilian victims' chapter.

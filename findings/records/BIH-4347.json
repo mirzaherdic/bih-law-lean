@@ -3,7 +3,7 @@
   "title": "Notice on priority without waiting in hospitals, courts and offices, Hercegovačko-neretvanski kanton: for 'heavier' war invalids and parents of the fallen (Zakon o dopunskim pravima branilaca čl. 36) vs for war invalids and the families of the fallen (FBiH veterans law čl. 27 st. 5)",
   "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Both laws order the competent bodies to have a notice put up in the same places and lay down what it says, in the same words but for the persons: the cantonal one names only 'teži' war invalids and the parents, the federal one every war invalid and the whole family. Witness: the notice in a health centre in Mostar, and a war invalid of 20 % or a widow of a fallen soldier at its counter. With the cantonal text they have no priority, with the federal one they have. Priority: two legal orders, no clause. Main doubt: if the cantonal text only names a minimum, a notice with the federal wording honours both and nothing collides; the conflict rests on reading each text as the whole content of the notice. 'Teži' is not defined in the law. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
   "found_in": "MH-3294",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4347",
+    "theorem": "BihLaw.Findings.Bih4347.not_genuine"
+  },
+  "rejected_reason": "No collision, proved in Lean (MH-3750): BihLaw.Findings.Bih4347.not_genuine. Each law says what the notice must tell, and one notice can do both: heavier war invalids are war invalids, and the parents belong to the family of a fallen soldier (FBiH veterans law čl. 17 st. 1 tač. 3), so a notice with the federal wording also tells what čl. 36 of the cantonal law asks for. Čl. 36 has no 'samo' and does not say that the others wait, and čl. 2 of the cantonal law calls its rights a 'dopuna i nadogradnja osnovnih prava'. This is an inference, no clause says that the list is open; if the notice might name nobody else, the two would collide (conflict_if_exhaustive). What is left: a notice with the cantonal wording alone would not meet the federal law, a matter of carrying out that law and no conflict of norms."
 }

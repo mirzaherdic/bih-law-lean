@@ -31,6 +31,9 @@ Look for a word of duty and for a proceeding of its own beside the judgment (BIH
 Decided alike for five more cantons (BIH-4004 to 4008, MH-3530, proved once). Look for a clause that lets the body weigh milder cases (Posavina čl. 42 st. 2): where it holds nothing collides, so write it as an `Exception` and rest the claim on the paper it
 does not reach. A list of offences is no defect (čl. 117 st. 1); the missing limit of sanction and time is.
 
+A cantonal law that bars convicted persons from its benefits (Zeničko-dobojski kanton čl. 6 st. 1; MH-3748, BIH-4336, proved once): look first for the same bar in the federal law on the benefit (36/99 čl. 7 st. 1, veterans' law čl. 36). Where
+it has one, it closes the federal rights already, so take a right only the canton gives, or a case the federal law opens again (BIH-4399). Prove the federal right as a control.
+
 The Brčko code (in force 1 July 2003) čl. 117 to 121: the same rules, ten years at most. An older Brčko law with such a bar (BIH-4119, BIH-4120) is treated alike. Date the bar in the original act: consolidated texts do not show which amendment wrote it. Both were proved once in MH-3657 and
 stay candidates, also after a cross-check. Where the original act cannot be found, look for signs of its age (a plain article number, chapter names of an older code, the same sentence in an older law), call the date an inference, and prove
 as a control that a bar written after the code prevails (`settled_if_written_later`).

@@ -24,6 +24,7 @@
 | BIH-4409 | Instruction čl. 2 st. 1 c vs KSS čl. 19 st. 1 | 240 KM vs difference from income | MH-3756 |
 | BIH-4410 | Instruction čl. 4 st. 1 d vs KSS čl. 136 st. 4, 5 | 92.40 KM vs 89.60 KM | MH-3756 |
 
+MH-3755 proved BIH-4401, 4404, 4405, 4407 and 4408 once; each rests on a reading, with the other ones proved as controls.
 MH-3756 proved BIH-4402, 4403, 4406, 4409 and 4410 once; each rests on a reading, with the other one proved as a control (the findings' explanations).
 MH-3953 proved all five a second time: BIH-4402 and 4409 certified; BIH-4403, 4406 and 4410 left candidates, because no clause decides between the readings.
 

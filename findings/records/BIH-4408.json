@@ -54,7 +54,7 @@
       "quote": "pod uvjetom da je bio pripadnik Oružanih snaga najmanje godinu dana"
     }
   ],
-  "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces on 1 November 1995 and was demobilised by ruling in the middle of December 1996 has more than thirteen months of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the months up to 22. 4. 1996 count and they are fewer than twelve. The subsistence allowance turns on it. Compare BIH-2976 (a defect of the same form). Doubts: the law of 33/04 has no definition named 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it, so item e may be read as an empty reference that st. 5 fills; or as the category for the rights that are not in the law of 2019. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+  "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces as an adult on 1. 11. 1995 and was demobilised by ruling on 15. 12. 1996 has 411 days of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the 174 days up to 22. 4. 1996 count and they are less than a year. The subsistence allowance turns on it. Proved once in MH-3755 (BihLaw.Findings.Bih4408.defect, DefinitionUnsatisfiable), on the reading that both paragraphs are full definitions for the whole law. Doubts: item e may only name the category, which st. 5 defines, or st. 5 may only serve the rights taken from the law of 2019; on either reading one meaning is left (paragraph5_determined, item_e_determined). Signs point both ways. For st. 5: the law of 33/04 has no definition under the name 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it. For st. 1: čl. 57 st. 2 sets two conditions, a year of service and that none of the bars of čl. 36 (desertion, conviction) exists, and the definition of st. 5 already contains both; but the law of 2019 repeats the year beside its own definition too (čl. 19). No words decide. BIH-2976 (rejected) differs: there the brackets did not define a term. Here both paragraphs say 'pod pojmom … smatraju se'. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
   "defect": {
     "term": "demobilizirani branioc",
     "definition_norms": [
@@ -64,5 +64,9 @@
     "failure": "unsatisfiable",
     "why": "A person whose service reaches a year only with months after 22 April 1996 is a demobilised veteran by the law named in st. 1 and is not by the law named in st. 5; no meaning of the term satisfies both.",
     "reading": "Both paragraphs are read as full definitions of the term for the whole act. On the other reading st. 1 item e only names the category and st. 5 alone defines it, and there is no defect; for the first reading speak the same words 'Pod pojmom … smatraju se' in both paragraphs."
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih4408",
+    "theorem": "BihLaw.Findings.Bih4408.defect"
   }
 }

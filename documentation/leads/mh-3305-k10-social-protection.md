@@ -95,3 +95,8 @@ BIH-4423 to 4426 are proved once. The other readings are proved as controls in t
   reading too. An exam sat without the right of 186(1) would give it a case.
 - **Enforcement at once or review (BIH-4426).** Z 174a stands in the same act, so its later date does not count: compared whole the conflict is genuine, compared on decisions under review
   Z 174 is special and prevails. No words decide: it stays a candidate, also after a cross-check. An emergency placement needs no decision first (Z 89(1), (2)), so the witness is home care.
+
+## Decided in MH-3760
+
+BIH-4422 is proved once, on the decision of 8/25, if that decision is one of the 'propisi' of čl. 29 of the canton's Constitution: an open term, as in BIH-2994 (BIH-3270 is on a law and needs none).
+Nothing collides if it is no 'propis', or if čl. 29 binds only the Assembly's acts; both are proved as controls in the module. BIH-4446 (child allowance) has the same question.

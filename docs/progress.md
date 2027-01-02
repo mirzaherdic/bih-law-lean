@@ -3,6 +3,14 @@
 One line per finished issue, newest first: date, issue, what changed.
 
 - 2027-01-02 · MH-3772 · BIH-4350 to 4353 (amounts of four benefits of civilian victims of war, Srednjobosanski kanton against 60/23) proved once with the open readings as controls; they stay candidates
+- 2027-01-02 · MH-3774 · Civilian victims of war, Srednjobosanski kanton: BIH-4357, 4358, 4361 and 4363 proved once, BIH-4362 rejected (the cantonal law lets in federal funds)
+- 2027-01-02 · MH-3750 · Proved BIH-4345 (order of precedence for housing aid) and BIH-4346 (honour supplement and subsistence allowance) once; rejected BIH-4347 (one notice meets both laws): HNK veterans law.
+- 2027-01-02 · MH-3748 · BIH-4335, 4336, 4337 and 4339 proved once (4336 narrowed to rights only the canton gives, since 36/99 čl. 7 st. 1 has the same bar); BIH-4338 rejected with a Settled theorem; cross-check filed
+- 2027-01-02 · MH-3755 · BIH-4401, 4404, 4405, 4407 and 4408 (Kanton Sarajevo veterans' law: subsistence allowance, definitions) proved once, none rejected; the open readings are proved as controls.
+- 2027-01-02 · MH-3762 · BIH-4432, 4433 and 4443 (pay compensation during maternity leave, Kanton 10) proved once and sent to a cross-check; BIH-4434 rejected (the doctor's certificates follow month by month).
+- 2027-01-02 · MH-3740 · Unsko-sanski kanton, veterans' law within itself: BIH-4298, 4299, 4301 proved once (stay candidates); BIH-4300 (settled) and 4303 (no common case) rejected
+- 2027-01-02 · MH-3760 · BIH-4422 (Kanton 10 decision on the base of the maintenance aid, in force on adoption) proved once, if the decision is one of the 'propisi' of the canton's Constitution čl. 29 (open term); cross-check filed
+- 2027-01-02 · MH-3753 · Proved once BIH-4392, 4393, 4395 and 4400 (Tuzlanski kanton: documents and proof of status against ZUP, void or annulled decisions, regulations that depart from ZUP); all stay candidates
 - 2027-01-02 · MH-3738 · BIH-4289, 4291, 4292 and 4297 proved once (Unsko-sanski kanton: third-child allowance, training for life and work, price of day care, veterans' leave at exactly 18 months); BIH-4290 rejected: the commissions of čl. 9 are read as the Institute's
 - 2027-01-02 · MH-3689 · Cross-check: BIH-2898, BIH-2901, BIH-2965 and BIH-2971 certified (two fine ranges for one act in the public order laws of ŽZH, HNK and Kanton 10)
 - 2027-01-02 · MH-3749 · BIH-4342, 4343 and 4348 (Herzegovina-Neretva veterans law) each proved once and left candidates, with the other reading proved as a control; cross-check filed

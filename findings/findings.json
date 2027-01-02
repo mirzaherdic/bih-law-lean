@@ -237270,9 +237270,13 @@
         "quote": "Izuzetno od uslova propisanih stavom (1) ovog člana dijete poginulog, umrlog, nestalog branioca, ostvaruje i dalje prava utvrđena ovim Zakonom, bez obzira na godine života na način i pod uslovima propisanim ovim Zakonom, i to prava propisana u članu 7. tačka a), j), k), l), m), n), o), p) i š)."
       }
     ],
-    "explanation": "Who: the ministry that decides on spa treatment for the adult child of a fallen soldier, whose family benefit ended with schooling, and who needs to continue treatment of an illness. Čl. 3 st. 2 keeps the status, and every right given to a 'lice iz člana 3.' follows it; spa treatment (čl. 7 tač. i) is one. Čl. 46 st. 1 ends the rights with the status under the federal law, and the exception of st. 3 names nine rights without tač. i. The same holds for the other rights left out of the list that čl. 3 persons have. Priority: čl. 3 st. 2 was inserted by 27/23, which also amended the list in čl. 46 st. 3 (it added a and š), so neither is later; the list is narrower on rights but čl. 3 st. 2 is general, and a certify issue has to decide whether the list is the special rule. Main doubt: 'ostvaruje prava na način propisan Zakonom' may send to čl. 46 st. 3, which then only says which rights; the two would fit together and the status would add nothing of its own. Second doubt: čl. 46 st. 1 ends rights with the 'svojstvo'; if čl. 3 st. 2 keeps the status, st. 1 may never apply to the child, but then st. 3 would be empty. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4298.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the ministry that decides on spa treatment for the adult child of a fallen soldier, whose family benefit ended with schooling. Čl. 3 st. 2 keeps the status, and every right given to a 'lice iz člana 3.' follows it; spa treatment (čl. 7 item i, čl. 19 st. 1) is one. Čl. 46 st. 1 ends the rights with the status, and the exception of st. 3 names the rights the child keeps, without item i. The same holds for other rights of čl. 3 persons left out of the list, such as the costs of treatment (čl. 14) and legal aid (čl. 43). Priority: both are in one law, both rules are about the same child, and 27/23 wrote čl. 3 st. 2 and added to the list at the same time, so no rule decides. Readings: (1) 'na način propisan Zakonom' in čl. 3 st. 2 may bring in the list, and then nothing collides (no_collision_if_list_referred_to); that the same amending law added items a and š to the list speaks for it, that 'način' is the manner and not the extent speaks against. (2) If the child keeps the status, čl. 46 st. 1 may never reach them, and nothing collides (no_collision_if_status_kept); but then st. 3 would be empty. (3) Against čl. 46 st. 1 on every holder of a status, čl. 3 st. 2 is the narrower rule and prevails (settled_against_st1_whole); so does the right to spa treatment compared alone (settled_if_spa_alone). No words choose, so the finding stays a candidate. Federal law speaks for the child: čl. 20a of the FBiH veterans' law (33/04, inserted by 29/22) gives these children 'sva druga prava' of the cantonal laws. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4298",
+      "theorem": "BihLaw.Findings.Bih4298.conflict"
+    }
   },
   {
     "id": "BIH-4299",
@@ -237319,16 +237323,20 @@
         "quote": "Banjsko liječenje za lice iz člana 19. stav (2) i (4) ovog Zakona, podrazumijeva liječenje koje je neophodno kao nastavak liječenja od posljedica ranjavanja … ili kao nastavak bolničkog liječenja"
       }
     ],
-    "explanation": "Who: a veteran who is not a recognised invalid (those have st. 3) and whose specialist prescribes spa treatment to continue the out-patient treatment of a wound. St. 1 and 2 give the right as a continuation of treatment; čl. 20 st. 1 sets continued treatment and continued hospital treatment side by side with 'ili', and says so for the persons of st. 4 too. St. 4 gives the same persons the same thing, which st. 1 and 2 call 'medicinska rehabilitacija', 'isključivo' after a hospital. Priority: paragraphs of one article, same rank; st. 4 may be read as the narrower rule for a stay in a 'banjsko lječilište' against treatment in other institutions, and then it settles the pair. Doubts: (1) that reading leaves st. 1 and 2 with out-patient treatment and with 'druge zdravstvene ustanove', which is coherent; but st. 2 also names institutions that use a natural factor, that is spas; (2) st. 4 may be a second right for illnesses not caused by the war, which čl. 20 st. 1 would support with its last limb; then nothing collides, but the text of st. 4 does not say so. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4299.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: a veteran who is not a recognised invalid (those have st. 3) and whose specialist recommends a spa resort to continue the out-patient treatment of a wound. St. 1 and 2 give the right as a continuation of treatment. St. 4 gives the same persons rehabilitation in a spa resort 'isključivo' as a continuation of hospital treatment. Priority: one article, and the conditions cross: st. 2 also covers other institutions, st. 4 also other illnesses. Readings: (1) st. 4 may be a further right, after any hospital treatment, and then nothing collides (no_collision_if_further_right, no_collision_if_other_cases); čl. 20 st. 1 speaks for it, since for the persons of 'stav (2) i (4)' it names the continued treatment of a wound 'ili' the continuation of hospital treatment; 'isključivo' speaks against, and st. 4 does not say for which illness. (2) St. 4 may be the rule for spa resorts within the cases of st. 2, and then it prevails (settled_if_limit_within_st2), leaving st. 2 the other institutions; but st. 2 itself names institutions that use a natural factor. (3) The right of st. 2 in a spa resort compared alone prevails (settled_if_right_in_spa_alone). No words choose, so the finding stays a candidate. After a stay in hospital nothing collides. The federal laws on veterans may give the treatment on another ground; then neither paragraph gives it (čl. 45 st. 1). Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4299",
+      "theorem": "BihLaw.Findings.Bih4299.conflict"
+    }
   },
   {
     "id": "BIH-4300",
     "title": "Veteran in Unsko-sanski kanton building a 120 m² business building: exempt from fees up to 150 m² (Zakon o dopunskim pravima branilaca čl. 31 st. 2) vs exempt only up to 100 m² (čl. 33 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -237352,11 +237360,16 @@
     ],
     "explanation": "Who: the municipality that charges the fee for allotted land to a veteran who builds business premises of 120 m² for their own needs on a plot of 400 m². Čl. 31 st. 2 gives the exemption of st. 1 up to 150 m²; čl. 33 st. 1, which names the fees 'iz člana 31.', gives it with 'i to' for a business building up to 100 m². A dwelling of 200 m² on such a plot is a second case: čl. 31 sets no limit on its size, čl. 33 one of 150 m². Priority: 27/23 replaced both articles at once, so no order in time; neither is narrower for this fee. Doubts: (1) 'poslovni prostor' (premises) and 'poslovni objekat' (building) may be different things, the larger limit belonging to premises inside another building; (2) the 150 m² of čl. 31 may be the size of the plot, which the word order allows but the sense does not; (3) čl. 33 may be a further right and not a limit; 'i to' introduces a closed list, yet no word forbids more. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4300",
+      "theorem": "BihLaw.Findings.Bih4300.not_genuine"
+    },
+    "rejected_reason": "Settled, proved in Lean (MH-3740): BihLaw.Findings.Bih4300.settled and not_genuine. Čl. 31 st. 2 is the rule on one fee, the one for allotted land, on plots up to 500 m²; čl. 33 st. 1 covers that fee and all those of čl. 32 st. 1, for building and for legalisation. So even if čl. 33 st. 1 is read as a limit, čl. 31 st. 2 is the narrower rule and prevails: 120 m² of business premises are free of the land fee and not of the fees of čl. 32. Read as the right it is worded as, čl. 33 st. 1 forbids nothing and nothing collides (no_collision_if_only_right). This is an inference, no clause. Grounds: 27/23 wrote both articles at once, and if the 100 m² also bound the fee of čl. 31, the 150 m² of the same amending law would have no case above 100 m² left, while čl. 33 keeps cases of its own for that fee (legalisation, a dwelling with business premises); in 31/20 (gazette text) čl. 31 already had the 150 m² and čl. 33 spoke only of the fees of čl. 32. The same answer holds for a dwelling of 200 m². If a ban were drawn a contrario from čl. 33 for larger buildings alone, the conflict would be genuine (genuine_if_ban_above_size)."
   },
   {
     "id": "BIH-4301",
-    "title": "Veteran in Unsko-sanski kanton paid the monthly allowance through the authority's error: must return the amount (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs return only on named grounds and for at most three years, and the authority makes good its own error (čl. 52 st. 1, 2, 4)",
+    "title": "Veteran in Unsko-sanski kanton who drew the monthly allowance for five years on data they knew to be false: must return the amount received (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs at most what was paid in the last three years (čl. 52 st. 1, 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
     "status": "candidate",
@@ -237399,9 +237412,13 @@
         "quote": "Ukoliko je nepravilna isplata nastala kao posljedica greške organa koji je vodio postupak, isti organ je dužan nadoknaditi nepravilno isplaćena sredstva."
       }
     ],
-    "explanation": "Who: a veteran who gave true data and was granted the allowance of čl. 40 because the office miscounted the months of service. Čl. 40 st. 15 makes them return what was paid; none of the three grounds of čl. 52 st. 1 holds, and st. 4 puts the sum on the authority. A second case needs no reading of the list as closed: a veteran who knowingly gave false data and was paid for five years owes the whole amount under čl. 40 st. 15 and at most three years' under čl. 52 st. 2. Priority: both stood in 31/20, so no order in time. Čl. 40 st. 15 is narrower in the benefit (only this allowance) and may be the special rule, which would settle the pair; a certify issue has to decide that first. Against it: čl. 52 covers every benefit 'prema ovom Zakonu' and is narrower in the grounds and in time, so the conditions cross, and st. 15 says nothing of an exception. Doubt: st. 15 may only state the principle, with čl. 52 saying how it is carried out. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+    "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4301.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the office that orders the return, and a demobilised veteran who drew 200 KM a month for five years on false data about their income. Čl. 40 st. 15 asks for the amount received, 12.000 KM; čl. 52 st. 2 for at most that of the last three years, 7.200 KM. Payments that all fall within three years are returned in full under both. Priority: both stood in 31/20; čl. 40 st. 15 is on this allowance but on any reason, čl. 52 on every benefit but on three grounds, so the conditions cross. Readings: (1) čl. 40 st. 15 repeats the first words of čl. 52 st. 1 and may only state the principle that čl. 52 carries out; then nothing collides (no_collision_if_principle). (2) Čl. 52 compared for the allowance alone is narrower and prevails (settled_if_cap_for_allowance). (3) Čl. 52 as one rule on every undue payment is the wider one and čl. 40 st. 15 prevails (settled_if_art52_on_all). No words choose, so the finding stays a candidate. The case the finding was recorded for, an allowance granted because the office miscounted the months of service, needs one reading more: if the authority makes good its error (čl. 52 st. 4) in the recipient's place, the conflict is genuine too (genuine_by_error); if it is only a second debtor, nothing collides (no_collision_if_second_debtor). The title was changed in MH-3740 to the case that needs no such reading. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4301",
+      "theorem": "BihLaw.Findings.Bih4301.conflict"
+    }
   },
   {
     "id": "BIH-4302",
@@ -237461,7 +237478,7 @@
     "title": "Veteran in Unsko-sanski kanton who already has health insurance on another ground, e.g. through employment: has the right to health protection under the law (Zakon o dopunskim pravima branilaca čl. 9 st. 1, last limb) vs has none of its rights (čl. 45 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -237485,7 +237502,12 @@
     ],
     "explanation": "Who: the ministry, which pays the contribution (čl. 9 st. 2), and a veteran insured through an employer. The second condition of čl. 9 st. 1, joined by 'ili', is that the person 'has already obtained this right on another ground'; whoever meets it has the right again under this law. Čl. 45 st. 1 denies every right of the law to those who can obtain it on another ground. Priority: čl. 9 is the special article and may prevail over čl. 45, which would settle the pair with an absurd result; same rank, one law. Main doubt: the limb is probably a slip for 'niti je ovo pravo već ostvarilo', and with that reading nothing collides; the finding is about the text as written. Second doubt: the limb may mean those whose insurance on another ground is the one the ministry already pays. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
     "found_in": "MH-3276",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4303",
+      "theorem": "BihLaw.Findings.Bih4303.not_genuine"
+    },
+    "rejected_reason": "No case falls under both, proved in Lean (MH-3740): BihLaw.Findings.Bih4303.no_common_case and not_genuine. The last limb of čl. 9 st. 1 ('ili da je ovo pravo već ostvarilo po drugom osnovu') has lost its negation: the right is given to whoever can not be insured on another ground and has not already obtained the right on one. This is an inference, no clause. Grounds: until 15/25 wrote the article again, the paragraph had the negation: 'pod uslovom da pravo ne ostvaruje po drugom osnovu' (31/20, gazette text); to the letter the ministry would pay the contribution for whoever is insured already and refuse it to whoever only could be; čl. 45 st. 1 and čl. 47 b shut out the same persons from every right of the law. To the letter the conflict would be genuine if the whole condition is compared (genuine_if_letter), and čl. 9 would prevail if the limb is compared alone (settled_if_limb_alone)."
   },
   {
     "id": "BIH-4304",
@@ -239261,13 +239283,31 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4335.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). The clash holds at every age from 60 to 64 and nowhere else (no_collision_outside_band). One inference, as in BIH-2707: the law says who is an old person, and the body decides under the law, so it must refuse the man; if čl. 30 only gave rights, granting both would honour both laws (no_collision_if_only_a_right). The witnesses have no such right under other rules (čl. 6 st. 2): the federal allowance for persons with disabilities needs 90 % of bodily damage and is open to both sexes. The pairs on čl. 22 b), 18 st. 4 and 97 j) have the same shape and are not part of the proof.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4335",
+      "theorem": "BihLaw.Findings.Bih4335.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list"
+      }
+    ]
   },
   {
     "id": "BIH-4336",
-    "title": "Person who served a sentence for an offence against the constitutional order of the Federation, more than ten years ago, in Zeničko-dobojski kanton: no right to social protection without a limit of time (Zakon o socijalnoj zaštiti čl. 6 st. 1) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
+    "title": "Person who served a sentence for an offence against the constitutional order of the Federation, more than ten years ago, and claims a right that only the law of Zeničko-dobojski kanton gives (health insurance of an uninsured old person, čl. 18 st. 4): barred without a limit of time (Zakon o socijalnoj zaštiti čl. 6 st. 1) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -239308,11 +239348,24 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+        "article": "čl. 18 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+        "quote": "Izuzetno, pravo iz stava (3) ovog člana može se priznati i licima koji nisu korisnici prava iz člana 19. i člana 97. ovog Zakona, pod uslovom da su stariji od 60 godina (žene), odnosno 65 godina (muškarci) i da nisu osigurani po drugom osnovu."
       }
     ],
-    "explanation": "Same question as BIH-1792 to 1805 (certified; BIH-1804 for this canton) and BIH-4010, for a benefit instead of a post. Who: a person over 65, without income or relatives, who served six years of prison for an offence against the constitutional order of the Federation (the FBiH criminal code) eleven years ago. The conviction is not yet deleted (KZ čl. 125), so čl. 6 st. 1 refuses every right of the law, the permanent allowance and placement in a home included; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, and čl. 121 st. 1 lets the person acquire all rights. Second case: a suspended sentence, after which KZ čl. 117 st. 2 allows no consequence at all. Within ten years after prison the bar is one KZ allows and nothing collides. Doubts: (1) the bar may be read as a condition of a benefit and not as a legal consequence of a conviction; čl. 121 st. 1 still leaves only security measures and legal consequences as limits; (2) whether KZ speaks to cantonal laws (decided in BIH-1792); (3) convictions under the state code are outside KZ FBiH and are not claimed. The federal laws on social protection (36/99) and on support to families (52/22) have no such bar; the veterans' law (čl. 36) has one of its own, in the same legal order as KZ, which the canton's veterans' law repeats (čl. 48). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Same question as BIH-1792 to 1805 (certified; BIH-1804 for this canton) and BIH-4010, for a benefit instead of a post. Who: a person over 65 without health insurance, who served six years of prison for an offence against the constitutional order of the Federation (the FBiH criminal code) eleven years ago. The conviction is not yet deleted (KZ čl. 125), so čl. 6 st. 1 refuses every right of the law, health insurance under čl. 18 st. 4 included; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, and čl. 121 st. 1 lets the person acquire all rights. Second case: a suspended sentence, after which KZ čl. 117 st. 2 allows no consequence at all. Within ten years after prison the bar is one KZ allows and nothing collides. Doubts: (1) the bar may be read as a condition of a benefit and not as a legal consequence of a conviction; čl. 121 st. 1 still leaves only security measures and legal consequences as limits; (2) whether KZ speaks to cantonal laws (decided in BIH-1792); (3) convictions under the state code are outside KZ FBiH and are not claimed. Corrected in MH-3748: the federal law on social protection (36/99) has the same bar in čl. 7 st. 1, for the rights laid down by that law; the law on support to families (52/22) has none; the veterans' law (čl. 36) has one of its own, in the same legal order as KZ, which the canton's veterans' law repeats (čl. 48). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4336.conflict after prison, conflict_after_suspended after a suspended sentence, both GenuineConflict). Because of 36/99 čl. 7 st. 1 the claim is narrowed: for a right of the federal law (permanent aid, care allowance above 65, a place in an institution) the federal bar closes the right already, unless the later KZ displaces it, which is the question of BIH-3584 and 2217 and is not decided here (no_collision_for_federal_rights). The witness therefore claims a right that only the cantonal law lays down: health insurance under čl. 18 st. 4, for persons without a right of čl. 19 or 97. 'Može se priznati' is read as a right of whoever meets the conditions: the instruction 9/26 čl. 2 says 'ostvaruju'. After prison the result does not need the bar to be a legal consequence of the conviction (conflict_on_either_reading); after a suspended sentence it does (no_collision_after_suspended_if_not_consequence). Within ten years after prison nothing collides (no_collision_within_ten_years), nor if KZ did not speak to cantonal conditions (no_collision_if_not_addressed). The offence of the witness is espionage (KZ čl. 157 st. 1), which stands in the chapter on offences against the constitutional order of the Federation. A further doubt: čl. 6 st. 1 repeats the federal čl. 7 st. 1, so the canton may have thought itself bound to it; that article speaks only of the rights of the federal law.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4336",
+      "theorem": "BihLaw.Findings.Bih4336.conflict"
+    }
   },
   {
     "id": "BIH-4337",
@@ -239359,16 +239412,20 @@
         "quote": "Pri utvrđivanju prihoda, iz stava (1) i (2) ovog člana, iznos prihoda umanjuje se za obavezu korisnika za izdržavanje nekog od članova porodice i za iznos namijenjen ličnim potrebama korisnika smještaja."
       }
     ],
-    "explanation": "Who: a person of 70, alone, without property and with nobody to maintain, whose only income is a pension equal to the minimum pension, placed in a home that costs more. The person is 'lice koje se smješta' of čl. 50 st. 1, and the household's income does not exceed the minimum pension, so čl. 50 st. 3 fixes the share at 50 % of the income; the canton pays the rest (st. 4). Čl. 52 st. 2 orders the same person to pay with all income, less only the sum for personal needs (st. 4), which čl. 55 st. 2 sets at 20 % of the pension. Half and four fifths cannot both be the sum paid. Čl. 50 st. 2 adds a second difference: below 15 % of the average pay per member nobody pays. Doubts: (1) čl. 52 speaks of adults only and may be the special rule; čl. 50 st. 3 is special by income, covers adults in its own words and neither names the other, so neither is wholly the narrower; (2) 'lice iz stava (1)' in st. 3 may mean only the relatives who pay, since the share is taken of 'prihoda lica koje se smješta'; the words of st. 1 name the resident first; (3) the amount for personal needs might be set at half for the poor, but čl. 55 st. 2 gives 20 %. Texts of the official consolidation 4/25, where čl. 50, 52 and 55 are the former 56, 58 and 61. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Who: a person of 70, alone, without property and with nobody to maintain, whose only income is a pension equal to the minimum pension, placed in a home that costs more. The person is 'lice koje se smješta' of čl. 50 st. 1, and the household's income does not exceed the minimum pension, so čl. 50 st. 3 fixes the share at 50 % of the income; the canton pays the rest (st. 4). Čl. 52 st. 2 orders the same person to pay with all income, less only the sum for personal needs (st. 4), which čl. 55 st. 2 sets at 20 % of the pension. Half and four fifths cannot both be the sum paid. Čl. 50 st. 2 adds a second difference: below 15 % of the average pay per member nobody pays. Doubts: (1) čl. 52 speaks of adults only and may be the special rule; čl. 50 st. 3 is special by income, covers adults in its own words and neither names the other, so neither is wholly the narrower; (2) 'lice iz stava (1)' in st. 3 may mean only the relatives who pay, since the share is taken of 'prihoda lica koje se smješta'; the words of st. 1 name the resident first; (3) the amount for personal needs might be set at half for the poor, but čl. 55 st. 2 gives 20 %. Texts of the official consolidation 4/25, where čl. 50, 52 and 55 are the former 56, 58 and 61. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4337.conflict : GenuineConflict): with a pension of 600 KM, taken as the minimum pension, and a place that costs 1.200 KM, čl. 50 st. 3 asks for 300 KM and čl. 52 st. 2 with st. 4 for 480 KM. It also holds if the 'pripadajući dio prihoda' is only what the deductions leave (240 against 480 KM, conflict_if_share_after_deductions). Which article is the special rule is open and decides the result. As proved, the conditions cross: the half rate is for every payer of čl. 50 st. 1 with a small household income, a child with a family pension among them, and čl. 52 st. 2 is for adults of any income. If only the adult residents are taken out of čl. 50 st. 3, the half rate is the narrower rule and prevails (settled_if_adults_compared); if čl. 50 is taken whole, as the rule on every placement, čl. 52 st. 2 is the narrower one and prevails (settled_if_whole_article_compared). For the first comparison speaks that st. 1 names kinds of payers and does not divide the resident by age; that is an inference, no words decide. Nothing collides if st. 3 means only the relatives and others who pay (no_collision_if_others_only), or if half of the income were left for personal needs (no_collision_if_half_deducted). The exemption below 15 % of the average pay (čl. 50 st. 2) is not part of the proof. No bylaw on these costs was found in corpus/.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4337",
+      "theorem": "BihLaw.Findings.Bih4337.conflict"
+    }
   },
   {
     "id": "BIH-4338",
     "title": "Social care institution founded by a municipality in Zeničko-dobojski kanton that starts work after the mayor's decision: allowed (Zakon o socijalnoj zaštiti čl. 69 st. 1) vs fined 2.000–10.000 KM for starting before the Ministry finds that the conditions are met (čl. 138 st. 1 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -239392,7 +239449,12 @@
     ],
     "explanation": "Who: a home for old persons founded by a municipality (čl. 68 st. 1). The mayor issued the decision that it meets the conditions, and it opened. Čl. 69 st. 1 gives that decision to the Minister 'odnosno' the mayor and asks for no second one; the misdemeanour asks only whether the Ministry had found the conditions met, which it never does for such a home. Doubts: (1) 'odnosno' may be read so that the mayor decides only where a law says so, but čl. 68 st. 1 has both the canton and municipalities found institutions, and the article's own short name for the mayor is used again in st. 2; (2) 'Ministarstvo' in čl. 138 may be a loose word for the body of čl. 69, a slip the court would correct in favour of the accused; (3) the Ministry supervises all institutions (čl. 130), but supervision is no finding before the start. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4338",
+      "theorem": "BihLaw.Findings.Bih4338.not_genuine"
+    },
+    "rejected_reason": "Settled within one act (MH-3748, BihLaw.Findings.Bih4338.settled and not_genuine). The fine of čl. 138 st. 1 d) rests on a ban for every institution: no start before the Ministry's finding. Čl. 69 st. 1 lets a municipal institution start on the mayor's decision ('odnosno' pairs each founder with its institutions, as in čl. 68 st. 1). Every start on that decision is a case of the ban, so the mayor's power would never have an effect unless it is the exception; the ban keeps the cantonal institutions and those that start without a decision. The narrower rule prevails. This is an inference, no clause says so; the misdemeanour law points the same way, since a misdemeanour needs an unlawful act (Zakon o prekršajima čl. 2 st. 2, 3). If 'Ministarstvo' is only a loose word for the body of čl. 69, nothing collides either (no_collision_if_body_of_69). Only if the two are read side by side, and the Ministry could make a finding for municipal institutions too, would the conflict be genuine (conflict_if_side_by_side)."
   },
   {
     "id": "BIH-4339",
@@ -239439,13 +239501,17 @@
         "quote": "Za \"Dječju nedjelju\" tokom cijelog mjeseca oktobra naplaćivat će se novčani iznosi u visini od:"
       }
     ],
-    "explanation": "Twin of BIH-2509 (certified; the federal fine with the same words). Who: a cinema in Zenica that in the first week of October does not add the 1 % to its tickets. The cantonal item fines not charging amounts that a decision of the Government of the Federation set in accordance with čl. 95 of 36/99. That article has not applied since 52/22 began to apply, and čl. 33 of 52/22 sets the amounts itself and provides for no decision, so no amount charged today is of that kind. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the element cannot be read out against the accused. The duty to pay in of čl. 113 st. 1 has the same words and loses its cases too; the federal duty of čl. 33 st. 2 stays. Doubts: (1) the words may be read as naming the amounts of the federal law in force, as in BIH-2509; (2) a decision of the Government adopted under čl. 95 before 52/22 might be held to go on; what čl. 95 said is not in corpus/; (3) part of the defect is a stale reference, but it stands in an element of an offence, not in a pointer. The federal law fines the same conduct of a legal person with 10.000 to 15.000 KM (čl. 44 st. 1); two bodies, two offences (BIH-0887), no pair here. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Twin of BIH-2509 (certified; the federal fine with the same words). Who: a cinema in Zenica that in the first week of October does not add the 1 % to its tickets. The cantonal item fines not charging amounts that a decision of the Government of the Federation set in accordance with čl. 95 of 36/99. That article has not applied since 52/22 began to apply, and čl. 33 of 52/22 sets the amounts itself and provides for no decision, so no amount charged today is of that kind. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the element cannot be read out against the accused. The duty to pay in of čl. 113 st. 1 has the same words and loses its cases too; the federal duty of čl. 33 st. 2 stays. Doubts: (1) the words may be read as naming the amounts of the federal law in force, as in BIH-2509; (2) a decision of the Government adopted under čl. 95 before 52/22 might be held to go on; what čl. 95 said is not in corpus/; (3) part of the defect is a stale reference, but it stands in an element of an offence, not in a pointer. The federal law fines the same conduct of a legal person with 10.000 to 15.000 KM (čl. 44 st. 1); two bodies, two offences (BIH-0887), no pair here. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4339.defect : DeadRule), for omissions in a 'Dječija nedjelja' from 2023 on; 52/22 applies since October 2022 (čl. 50), and before that the item had cases if the Government had made its decision. It rests on the reading of BIH-2509: the amount must be one that a decision of the Government set and that čl. 95 lets it set. The item would have cases if the words are a slip for the amounts of the federal law in force (live_if_slip), or if a decision made under čl. 95 still set the amounts (live_if_old_decision_survives); its basis no longer applies, and 52/22 čl. 33 sets the amounts itself. That such decisions were meant to exist is shown by 36/99 čl. 99, which has the same words. Cantonal čl. 111 st. 2 and 113 st. 1, which the item also cites, set no amount and let nobody set one.",
     "found_in": "MH-3284",
     "found_at": "2027-01-02",
     "defect": {
       "rule_norm": 1,
       "condition": "novčane iznose utvrđene odlukom Vlade Federacije BiH u skladu sa članom 95. Federalnog zakona",
       "why_unsatisfiable": "čl. 95 of 36/99 has not applied since 52/22 began to apply (52/22 čl. 49), and 52/22 čl. 33 st. 1 fixes the amounts itself and leaves the Government nothing to decide, so no amount due today can be one set by a decision of the Government in accordance with čl. 95"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4339",
+      "theorem": "BihLaw.Findings.Bih4339.defect"
     }
   },
   {
@@ -239811,9 +239877,13 @@
         "quote": "smatra se prednost pod jednakim uvjetima u okviru boračke kategorije kojoj pripada lice iz člana 2. ovog Zakona (demobilizirani borci, ratni vojni invalidi, članovi porodice poginulog, umrlog ili nestalog borca)."
       }
     ],
-    "explanation": "Addressee: the canton's Ministry, which grants the aid. Witness: one grant is left, and two persons meet all other conditions: a war invalid of 40 % and a demobilised veteran with a war honour and no disability. Čl. 24 ranks the holder of the honour third (tač. c) and the invalid fourth (tač. d), so the holder gets it. The federal veterans law orders housing aid 'po pravu prvenstva' and names the other war invalids as its fourth group; the honours law gives the holder priority only among those of the same category, here the demobilised veterans, whom čl. 29 does not name. So federal law puts the invalid first. Priority: two legal orders, no clause. Doubts: (1) čl. 29 st. 2 does not say that persons it does not name come after those it names; that is an inference from 'po pravu prvenstva'; (2) čl. 4 of the honours law leaves the rights of čl. 3 to cantonal rules, which might be read to include their rank, though čl. 3 st. 2 itself defines it. A holder of an honour who is also an invalid of 70 % or more, and two war invalids, raise no conflict. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+    "explanation": "Proved once in Lean (MH-3750, BihLaw.Findings.Bih4345.conflict : GenuineConflict), on the reading that the federal order covers the housing aid of all veterans and that whoever it does not name comes after those it names. That is an inference from 'po pravu prvenstva': the article has no group for the others and no word on them. If it orders only the groups it names, nothing collides (no_collision_if_silent). For that second reading speak čl. 4 of the honours law and čl. 32 and 34 of the law on demobilised veterans (54/19), which leave the housing of these persons to cantonal rules and criteria; against it speaks čl. 3 st. 2 of the honours law, which itself confines the priority to the holder's own category, and that a right of precedence says little if others can be put before those who have it. No clause decides. The canton's rulebook on housing (12/25) čl. 2 repeats the cantonal order and adds nothing to the question. Two war invalids, with or without an honour, never collide (no_collision_between_invalids). BIH-4486 is the same pair in Zapadnohercegovački kanton and should get the same answer. As recorded when found: Addressee: the canton's Ministry, which grants the aid. Witness: one grant is left, and two persons meet all other conditions: a war invalid of 40 % and a demobilised veteran with a war honour and no disability. Čl. 24 ranks the holder of the honour third (tač. c) and the invalid fourth (tač. d), so the holder gets it. The federal veterans law orders housing aid 'po pravu prvenstva' and names the other war invalids as its fourth group; the honours law gives the holder priority only among those of the same category, here the demobilised veterans, whom čl. 29 does not name. So federal law puts the invalid first. Priority: two legal orders, no clause. Doubts: (1) čl. 29 st. 2 does not say that persons it does not name come after those it names; that is an inference from 'po pravu prvenstva'; (2) čl. 4 of the honours law leaves the rights of čl. 3 to cantonal rules, which might be read to include their rank, though čl. 3 st. 2 itself defines it. A holder of an honour who is also an invalid of 70 % or more, and two war invalids, raise no conflict. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4345",
+      "theorem": "BihLaw.Findings.Bih4345.conflict"
+    }
   },
   {
     "id": "BIH-4346",
@@ -239860,16 +239930,20 @@
         "quote": "ima pravo na: mjesečni novčani dodatak"
       }
     ],
-    "explanation": "Addressee: the municipal service that rules on the end of the allowance (čl. 39b st. 1, 39c st. 3). Witness: an unemployed demobilised veteran of 54 receives the cantonal allowance and has a small other income below the limit; the supplement for a war honour is then granted, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, as the supplement is a monthly benefit under federal rules; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 39a st. 1 d). The cantonal counterpart of BIH-2819. Priority: here the two laws belong to different legal orders, so the later date of the cantonal law does not settle the pair as it may in BIH-2819. Doubt: 'ne utječe na … prava' might be read as leaving the means test of another law alone; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
+    "explanation": "Proved once in Lean (MH-3750, BihLaw.Findings.Bih4346.conflict : GenuineConflict), on the reading that 'ne utječe' means: the other right is had as it would be without the supplement. It collides whatever the lowest pension is (collides_whatever_the_limit), and also on entry, where čl. 39a st. 1 d counts every monthly income (conflict_on_entry). Three readings remove the collision or settle it, and no clause decides them: (1) the supplement is only no bar as such and an income test may count it (no_collision_if_only_no_bar); (2) the supplement, a 'dodatak', is no 'mjesečna naknada' of čl. 39c st. 1 b, since the honours law keeps the two words apart in čl. 5 st. 1 (no_collision_if_supplement_is_no_naknada); this touches the end of the allowance only, not the entry; (3) čl. 20 of the law on demobilised veterans (54/19), which has the cantons lay down the conditions of this allowance for those under 57, lets the canton count the supplement (settled_if_conditions_are_cantonal). BIH-2819 was settled for the later federal law; that is a rule within one legal order and does not reach this pair. BIH-4302, 4405, 4406 and 4485 turn on the same words and should get the same answer. As recorded when found: Addressee: the municipal service that rules on the end of the allowance (čl. 39b st. 1, 39c st. 3). Witness: an unemployed demobilised veteran of 54 receives the cantonal allowance and has a small other income below the limit; the supplement for a war honour is then granted, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, as the supplement is a monthly benefit under federal rules; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 39a st. 1 d). The cantonal counterpart of BIH-2819. Priority: here the two laws belong to different legal orders, so the later date of the cantonal law does not settle the pair as it may in BIH-2819. Doubt: 'ne utječe na … prava' might be read as leaving the means test of another law alone; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4346",
+      "theorem": "BihLaw.Findings.Bih4346.conflict"
+    }
   },
   {
     "id": "BIH-4347",
     "title": "Notice on priority without waiting in hospitals, courts and offices, Hercegovačko-neretvanski kanton: for 'heavier' war invalids and parents of the fallen (Zakon o dopunskim pravima branilaca čl. 36) vs for war invalids and the families of the fallen (FBiH veterans law čl. 27 st. 5)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -239893,7 +239967,12 @@
     ],
     "explanation": "Both laws order the competent bodies to have a notice put up in the same places and lay down what it says, in the same words but for the persons: the cantonal one names only 'teži' war invalids and the parents, the federal one every war invalid and the whole family. Witness: the notice in a health centre in Mostar, and a war invalid of 20 % or a widow of a fallen soldier at its counter. With the cantonal text they have no priority, with the federal one they have. Priority: two legal orders, no clause. Main doubt: if the cantonal text only names a minimum, a notice with the federal wording honours both and nothing collides; the conflict rests on reading each text as the whole content of the notice. 'Teži' is not defined in the law. Text: the cantonal law of 6/18 with 4/21, 7/22 and 11/23 applied in the corpus, no official consolidated text. Found in MH-3294 (documentation/leads/mh-3294-hnk-veterans-law.md).",
     "found_in": "MH-3294",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4347",
+      "theorem": "BihLaw.Findings.Bih4347.not_genuine"
+    },
+    "rejected_reason": "No collision, proved in Lean (MH-3750): BihLaw.Findings.Bih4347.not_genuine. Each law says what the notice must tell, and one notice can do both: heavier war invalids are war invalids, and the parents belong to the family of a fallen soldier (FBiH veterans law čl. 17 st. 1 tač. 3), so a notice with the federal wording also tells what čl. 36 of the cantonal law asks for. Čl. 36 has no 'samo' and does not say that the others wait, and čl. 2 of the cantonal law calls its rights a 'dopuna i nadogradnja osnovnih prava'. This is an inference, no clause says that the list is open; if the notice might name nobody else, the two would collide (conflict_if_exhaustive). What is left: a notice with the cantonal wording alone would not meet the federal law, a matter of carrying out that law and no conflict of norms."
   },
   {
     "id": "BIH-4348",
@@ -240302,7 +240381,7 @@
   },
   {
     "id": "BIH-4357",
-    "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1) vs by the institution the federal minister names (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21)",
+    "title": "Degree of bodily damage of a civilian victim of war in Srednjobosanski kanton, decided in September 2024 (before the rulebook's amendment 7/25) where the findings differ: found by the commission for war invalids or civilian victims (SBK Zakon o socijalnoj zaštiti čl. 132 st. 1, 168 st. 3) vs by the federal Institut za medicinsko vještačenje (FBiH Zakon o zaštiti civilnih žrtava rata čl. 21 with the rulebook 27/24 čl. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "severity": "medium",
@@ -240333,12 +240412,25 @@
         "article": "čl. 21",
         "url": "https://api.fmrsp.gov.ba/files/79b85d55-7aca-4617-8278-d57aac8a6ebc",
         "quote": "utvrđuju se na osnovu nalaza i mišljenja nadležne institucije iz područja medicine i medicinskog vještačenja, određene propisom federalnog ministra rada i socijalne politike"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "bylaw",
+        "act": "Pravilnik o ocjenjivanju oštećenja organizma civilnih žrtava rata i nesposobnosti za privređivanje članova porodice civilnih žrtava rata",
+        "gazette": "Službene novine Federacije BiH 27/24, 53/24 (7/25 not included)",
+        "url": "https://api.fmrsp.gov.ba/files/632b2259-b29f-411d-bc55-87d0d8630559",
+        "article": "čl. 2",
+        "quote": "donosi Institut za medicinsko vještačenje zdravstvenog stanja (u daljnjem tekstu: Institut)."
       }
     ],
-    "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the centre that decides on the personal benefit, the care supplement or the orthopaedic supplement and needs a medical finding. The cantonal law bases the decision on the finding of a commission, which for civilian victims the centre itself and the cantonal Ministry set up; the federal law on that of the institution named by the federal minister. A decision can rest on one finding only. The same shape as BIH-2594 (Kanton Sarajevo), whose record reads the minister's bylaw. Doubt: both findings could be obtained, and then the clash appears only when they differ. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4357.conflict). The proof rests on čl. 21 of the law: the finding of the institution the minister has named. Whom he named is a fact of the case, taken from the rulebook 27/24 with 53/24 for a decision of 20 September 2024; its amendment 7/25 (31. 1. 2025) was not found, so later decisions are open (conflict_whenever_named_is_no_commission says when they collide). The collision needs findings that differ (in the witness 50 % and 60 %); with equal findings both laws are honoured (both_honoured_if_findings_agree). The main doubt: čl. 132 also accepts the commission for war invalids. The FBiH veterans' law čl. 47 st. 8 lets a medical institution be engaged for the work of that commission, and the Institut works in that field. Where it has been engaged, and if it then counts as the 'komisija' of čl. 132, its finding honours both laws (no_collision_if_institute_does_war_invalids). Whether it is engaged in this canton was not established; the witness assumes it is not. The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4357",
+      "theorem": "BihLaw.Findings.Bih4357.conflict"
+    }
   },
   {
     "id": "BIH-4358",
@@ -240366,10 +240458,14 @@
         "quote": "Dospjeli, a neisplaćeni iznosi novčanih primanja utvrđenih na osnovu ovog zakona za civilne žrtve rata, čine dio ostavinske mase i isplaćuju se u skladu sa odlukom koja je donesena u ostavinskom postupku."
       }
     ],
-    "explanation": "Who: the body that holds two months of benefit due to a victim who died, leaving a sister in the household and a son living elsewhere, who is the heir. The cantonal law pays the sister; the federal law puts the sum in the estate and pays whoever the probate decision names, here the son. The same sum cannot go to both. Where the members of the household are the only heirs and take equal parts nothing collides, apart from the need to wait for the probate decision. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the body that holds two months of benefit due to a victim who died, leaving a sister in the household and a son living elsewhere, who is the heir. The cantonal law pays the sister; the federal law puts the sum in the estate and pays whoever the probate decision names, here the son. The same sum cannot go to both. Where the members of the household are the only heirs and take equal parts nothing collides, apart from the need to wait for the probate decision. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4358.conflict), with another witness: the household member is the mother, a member of the family under čl. 6 st. 1 and st. 2 alike (a sister is one only under st. 1), and the only heir by the probate decision is a daughter who lives elsewhere (FBiH Zakon o nasljeđivanju čl. 10 st. 1, 12 st. 1). The laws collide whenever the decision gives something to a person outside the household (clash_of_outsider), and not where it gives all to its members (no_collision_if_household_inherits). 'Isplaćuju se članovima porodice' is read as naming whose the money is, an inference: if the household only collected it for the estate, nothing would collide (no_collision_if_collected_for_estate). Twin of BIH-4460 (West Herzegovina Canton, certified). The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4358",
+      "theorem": "BihLaw.Findings.Bih4358.conflict"
+    }
   },
   {
     "id": "BIH-4359",
@@ -240453,7 +240549,7 @@
   },
   {
     "id": "BIH-4361",
-    "title": "Cost of the medical commission for a person who applies as a civilian victim of war in Srednjobosanski kanton: the applicant pays 30 % (SBK Zakon o socijalnoj zaštiti čl. 172 st. 1) vs the body that conducts the procedure bears the costs (FBiH Zakon o zaštiti civilnih žrtava rata čl. 42 st. 1)",
+    "title": "Cost of the medical commission for a person whose first request as a civilian victim of war is refused, Srednjobosanski kanton: the applicant pays 30 % (SBK Zakon o socijalnoj zaštiti čl. 172 st. 1) vs the body that conducts the procedure bears the costs (FBiH Zakon o zaštiti civilnih žrtava rata čl. 42 st. 1)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "severity": "medium",
@@ -240486,10 +240582,14 @@
         "quote": "Troškovi postupka za ostvarivanje prava po ovom zakonu padaju na teret organa koji vodi postupak."
       }
     ],
-    "explanation": "Who: a person examined for a first claim to the status whose claim is refused. Under the cantonal law the person pays 30 % of the commission's fee and does not get it back; under the federal law the costs of the procedure fall on the body. The federal exception (čl. 42 st. 2) is a new claim because of a change in health, where the applicant pays all and is refunded after success; outside it the pair stands. Even a successful applicant must advance the money in the canton. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: a person examined for a first claim to the status whose claim is refused. Under the cantonal law the person pays 30 % of the commission's fee and does not get it back; under the federal law the costs of the procedure fall on the body. The federal exception (čl. 42 st. 2) is a new claim because of a change in health, where the applicant pays all and is refunded after success; outside it the pair stands. Even a successful applicant must advance the money in the canton. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4361.conflict). Witness: a first request decided in September 2024, damage of 10 %, refused under both laws. Corrected: a successful applicant gets the money back, and čl. 42 st. 1 says who bears the costs in the end, so the advance alone does not collide (no_collision_if_granted); it would only if the federal law barred the advance too (conflict_if_advance_barred). The commission's fee is read as a cost of the procedure, since the administrative procedure law čl. 111 st. 1 counts the outlays for experts among them and the law on the Institut čl. 11 st. 2 puts the first-instance examination on the cantonal ministries; if it were none, nothing would collide (no_collision_if_fee_is_no_cost). Čl. 172 ties the contribution to the status 'prema članu 103. Zakona', the canton's own definition: one more argument for the separate reading. The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4361",
+      "theorem": "BihLaw.Findings.Bih4361.conflict"
+    }
   },
   {
     "id": "BIH-4362",
@@ -240518,9 +240618,14 @@
       }
     ],
     "explanation": "Who: the cantonal Government planning the personal, care, orthopaedic and family benefits of civilian victims. The cantonal law charges all of them to the cantonal budget, the federal law 30 %. One benefit cannot be borne wholly by the canton and 70 % by the Federation. Doubt: SBK čl. 161 lists among the sources 'drugi izvori u skladu s propisima Kantona i Federacije', so the federal share can be taken as money passing through the cantonal budget (60/23 čl. 46 st. 2 sends it to the cantonal body); then čl. 162 names the paying budget and both can be kept. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
-    "status": "candidate",
+    "status": "rejected",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "No collision, proved in Lean (MH-3774): BihLaw.Findings.Bih4362.not_genuine. The cantonal law itself lists among the funds for the protection of civilian victims those 'iz drugih izvora u skladu s propisima Kantona i Federacije' (čl. 161). 60/23 čl. 11 st. 2 is such a rule, and the 70 % from the federal budget such a source. Čl. 162 st. 1 has the forms of protection financed from the cantonal budget 'u skladu s ovim zakonom', so together with čl. 161, and has no 'samo' or 'isključivo'; čl. 163 st. 1 lets the municipal budget finance wider forms of the same protection. So the canton bears what no such rule puts on another source, here 30 %, and one financing plan honours both laws (no_collision). This is an inference, no clause 'osim ako': čl. 162 st. 1 read alone, with the whole on the canton, would collide (conflict_if_read_alone). If it names only the budget through which the money is paid, nothing collides either (no_collision_if_paid_through; 60/23 čl. 46 st. 2 sends the federal part to the cantonal body).",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4362",
+      "theorem": "BihLaw.Findings.Bih4362.not_genuine"
+    }
   },
   {
     "id": "BIH-4363",
@@ -240548,10 +240653,14 @@
         "quote": "Isplate novčanih naknada po ovom zakonu za civilne žrtve rata vrši nadležni kantonalni organ uprave."
       }
     ],
-    "explanation": "Who: the cantonal Ministry and the centres, for one monthly payment. Each law names one payer, and a benefit is paid once. The centre is an institution founded by a municipality (SBK čl. 163), not a cantonal administrative body. Doubt: the canton could pay through the centre as its technical agent (SBK čl. 162 st. 1 'obavljaju se preko centra'), which would keep the spirit of both. Low: the victim gets the same money. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+    "explanation": "Who: the cantonal Ministry and the centres, for one monthly payment. Each law names one payer, and a benefit is paid once. The centre is an institution founded by a municipality (SBK čl. 163), not a cantonal administrative body. Doubt: the canton could pay through the centre as its technical agent (SBK čl. 162 st. 1 'obavljaju se preko centra'), which would keep the spirit of both. Low: the victim gets the same money. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands. Proved once in MH-3774 (Bih4363.conflict). Witness: the personal benefit for March 2024. The two bodies are not one: 60/23 čl. 12 st. 6 calls the centre a 'nadležni općinski organ' and has the cantonal body decide on appeals against it (čl. 38). 'Obavlja' and 'vrši isplate' are read as making the payment to the beneficiary, since both laws use 'doznačiti' for sending the money (cantonal čl. 169 st. 1, 60/23 čl. 46 st. 2). An inference: if the federal law only asked that the cantonal body provide the money, or let it pay by the hand of the centre, both would be honoured (no_collision_if_funding_enough). Twin of BIH-4459 (West Herzegovina Canton, certified). The proof takes the cantonal benefit as the one the federal law gives: čl. 1 'bliže' regulates the basic rights of civilian victims, the names and grounds are the same (čl. 107; 60/23 čl. 11 st. 1), the same centre decides, and 60/23 čl. 4 and 56 have the cantons widen and align 'prava utvrđenih ovim zakonom'. Against it: 60/23 čl. 11 st. 2 has its benefits exercised 'po ovom zakonu', and cantonal čl. 122 st. 1 gives no right to whoever meets the conditions under other rules. No clause decides; if the cantonal law spoke only of benefits of the canton's own, nothing would collide (no_collision_if_separate). BIH-4349, 4354 to 4356 and 4364 turn on the same question and were left candidates after the cross-check (MH-3962).",
     "status": "candidate",
     "found_in": "MH-3290",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4363",
+      "theorem": "BihLaw.Findings.Bih4363.conflict"
+    }
   },
   {
     "id": "BIH-4364",
@@ -242168,11 +242277,33 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Tuzlanskog kantona 18/23 – drugi prečišćeni tekst, 7/24",
+        "article": "čl. 90",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2023/Slu%C5%BEbenenovineTKBR.18-20223.pdf",
+        "quote": "primjenjuju se odredbe Zakona o upravnom postupku („Službene novine Federacije Bosne i Hercegovine“, br. 2/98, 48/99 i 61/22), ako ovim zakonom nije drukčije određeno."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Zakon o prebivalištu i boravištu državljana Bosne i Hercegovine",
+        "gazette": "Službeni glasnik BiH 32/01, 56/08, 58/15",
+        "article": "čl. 11 st. 3",
+        "url": "https://www.iddeea.gov.ba/wp-content/uploads/WEB/ZAKONODAVSTVO/ZAKONI/3/zakon_o_prebivalistu_i_boravistu_drzavljana_bosne_i_hercegovine_32_01_bos.pdf",
+        "quote": "Svaki nadležni organ putem elektronske obrade podataka vodi i održava lokalnu evidenciju o prebivalištu i boravištu državljana"
       }
     ],
-    "explanation": "Who: the centre for social work and a person who asks for the permanent allowance without a certificate of residence or of unemployment, both facts on which public bodies keep official records. Under čl. 92 st. 2 the person must attach all the documents the right needs, and the centre has to ask for what is missing; under ZUP čl. 158 st. 4 the centre may not require the party to obtain such certificates and gets the data itself. Shape of BIH-2315. Only a special federal law may depart from ZUP (čl. 2), and this is a cantonal one. Doubts: (1) the duty binds the party in words; that the centre must require the documents is an inference. (2) 'neophodno potrebnu' may be read as leaving out what the centre must obtain itself; then nothing collides. (3) Where the party already holds the document, attaching it is no 'pribavljanje'; the witness holds none. The same question for the veterans' law of the canton is a separate finding of this issue. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: a centre for social work and a person who asks for the permanent allowance without a certificate of residence and has none at hand. The aid is claimed where the person has had residence or stay for the last six months (čl. 6 st. 2), and the cantonal ministry of the interior keeps that on a record set up by law (state law on residence čl. 5 st. 1, 11 st. 3; ZUP čl. 169 st. 4). Under čl. 92 st. 2 the person must attach all the documents the right needs, so the centre has to ask for what is missing; under ZUP čl. 158 st. 4 the centre may not require the party to obtain such a certificate and gets the data itself (also čl. 14, 134 st. 3, 135 st. 2). Formalized and proved in MH-3753 (BihLaw.Findings.Bih4392.conflict : GenuineConflict), in the shape of BIH-2315 (certified) and BIH-4036. Doubts: (1) the duty binds the party in words ('dužni su'); that the centre must require the document is an inference from that duty and from ZUP čl. 67 st. 1 on an incomplete request. The cantonal law has no clause by which the centre obtains a document. If the document may come from anyone, nothing collides (apart_if_anyone_may_supply). (2) 'neophodno potrebnu', read with čl. 90 (ZUP applies), may leave out what the centre must obtain itself; then nothing collides (apart_if_recorded_facts_left_to_zup). No words decide this, and it is the main doubt. Outside the conflict: a party who holds the document (apart_if_held), a fact on no official record (apart_without_record), and a fact that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). Čl. 90 applies ZUP only 'ako ovim zakonom nije drukčije određeno': that is the canton's own claim to depart, and it does not make the cantonal law give way. The same question for the canton's veterans' law is BIH-4400. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position. Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4392",
+      "theorem": "BihLaw.Findings.Bih4392.conflict"
+    }
   },
   {
     "id": "BIH-4393",
@@ -242210,9 +242341,13 @@
         "quote": "ukida, odnosno poništava i vraća prvostepeno rješenje na ponovno odlučivanje, ako rješenje nije u skladu sa zakonom"
       }
     ],
-    "explanation": "Who: the Ministry reviewing a first-instance decision that granted the permanent allowance to a household above the income limit. The decision is contrary to the law. Under čl. 94 it is void and is declared so; under čl. 100 st. 2 the Ministry 'ukida, odnosno poništava' it and sends it back. The outcomes differ: revoking leaves the effects already produced, a void decision has none; and a declaration of voidness ends the matter while the review returns it. Main doubt: the two may be different proceedings (one under ZUP, one the review), of which the review runs first; but both are ordered for the same decision without a choice. Čl. 100 is also the special rule for the review; on that reading it governs there and čl. 94 elsewhere, and the pair is ordered. Whether every breach of the substantive law can make a decision void at all, against the closed list of grounds in ZUP, is another question, not claimed here. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
+    "explanation": "Who: the Ministry reviewing a first-instance decision that granted the permanent allowance to a household above the income limit of čl. 13. The decision is contrary to the law. Under čl. 94 it is void and is declared so; under čl. 100 st. 2 the Ministry 'ukida, odnosno poništava' it and sends it back for a new decision. One decision cannot be both declared void and sent back as annulled or revoked. Revoking also leaves the effects already produced, which a declaration of voidness undoes (ZUP čl. 266 st. 1, 2). Formalized and proved in MH-3753 (BihLaw.Findings.Bih4393.conflict : GenuineConflict). Čl. 94 covers every decision that grants a right contrary to this law, whoever made it and wherever it comes up; čl. 100 covers only first-instance decisions in the review, but every breach of a law, also of ZUP. So the conditions cross, and within one act no rule orders them. Three other readings remove the conflict, and no words decide between them: (1) compared for the breach of this law alone, čl. 100 is the narrower rule and prevails (settled_if_compared_by_breach); (2) čl. 94 st. 2 leaves the declaration to a proceeding of its own under ZUP, which the competent body 'može' open at any time (čl. 265 st. 1, 3), while the review follows čl. 100 (apart_if_separate_proceedings); čl. 94 then keeps all cases outside the review; (3) an annulment undoes the same effects (čl. 266 st. 1) and is enough for čl. 94 (apart_if_annulment_suffices). That a cantonal law may make every breach of it a ground of voidness is not questioned here; ZUP čl. 264 item 5 takes in grounds laid down 'po nekoj izričitoj zakonskoj odredbi'. Because of these readings the finding stays a candidate. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position. Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4393",
+      "theorem": "BihLaw.Findings.Bih4393.conflict"
+    }
   },
   {
     "id": "BIH-4394",
@@ -242311,11 +242446,24 @@
         "article": "čl. 46",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
         "quote": "Влада Кантона ће посебним прописом утврдити услове, ограничења, критерије, висину накнаде и начин остваривања права из члана 44. овог закона."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 1 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Nadležna tijela kantona mogu donositi dopunska pravila upravnog postupka, koja moraju biti sukladna ovom zakonu."
       }
     ],
-    "explanation": "Who: the Government of the canton when it writes a regulation under the law, and the municipal service that applies it. Čl. 55 applies the administrative procedure act only so far as the law 'или прописом донесеним на основу овог закона' does not provide otherwise. Witness: a Government regulation under čl. 46 lays down that requests for the subsistence allowance are decided without hearing the party on facts it disputes. Čl. 55 lets that rule displace the act; ZUP čl. 2 lets single questions be regulated differently only by a special federal law. Main doubt: čl. 55 may be read as allowing only rules that fill in what ZUP leaves open; its word 'другачије' means a different rule. Second doubt: the collision lies in the power; an actual regulation that departs from ZUP was not looked for. Priority: ZUP čl. 2 denies the power in words, but no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: the Government of the canton when it writes a regulation under the law, and the municipal service that applies it. Čl. 55 applies the administrative procedure act (ZUP) only so far as the law 'или прописом донесеним на основу овог закона' does not provide otherwise. Witness: a Government regulation on the subsistence allowance (čl. 46) lays down that requests are decided without hearing the party on facts it disputes, which ZUP čl. 8 allows only where a law does. Čl. 55 lets that rule displace the act; ZUP čl. 2 lets single questions be regulated differently only by a special federal law, and čl. 1 st. 2 lets the cantons' bodies make only supplementary rules that conform to it. Formalized and proved in MH-3753 (BihLaw.Findings.Bih4395.conflict : GenuineConflict). Main doubt: čl. 55 is in form a rule on when ZUP applies, and that it permits a different rule is an inference from 'другачије' and from the effect it gives to such a rule. If it only lets regulations fill in what ZUP leaves open, nothing collides (apart_if_only_supplements). No words decide, so the finding stays a candidate. Second doubt: the collision lies in the power; no regulation under the law is in the corpus, so no actual departure is claimed. What the cantonal law itself provides differently is not part of this finding. A question ZUP does not regulate is outside it (apart_if_zup_silent). Priority: ZUP čl. 2 denies the power in words, but no clause settles the pair across legal orders. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4395",
+      "theorem": "BihLaw.Findings.Bih4395.conflict"
+    }
   },
   {
     "id": "BIH-4396",
@@ -242642,11 +242790,33 @@
         "article": "čl. 53 st. 2",
         "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
         "quote": "Службену евиденцију о корисницима права по овом закону води надлежна градска, односно општинска служба."
+      },
+      {
+        "jurisdiction": "canton:Tuzlanski",
+        "rank": "law",
+        "act": "Закон о допунским правима бранилаца и чланова њихових породица",
+        "gazette": "Službene novine Tuzlanskog kantona 8/26 – treći prečišćeni tekst",
+        "article": "čl. 55",
+        "url": "https://skupstinatk.gov.ba/Dokumenti/sl_novine/2026/Sluzbene_novine_TK_BR_8-2026.pdf",
+        "quote": "У поступку за остваривање права према овом закону примјењују се одредбе Закона о управном поступку, уколико овим законом или прописом донесеним на основу овог закона није другачије одређено."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o pravima branilaca i članova njihovih porodica",
+        "gazette": "Službene novine Federacije BiH 33/04, 56/05, 70/07, 9/10, 90/17, 29/22, 60/24, 6/26",
+        "article": "čl. 40 st. 1",
+        "url": "https://web.archive.org/web/20240714092316id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/1.osnovni-tekst-Zakon-o-pravima-branilaca-i-cl.nj_.porodica-Sl.novine-FBiH-broj-33-iz-2004.pdf",
+        "quote": "Prvostepeni organ vodi kompletnu evidenciju o korisnicima i izvršenim isplatama, prema ovom Zakonu"
       }
     ],
-    "explanation": "Who: the municipal service that decides on a supplementary right, and a war invalid who no longer has the decision on the status. The status stands in official records: the service itself keeps those of the beneficiaries under this law (čl. 53 st. 2). Čl. 52 has the party prove the status by a decision or certificate, so the service has to ask for it; ZUP čl. 158 st. 4 forbids requiring the party to obtain it and has the service get the data itself. Shape of BIH-2315. Only a special federal law may depart from ZUP (čl. 2). Doubts: (1) čl. 52 may regulate only what counts as proof, leaving open who obtains it; then nothing collides. (2) A party who holds the document need not obtain it; the witness holds none. (3) Čl. 55 of the cantonal law applies ZUP only so far as the law does not provide otherwise; that a cantonal law may do so is denied by ZUP čl. 2. Proof attached to a job application (čl. 14 st. 3) is not part of this: hiring is not read as an administrative proceeding. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition).",
+    "explanation": "Who: the municipal service that decides on a supplementary right, and a war invalid who draws the personal disability allowance and has lost the decision on the status. The status stands in official records: the first-instance body keeps those of the beneficiaries of the federal veterans' law (čl. 40 st. 1), and the service those of the beneficiaries under this law (čl. 53 st. 2). Čl. 52 has the party prove the status by a decision or certificate, so the service has to ask for it; ZUP čl. 158 st. 4 forbids requiring the party to obtain it and has the service get the data itself (also čl. 14, 134 st. 3, 135 st. 2). Formalized and proved in MH-3753 (BihLaw.Findings.Bih4400.conflict : GenuineConflict), in the shape of BIH-2315 (certified) and BIH-4392. Main doubt: čl. 52 may regulate only what counts as proof and leave open who brings it; then nothing collides (apart_if_anyone_may_supply). For that reading: its heading is 'Доказивање статуса' and it has no 'дужни су', unlike čl. 14 st. 3 of the same law and the rules in BIH-2315 and BIH-4392. Against it: the persons themselves 'свој статус доказују', and no clause has the service obtain the document. No words decide, so the finding stays a candidate. Second doubt: čl. 55 applies ZUP so far as the law does not provide otherwise. If čl. 52 is no such different rule for recorded facts, they stay with ZUP and nothing collides (apart_if_recorded_facts_left_to_zup); if it is, it is the canton's own claim to depart, which ZUP čl. 2 leaves to a special federal law. Outside the conflict: a party who holds the document (apart_if_held), a status on no official record (apart_without_record), and a status that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Proof attached to a job application (čl. 14 st. 3) is not part of this: hiring is not read as an administrative proceeding. Text of the cantonal law: the third consolidated text 8/26 (Cyrillic edition). Found in MH-3281 (documentation/leads/mh-3281-tuzla-social-veterans.md).",
     "found_in": "MH-3281",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4400",
+      "theorem": "BihLaw.Findings.Bih4400.conflict"
+    }
   },
   {
     "id": "BIH-4401",
@@ -242684,9 +242854,22 @@
         "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
         "article": "čl. 61 st. 2",
         "quote": "Ukoliko iznos pojedinačne naknade iz člana 59. ovog zakona, pomnožen sa brojem korisnika, bude zahtjevao veći iznos sredstava obezbjeđenih za te namjene u Budžetu Kantona, primjenjivaće se koeficijent za obračun."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o dopunskim pravima boraca – branitelja Bosne i Hercegovine",
+        "gazette": "Službene novine Kantona Sarajevo 31/22, 8/24, 13/25",
+        "url": "https://mbp.ks.gov.ba/sites/mbp.ks.gov.ba/files/2024-03/Zakon%20o%20dopunskim%20pravima%20boraca%20-%20branitelja%20BiH%2031%2022.pdf",
+        "article": "čl. 6 st. 2",
+        "quote": "Prava iz stava (1) ovog člana ostvaruju se u skladu sa raspoloživim budžetskim sredstvima."
       }
     ],
-    "explanation": "Who: the Government of the Canton, which decides the coefficient and the amount. Witness: last year 100 users of equal service were paid 100 KM a month each, and the budget line of 120,000 KM was used up; this year there are 120 such users and the line is the same. By čl. 59 st. 4 the amount may not be under 100 KM, which needs 144,000 KM; by čl. 61 st. 3 the total may not pass 120,000 KM, which leaves 83.33 KM. No amount does both. (The numbers are invented; the law fixes neither.) Priority: one act and one time of adoption, so rank and date give no order; each rule is written for the case that money is short, so neither is narrower. Doubts: (1) the Assembly can raise the budget line, and čl. 59 st. 4 may be read as addressed to it; but čl. 61 st. 3 binds the Government after the budget is adopted, and it has no power over the line. (2) čl. 59 st. 4 may be read of the amount before the coefficient ('iznos' of st. 1 and 2) and čl. 61 of the payment after it; the word 'umanjenja' speaks against it, since st. 1 to 3 provide only for adjustment and increase, and the coefficient of čl. 61 is the only lowering in the law. Compare BIH-2818 (the same question in the federal law, candidate) and BIH-2983 (rejected: there the floor was on the base and the coefficient on the payment). Čl. 47 st. 2 and čl. 55 st. 4 have a like floor but bind the amount only 'u skladu sa raspoloživim sredstvima', so they are not claimed. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+    "explanation": "Who: the Government of the Canton, which decides the coefficient and the amount of the subsistence allowance (novčana egzistencijalna naknada). Witness: last year 100 users of equal service were paid 100 KM a month each, and the budget line of 120,000 KM was used up; this year there are 120 such users and the line is the same. By čl. 59 st. 4 the lowered amount may not be under 100 KM, which needs 144,000 KM; by čl. 61 st. 3 the total may not pass 120,000 KM, which leaves 83.33 KM. No amount does both. (The numbers are invented; the law fixes neither.) Where the line still pays last year's amount to all, both are kept (both_met_if_last_year_affordable). Formalized and proved once in MH-3755 (BihLaw.Findings.Bih4401.conflict, GenuineConflict). Both rules have one condition: an amount is lowered only by the coefficient of čl. 61, since čl. 59 st. 3 speaks of a higher amount and the adjustment follows that of pensions, which are not adjusted where the result would be negative (FBiH Zakon o penzijskom i invalidskom osiguranju čl. 79 st. 3). 13/25 wrote čl. 59 st. 4 in place of a floor for negative movement of prices and GDP (8/24). Priority: one act, the same conditions, so no rule gives an order. This differs from BIH-2818 and BIH-2983 (rejected), where the floor is on the adjusted amount or base and the coefficient on the payment; here it is on the lowered amount itself. Doubts, each proved as a control: (1) čl. 6 st. 2 has all rights of the law, this naknada among them (item cc), realised within the available budget funds. If that is a clause on priority, the budget line prevails (settled_if_within_funds), and the floor only stops the Government from lowering more than it must (floor_useful_within_funds). For it: čl. 47 st. 2 and čl. 55 st. 4 have the same floor beside these words. Against it: čl. 59 does not repeat them, and the floor is the later text. No words decide. (2) Čl. 59 st. 4 read of the amount before the coefficient: nothing collides (no_collision_if_before_coefficient); the word 'umanjenja' speaks against it. (3) If amounts were also lowered in other cases, the budget rule would be the narrower one (settled_if_lowered_otherwise_too); if čl. 61 st. 3 were compared for every year, the floor would be (settled_if_cap_every_year). The Assembly can raise the budget line, but čl. 61 st. 3 binds the Government after the budget is adopted, and it has no power over the line. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4401",
+      "theorem": "BihLaw.Findings.Bih4401.conflict"
+    }
   },
   {
     "id": "BIH-4402",
@@ -242864,7 +243047,11 @@
         "quote": "prvostepeni organ će po službenoj dužnosti na osnovu prijave korisnika ili saznanja na drugi način o razlozima za prestanak prava, donijeti rješenje o prestanku prava"
       }
     ],
-    "explanation": "Who: the municipal service that decides on the subsistence allowance and on its end. Witness: an unemployed demobilised veteran of 55 lets a room for a rent below the limit and still has the allowance for care by another person by a decision under the federal social protection law; rent and care allowance together pass 50 % of the lowest pension. By čl. 57 st. 4 the care allowance is not income, so the right is granted; by čl. 60 st. 2 item b it ends, because the veteran has a monthly benefit under a federal rule and the income from these sources is over the limit, and st. 7 has the service decide that of its own motion. Priority: one act, so rank gives no order; neither rule is narrower, since čl. 57 st. 4 covers also those who have no right yet and čl. 60 also other benefits. Doubts: (1) čl. 57 st. 4 speaks of income 'u smislu stava (2) ovog člana', that is on entry; then the right is granted and must be ended on the same facts. (2) A court may read 'mjesečne prihode' in čl. 60 as the income of čl. 57, and nothing collides. (3) The law named in čl. 57 st. 4 gives this allowance now to persons over 65, and the veterans here are under 57; the witness has it from before the change, and how many such decisions are still in force is not known. For others the federal law on persons with disabilities (13/25) governs, which čl. 57 st. 4 does not name. The amount of the lowest pension is not in the corpus, so the witness is stated by its income, not in KM. The federal law has the same pair: BIH-4284. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+    "explanation": "Who: the municipal service that decides on the subsistence allowance and on its end. Witness: an unemployed demobilised veteran of 55 lets a room for a rent below the limit and still has the allowance for care by another person by a decision under the federal social protection law; rent and care allowance together pass 50 % of the lowest pension. By čl. 57 st. 4 the care allowance is not income, so the right stands; by čl. 60 st. 2 item b it ends, because the veteran has a monthly benefit under a federal rule and the income from these sources is over the limit, and st. 7 has the service decide that of its own motion. Formalized and proved once in MH-3755 (BihLaw.Findings.Bih4404.conflict, GenuineConflict), alike with BIH-4284, the same pair in the federal law. Priority: one act and no clause. The conditions cross: čl. 57 st. 4 also serves veterans with income from a source čl. 60 does not list, and čl. 60 also reaches widows, whom čl. 57 st. 4 does not name, and recipients without a care allowance. Readings the words leave open, each proved as a control: (1) 'u smislu stava (2) ovog člana' may confine the exception to the entry. The two still meet in the first month of the right (conflict_if_entry_only), unless čl. 60 wants a change after the recognition, as 'nastanka promjene' in its st. 7 may suggest (no_collision_if_end_needs_change); then the same income has two results (same_income_two_results). (2) 'Mjesečne prihode' in čl. 60 may be the income of čl. 57, and nothing collides (no_collision_if_one_income). For it: čl. 73 st. 1, by which rights are used while their conditions last, and the Ministry's instruction on this allowance (33/22, 12/24), whose čl. 3 st. 7 leaves the care allowance out of the income without naming a paragraph and whose čl. 7 st. 1 ends the right when the 'dozvoljene mjesečne prihode' are passed; a bylaw does not settle what the law says. Against it: 8/24 wrote the exception into čl. 57 only, though it also changed čl. 60. (3) Compared only on the cases both reach, čl. 57 st. 4 is the narrower rule and prevails (settled_if_shared_cases_alone); it keeps other cases (exception_keeps_other_cases). No words decide between the readings. The federal law gives this allowance now to persons over 65 and to those who had it before that age (36/99 čl. 26 st. 1, 2); the veterans here are under 57, so the witness has it from before the change, and how many such decisions are in force is not known. For others the federal law on persons with disabilities (13/25) governs, which čl. 57 st. 4 does not name. The amount of the lowest pension is not in the corpus, so the figures in the proof are invented. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4404",
+      "theorem": "BihLaw.Findings.Bih4404.conflict"
+    }
   },
   {
     "id": "BIH-4405",
@@ -242913,7 +243100,11 @@
         "quote": "Osnovica za utvrđivanje mjesečnog novčanog dodatka, prema ovom zakonu, iznosi 730,00 KM"
       }
     ],
-    "explanation": "Who: the municipal service that decides on the end of the subsistence allowance. Witness: an unemployed demobilised veteran of 50 receives the allowance and has a small other income below the limit; the supplement for a war honour (50 % of the base of 730 KM for most honours, čl. 5 st. 6) is awarded, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, because the supplement is a monthly benefit under a federal rule and čl. 57 st. 4 leaves only a care allowance out of the income. The federal law says that the supplement does not affect the other rights its holder has under other rules. The same clash arises on entry (čl. 57 st. 2). Priority: the federal law is the one to apply across the two legal orders; that does not settle the conflict, and the cantonal law of 2022 is later. Doubts: (1) 'ne utječe na … prava' may be read as addressed to rights already held in 2005; the words have no such limit. (2) It may mean that the supplement does not take a right away as such, while income tests go on counting it; then nothing collides. (3) The federal law on demobilised veterans (54/19, čl. 20) leaves the conditions of this allowance for those outside its čl. 19 to the cantons, without mention of the supplement; the canton may rest on that. The amount of the lowest pension is not in the corpus, so the witness is stated by its income. The paragraphs of the federal law are cited by position. The federal subsistence allowance has the same pair: BIH-2819, to be decided first and alike. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+    "explanation": "Who: the municipal service that decides on the end of the subsistence allowance. Witness: an unemployed demobilised veteran of 50 receives the allowance and has a small rent below the limit; the supplement for a war honour (50 % of the base of 730 KM for most honours, čl. 5 st. 6) is awarded, and the two together pass 50 % of the lowest pension. The cantonal law ends the allowance, because the supplement is a monthly benefit under a federal rule. The federal law says that the supplement does not affect the other rights its holder has under other rules. Formalized and proved once in MH-3755 (BihLaw.Findings.Bih4405.conflict, GenuineConflict); the same clash on entry (čl. 57 st. 2, where only a care allowance is left out of the income) is conflict_on_entry. Priority: two legal orders, so neither date nor specialty gives an order. BIH-2819, the same supplement against the federal allowance, was settled by the later date between two federal laws, which does not reach this pair. Readings the words leave open, each proved as a control: (1) 'ne utječe na … prava' may mean that the supplement is no bar as such, while income tests go on counting it (no_collision_if_only_no_bar); the same question as in BIH-4406, answered alike. (2) The later federal law on demobilised veterans (54/19, čl. 20) leaves the conditions of this allowance for those outside its čl. 19 to the cantons, without mention of the supplement. If that lets them count it, the cantonal rule is the one to apply (settled_if_conditions_are_cantonal). (3) A 'mjesečni novčani dodatak' may be no 'mjesečna naknada', and čl. 60 would not count it (no_collision_if_dodatak_is_no_naknada); it would still count on entry. No words decide. The witness has the ten years of residence of čl. 4 st. 2 and could also claim the canton's own receipt for the honour (čl. 51); it is taken as not claimed, and it is no benefit under a federal rule. The amount of the lowest pension is not in the corpus, so the limit in the proof is invented. The paragraphs of the federal honours law are cited by position. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4405",
+      "theorem": "BihLaw.Findings.Bih4405.conflict"
+    }
   },
   {
     "id": "BIH-4406",
@@ -243006,7 +243197,11 @@
         "quote": "ne mogu se nasljeđivati, niti prenositi na druga lica"
       }
     ],
-    "explanation": "Who: the municipal service that decides on the allowance. Witness: a demobilised veteran claims the allowance and dies before the ruling, leaving a child of 16. By čl. 73 st. 2 the child goes on using the right for which the procedure was begun; by čl. 60 the right ends with the user's death and cannot be transferred. The allowance is a 'dopunsko pravo' of this law (chapter II, section G). Priority: one act; čl. 73 st. 2 is special in that it needs a procedure begun in life, čl. 60 st. 6 in that it concerns one right; the conditions cross and neither is the exception of the other. Doubts: (1) a court may hold čl. 60 the special rule for this allowance and apply čl. 73 st. 2 to one-off rights (housing, building-land fees, scholarships), for which its last words, 'do realizacije ostarivanja započetog prava', are written. (2) čl. 60 st. 2 item a speaks of a user ('korisnik'), and the witness had not yet a ruling; st. 6 has no such limit. (3) The family may be given only the payments due up to the death, which would agree with both. (4) čl. 57 st. 3 gives the widow a right of her own, so the witness is a child. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
+    "explanation": "Who: the municipal service that decides on the subsistence allowance (novčana egzistencijalna naknada). Witness: a demobilised veteran claims this naknada and dies before the ruling, leaving a child of 16. By čl. 73 st. 2 the child goes on using the right for which the procedure was begun; by čl. 60 st. 6 the right cannot be transferred to another person. This naknada is a supplementary right (dopunsko pravo) of this law (čl. 6 st. 1 item cc). Formalized and proved once in MH-3755 (BihLaw.Findings.Bih4407.conflict, GenuineConflict). Čl. 60 st. 2 item a, the end of the right by the death of the user, does not meet čl. 73 st. 2: who died before the ruling was no user yet (death_item_not_met). The conflict rests on st. 6 alone. Priority: one act and no clause; čl. 73 st. 2 is on every supplementary right, čl. 60 st. 6 on every transfer of this one, so the conditions cross. Readings the words leave open, each proved as a control: (1) čl. 60 st. 6 may only repeat čl. 73 st. 1 for this right, and then the exception of čl. 73 st. 2 covers it too (no_conflict_if_ban_repeats_general_rule); against it, a repetition would add nothing, and the federal law has the same sentence (54/19 čl. 26 st. 2). (2) The family may only collect what was due up to the death, 'do realizacije … započetog prava', which keeps both (no_collision_if_arrears_only); against it, 'nastavljaju koristiti' and the ages given for children. (3) Specialis turns on what is compared, in either direction: čl. 73 st. 2 for this naknada alone prevails (settled_for_family_if_compared_for_allowance), čl. 60 st. 6 for pending claims alone prevails (settled_for_ban_if_compared_for_pending_claims). No words decide. Čl. 57 st. 3 gives the widow a right of her own, so the witness is a child. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4407",
+      "theorem": "BihLaw.Findings.Bih4407.conflict"
+    }
   },
   {
     "id": "BIH-4408",
@@ -243064,7 +243259,7 @@
         "quote": "pod uvjetom da je bio pripadnik Oružanih snaga najmanje godinu dana"
       }
     ],
-    "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces on 1 November 1995 and was demobilised by ruling in the middle of December 1996 has more than thirteen months of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the months up to 22. 4. 1996 count and they are fewer than twelve. The subsistence allowance turns on it. Compare BIH-2976 (a defect of the same form). Doubts: the law of 33/04 has no definition named 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it, so item e may be read as an empty reference that st. 5 fills; or as the category for the rights that are not in the law of 2019. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
+    "explanation": "Who: the body that decides whether a claimant is a demobilised veteran. Witness: a person who entered the armed forces as an adult on 1. 11. 1995 and was demobilised by ruling on 15. 12. 1996 has 411 days of service, so the year of čl. 4 st. 1 and čl. 57 st. 2 is there. By čl. 2 st. 1 item e the person is a demobilised veteran (service to 23. 12. 1996); by čl. 2 st. 5 not, because only the 174 days up to 22. 4. 1996 count and they are less than a year. The subsistence allowance turns on it. Proved once in MH-3755 (BihLaw.Findings.Bih4408.defect, DefinitionUnsatisfiable), on the reading that both paragraphs are full definitions for the whole law. Doubts: item e may only name the category, which st. 5 defines, or st. 5 may only serve the rights taken from the law of 2019; on either reading one meaning is left (paragraph5_determined, item_e_determined). Signs point both ways. For st. 5: the law of 33/04 has no definition under the name 'demobilizirani branilac'; its čl. 2 st. 1 defines 'branilac' and names demobilisation by ruling as a mark of it. For st. 1: čl. 57 st. 2 sets two conditions, a year of service and that none of the bars of čl. 36 (desertion, conviction) exists, and the definition of st. 5 already contains both; but the law of 2019 repeats the year beside its own definition too (čl. 19). No words decide. BIH-2976 (rejected) differs: there the brackets did not define a term. Here both paragraphs say 'pod pojmom … smatraju se'. Text: the cantonal law as consolidated by the project (31/22 with 8/24 and 13/25 applied), not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md.",
     "defect": {
       "term": "demobilizirani branioc",
       "definition_norms": [
@@ -243074,6 +243269,10 @@
       "failure": "unsatisfiable",
       "why": "A person whose service reaches a year only with months after 22 April 1996 is a demobilised veteran by the law named in st. 1 and is not by the law named in st. 5; no meaning of the term satisfies both.",
       "reading": "Both paragraphs are read as full definitions of the term for the whole act. On the other reading st. 1 item e only names the category and st. 5 alone defines it, and there is no defect; for the first reading speak the same words 'Pod pojmom … smatraju se' in both paragraphs."
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4408",
+      "theorem": "BihLaw.Findings.Bih4408.defect"
     }
   },
   {
@@ -243788,9 +243987,21 @@
         "quote": "Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije."
       }
     ],
-    "explanation": "Shape of the certified BIH-3270. Witness: on 1 September 2025 a centre for social care works out a maintenance aid. The decision of the Government, adopted on 21 July 2025, puts the base of 160 KM into force and ends the decision of 27 January 2025 (3/25, 145 KM) that day; issue 8/25 that publishes it is of 26 September 2025. Until then the Constitution keeps it out of force. Priority: the Constitution is the higher act; it names the norm to apply and makes točka IV unlawful for those days without removing the clash. Doubts: (1) 'propisi' must cover a Government decision that applies to everyone who claims the aid, which it does by its content; (2) the days are over, though the decision is the last one found (the issues of 2026 are for subscribers and were not read). History: found in MH-3305 on the decision of 10/23 (130 KM; adopted 12 October 2023, published 5 December 2023), since repealed by 3/25 (145 KM; adopted 27 January 2025, published 14 February 2025), which 8/25 repeals. All three have the same točka IV; MH-3512 replaced the text in the corpus and moved the finding to the decision of 8/25, whose dates alone count here. See documentation/leads/mh-3305-k10-social-protection.md.",
+    "explanation": "Proved in MH-3760 (BihLaw.Findings.Bih4422.conflict, GenuineConflict), if the decision is one of the 'propisi' of čl. 29; if it is not, nothing collides (no_collision_if_not_regulation). Witness: on 1 September 2025 a centre for social care works out a maintenance aid. The Government adopted the decision on 21 July 2025; točka IV puts the base of 160 KM into force that day, and točka III ends the decision of 27 January 2025 (3/25, 145 KM) with it. The issue that publishes it, 8/25, is of 26 September 2025. Under čl. 29 of the canton's Constitution a regulation of the canton is not in force before it is published in the canton's gazette. The clash is about 21 July to 25 September 2025. Priority: the Constitution is above the decision, so it names the norm to apply (constitution_prevails) and makes točka IV unlawful for those days without removing the clash. Čl. 29 lets a regulation fix its own day only from publication on, so it does not give way to točka IV. Doubts: (1) whether the decision is a 'propis': an open term, on which the theorem rests. For it: the Zakon o socijalnoj skrbi has the Government set the base by a decision (čl. 20), and the aid of every claimant is worked out from it, so its content is general; čl. 42 st. 2 of the Constitution calls an act of the Government (a decree with the force of law) a 'propis'. Against: the Constitution does not define the word, speaks of 'odluke' as well (čl. 15, 24, 28), and the decision only sets an amount. In the certified BIH-3270 the act is a law, which čl. 26 e) counts among the 'propisi'; BIH-2994, on a Government decision in Srednjobosanski kanton, rests on the same open term. (2) Čl. 29 stands among the rules on the legislature; if it bound only the Assembly's acts, nothing would collide (no_collision_if_assembly_only). Its words are 'Propisi Županije', without that limit. (3) The days are over, so the finding matters for aid worked out then; the decision is the last one found (the issues of 2026 are for subscribers and were not read). Text: the canton's Constitution is not an official consolidated text of today: 3/96, transcribed by eye from the scan of the gazette, with the later amendments applied in this project. The day of adoption is the one printed on the gazette page (meta.json). History: found in MH-3305 on the decision of 10/23 (130 KM; adopted 12 October 2023, published 5 December 2023), since repealed by 3/25 (145 KM; adopted 27 January 2025, published 14 February 2025), which 8/25 repeals. All three were in force on adoption; MH-3512 replaced the text in the corpus and moved the finding to the decision of 8/25, whose dates alone count here. Lead: documentation/leads/mh-3305-k10-social-protection.md.",
     "found_in": "MH-3305",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4422",
+      "theorem": "BihLaw.Findings.Bih4422.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "Propisi Županije",
+        "article": "Ustav Hercegbosanske županije čl. 29",
+        "decided_by": "the body or court that has to say whether the decision was in force before its publication, in the end the Constitutional Court of the Federation",
+        "why": "the Constitution does not define 'propisi' and does not say whether a decision of the Government that only sets an amount is one"
+      }
+    ]
   },
   {
     "id": "BIH-4423",
@@ -244250,9 +244461,13 @@
         "quote": "Sredstva za naknadu plaće po osnovu porodiljskog odsustva, osigurat će se u budžetu kantona i isplaćivat će se u ivisini i način koji odredi zakonodavno tijelo kantona."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute, which decides on the claim. Witness: both parents work and live in Livno; from the third month the father takes the leave by agreement, the mother is well and back at work. The labour law gives the worker on leave the compensation; the decision names three cases for the father and his is none of them. Priority: the decision is a bylaw. The labour law refers to 'poseban zakon'; the FBiH health insurance law leaves the canton's legislature the amount and the manner of payment (čl. 125 st. 4), not the circle of persons. Doubts: (1) 'sukladno posebnom zakonu' may leave the conditions of the right to that law; the decision is no law, but no other act was found; (2) the decision's list for the father can be read as not exclusive. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1.",
+    "explanation": "Addressee: the cantonal health insurance institute, which decides on the claim. Witness: a father from Livno, employed by a private company, takes the leave by agreement when the child is two months old; the mother is well and back at work. The canton's labour law gives him the leave (čl. 62 st. 4) and every worker on it the compensation (čl. 68 st. 1); the decision lets a father have it in three cases, which are those of čl. 62 st. 5, and his is none of them. Proved once in MH-3762 (Bih4432.conflict : GenuineConflict) on readings no words decide. (a) Main doubt: 'sukladno posebnom zakonu' leaves amount, payer and procedure to other rules, not who has the compensation. If it let the decision choose the workers, the labour law would give way and the pair be settled (settled_if_decision_counts). Against that: the decision of the Assembly is no law, and the FBiH health insurance law čl. 125 st. 4 leaves the canton's legislature the amount and manner of payment only. The decision rests on the federal laws on families with children, 36/99 čl. 90 st. 2 (1/13) and 52/22 čl. 46 (10/26; the preambles, read in the gazette pages, are not in the corpus text). Čl. 46 kept the cantonal rules on the mother's compensation for three years at most, to July 2025, until a special rule made under the labour law; none was found. Labour law čl. 176 st. 2 keeps older rules for carrying out the labour law in use until new ones are made; if it covered the decision with its limits, the result would be the same. (b) The three cases are a closed list: točka VI st. 4 asks a father for the proof of one of them and has none for an agreement. If they were examples, nothing collides (no_collision_if_list_open). (c) The compensation is the one the institute pays from the canton's budget (točka V); if the employer could owe it, both can be kept (no_collision_if_other_payer). (d) A mother who agrees to return to work is not prevented from using the right (no_collision_if_agreement_prevents). Left outside: directors (labour law čl. 27 st. 4) and whoever is paid under the canton's pay laws, which give the compensation 'prema propisima kojima se uređuje ova oblast u Županiji' (8/22 čl. 32), so under the decision itself. Priority: a law and a bylaw of one canton; the law is the norm to apply (law_higher), which does not settle the pair, since the decision is unlawful where it collides. The same question in other cantons: BIH-4331, BIH-4376, both proved twice and left candidates; there the limit stands in a cantonal law, here in a bylaw, which weakens the main doubt. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1. Found in MH-3306. Texts: labour law 10/22 as published; the decision with 6/15 and 10/26 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4432",
+      "theorem": "BihLaw.Findings.Bih4432.conflict"
+    }
   },
   {
     "id": "BIH-4433",
@@ -244290,16 +244505,20 @@
         "quote": "Za vrijeme korištenja porodiljnog dopusta radnik ima pravo na naknadu plaće, sukladno posebnom zakonu."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute. Witness: the leave began on 1 March; the child dies on 20 February of the next year. The leave is extended to 6 April at least, with all rights of maternity leave, among them the compensation (čl. 68 st. 1); the decision ends the compensation after one year, at the end of February. Priority: the decision is a bylaw; the rule of čl. 66 on the loss of a child is also the special one. Doubts: 'najduže jednu godinu' may speak only of the ordinary leave, and 'sva prava' may be met by the rights the decision gives. The FBiH Zakon o radu čl. 66 is the same.",
+    "explanation": "Addressee: the cantonal health insurance institute. Witness: a saleswoman in Livno began the leave on 5 January 2026; the child dies on 20 December. The labour law extends the leave to 3 February 2027 at least, with all rights of maternity leave, among them the compensation (čl. 66, čl. 68 st. 1); the decision ends the compensation after one year, on 4 January. Proved once in MH-3762 (Bih4433.conflict : GenuineConflict); the two collide exactly where the extension, 45 days or what the doctor finds necessary, goes past the first year (collide_iff). Readings no words decide: (a) 'najduže jednu godinu' covers every leave, since the sentence speaks of the whole time she uses it and the decision has no rule on the loss of a child; if it limited only the ordinary leave, nothing collides (no_collision_if_ordinary_leave_only). (b) 'Sva prava po osnovi porodiljnog dopusta' takes in the compensation, and 'sukladno posebnom zakonu' does not let a decision, which is no law, end it while the leave lasts; if it did, the labour law would give way and the pair be settled (settled_if_decision_counts). The decision rests on the federal laws on families with children, 36/99 čl. 90 st. 2 (1/13) and 52/22 čl. 46 (10/26; the preambles, read in the gazette pages, are not in the corpus text). Čl. 46 kept the cantonal rules on the mother's compensation for three years at most, to July 2025, until a special rule made under the labour law; none was found. (c) The compensation is the one the institute pays from the canton's budget; if the employer could owe it for the later days, both can be kept (no_collision_if_other_payer). Left outside: directors (labour law čl. 27 st. 4) and whoever is paid under the canton's pay laws, which give the compensation 'prema propisima kojima se uređuje ova oblast u Županiji' (8/22 čl. 32), so under the decision itself. Priority: a law and a bylaw of one canton; the law is the norm to apply (law_higher), which does not settle the pair, since the decision is unlawful where it collides. One year is counted as 365 days. The FBiH Zakon o radu čl. 66 is the same; similar caps in cantonal laws: BIH-4316, BIH-4474. Found in MH-3306. Texts: labour law 10/22 as published; the decision with 6/15 and 10/26 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4433",
+      "theorem": "BihLaw.Findings.Bih4433.conflict"
+    }
   },
   {
     "id": "BIH-4434",
     "title": "Claim for pay compensation during maternity leave in Kanton 10: filed within 90 days of the birth, with a doctor's certificate for every month up to the end of the leave enclosed (maternity decision točka VI st. 3 item e, st. 5)",
     "kind": "impossible_duty",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -244346,7 +244565,12 @@
       "duty_norm": 1,
       "situation": "a mother who uses the whole year of leave and files the claim in time, within 90 days of the birth",
       "why_impossible": "the claim must enclose a doctor's certificate for each month until the end of the leave, and the certificates for months still to come do not exist when the claim is due"
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4434",
+      "theorem": "BihLaw.Findings.Bih4434.not_defect"
+    },
+    "rejected_reason": "The duty can be met in every case, proved in Lean (MH-3762): BihLaw.Findings.Bih4434.not_defect (¬ ImpossibleDuty), on the reading that item e describes a series of certificates, one a month, that runs as long as the leave: those of the months begun are enclosed with the claim, the others follow month by month. This is an inference, no clause: st. 3 says 'uz zahtjev se prilaže' and nothing speaks of later delivery. Grounds: 'pojedinačno za svaki mjesec … pa sve dok porodiljni dopust traje' has no use for one bundle; the institute is given the money for the month past (točka VII st. 1) and pays in proportion to the leave used (točka IV st. 2); the mother may end the leave after 42 days from the birth (Zakon o radu čl. 62 st. 3), so its last month is not known on the day of the claim; and the letter would keep every mother with an ordinary leave of a year from claiming in time. Read to the letter, all certificates at once, the duty is impossible only if no certificate is issued before its month begins (control impossible_if_all_at_once). No provision read in the corpus says so; if the coming months may be certified, the letter can be kept too (met_if_issued_ahead)."
   },
   {
     "id": "BIH-4435",
@@ -244886,9 +245110,13 @@
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute and the applicant. Witness: a mother who holds none of the three documents claims. The list is older (1/13, as replaced by 6/15) than the ban. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+    "explanation": "Addressee: the cantonal health insurance institute, which decides in the first instance with an appeal to the Ministry (točka VI st. 1), and the applicant. Witness: an employed mother in Livno; the birth is in the municipality's register, she encloses no extract and has none. The decision has the extract enclosed with her claim; the procedure law forbids the body to require it of her and has it obtain the data. Proved once in MH-3762 (Bih4443.conflict : GenuineConflict); a second theorem (conflict_widower) proves the same for a father whose wife died and the extract from the register of deaths (st. 4 a, which the decision asks for besides). Official records: the registers are 'osnovne službene evidencije' of the municipality (Zakon o matičnim knjigama čl. 2, 7), and čl. 6 st. 3 of that law itself has whoever decides on a citizen's right obtain the proof ex officio. For citizenship and residence the record is a condition of the model. Doubts: (1) the list may name what the file must hold, which the institute may complete itself; then nothing collides (apart_if_anyone_may_supply). Not taken: the documents are enclosures of the applicant's own claim and no clause has the institute obtain them. (2) Who already holds the document obtains nothing new (apart_if_held). Items d to f are not formalized. Unlike the decision of BIH-4444, this one has no clause that applies the procedure law. Priority: two legal orders; the procedure law gives way only to a special federal law (čl. 2), and a cantonal bylaw is none. The list is of 6/15, the ban of 61/22. Same family as BIH-1575, BIH-1191 and BIH-4444 (certified), BIH-4018, 4442, 4445. Found in MH-3306. Texts: the decision with 6/15 and 10/26 applied in the corpus, no official consolidation; the procedure law in a municipality's consolidated text, whose 2/98 base was not compared with an official copy.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4443",
+      "theorem": "BihLaw.Findings.Bih4443.conflict"
+    }
   },
   {
     "id": "BIH-4444",

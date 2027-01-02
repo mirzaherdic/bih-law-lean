@@ -26,6 +26,8 @@ veterans (54/19), on veterans (33/04, the parts on rights and procedure), on war
 | BIH-4340 | B čl. 51 st. 1 vs ZUP čl. 227 | duty_conflict | open question of BIH-0381; no theorem |
 | BIH-4341 | 54/19 čl. 19, 20 with B čl. 30 | gap | veterans of 57 to 64 |
 
+Decided in MH-3748: BIH-4335, 4336, 4337 and 4339 proved once; BIH-4338 rejected (the mayor's decision is the narrower rule). BIH-4336 is narrowed to rights only the cantonal law gives, because 36/99 čl. 7 st. 1 has the same bar as A čl. 6 st. 1.
+
 ## Leads of the issue that gave no candidate
 
 - **A čl. 55 st. 1, 2 with čl. 24 st. 1 c)**: a stale reference. 8/24 deleted the point with the war victims' and invalids' benefits, and c) is now unemployment benefit. The rule keeps its cases (pensioners; the unemployed), and čl. 52 st. 4 leaves every

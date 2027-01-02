@@ -25,7 +25,12 @@
     }
   ],
   "explanation": "Who: the cantonal Government planning the personal, care, orthopaedic and family benefits of civilian victims. The cantonal law charges all of them to the cantonal budget, the federal law 30 %. One benefit cannot be borne wholly by the canton and 70 % by the Federation. Doubt: SBK čl. 161 lists among the sources 'drugi izvori u skladu s propisima Kantona i Federacije', so the federal share can be taken as money passing through the cantonal budget (60/23 čl. 46 st. 2 sends it to the cantonal body); then čl. 162 names the paying budget and both can be kept. Priority: civilian victims are a shared competence (60/23 čl. 3); the federal law is of the higher order and gave the cantons six months to align (čl. 56), and the canton's laws 9/25, 1/26 and 4/26 left this unchanged. That names the norm to apply but does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "No collision, proved in Lean (MH-3774): BihLaw.Findings.Bih4362.not_genuine. The cantonal law itself lists among the funds for the protection of civilian victims those 'iz drugih izvora u skladu s propisima Kantona i Federacije' (čl. 161). 60/23 čl. 11 st. 2 is such a rule, and the 70 % from the federal budget such a source. Čl. 162 st. 1 has the forms of protection financed from the cantonal budget 'u skladu s ovim zakonom', so together with čl. 161, and has no 'samo' or 'isključivo'; čl. 163 st. 1 lets the municipal budget finance wider forms of the same protection. So the canton bears what no such rule puts on another source, here 30 %, and one financing plan honours both laws (no_collision). This is an inference, no clause 'osim ako': čl. 162 st. 1 read alone, with the whole on the canton, would collide (conflict_if_read_alone). If it names only the budget through which the money is paid, nothing collides either (no_collision_if_paid_through; 60/23 čl. 46 st. 2 sends the federal part to the cantonal body).",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4362",
+    "theorem": "BihLaw.Findings.Bih4362.not_genuine"
+  }
 }
