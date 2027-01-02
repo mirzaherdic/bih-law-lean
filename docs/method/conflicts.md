@@ -297,6 +297,11 @@ FBiH environmental law (15/21; MH-1973, BIH-2731 to 2733, proved once). Each tur
 - **Amend a permit, or end it, for one breach**: see whether 'prestane da ispunjava' means every breach (then the rule on the one breach is special) or a lasting one (then the conditions cross).
 - **A time with an extension in one article, without it in another**: the extension compared alone crosses with the rule for some bodies; the whole rule on time is the wider one. Prove too the second article as a repetition of the basic time.
 
+## A period for keeping records against a duty that needs them later
+
+Decided in MH-3668 on the FBiH law on records in health care (čl. 64 st. 1 against 43 st. 2; BIH-4170, rejected): 'čuva se 10 godina' is a least period, where the law fines only whoever does not keep the records and the archive law lets them be destroyed
+only after selection and a ruling. The end of that duty is no leave to destroy. An inference: prove the leave as a control.
+
 ## Words that take a class out of a right
 
 Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)

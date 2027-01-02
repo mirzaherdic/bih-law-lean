@@ -22,6 +22,16 @@ laws were left to the domain of MH-2792 (see MH-3117).
 | BIH-4171 | 46/10 čl. 138 st. 5 / 37/12 čl. 63 st. 5: patient data for the chamber |
 | BIH-4172 | Forms rulebook Obrazac 10 / personal number law čl. 18 st. 1: mother's number in the birth report |
 
+## Decided (MH-3668)
+
+| Id | Result |
+|---|---|
+| BIH-4168 | Proved once. Open: whether the four fields are entries in the card or papers put into it |
+| BIH-4169 | Proved once. Open: whether the Ministry may prescribe the same set beside the Institute's act |
+| BIH-4170 | Rejected: ten years is a least period; keeping the card and sending it honours both |
+| BIH-4171 | Proved once. Open: compared for the data both laws govern it is genuine, compared whole the later records law prevails |
+| BIH-4172 | Proved once. Open: whether 37/12 čl. 39 st. 1 tač. a reaches the report. The field has 13 boxes (61/18 p. 76, read on the page image), so it is the personal number |
+
 ## Dropped
 
 | Texts | Why no finding |

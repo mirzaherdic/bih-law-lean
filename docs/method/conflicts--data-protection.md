@@ -39,6 +39,10 @@ State Zakon o zaštiti ličnih podataka (12/25), applied since the beginning of 
   it acts like *lex superior* and does not settle. An inference: prove the clause as reconciling as a control.
 - **Lists of persons granted a right that tells of an illness** (Tuzla law on veterans' supplementary rights čl. 56; MH-3754, MH-3954, BIH-4398, certified): a heading 'према Закону о заштити личних података' and a paragraph that cites one ground of the law of 2006 for processing
   without consent are no clause that gives way. An inference: prove the other reading as a control. Čl. 11 st. 2 tač. b and g are two `OpenTerm`s; čl. 53 st. 1 is no exception of čl. 11 ('u skladu s ovim zakonom').
+- **A personal number in a report form of a bylaw** (FBiH birth report 10-I-PP; MH-3668, BIH-4172, proved once): a law that lists the number among the data of one class of documents (37/12 čl. 39) may or may not reach a form it names elsewhere. Look at the law's own list of
+  that class, and prove the wide reading as a control. 'Matični broj' with thirteen boxes is the personal number (number law čl. 4): look at the page image.
+- **Patient data for a chamber** (FBiH 46/10 čl. 138 st. 5 against 37/12 čl. 63 st. 5; MH-3668, BIH-4171, proved once; cantonal twins BIH-4047, 4048): compared for the data both laws govern, the earlier rule is special and the conflict genuine; compared whole, the later law prevails.
+  Prove both; without words that decide, the finding stays a `candidate`, also after a cross-check.
 - **A register a law orders by name and whose content it leaves to a minister** (FBiH foster care law čl. 51 st. 1, 4, rulebook 35/18; MH-3665, BIH-4160, 4161, 4163, proved once): for a special category not named in the law, čl. 11 st. 2 tač. b, g and h
   (with st. 3) are three `OpenTerm`s, and no words decide. Prove the law as sufficient as a control. Also read whether the register as a whole is a processing already begun (čl. 116 st. 2): prove the conflict for a day after 8. 3. 2027 too. The personal number needs no open term: a power to
   prescribe the content is not 'izričito' (BIH-4162).

@@ -4,7 +4,7 @@
   "kind": "permission_conflict",
   "severity": "medium",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "norms": [
     {
       "jurisdiction": "fbih",
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: a health centre that holds the card of a living patient who left hospital more than ten years ago and now changes doctor. Čl. 64 st. 1 has the card kept ten years after discharge, while the dental card is kept permanently; read a contrario, the centre may stop keeping it then. Čl. 43 st. 2 has the card follow the patient for life and makes the centre send it, or a copy of its data, to the new institution. A centre that used the end of the period cannot send anything. Keeping the card longer honours both, so this is a permission against a duty. The period runs from a discharge even where entries go on afterwards. Same law, so no later law or higher rank; neither article refers to the other. Each is narrower in one respect (čl. 64: after a discharge; čl. 43: a living patient who changes doctor). Doubts to settle: (a) the ten years may be only a minimum: čl. 64 permits nothing expressly, and st. 2 sends the keeping also to the archive law, under which records are destroyed only by a procedure of selection. If so, nothing collides. This is the main question. (b) čl. 43 st. 2 may be read as ordering that a living patient's card is kept, a special rule for that patient. (c) 'posljednji otpust' may be meant. Čl. 7 of Pravilnik o obliku i sadržaju osnovne medicinske dokumentacije (61/18) repeats čl. 64 st. 1 word for word. Zakon o liječništvu 56/13 čl. 44 st. 4 sets ten years after the end of outpatient services and then refers to the records rules. In force 11. 5. 2012. Leads: documentation/leads/mh-2857-health-records.md.",
   "found_in": "MH-2857",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4170",
+    "theorem": "BihLaw.Findings.Bih4170.no_conflict"
+  },
+  "rejected_reason": "No collision: čl. 64 st. 1 sets a least period for keeping the card and gives no leave to destroy it. An institution that keeps the card and sends it, or a copy, when the patient changes doctor honours both articles in every situation (BihLaw.Findings.Bih4170.no_conflict). This is an inference from the words. Čl. 64 says the documentation 'čuva se', and the law fines whoever does not keep it for the periods (čl. 70 st. 1 tač. 9, čl. 71 st. 1 tač. 6), not whoever keeps it longer. St. 2 sends the keeping to the archive law (45/02), under which records are destroyed only after selection and 'samo na temelju rješenja' of the archive (čl. 12 st. 1); the decree 12/03 čl. 11 st. 2 lets only records go 'kojima je prestala važnost za tekući rad', and the card of a living patient, which has to go to the next doctor, is not among them. The end of one duty to keep is no freedom from the duty of čl. 43 st. 2. The reading not taken, leave to destroy the card after ten years, would collide (conflict_if_leave_to_destroy), but not while the archive has not released the card (no_collision_without_release)."
 }
