@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers
+# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers, credit and organs
 
 Part of `corpus/notes/fbih.md`, which names the other parts. Norm conventions: `corpus/conventions/banking.md`; sources: `corpus/sources/fbih--banking.md`.
 
@@ -23,3 +23,30 @@ Acts in `corpus/fbih/`: `odluka-o-uslovima-i-nacinu-podnosenja-prigovora-klijena
 
 - The additional elements of the information sheet (73/25) apply from 31. 3. 2026: every norm of čl. 2 and 3 carries `applies_from`. The numbered elements under a letter of čl. 2 st. 1 have no `tač.` form; the norm on the letter lists them all.
 - The Metodologija has no numbered paragraphs, so its norms are `#metodologija`, `#metodologija.2`, … in the order of the text. `coverage.py` does not count an annex entry. It was compared by hand: outside the quotes stand only the titles, the lead-ins and the list of forms.
+
+## Credit, sale of placements, support measures, financial inclusion, insolvency, declaration of assets (MH-3417)
+
+Acts in `corpus/fbih/`: `odluka-o-uslovima-za-dokumentovanje-…` (documentation decision, 85/23), `odluka-o-uspostavljanju-okvira-za-pracenje-kreditne-aktivnosti-…` (credit framework, 100/25), `odluka-o-kupoprodaji-plasmana-banke` (81/17, 86/20, 35/25), `odluka-o-posebnim-mjerama-za-podrsku-…` (support measures, 47/26), `odluka-o-mjerama-za-jacanje-finansijske-inkluzije-…` (91/26, 100/26) and `…-85-23`, `odluka-o-uslovima-kada-se-banka-smatra-nesolventnom` (16/23), `odluka-o-izjavi-o-imovinskom-stanju` (81/17).
+
+**Errors of the text, recorded as printed with a condition**
+
+- Support measures (čl. 3, 4, 5, 10) and 85/23 (čl. 5, 6, 7) cite 'člana 2. stav (1) tačka …', but their čl. 2 numbers no paragraph. The item is the one of čl. 2.
+- Sale of placements: čl. 5 st. 1 tač. b cites 'člana 2. tačke d)' for st. 1 tač. d; čl. 6 st. 1 tač. c cites čl. 8 for financing, management and collection, but management and collection stand in čl. 9; čl. 15 st. 3 has 'porodaji' for 'prodaji'.
+
+**Places to compare in the search (leads, not findings)**
+
+- Sale of placements, who may buy: a legal person registered for collecting claims (čl. 2 st. 1 tač. j); only a bank or a licensed financial organisation for placements of users of financial services (čl. 3 st. 6); only a bank for unmatured placements (čl. 3 st. 2).
+- Sale of placements, consent: čl. 3 st. 5, čl. 13 st. 1 and čl. 15 st. 1 ask for it in every sale; the 90 days before the contract stand only in čl. 7 st. 2, for a materially significant amount. The Agency decides in 30 days from a complete request (čl. 12 st. 1), and the contract follows within 60 days of the consent (čl. 13 st. 2), which can end before the 90 days do.
+- Sale of placements čl. 14 st. 3: the debtor is informed in 30 days, with no event from which they run. Compare the law on users of financial services on the assignment of claims.
+- Support measures čl. 3 st. 1 allows a combination of measures, čl. 4 st. 2 a moratorium only where tač. b) to f) are not applicable. Whether a moratorium can be combined is open.
+- Support measures čl. 6 and 7 (a modification is significant; no UTP test for stage 2) against the decision on credit risk management.
+- Credit framework čl. 10: ten years and 50.000 KM, for one loan and for the client's total in the bank. Mortgage and Lombard loans are outside it by čl. 2 tač. o and q.
+- Financial inclusion: the monthly fee is at most 0,3% (85/23) and 0,2% (91/26) of the average net pay; 85/23 adds 'izračunatu na godišnjem nivou', whose meaning is not clear. Not a conflict: 85/23 ends on the day 91/26 begins to apply (28. 2. 2027).
+- 85/23 čl. 2 tač. c cites the basic account of the Zakon o unutrašnjem platnom prometu, which ended on 13. 8. 2026 (`documentation/tier2/mh-2793.md`).
+- Declaration of assets: čl. 1 names the supervisory board and the Agency as recipients, čl. 2 st. 1 the Agency through the bank; item 4 b) of the form asks for claims without repeating the threshold of 20.000 KM.
+
+**Reading notes**
+
+- The two decisions on financial inclusion carry their dates in `validity`; only the norms on entry into force repeat `applies_from`.
+- In the credit framework, the numbered points under a letter (čl. 4 st. 2 tač. a, čl. 8 st. 3 tač. b) have no `tač.` form: they are in the norm of the letter or further norms on it.
+- Prilog 1 and 2 of the decision on the sale of placements (forms) are not in the corpus; the norms of čl. 15 name them.
