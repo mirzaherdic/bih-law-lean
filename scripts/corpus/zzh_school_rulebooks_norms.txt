@@ -1,0 +1,463 @@
+# Norms of the Zapadnohercegovački kanton rulebooks on assessment, supervision and school boards, written by hand after reading each article
+# (MH-3497). Format: ks_higher_education_rulebooks_norms.py; codes: zzh_school_rulebooks_norms.py.
+@ canton-zapadnohercegovacki/pravilnik-o-nacinu-pracenja-i-ocjenjivanja-ucenika-u-osnovnoj-i-srednjoj-skoli
+1.1 | d | RB | prescribes the way of following regular pupils of primary and secondary schools, the checking, examining and grading of their knowledge, skills, conduct and abilities, the reasons for pedagogical measures, and the rights and duties of teachers, class teachers, directors, professional associates, pupils and parents in these procedures during the school year | c: regular pupils (redoviti učenik)
+1.2 | d | RB | the terms used in the masculine gender are neutral and refer to both sexes
+2.1 | d | evaluation (vrednovanje) | is the systematic collection of data in the process of learning and on the achieved level of competences, by ways, procedures and elements defined and accepted in advance; its components are following, checking and grading
+2.2 | d | following (praćenje) | is the systematic noticing and recording of observations on the achieved level of knowledge and skills defined by the curriculum, the attitude to work and set tasks, and educational values
+2.3 | d | checking (provjeravanje) | is the systematic and continuous examination and estimate of the pupil's achievements and success in a subject or educational area during the school year
+2.4 | d | grading (ocjenjivanje) | is giving a numerical or descriptive value to the results of following and checking the pupil's work, in line with the laws on education in force in the canton | r: LAWP;LAWS
+2.5 | d | descriptive grading (opisno ocjenjivanje) | is the qualitative analysis of the pupil's achievements, by which the teacher encourages the pupil and prepares the pupil for later evaluation and grading
+2.6 | o | T | grades the subjects descriptively in the first grade and in the first education period of the second grade | c: PRIM;PASSIVE | v: grade_level_max=2
+3.1 | d | evaluation (vrednovanje) | its ways, procedures and elements follow from the curriculum, this Rulebook and the rules on pupils' conduct that the school adopts
+3.2 | o | teacher (učitelj/nastavnik), class teacher (razrednik) or professional associate (stručni suradnik) | carries out the evaluation of pupils' competences and behaviour transparently, publicly and continuously, respecting the pupil's personality and giving every pupil a chance
+3.3 | o | T | draws up the elements of grading and the ways and procedures of evaluation of the subject with the teachers of the same subject or area at school level, for every school year, in the subject groups (stručni aktivi) before the start of the teaching year | v: deadline_from=counted back from the start of the teaching year | q: Elemente ocjenjivanja...početka nastavne godine
+3.3 | d | elements of grading (elementi ocjenjivanja) | some possible ones, from which the teacher draws up those of the subject: knowledge and understanding of the content, oral and written expression, practical and creative use, developed skills, ways of taking part in learning, and progress in the pupil's other psychophysical abilities | q: Neki od mogućih elemenata...sposobnosti i mogućnosti
+3.4 | o | T | grades a piece of work, practical work, experiment, laboratory or other exercise or performance (art schools) by the use of knowledge in the task, independence and skills shown, the use of material, tools, instruments and aids, and the use of safety measures | c: PASSIVE
+3.5 | c | school (professional commission of an art school; stručno povjerenstvo) | determines the ways, procedures and elements of evaluation in art schools | c: art schools | q: Načine, postupke...umjetničkih škola
+3.5 | c | EX | carries out the evaluation at public and internal performances and annual examinations | c: art schools | q: Vrednovanje provodi...godišnjim ispitima
+4.1 | o | T | evaluates, for a pupil with difficulties, the attitude to work and set tasks and to educational values | c: pupil with difficulties (učenik s teškoćama);'treba';EVAL
+4.2 | o | CT | acquaints all teachers and professional associates who teach in the class attended by a pupil with difficulties with the particularities of that pupil | c: pupil with difficulties
+4.3 | o | T | adapts the ways, procedures and elements of evaluation, conduct included, to the difficulty and personality of the pupil | c: pupil with difficulties who follows an individual or a special programme;'trebaju'
+4.4 | o | T | directs the evaluation at encouraging the pupil to take an active part in lessons and extracurricular activities and develops the pupil's self-confidence and feeling of progress | c: pupil with difficulties;'valja';EVAL
+4.5 | o | T | uses ways and procedures of evaluation that agree with the recommendations of the professional team for the area, suit the degree and kind of the difficulty and are clear to all participants | c: pupil with difficulties;'trebaju';EVAL
+4.6 | o | T | checks the pupil's competences in the form in which the difficulty hinders the pupil least and the pupil can express best | c: pupil with difficulties;'treba';EVAL | q: Razinu razvijenosti...najbolje može izraziti
+4.6 | o | T | corrects mistakes that come from the difficulty | c: pupil with difficulties;EVAL | q: Pogreške nastale zbog teškoće moraju se ispraviti
+4.6 | x | T | lets mistakes that come from the difficulty influence the evaluation of the work as a whole, that is the grade | c: pupil with difficulties;EVAL | q: Pogreške nastale zbog teškoće...na ocjenu
+4.6 | o | T | accompanies the grade with a description | c: pupil with difficulties;'treba';EVAL | q: Ocjenu treba popratiti opisno
+5.1 | o | T | enters in the notes column of the register those observations of čl. 2 st. (2) that the teacher can notice, that the pupil and parent can understand and that can help the final grading of the subject | c: PASSIVE | r: čl. 2 st. 2
+5.2 | o | T | enters in the notes column also: the date of oral and written checks, the element evaluated, the unit checked orally, the points achieved and possible in a written check, the topics and results of independent, seminar and other papers, the regularity of doing tasks and other information on which the grade is based
+6 | o | T | checks and grades the pupil in the class and the education group, in individual and group forms: talks and oral checks, project, written, graphic, practical, technical and other tasks, objective tests, short written checks, performances and other suitable forms | c: PASSIVE
+7..a | o | T | checks and grades so that the pupil's personality is respected | c: 'treba';PASSIVE
+7..b | o | T | checks and grades so that the pupil's self-confidence and feeling of progress are encouraged | c: 'treba';PASSIVE
+7..c | o | T | checks and grades so that the pupil is encouraged to take an active part in lessons and extracurricular activities | c: 'treba';PASSIVE
+7..d | o | T | checks and grades so that the pupil can volunteer for a check of knowledge | c: 'treba';PASSIVE
+7..e | o | T | uses different ways of checking and grading according to the content and the grade | c: 'treba';PASSIVE
+7..f | o | T | checks and grades so that the pupil can develop and express critical thinking | c: 'treba';PASSIVE
+7..g | o | T | checks and grades so that the pupil is trained for self-learning, for assessing the pupil's own knowledge and that of other pupils | c: 'treba';PASSIVE
+8.1 | o | T | grades the pupil's success in every subject at least twice in an education period | c: the subject has one or two lessons a week;PASSIVE | v: count_per_period_min=2, lessons_per_week_max=2 | q: Učenikov uspjeh...dva sata tjedno
+8.1 | o | T | grades the pupil at least three times in an education period | c: the subject has three or more lessons a week;PASSIVE | v: count_per_period_min=3, lessons_per_week_min=3 | q: ako je fond sati tri...pojedinom obrazovnom razdoblju
+8.2 | x | T | limits grading to the end of the education period only | c: the pupil attended lessons regularly;PASSIVE | q: Ocjenjivanje se ne smije...pohađao nastavu
+8.2 | o | T | follows continuously the dynamics of carrying out the curriculum and the pupil's development | c: 'treba';PASSIVE | q: nego treba kontinuirano...razvoja učenika
+8.3 | o | T | grades the pupil orally at least once, which counts towards the number of grades of st. (1) | c: subjects in which an oral check is possible;PASSIVE | v: oral_tests_min=1 | r: čl. 8 st. 1
+8.4 | d | T | the requirements of st. (1) and (3) do not apply | c: long illness, or another reason that makes grading impossible;the class council decides so | r: čl. 8 st. 1;čl. 8 st. 3 | q: U slučaju dugotrajne...ovog članka
+8.4 | c | CC | decides on the exception from the number of grades, on the proposal of the class teacher | c: long illness, or another reason that makes grading impossible | q: Odluku o izuzimanju...razrednika
+9 | o | CT | grades the pupil's conduct by the pupil's attitude to the self, to work, to other pupils, to teachers and other school staff, to school property and to the wider social and natural environment | c: the text names no body, LAWP čl. 64 st. (2) and LAWS čl. 72 st. (2) name the class teacher | r: LAWP čl. 64 st. 2;LAWS čl. 72 st. 2
+10.1 | c | MIN | prescribes in its programmes the forms, elements and criteria of checking and grading in a subject or educational area
+10.2 | c | T | determines the forms, elements and criteria of checking and grading alone, in line with čl. 3 st. (3), the teacher's own implementing programme, modern pedagogical and docimological knowledge and this Rulebook | c: they are not prescribed | r: čl. 3 st. 3
+11 | o | T | makes the grade in fine arts, music, physical and health education, ethics and religious education an encouragement to the pupil's personal development | c: these subjects;PASSIVE | q: Ocjena iz likovne...na tom polju
+11 | o | T | takes the pupil's abilities and possibilities into account when checking and grading | c: fine arts, music, physical and health education, ethics, religious education;PASSIVE | q: u postupcima provjeravanja...sposobnosti i mogućnosti
+12.1 | o | PAR | follows the pupil's attendance, work and progress and helps the class teacher to solve the pupil's difficulties
+12.2 | p | PAR | is informed orally and in writing of the pupil's attendance, work, effort, success and conduct
+12.3 | o | PAR | comes to individual talks with the class teacher at least once in every education period of the teaching year | v: count_per_period_min=1
+12.4 | p | PAR | asks the class teacher for an individual talk with the subject teacher
+12.5 | x | SCH | holds parents' meetings and individual information talks in the week before the end of the first education period and in the two weeks before the end of the teaching year | c: PASSIVE | v: weeks_before_end_of_first_period=1, weeks_before_end_of_teaching_year=2
+13.1 | o | CT | informs the parent at individual talks and parents' meetings of the pupil's motivation, interest, abilities, work, effort, success, absences and conduct at least four times in the teaching year | v: count_per_year_min=4
+13.2 | o | CT | informs the parent in writing and in good time of the pupil's difficulties, success or failure | c: the parent does not come to individual talks and is not present at parents' meetings
+13.3 | o | T | gives information on the pupil's achievements and success in the subject or educational area during the teaching year | c: at the request of the parent
+13.4 | o | PAR | informs the director of the school and, where needed, the educational inspection | c: the class teacher or a teacher refuses to give the parent timely and necessary information on the pupil's achievements and success
+14.1 | o | DIR | considers every signed (name and surname) written complaint of a parent about the use of the elements and criteria of checking and grading and about the conduct of a teacher in a lesson
+14.2 | o | CT | asks for the complaints to be put on the agenda of the teachers' council | c: the majority of parents at a parents' meeting consider that a teacher grades without objectivity or behaves improperly when checking and grading | v: fraction_above=1/2
+14.3 | o | DIR | takes the measures and procedures of the director's powers towards the teacher, in line with the law | c: the teachers' council concludes after a discussion, by a majority of votes, that the parents' complaints are justified | v: fraction_above=1/2
+15.1 | d | oral checking (usmeno provjeravanje) | covers all oral forms of checking the level of competences that result in a grade | q: Pod usmenim...rezultiraju ocjenom
+15.1 | o | T | carries out oral checks continuously during the teaching year, as a rule after the content was taught and practised | c: 'u pravilu';PASSIVE | q: Usmeni se oblici...nastavnih sadržaja
+15.2 | p | T | checks and grades the pupil's knowledge orally in any lesson, without notice | c: PASSIVE
+15.3 | x | T | checks and grades a pupil orally in more than two subjects in one day | c: PASSIVE | v: count_per_day_max=2 | q: U jednom danu...dva predmeta
+15.3 | x | T | checks a pupil orally in more than one subject on a day on which the pupil writes a written check | c: PASSIVE | v: count_per_day_max=1 | q: a u danu kad...nastavnog predmeta
+15.3 | o | T | enters the date of every oral check in the notes column | c: PASSIVE | q: pri čemu datum...rubriku bilježaka
+15.4 | p | PP | excuses himself or herself from an oral check once in every education period in a subject | c: the pupil is not ready for it;not where the oral examination was announced a week earlier | v: count_per_period_max=1, notice_days=7
+15.5 | o | T | enters the date of the excuse in the notes column
+16.1 | d | written checking (pisano provjeravanje) | covers all written forms of checking that result in a grade of the pupil's written work | q: Pod pisanim...pisanog uratka
+16.1 | o | T | carries out written checks after the content was taught and practised, continuously during the teaching year | c: PASSIVE | q: Provodi se poslije...nastavne godine
+16.2 | x | T | checks and grades in writing in subjects for which the Ministry's curriculum prescribes no written forms of checking | c: st. (4) allows it where the implementing programme of the subject provides for it;PASSIVE | r: čl. 16 st. 4
+16.3 | o | T | checks and grades in writing in Croatian, foreign languages and mathematics | c: PASSIVE
+16.4.a | p | T | checks the pupil's knowledge in writing at most once in an education period | c: the Ministry's curriculum prescribes no written forms of checking;the implementing programme of the subject provides for it;the planned yearly number of lessons is 35 or 70;PASSIVE | v: count_per_period_max=1, lessons_per_year_max=70
+16.4.b | p | T | checks the pupil's knowledge in writing at most three times in an education period | c: the Ministry's curriculum prescribes no written forms of checking;the implementing programme of the subject provides for it;the planned yearly number of lessons is over 70;PASSIVE | v: count_per_period_max=3, lessons_per_year_above=70
+16.5 | p | T | moves one written check to the other education period, whose number of written checks rises by one | c: by way of exception from st. (4) b);the implementing programme provides otherwise;the yearly number of written checks does not exceed six | v: count_moved_max=1, count_per_year_max=6 | r: čl. 16 st. 4 tač. b
+16.6 | d | school compositions in Croatian (školske zadaće) | do not count towards the number of written checks of st. (4) | r: čl. 16 st. 4
+16.7 | d | written checks (pisane provjere) | are of two kinds, those longer than 15 minutes and the short ones (višeminutne) shorter than 15 minutes, which must differ also in the extent of the content | v: minutes_boundary=15
+16.8 | p | T | holds short written checks on certain content | c: PASSIVE | q: Višeminutne pisane provjere...mogu se provoditi
+16.8 | x | T | enters the result of a short written check in the grades column; it is entered in the notes column of the register | c: PASSIVE | q: ali se uspjeh...bilježaka u imeniku
+16.8 | o | T | announces a short written check at least three days before it is held | c: PASSIVE | v: deadline_days_before=3, deadline_from=counted back from the short written check | q: a najavljuju se...prije održavanja
+16.9 | x | T | gives a pupil more than three short written checks and/or dictations in one subject in one education period | v: count_per_period_max=3 | q: Učenik može...jednog predmeta
+16.9 | d | short written checks (višeminutne pisane provjere) | do not count towards the number of written checks of st. (4) | r: čl. 16 st. 4 | q: Višeminutne pisane provjere ne ulaze...ovog članka
+16.10 | o | T | gives the graded written work to the pupil for inspection | c: PASSIVE | q: Ocijenjeni pisani rad mora se učeniku dati na uvid
+16.10 | o | SCH | keeps the graded written work until the end of the school year | c: PASSIVE | v: retention=end of the school year | q: Ocijenjeni pisani rad...školske godine
+16.11 | p | PAR | inspects the pupil's graded written work
+16.12 | x | T | holds written checks in the week before the end of an education period and in the two weeks before the end of the teaching year | c: PASSIVE | v: weeks_before_end_of_period=1, weeks_before_end_of_teaching_year=2
+17.1 | o | T | holds written checks only after the units were taught and practised | c: PASSIVE | q: Pisane provjere provode...nastavnih cjelina
+17.1 | o | T | informs the pupils of the extent of the content that will be checked in writing and of the elements and criteria of grading at least five days before the check | v: deadline_days_before=5, deadline_from=counted back from the written check | q: Učitelj/nastavnik dužan...prije provjere
+17.2 | o | T | repeats the written check and enters the success achieved in the first one in the notes column | c: the teacher estimates that the check did not reach the expected level of success;'treba'
+17.3 | o | T | establishes with the pupils the causes of the failure and informs the class teacher, the professional associate and the director | c: the written check did not reach the expected level of success
+17.4 | o | T | holds the repeated written check after the content was revised and consolidated | c: PASSIVE
+17.5 | o | T | enters the success in the repeated written check in the grades column | c: PASSIVE
+17.6 | p | PP | does not repeat the written check | c: the pupil got a positive grade | r: čl. 17 st. 4
+17.7 | o | T | enters the higher grade | c: the pupil wrote the repeated written check;PASSIVE
+18.1 | x | T | checks and grades the pupils of one class in writing more than three times in one week | c: repeated written checks do not count (st. (3));PASSIVE | v: count_per_week_max=3
+18.2 | x | T | holds written checks in more than one subject in one day | c: repeated written checks do not count (st. (3));PASSIVE | v: count_per_day_max=1
+18.3 | d | repeated written checks (ponovljene pisane provjere) | do not count towards the limits on the number of written checks of čl. 16 and 18 | r: čl. 16;čl. 18
+19.1 | p | T | holds an introductory or initial check at the start of the teaching year to see the level achieved in the grade and subject | q: Učitelj/nastavnik može...inicijalno provjeravanje
+19.1 | o | T | announces every initial check and holds it by the end of the third week from the start of the teaching year | c: PASSIVE | v: deadline_weeks=3, deadline_from=start of the teaching year | q: Svako inicijalno...početka nastavne godine
+19.1 | d | written initial checks (pisane inicijalne provjere) | do not count towards the number of planned written checks of čl. 16 | r: čl. 16 | q: pisane inicijalne...ovog Pravilnika
+19.2 | x | T | grades the result of the initial check | c: it is entered in the notes and serves as feedback to the teacher, pupil and parent;PASSIVE | q: Rezultat inicijalne...koji se provjerava
+19.2 | o | T | explains to the pupils the established degree of mastery of the earlier content and, where needed, directs them to revise certain content | c: after the written initial check | q: Nakon pisane provjere...određenih sadržaja
+20.1 | o | SCH | has a framework schedule of written checks (okvirni vremenik), short written checks excepted, for the current school year
+20.2 | o | SCH | publishes the framework schedule for all classes on its notice board, and on its website if it has one, by the end of the third week of teaching in every education period | v: deadline_weeks=3, deadline_from=start of teaching in the education period
+20.3 | d | framework schedule (okvirni vremenik) | consists of a list of classes, a calendar of teaching days and the planned written checks entered in it, made by the implementing curriculum and the timetable of the classes
+20.4 | o | SCH | adopts and publishes the monthly schedule for every next month at the latest on the first teaching day of that month | c: PASSIVE | v: deadline_day=first teaching day of the month
+20.5 | c | T | decides to postpone or give up a written check set in the schedule, after an explanation and a new agreement with the pupils | c: exceptional situations
+20.6 | c | T | proposes the schedule for each class | q: Vremenik za svaki...učitelj/nastavnik
+20.6 | c | TC | harmonises and adopts the schedule for each class | q: usklađuje i donosi...vijeće
+21.1 | o | T | records the grade of an oral check in the register in the lesson, immediately after the check | c: PASSIVE | q: Nakon usmene provjere...odmah nakon provjere
+21.1 | o | T | records the grade of a written or other check in the register at the latest eight days after the check | c: PASSIVE | v: deadline_days=8, deadline_from=the check | q: a kod pisanih...dana nakon provjere
+21.2 | p | PP | objects to a recorded grade and asks the teacher in the class to explain it
+21.3 | p | CT | asks the teachers' council to check whether a grade recorded for a pupil is justified | c: on the proposal of a pupil of the class
+22.1 | o | T | sets the final grade of the subject, at the end of every education period and of the teaching year, as a reflection of the pupil's whole achievements during the school year, based on the notes and the grades in the register | c: st. (4) names the teacher who taught the subject | r: čl. 22 st. 4
+22.2 | d | final grade (zaključna ocjena) | at the end of the teaching year need not follow from the arithmetic mean of the grades entered in the education period | c: especially if the pupil showed progress in the second education period
+22.3 | x | T | sets a final grade at the end of an education period lower than the arithmetic mean of the grades entered in that period | c: PASSIVE
+22.4 | o | T | sets the final grade of the subject at the end of every education period and of the teaching year | c: the teacher who taught the subject | q: Zaključnu ocjenu...izvodio nastavu
+22.4 | c | CC | establishes (utvrđuje) the final grade of every subject | q: Zaključnu ocjenu...razredno vijeće
+22.4 | c | T | establishes the final grade | c: the teacher who taught the subject was prevented;the teacher is authorised by the director | q: Ako je učitelj/nastavnik...ovlasti ravnatelj
+22.5 | o | T | concludes and announces the grades of the subject in the last lesson | c: PASSIVE
+22.6 | x | T | sets a final grade at the end of the teaching year lower than the arithmetic mean of the final grade of the first education period and the grades entered in the second | c: 'u pravilu';PASSIVE
+22.7 | o | T | expresses the final grade descriptively in the first grade and at the end of the first education period of the second grade | c: PRIM;PASSIVE | r: čl. 33
+23 | c | CC | establishes the pupil's general success, on the proposal of the class teacher, by one grade that is the arithmetic mean rounded to a whole number, in line with the law | c: after the grades of the subjects are established | r: LAWP čl. 64;LAWS čl. 72
+24.1 | d | PP | general success is not established, the pupil is shown as ungraded and may continue in the second education period | c: the pupil is not graded in one or more subjects at the end of the first education period
+24.2 | o | SCH | sends the pupil to the subject examination(s) and organises them by the end of the school year | c: the pupil stayed ungraded in one or more subjects at the end of the teaching year;PASSIVE | v: deadline_from=end of the school year
+24.3 | o | SCH | sends the pupil to the class examination (razredni ispit) and organises it by the end of the school year | c: the pupil stayed ungraded in all subjects at the end of the teaching year;PASSIVE | v: deadline_from=end of the school year
+24.4 | o | T | establishes whether the grades comply with čl. 8 and čl. 22 st. (1) | c: the pupil was absent with excuse for more than 15 % of the yearly number of lessons;the pupil has enough grades for a final grade | v: percent_above=15 | r: čl. 8;čl. 22 st. 1 | q: Ako je učenik opravdano...ovog Pravilnika
+24.4 | p | T | does not set a final grade, with an explanation, so that the pupil stays ungraded in the subject and st. (2) applies | c: the pupil was absent with excuse for more than 15 % of the yearly number of lessons;the teacher considers that the grades do not comply with čl. 8 and čl. 22 st. (1) | v: percent_above=15 | r: čl. 24 st. 2 | q: Ukoliko predmetni...ovog članka
+25.1 | p | examination committee of the Ministry or the Zavod (ispitno povjerenstvo) | checks pupils' knowledge with objective tests during primary and secondary education
+25.2 | d | points achieved in the external check (postignuti bodovi) | do not influence the pupil's final success | r: čl. 25 st. 1 | q: Postignuti bodovi...uspjeh učenika
+25.2 | p | SEC | takes the points achieved in the external check as one of the criteria for enrolment | c: the Decision on the elements and criteria for the choice of candidates for the first grade of secondary school provides for it;PASSIVE | q: a mogu biti...razred srednje škole
+25.3 | c | MR | determines by a special regulation the time, content, extent and procedure of the external check of knowledge
+26.1 | p | pupil or parent (učenik, roditelj ili skrbnik) | files an appeal (žalba) against the final grade in one or more subjects with the teachers' council within three days of the end of the teaching year | v: deadline_days=3, deadline_from=end of the teaching year | q: Učenik, roditelj...nastavničkom vijeću
+26.1 | o | TC | appoints a commission within three days of receiving the appeal | c: the council neither rejects nor decides the appeal without a commission (st. (2), (3)) | v: deadline_days=3, deadline_from=receipt of the appeal | r: čl. 26 st. 2;čl. 26 st. 3 | q: Učiteljsko/nastavničko vijeće je dužno...imenovati povjerenstvo
+26.1 | o | COM | examines the pupil within three days of its appointment and establishes the grade | v: deadline_days=3, deadline_from=appointment of the commission | q: koje će ispitati...utvrditi ocjenu
+26.1 | o | COM | establishes the grade by agreement or by a vote | q: Povjerenstvo utvrđuje...glasovanjem
+26.1 | o | TC | decides the appeal by a decision (rješenje) based on the commission's grade and delivers it to the appellant | q: Na temelju ocjene...podnositelju žalbe
+26.2 | p | TC | rejects (odbaciti) the appeal without appointing a commission, by a decision delivered to the appellant | c: after inspection of the file;the appeal is late and filed by an authorised person (printed 'nije pravovremena i izjavljena od ovlaštene osobe', 'not filed by an authorised person' seems to be meant) | r: čl. 26 st. 1
+26.3 | p | TC | grants or refuses the appeal without appointing a commission, by a decision delivered to the appellant | c: after inspection of the file;there is a legal ground for it | r: čl. 26 st. 1
+26.4 | d | COM | consists of the pupil's class teacher or the class teacher's deputy, a teacher of the subject of the contested grade and another teacher of the same or a related subject | v: count_members=3 | r: čl. 26 st. 1 | q: Povjerenstvo iz stavka...srodnog predmeta
+26.4 | x | T | is a member of the commission | c: the teacher proposed the contested grade;the pupil or parent asks for the teacher's exclusion, with reasons | q: Učitelj/nastavnik koji je predložio...uz obrazloženje
+26.4 | p | T | is present at the examination without the right to examine and vote | c: the teacher proposed the contested grade and was excluded from the commission | q: ima mogućnost nazočnosti...glasovanja
+26.4 | p | TC | appoints to the commission a teacher of the same subject from another school | c: justified cases;PASSIVE, st. (1) names the teachers' council | q: U opravdanim slučajevima...druge škole
+26.4 | d | COM | its chair is the class teacher or the class teacher's deputy | q: Predsjednik povjerenstva...njegov zamjenik
+26.5 | d | TC | its decision under st. (1) is final | r: čl. 26 st. 1 | q: Odluka...je konačna
+26.5 | o | TC | changes the final grade | c: the grade was changed on appeal | q: Ukoliko je došlo...zaključnu ocjenu
+26.5 | o | SCH | issues a new certificate (svjedodžba) and corrects the grade in the registry book and other documents | c: the grade was changed on appeal | q: škola izdaje...upisanu ocjenu
+27.1 | o | COM | holds the written part first and then the oral part | c: the examination of čl. 26 is held in writing and orally;PASSIVE | r: čl. 26
+27.2 | o | COM | has one member present during the written examination | v: count_min=1
+28.1 | o | COM | keeps minutes of the examination of čl. 26 | c: PASSIVE | r: čl. 26
+28.2 | o | school (commission member named by the chair; član povjerenstva) | keeps the minutes
+28.3 | o | COM | enters in the minutes: data on the pupil, the questions of the written and oral part, the grade of the written part and the grade of the oral part | c: PASSIVE
+28.4 | o | COM | establishes the final grade from the grades of the written and oral part | c: PASSIVE | q: Zaključna ocjena...usmenog dijela ispita
+28.4 | o | PP | takes the oral part whatever the grade of the written part | q: Bez obzira na...usmeni dio ispita
+28.5 | o | COM | all members sign the minutes immediately after the agreement or vote on the final grade | q: Zapisnik potpisuju...zaključnoj ocjeni
+28.5 | o | school (commission member; član povjerenstva) | signs a separate opinion in the minutes | c: the member does not agree with a grade | q: Ako se član...izdvojeno mišljenje
+28.6 | o | COM | attaches the pupil's written work to the minutes | c: PASSIVE
+29.1 | o | CT | enters the grades from the register in the registry book (matična knjiga)
+29.2 | o | class teacher or another authorised person (razrednik ili druga ovlaštena osoba) | writes the pupil's certificate from the grades entered in the registry book
+29.3 | x | DIR | signs the certificate | c: the pupil's grades are not entered in the registry book
+30 | d | descriptive grade (opisna ocjena) | has an analytical structure: information on the pupil's achievements in segments of the programme, from which a picture of the pupil's progress can be formed and the next steps planned
+31.1 | o | T | takes into account, when giving a descriptive grade, how far the educational tasks set by the programme were achieved (knowledge, progress, skills, attitudes and values) | c: PRIM
+31.2.a | o | T | takes into account whether and how far the pupil mastered the content of the programme | c: PRIM;when giving a descriptive grade
+31.2.b | o | T | takes into account how far the pupil progressed since the start of the school year | c: PRIM;when giving a descriptive grade
+31.2.c | o | T | takes into account how independent the pupil is in work | c: PRIM;when giving a descriptive grade
+31.2.d | o | T | takes into account the pupil's attitude to work and duties | c: PRIM;when giving a descriptive grade
+32.1 | o | T | gives the descriptive grade of work and effort for every subject on the basis of following the pupil's work, effort and attitude to work and achievements | c: PRIM;PASSIVE
+32.2 | p | pupil or parent (učenik ili roditelj/skrbnik) | files with the teachers' council a written request to review the descriptive grade within three days of the end of the teaching year | c: PRIM;the pupil or parent objects to the descriptive grade | v: deadline_days=3, deadline_from=end of the teaching year
+32.3 | o | SCH | issues a new certificate and corrects the grade in the registry book and other documents | c: PRIM;the teachers' council changed the final grade on a parent's request to review the descriptive grade
+32.4 | d | TC | its decision on the descriptive grade is final | c: PRIM
+33.1 | o | T | explains the descriptive grade for every subject by levels of achievement in the first grade and at the end of the first education period of the second grade | c: PRIM;PASSIVE | q: Opisna ocjena...razinama postignuća
+33.1.a | d | descriptive grade (opisna ocjena) | level V is 'izuzetno uspješno' (exceptionally successful) | c: PRIM | v: level=5
+33.1.b | d | descriptive grade (opisna ocjena) | level IV is 'uspješno' (successful) | c: PRIM | v: level=4
+33.1.c | d | descriptive grade (opisna ocjena) | level III is 'vlada' (masters) | c: PRIM | v: level=3
+33.1.d | d | descriptive grade (opisna ocjena) | level II is 'djelomično vlada' (partly masters) | c: PRIM | v: level=2
+33.2 | o | T | gives the grade 'izuzetno uspješno' to a pupil who observes, connects and describes the key facts thoroughly, correctly and critically, solves problems, presents the content and uses the knowledge independently, makes something new with little help, is active in all forms of work, helps and encourages others and progressed exceptionally since the start of the school year | c: PRIM;PASSIVE | v: level=5
+33.3 | o | T | gives the grade 'uspješno' to a pupil who observes critically, connects, solves problems and presents the content with little help of the teacher and other pupils, shows interest when encouraged and progressed considerably since the start of the school year | c: PRIM;PASSIVE | v: level=4
+33.4 | o | T | gives the grade 'vlada' to a pupil who mastered the content at the level of reproducing basic terms, understands it but cannot apply or explain it, or applies it to simple examples with help, whose interest is unsteady and who progressed but needs additional effort | c: PRIM;PASSIVE | v: level=3
+33.5 | o | T | gives the grade 'djelomično vlada' to a pupil who mastered the basic terms at the level of recognition and reproduction, does not fully understand the content, needs constant help and supervision, gives up easily and needs additional effort and remedial work at school and at home | c: PRIM;PASSIVE;printed 'djelimično vlada' | v: level=2
+34.1 | o | T | enters in the notes column of the register only those observations of čl. 31 that the teacher can notice, that the pupil and parent can understand and that can help the final grading | c: PRIM;PASSIVE | r: čl. 31
+34.2 | o | T | writes notes that show clearly the pupil's progress, what the pupil mastered and what the pupil is at present able to do | c: PRIM;PASSIVE;printed 'zašto je trenutačno osposobljen'
+34.3 | o | T | words the notes so that they respect the pupil's personality | c: PRIM;PASSIVE
+35.1 | o | CT | grades the pupil's conduct as exemplary (uzorno), good (dobro) or bad (loše) | c: not in the first grade of primary education;the text names no body, LAWP čl. 64 st. (2) and LAWS čl. 72 st. (2) name the class teacher | v: grades_count=3
+35.2 | d | grade of conduct (ocjena iz vladanja) | does not enter into the pupil's general success
+36..a | o | PP | works conscientiously on the pupil's own education
+36..b | o | PP | contributes to achieving the purpose of education
+36..c | o | PP | attends lessons regularly
+36..d | o | PP | learns conscientiously and takes an active part in teaching
+36..e | o | PP | cultivates friendship and humane relations among pupils and school staff
+36..f | o | PP | takes care of the property the pupil uses and of the property of other pupils and school staff
+36..g | o | PP | respects the house rules
+36..h | o | PP | takes part in carrying out tasks
+36..i | o | PP | behaves decently at school and everywhere else, guards the pupil's own dignity and that of others, and the reputation of the pupil, other pupils, the class and the school
+36..j | o | PP | excuses absences and late arrivals in time
+37.1 | o | PAR | excuses the pupil's absences and late arrivals in person, or by a medical certificate in the case of hospital treatment, within seven teaching days of the absence | v: deadline_teaching_days=7, deadline_from=day of the absence
+37.2 | o | CT | agrees with the parents at the first parents' meeting on the way of excusing the pupil's absences
+37.3 | o | CT | informs the parent of the pupil's absence | c: PRIM;the parent did not excuse the absence within seven teaching days of it | v: teaching_days_unexcused=7 | q: Ako roditelj/skrbnik...o izostanku učenika s nastave
+37.3 | o | class teacher or pedagogue of the school (razrednik ili pedagog škole) | informs the parent in writing of the pupil's absence within seven teaching days of the absence | c: SEC;the parent did not excuse the absence within seven teaching days of it (the same seven days, as printed) | v: deadline_teaching_days=7, deadline_from=day of the absence | q: a u srednjoj školi...dana izostanka
+37.4 | d | excused absences (opravdani izostanci) | are those due to the pupil's illness, a death in the family, traffic problems, natural disasters, illness of family members and the like
+37.5.a | p | PP | is absent from a lesson with the approval of its teacher
+37.5.b | p | PP | is absent for up to three working days with the approval of the class teacher | v: working_days_max=3
+37.5.c | p | PP | is absent for up to seven working days with the approval of the director | v: working_days_max=7
+37.5.d | p | PP | is absent for more than seven working days with the approval of the teachers' council | v: working_days_above=7
+38.1.a | p | PP | gets the pedagogical measure oral praise (usmena pohvala) | c: the pupil achieves exceptional results
+38.1.b | p | PP | gets the pedagogical measure written praise (pisana pohvala) | c: the pupil achieves exceptional results
+38.1.c | p | PP | gets the pedagogical measure award (nagrada) | c: the pupil achieves exceptional results
+38.2 | o | SCH | gives oral praise, written praise and awards at the end of the teaching year for results in learning and exemplary conduct, results in extracurricular activities, exemplary attitude to teachers and pupils, proper attitude to property, and participation and results in municipal, cantonal, regional, state and international competitions | c: PASSIVE
+38.3.a | d* | pedagogical measures (pedagoške mjere) | for breach of duty, failure to fulfil obligations and violent behaviour, in the primary school: 1) warning (opomena), 2) reprimand (ukor), 3) strict reprimand (strogi ukor), 4) transfer to another class and/or another school (premještaj) | c: PRIM | v: count=4 | q: u osnovnoj školi...drugu školu
+38.3.b | d* | pedagogical measures (pedagoške mjere) | for breach of duty, failure to fulfil obligations and violent behaviour, in the secondary school: 1) warning (opomena), 2) reprimand (ukor), 3) warning before exclusion (opomena pred isključenje), 4) exclusion from school (isključenje iz škole) | c: SEC | v: count=4 | q: u srednjoj školi...isključenje iz škole
+38.4 | d | pedagogical measures (pedagoške mjere) | are imposed during the school year and hold for the current school year | c: not the measures of st. (1);st. (5) makes an exception | r: čl. 38 st. 1;čl. 38 st. 5
+38.5 | d | PP | permanently loses the right to education in that class or that school | c: PRIM: transfer to another class and/or another school imposed for physical and/or psychological violence against another | r: čl. 38 st. 4 | v: retention=permanent | q: Izuzetak od stavka...drugom u osnovnoj školi … U tom slučaju...toj školi
+38.5 | d | PP | permanently loses the right to education in that school | c: SEC: exclusion imposed for physical and/or psychological violence against another | r: čl. 38 st. 4 | v: retention=permanent | q: pedagoška mjera isključenja...toj školi
++ S24
+38a.1 | o | SCH | takes into account the best interest of the pupil, the educational purpose of the measure, the proportion between the gravity of the breach and the measure, and equal treatment of pupils in comparable circumstances | c: when deciding on a pedagogical measure
+38a.2 | o | SCH | takes into account the nature and gravity of the breach, its circumstances, the pupil's age and development, the degree of responsibility, the consequences, the pupil's earlier behaviour and mitigating and aggravating circumstances | c: when determining the measure;PASSIVE
+38a.3 | d | pedagogical measures (pedagoške mjere) | a measure for behaviour that this Rulebook prescribes as an independent reason does not depend on a milder measure imposed earlier | c: not where a measure imposed earlier is prescribed as a special condition of the measure
+38a.4 | o | SCH | lets the pupil state his or her view of the circumstances important for the decision, according to age and maturity, respecting the provisions of this Rulebook on the procedure | c: in the procedure of imposing a measure;PASSIVE
+38b.1 | o | SCH | carries out continuously preventive educational activities for responsible behaviour, non-violent solving of conflicts, safe use of digital technologies and respect for the rights and dignity of others
+38b.2 | o | SCH | considers suitable educational and advisory support to the pupil, with the parent and the professional service of the school, before imposing a measure | c: the nature and gravity of the breach allow it | q: Prije izricanja...stručnom službom škole
+38b.2 | d | pedagogical measures (pedagoške mjere) | support to the pupil is not a condition of a measure when the prescribed conditions for it are met | q: pri čemu poduzimanje...njezino izricanje
+38b.3 | o | SCH | acts by the Inter-institutional protocol on violence in the schools of the canton (Narodne novine ŽZH 14/25) and other applicable regulations | c: cases of violence | r: Međuinstitucijski protokol o postupanju u slučajevima nasilja u školama Županije Zapadnohercegovačke (14/25) | q: U slučajevima nasilja...mjerodavnim propisima
+38b.3 | o | SCH | takes measures to protect the pupil without delay and informs the competent bodies when this is prescribed | c: cases of violence;this Rulebook does not exclude the duty | q: primjena ovoga Pravilnika...kada je to propisano
++
+39.1 | c | CT | imposes the measure oral praise | q: Pedagošku mjeru usmena...razrednik učenika
+39.1 | c | CC | imposes the measure written praise | q: pisanu pohvalu izriče razredno vijeće
+39.2.a | o | CT | gives oral praise only if the pupil is of exemplary conduct, stands out in the activities of the class community and cooperates well with pupils and teachers | c: both conditions of the list are required;st. (1) names the class teacher | r: čl. 39 st. 1
+39.2.b | o | CT | gives oral praise only if the pupil has an average of grades of 4.50 or more | c: both conditions of the list are required;st. (1) names the class teacher | v: grade_average_min=4.50 | r: čl. 39 st. 1 | q: ima prosjek ocjena 4.50 i više
+39.3.a | o | CC | gives written praise only if the pupil is of exemplary conduct, stands out in the activities of the class community and cooperates well with pupils and teachers | c: both conditions of the list are required;st. (1) names the class council | r: čl. 39 st. 1
+39.3.b | o | CC | gives written praise only if the pupil has an average of grades of 5.00 | c: both conditions of the list are required;st. (1) names the class council | v: grade_average_min=5.00 | r: čl. 39 st. 1 | q: ima prosjek ocjena 5.00
+39.4 | o | SCH | gives the pupil a written certificate of praise (Pohvalnica) | c: the measure written praise was imposed
+40.1.a | o | TC | gives the award only if the pupil is of exemplary conduct and stands out in extracurricular and out-of-school activities, competitions, reviews and other activities | c: all three conditions of the list are required;the text names no body, LAWP čl. 71 st. (2) and LAWS čl. 80 st. (2) name the teachers' council
+40.1.b | o | TC | gives the award only if the pupil has an average of grades of 5.00 | c: all three conditions of the list are required;the text names no body, LAWP čl. 71 st. (2) and LAWS čl. 80 st. (2) name the teachers' council | v: grade_average_min=5.00 | q: ima prosjek ocjena 5.00
+40.1.c | o | TC | gives the award only if the pupil won one of the first three places at a cantonal competition | c: all three conditions of the list are required;the text names no body, LAWP čl. 71 st. (2) and LAWS čl. 80 st. (2) name the teachers' council | v: rank_max=3
+40.2 | p | SCH | gives as an award a medal, book, equipment or material for a subject, money, a multimedia device or another award, within its means
+41 | o | SCH | presents praise and awards publicly on important dates, the school day, anniversaries, jubilees, at ceremonies or when certificates are handed out | c: PASSIVE
+42.1.a | o | CT | imposes a warning (opomena) on a pupil for a careless attitude to lessons and learning | c: BYCT
+42.1.b | o | CT | imposes a warning (opomena) on a pupil for disturbing the teacher in lessons and other educational work | c: BYCT
+42.1.c | o | CT | imposes a warning (opomena) on a pupil for irregularly bringing school material and equipment | c: BYCT
+42.1.d | o | CT | imposes a warning (opomena) on a pupil for improper behaviour at school and outside it | c: BYCT
+42.1.e | o | CT | imposes a warning (opomena) on a pupil for unexcused absence from lessons and other educational work in line with this Rulebook | c: BYCT | r: čl. 49;čl. 50
+42.1.f | o | CT | imposes a warning (opomena) on a pupil for misuse of information and communication technologies by recording and photographing without authorisation pupils at school and school staff at school and outside it | c: BYCT
+42.1.g | o | CT | imposes a warning (opomena) on a pupil for using a mobile phone or another personal electronic device inside and outside the school building during the stay at school | c: PRIM;not for educational, health or other justified purposes with the approval of the school, or of the teacher during educational work, in line with the school's rules;BYCT;S24
+42.1.h | o | CT | imposes a warning (opomena) on a pupil for the forbidden use of a mobile phone or another personal electronic device during educational work | c: SEC;not for educational, health or other justified purposes with the approval of the school, or of the teacher during educational work, in line with the school's rules;BYCT;S24
+42.1.i | o | CT | imposes a warning (opomena) on a pupil for disturbing educational work after the teacher's warning | c: BYCT;S24
+42.1.j | o | CT | imposes a warning (opomena) on a pupil for polluting the school premises or the environment | c: BYCT;S24
+42.1.k | o | CT | imposes a warning (opomena) on a pupil for damaging school or another's property with minor damage | c: BYCT;S24
+42.1.l | o | CT | imposes a warning (opomena) on a pupil for using forbidden sources, aids or content to gain an unfair advantage in checking and grading | c: BYCT;S24
+42.1.m | o | CT | imposes a warning (opomena) on a pupil for inciting another pupil to behaviour for which this Rulebook prescribes a warning | c: BYCT;S24
+42.2 | d | use of mobile phones and other personal electronic devices (korištenje uređaja) | during the breaks between lessons is not by itself a breach under st. (1) h) | c: SEC;S24 | r: čl. 42 st. 1 tač. h
+42.3 | p | SCH | regulates by its house rules how the devices of st. (2) are used during breaks, for safety, privacy and undisturbed work, in line with this Rulebook | c: SEC;S24 | r: čl. 42 st. 2
+42.4 | d | warning (opomena) | entails the conduct grade 'dobro' (good)
+43.1.a | o | CC | imposes a reprimand (ukor) on a pupil for deliberately damaging or destroying the property of the school, other pupils, teachers or other staff | c: BYCC
+43.1.b | o | CC | imposes a reprimand (ukor) on a pupil for provoking a physical fight or taking part in it at school or outside it | c: BYCC
+43.1.c | o | CC | imposes a reprimand (ukor) on a pupil for repeating several times offences for which a warning is provided and was imposed | c: BYCC;a warning was imposed earlier
+43.1.d | o | CC | imposes a reprimand (ukor) on a pupil for violent behaviour and hate speech, verbal incitement to conflict and violence, and publishing improper content on social networks | c: BYCC
+43.1.e | o | CC | imposes a reprimand (ukor) on a pupil for violating a person's dignity by belittling, insulting or spreading untruths about another pupil or a member of staff | c: BYCC
+43.1.f | o | CC | imposes a reprimand (ukor) on a pupil for unexcused absences from lessons and other educational work in line with this Rulebook | c: BYCC | r: čl. 49;čl. 50
+43.1.g | o | CC | imposes a reprimand (ukor) on a pupil for disturbing educational work so that it cannot go on | c: BYCC;S24
+43.1.h | o | CC | imposes a reprimand (ukor) on a pupil for deliberately concealing another pupil's violence to protect the perpetrator, or knowingly giving untrue data to that end | c: not where the pupil did not report or give data out of fear, threat, coercion or other justified circumstances;not a pupil who is a victim of the violence;BYCC;S24
+43.1.i | o | CC | imposes a reprimand (ukor) on a pupil for obtaining, using or sharing without authorisation personal data of pupils or staff | c: no graver consequences occurred;BYCC;S24
+43.1.j | o | CC | imposes a reprimand (ukor) on a pupil for betting or gambling on school premises or at another place of educational work | c: BYCC;S24
+43.1.k | o | CC | imposes a reprimand (ukor) on a pupil for appropriating another's thing of small value | c: BYCC;S24
+43.2 | d | reprimand (ukor) | entails the conduct grade 'loše' (bad)
++ R24
+44.1.a | o | TC | STRICT endangering the safety of pupils, teachers, other staff or other persons | c: BYTC
+44.1.b | o | TC | STRICT destroying and forging pedagogical documents | c: BYTC
+44.1.c | o | TC | STRICT graver forms of taking away or destroying the property of the school, other pupils, teachers or other staff | c: BYTC
+44.1.d | o | TC | STRICT bringing or consuming alcohol, drugs, psychoactive substances and other substances forbidden to pupils, and bringing pyrotechnics and other dangerous objects, except weapons | c: BYTC
+44.1.e | o | TC | STRICT unexcused absences from lessons and other educational work in line with this Rulebook | c: BYTC | r: čl. 49;čl. 50
+44.1.f | o | TC | STRICT repeating offences for which a reprimand is imposed | c: the pupil goes on committing the same offences after the reprimand;BYTC
+44.1.g | o | TC | STRICT accessing without authorisation the electronic systems, databases or user accounts of the school or another person | c: without changing, deleting or destroying data;BYTC
+44.1.h | o | TC | STRICT coercion, blackmail or extortion against another pupil | c: BYTC
+44.1.i | o | TC | STRICT bringing in, or helping to enter, an unauthorised person who caused damage to a person or property on school premises or at another place of educational work | c: BYTC
+44.1.j | o | TC | STRICT hitting, taking part in a brawl or other behaviour that endangers the safety of a pupil or another person | c: no graver consequences occurred;BYTC
+44.1.k | o | TC | STRICT recording, publishing or sharing content of a violent or humiliating event in order to incite, ridicule, humiliate or spread it further | c: BYTC
+44.2 | d | strict reprimand (strogi ukor) or warning before exclusion (opomena pred isključenje) | entails the conduct grade 'loše' (bad)
+45.1.a | o | TC | OUT an especially grave case of attack on another pupil, a teacher, other staff or another person at school or outside it | c: BYTC
+45.1.b | o | TC | OUT exceptionally grave disturbance of lessons or other educational work that seriously endangers the safety of pupils, teachers or others | c: BYTC
+45.1.c | o | TC | OUT psychological or physical violence that caused graver physical or emotional consequences for another person | c: BYTC
+45.1.d | o | TC | OUT bringing or using a weapon or another dangerous object that can endanger a person's safety, or giving, selling or otherwise making available drugs or psychoactive substances to another pupil | c: BYTC
+45.1.e | o | TC | OUT especially grave forms of taking away or endangering school or other property | c: BYTC
+45.1.f | o | TC | OUT repeating graver offences after the strict reprimand (primary school) or the warning before exclusion (secondary school) | c: that measure was imposed earlier;BYTC
+45.1.g | o | TC | OUT unexcused absences from lessons and other educational work in line with this Rulebook | c: BYTC | r: čl. 49;čl. 50
+45.1.h | o | TC | OUT publishing, sharing or otherwise making available photographs, recordings, messages or other content by which another person's reputation, honour, dignity or privacy is gravely violated | c: BYTC
+45.1.i | o | TC | OUT accessing without authorisation the school's electronic systems or databases with change, deletion, destruction or misuse of data, or forging the school's electronic official documents | c: BYTC
+45.1.j | o | TC | OUT aggravated theft or other unlawful appropriation of another's thing of greater value | c: BYTC
+45.2 | d | transfer to another class and/or another school (premještaj) or exclusion from school (isključenje) | entails the conduct grade 'loše' (bad)
++
+46.1 | p | SCH | lifts or mitigates the measures warning, reprimand and strict reprimand / warning before exclusion | c: the pupil shows by behaviour, at the latest by the end of the teaching year, that he or she adopted an acceptable form of behaviour;st. (2) names the body that imposes the measure | v: deadline_from=end of the teaching year | r: čl. 46 st. 2
+46.2 | c | body that imposes the pedagogical measure (tijelo koje izriče mjeru) | decides on lifting or mitigating the measure
+47 | o | SCH | informs the parent in writing of a warning, reprimand, strict reprimand / warning before exclusion, or transfer to another class and/or school / exclusion from school within three days of imposing it | v: deadline_days=3, deadline_from=imposition of the measure
+48.1 | p | PAR | appeals against a pedagogical measure of čl. 38 st. (3) within three days of receiving the written notice | v: deadline_days=3, deadline_from=receipt of the written notice | r: čl. 38 st. 3
+48.2 | c | CC | decides on an appeal against a warning | q: O žalbi na izrečenu...razredno vijeće
+48.2 | c | TC | decides on an appeal against a reprimand | q: na mjeru ukor odlučuje učiteljsko/nastavničko vijeće
+48.2 | c | DIR | decides on an appeal against a strict reprimand | c: PRIM | q: na mjeru strogi ukor odlučuje ravnatelj
+48.2 | c | SB | decides on an appeal against a transfer to another class or another school, a warning before exclusion and an exclusion from school | q: na mjeru premještaj...školski odbor
+48.3 | p | body that decides the appeal against the measure (tijelo koje odlučuje o žalbi) | rejects (odbaciti) the appeal by a decision delivered to the appellant | c: after inspection of the file;the appeal is late and filed by an authorised person (printed 'nije pravovremena i izjavljena od ovlaštene osobe', 'not filed by an authorised person' seems to be meant) | r: čl. 48 st. 1
+48.4 | p | TC | grants or refuses the appeal without appointing a commission, by a decision delivered to the appellant | c: after inspection of the file;there is a legal ground for it;st. (2) gives the teachers' council only appeals against a reprimand | r: čl. 48 st. 1;čl. 48 st. 2
+48.5 | d | decision on the appeal against the measure (odluka po žalbi) | is final | r: čl. 48 st. 1 | q: Odluka po žalbi...je konačna
+48.5 | o | TC | changes the final grade | c: the conduct grade was changed on appeal | q: Ukoliko je došlo...zaključnu ocjenu
+48.5 | o | SCH | issues a new certificate and corrects the grade in the registry book and other documents | c: the conduct grade was changed on appeal | q: škola izdaje...upisanu ocjenu
+48.6 | p | PP | attends lessons in the school from which he or she is transferred or excluded until the final decision has legal force
+48.7 | x | PP | takes the examinations of the grade in another school in that school year | c: the pupil is excluded from school | r: LAWS čl. 80 st. 8
+49 | d | RB | sets special criteria for pedagogical measures by the number of unexcused absences in primary schools | c: PRIM;T49 | q: Cijeneći redovitu...kako slijedi
+49 | d | conduct grade (vladanje) | is exemplary (uzorno) for up to 2 unexcused absences | c: PRIM;P1;T49 | v: absence_hours_max=2 | q: PRVO OBRAZOVNO RAZDOBLJE … DO 2...UZORNO
+49 | o | CT | imposes a warning, conduct 'dobar', for 3 to 7 unexcused absences | c: PRIM;P1;T49;BYCT | v: absence_hours_min=3, absence_hours_max=7 | q: PRVO OBRAZOVNO RAZDOBLJE … 3 – 7...OPOMENA
+49 | o | CC | imposes a reprimand, conduct 'loše', for 8 to 10 unexcused absences | c: PRIM;P1;T49;BYCC | v: absence_hours_min=8, absence_hours_max=10 | q: PRVO OBRAZOVNO RAZDOBLJE … 8 – 10...UKOR
+49 | o | TC | imposes a strict reprimand, conduct 'loše', for 11 to 14 unexcused absences | c: PRIM;P1;T49;BYTC | v: absence_hours_min=11, absence_hours_max=14 | q: PRVO OBRAZOVNO RAZDOBLJE … 11 – 14...STROGI UKOR
+49 | o | TC | imposes the transfer, conduct 'loše', for 15 unexcused absences | c: PRIM;P1;BARE;T49;BYTC | v: absence_hours=15 | q: PRVO OBRAZOVNO RAZDOBLJE … 15...PREMJEŠTAJ
+49 | d | conduct grade (vladanje) | is exemplary (uzorno) for up to 4 unexcused absences | c: PRIM;P2;T49 | v: absence_hours_max=4 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … DO 4...UZORNO
+49 | o | CT | imposes a warning, conduct 'dobar', for 5 to 9 unexcused absences | c: PRIM;P2;T49;BYCT | v: absence_hours_min=5, absence_hours_max=9 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 5 – 9...OPOMENA
+49 | o | CC | imposes a reprimand, conduct 'loše', for 10 to 12 unexcused absences | c: PRIM;P2;T49;BYCC | v: absence_hours_min=10, absence_hours_max=12 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 10 – 12...UKOR
+49 | o | TC | imposes a strict reprimand, conduct 'loše', for 13 to 16 unexcused absences | c: PRIM;P2;T49;BYTC | v: absence_hours_min=13, absence_hours_max=16 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 13 – 16...STROGI UKOR
+49 | o | TC | imposes the transfer, conduct 'loše', for 17 unexcused absences | c: PRIM;P2;BARE;T49;BYTC | v: absence_hours=17 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 17...PREMJEŠTAJ
+50 | d | RB | sets special criteria for pedagogical measures by the number of unexcused absences in secondary schools | c: SEC | q: Cijeneći redovitu...neopravdanih izostanaka
+50 | d | conduct grade (vladanje) | is exemplary (uzorno) for up to 4 unexcused absences | c: SEC;P1 | v: absence_hours_max=4 | q: PRVO OBRAZOVNO RAZDOBLJE … DO 4...UZORNO
+50 | o | CT | imposes a warning, conduct 'dobar', for 5 to 8 unexcused absences | c: SEC;P1;BYCT | v: absence_hours_min=5, absence_hours_max=8 | q: PRVO OBRAZOVNO RAZDOBLJE … 5 – 8...OPOMENA
+50 | o | CC | imposes a reprimand, conduct 'loše', for 9 to 12 unexcused absences | c: SEC;P1;BYCC | v: absence_hours_min=9, absence_hours_max=12 | q: PRVO OBRAZOVNO RAZDOBLJE … 9 – 12...UKOR
+50 | o | TC | imposes a warning before exclusion, conduct 'loše', for 13 to 16 unexcused absences | c: SEC;P1;BYTC | v: absence_hours_min=13, absence_hours_max=16 | q: PRVO OBRAZOVNO RAZDOBLJE … 13 – 16...OPOMENA PRED ISKLJUČENJE
+50 | o | TC | imposes the exclusion from school, conduct 'loše', for 17 unexcused absences | c: SEC;P1;BARE;BYTC | v: absence_hours=17 | q: PRVO OBRAZOVNO RAZDOBLJE … 17...ISKLJUČENJE
+50 | d | conduct grade (vladanje) | is exemplary (uzorno) for up to 7 unexcused absences | c: SEC;P2 | v: absence_hours_max=7 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … DO 7...UZORNO
+50 | o | CT | imposes a warning, conduct 'dobar', for 8 to 11 unexcused absences | c: SEC;P2;BYCT | v: absence_hours_min=8, absence_hours_max=11 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 8 – 11...OPOMENA
+50 | o | CC | imposes a reprimand, conduct 'loše', for 12 to 15 unexcused absences | c: SEC;P2;BYCC | v: absence_hours_min=12, absence_hours_max=15 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 12 – 15...UKOR
+50 | o | TC | imposes a warning before exclusion, conduct 'loše', for 16 to 20 unexcused absences | c: SEC;P2;BYTC;printed 'OPOMENA PREDISKLJUČENJE' | v: absence_hours_min=16, absence_hours_max=20 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 16 – 20...PREDISKLJUČENJE
+50 | o | TC | imposes the exclusion from school, conduct 'loše', for 21 unexcused absences | c: SEC;P2;BARE;BYTC | v: absence_hours=21 | q: DRUGO OBRAZOVNO RAZDOBLJE UKUPNO S PRVIM … 21...ISKLJUČENJE
+51.1 | o | T | acquaints all pupils at the start of the school year with the ways, elements and time plan of evaluation
+51.2 | o | T | gives pupils timely feedback on their individual achievements
+51.3 | o | T | informs the class teacher of every pupil who did not reach the minimum expected | q: Učitelj/nastavnik je obvezan...svakog učenika
+51.3 | o | CT | informs the parent that the pupil did not reach the minimum expected | q: razrednik je obvezan...roditelja/skrbnika
+52.1 | o | DIR | acquaints the teachers with this Rulebook at the start of every school year
+52.2 | o | T | informs the pupils of the forms, elements and criteria of following, checking and grading at the start of the teaching year | q: O oblicima...nastavne godine
+52.2 | o | CT | informs the parents of the forms, elements and criteria of following, checking and grading at the first parents' meeting | q: učenikove roditelje/skrbnike...roditeljskom sastanku
+53 | o | school (public primary and secondary; javna osnovna i srednja škola) | aligns the provisions of its statute that are contrary to this Rulebook within 30 days of its entry into force | v: deadline_days=30, deadline_from=entry into force of the Rulebook
+54 | d | RB | ends the validity of the Rulebook on the following and grading of pupils in primary and secondary school (Narodne novine ŽZH 10/14) from the start of its application | r: Pravilnik o načinu praćenja i ocjenjivanja učenika u osnovnoj i srednjoj školi (10/14)
+55 | d | RB | enters into force on the eighth day after publication and applies from the start of the school year 2018/2019 | v: in_force_days_after_publication=8, applies_from_school_year=2018/2019
+
+@ canton-zapadnohercegovacki/pravilnik-o-strucno-pedagoskom-nadzoru
+1 | d | RB | regulates professional-pedagogical supervision, the way and conditions of carrying it out, and the powers of the adviser or another person who carries it out
+2 | d | SUP | is the systematic and organised professional following of the carrying out of curricula, the organisation of teaching and other educational work in preschool institutions, primary and secondary schools ('institutions'), and of the professional and pedagogical work of educators, teachers, professional associates and heads
+3 | c | ZAV | carries out the supervision in educational institutions in Županija Zapadnohercegovačka and Hercegbosanska županija | q: Stručno-pedagoški nadzor obavlja...Hercegbosanskoj županiji
+3 | p | ZAV | carries out the supervision also in other cantons and municipalities | c: where needed;the Zavod signed a cooperation agreement with them | q: a po potrebi...ugovor o suradnji
+4.1 | c | ZDH | decide on carrying out the supervision | q: O provođenju...voditelj podružnice Zavoda
+4.1 | c | pedagogical institute (person authorised by the director and the head of the branch; ovlaštena osoba) | decides on carrying out the supervision | c: the director and the head of the branch are absent | q: a u njihovoj...oni ovlaste
+4.2.a | p | ZAV | carries out the supervision ex officio
+4.2.b | p | ZAV | carries out the supervision at the request of the ministry of education
+4.2.c | p | ZAV | carries out the supervision at the request of the educational inspection
+4.2.d | p | ZAV | carries out the supervision at the request of a school
+4.2.e | p | ZAV | carries out the supervision at the request of a teacher, parent or guardian
+4.2.f | p | ZAV | carries out the supervision in other cases in which the Zavod's professional council considers it necessary
+5.1 | c | ADV | carries out the supervision
+5.2 | p | EXT | carries out the supervision | c: the person is not an employee of the Zavod;the person meets the conditions for an adviser
+5.3 | c | ZD | decides on the choice of the external associate of st. (2) | r: čl. 5 st. 2
+5.4 | o | ZD | regulates in the decision of st. (3) and a contract the time of engagement, powers, rights and duties of the external associate | c: PASSIVE, st. (3) names the director for the decision | r: čl. 5 st. 3
+6 | d | ADV | the required education is set by the Zavod's rulebook on internal organisation and job classification | r: Pravilnik o unutarnjem ustrojstvu i sistematizaciji radnih mjesta Zavoda
+7.1 | o | ADV | carries out the supervision on the basis of an order (nalog) of the director of the Zavod and the head of its branch
+7.2 | o | ADV | answers for failing to carry out the supervision or for exceeding the powers set by the order
+8.1 | d | ADV | has a card (iskaznica) that proves the official capacity and powers
+8.2 | o | ZAV | keeps records of the issue, exchange and return of the advisers' official cards
+8.3 | x | ADV | uses the card for anything but the supervision within the adviser's competence
+8.4 | d | ADV | using the card for other purposes entails disciplinary and criminal liability
+8.5 | x | ADV | gives the card to another person | c: PASSIVE
+8.6 | c | ZD | prescribes the form of the card and the way of issuing it | r: čl. 8 st. 1
+9..a | o | ADV | carries out the supervision by inspecting the carrying out of the institution's annual plan and programme of work | c: PASSIVE, čl. 5 st. (1) names the adviser
+9..b | o | ADV | carries out the supervision by following lessons and other educational work directly | c: PASSIVE, čl. 5 st. (1) names the adviser
+9..c | o | ADV | carries out the supervision by inspecting pedagogical records and documents | c: PASSIVE, čl. 5 st. (1) names the adviser
+9..d | o | ADV | carries out the supervision by talking to pupils, parents and educational staff | c: PASSIVE, čl. 5 st. (1) names the adviser
+10..a | o | ADV | supervises the performance and carrying out of the institution's annual plan and programme of work
+10..b | o | ADV | supervises the planning, organising and holding of lessons and other educational work
+10..c | o | ADV | supervises the professional use of textbooks, teaching materials and aids
+10..d | o | ADV | supervises whether the pedagogical, didactic and methodical requirements of teaching are met
+10..e | o | ADV | supervises the keeping of professional and pedagogical documents
+10..f | o | ADV | supervises examinations and the way of following pupils' progress and grading them
+10..g | o | ADV | supervises the professional development of educational staff
+11..a | o | ADV | proposes measures to improve the educational system
+11..b | o | ADV | gives professional help to educators, teachers and professional associates and cares for their professional and pedagogical development
+11..c | o | ADV | follows the results of the institution's educational work and the level of knowledge and skills of children and pupils
+11..d | o | ADV | encourages pupils' competitions and follows experimental programmes
+11..e | o | ADV | assesses the functionality of premises and equipment and proposes measures to modernise them
+11..f | o | ADV | follows the work of the professional bodies of the institution
+12.1 | o | ADV | informs the director of the institution in good time of the time of the supervision | c: st. (2) makes an exception
+12.2 | p | ADV | carries out the supervision without notice | c: by way of exception;the purpose of the supervision requires it;PASSIVE | r: čl. 12 st. 1
+12.3 | o | director of the institution and the person whose work is supervised (ravnatelj ustanove i osoba čiji se rad nadzire) | give the adviser for inspection the documents and records asked for and other data and information needed, and ensure other conditions for undisturbed supervision
+13.1 | o | ADV | carries out general, special and individual supervision by inspecting the work of the institution, or of a teacher, director and assistant director
+13.2 | d | general supervision (opći nadzor) | is carried out by inspecting and evaluating the quality of the institution's work in achieving its aims and tasks and the curriculum
+13.3 | c | ZCO | carries out the general supervision of st. (2) | c: the commission has three members | v: count_members=3 | r: čl. 13 st. 2 | q: Opći nadzor...tri člana
+13.3 | c | ZD | forms the commission of three members for the general supervision | v: count_members=3 | q: povjerenstvo od tri člana koje formira ravnatelj Zavoda
+13.4 | d | special supervision (posebni nadzor) | is carried out on expressed need by inspecting and evaluating the institution's work in certain areas, aims and tasks, or the work of the director, assistant director and teachers | c: on expressed need
+13.5 | d | individual supervision (pojedinačni nadzor) | is carried out by inspecting and evaluating the work of individual teachers, directors and assistant directors, by being present at lessons, activities, examinations and other educational and professional work
+13.6 | c | ADV | carries out the individual supervision of st. (5) for the adviser's own subjects or areas | r: čl. 13 st. 5
++ part of the general supervision, which a commission of three carries out (čl. 13 st. (3))
+14..a | o | ZCO | follows educational work directly by coming to the institution or another place where it is carried out
+14..b | o | ZCO | is present at lessons, examinations and other educational work
+14..c | o | ZCO | is present at sessions of the professional and managing bodies and of the pupils' and parents' councils
+14..d | o | ZCO | inspects the teachers' preparations
+14..e | o | ZCO | inspects the grading and general success of pupils, classes and the school as a whole
+14..f | o | ZCO | examines the material and technical basis for educational work by modern pedagogical standards
+14..g | o | ZCO | inspects the work of the school library
+14..h | o | ZCO | inspects the data on the institution's self-evaluation
+14..i | o | ZCO | inspects the prescribed records and documents
+14..j | o | ZCO | collects data by questionnaires or talks with the director, teachers, pupils and parents or guardians
+14..k | o | ZCO | establishes the general, operational, staffing and material conditions of the institution's work
+14..l | o | ZCO | establishes the overall quality of the institution's educational work
++ part of the individual supervision, which advisers carry out (čl. 13 st. (6))
+15.1.a | o | ADV | inspects the education of teachers, directors and assistant directors
+15.1.b | o | ADV | inspects the preparation, planning and organisation of the work of teachers, directors and assistant directors
+15.1.c | o | ADV | inspects the work of teachers by being present at regular lessons and other educational work
+15.1.d | o | ADV | inspects the choice of teaching methods and forms and the use of teaching aids and textbooks
+15.1.e | o | ADV | inspects how far pupils mastered the content
+15.1.f | o | ADV | inspects the methods, forms and criteria of grading and the setting of final grades
+15.1.g | o | ADV | inspects the professional and pedagogical development of teachers, directors and assistant directors
++
+15.2 | p | ADV | gives a professional consultation during the supervision, for professional help and instruction | c: at the request of a teacher;PASSIVE
+16.1 | o | ADV | draws up minutes (zapisnik) of the supervision carried out
+16.2 | o | ADV | discusses the established state with the director, teacher or professional body of the institution on the basis of the minutes
+17.1 | o | ADV | draws up a finding (nalaz) on the basis of the minutes of čl. 16 | r: čl. 16 | q: Na osnovu zapisnika...sastavlja nalaz
+17.1 | o | ADV | draws up a clear finding | q: Nalaz mora biti jasan
+17.2 | d* | finding (nalaz) | consists of a text and a general assessment of the state, and contains: a description of the established state; the measures to be taken in the institution to remove irregularities and shortcomings; the measures proposed to the competent bodies of the institution; the time limits for the measures | q: Nalaz o stručno-pedagoškom...te sadrži
+17.3 | o | pedagogical institute (chair of the supervision commission; predsjednik povjerenstva) | draws up the finding on general supervision and delivers it to the supervised institution and its managing body | c: general supervision
+17.4 | o | ADV | draws up the finding and delivers it to the director of the institution and to the member of staff whose work was supervised | c: special and individual supervision;the adviser who carried out the supervision
+17.5 | o | IDIR | acquaints the teachers' council and the managing body of the institution with the general supervision carried out and the finding delivered | c: general supervision
+17.6 | c | ZD | adopts the standardised form of the finding from which the general assessment of the state is drawn
+18.1 | d* | general assessment of the state (opća ocjena stanja) | is expressed in words and by the grades: does not satisfy (ne zadovoljava); satisfies (zadovoljava); successful (uspješan); very successful (vrlo uspješan); excellent (izvrstan) | v: grades_count=5 | q: Opća ocjena stanja...i ocjenama
+18.2 | o | ADV | delivers the finding within 15 days of the day of the supervision | c: PASSIVE, čl. 17 st. (3) and (4) name the chair of the commission (general supervision) and the adviser (special and individual) | v: deadline_days=15, deadline_from=day of the supervision | r: čl. 17 st. 3;čl. 17 st. 4
+19.1 | o | commission or adviser (povjerenstvo ili savjetnik) | sets in the finding a time limit by which the shortcomings are to be removed | c: greater shortcomings are found in the institution's work or in the work of a teacher, director or assistant director;PASSIVE
+19.2 | x | commission or adviser (povjerenstvo ili savjetnik) | sets a time limit longer than six months | c: PASSIVE | v: deadline_months_max=6 | r: čl. 19 st. 1
+20.1 | o | IGB | considers the finding, takes suitable measures to remove the shortcomings and submits a written report on it to the Zavod within 30 days | c: the finding was delivered to it;the text says 'the institution, or the managing body' (ustanova, odnosno organ upravljanja) and names no start of the period | v: deadline_days=30 | q: Ustanova, odnosno organ...izvješće Zavodu
+20.1 | c | ZVC | considers the report and decides to accept it or that the supervision has to be repeated | q: Ovo izvješće razmatra...ponavljanja nadzora
+20.2 | o | ZAV | delivers the finding to the competent bodies for further action | c: the repeated supervision establishes that the shortcomings were not corrected
+21.1 | p | supervised person or institution (osoba i ustanova nad kojom je izvršen nadzor) | files objections to the adviser's finding with the director of the Zavod within 15 days of receiving the finding | v: deadline_days=15, deadline_from=receipt of the finding
+21.2 | p | supervised person or institution (osoba i ustanova nad kojom je izvršen nadzor) | files an objection to the decision of the director of the Zavod with the Ministry of Education, Science, Culture and Sport within 15 days of receiving it | c: the text does not say of which canton, čl. 22 gives a ministry of this name to Županija Zapadnohercegovačka | v: deadline_days=15, deadline_from=receipt of the decision of the director of the Zavod | r: čl. 21 st. 1
+22.1 | d | RB | enters into force on the day it is posted on the Zavod's notice board, after the consent of the ministries of education of Županija Zapadnohercegovačka and Hercegbosanska županija | c: the day of posting is not known | q: Pravilnik stupa...oglasnoj ploči Zavoda
+22.1 | o | ZAV | publishes the Rulebook in the gazettes of Županija Zapadnohercegovačka and Hercegbosanska županija | c: PASSIVE | q: bit će objavljen...Hercegbosanske županije
+
+@ canton-zapadnohercegovacki/pravilnik-o-utvrdjivanju-uvjeta-za-izbor-i-imenovanje-clanova-skolskih-odbora-osnovnih-i-srednjih-skola
+1 | d | RB | prescribes the conditions or criteria for the choice and appointment of members of the school boards of primary and secondary schools in the canton
++ CONC
+2..a | o | CAND | is a citizen of Bosnia and Herzegovina | c: every member
+2..b | o | CAND | is older than 18 | c: every member | v: age_years_above=18
+2..c | o | CAND | was not dismissed from the civil service as a disciplinary measure at any level of government in Bosnia and Herzegovina in the three years before the day the vacant position was published | c: every member | v: period_years=3
+2..d | o | CAND | has not been convicted of criminal offences that make the person unworthy of the duty | c: every member;item e) until 13/18 (in force 2018-06-19), which deleted the earlier item d) on elected officials and holders of public office
+2..e | o | CAND | is not a person to whom Article IX.1 of the Constitution of Bosnia and Herzegovina applies | c: every member;item f) until 13/18 (in force 2018-06-19) | r: Ustav Bosne i Hercegovine čl. IX st. 1
+3.1.a | o | CAND | has the seventh or sixth degree of education, or the first, second or third cycle of Bologna higher education | c: REPG | v: degree_min=6
+3.1.b | o | CAND | has at least one year of work experience in the profession | c: REPG | v: work_experience_years_min=1
+3.1.c | o | CAND | has not been forbidden by a court judgment to act in a school board or governing board | c: REPG
+3.1.d | o | CAND | has not been convicted of criminal offences or an economic offence in the field of economic or financial crime in the five years from the day the judgment became final, the time of serving a prison sentence excluded | c: REPG | v: period_years=5
+3.1.e | o | CAND | has no direct or indirect interest in any activity that would lead to a conflict of interest with the official duty | c: REPG
+3.1.f | o | CAND | is not the director of the school, a relative of the director up to the second degree in the direct or collateral line, or the assistant director | c: REPG | v: kinship_degree_max=2 | r: LAWP čl. 93 st. 14
+3.2.a | o | CAND | has the seventh or sixth degree of education, or the first, second or third cycle of Bologna higher education | c: REPT | v: degree_min=6
+3.2.b | o | CAND | has at least one year of work experience in the profession | c: REPT | v: work_experience_years_min=1
+3.2.c | o | CAND | has not been forbidden by a court judgment to act in a school board or governing board | c: REPT
+3.2.d | o | CAND | has not been convicted of criminal offences or an economic offence in the field of economic or financial crime in the five years from the day the judgment became final, the time of serving a prison sentence excluded | c: REPT | v: period_years=5
+3.2.e | o | CAND | has no direct or indirect interest in any activity that would lead to a conflict of interest with the official duty | c: REPT
+3.2.f | o | CAND | is employed in the school for whose board the person applies | c: REPT
+3.2.g | o | CAND | is not the director of the school, a relative of the director up to the second degree in the direct or collateral line, or the assistant director | c: REPT | v: kinship_degree_max=2 | r: LAWP čl. 93 st. 14
+3.3.a | o | CAND | has not been forbidden by a court judgment to act in a school board or governing board | c: REPP
+3.3.b | o | CAND | has not been convicted of criminal offences or an economic offence in the field of economic or financial crime in the five years from the day the judgment became final, the time of serving a prison sentence excluded | c: REPP | v: period_years=5
+3.3.c | o | CAND | has no direct or indirect interest in any activity that would lead to a conflict of interest with the official duty | c: REPP
+3.3.d | o | CAND | has a child who attends the school for whose board the person applies | c: REPP
+3.3.e | o | CAND | is not the director of the school, a relative of the director up to the second degree in the direct or collateral line, or the assistant director | c: REPP | v: kinship_degree_max=2 | r: LAWP čl. 93 st. 14
++
+4 | d | RB | enters into force on the day of its adoption | c: adopted on 2018-06-12, published on 2018-06-18 (12/18) | v: in_force_days_after_adoption=0 | q: Ovaj Pravilnik stupa na snagu danom donošenja
+4 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: a objavit će se...Zapadnohercegovačke

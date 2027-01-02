@@ -167,3 +167,10 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno
   povjerenstvo)`, `person keeping the Register (čl. 10)`. Classification: one `definition` norm per area (čl. 2) and per field (čl. 3, area N is `st. N`), the branches as
   printed in `action`, `count_branches`. Fines in DEM: `fine_min_dm` / `fine_max_dm`.
+- The Zapadnohercegovački kanton rulebooks on assessment, supervision and school boards (MH-3497; 15/18 with 24/26, 15/18, 12/18 with 13/18; text in
+  `scripts/corpus/zzh_school_rulebooks_norms.txt`) use the MH-211 bodies, with `teacher (učitelj/nastavnik)` and `school (teachers' council; učiteljsko/nastavničko vijeće)` where the text
+  names both schools' terms. A reason for a pedagogical measure is an `obligation` of the body that imposes it, which a condition takes from the school laws; each row of the tables of absences is one
+  norm on the article. A limit on checks ('najviše', 'samo') is a `prohibition` of more, with `count_per_…_max`. Supervision: `pedagogical institute (adviser; stručni savjetnik)`,
+  `(supervision commission; povjerenstvo)`, `(professional council; Stručno vijeće)`, `institution (managing body; organ upravljanja)`. Boards: `candidate for appointment (school board member; …)`, one `obligation`
+  per criterion and kind of member. Value keys: `count_per_period_min` / `_max` (an education period, obrazovno razdoblje), `absence_hours` (a bare number in the table), `weeks_before_end_of_period`,
+  `weeks_before_end_of_teaching_year`, `deadline_teaching_days`, `working_days_max` / `_above`, `level`. Leads: `documentation/leads/mh-3497-zzh-school-rulebooks.md`.

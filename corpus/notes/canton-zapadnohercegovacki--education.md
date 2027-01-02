@@ -40,6 +40,9 @@ Recipe `scripts/corpus/zzh_school_rulebooks.py`; the misprints kept are in each 
   absences | conduct and measure), so they have no `tač.` form. Their last rows print a bare number ('15', '17', '21').
 - **Supervision** is an act of the Zavod, for two cantons (čl. 3: also Hercegbosanska županija). Its day of entry into force is unknown
   (čl. 22: the day it was posted on the notice board).
+- **Reading of the norms (MH-3497).** The tables of čl. 49 and 50 have one norm per row; the unit of the absences is not printed (kept as `absence_hours`). čl. 38 st. (3) lists the measures '1)' to '4)' inside
+  a) and b): one norm per letter. čl. 26 st. (2) and 48 st. (3) print 'nije pravovremena i izjavljena od ovlaštene osobe', where 'nije' is missing before 'izjavljena', kept with a condition. čl. 37 st. (3) counts the secondary
+  school's seven days for the notice from the absence, the same seven days in which the parent may excuse it. čl. 42 st. (1) a) to f) and 43 st. (1) a) to f) are of 2018, the later items of 24/26.
 - **School boards.** Item d) of čl. 2 as first published (elected officials and holders of public office excluded) was deleted by 13/18
   a week after adoption; items d) and e) are the former e) and f). 'čl. 2 tač. d' of 12/18 is another rule than today's.
 
