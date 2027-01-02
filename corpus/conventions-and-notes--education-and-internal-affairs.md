@@ -21,6 +21,7 @@ Every block of the conventions for education, internal affairs, police and the c
 | Statute and bylaws of the RS Agency for Higher Education, and the List of titles (MH-3468; text in scripts/corpus/rs_higher_education_agency_norms.txt) | `conventions/education.md` |
 | Cantonal education laws of Srednjobosanski kanton (MH-193 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Cantonal preschool, adult education and recognition laws of Srednjobosanski kanton (MH-767 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
+| Five school and preschool rulebooks of Srednjobosanski kanton (MH-3520 …) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | Accreditation acts of Srednjobosanski kanton (MH-3513: the rulebook 5/25, its authentic interpretation 12/25, the decision on costs 8/25; text in scripts/corpus/sbk_accreditation_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |
 | The Srednjobosanski kanton textbook standard, criteria on redundant teachers and preschool standards (MH-3506; text in scripts/corpus/sbk_school_standards_norms.txt) | `conventions/education--cantons-hnk-zzh-sbk-k10.md` |

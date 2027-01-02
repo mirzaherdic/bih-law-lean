@@ -185,6 +185,10 @@ Acts: `canton-srednjobosanski/pravilnik-o-strucno-pedagoskom-nadzoru-u-odgojno-o
   of the Bosnian: one body.
 - **Cited by position**: the acts of 2003–2006 and the programme 6/19 number no paragraphs (`paragraphs_by_position`). The programme has points: cite `čl. IV`.
 - **Annexes**: the list of kinds of difficulty is `Prilog 1` of 13/06, the instruction on keeping the register is `Naputak` of 3/05.
+- **Norms of five of them** (MH-3520: 13/06, 3/05, the preschool rulebook of 2003, 6/19, 2/20): every paragraph and item read. The norms of the 2003 rulebook carry the condition of 10/17 čl. 79 st. (2).
+- **2003 rulebook, čl. 6 and 7**: the preschool standards (17/04, 8/06) čl. 6 repeat both and tell them apart by the founder: the Canton through the Ministry of Education (d), or through the
+  Ministry of Health and Social Policy (e). The rulebook does not print that difference.
+- **Leads** of these five: `documentation/leads/mh-3520-sbk-special-needs-preschool.md`.
 - **Own revenue, two rulebooks**: 13/15 (Ministry of Education) leaves 30 % to the cantonal budget (čl. 11, 14); 6/24 (Ministry of Finance, later,
   all budget users) gives the users 100 % (čl. 6) and repeals nothing in words. The decree 13/15 rests on is no longer in force.
 - **Supervision**: after 5/22 čl. 5 asks for no years of experience; čl. 6 st. (4) and (5) still refer to them.

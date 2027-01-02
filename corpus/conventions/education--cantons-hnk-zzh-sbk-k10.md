@@ -75,6 +75,13 @@ Those of Zapadnohercegovački kanton and Kanton 10 are in `corpus/conventions/ed
   `period_months_grades_1_5` / `_6_7` / `_8_9`, `groups_min`, `count_members` (`_min`, `_max`), `count_from_parents`,
   `census_year`, `school_year`, `budget_year`, `residence_years_min`, `count_min_newspapers`, `acquired_until`. Leads:
   `documentation/leads/mh-767-sbk-education.md`.
+- Five school and preschool rulebooks of Srednjobosanski kanton (MH-3520: special needs 13/06, register of secondary schools 3/05, preschool programmes of 2003, compulsory
+  preschool programme 6/19, preschool records 2/20; text in `scripts/corpus/sbk_special_needs_preschool_norms.txt`) use the canton's addressees and: `school (school professional team; školski
+  stručni tim)`, `stationary or mobile professional team (…)`, `special educational institution (…)`, `special educator (defektolog)`, `orientation list of difficulties (…)`; `Register of
+  secondary schools (…)`, `expert commission (stručno povjerenstvo)` with `(president; …)`; `educational institution (odgojno-obrazovna ustanova: …)` for who carries out the compulsory
+  programme. A document is the addressee of its own form and contents (`main register of children (matična knjiga)`), one norm with every item. An instruction annexed as `Naputak`
+  is cited whole (`#naputak`, `.2` …), as is the list `Prilog 1`, '(point N)' at the start of `action`. Value keys: `visual_acuity_max` (`_below`), `visual_field_degrees_max`, `hearing_loss_db_min` / `_max`,
+  `iq_min` / `_max`, `deadline_months_before`, `minutes_per_day`, `starts_on_latest`, `page_from_<language>` / `page_to_<language>`, `format_cm`.
 - The Srednjobosanski kanton rulebook on assessing teachers (MH-1222: 7/21 with 4/22, 6/23, 2/25; Bosnian, Latin) uses the MH-193 and MH-767
   bodies and: `teacher or professional associate (nastavnik i stručni saradnik)`, also `… with the title <title>`; `school (assessment
   commission; komisija)`, `appointments commission (komisija za imenovanja)`, `special commission (posebna komisija)`, `cantonal expert group
