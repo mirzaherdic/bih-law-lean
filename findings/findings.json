@@ -149354,9 +149354,9 @@
   {
     "id": "BIH-2745",
     "title": "Water act needed for an environmental permit: the body issuing the environmental permit applies for it (FBiH Zakon o vodama čl. 112 st. 2) vs the applicant must attach it as a final act or the application is dismissed (FBiH Zakon o zaštiti okoliša čl. 86 st. 3 tač. j, čl. 87 st. 2)",
-    "kind": "permission_conflict",
+    "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149407,14 +149407,19 @@
     ],
     "explanation": "Who: an investor who applies for an environmental permit for a new plant, and the ministry. Witness: the investor files the application without a water act and says that the ministry has to obtain the preliminary water consent. Under the water law that is right: the consent is obtained in the environmental permit procedure and the ministry applies for it. Under the environment law a final water act is part of the application, the preliminary consent being one of the acts meant (čl. 4), and without it the application is dismissed. The ministry has to apply for the consent and to dismiss the application for want of it. Priority: the environment law is later (2021 against 2006); the water law is the special law on water acts, and čl. 147 of the environment law keeps other laws in force where they do not contradict it. If *lex posterior* decides, čl. 112 st. 2 is dead (main objection: then settled). Doubts: (1) water law čl. 120 st. 1 also lets the investor apply, so an investor who obtains the consent first keeps both laws; the clash remains for one who relies on čl. 112; (2) the scope of čl. 112 is only plants that need both acts, the scope of čl. 86 every environmental permit, also for plants without a water act.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2745",
+      "theorem": "BihLaw.Findings.Bih2745.not_genuine"
+    },
+    "rejected_reason": "Settled for the environment law, proved in Lean (MH-1976): BihLaw.Findings.Bih2745.not_genuine, settled_by_date. (1) Čl. 147 of the environment law lets provisions of special laws on environmental matters go on applying where they are not contrary to it ('koji nisu u suprotnosti sa ovim zakonom nastavljaju se primjenjivati'), so a contrary one does not apply. The law itself counts the water law among these special rules (čl. 12 st. 3, čl. 14 st. 5). (2) As written the conditions cross: čl. 112 of the water law speaks also before the time for supplying the water act has passed, čl. 86 and 87 also of an existing plant that lacks only its water permit. So the later law prevails (in force 4. 3. 2021 against 28. 11. 2006), also without čl. 147. The applicant can do what the environment law asks: water law čl. 120 st. 1 lets the investor apply for the consent. Both grounds are inferences: čl. 147 does not say in words what stops applying; it is read as čl. 58 of the state pay law in BIH-2516 and 2517. Readings not taken: compared only at the moment of dismissal and without čl. 147, the water law is the special and earlier rule and the conflict genuine (conflict_without_clause). If čl. 112 st. 2 only orders the ministry to send the request, it can do that and still dismiss, and nothing collides (no_collision_if_only_request). Recorded as a duty conflict, because čl. 112 st. 2 is a duty of the ministry."
   },
   {
     "id": "BIH-2746",
     "title": "Hydropower plant of more than 2 and up to 5 MW on second-category water, less than 2 km from another such plant: water acts issued by the water agency (FBiH Zakon o vodama čl. 139 st. 1 tač. 7) vs by the cantonal ministry (čl. 139 st. 2 tač. 4)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149438,7 +149443,12 @@
     ],
     "explanation": "Who: the body that issues the water acts. Witness: two plants of 3 MW each, 1.5 km apart on a second-category river. By st. 1 tač. 7 the agency issues the acts; by st. 2 tač. 4 the cantonal ministry does, for each plant of up to 5 MW. An act of the wrong body is unlawful, and one plant cannot have both as the first instance (čl. 120 st. 3). 'MNJ' is a misprint for MW. Doubts: (1) the third indent of st. 1 is narrower for plants between 2 and 5 MW and may be the special rule (main objection); it is also wider, because it takes in plants above 5 MW, so the conditions cross as written; (2) st. 1 speaks of two or more plants built together, st. 2 of one; where a second plant is added later, it is open which body decides.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2746",
+      "theorem": "BihLaw.Findings.Bih2746.not_genuine"
+    },
+    "rejected_reason": "Settled within the act, proved in Lean (MH-1976): BihLaw.Findings.Bih2746.not_genuine (settled). The third indent of čl. 139 st. 1 tač. 7 is the exception to st. 2 tač. 4, so the water agency issues the water acts. A plant above 5 MW on category II water is the agency's already by the second indent (second_indent_covers_the_rest), so the third adds something only for plants of more than 2 and up to 5 MW, and there each of its cases is a case of st. 2 tač. 4. If the canton were competent there too, the indent would never do anything (never_usable_otherwise). Read as the exception, both keep a use: the canton has every plant up to 5 MW with no such plant near it, and every plant up to 2 MW (canton_keeps_a_use). The indent asks where the plants stand, not whether they are built together. This is an inference, not a clause: st. 2 does not say 'osim'. Reading not taken: the two items side by side as worded, whose conditions cross, would collide (conflict_if_side_by_side). The same reasoning as BIH-2694. Its twin, flood works on category II waters that may affect only the water estate along category I waters (st. 1 tač. 9 indent 2 against st. 2 tač. 6), is settled for the agency in the same way (twin_settled)."
   },
   {
     "id": "BIH-2747",

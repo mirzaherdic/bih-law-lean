@@ -1,9 +1,9 @@
 {
   "id": "BIH-2745",
   "title": "Water act needed for an environmental permit: the body issuing the environmental permit applies for it (FBiH Zakon o vodama čl. 112 st. 2) vs the applicant must attach it as a final act or the application is dismissed (FBiH Zakon o zaštiti okoliša čl. 86 st. 3 tač. j, čl. 87 st. 2)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: an investor who applies for an environmental permit for a new plant, and the ministry. Witness: the investor files the application without a water act and says that the ministry has to obtain the preliminary water consent. Under the water law that is right: the consent is obtained in the environmental permit procedure and the ministry applies for it. Under the environment law a final water act is part of the application, the preliminary consent being one of the acts meant (čl. 4), and without it the application is dismissed. The ministry has to apply for the consent and to dismiss the application for want of it. Priority: the environment law is later (2021 against 2006); the water law is the special law on water acts, and čl. 147 of the environment law keeps other laws in force where they do not contradict it. If *lex posterior* decides, čl. 112 st. 2 is dead (main objection: then settled). Doubts: (1) water law čl. 120 st. 1 also lets the investor apply, so an investor who obtains the consent first keeps both laws; the clash remains for one who relies on čl. 112; (2) the scope of čl. 112 is only plants that need both acts, the scope of čl. 86 every environmental permit, also for plants without a water act.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2745",
+    "theorem": "BihLaw.Findings.Bih2745.not_genuine"
+  },
+  "rejected_reason": "Settled for the environment law, proved in Lean (MH-1976): BihLaw.Findings.Bih2745.not_genuine, settled_by_date. (1) Čl. 147 of the environment law lets provisions of special laws on environmental matters go on applying where they are not contrary to it ('koji nisu u suprotnosti sa ovim zakonom nastavljaju se primjenjivati'), so a contrary one does not apply. The law itself counts the water law among these special rules (čl. 12 st. 3, čl. 14 st. 5). (2) As written the conditions cross: čl. 112 of the water law speaks also before the time for supplying the water act has passed, čl. 86 and 87 also of an existing plant that lacks only its water permit. So the later law prevails (in force 4. 3. 2021 against 28. 11. 2006), also without čl. 147. The applicant can do what the environment law asks: water law čl. 120 st. 1 lets the investor apply for the consent. Both grounds are inferences: čl. 147 does not say in words what stops applying; it is read as čl. 58 of the state pay law in BIH-2516 and 2517. Readings not taken: compared only at the moment of dismissal and without čl. 147, the water law is the special and earlier rule and the conflict genuine (conflict_without_clause). If čl. 112 st. 2 only orders the ministry to send the request, it can do that and still dismiss, and nothing collides (no_collision_if_only_request). Recorded as a duty conflict, because čl. 112 st. 2 is a duty of the ministry."
 }

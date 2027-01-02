@@ -131,6 +131,7 @@ RS Zakon o stvarnim pravima (124/08) against čl. 966 to 996 of the Zakon o obli
 'Ne može se održati prije …, niti 15 dana od …', and further on 'mogu se održati istovremeno' (Zakon o stečaju čl. 106 st. 2, 5; MH-2446, BIH-3687, 3691, rejected; RS čl. 101 st. 2, 5; MH-2478, BIH-3794, rejected): if every case of the permission is a case of the ban, the permission would
 never apply unless it is the exception. It is the narrower rule and prevails (`Settled`), provided the ban keeps other cases. An inference: say so, and prove the side-by-side reading as a control.
 So too an article that ends a right at the age limits of another and leaves out its exception for the incapable (FBiH veterans' law čl. 20, 37; MH-3076, BIH-2694, rejected): below the limits that exception adds nothing, so those are no other cases of it.
+So too an item of a list of competences whose other cases an earlier item of the same list already covers (FBiH water law čl. 139 st. 1 tač. 7, 9; MH-1976, BIH-2746, rejected): compare only what the item adds.
 
 **Not where the permission keeps other cases** (pistols may not be lent, sports weapons may, and these include pistols; MH-2038, BIH-2890, proved once): the conditions cross. Prove as controls the permission for the shared case alone, and the ban as its limit.
 No words decide; the finding stays a `candidate`, also after a cross-check.
@@ -182,6 +183,9 @@ One article of a law says that a matter is laid down by another law ('Odredbama 
 
 - **A law that leaves 'druge kriterije' of a right to the Government** (Kanton Sarajevo social protection law čl. 164; BIH-2106, 2123, 2124, proved twice): whether these include grounds that leave out someone the law names decides the result.
   Prove both; without words that decide, the finding stays a `candidate`. So too where a framework law has a cost borne 'u skladu s odgovarajućim zakonima' of the cantons (state preschool law čl. 44; BIH-2136).
+
+- **Special laws 'koji nisu u suprotnosti sa ovim zakonom nastavljaju se primjenjivati'** (FBiH Zakon o zaštiti okoliša 15/21 čl. 147; MH-1976, BIH-2745, rejected): an earlier special law on environmental matters, the water law among them (čl. 14 st. 5),
+  gives way where it is contrary, as under the state pay law's čl. 58. Write it as an `Exception`. An inference: prove the pair without it as a control. It does not reach a later law.
 
 ## 'Dozvoljen je samo' in a law on an activity against a ban in a weapons law
 

@@ -31,6 +31,7 @@ Of the cantonal communal laws only that of SBK was read. The law on secondary ra
 
 Certify: MH-1973 (BIH-2731 to 2734), MH-1974 (BIH-2735 to 2739), MH-1975 (BIH-2741 to 2744, 2747), MH-1976 (BIH-2740, 2745, 2746).
 With BIH-2746 judge its twin, not filed apart: flood works on category II waters that may affect only the water estate along category I waters (čl. 139 st. 1 tač. 9 indent 2 vs st. 2 tač. 6).
+Result (MH-1976): BIH-2745 and 2746 rejected, the twin settled with BIH-2746 (`BihLaw/Findings/Bih2746.lean`, `twin_settled`).
 
 ## The starting points of the issue
 
