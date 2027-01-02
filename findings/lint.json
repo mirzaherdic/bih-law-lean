@@ -7098,5 +7098,35 @@
   "certainty": "probable",
   "lean": "BihLaw.Lint.Generated.CantonSarajevoZakonOPlacamaINaknadamaUJavnimUstanovamaIzObla.lint_00686",
   "found_in": "MH-3298"
+ },
+ {
+  "id": "LINT-00687",
+  "category": "repeated_word",
+  "act": "canton-zapadnohercegovacki/pravilnik-o-kriterijima-i-postupku-ostvarivanja-prava-na-subvencioniranje-troskova-smjestaja-u-javne-ustanove",
+  "article": "čl. 2",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 59,
+  "evidence": "'u u' in čl. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOKriterijimaIPostu11682608.lint_00687",
+  "found_in": "MH-3309"
+ },
+ {
+  "id": "LINT-00688",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi",
+  "article": "čl. 44",
+  "quote": "članka 98. stavka 4.,13. i 14.ovoga Pravilnika",
+  "target": "čl. 98",
+  "target_act": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi",
+  "target_article": "čl. 98",
+  "target_paragraph": null,
+  "evidence": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi has 79 numbered articles, čl. 1 to čl. 79, and no čl. 98 (article list: canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOOpcimTehnickimIStrucnimUv.lint_00688",
+  "found_in": "MH-3309"
  }
 ]

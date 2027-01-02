@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00687",
+  "category": "repeated_word",
+  "act": "canton-zapadnohercegovacki/pravilnik-o-kriterijima-i-postupku-ostvarivanja-prava-na-subvencioniranje-troskova-smjestaja-u-javne-ustanove",
+  "article": "čl. 2",
+  "quote": "u u",
+  "target": "'u' twice",
+  "word": "u",
+  "paragraph": 1,
+  "offset": 59,
+  "evidence": "'u u' in čl. 2, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOKriterijimaIPostu11682608.lint_00687",
+  "found_in": "MH-3309"
+ }
+]

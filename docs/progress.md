@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3309 · Ingested 20 West Herzegovina bylaws on social protection and veterans: the base decision (8/08 with seven amendments), the care-home rulebook 12/09 with its staffing standards, six veterans' rulebooks and twelve coefficient decisions. 1/26 is still closed to guests, and no health insurance rulebook under čl. 20 st. (2) was found. Follow-ups MH-3796 to MH-3799.
 - 2027-01-02 · MH-3276 · Una-Sana social protection law and veterans' supplementary-rights law searched with all techniques: 20 candidates, BIH-4285 to BIH-4304, filed for certification as MH-3737 to MH-3740
 - 2027-01-02 · MH-3298 · Sixteen Sarajevo Canton acts ingested: the law on pay in social protection institutions and the bylaws under the social protection law (funerals, heating, hot meals, pocket money, rent, supervision, founding, directors, relatives' contributions, documents, classification, medical assessment, reports, records; 281 articles), amendments applied (70 edits), one lint finding. Norms: MH-3780 to MH-3782, search: MH-3783, the rest of the list: MH-3784.
 - 2027-01-02 · MH-3300 · Candidate search in the Kanton Sarajevo veterans' law, day workshops decree and instruction on social protection amounts: BIH-4401 to 4410 (certify: MH-3755, MH-3756), schedules ks-dpb-37 and ks-dpb-63 without overlap.

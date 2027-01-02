@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00688",
+  "category": "broken_internal_ref",
+  "act": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi",
+  "article": "čl. 44",
+  "quote": "članka 98. stavka 4.,13. i 14.ovoga Pravilnika",
+  "target": "čl. 98",
+  "target_act": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi",
+  "target_article": "čl. 98",
+  "target_paragraph": null,
+  "evidence": "canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi has 79 numbered articles, čl. 1 to čl. 79, and no čl. 98 (article list: canton-zapadnohercegovacki/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi/articles.jsonl).",
+  "certainty": "certain",
+  "lean": "BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOOpcimTehnickimIStrucnimUv.lint_00688",
+  "found_in": "MH-3309"
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "op": "replace",
+  "by": "2/18 čl. 1",
+  "article": "čl. I",
+  "old": "4/04 i 9/05",
+  "new": "4/04, 9/05, 21/12, 13/14 i 14/16"
+ },
+ {
+  "op": "replace",
+  "by": "2/18 čl. 2",
+  "article": "čl. II",
+  "old": "80",
+  "new": "100"
+ },
+ {
+  "op": "replace",
+  "by": "2/18 čl. 3",
+  "article": "čl. IV",
+  "old": "100",
+  "new": "250"
+ },
+ {
+  "op": "replace",
+  "by": "6/22 čl. 1",
+  "article": "čl. II",
+  "old": "100",
+  "new": "150"
+ },
+ {
+  "op": "replace_article",
+  "by": "11/22 čl. 1",
+  "article": "čl. IV",
+  "expect": "Ženi-majci",
+  "paragraphs": [
+   "Ženi-majci koja nije u radnom odnosu pripada novčana potpora u trajanju od 12 mjeseci u mjesečnom iznosu od 350,00 KM."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "24/22 čl. 1",
+  "article": "čl. I",
+  "expect": "Ovom Odlukom",
+  "paragraphs": [
+   "Ovom Odlukom utvrđuju se osnovice za izračun: visine stalne socijalne potpore i naknade za vrijeme čekanja na zaposlenje prema Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti obitelji s djecom."
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "24/22 čl. 2",
+  "article": "čl. IV",
+  "expect": "Ženi-majci",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace_article",
+  "by": "24/22 čl. 3",
+  "article": "čl. V",
+  "expect": "Za opremanje",
+  "paragraphs": [
+   "(brisano)"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "9/23 čl. 1",
+  "article": "čl. II",
+  "old": "150",
+  "new": "180"
+ },
+ {
+  "op": "replace",
+  "by": "3/24 čl. 1",
+  "article": "čl. II",
+  "old": "180",
+  "new": "200"
+ },
+ {
+  "op": "replace",
+  "by": "3/25 čl. 1",
+  "article": "čl. II",
+  "old": "200",
+  "new": "250"
+ }
+]

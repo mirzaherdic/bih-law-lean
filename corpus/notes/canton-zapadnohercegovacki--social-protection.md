@@ -44,3 +44,18 @@ Acts: `canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom` (the law),
   printed after f) is a condition of the norms on b) to f); g) (17/20) has none.
 - čl. 31 st. (2) of the veterans' law repeats čl. 16 st. (2), with 'u svrhu liječenja', although its aid is for social need. čl. 54 st. (2) prints its fine
   (500 to 1,000) without a currency; its norm has it in KM, as in st. (1).
+
+## Bylaws on social protection and on veterans (MH-3309)
+
+Acts: `canton-zapadnohercegovacki/odluka-o-utvrdjivanju-osnovice-i-visine-za-naknade-iz-zakona-o-socijalnoj-zastiti` (the base decision),
+`…/pravilnik-o-opcim-tehnickim-i-strucnim-uvjetima-za-osnivanje-i-rad-domova-socijalne-skrbi` (care homes), six `…/pravilnik-…` of the veterans' ministry,
+twelve `…/odluka-o-utvrdjivanju-koeficijenta-za-obracun-egzistencijalne-naknade-<issue>-<year>`. Each act's `meta.json` has its faults as printed.
+
+- **The base decision is cited by point**: 'čl. I' to 'čl. VII'. Points IV and V ended on 1. 9. 2022. The base by period is in its notes; 250 KM from 1. 1. 2025 is the latest.
+- **A coefficient holds for its period only.** State none for 2026: the decisions of 1/26 and 15/26 were not available.
+- **Care homes**: paragraphs are cited by position; the staffing standards are `Prilog I.1` to `Prilog I.4`. Many cross-references in the text point to the wrong article.
+- **Funeral costs**: 14/20 held until 27. 4. 2022, 12/22 since.
+- **Leads for the candidate search, not examined here**: coefficients of 1,20 to 1,60, although the law's čl. 37 st. (2) and 42 st. (2) speak only of lowering the benefit;
+  point III of the base decision (240 KM) against the social protection law's čl. 58 (50% of the base); objection and appeal periods of 5 days (health insurance) and
+  8 days (funeral, aid, placement) against the FBiH administrative procedure law; the funeral rulebook without the law's common-household condition (čl. 28 st. (1));
+  care homes čl. 43 (at least 70% of places for intensive care) beside čl. 51 (at most 40%), for different users; the area per bed in čl. 24, 36 and 43.
