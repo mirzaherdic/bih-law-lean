@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3535 · Una-Sana law and decree on officials' property: BIH-4012 (begun proceedings, heavier fine), BIH-4013 (electronic filing), BIH-4014 (content of the statement on leaving office) and BIH-4015 ('nosioci javnih funkcija') proved once; BIH-4016 ('poklon') rejected with a theorem.
 - 2027-01-02 · MH-3537 · Certify: free legal aid in Posavina and Kanton 10: BIH-4023, 4024 (repayment from improved means after a lost case) proved once; BIH-4021 (means of the opponent in the household) rejected with a theorem; cross-check filed; criminal-code sections of conflicts.md split off to conflicts--convictions.md
 - 2027-01-02 · MH-3120 · FBiH private practice rulebook against the health care law: BIH-3283, BIH-3284, BIH-3286 proved once (cross-check filed), BIH-3282 and BIH-3285 rejected with theorems; teams in the laws of Kanton 10 and Posavina added as BIH-4594 and BIH-4595 (certify issue filed)
 - 2027-01-02 · MH-3084 · Cross-checked BIH-2125, 2126, 2127, 2128 and 2132 (Kanton Sarajevo social protection law against the federal one): all five certified. BIH-2126 now rests on the gift of property (čl. 21 st. 2), which needs no open term; the bars of federal čl. 7 added to the first module of BIH-2128.

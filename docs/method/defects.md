@@ -107,6 +107,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   - **'… organizirana u skladu s ovim zakonom' in a glossary, beside a full definition in another article** ('javna priredba', three cantons; MH-2852, BIH-3346 to 3348, rejected): first look whether the law uses the term for
     what breaks its rules (a ban, a fine for holding it without a notice) and adds the compliance where it means it ('koja se održava u skladu s odredbama ovog Zakona'). Then the words name what the law governs and set no condition
     (BIH-0419 read 'u skladu sa odredbama ovog Zakona' so too). An inference: prove the condition as a control.
+  - **A term defined in the glossary and again, for fewer persons, at the head of its own article** ('poklon', Una-Sana law on officials' property; MH-3535, BIH-4016, rejected): look whether the next paragraphs give rules on the
+    term for persons the second text leaves out. Then it is a short form, no closed definition. An inference: prove the closed reading as a control. Without such a rule the failure stays (BIH-4015, proved once).
   - **'U smislu ovog zakona ne smatra se …' after a list of definitions** (MH-2046, BIH-2934, rejected): first look whether the act calls that paragraph 'izuzeci', also in a definition of another term. Then it is an exception and the
     definitions have a meaning. An inference: prove the two paragraphs side by side as a control.
   - `BihLaw/DefinitionsDemo.lean` proves fixture BIH-9004 (household and family member, indeterminate), two

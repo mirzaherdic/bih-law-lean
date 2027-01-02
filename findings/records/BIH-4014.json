@@ -19,6 +19,15 @@
     },
     {
       "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o prijavljivanju i postupku provjere podataka o imovini nosioca javnih funkcija u Unsko-sanskom kantonu",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 17/22 – prečišćeni tekst, 10/23, 20/24",
+      "article": "čl. 11 st. 2",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=658",
+      "quote": "nosilac javne funkcije i rukovodeći državni službenik dužan je dati izjavu da nisu pokrenute nikakve aktivnosti sticanja imovine iz člana 8. ovog Zakona"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
       "rank": "bylaw",
       "act": "Uredba o uspostavljanju i vođenju Registra ličnih podataka o imovini i postupku provjere imovine nosioca javnih funkcija u Unsko-sanskom kantonu",
       "gazette": "Službeni glasnik Unsko-sanskog kantona 20/22, 15/24",
@@ -36,5 +45,9 @@
       "quote": "Vlada Unsko-sanskog kantona će na prijedlog Ureda, definisati sadržaj izjave iz stava (3) ovog člana."
     }
   ],
-  "explanation": "Čl. 11 st. 2 of the law has an official who leaves office give a statement that no activities to acquire property were begun. Since law 20/24 (in force 3 August 2024) the Office prescribes the look and content of the form of that statement; before, the law said nothing on it and the decree of 2022 gave the content to the Government, on the Office's proposal. The decree was not changed. One content is to be fixed by two bodies: if the Office prescribes it alone, the decree is not followed; if the Government defines it, the content is not the Office's. The law stands higher and is later. Doubts: (1) the 'obrazac' of the statement and the 'sadržaj izjave' could be told apart, the Government giving the substance and the Office the form; but the law gives the Office the content too ('izgled i sadržaj'); (2) the two bodies can issue the same text, the Government on the Office's proposal; the clash is about who decides."
+  "explanation": "Proved once in MH-3535 (BihLaw.Findings.Bih4014.conflict), for the statement of an office-holder; the decree does not speak of managing civil servants (no_collision_civil_servant). Čl. 11 st. 2 of the law has an official who leaves office give a statement that no activities to acquire property were begun. Since law 20/24 (in force 3 August 2024) the Office prescribes the look and content of the form of that statement; before, the law said nothing on it and the decree of 2022 gave the content to the Government, on the Office's proposal. The decree was not changed. One content is to be fixed by two bodies: if the Office prescribes it alone, the decree is not followed; if the Government defines it, the content is not the Office's. The law stands higher and is later. Doubts: (1) the 'obrazac' of the statement and the 'sadržaj izjave' could be told apart, the Government giving the substance and the Office the form; but the law gives the Office the content too ('izgled i sadržaj'), and the decree names čl. 11 st. 2 of the law itself, so both are read as speaking of one content; on the other reading nothing collides (no_collision_two_contents); (2) the two bodies can issue the same text, the Government on the Office's proposal; the clash is about who decides, as in BIH-1194.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4014",
+    "theorem": "BihLaw.Findings.Bih4014.conflict"
+  }
 }

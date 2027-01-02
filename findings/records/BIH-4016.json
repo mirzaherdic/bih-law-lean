@@ -1,6 +1,6 @@
 {
   "id": "BIH-4016",
-  "status": "candidate",
+  "status": "rejected",
   "found_in": "MH-2998",
   "found_at": "2027-01-01",
   "title": "'Poklon u smislu ovog Zakona' defined twice in the Una-Sana law on declaring officials' property: a benefit given to the holder of public office or to another person of čl. 1 (čl. 4 tač. k), and one given to the holder of public office (čl. 13 st. 1)",
@@ -37,5 +37,10 @@
     "why": "Both paragraphs say what a gift is 'u smislu ovog Zakona'. A free journey worth 1,000 KM given to the spouse who lives with an official, in connection with the office, is a gift by čl. 4 tač. k ('drugom licu iz člana 1.': čl. 1 st. 3 names relatives of the household) and not by čl. 13 st. 1, which names only the holder of public office as the one who gets it.",
     "reading": "Each is read as a full definition ('u smislu ovog Zakona smatra se'), and 'drugo lice iz člana 1.' takes in the relatives of čl. 1 st. 3. If čl. 13 st. 1 were a short form of čl. 4 tač. k, one meaning would remain; the act does not say so."
   },
-  "explanation": "The act defines a gift twice for its whole text, with different receivers. What depends on it is whether a benefit given to a relative, or to a managing civil servant, has to be declared and handed over (čl. 13 st. 4, čl. 15). Doubts: (1) čl. 13 st. 4 binds the managing civil servant too and st. 1 speaks of 'poslova svog radnog mjesta', so st. 1 is loosely worded and a court may read it with čl. 4 tač. k; (2) čl. 13 st. 8 extends the rules on receiving to persons who take a gift 'u korist nosioca javne funkcije', which covers part of these cases but not a benefit the relative keeps; (3) čl. 4 tač. k leaves out gifts from close relatives and gifts up to 200 KM, which čl. 13 st. 1 does not say; čl. 13 st. 2 has the same limit, so this was not used."
+  "explanation": "The act defines a gift twice for its whole text, with different receivers. What depends on it is whether a benefit given to a relative, or to a managing civil servant, has to be declared and handed over (čl. 13 st. 4, čl. 15). Doubts: (1) čl. 13 st. 4 binds the managing civil servant too and st. 1 speaks of 'poslova svog radnog mjesta', so st. 1 is loosely worded and a court may read it with čl. 4 tač. k; (2) čl. 13 st. 8 extends the rules on receiving to persons who take a gift 'u korist nosioca javne funkcije', which covers part of these cases but not a benefit the relative keeps; (3) čl. 4 tač. k leaves out gifts from close relatives and gifts up to 200 KM, which čl. 13 st. 1 does not say; čl. 13 st. 2 has the same limit, so this was not used.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4016",
+    "theorem": "BihLaw.Findings.Bih4016.description_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-3535): BihLaw.Findings.Bih4016.description_satisfiable (and description_determined). On the candidate's reading, čl. 13 st. 1 a second full definition, the term has no meaning (control: full_unsatisfiable). But the act does not read čl. 13 st. 1 so: st. 2, 4, 5 and 6 of the same article rule on the 'poklon' a managing civil servant gets, who is no 'nosilac javne funkcije' (čl. 1 st. 1, čl. 4 tač. e, n), and st. 1 itself speaks of 'obavljanjem poslova svog radnog mjesta'. With st. 1 closed these rules would have no gift to govern for the civil servant (full_empties_civil_servant_rules). So st. 1 repeats čl. 4 tač. k in short, and čl. 4 tač. k says who receives. An inference from the article, not a clause; the same ground as in BIH-0419. What a relative must do with a gift kept for himself or herself the act does not say; that is no matter of the definition."
 }

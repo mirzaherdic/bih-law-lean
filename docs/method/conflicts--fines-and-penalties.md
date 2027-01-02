@@ -128,6 +128,9 @@ A law that keeps the old, heavier fines for earlier misdemeanours ('na prekršaj
 - **Witness**: an offence whose old and new ranges do not meet, by one person under both laws, without mitigating circumstances, not yet barred by limitation (FBiH čl. 50, 52 st. 3).
 - Silence of the new law is no conflict: only an express rule that keeps the old fines is.
 
+**A later law that finishes begun proceedings with a heavier fine** ('Započeti postupci dovršit će se prema odredbama ovog Zakona'; MH-3535, BIH-4012, proved once): the printed words of Convention čl. 7 st. 1 are enough. Where the rule binds only
+office-holders, whether it is a 'krivično djelo' is an `OpenTerm`. FBiH čl. 4 needs none, but a reading ('visina' laid down before the act is the one imposed): prove the other as a control. Check whether the new law also moved the last day it counts from.
+
 ## Two fine ranges for one act
 
 FBiH Zakon o prekršajima čl. 24: where one act is several misdemeanours ("više prekršaja"), a fine is fixed for each and a single one imposed
