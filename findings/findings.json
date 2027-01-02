@@ -240213,7 +240213,7 @@
   },
   {
     "id": "BIH-4435",
-    "title": "Unemployed mother in Kanton 10 who has lived there for less than three years: no cash aid (decision 6/23 čl. 3 st. 1 b) vs the federal right needs citizenship and residence in the Federation only, under the conditions of the federal law (FBiH law on support to families with children čl. 9 st. 1, čl. 10 st. 2, čl. 18)",
+    "title": "Unemployed mother in Kanton 10 who, like the child's father, has lived there for less than three years: no cash aid (decision 6/23 čl. 3 st. 1 b, st. 2) vs the federal right needs citizenship and residence in the Federation only, under the conditions of the federal law (FBiH law on support to families with children čl. 9 st. 1, čl. 10 st. 2, čl. 18)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -240227,6 +240227,15 @@
         "article": "čl. 3 st. 1 tač. b",
         "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
         "quote": "b) da ima neprekidno prebivalište na području Hercegbosanske županije u trajanju od najmanje 3 godine prije podnošenja zahtjeva za priznanje prava,"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+        "gazette": "Narodne novine Hercegbosanske županije 6/23",
+        "article": "čl. 3 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+        "quote": "Neuposlena rodilja koja ne ispunjava uvjete iz stavka (1) točke a) i b) ovog članka, pravo na naknade iz ove Odluke može ostvariti ako te uvjete ispunjava otac djeteta."
       },
       {
         "jurisdiction": "fbih",
@@ -240260,18 +240269,46 @@
         "rank": "law",
         "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
         "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+        "article": "čl. 18",
+        "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+        "quote": "Korisnik prava na novčanu pomoć nezaposlenoj porodilji iz člana 17. ovoga zakona može ostvariti pravo na novčanu pomoć ukoliko je prijavljen na evidenciji nadležne službe za zapošljavanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+        "article": "čl. 20 st. 1",
+        "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+        "quote": "Korisniku prava na novčanu pomoć nezaposlenoj porodilji koji ispunjava uslove iz člana 18. ovoga zakona pravo na novčanu pomoć će se priznati od dana rođenja djeteta."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 52/22, 58/24",
         "article": "čl. 29 st. 2",
         "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
         "quote": "Sredstva za ostvarivanje prava iz člana 10. stav (1) tačka b) obezbjeđuju se u budžetima kantona."
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the social work centre or municipal service, which decides in both acts on the same aid (55 % of the lowest pay, 12 months, claim within 60 days: čl. 4 and 6 of the decision, čl. 19 and 20 of the law). Witness: a citizen registered with the employment service moved from Mostar to Livno a year before the birth; the father has lived there no longer than she has. The law gives her the aid at the canton's expense; the decision refuses it. Priority: the decision is a bylaw and the law has the right realised under its own conditions; it leaves cantons only additional rights (čl. 10 st. 3). Doubts: (1) the decision may be read as an additional cantonal right beside the federal one; but it gives the same amount for the same time and no other cantonal act on the federal aid was found; (2) she might claim directly on the law.",
+    "explanation": "Addressee: the social work centre or municipal service, which decides in both acts. Witness: a citizen registered with the employment service who moved with the child's father from Mostar to Livno a year before the claim. The law has the aid recognised at the canton's expense; the decision has it refused. One right or two: the text points both ways. The preamble of the decision (Narodne novine HBŽ 6/23, pp. 486, 487, read in the whole issue; not in the corpus text) rests it on federal 'članka 10. stavka 3. i članka 45.', so both on the cantons' power to add rights and on their duty to align their rules with the federal law. Read here: the monthly aid is the federal right, and the additional one is the one-off 300 KM for the newborn's equipment, which the federal law does not know. Grounds: čl. 1 'bliže uređuje' the right; same name, 55 % of the lowest pay, 12 months, 60 days to claim, grounds of ending and deciding body; the canton must pay the federal right (čl. 29 st. 2), and the decision mentions no second monthly aid. This is an inference, no clause; if the monthly aid is an additional right, nothing collides (no_collision_if_additional), and she would claim the federal aid directly on the law. Second doubt: federal čl. 22 st. 2 has the body decide 'u skladu s ovim zakonom i kantonalnim propisima'. It speaks of the body, while čl. 9, 10 st. 2 and 17 tie the conditions to the federal law; if it let in cantonal conditions, nothing would collide (no_collision_if_cantonal_conditions). Priority: a law and a bylaw of two legal orders, and no clause by which either gives way; that the law is higher names the norm to apply but does not settle the pair. The same question in other cantons: BIH-4313, 4329, 4475; shape of BIH-2125. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "related": [
+      "BIH-2125",
+      "BIH-4313",
+      "BIH-4329",
+      "BIH-4475"
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4435",
+      "theorem": "BihLaw.Findings.Bih4435.conflict"
+    }
   },
   {
     "id": "BIH-4436",
-    "title": "Unemployed foreign mother in Kanton 10 with international protection or permanent residence: no cash aid, as the mother or the father must be a citizen (decision 6/23 čl. 3 st. 1 a, st. 2) vs the federal right also belongs to such foreigners (FBiH law on support to families with children čl. 9 st. 2 and 4)",
+    "title": "Unemployed foreign mother in Kanton 10 with permanent residence, from a country whose social insurance agreement covers the same right: no cash aid, as she or the father must be a citizen of BiH (decision 6/23 čl. 3 st. 1 a, st. 2) vs the right belongs to her (FBiH law on support to families with children čl. 9 st. 2)",
     "kind": "duty_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -240287,13 +240324,13 @@
         "quote": "a) da ima državljanstvo B i H,"
       },
       {
-        "jurisdiction": "fbih",
-        "rank": "law",
-        "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
-        "gazette": "Službene novine Federacije BiH 52/22, 58/24",
-        "article": "čl. 9 st. 4",
-        "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
-        "quote": "Izuzetno od stava (2) ovoga člana strani državljanin kojemu je priznata međunarodna zaštita u BiH prava iz ovoga zakona ostvaruje u skladu s odredbama Pravilnika o načinu ostvarivanja prava na socijalnu pomoć licima kojima je priznata međunarodna zaštita u Bosni i Hercegovini"
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+        "gazette": "Narodne novine Hercegbosanske županije 6/23",
+        "article": "čl. 3 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+        "quote": "Neuposlena rodilja koja ne ispunjava uvjete iz stavka (1) točke a) i b) ovog članka, pravo na naknade iz ove Odluke može ostvariti ako te uvjete ispunjava otac djeteta."
       },
       {
         "jurisdiction": "fbih",
@@ -240305,18 +240342,35 @@
         "quote": "Izuzetno od stava (1) ovoga člana, stranom državljaninu kojemu je odobren stalni boravak na teritoriji Federacije, pripadaju prava iz ovog zakona pod uslovima utvrđenim ovim zakonom i ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju"
       },
       {
-        "jurisdiction": "canton:10",
-        "rank": "bylaw",
-        "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
-        "gazette": "Narodne novine Hercegbosanske županije 6/23",
-        "article": "čl. 3 st. 2",
-        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
-        "quote": "Neuposlena rodilja koja ne ispunjava uvjete iz stavka (1) točke a) i b) ovog članka, pravo na naknade iz ove Odluke može ostvariti ako te uvjete ispunjava otac djeteta."
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Sporazum između Bosne i Hercegovine i Savezne Republike Jugoslavije o socijalnom osiguranju",
+        "gazette": "Službeni glasnik BiH – Međunarodni ugovori 16/03 (Odluka Predsjedništva BiH o ratifikaciji, broj 01-1849-18/03 od 8. 10. 2003; saglasnost Parlamentarne skupštine BiH: Odluka broj 85/03 od 30. 9. 2003)",
+        "url": "https://www.sluzbenilist.ba/page/PdfDownload?BrojIzdanja=16&NivoIzdavanja_FK=7&GodinaIzdanja=2003",
+        "article": "čl. 2 st. 1",
+        "quote": "5. novčanoj naknadi u vezi sa materinstvom i dodatku na djecu;"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the body that decides on the aid. Witness: a refugee couple, both foreigners, living in Livno for four years; the mother is unemployed. The decision asks for the citizenship of one parent and has no exception; the law opens the same aid to persons with international protection (st. 4) and to permanent residents covered by a social security agreement (st. 2). The child allowance decision of the same Assembly (10/26 čl. 4 st. 4, 6) has both exceptions. Doubts: the state rulebook 43/17, to which st. 4 refers, was not read, so what it gives such a mother is open; for st. 2 an agreement must regulate the same right. See also the finding on three years of residence.",
+    "explanation": "Addressee: the body that decides on the aid. Witness: a couple from Serbia, both foreigners, who have lived in Livno for six years; the mother has permanent stay, is registered as unemployed and receives nothing for the birth in Serbia (federal čl. 9 st. 3). The federal law gives her the aid if an agreement on social insurance with her country regulates the same right; the decision asks for the citizenship of one parent and has no exception. The child allowance decision of the same Assembly (10/26 čl. 4 st. 4, 6) has one. The agreement with the Federal Republic of Yugoslavia (16/03) covers for BiH 'novčanoj naknadi u vezi sa materinstvom i dodatku na djecu' (čl. 2 st. 1 item 5). Whether that is 'isto pravo' as the aid to an unemployed mother is an open term, and the theorem takes it as a hypothesis; if it is not, nothing collides (no_collision_without_agreement). For it: the agreement counts other cash benefits from public funds among its benefits (čl. 1 st. 1 item 15). Against it: it speaks of 'naknada' and of insurance. Further doubt: čl. 4 st. 1 of the agreement treats citizens of the other state as equal to citizens of BiH; read into čl. 3 of the decision, it would give her the aid and nothing would collide (no_collision_if_treaty_read_in). The decision has no clause that gives way to a treaty. One right or two: the text points both ways. The preamble of the decision (Narodne novine HBŽ 6/23, pp. 486, 487, read in the whole issue; not in the corpus text) rests it on federal 'članka 10. stavka 3. i članka 45.', so both on the cantons' power to add rights and on their duty to align their rules with the federal law. Read here: the monthly aid is the federal right, and the additional one is the one-off 300 KM for the newborn's equipment, which the federal law does not know. Grounds: čl. 1 'bliže uređuje' the right; same name, 55 % of the lowest pay, 12 months, 60 days to claim, grounds of ending and deciding body; the canton must pay the federal right (čl. 29 st. 2), and the decision mentions no second monthly aid. This is an inference, no clause; if the monthly aid is an additional right, nothing collides (no_collision_if_additional), and she would claim the federal aid directly on the law. Persons with international protection (federal čl. 9 st. 4) were part of this finding and are left out since MH-3763: the state rulebook 43/17, which that paragraph sends to, makes the aid to an unemployed mother a right of its own (čl. 8 c, 12 c), frees from local conditions they cannot meet (čl. 13 st. 1) and has the state pay (čl. 20), so a centre can grant it and keep the decision (no_collision_under_protection; compare BIH-3995, rejected). Priority: a law and a bylaw of two legal orders, and no clause by which either gives way; that the law is higher names the norm to apply but does not settle the pair. The same question in Posavina Canton: BIH-4314. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "open_terms": [
+      {
+        "term": "ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju",
+        "article": "čl. 9 st. 2",
+        "decided_by": "the centre for social work or municipal service that decides on the claim, the cantonal ministry on appeal, the court",
+        "why": "the agreements name 'novčana naknada u vezi sa materinstvom' as a branch; the law does not say when that is the same right as its aid to an unemployed mother"
+      }
+    ],
+    "related": [
+      "BIH-3995",
+      "BIH-4314",
+      "BIH-4435"
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4436",
+      "theorem": "BihLaw.Findings.Bih4436.conflict"
+    }
   },
   {
     "id": "BIH-4437",
@@ -240354,9 +240408,16 @@
         "quote": "ako zahtjev podnosi otac djeteta, izvod iz matične knjige umrlih za majku, odnosno dokaz daje majka napustila dijete ili se iz opravdanih razloga ne može brinuti o djetetu"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the body that decides on the aid. Witness: an unemployed father, a citizen living in Livno for ten years; the mother lies in hospital for months after the birth and cannot care for the child. The decision lists the cases with 'samo' and hers is missing; the law names it. The decision itself asks the father for proof that the mother 'iz opravdanih razloga ne može brinuti o djetetu' (čl. 6 st. 4 f), a case its čl. 3 does not admit. Priority: the decision is a bylaw. Doubts: čl. 6 st. 4 f may show that the case was meant to be covered; the mother herself may still claim while she is alive and unemployed.",
+    "explanation": "Addressee: the body that decides on the aid. Witness: an unemployed father, a citizen living in Livno for ten years; the mother has been unconscious in hospital since the birth. The law names the case of a mother 'spriječena neposredno brinuti o djetetu' and has the father's right recognised; the decision lists his cases with 'samo', and hers is missing. Only this plain case is claimed: whether lesser reasons prevent a mother is for the body. The federal law also asks that the father himself is unemployed (čl. 18), the decision does not (čl. 3 st. 3); the witness is. Main doubt: the decision's own list of documents has a father prove that the mother 'iz opravdanih razloga ne može brinuti o djetetu' (čl. 6 st. 4 f), a case its čl. 3 does not admit. It may show that the case was meant to be covered; then nothing collides (no_collision_if_documents_extend). Not taken: a list of enclosures gives no right, and čl. 3 st. 3 says 'samo'. No clause decides it. The mother may claim herself while she is alive, which does not remove the father's federal right. One right or two: the text points both ways. The preamble of the decision (Narodne novine HBŽ 6/23, pp. 486, 487, read in the whole issue; not in the corpus text) rests it on federal 'članka 10. stavka 3. i članka 45.', so both on the cantons' power to add rights and on their duty to align their rules with the federal law. Read here: the monthly aid is the federal right, and the additional one is the one-off 300 KM for the newborn's equipment, which the federal law does not know. Grounds: čl. 1 'bliže uređuje' the right; same name, 55 % of the lowest pay, 12 months, 60 days to claim, grounds of ending and deciding body; the canton must pay the federal right (čl. 29 st. 2), and the decision mentions no second monthly aid. This is an inference, no clause; if the monthly aid is an additional right, nothing collides (no_collision_if_additional), and he would claim the federal aid directly on the law. Priority: a law and a bylaw of two legal orders, and no clause by which either gives way; that the law is higher names the norm to apply but does not settle the pair. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; 52/22 with 58/24 applied in the corpus, no official consolidation.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "related": [
+      "BIH-4435"
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4437",
+      "theorem": "BihLaw.Findings.Bih4437.conflict"
+    }
   },
   {
     "id": "BIH-4438",
@@ -240700,11 +240761,31 @@
         "article": "čl. 2",
         "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
         "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o matičnim knjigama",
+        "gazette": "Službene novine Federacije BiH 37/12, 80/14, 96/16 (presuda Ustavnog suda FBiH U-8/16)",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+        "article": "čl. 6 st. 3",
+        "quote": "dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
       }
     ],
-    "explanation": "Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother on the records of the employment service who holds none of the documents applies. The decision applies the procedure law without reservation (čl. 6 st. 2). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+    "explanation": "Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother in Livno; the birth is in the municipality's register, she encloses no extract and has none. The decision has the extract enclosed with her claim; the procedure law forbids the body to require it of her and has it obtain the data. A second theorem (conflict_employment_service) proves the same for the proof that she is on the records of the employment service. Official records: the registers are 'osnovne službene evidencije' of the municipality (Zakon o matičnim knjigama čl. 2, 7), and čl. 6 st. 3 of that law itself has whoever decides on a citizen's right obtain the proof ex officio; the cantonal employment service keeps the records of the unemployed and gives the canton's bodies data from them (Kanton 10 law 1/13 čl. 13, 14). Doubts: (1) the list may name what the file must hold, which the body may complete itself; then nothing collides (apart_if_anyone_may_supply). Not taken: the documents are enclosures of her own claim and no clause has the body obtain them. (2) Čl. 6 st. 2 of the decision applies the procedure law. It is read as repeating that the law applies, not as making st. 4 give way; if it did, the pair would be settled for the law (settled_if_clause_yields). No words decide this. (3) Who already holds the document obtains nothing new (apart_if_held). Items e to g are not formalized. Priority: two legal orders; the procedure law gives way only to a special federal law (čl. 2), and a cantonal bylaw is none. The ban was written by 61/22. Same family as BIH-1575 and BIH-1191 (certified), BIH-4018, 4442, 4443. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; the procedure law in a municipality's consolidated text, whose 2/98 base was not compared with an official copy.",
     "found_in": "MH-3306",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "related": [
+      "BIH-1191",
+      "BIH-1575",
+      "BIH-4018",
+      "BIH-4442",
+      "BIH-4443"
+    ],
+    "lean": {
+      "module": "BihLaw.Findings.Bih4444",
+      "theorem": "BihLaw.Findings.Bih4444.conflict"
+    }
   },
   {
     "id": "BIH-4445",

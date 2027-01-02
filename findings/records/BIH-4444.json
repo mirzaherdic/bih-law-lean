@@ -50,9 +50,29 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o matičnim knjigama",
+      "gazette": "Službene novine Federacije BiH 37/12, 80/14, 96/16 (presuda Ustavnog suda FBiH U-8/16)",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2012/zakoni/18.html",
+      "article": "čl. 6 st. 3",
+      "quote": "dužni su dokaz o tim činjenicama i podacima pribaviti po službenoj dužnosti od organa uprave općine i grada nadležnog za matične knjige"
     }
   ],
-  "explanation": "Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother on the records of the employment service who holds none of the documents applies. The decision applies the procedure law without reservation (čl. 6 st. 2). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+  "explanation": "Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother in Livno; the birth is in the municipality's register, she encloses no extract and has none. The decision has the extract enclosed with her claim; the procedure law forbids the body to require it of her and has it obtain the data. A second theorem (conflict_employment_service) proves the same for the proof that she is on the records of the employment service. Official records: the registers are 'osnovne službene evidencije' of the municipality (Zakon o matičnim knjigama čl. 2, 7), and čl. 6 st. 3 of that law itself has whoever decides on a citizen's right obtain the proof ex officio; the cantonal employment service keeps the records of the unemployed and gives the canton's bodies data from them (Kanton 10 law 1/13 čl. 13, 14). Doubts: (1) the list may name what the file must hold, which the body may complete itself; then nothing collides (apart_if_anyone_may_supply). Not taken: the documents are enclosures of her own claim and no clause has the body obtain them. (2) Čl. 6 st. 2 of the decision applies the procedure law. It is read as repeating that the law applies, not as making st. 4 give way; if it did, the pair would be settled for the law (settled_if_clause_yields). No words decide this. (3) Who already holds the document obtains nothing new (apart_if_held). Items e to g are not formalized. Priority: two legal orders; the procedure law gives way only to a special federal law (čl. 2), and a cantonal bylaw is none. The ban was written by 61/22. Same family as BIH-1575 and BIH-1191 (certified), BIH-4018, 4442, 4443. Found in MH-3306, proved once in MH-3763. Texts: 6/23 as published; the procedure law in a municipality's consolidated text, whose 2/98 base was not compared with an official copy.",
   "found_in": "MH-3306",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "related": [
+    "BIH-1191",
+    "BIH-1575",
+    "BIH-4018",
+    "BIH-4442",
+    "BIH-4443"
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4444",
+    "theorem": "BihLaw.Findings.Bih4444.conflict"
+  }
 }

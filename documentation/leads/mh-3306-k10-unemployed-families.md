@@ -16,6 +16,8 @@ Zakon o izvršnom postupku (čl. 6, 7, 117, 137, 138), Zakon o prekršajima (čl
 | Child allowance | BIH-4441 special school outside the canton, 4442 documents, 4446 entry into force of 3/18 |
 | Instruction 10/25 | BIH-4445 documents, 4447 who establishes the status, 4448 insured family members, 4449 life certificate, 4450 newborns |
 
+BIH-4435, 4436, 4437 and 4444 were proved once in MH-3763. BIH-4436 now covers permanent residents only: refugees fall under the state rulebook 43/17.
+
 ## Read and not added
 
 - **Law 1/13 čl. 37 against čl. 5 st. 1 h, i and 43 c** (benefit interrupted in prison over six months, and resumed, against the end of all rights): čl. 37 is the

@@ -38,6 +38,11 @@ Value keys and addressees: `corpus/conventions/labour.md` and `social-protection
 - **Instruction 10/25, 2/26.** The forms are not in the corpus; `refs` name them as such.
 - **Candidates (MH-3306)**: BIH-4427 to 4450; the pairs read and not added: `documentation/leads/mh-3306-k10-unemployed-families.md`.
 
+- **Decision 6/23 on cash aid to the unemployed mother, its legal basis** (MH-3763): the preamble, which `articles.jsonl` does not hold, reads 'Na temelju članka 10. stavka 3. i članka 45. Zakona o
+  materijalnoj potpori obiteljima s djecom u Federaciji Bosne i Hercegovine' (Narodne novine HBŽ 6/23, pp. 486, 487; whole issue
+  https://www.vladahbz.com/sadrzaj/slike/objave/2023/07/narodne-novine-6.pdf, since the ministry's file starts on p. 487). So it cites both the cantons' additional rights and their duty to align. Whether the
+  monthly aid is the federal right or one beside it is open; BIH-4435 to 4437 read it as the federal one and prove the other reading as a control.
+
 ## Bylaws under the social protection law: training, centres, homes, fees, public call (MH-3304)
 
 Acts: `canton-10/pravilnik-o-uvjetima-i-nacinu-ostvarivanja-prava-na-osposobljavanje-za-samostalan-zivot-i-rad`,
