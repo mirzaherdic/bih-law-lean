@@ -3,7 +3,7 @@
   "title": "Foster family in Posavina Canton with a fourth or fifth unrelated child, or adult, in ordinary foster care: allowed up to five persons (Zakon o socijalnoj zaštiti čl. 100 st. 2) vs at most three children, or three adults (FBiH Zakon o hraniteljstvu čl. 21 st. 1, 22 st. 1)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: a foster family with three unrelated children in lasting foster care, asked to take a fourth. The cantonal law allows it, the federal law forbids it; the exceptions of čl. 21 st. 2 (siblings, emergency or occasional care, a parent with a baby) and 22 st. 2 do not apply. The federal law told the cantons to align their rules, and 13/19 changed this chapter without touching čl. 100. Doubts: (1) čl. 103a of the cantonal law (13/19) gives the right to foster care 'pod uvjetima i na način utvrđenim' by the federal law, which may take in its limits; (2) 'najviše 5' may be read only as an upper limit, which the stricter federal limit also keeps, and not as a permission. Text: 5/04 with 7/09, 13/19 and 18/25 applied by the project; the federal law as amended by the project; neither is an official consolidated text.",
   "found_in": "MH-3279",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4311",
+    "theorem": "BihLaw.Findings.Bih4311.no_conflict"
+  },
+  "rejected_reason": "Decided in MH-3742 (BihLaw.Findings.Bih4311.no_conflict : ¬ GenuineConflict; adults_too for čl. 22). Both laws say 'najviše': two upper limits, and a family with three foster children or three adults keeps both. Čl. 100 st. 2 would allow a fourth only if 'najviše 5' gave a right to fill five places. It forbids a sixth person and does not say that five may be placed whatever other rules ask. The later čl. 103a (13/19) has the right to foster care exercised 'pod uvjetima i na način utvrđenim' by the federal foster care law 19/17, whose rules include its numbers. And the limit of five keeps cases of its own: for brothers and sisters, emergency and occasional care the federal law gives no number (five_still_limits). This is an inference, not a clause. The reading not taken, a free permission for up to five without čl. 103a, would collide (conflict_if_free_permission); even as a permission it gives way to the federal law if čl. 103a is read as such a clause (settled_by_103a). The rejection does not say that the cantonal number is well drafted: a reader of čl. 100 alone is misled, and federal čl. 60 had the cantons align their rules."
 }

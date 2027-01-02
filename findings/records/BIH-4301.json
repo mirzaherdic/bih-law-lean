@@ -1,6 +1,6 @@
 {
   "id": "BIH-4301",
-  "title": "Veteran in Unsko-sanski kanton paid the monthly allowance through the authority's error: must return the amount (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs return only on named grounds and for at most three years, and the authority makes good its own error (čl. 52 st. 1, 2, 4)",
+  "title": "Veteran in Unsko-sanski kanton who drew the monthly allowance for five years on data they knew to be false: must return the amount received (Zakon o dopunskim pravima branilaca čl. 40 st. 15) vs at most what was paid in the last three years (čl. 52 st. 1, 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
   "status": "candidate",
@@ -43,7 +43,11 @@
       "quote": "Ukoliko je nepravilna isplata nastala kao posljedica greške organa koji je vodio postupak, isti organ je dužan nadoknaditi nepravilno isplaćena sredstva."
     }
   ],
-  "explanation": "Who: a veteran who gave true data and was granted the allowance of čl. 40 because the office miscounted the months of service. Čl. 40 st. 15 makes them return what was paid; none of the three grounds of čl. 52 st. 1 holds, and st. 4 puts the sum on the authority. A second case needs no reading of the list as closed: a veteran who knowingly gave false data and was paid for five years owes the whole amount under čl. 40 st. 15 and at most three years' under čl. 52 st. 2. Priority: both stood in 31/20, so no order in time. Čl. 40 st. 15 is narrower in the benefit (only this allowance) and may be the special rule, which would settle the pair; a certify issue has to decide that first. Against it: čl. 52 covers every benefit 'prema ovom Zakonu' and is narrower in the grounds and in time, so the conditions cross, and st. 15 says nothing of an exception. Doubt: st. 15 may only state the principle, with čl. 52 saying how it is carried out. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "explanation": "Proved once in Lean (MH-3740, BihLaw.Findings.Bih4301.conflict : GenuineConflict), on a reading the text leaves open; see 'Readings'. Who: the office that orders the return, and a demobilised veteran who drew 200 KM a month for five years on false data about their income. Čl. 40 st. 15 asks for the amount received, 12.000 KM; čl. 52 st. 2 for at most that of the last three years, 7.200 KM. Payments that all fall within three years are returned in full under both. Priority: both stood in 31/20; čl. 40 st. 15 is on this allowance but on any reason, čl. 52 on every benefit but on three grounds, so the conditions cross. Readings: (1) čl. 40 st. 15 repeats the first words of čl. 52 st. 1 and may only state the principle that čl. 52 carries out; then nothing collides (no_collision_if_principle). (2) Čl. 52 compared for the allowance alone is narrower and prevails (settled_if_cap_for_allowance). (3) Čl. 52 as one rule on every undue payment is the wider one and čl. 40 st. 15 prevails (settled_if_art52_on_all). No words choose, so the finding stays a candidate. The case the finding was recorded for, an allowance granted because the office miscounted the months of service, needs one reading more: if the authority makes good its error (čl. 52 st. 4) in the recipient's place, the conflict is genuine too (genuine_by_error); if it is only a second debtor, nothing collides (no_collision_if_second_debtor). The title was changed in MH-3740 to the case that needs no such reading. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Record: documentation/leads/mh-3276-usk-social-and-veterans.md.",
   "found_in": "MH-3276",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4301",
+    "theorem": "BihLaw.Findings.Bih4301.conflict"
+  }
 }

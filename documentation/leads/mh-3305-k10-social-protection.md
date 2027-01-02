@@ -104,3 +104,8 @@ BIH-4416 is rejected, BIH-4417 to 4420 are proved once. The other readings are p
 - **Takeover without compensation (BIH-4417).** Rests on 'u skladu sa zakonom' not leaving open whether there is compensation. If it does, the cantonal law prevails.
 - **Convicted and charged persons (BIH-4418, 4419).** As the siblings. The main witness of 4419 has a confirmed indictment; the investigation alone is a second case.
 - **Dismissal of the director (BIH-4420).** 'Razrješuje' is read as a duty; as a power nothing collides. The question of BIH-2656, left open.
+
+## Decided in MH-3760
+
+BIH-4422 is proved once, on the decision of 8/25, if that decision is one of the 'propisi' of čl. 29 of the canton's Constitution: an open term, as in BIH-2994 (BIH-3270 is on a law and needs none).
+Nothing collides if it is no 'propis', or if čl. 29 binds only the Assembly's acts; both are proved as controls in the module. BIH-4446 (child allowance) has the same question.

@@ -1,7 +1,7 @@
 {
   "id": "BIH-4302",
   "title": "Decorated veteran in Unsko-sanski kanton: the monthly supplement for a war honour counts towards the income limit and bars the canton's monthly allowance (USK Zakon o dopunskim pravima branilaca čl. 40 st. 2, st. 10 tač. b) vs the supplement does not affect other rights (FBiH law on holders of war honours čl. 11 st. 2)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "cross_jurisdiction",
   "status": "candidate",
   "severity": "medium",
@@ -32,9 +32,22 @@
       "article": "čl. 11 st. 2",
       "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
       "quote": "Mjesečni novčani dodatak iz čl. 5. i 6. ovog Zakona ne utječe na korištenje prava na novčanu naknadu za vrijeme nezaposlenosti … kao ni na ostala prava koja lica iz člana 2. ovog Zakona ostvaruju po drugim propisima."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o pravima demobiliziranih branilaca i članova njihovih porodica",
+      "gazette": "Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26",
+      "article": "čl. 20",
+      "url": "https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf",
+      "quote": "Kantoni će svojim propisima urediti uslove, način i postupak za ostvarivanje prava na novčanu egzistencijalnu naknadu za demobilizirane branioce koji nisu obuhvaćeni članom 19. ovog zakona."
     }
   ],
-  "explanation": "Who: the municipal office that decides on the allowance of an unemployed demobilised veteran of 50 with a war honour, whose supplement (50 % of the base for most honours, honours law čl. 5) with a small other income passes half of the lowest pension. Čl. 40 leaves only the care allowance out of the income; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same shape as BIH-2819 (the federal allowance). Doubts: (1) the list of what is not counted speaks for counting the rest; (2) 'mjesečna novčana naknada' in st. 10 may not include a 'mjesečni novčani dodatak', but st. 2 counts all income on entry; (3) 'ne utječe na … prava' may be read as addressed to rights already held; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income. Priority: the honours law is federal and special for this supplement, which names the norm to apply but does not settle a cross-order pair. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md).",
+  "explanation": "Who: the municipal office that decides on the allowance of an unemployed demobilised veteran of 50 with a war honour, whose supplement (50 % of the base for most honours, honours law čl. 5) with a small other income passes half of the lowest pension. Čl. 40 leaves only the care allowance out of the income; the honours law says that the supplement does not affect the other rights its holder has under other rules. The same shape as BIH-2819 (the federal allowance). Doubts: (1) the list of what is not counted speaks for counting the rest; (2) 'mjesečna novčana naknada' in st. 10 may not include a 'mjesečni novčani dodatak', but st. 2 counts all income on entry; (3) 'ne utječe na … prava' may be read as addressed to rights already held; the words have no such limit. The amount of the lowest pension is not in the corpus, so the witness is stated by its income. Priority: the honours law is federal and special for this supplement, which names the norm to apply but does not settle a cross-order pair. Text: 31/20 with the amendments to 13/26 applied in the corpus, not an official consolidated text. Found in MH-3276 (documentation/leads/mh-3276-usk-social-and-veterans.md). Proved once in MH-3739 (BihLaw.Findings.Bih4302.conflict), for every limit, since the lowest pension is not in the corpus, and recorded as a conflict of two duties on the office that decides: to decide as if there were no supplement, and to count it. The proof uses the entry (st. 2), which counts all income but the care allowance, so doubt (2) plays no part. The two collide exactly for a holder whom the supplement takes from under the limit to it or over it (collide_iff). If the supplement is only no bar as such, nothing collides (no_collision_if_only_no_bar), as in BIH-4406. A further doubt: the later federal law on demobilised veterans (54/19 čl. 20) has the cantons lay down the conditions of this allowance for those its čl. 19 leaves out, here whoever is under 57, and does not name the supplement; if that lets the canton count it whatever the honours law says, the pair is settled for the canton (settled_if_conditions_are_cantonal). No words decide. BIH-2819 was settled for the later law within one legal order and does not decide this pair.",
   "found_in": "MH-3276",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4302",
+    "theorem": "BihLaw.Findings.Bih4302.conflict"
+  }
 }

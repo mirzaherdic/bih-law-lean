@@ -19,3 +19,6 @@ prove the other reading as a control.
 - **Papers on facts in official records** (ZUP čl. 158 st. 4; BIH-1191, certified; BIH-4479, certified): see whether the list marks the papers the body
   issues or takes over itself. If it does, the others are asked of the party. Take as the witness a paper whose record the corpus shows (the registers
   of births); for the others keep the record as a condition.
+- **A law's own 'dužni su … priložiti svu dokumentaciju neophodno potrebnu'** (Tuzlanski kanton social protection law čl. 92 st. 2; MH-3753, BIH-4392, proved once): an express duty of the party, so firmer than 'uz priložene dokaze', but 'neophodno
+  potrebnu' may leave out what the body obtains itself. **'Свој статус доказују рјешењем или увјерењем'** (the same canton's veterans' law čl. 52; BIH-4400, proved once): weaker, since it may say only what counts as proof. Prove both as
+  controls; without words that decide, the finding stays a `candidate`.
