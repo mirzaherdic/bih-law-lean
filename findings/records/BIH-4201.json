@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4201",
+  "title": "Existing tenant of temporarily confiscated real estate in Republika Srpska who asks for a lease on the sixth day after the Agency's notice: the property is handed over cleared of people and things (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 74 st. 1, 5) vs the lease is concluded with the existing tenant who asks for it, with no time limit (Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela čl. 52 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+      "gazette": "Službeni glasnik Republike Srpske 65/18",
+      "article": "čl. 52 st. 2",
+      "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+      "quote": "Уговор о закупу закључује се по тржишним условима са већ постојећим закупцем или власником имовине, ако закупац или власник имовине поднесе захтјев."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+      "gazette": "Službeni glasnik Republike Srpske 91/20",
+      "article": "čl. 74 st. 1",
+      "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+      "quote": "Агенција га писменим путем обавјештава да у року од пет дана од дана пријема обавјештења може да поднесе захтјев за закуп непокретне имовине од Агенције"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+      "gazette": "Službeni glasnik Republike Srpske 91/20",
+      "article": "čl. 74 st. 5 tač. 1",
+      "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+      "quote": "Агенција обавјештава орган надлежан за предају привремено одузете непокретне имовине Агенцији да имовину преда ослобођену од лица и ствари ако: … није поднесен захтјев из става 1. овог члана"
+    }
+  ],
+  "explanation": "Who: the Agency. Situation: real estate is temporarily confiscated from its owner while a tenant with a lease lives or works in it; the Agency tells the tenant that they have five days to ask for a lease; the tenant asks on the sixth day, before the property is handed over, and offers the market rent. The law has the lease concluded with the existing tenant who asks (čl. 52 st. 2) and allows a public offer only where there is none (st. 3); it sets no time limit. Under the rulebook the request of st. 1 was not filed in time, so the Agency has the property handed over without people and things (st. 5 tač. 1) and may advertise it (čl. 76 st. 1). The same property cannot be let to the tenant in it and be handed over cleared. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 52 st. 1 says that the property 'može' be let: if the Agency may also decide not to let, st. 2 binds it only when it lets, which is the situation taken here; (2) a rulebook on the manner of the work (čl. 49 st. 4) may set an orderly time for a request; but losing a right the law gives is more than manner; (3) 'zahtjev iz stava 1' may be read as any request, late ones included; (4) a cleared property could be let to the former tenant again. Related: BIH-4052 (eviction by the Agency itself). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+  "found_in": "MH-2953",
+  "found_at": "2027-01-02"
+}

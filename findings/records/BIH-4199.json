@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4199",
+  "title": "Buyer of a movable the Agency for confiscated property in Republika Srpska sells by direct agreement, with a defect the Agency knew and did not mention: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 34 st. 5) vs the seller answers for defects, and an exclusion is void for a defect it knew and kept silent about (Zakon o obligacionim odnosima čl. 478 st. 1, čl. 486 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 478 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Prodavac odgovara za materijalne nedostatke stvari koje je ona imala u času prelaza rizika na kupca, bez obzira na to da li mu je to bilo poznato."
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 486 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Odredba ugovora o ograničenju ili isključenju odgovornosti za nedostatke stvari ništava je ako je nedostatak bio poznat prodavcu, a on o njemu nije obavestio kupca"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+      "gazette": "Službeni glasnik Republike Srpske 91/20",
+      "article": "čl. 34 st. 5",
+      "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+      "quote": "Привремено одузета покретна имовина продаје се у виђеном стању, што искључује све накнадне рекламације и приговоре купца упућене Агенцији о питању квалитета и евентуалних недостатака предмета продаје."
+    }
+  ],
+  "explanation": "Who: the Agency as seller. Situation: the Agency sells a temporarily confiscated vehicle by direct agreement (čl. 64 of the rulebook); it knows a hidden defect, for instance from the inspection of čl. 10 st. 2, and does not tell the buyer, who finds it and complains in time. The law on obligations makes the seller answer (čl. 478 st. 1, čl. 488) and voids an exclusion in this case (čl. 486 st. 2). The rulebook excludes every later complaint to the Agency about quality and defects, with no exception. The Agency cannot both answer for the defect and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 487 frees the owner whose thing is sold at a forced public sale; a sale by direct agreement is not public, but the public sales of čl. 33 may be forced ones, so the finding is confined to the direct sale; (2) 'u viđenom stanju' may be read as covering visible defects only, but the sentence goes on to 'sve' complaints and 'eventualnih nedostataka'; (3) čl. 486 st. 2 speaks of a clause of the contract; a bylaw cannot give more than such a clause without a basis in a law, and the confiscation law has none. The text of the law on obligations is from an unofficial copy (its meta.json). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+  "found_in": "MH-2953",
+  "found_at": "2027-01-02"
+}

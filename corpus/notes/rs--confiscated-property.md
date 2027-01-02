@@ -14,4 +14,4 @@ Acts: `rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom` (
 - 91/20 čl. 79 has no st. 6: its last paragraph is st. 7.
 - 21/19 čl. 11 st. 1 names only objects, the title of its register also material gain. `Prilog 1` has one norm per form (`#prilog-1`, `#prilog-1.2`, … `.13` for Obrazac 1 to 13). The titles of Forms 1, 2, 5, 6 and 9 differ slightly from the articles that prescribe them.
 - 100/18: `Prilog 3` is one norm. Čl. 8 st. 1 cites 'čl. 7 stav 1. tačka 1)' though čl. 7 numbers no paragraph.
-- To compare with the law (MH-2953): the lease to an existing lessee or the owner, which the Agency 'može' offer (91/20 čl. 74 st. 4, čl. 75 st. 1), with čl. 52 of the law. A lead of the extraction, not searched.
+- To compare with the law (MH-2953): the lease to an existing lessee or the owner, which the Agency 'može' offer (91/20 čl. 74 st. 4, čl. 75 st. 1), with čl. 52 of the law. Searched in MH-2953: BIH-4201, `documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md`.

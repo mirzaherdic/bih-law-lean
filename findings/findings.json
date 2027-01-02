@@ -224963,5 +224963,366 @@
     "status": "candidate",
     "found_in": "MH-2946",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4196",
+    "title": "Cash bail of an accused in Republika Srpska that the Agency for confiscated property takes over: handled like permanently confiscated money and paid into the budget's revenue account (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 121 st. 1, čl. 111 st. 2) vs given back when the proceedings end, and budget revenue only if the accused flees (Zakon o krivičnom postupku čl. 194 st. 2, čl. 193 st. 4)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 194 st. 2",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Положени новчани износ, драгоцјености, папири од вриједности или друге покретне ствари враћају се, а хипотека се скида. На исти начин ће се поступити и када се кривични поступак правоснажно доврши рјешењем о обустави поступка или пресудом."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 193 st. 4",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Ако оптужени побјегне, рјешењем ће се одредити да је вриједност дата као јемство, приход буџета Републике Српске."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 121 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "имовином датом на име јемства у кривичном поступку и на име јемства, одузетим предметима и имовинском користи прибављеном извршењем прекршаја, а који су повјерени Агенцији на управљање на основу правоснажних судских одлука, поступа се на начин дефинисан одредбама овог правилника којима се уређује поступање са имовином трајно одузетом на основу правоснажног рјешења суда"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 111 st. 2",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Након преузимања трајно одузетих новчаних средстава у домаћој валути Агенција врши уплату тих средстава на одговарајући рачун јавних прихода буџета Републике Српске"
+      }
+    ],
+    "explanation": "Who: the Agency for the Management of Confiscated Property. Situation: an accused is released on bail; the money is deposited and a final court ruling entrusts it to the Agency (Zakon o oduzimanju imovine čl. 8 st. 1 tač. 4); the accused has not fled. Čl. 121 st. 1 of the rulebook sends 'imovina data na ime jemstva' without distinction to the rules on permanently confiscated property, and čl. 111 st. 2 has the Agency pay such money into the account of public revenue after taking it over. Under the procedure law bail is only a security: it is returned when it is lifted and when the proceedings end (čl. 194 st. 2), and becomes budget revenue only by a ruling after flight (čl. 193 st. 4, read a contrario). The Agency cannot both keep the money available for return and book it as revenue on receipt. For valuables and other movables (čl. 114, 116) the rulebook leads to a Government decision and a sale, after which the thing cannot be returned. The same holds for bail under čl. 27 of the law on confiscation. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the main one: 'na osnovu pravosnažnih sudskih odluka' may mean only bail already declared forfeit; the text names all bail, and the records rulebook 21/19 čl. 10 st. 1 has both, bail entrusted for keeping and bail declared revenue, and its st. 2 tač. 10 a day of return to the owner; (2) a sum booked as revenue can still be paid back from the budget, so that only the thing, not the sum, is lost. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4197",
+    "title": "Objects seized for a misdemeanour in Republika Srpska: the Agency for confiscated property waits for a Government decision on what becomes of them (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 121 st. 1, čl. 116 st. 3, 4) vs the court that decides the misdemeanour orders whether they are destroyed, sold or handed over (Zakon o prekršajima čl. 61 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o prekršajima Republike Srpske",
+        "gazette": "Službeni glasnik Republike Srpske 63/14, 110/16, 100/17, 90/23",
+        "article": "čl. 61 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_prekrsajima_RS_la.zip",
+        "quote": "Sud koji donosi rješenje o prekršaju ili ovlašćeni organ koji izdaje prekršajni nalog odrediće, u skladu sa posebnim propisima, da li će se oduzeti predmeti uništiti, prodati ili predati odgovarajućem ovlašćenom organu."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 121 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "имовином датом на име јемства у кривичном поступку и на име јемства, одузетим предметима и имовинском користи прибављеном извршењем прекршаја, а који су повјерени Агенцији на управљање на основу правоснажних судских одлука, поступа се на начин дефинисан одредбама овог правилника којима се уређује поступање са имовином трајно одузетом на основу правоснажног рјешења суда"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 116 st. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Агенција, ради доношења одлуке о располагању са осталом покретном имовином која је трајно одузета на основу правоснажног рјешења суда (продаја или располагање у јавном интересу или у социјалне сврхе), сачињава информацију"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 116 st. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Након ступања на снагу одлуке Владе о начину располагања са осталом трајно одузетом покретном имовином, Агенција предузима потребне активности у вези са реализацијом те одлуке"
+      }
+    ],
+    "explanation": "Who: the Agency, and the court (or the body issuing a misdemeanour order). Situation: a court finally seizes an object in misdemeanour proceedings, orders what is done with it, and the object is entrusted to the Agency (Zakon o oduzimanju imovine čl. 8 st. 1 tač. 5). Čl. 61 st. 3 (and čl. 200 st. 4) of the misdemeanour law gives the choice to the court. Čl. 121 st. 1 of the rulebook sends such objects to the rules on permanently confiscated property, where the Agency writes an information for a decision on disposal and then carries out the Government's decision (čl. 116 st. 3, 4; destruction: čl. 120). Where the court has ordered destruction or a handing over and the Government decides on sale, the Agency cannot carry out both. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the confiscation law čl. 65 and 66, later than the misdemeanour law, let the Government dispose of property taken by final court decisions; if they also cover misdemeanours, the rulebook only repeats a later law. Čl. 4 st. 1 tač. 8 defines confiscation as that of property derived from a criminal offence, which speaks against it; (2) 'u skladu sa posebnim propisima' (čl. 61 st. 3) may let in other rules, but it binds the court's choice and does not move it to another body; (3) where the court orders a handing over to the Agency, nothing is left to collide. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4198",
+    "title": "Objects seized as a security measure in criminal proceedings in Republika Srpska: the Agency for confiscated property waits for a Government decision on what becomes of them (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 121 st. 1, čl. 116 st. 3, 4) vs the court decides whether they are sold, given to a museum or destroyed (Zakon o krivičnom postupku čl. 91 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Закон о кривичном поступку Републике Српске",
+        "gazette": "Službeni glasnik Republike Srpske 53/12, 91/17, 66/18, 15/21",
+        "article": "čl. 91 st. 3",
+        "url": "https://www.narodnaskupstinars.net/sites/default/files/upload/dokumenti/akti/usvojeni_zakoni/Zakon_o_krivicnom_postupku_RS_4.zip",
+        "quote": "Ако је у пресуди изречена мјера безбједности одузимања предмета, суд ће одлучити хоће ли се такви предмети продати по одредбама које важе за извршни поступак или ће се предати криминалистичком музеју или другој установи или ће се уништити."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 121 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Приликом преузимања и поступања Агенције са одузетим предметима и средствима насталим извршењем кривичног дјела у складу са чланом 82. Кривичног законика … поступа се на начин дефинисан одредбама овог правилника којима се уређује поступање са имовином трајно одузетом на основу правоснажног рјешења суда"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 116 st. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Агенција, ради доношења одлуке о располагању са осталом покретном имовином која је трајно одузета на основу правоснажног рјешења суда (продаја или располагање у јавном интересу или у социјалне сврхе), сачињава информацију"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 116 st. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Након ступања на снагу одлуке Владе о начину располагања са осталом трајно одузетом покретном имовином, Агенција предузима потребне активности у вези са реализацијом те одлуке"
+      }
+    ],
+    "explanation": "Who: the Agency and the criminal court. Situation: a judgment imposes the security measure of seizing objects (Krivični zakonik čl. 82), the court decides what is done with them, and the Agency manages them (Zakon o oduzimanju imovine čl. 8 st. 1 tač. 2). The procedure law čl. 91 st. 3 leaves the choice to the court and has a sale follow the rules of enforcement procedure. Čl. 121 st. 1 of the rulebook sends the same objects to the rules on permanently confiscated property: the Agency prepares a Government decision on disposal and carries it out (čl. 116 st. 3, 4), or a Government decision on destruction (čl. 120). Where the court has given the object to a museum and the Government decides on sale, both cannot be carried out. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the later confiscation law čl. 8 st. 1 tač. 2 and st. 2 gives the Agency the management of these objects, sale and destruction included, 'u skladu sa zakonom'; whether that takes the choice from the court is open, and čl. 65 and 66 on the Government speak of confiscated property, which čl. 4 st. 1 tač. 8 defines as property derived from crime; objects made by the offence may fall under that; (2) the Government's decision could be confined to what the court left open. Compare the finding on objects seized for a misdemeanour. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4199",
+    "title": "Buyer of a movable the Agency for confiscated property in Republika Srpska sells by direct agreement, with a defect the Agency knew and did not mention: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 34 st. 5) vs the seller answers for defects, and an exclusion is void for a defect it knew and kept silent about (Zakon o obligacionim odnosima čl. 478 st. 1, čl. 486 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+        "article": "čl. 478 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Prodavac odgovara za materijalne nedostatke stvari koje je ona imala u času prelaza rizika na kupca, bez obzira na to da li mu je to bilo poznato."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+        "article": "čl. 486 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Odredba ugovora o ograničenju ili isključenju odgovornosti za nedostatke stvari ništava je ako je nedostatak bio poznat prodavcu, a on o njemu nije obavestio kupca"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 34 st. 5",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Привремено одузета покретна имовина продаје се у виђеном стању, што искључује све накнадне рекламације и приговоре купца упућене Агенцији о питању квалитета и евентуалних недостатака предмета продаје."
+      }
+    ],
+    "explanation": "Who: the Agency as seller. Situation: the Agency sells a temporarily confiscated vehicle by direct agreement (čl. 64 of the rulebook); it knows a hidden defect, for instance from the inspection of čl. 10 st. 2, and does not tell the buyer, who finds it and complains in time. The law on obligations makes the seller answer (čl. 478 st. 1, čl. 488) and voids an exclusion in this case (čl. 486 st. 2). The rulebook excludes every later complaint to the Agency about quality and defects, with no exception. The Agency cannot both answer for the defect and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 487 frees the owner whose thing is sold at a forced public sale; a sale by direct agreement is not public, but the public sales of čl. 33 may be forced ones, so the finding is confined to the direct sale; (2) 'u viđenom stanju' may be read as covering visible defects only, but the sentence goes on to 'sve' complaints and 'eventualnih nedostataka'; (3) čl. 486 st. 2 speaks of a clause of the contract; a bylaw cannot give more than such a clause without a basis in a law, and the confiscation law has none. The text of the law on obligations is from an unofficial copy (its meta.json). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4200",
+    "title": "Tenant of real estate the Agency for confiscated property in Republika Srpska lets out, with a defect that makes it unusable or that the Agency knew and concealed: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 78 st. 3) vs the lessor answers for defects, and an exclusion is void in these cases (Zakon o obligacionim odnosima čl. 573 st. 1, čl. 576 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+        "article": "čl. 573 st. 1",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Zakupodavac odgovara zakupcu za sve nedostatke zakupljene stvari koji smetaju njenoj ugovorenoj ili redovnoj upotrebi, bez obzira na to da li je znao za njih ili ne"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o obligacionim odnosima",
+        "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+        "article": "čl. 576 st. 2",
+        "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+        "quote": "Odredba ugovora kojom se ova odgovornost isključuje ili ograničava ništava je ako je zakupodavac znao za nedostatke i namerno propustio da o njima obavesti zakupca ili ako je nedostatak takav da onemogućuje upotrebu zakupljene stvari"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 78 st. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Привремено одузета непокретна имовина даје се у закуп у виђеном стању, што искључује све накнадне рекламације и приговоре закупца о питању квалитета и евентуалних недостатака предмета давања у закуп."
+      }
+    ],
+    "explanation": "Who: the Agency as lessor. Situation: the Agency lets a temporarily confiscated business space after a public collection of offers; a hidden defect of the installations, which the tenant could not know, makes it unusable. The law on obligations makes the lessor answer (čl. 573 st. 1) and voids an exclusion for a defect that prevents the use, or one the lessor knew and deliberately did not mention (čl. 576 st. 2). The rulebook excludes every later complaint about quality and defects. The Agency cannot both answer and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. The confiscation law čl. 52 has the lease concluded 'po tržišnim uslovima' and says nothing on defects. Doubts: (1) 'u viđenom stanju' may cover visible defects only (compare čl. 574 st. 1 of the law), but the sentence names 'sve' complaints and 'eventualnih nedostataka'; (2) čl. 576 st. 2 speaks of a clause of the contract, not of a bylaw. The text of the law on obligations is from an unofficial copy (its meta.json). The same question for a sale is a separate finding. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4201",
+    "title": "Existing tenant of temporarily confiscated real estate in Republika Srpska who asks for a lease on the sixth day after the Agency's notice: the property is handed over cleared of people and things (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 74 st. 1, 5) vs the lease is concluded with the existing tenant who asks for it, with no time limit (Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela čl. 52 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 52 st. 2",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Уговор о закупу закључује се по тржишним условима са већ постојећим закупцем или власником имовине, ако закупац или власник имовине поднесе захтјев."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 74 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Агенција га писменим путем обавјештава да у року од пет дана од дана пријема обавјештења може да поднесе захтјев за закуп непокретне имовине од Агенције"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 74 st. 5 tač. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Агенција обавјештава орган надлежан за предају привремено одузете непокретне имовине Агенцији да имовину преда ослобођену од лица и ствари ако: … није поднесен захтјев из става 1. овог члана"
+      }
+    ],
+    "explanation": "Who: the Agency. Situation: real estate is temporarily confiscated from its owner while a tenant with a lease lives or works in it; the Agency tells the tenant that they have five days to ask for a lease; the tenant asks on the sixth day, before the property is handed over, and offers the market rent. The law has the lease concluded with the existing tenant who asks (čl. 52 st. 2) and allows a public offer only where there is none (st. 3); it sets no time limit. Under the rulebook the request of st. 1 was not filed in time, so the Agency has the property handed over without people and things (st. 5 tač. 1) and may advertise it (čl. 76 st. 1). The same property cannot be let to the tenant in it and be handed over cleared. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) čl. 52 st. 1 says that the property 'može' be let: if the Agency may also decide not to let, st. 2 binds it only when it lets, which is the situation taken here; (2) a rulebook on the manner of the work (čl. 49 st. 4) may set an orderly time for a request; but losing a right the law gives is more than manner; (3) 'zahtjev iz stava 1' may be read as any request, late ones included; (4) a cleared property could be let to the former tenant again. Related: BIH-4052 (eviction by the Agency itself). Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4202",
+    "title": "Deposit of the second-ranked bidder when confiscated movables are sold by collecting offers in Republika Srpska: kept if they do not conclude the contract within five days of being called (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 55 st. 2 tač. 3), though the deposit must be given back within eight days of the opening of the offers (čl. 55 st. 1), before that time can have passed",
+    "kind": "impossible_duty",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 55 st. 2 tač. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Уплатиоцу депозита не враћа се депозит ако: … као други најбољи понуђач након одустајања најбољег понуђача не приступи закључењу купопродајног уговора у року од пет дана од дана достављања позива Агенције за закључење уговора о купопродаји"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 55 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Уплатиоцу депозита у року од осам дана од дана окончања поступка јавног отварања понуда враћа се уплаћени депозит на назначени број рачуна из његове понуде."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 62 st. 2",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "Најбољи понуђач позива се да, у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача, приступи закључењу уговора о купопродаји."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 91/20",
+        "article": "čl. 63 st. 4",
+        "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+        "quote": "У случајевима из ст. 1. и 3. овог члана, ради закључења уговора о купопродаји, Агенција позива другопласираног понуђача са ранг-листе"
+      }
+    ],
+    "defect": {
+      "duty_norm": 1,
+      "situation": "The offers were opened on day 0; the best bidder let the five days for the contract pass; the second-ranked bidder, whose deposit was returned on day 8, was called on day 6 or later and did not sign within five days.",
+      "why_impossible": "Čl. 55 st. 1 has the deposit returned within eight days of the end of the opening, and the ground for not returning it cannot arise before day 10 (five days for the best bidder, čl. 62 st. 2, then five for the second, čl. 55 st. 2 tač. 3); a deposit already returned as ordered cannot be not returned."
+    },
+    "explanation": "Who: the Agency. Situation: the offers are opened and ranked on day 0, which ends the procedure of opening (čl. 60 st. 7 tač. 4). The best bidder has five days from the notice (čl. 62 st. 2) and, if they sign, five more to pay (čl. 63 st. 2); only when one of these has passed does the Agency call the second-ranked bidder (čl. 63 st. 4), who then has five days (čl. 63 st. 5). So the earliest day on which the second-ranked bidder can have failed is day 10. On day 8, when čl. 55 st. 1 requires every deposit to be back, none of the exceptions of st. 2 has occurred for that bidder, and the Agency returns it. When the bidder then fails to sign, čl. 55 st. 2 tač. 3 (and čl. 63 st. 5) forbids returning a deposit already returned. The same holds for tač. 4, and for leases in čl. 86 st. 1, 2 tač. 3, 4 with čl. 94 st. 2, 5 to 8, which are not recorded again. Doubts: (1) the main one: st. 2 may be read as an exception that lets the Agency keep the deposits of the first two until it knows; the text ties st. 1 to eight days and makes no such provision; where the second-ranked bidder is never called, keeping it past day 8 breaches st. 1; (2) 'ne vraća se' may mean that the right to the deposit is lost, so that the Agency could claim it back; (3) a best bidder who withdraws by an early declaration is not one of the cases of čl. 63 st. 1 and 3; if the Agency may still call the second one at once, the failure can come before day 8. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4203",
+    "title": "Employee of the RS Agency for confiscated property who is moved to a post not on the rulebook's list but still manages confiscated property: must give back the official card (Pravilnik o sadržaju i izgledu legitimacije čl. 2 st. 2, čl. 6 st. 1) vs every employee doing such work is issued one (Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela čl. 7 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "rs",
+        "rank": "law",
+        "act": "Zakon o oduzimanju imovine koja je proistekla izvršenjem krivičnog djela",
+        "gazette": "Službeni glasnik Republike Srpske 65/18",
+        "article": "čl. 7 st. 3",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-065.pdf",
+        "quote": "Запосленима у Агенцији који обављају послове у вези са управљањем одузетом имовином издаје се легитимација."
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o sadržaju i izgledu legitimacije za zaposlene u Agenciji za upravljanje oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 100/18",
+        "article": "čl. 2 st. 2",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-100.pdf",
+        "quote": "Легитимација се издаје запосленима који обављају послове у вези са управљањем одузетом имовином у Агенцији, и то директору и замјенику директора Агенције, начелнику Одјељења за управљање одузетом имовином и вишем стручном сараднику за управљање одузетом имовином"
+      },
+      {
+        "jurisdiction": "rs",
+        "rank": "bylaw",
+        "act": "Pravilnik o sadržaju i izgledu legitimacije za zaposlene u Agenciji za upravljanje oduzetom imovinom",
+        "gazette": "Službeni glasnik Republike Srpske 100/18",
+        "article": "čl. 6 st. 1",
+        "url": "https://auoirs.net/wp-content/uploads/2020/03/broj-100.pdf",
+        "quote": "Ималац легитимације враћа легитимацију у случају престанка радног односа, привременог удаљења са посла или распоређивања на радно мјесто за које се не издаје легитимација."
+      }
+    ],
+    "explanation": "Who: the Agency and its employee. Situation: a senior associate for the management of confiscated property is moved to another post, for instance one in charge of the Agency's store (rulebook 91/20 čl. 18 st. 3), where they still take over and keep confiscated property. The law has a card issued to all employees who do such work (čl. 7 st. 3) and leaves only its content and look to a rulebook (st. 4). The rulebook lists four posts ('i to') and has the card given back on a move to a post for which none is issued. The employee cannot both have the card and have given it back; rulebook 91/20 čl. 5 st. 3 tač. 1 has the official who takes property over show it. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. Doubts: (1) the list may only say which posts do this work under the Agency's organisation, so that no other post does; the Agency's rulebook on organisation is not in the corpus and the situation depends on it; (2) the effect is small. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+    "found_in": "MH-2953",
+    "found_at": "2027-01-02"
   }
 ]

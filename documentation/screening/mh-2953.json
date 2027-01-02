@@ -1,0 +1,251 @@
+{
+ "issue": "MH-2953",
+ "kind": "sweep",
+ "title": "RS rulebooks on the management of confiscated property (91/20, 21/19, 100/18), within themselves, among each other and against the law on confiscation (65/18)",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+   "fingerprint": "34ec0791ef8cacfbb33f657de6458512e3c76445b5bd0b4d4dd620a2bc4a747d",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+   "fingerprint": "3cd55d28e5451b174cafca97c54144f80d8578b97c8417b9764f31633e3a11a8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom",
+   "fingerprint": "8fce9a215403930852434c1ff685727be380ecc5965da29db973abd80ad01683",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela",
+   "fingerprint": "7d950d6c94b821cb9e3d9bd9c6f0419f9dfa74fcd00ad5e12956aec80c751db1",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "The three rulebooks and the law read whole, and compared with the procedure, misdemeanour and obligations laws on the articles the leads file lists. Seven conflicts; every dropped pair has its reason there. The law within itself is MH-2890. Not searched: the company and securities laws, to which the rulebook only refers.",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ],
+    "findings": [
+     "BIH-4196",
+     "BIH-4197",
+     "BIH-4198",
+     "BIH-4199",
+     "BIH-4200",
+     "BIH-4201",
+     "BIH-4203"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "91/20 čl. 41 st. 2, 48 st. 1, 2, 55 st. 2, 62 st. 2, 63 st. 2, 5, 67 st. 4, 68 st. 2, 86 st. 2, 94 st. 1–3, 7"
+    ],
+    "note": "Days to conclude the contract and to pay, by procedure and step: no step has two times.",
+    "evidence": [
+     "scripts/discovery/schedules/rs-puoi-41.json",
+     "BihLaw/Discovery/RsPuoi41.lean"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only rs-puoi-41"
+    ],
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "comparisons of the rulebooks with other acts"
+    ],
+    "note": "One schedule takes one act. Compared by hand (leads file).",
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ]
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "91/20 čl. 40 st. 1, 2, 85 st. 1",
+     "91/20 čl. 55 st. 1, 2, 63, 86, 94"
+    ],
+    "note": "Deposits as a fixed share with a ceiling, and periods that add up from several events: computed values. The periods were added by hand (BIH-4202).",
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "The other numbers (15 days for offers in čl. 37, 50, 81, one year in čl. 109, sizes of the card) are each the only rule on their measure.",
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "Read for conditions that exclude each other. Looked at closely: 91/20 čl. 89 st. 3 tač. 4 (a sale price in a lease, a slip for the rent) and čl. 55 st. 2 tač. 3, whose conditions can hold, only too late (BIH-4202, recorded as an impossible duty).",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ]
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "The deposit of the second-ranked bidder. The other time limits (čl. 36, 48, 62 to 68, 97) can be kept.",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ],
+    "findings": [
+     "BIH-4202"
+    ]
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "3 definitions, no circle and no term defined twice. The one definition of the rulebooks (91/20 čl. 34 st. 2) uses no defined term.",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom corpus/rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom corpus/rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom corpus/rs/zakon-o-oduzimanju-imovine-koja-je-proistekla-izvrsenjem-krivicnog-djela"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "91/20 čl. 1 governs the manner of managing confiscated property. Looked at closely: a winner of the bidding who defaults (a new sale under the law stays open), property confiscated on a foreign request (a domestic ruling, so the rulebook applies), arms (the law čl. 54 st. 4). The rulebook on costs of čl. 51 st. 2 of the law, which was not found, is a failure to implement, no gap.",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ]
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "91/20 čl. 1–122",
+     "21/19 čl. 1–21, Prilog 1",
+     "100/18 čl. 1–10, Prilog 3"
+    ],
+    "note": "One version of each; 21/19 čl. 20 and the law čl. 81 end the earlier rulebooks without overlap. All three are later than the law and below it, so dates settle nothing.",
+    "whole_act": true,
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ],
+    "evidence": [
+     "documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [],
+    "note": "No quotas or shares of one whole.",
+    "acts": [
+     "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom",
+     "rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom"
+    ]
+   }
+  ]
+ }
+}

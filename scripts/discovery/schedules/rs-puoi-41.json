@@ -1,0 +1,407 @@
+{
+ "act_dir": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom",
+ "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+ "jurisdiction": "rs",
+ "rank": "bylaw",
+ "gazette": "Službeni glasnik Republike Srpske 91/20",
+ "version": "91/20 as published; no amendment found",
+ "id": "rs-puoi-41",
+ "module": "RsPuoi41",
+ "title": "RS rulebook on the management of confiscated property čl. 41, 48, 55, 62, 63, 67, 68, 86 and 94: days to conclude the contract and to pay, by procedure and step",
+ "situation": {
+  "name": "ContractStep",
+  "doc": "A step after a sale or lease procedure of the Agency: who must conclude or pay, and the day the time runs from."
+ },
+ "measures": [],
+ "features": [
+  {
+   "field": "step",
+   "kind": "enum",
+   "type": "StepKind",
+   "name": "the step and the day its time runs from",
+   "evidence": {
+    "article": "čl. 48 st. 1",
+    "quote": "Са најбољим понуђачем Агенција најкасније у року од пет дана од дана завршетка јавног надметања закључује уговор о купопродаји"
+   },
+   "values": [
+    {
+     "ctor": "bidC",
+     "label": "завршетка јавног надметања",
+     "evidence": {
+      "article": "čl. 48 st. 1",
+      "quote": "Са најбољим понуђачем Агенција најкасније у року од пет дана од дана завршетка јавног надметања закључује уговор о купопродаји"
+     }
+    },
+    {
+     "ctor": "offC",
+     "label": "пријема обавјештења Агенције о избору најбољег понуђача, приступи закључењу уговора о купопродаји",
+     "evidence": {
+      "article": "čl. 62 st. 2",
+      "quote": "Најбољи понуђач позива се да, у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача, приступи закључењу уговора о купопродаји"
+     }
+    },
+    {
+     "ctor": "dirC",
+     "label": "пријема обавјештења Агенције о избору најбољег предлагача",
+     "evidence": {
+      "article": "čl. 67 st. 4",
+      "quote": "Најбољи предлагач цијене позива се да, у року од три дана од дана пријема обавјештења Агенције о избору најбољег предлагача, приступи закључењу уговора о купопродаји"
+     }
+    },
+    {
+     "ctor": "pay",
+     "label": "од дана закључења уговора о купопродаји",
+     "evidence": {
+      "article": "čl. 48 st. 2",
+      "quote": "Најбољи понуђач треба да, у року од пет дана од дана закључења уговора о купопродаји, уплати износ купопродајне цијене, умањен за износ уплаћеног депозита на рачун посебних намјена отворен у оквиру Трезорског система пословања"
+     }
+    },
+    {
+     "ctor": "payDir",
+     "label": "Најбољи предлагач цијене у року од три дана од дана закључења уговора о купопродаји",
+     "evidence": {
+      "article": "čl. 68 st. 2",
+      "quote": "Најбољи предлагач цијене у року од три дана од дана закључења уговора о купопродаји уплаћује износ прихваћене купопродајне цијене на рачун посебних намјена отворен у оквиру Трезорског система пословања"
+     }
+    },
+    {
+     "ctor": "secC",
+     "label": "од дана достављања позива Агенције",
+     "evidence": {
+      "article": "čl. 63 st. 5",
+      "quote": "Уколико другопласирани понуђач не приступи закључењу уговора о купопродаји у року од пет дана од дана достављања позива Агенције, сматра се да је одустао од закључења уговора и не враћа му се уплаћени депозит"
+     }
+    },
+    {
+     "ctor": "leaseC",
+     "label": "приступа закључењу уговора о закупу",
+     "evidence": {
+      "article": "čl. 94 st. 1",
+      "quote": "Најбољи понуђач у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача приступа закључењу уговора о закупу"
+     }
+    },
+    {
+     "ctor": "leasePay",
+     "label": "од дана закључења уговора о закупу",
+     "evidence": {
+      "article": "čl. 94 st. 3",
+      "quote": "Најбољи понуђач у року од пет дана од дана закључења уговора о закупу уплаћује износ понуђене мјесечне закупнине умањен за износ уплаћеног депозита"
+     }
+    },
+    {
+     "ctor": "leaseSec",
+     "label": "од дана достављања позива Агенције за закључење уговора о закупу",
+     "evidence": {
+      "article": "čl. 94 st. 7",
+      "quote": "Уколико другопласирани понуђач не приступи закључењу уговора о закупу у року од пет дана од дана достављања позива Агенције за закључење уговора о закупу, сматра се да је одустао од закључења уговора и не враћа му се уплаћени депозит"
+     }
+    }
+   ]
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "StepDays",
+  "doc": "time for the step",
+  "values": [
+   {
+    "ctor": "d3",
+    "label": "у року од три дана"
+   },
+   {
+    "ctor": "d5",
+    "label": "у року од пет дана"
+   }
+  ]
+ },
+ "no_domain_why": "the rulebook does not say that it sets a time for every step; for the sale entrusted to others (čl. 70, 71) it leaves it to the contract, so a gap search would report cases it leaves open on purpose",
+ "readings": [
+  "The step is named by the procedure, by who is called and by the day the time runs from. 'Најбољи понуђач' is the winner of the bidding or of the collection of offers; 'најбољи предлагач цијене' is the winner of the direct sale, so čl. 48 st. 2 and čl. 63 st. 2 do not reach them.",
+  "The grounds for losing a deposit (čl. 41 st. 2, 55 st. 2, 86 st. 2) repeat the time whose passing they attach the loss to; they are read as rules on the same time.",
+  "Čl. 48 st. 1 gives the time to the Agency, čl. 41 st. 2 tač. 5 to the winner; both concern the one contract."
+ ],
+ "rules": [
+  {
+   "cite": "čl. 48 st. 1",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-48-1",
+   "given": [
+    [
+     "step",
+     "bidC",
+     "завршетка јавног надметања"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Са најбољим понуђачем Агенција најкасније у року од пет дана од дана завршетка јавног надметања закључује уговор о купопродаји"
+  },
+  {
+   "cite": "čl. 41 st. 2 tač. 5",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-41-2-t5",
+   "given": [
+    [
+     "step",
+     "bidC",
+     "завршетка јавног надметања"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не приступи закључењу купопродајног уговора у року од пет дана од дана завршетка јавног надметања"
+  },
+  {
+   "cite": "čl. 62 st. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-62-2",
+   "given": [
+    [
+     "step",
+     "offC",
+     "пријема обавјештења Агенције о избору најбољег понуђача, приступи закључењу уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Најбољи понуђач позива се да, у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача, приступи закључењу уговора о купопродаји"
+  },
+  {
+   "cite": "čl. 55 st. 2 tač. 1",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-55-2-t1",
+   "given": [
+    [
+     "step",
+     "offC",
+     "не приступи закључењу купопродајног уговора у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не приступи закључењу купопродајног уговора у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача"
+  },
+  {
+   "cite": "čl. 67 st. 4",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-67-4",
+   "given": [
+    [
+     "step",
+     "dirC",
+     "пријема обавјештења Агенције о избору најбољег предлагача"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Најбољи предлагач цијене позива се да, у року од три дана од дана пријема обавјештења Агенције о избору најбољег предлагача, приступи закључењу уговора о купопродаји"
+  },
+  {
+   "cite": "čl. 48 st. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-48-2",
+   "given": [
+    [
+     "step",
+     "pay",
+     "од дана закључења уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Најбољи понуђач треба да, у року од пет дана од дана закључења уговора о купопродаји, уплати износ купопродајне цијене, умањен за износ уплаћеног депозита на рачун посебних намјена отворен у оквиру Трезорског система пословања"
+  },
+  {
+   "cite": "čl. 41 st. 2 tač. 6",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-41-2-t6",
+   "given": [
+    [
+     "step",
+     "pay",
+     "од дана закључења уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не уплати купопродајну цијену умањену за износ уплаћеног депозита у року од пет дана од дана закључења уговора о купопродаји"
+  },
+  {
+   "cite": "čl. 63 st. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-63-2",
+   "given": [
+    [
+     "step",
+     "pay",
+     "од дана закључења уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Најбољи понуђач треба да у року од пет дана од дана закључења уговора о купопродаји уплати износ купопродајне цијене, умањен за износ уплаћеног депозита на рачун посебних намјена отворен у оквиру Трезорског система пословања"
+  },
+  {
+   "cite": "čl. 55 st. 2 tač. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-55-2-t2",
+   "given": [
+    [
+     "step",
+     "pay",
+     "од дана закључења уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не уплати купопродајну цијену умањену за износ уплаћеног депозита у року од пет дана од дана закључења уговора о купопродаји"
+  },
+  {
+   "cite": "čl. 68 st. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-68-2",
+   "given": [
+    [
+     "step",
+     "payDir",
+     "Најбољи предлагач цијене у року од три дана од дана закључења уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d3",
+   "evidence": "Најбољи предлагач цијене у року од три дана од дана закључења уговора о купопродаји уплаћује износ прихваћене купопродајне цијене на рачун посебних намјена отворен у оквиру Трезорског система пословања"
+  },
+  {
+   "cite": "čl. 63 st. 5",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-63-5",
+   "given": [
+    [
+     "step",
+     "secC",
+     "од дана достављања позива Агенције"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Уколико другопласирани понуђач не приступи закључењу уговора о купопродаји у року од пет дана од дана достављања позива Агенције, сматра се да је одустао од закључења уговора и не враћа му се уплаћени депозит"
+  },
+  {
+   "cite": "čl. 55 st. 2 tač. 3",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-55-2-t3",
+   "given": [
+    [
+     "step",
+     "secC",
+     "од дана достављања позива Агенције за закључење уговора о купопродаји"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као други најбољи понуђач након одустајања најбољег понуђача не приступи закључењу купопродајног уговора у року од пет дана од дана достављања позива Агенције за закључење уговора о купопродаји"
+  },
+  {
+   "cite": "čl. 94 st. 1",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-94-1",
+   "given": [
+    [
+     "step",
+     "leaseC",
+     "приступа закључењу уговора о закупу"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Најбољи понуђач у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача приступа закључењу уговора о закупу"
+  },
+  {
+   "cite": "čl. 94 st. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-94-2",
+   "given": [
+    [
+     "step",
+     "leaseC",
+     "не приступи закључењу уговора о закупу у року од пет дана од дана пријема обавјештења"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Ако најбољи понуђач не приступи закључењу уговора о закупу у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача, сматра се да је одустао од закључења уговора о закупу и не враћа му се уплаћени депозит"
+  },
+  {
+   "cite": "čl. 86 st. 2 tač. 1",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-86-2-t1",
+   "given": [
+    [
+     "step",
+     "leaseC",
+     "не приступи закључењу уговора о закупу у року од пет дана од дана пријема обавјештења"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не приступи закључењу уговора о закупу у року од пет дана од дана пријема обавјештења Агенције о избору најбољег понуђача"
+  },
+  {
+   "cite": "čl. 94 st. 3",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-94-3",
+   "given": [
+    [
+     "step",
+     "leasePay",
+     "од дана закључења уговора о закупу"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Најбољи понуђач у року од пет дана од дана закључења уговора о закупу уплаћује износ понуђене мјесечне закупнине умањен за износ уплаћеног депозита"
+  },
+  {
+   "cite": "čl. 86 st. 2 tač. 2",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-86-2-t2",
+   "given": [
+    [
+     "step",
+     "leasePay",
+     "од дана закључења уговора о закупу"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као проглашени најбољи понуђач не уплати износ понуђене мјесечне закупнине умањен за износ уплаћеног депозита и износ средстава у висини једне понуђене мјесечне закупнине на име обезбјеђења плаћања потраживања закуподавца према закупцу у року од пет дана од дана закључења уговора о закупу"
+  },
+  {
+   "cite": "čl. 94 st. 7",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-94-7",
+   "given": [
+    [
+     "step",
+     "leaseSec",
+     "од дана достављања позива Агенције за закључење уговора о закупу"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "Уколико другопласирани понуђач не приступи закључењу уговора о закупу у року од пет дана од дана достављања позива Агенције за закључење уговора о закупу, сматра се да је одустао од закључења уговора и не враћа му се уплаћени депозит"
+  },
+  {
+   "cite": "čl. 86 st. 2 tač. 3",
+   "norm": "rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom#cl-86-2-t3",
+   "given": [
+    [
+     "step",
+     "leaseSec",
+     "од дана достављања позива Агенције за закључење уговора о закупу"
+    ]
+   ],
+   "when": [],
+   "out": "d5",
+   "evidence": "као други најбољи понуђач након одустајања најбољег понуђача не приступи закључењу уговора о закупу у року од пет дана од дана достављања позива Агенције за закључење уговора о закупу"
+  }
+ ],
+ "outside": [
+  {
+   "article": "čl. 55 st. 1",
+   "quote": "у року од осам дана од дана окончања поступка јавног отварања понуда враћа се уплаћени депозит",
+   "status": "unsupported",
+   "why": "compared with čl. 55 st. 2 tač. 3 the deadlines add up (a date plus several periods): a computed time; read by hand (MH-2953, leads file)"
+  },
+  {
+   "article": "čl. 40 st. 1",
+   "quote": "износи 10% од почетне цијене продаје предмета",
+   "status": "unsupported",
+   "why": "a fixed share of an amount with a ceiling: a computed value"
+  }
+ ],
+ "variants": [],
+ "known": []
+}

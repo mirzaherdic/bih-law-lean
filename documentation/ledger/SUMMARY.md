@@ -12,15 +12,15 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 691 | 398 | 312 | 4 | 0 | 2 | 519 | 1424 |
-| finite_case | 16 | 691 | 461 | 226 | 33 | 142 | 342 | 38 | 1394 |
-| threshold_grid | 29 | 691 | 468 | 238 | 60 | 202 | 237 | 24 | 1426 |
-| dead_rule | 21 | 691 | 357 | 277 | 0 | 0 | 10 | 593 | 1346 |
-| impossible_duty | 22 | 691 | 351 | 293 | 0 | 0 | 12 | 580 | 1357 |
-| definition_defect | 19 | 0 | 1050 | 101 | 0 | 0 | 115 | 664 | 1170 |
-| gap | 22 | 691 | 360 | 374 | 0 | 0 | 19 | 483 | 1447 |
-| temporal_scope | 23 | 691 | 355 | 443 | 3 | 0 | 33 | 401 | 1512 |
-| joint_compliance | 14 | 691 | 466 | 94 | 9 | 52 | 614 | 9 | 1265 |
+| semantic | 23 | 691 | 395 | 312 | 4 | 0 | 2 | 522 | 1421 |
+| finite_case | 16 | 691 | 458 | 229 | 33 | 142 | 342 | 38 | 1394 |
+| threshold_grid | 29 | 691 | 465 | 238 | 60 | 203 | 239 | 24 | 1423 |
+| dead_rule | 21 | 691 | 354 | 277 | 0 | 0 | 10 | 596 | 1343 |
+| impossible_duty | 22 | 691 | 348 | 293 | 0 | 0 | 12 | 583 | 1354 |
+| definition_defect | 19 | 0 | 1047 | 101 | 0 | 0 | 115 | 667 | 1167 |
+| gap | 22 | 691 | 357 | 374 | 0 | 0 | 19 | 486 | 1444 |
+| temporal_scope | 23 | 691 | 352 | 443 | 3 | 0 | 33 | 404 | 1509 |
+| joint_compliance | 14 | 691 | 463 | 94 | 9 | 52 | 617 | 9 | 1262 |
 | amendment_regression | 3 | 0 | 601 | 3 | 0 | 172 | 1120 | 50 | 607 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -36,7 +36,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 | health | 17 | 904 | 343 | 124 | 7 | 33 | 176 | 206 | 1388 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 98 | 74 | 0 | 8 | 40 | 52 | 220 |
-| other | 111 | 2400 | 2912 | 1067 | 49 | 255 | 1408 | 1938 | 6490 |
+| other | 111 | 2400 | 2885 | 1070 | 49 | 256 | 1413 | 1956 | 6466 |
 | pensions | 0 | 144 | 84 | 42 | 0 | 20 | 16 | 14 | 270 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -59,7 +59,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 | canton-zapadnohercegovacki | 19 | 392 | 177 | 90 | 3 | 38 | 153 | 168 | 678 |
 | canton-zenicko-dobojski | 3 | 440 | 107 | 49 | 8 | 19 | 104 | 140 | 599 |
 | fbih | 69 | 896 | 875 | 585 | 16 | 123 | 507 | 739 | 2425 |
-| rs | 14 | 960 | 1041 | 504 | 9 | 75 | 296 | 331 | 2519 |
+| rs | 14 | 960 | 1014 | 507 | 9 | 76 | 301 | 349 | 2495 |
 | state | 53 | 496 | 1280 | 516 | 6 | 132 | 580 | 767 | 2345 |
 
 ## Acts with recorded analysis
@@ -658,6 +658,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/pravilnik-o-koncesionim-naknadama-i-garancijama-u-oblasti-elektroenergetike-energenata-rudarstva-i-geologije` | partial | not_applicable | partial | partial | partial | not_applicable | partial | not_applicable | not_applicable | not_applicable |
 | `rs/pravilnik-o-listi-profesionalnih-bolesti` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-listi-tjelesnih-ostecenja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-nacinu-obavljanja-poslova-upravljanja-oduzetom-imovinom` | searched | partial | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/pravilnik-o-nacinu-obrazovanja-ucenika-u-dualnom-sistemu-obrazovanja-i-prakticnoj-nastavi-kod-poslodavca` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-nepokretnosti-republike-srpske` | pending | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
 | `rs/pravilnik-o-nacinu-osnivanja-i-odrzavanja-katastra-vodova` | searched | pending | pending | partial | partial | searched | partial | partial | pending | unsupported |
@@ -686,6 +687,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/pravilnik-o-radnoj-knjizici` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-registraciji-kolektivnih-ugovora` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-registraciji-ugovora-o-radu-van-prostorija-poslodavca-i-ugovora-o-radu-kucnog-pomocnog-osoblja` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
+| `rs/pravilnik-o-sadrzaju-i-izgledu-legitimacije-za-zaposlene-u-agenciji-za-upravljanje-oduzetom-imovinom` | searched | partial | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-gimnaziji` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-maturskog-ispita-u-muzickim-skolama` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-i-nacinu-polaganja-zavrsnog-i-maturskog-ispita-u-srednjim-strucnim-i-tehnickim-skolama` | pending | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -694,6 +696,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 | `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-cijena-nepokretnosti` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-i-nacinu-vodjenja-registra-ugovora-o-koncesijama` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-sadrzaju-pismenog-obracuna-plate` | searched | pending | pending | partial | partial | searched | partial | partial | pending | searched |
+| `rs/pravilnik-o-sadrzini-i-nacinu-sacinjavanja-zapisnika-i-sadrzini-i-nacinu-vodjenja-evidencija-o-poslovima-agencije-za-upravljanje-oduzetom-imovinom` | searched | partial | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `rs/pravilnik-o-sistemu-poreskog-knjigovodstva-u-republici-srpskoj` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-standardima-rada-nastavnika-i-strucnih-saradnika-u-srednjoj-skoli` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
 | `rs/pravilnik-o-transfernim-cijenama-i-metodama-za-njihovo-utvrdjivanje` | searched | pending | pending | partial | partial | searched | partial | partial | pending | not_applicable |
@@ -1289,6 +1292,7 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-2946.json (MH-2946)`
 - `documentation/screening/mh-2948.json (MH-2948)`
 - `documentation/screening/mh-2951.json (MH-2951)`
+- `documentation/screening/mh-2953.json (MH-2953)`
 - `documentation/screening/mh-2998.json (MH-2998)`
 - `documentation/screening/mh-2999.json (MH-2999)`
 - `documentation/screening/mh-3014.json (MH-3014)`
@@ -1412,4 +1416,4 @@ Acts: 1949 (1258 with extracted norms). Techniques: 10. Pairs: 19490.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3538.
+Findings named by `searched` entries (new or related): 3546.

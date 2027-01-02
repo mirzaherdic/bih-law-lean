@@ -38424,6 +38424,57 @@
       "known": []
     },
     {
+      "id": "rs-puoi-41",
+      "title": "RS rulebook on the management of confiscated property čl. 41, 48, 55, 62, 63, 67, 68, 86 and 94: days to conclude the contract and to pay, by procedure and step",
+      "module": "BihLaw.Discovery.RsPuoi41",
+      "rules": 19,
+      "features": [
+        {
+          "field": "step",
+          "kind": "enum",
+          "values": [
+            "bidC",
+            "offC",
+            "dirC",
+            "pay",
+            "payDir",
+            "secC",
+            "leaseC",
+            "leasePay",
+            "leaseSec"
+          ],
+          "article": "čl. 48 st. 1"
+        }
+      ],
+      "assignments": 9,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 55 st. 1",
+          "status": "unsupported",
+          "why": "compared with čl. 55 st. 2 tač. 3 the deadlines add up (a date plus several periods): a computed time; read by hand (MH-2953, leads file)"
+        },
+        {
+          "article": "čl. 40 st. 1",
+          "status": "unsupported",
+          "why": "a fixed share of an amount with a ceiling: a computed value"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "rs-pz-35",
       "title": "RS Porodični zakon čl. 35: age for marriage, with and without the court's permission",
       "module": "BihLaw.Discovery.RsPz35",

@@ -288,6 +288,7 @@ import BihLaw.Discovery.RsPous26
 import BihLaw.Discovery.RsPpsr7
 import BihLaw.Discovery.RsPrekrsaji213
 import BihLaw.Discovery.RsPrekrsaji99
+import BihLaw.Discovery.RsPuoi41
 import BihLaw.Discovery.RsPz35
 import BihLaw.Discovery.RsStrajk6
 import BihLaw.Discovery.RsZdm56

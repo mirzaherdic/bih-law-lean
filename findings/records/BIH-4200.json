@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4200",
+  "title": "Tenant of real estate the Agency for confiscated property in Republika Srpska lets out, with a defect that makes it unusable or that the Agency knew and concealed: no complaint at all (Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom čl. 78 st. 3) vs the lessor answers for defects, and an exclusion is void in these cases (Zakon o obligacionim odnosima čl. 573 st. 1, čl. 576 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 573 st. 1",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Zakupodavac odgovara zakupcu za sve nedostatke zakupljene stvari koji smetaju njenoj ugovorenoj ili redovnoj upotrebi, bez obzira na to da li je znao za njih ili ne"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "law",
+      "act": "Zakon o obligacionim odnosima",
+      "gazette": "Službeni list SFRJ 29/78, 39/85, 45/89, 57/89; Službeni glasnik Republike Srpske 17/93, 3/96, 39/03, 74/04",
+      "article": "čl. 576 st. 2",
+      "url": "http://www.antikorupcija-savet.gov.rs/Storage/Global/Documents/zakoni_pdf/Zakon%20o%20obligacionim%20odnosima.pdf",
+      "quote": "Odredba ugovora kojom se ova odgovornost isključuje ili ograničava ništava je ako je zakupodavac znao za nedostatke i namerno propustio da o njima obavesti zakupca ili ako je nedostatak takav da onemogućuje upotrebu zakupljene stvari"
+    },
+    {
+      "jurisdiction": "rs",
+      "rank": "bylaw",
+      "act": "Pravilnik o načinu obavljanja poslova upravljanja oduzetom imovinom",
+      "gazette": "Službeni glasnik Republike Srpske 91/20",
+      "article": "čl. 78 st. 3",
+      "url": "https://auoirs.net/wp-content/uploads/2020/09/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA-%D0%BE-%D0%BD%D0%B0%D1%87%D0%B8%D0%BD%D1%83-%D0%BE%D0%B1%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BF%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B0-%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D1%99%D0%B0%D1%9A%D0%B0-%D0%BE%D0%B4%D1%83%D0%B7%D0%B5%D1%82%D0%BE%D0%BC-%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D0%BD%D0%BE%D0%BC.pdf",
+      "quote": "Привремено одузета непокретна имовина даје се у закуп у виђеном стању, што искључује све накнадне рекламације и приговоре закупца о питању квалитета и евентуалних недостатака предмета давања у закуп."
+    }
+  ],
+  "explanation": "Who: the Agency as lessor. Situation: the Agency lets a temporarily confiscated business space after a public collection of offers; a hidden defect of the installations, which the tenant could not know, makes it unusable. The law on obligations makes the lessor answer (čl. 573 st. 1) and voids an exclusion for a defect that prevents the use, or one the lessor knew and deliberately did not mention (čl. 576 st. 2). The rulebook excludes every later complaint about quality and defects. The Agency cannot both answer and turn the complaint away. Priority: one legal order; the rulebook stands below the law, which says which norm to apply and does not cure the rulebook. The confiscation law čl. 52 has the lease concluded 'po tržišnim uslovima' and says nothing on defects. Doubts: (1) 'u viđenom stanju' may cover visible defects only (compare čl. 574 st. 1 of the law), but the sentence names 'sve' complaints and 'eventualnih nedostataka'; (2) čl. 576 st. 2 speaks of a clause of the contract, not of a bylaw. The text of the law on obligations is from an unofficial copy (its meta.json). The same question for a sale is a separate finding. Lead: documentation/leads/mh-2953-rs-confiscated-property-rulebooks.md.",
+  "found_in": "MH-2953",
+  "found_at": "2027-01-02"
+}
