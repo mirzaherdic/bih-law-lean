@@ -38,6 +38,7 @@ import BihLaw.Discovery.BpkJrm7Roditelj
 import BihLaw.Discovery.BpkJrm9
 import BihLaw.Discovery.BpkKup22
 import BihLaw.Discovery.BpkKup52
+import BihLaw.Discovery.BpkPspo12
 import BihLaw.Discovery.BpkUpns28
 import BihLaw.Discovery.BpkZbpp20
 import BihLaw.Discovery.BpkZds50

@@ -394,6 +394,8 @@ COUNTED_UNITS = {
     "član": r"član(?:a|ova|ovi|u|om|ove)?",
     "lice": r"lic(?:e|a|u|ima)|osob(?:a|e|u|i|ama)",
     "učenik": r"učeni(?:k|ka|ke|ci|cima)",
+    # MH-3494: children as the preschool standards count them ('Od 25 do 75 djece')
+    "dijete": r"dijete|djetet(?:a|u|om)|djec(?:a|e|i|u|om)",
     "student": r"student(?:a|i|e|ima)?|studenata",  # MH-221: the genitive plural ('za preko 100 studenata')
     "predstavnik": r"predstavni(?:k|ka|ke|ci|cima)",
     "glas": r"glas(?:a|ova|ovi)?",

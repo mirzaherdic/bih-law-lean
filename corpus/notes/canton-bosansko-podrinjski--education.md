@@ -42,9 +42,9 @@ Act: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-
 
 - **Dates**: the three amending acts entered into force on adoption, the dates printed at their signatures: 12/14 on 28. 8. 2014, 4/18 on 20. 3. 2018, 1/22 on 31. 12. 2021 (each published later). Where 12/14 only changed a word ('odgajatelj',
   'medicinski radnik'), the norm says 'as amended by'.
-- **Coverage**: 31 parts, 386 norms, no unit unread; 30 paragraphs are headings or introductory explanation (`no_norm`). The closing part 'Završne odredbe' has no norm (not a numbered entry): in force on adoption, it ended the standards 12/01. Next: candidate search MH-3494.
+- **Coverage**: 31 parts, 386 norms, no unit unread; 30 paragraphs are headings or introductory explanation (`no_norm`). The closing part 'Završne odredbe' has no norm (not a numbered entry): in force on adoption, it ended the standards 12/01. Candidate search done in MH-3494: BIH-4580 to 4591, dropped pairs in `documentation/leads/mh-3494-bpk-preschool-standards.md`.
 
-Leads noticed while reading, none searched or decided:
+Leads noticed while extracting (each searched in MH-3494):
 
 - Direct work of the educator: 27,5 hours (čl. XII st. 5) against 30 of the 40-hour week (čl. XIII st. 1).
 - Medical worker: secondary education suffices in STD čl. XII st. 29, ZPO čl. 47 st. 3 (as 7/14 replaced it) asks for the VI degree or the first cycle.

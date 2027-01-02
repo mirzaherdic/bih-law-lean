@@ -542989,6 +542989,80 @@
       ]
     }
   },
+  "bpk-pspo-12": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                75
+              ],
+              "čl. XII st. 42 row 1",
+              "čl. XII st. 42 row 2"
+            ],
+            [
+              [
+                75
+              ],
+              "čl. XII st. 42 row 2",
+              "čl. XII st. 42 row 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "cXII_42_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                25
+              ]
+            ]
+          }
+        ],
+        "cXII_42_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                75
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "cXII_42_r1 cXII_42_r2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                25
+              ]
+            ]
+          }
+        ],
+        "cXII_42_r2 cXII_42_r1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                76
+              ]
+            ]
+          }
+        ]
+      },
+      "gaps": [
+        {
+          "result": "none"
+        }
+      ]
+    }
+  },
   "ks-okus-17": {
     "text": {
       "overlaps": [

@@ -3049,6 +3049,65 @@
       }
     },
     {
+      "schedule": "bpk-pspo-12",
+      "pair": [
+        "čl. XII st. 42 row 1",
+        "čl. XII st. 42 row 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          75
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.BpkPspo12",
+        "theorem": "BihLaw.Discovery.BpkPspo12.genuine_cXII_42_r1_cXII_42_r2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4590",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "BPK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, part 'Odgajatelji' (čl. XII) st. 42: čl. XII st. 42 row 1 and čl. XII st. 42 row 2 both apply at broj djece = 75 dijete",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 9/10, 12/14, 4/18, 1/22",
+            "article": "čl. XII st. 42 row 1",
+            "url": "https://bpkg.gov.ba/dokumenti/sluzbene_novine/2010/novine-09-10.pdf",
+            "quote": "- Od 25 do 75 djece ---------- 1 kuharica"
+          },
+          {
+            "jurisdiction": "canton:Bosansko-podrinjski",
+            "rank": "bylaw",
+            "act": "Pedagoški standardi i normativi za predškolski odgoj i obrazovanje Bosansko-podrinjskog kantona Goražde",
+            "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 9/10, 12/14, 4/18, 1/22",
+            "article": "čl. XII st. 42 row 2",
+            "url": "https://bpkg.gov.ba/dokumenti/sluzbene_novine/2010/novine-09-10.pdf",
+            "quote": "- Od 75 do 150 djece------- - 2 kuharice"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on bpk-pspo-12: at broj djece = 75 dijete both čl. XII st. 42 row 1 and čl. XII st. 42 row 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Measure: the number of children, a whole count. 'Od 25 do 75' and 'Od 75 do 150' are read with both ends included; nothing in the act says otherwise. The outcome is the number of cooks the standards give, so one and two cooks for one institution clash. Not modelled: .",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "bpk-upns-28",
       "pair": [
         "čl. 28 st. 2",

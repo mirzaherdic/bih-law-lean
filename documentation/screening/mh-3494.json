@@ -1,0 +1,184 @@
+{
+ "issue": "MH-3494",
+ "kind": "sweep",
+ "title": "Bosansko-podrinjski kanton: pedagogical standards for preschool education, within the act and against the canton's preschool law and the state framework law",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje",
+   "fingerprint": "5249c766c708d62f2fd4af746254dd767221098391f392520e35223b53a7ebbd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Read whole, the lists of equipment (čl. XVII–XXVI, a framework only, čl. XVIII st. 5) and the self-assessment criteria (čl. XXVII–XXXI) included. Compared within the act, with the canton's preschool law (15/09, 7/14) and the state framework law (88/07), both read whole. Dropped pairs, each with its reason, are in the leads file. No pair with the state framework law was added.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "findings": [
+     "BIH-4580",
+     "BIH-4581",
+     "BIH-4582",
+     "BIH-4583",
+     "BIH-4584",
+     "BIH-4585",
+     "BIH-4586",
+     "BIH-4587",
+     "BIH-4588",
+     "BIH-4589",
+     "BIH-4590"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Cases sorted by kind of group, stay and post (tables of čl. X and XI, qualifications in čl. XII and XIII). Each row gives several numbers and the clashes lie between a row and a rule elsewhere that counts otherwise (BIH-4583, 4585, 4586). Not searched by the tool; compared by hand.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. XII st. 42"
+    ],
+    "note": "Cooks by number of children: one collision, at exactly 75; no gap between 25 and 150 children.",
+    "evidence": [
+     "scripts/discovery/schedules/bpk-pspo-12.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-pspo-12"
+    ],
+    "findings": [
+     "BIH-4590"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "čl. V st. 20 and 23",
+     "čl. VII st. 4",
+     "čl. X st. 1–4",
+     "čl. XI",
+     "čl. XII st. 5, 7, 9, 11, 31, 32",
+     "čl. XIII st. 1–2",
+     "čl. XIV st. 7"
+    ],
+    "note": "Numbers with no grid form: posts for a round number of groups ('za 30 odgojnih grupa') beside nested bands ('do 14', 'do 28', 'do 42 grupe'); minimum, optimum and maximum in one cell; '27,5 radnih sati'; 'za 9-satni i 10-satni program'. Not searched by the tool; compared by hand, which gave BIH-4580, 4583, 4584, 4591.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ]
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. I–IV, VI, VIII, IX, XV–XXXI"
+    ],
+    "note": "The rest holds single values (areas, temperature, humidity, ages) that no second rule sorts. scripts/bulk/triage.py names one eligible group, the ages in čl. V, which only divide the programmes by age.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ]
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Every condition read: each can be met. Čl. X st. 3 ('u izuzetnim slučajevima', with consent) and čl. XII st. 9 (longer than 10 hours) have cases.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Every duty read, among them the 40-hour weeks (čl. XIII st. 1 and 2 add up to 40) and the technical requirements (čl. XV st. 12–14). None cannot be met.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Three definitions (the integral programme čl. V st. 4, the compulsory programme čl. V st. 20, primary programmes čl. VII st. 3); no circle and no term defined twice.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje corpus/canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju corpus/state/okvirni-zakon-o-predskolskom-odgoju-i-obrazovanju-u-bosni-i-hercegovini"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "Read: the lists by length, number of groups and number of children. Only the list of meals names its domain and leaves a lawful case out. Cooks below 25 and above 150 children, and a specialised programme of other than 20 or 25 hours a week, are no gap: the act does not say it covers them.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "findings": [
+     "BIH-4591"
+    ],
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "One consolidated version, all amendments in force (28. 8. 2014, 20. 3. 2018, 31. 12. 2021), no later date of application and no transitional clause; the law (amended by 7/14) and the framework law are in force too. The law's transitional čl. 78 concerns educators and a term that ended on 31. 8. 2014.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "čl. I–XXXI and the closing provisions of the standards"
+    ],
+    "note": "No shares or quotas of one whole; the two divisions of the 40-hour week fix every part and add up.",
+    "evidence": [
+     "documentation/leads/mh-3494-bpk-preschool-standards.md"
+    ],
+    "whole_act": true
+   }
+  ]
+ }
+}
