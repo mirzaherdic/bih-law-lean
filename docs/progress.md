@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3265 · Extracted the norms of the Brčko laws on social protection (321), child protection (136) and parent carers (109), every paragraph and item linked; leads for MH-3266 in corpus/notes/brcko--social-security.md
 - 2027-01-02 · MH-3211 · Ingest the general inspection laws of five cantons, 820 articles (`scripts/corpus/cantonal_inspections.py`): USK 3/21 (176), Posavina 9/13 (157), Tuzla 12/20 with 1/22 and 11/22 (180), Zenica 6/11 with 15/21, 18/24 and 10/25 (125), Goražde 13/15 with 5/22 and 5/23 (182). Goražde 5/23 was missed by the survey; its 1/25 is a court judgment, not an amendment. Lint: LINT-00683 (Goražde čl. 125), LINT-00684 (USK čl. 135). Extraction filed: MH-3723 to MH-3727.
 - 2027-01-02 · MH-3024 · Amendment regression run on 16 education acts of SBK, HNK, ŽZH and Kanton 10 (461 edits, first texts from the ingest recipes, 16 new keys in scripts/lint/constitution_base.py): three new wrong numbers from the tool, more by hand; five candidates BIH-4279 to 4283, certify MH-3703.
 - 2027-01-02 · MH-3246 · FBiH bylaws on parent carers 6/22 and 8/22 found on the Ministry's site with the gazette pages of the law 75/21; sources recorded, ingest filed as MH-3734

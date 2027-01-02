@@ -345,9 +345,6 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti lica s mentalnim poremećajima (MH-2456) | `notes/brcko.md` |
 | Zakon o registraciji poslovnih subjekata u Brčko distriktu BiH: norms (MH-81) | `notes/brcko.md` |
 | Zakon o preduzećima Brčko distrikta BiH: norms (MH-2574) | `notes/brcko.md` |
-| Civilian war victims and veterans (MH-3044) | `notes/brcko.md` |
-| Employment and rights during unemployment in Brčko District (MH-3042) | `notes/brcko.md` |
-| Bylaws of the Employment Institute of Brčko District (MH-3263) | `notes/brcko.md` |
 | Infectious diseases and the smoking ban (MH-3102) | `notes/brcko.md` |
 | Foreign exchange and payment transactions (MH-3141) | `notes/brcko.md` |
 | Elections, political organisations, party financing, immunity, deputies (MH-2869) | `notes/brcko--constitution-and-elections.md` |
@@ -357,3 +354,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Witness protection, confiscation, pardon, amnesty, register of convicted persons (MH-2827) | `notes/brcko--criminal-law.md` |
 | Bylaws of the Judicial Commission: work for the common good, juveniles (MH-2911) | `notes/brcko--criminal-law.md` |
 | Zakon o Kancelariji za pravnu pomoć Brčko distrikta BiH: norms (MH-2943) | `notes/brcko--criminal-law.md` |
+| Civilian war victims and veterans (MH-3044) | `notes/brcko--social-security.md` |
+| Employment and rights during unemployment in Brčko District (MH-3042) | `notes/brcko--social-security.md` |
+| Bylaws of the Employment Institute of Brčko District (MH-3263) | `notes/brcko--social-security.md` |
+| Social protection, child protection and parent carers (MH-3043) | `notes/brcko--social-security.md` |
