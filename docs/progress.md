@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3522 · Extract norms: Kanton 10 rulebook on pupils with difficulties (8/17 with 3/22, 1/24, 3/24; 185 norms, 34 of them from the list of kinds and degrees in Privitak 1) and instruction on educational support (7/21; 126 norms); every paragraph and item linked; check_norms.py reads 'Privitak N'; leads in documentation/leads/mh-3522-kanton-10-difficulties-support.md, search filed as MH-3858
 - 2027-01-02 · MH-3567 · Extracted 548 norms of six Zeničko-dobojski kanton rulebooks on matura (11/26, 9/20), modular assessment (6/17) and recognition of certificates (two of 5/21, 7/19), full coverage; leads in documentation/leads/mh-3567-zdk-matura-recognition.md; candidate search MH-3871
 - 2027-01-02 · MH-3559 · Extracted the norms of five Tuzlanski kanton acts: recognition of foreign educational documents (83), pupils' and students' cooperatives (123), professional examination (257), assessment of non-teaching staff (75), assessment of teachers and higher titles (131): 669 norms, every paragraph and item read; 29 leads in documentation/leads/mh-3559-tk-recognition-and-staff.md; the candidate search is filed.
 - 2027-01-02 · MH-3562 · Tier 2, Education: seven Tuzlanski kanton school bylaws ingested (redundancy 5/19, tutoring 18/21 to 3/26, directors 11/16, cooperatives 15/02, foreign qualifications 14/11; 75 articles, 22 edits, no lint entries); no criteria for directors of secondary schools found; norms filed as MH-3869.

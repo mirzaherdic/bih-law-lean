@@ -397,6 +397,8 @@ class CheckNorms(unittest.TestCase):
         # a paragraph that begins with a bare "1" and no "2 …" beside it is no numbering (a table row, FBiH Zakon o veterinarstvu čl. 8)
         self.assertEqual(check_norms.paragraph_index(["1 Zarazne bolesti", "Mjere", "Nadzor"], "2"), 1)
         self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Dodatak")), "dodatak")
+        # MH-3522: the Croatian name of an annex
+        self.assertEqual(check_norms.annex_id(check_norms.ANNEX.fullmatch("Privitak 1")), "privitak-1")
 
     def test_notes_of_a_table_annex_without_numbered_titles(self):   # MH-1571: the FBiH Lista invaliditeta
         annex = {"article": "Prilog", "heading": "", "paragraphs": ["R.B. | OPIS | %", " | GLAVA I", "1. | Ruka | 90%",

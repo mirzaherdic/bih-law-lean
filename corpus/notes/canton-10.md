@@ -309,6 +309,8 @@ Acts: `canton-10/zakon-o-pruzanju-besplatne-pravne-pomoci` (9/16; 189 norms), `c
 - **Numbers.** The assessment, supervision (7/18), advancement (4/18) and discrimination (7/24) acts print paragraph numbers; the others are cited by position, and the
   acts of 5/05 and 7/05 cite some of their own paragraphs one off, because sentences run into one paragraph (each `meta.json`).
 - **Difficulties 8/17.** 3/22 rewrote čl. 16 and 17 with printed numbers; they agree with the positions.
+- **Difficulties 8/17 and support 7/21: norms (MH-3522).** In čl. 18 only st. 3 prints its number: the norms of its first two paragraphs are cited `čl. 18`, the position in a condition. Items (h) and (i) of čl. 17 st. 2 are cited on the paragraph. 'Centar' is the
+  municipal body for social care (čl. 2 st. 1). The list of kinds and degrees is cited whole (`Privitak 1`, `#privitak-1.2`), the number or degree at the start of `action`; the diary form (Privitak 2) has no norms. Leads: `documentation/leads/mh-3522-kanton-10-difficulties-support.md`.
 - **Matura 7/05.** 10/17 put a new čl. 29 in and moved the former čl. 29–32 to 30–33; 12/17 names a 'stavak 5.' of čl. 6 that does not exist (the fifth sentence is meant).
 - **Enrolment in secondary schools 7/25.** Čl. 7 weighs the subjects underlined in čl. 6; the underlining is only in `meta.json`.
 - **Enrolment in primary school.** The rulebook of 5/05 and the age limit decision of 5/25 are read together; 5/25 čl. 3 cites 5/05 as in force.

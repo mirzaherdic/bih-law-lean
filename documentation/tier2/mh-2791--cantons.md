@@ -162,6 +162,8 @@ Since MH-3009 (2026-12-29) the corpus also holds the norms for higher education 
 
 ### Kanton 10
 
+Pupils with difficulties and educational support (8/17, 7/21; ingested in MH-3195): norms **extracted** (MH-3522), search MH-3858.
+
 | Act | Gazettes in the text | Norms | Findings: certified / open / rejected | Techniques still open in the ledger |
 |---|---|---:|---|---|
 | `canton-10/zakon-o-nostrifikaciji-i-ekvivalenciji-obrazovnih-isprava` | 11/06, 5/09 | 56 | 1 / 0 / 1 | `amendment_regression` |
