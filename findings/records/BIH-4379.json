@@ -15,6 +15,15 @@
       "quote": "smještaj u socijalnu ustanovu ili udomiteljsku porodicu … korisnik ne može biti vlasnik pokretne ili nepokretne imovine kojom može steći određenu imovinsku korist ili koja svojom veličinom nadilazi potrebe njegova domaćinstva"
     },
     {
+      "jurisdiction": "canton:Srednjobosanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodica s djecom",
+      "gazette": "Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26",
+      "article": "čl. 173 st. 3",
+      "url": "https://www.csrtravnik.ba/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-s-djecom-sbk-ksb/",
+      "quote": "koja su vlasnici pokretne ili nepokretne imovine, a nisu u mogućnosti plaćati troškove smještaja"
+    },
+    {
       "jurisdiction": "fbih",
       "rank": "law",
       "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
@@ -28,13 +37,40 @@
       "rank": "law",
       "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
       "gazette": "Službene novine Federacije BiH 19/17",
+      "article": "čl. 38 st. 4",
+      "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
+      "quote": "uz postojanje opravdanih razloga i ako je to u najboljem interesu djeteta, dijete se može smjestiti u ustanovu socijalne zaštite"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o hraniteljstvu u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 19/17",
       "article": "čl. 35 st. 4",
       "url": "https://web.archive.org/web/20180626063449id_/http://www.fbihvlada.gov.ba:80/bosanski/zakoni/2017/zakoni/4.html",
       "quote": "Kantonalno ministarstvo ima pravo na potpunu ili djelimičnu naknadu troškova iz imovine i prihoda smještenog lica"
     }
   ],
-  "explanation": "Who: a child of two whose parents died and left a house that can be let. Under the cantonal law the owner of such property cannot have the right to placement in a foster family; under the federal law a child under three is placed in one, and property is a source for the costs, not a bar. The same bar holds for placement in an institution, so the cantonal law leaves the child no form of placement at all. Main doubt: čl. 173 st. 3 of the same law speaks of owners who use placement and lets the centre recover the costs from their property, which suggests that st. 1 is not applied to them; st. 1 names placement expressly all the same. Second: federal čl. 35 st. 5 refers to the cantonal rules for counting property in the costs, not for the right. Related: BIH-2622 and 2623 (Kanton Sarajevo). Priority: the federal law is of the higher order, which does not settle a pair across legal orders. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. This provision is one that no later law replaced, so 2/06 may have changed it: certify only as the text stands.",
+  "explanation": "Who: a child of two whose parents died and left a house that the guardian lets; the rent pays the placement. Under the cantonal law the owner of such property cannot have the right to placement in a foster family or in an institution; under the federal law the child is placed in a foster family or, for justified reasons, in an institution (čl. 38 st. 2, 4), and property is a source for the costs, not a bar (čl. 35 st. 1, 4). Since the canton bars both forms, the theorem needs no answer to the open words of čl. 38 st. 4. It supposes that the house is property of the kind čl. 173 st. 1 names, which follows criteria in an instruction of the ministry that is not in the corpus. Doubts: (1) čl. 173 st. 3 speaks of owners who use placement and has the costs met from their property. As an exception of st. 1 it reaches only costs that are not paid: a child who cannot pay would be out of the bar (no_collision_if_st3_exception), the witness would not (conflict_despite_st3). (2) The bar may limit only placement at the canton's expense, or only the right of the cantonal law, so that a placement paid by the child or under the federal law honours both (honoured_if_only_subsidy, honoured_if_federal_right). For that: st. 3 and 4 take the placement of owners as normal, and čl. 45 has the placed person pay first. Against it: st. 1 names the right to placement, not its payment, and čl. 178 st. 1 speaks of a right used 'i pored kriterija regulisanih članom 173', so for the law the owner should not have it. No clause decides, so both are proved; as with BIH-2622 and 2623 (Kanton Sarajevo), the finding stays a candidate until a judgment or a lawyer's reading decides, also after a cross-check. Priority: two legal orders, no clause by which the federal law yields (its čl. 35 st. 5 sends to the cantonal rules only for counting property in the costs); it is of the higher order, which does not settle the pair. Text: a web copy of the consolidated text 10/05 with the later amendments applied by the project; the amending law 2/06 was not found. In čl. 173 st. 1 the law 3/18, later than the federal law, wrote 'udomiteljsku' for 'drugu' and left the bar; the rest of the paragraph may have been changed by 2/06, so it is proved only as the text stands. Proved in MH-3779.",
   "status": "candidate",
   "found_in": "MH-3290",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "kojom može steći određenu imovinsku korist ili koja svojom veličinom nadilazi potrebe njegova domaćinstva",
+      "article": "čl. 173 st. 1",
+      "decided_by": "the centre for social work, by the criteria of the cantonal ministry's instruction",
+      "why": "the law leaves the criteria to an instruction of the ministry, which is not in the corpus. The theorem supposes that the witness's house is such property"
+    },
+    {
+      "term": "uz postojanje opravdanih razloga i ako je to u najboljem interesu djeteta",
+      "article": "čl. 38 st. 4",
+      "decided_by": "the centre for social work, under review by the cantonal ministry and the court",
+      "why": "the law does not say which reasons justify an institution. The theorem holds whichever way this is decided, since the canton bars both placements"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4379",
+    "theorem": "BihLaw.Findings.Bih4379.conflict"
+  }
 }

@@ -45,6 +45,8 @@ administrative procedure (by words); state discrimination law (čl. 2, 5, 6), ge
 | BIH-4380 | čl. 24 st. 1, čl. 24 st. 2, čl. 25 st. 1 | — |
 | BIH-4381 | čl. 2 st. 3, čl. 2 st. 6 | Zakon o pravima branilac… čl. 2 st. 2, Zakon o pravima branilac… čl. 2 st. 5 |
 
+Proved once in MH-3779: BIH-4378 to 4381. For 4378 (property or claim), 4379 (right or payment) and 4380 (*lex specialis* within the act) both readings are proved; they stay candidates.
+
 ## Leads of the issue and how they ended
 
 - **Group IV twice, no VI (SOC čl. 105, 108)**: a misprint of the web copy, mechanical. The gap between the groups (65 %) is the last candidate on the civilian victims' chapter.
