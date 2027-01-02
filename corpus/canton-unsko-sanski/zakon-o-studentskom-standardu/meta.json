@@ -1,0 +1,29 @@
+{
+  "title": "Zakon o studentskom standardu",
+  "jurisdiction": "canton-unsko-sanski",
+  "rank": "law",
+  "gazette": "Službeni glasnik Unsko-sanskog kantona 8/18, 19/25",
+  "source_urls": [
+    "https://www.sluzbeniglasnikusk.com/files/5ab0cd89b423b_8.pdf",
+    "https://www.sluzbeniglasnikusk.com/files/6889ef77cf737_19.pdf"
+  ],
+  "fetched_at": "2027-01-01T23:55:54Z",
+  "consolidated": false,
+  "articles": 80,
+  "published": {
+    "issue": "8/18",
+    "date": "2018-03-20",
+    "source": "the issue's masthead ('Utorak, 20.mart 2018.')"
+  },
+  "notes": [
+    "Not an official consolidated text: none was found, so the text is the original act (8/18, 20 March 2018, item 210; adopted by the Assembly on 5. 3. 2018; in force on the eighth day after publication, čl. 80) with the Zakon o izmjenama i dopunama Zakona o studentskom standardu (19/25, 29 July 2025, item 927; adopted 15. 7. 2025; in force on the eighth day after publication) applied by hand, edit by edit, in scripts/corpus/amendments/canton-unsko-sanski-zakon-o-studentskom-standardu.json. Every text an edit inserts was checked to appear word for word in the amending act.",
+    "Source: the whole issue of Službeni glasnik Unsko-sanskog kantona (Izdanje na bosanskom jeziku) in the gazette archive www.sluzbeniglasnikusk.com, kept by the Government's Ured za zajedničke poslove. Files: 8/18 5ab0cd89b423b_8.pdf (id 431), 19/25 6889ef77cf737_19.pdf (id 698). The Ministry's register (monksusk.ba) does not list this law. Amendment check (2027-01-01, MH-3209): the full text of every later issue in the archive up to 29/26 (ids to 739; the last one issued when read) was searched for the act's title: the only act that amends it is 19/25. Pages printed as images (plans, tables, forms) have no text and were not read. Decisions of the Constitutional Court of the Federation published only in Službene novine FBiH were not searched.",
+    "Applying 19/25: čl. 2 adds 'U ustanovi studentskog standarda' and a comma at the start of čl. 7 st. (1); the capital of 'Pravo' became small. čl. 7 st. (4) was replaced and st. (5) added.",
+    "Printed so and kept: čl. 4 st. (4) closes a bracket that it does not open ('hroničnim bolestima)'); čl. 13 st. (4) speaks of 'prekršaja iz stava (2) ovog Zakona'; čl. 17 st. (4) 'protiv čovječnosti drugih dobara'; čl. 52 st. (1) and čl. 74 st. (1) number a single paragraph; čl. 77 b) cites čl. 17 for the founder's consent.",
+    "Text as extracted (scripts/corpus/usk_school_staff.py): the issue's text layer, glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; they are not seen on the page). The masthead line the PDF draws inside the first page's text was dropped ('Godina XXII - Broj 8'), as were the running headers and page numbers. The enacting clause above the title and the signature below the last article are left out.",
+    "Lines rejoined where the layout step broke a paragraph at a column or page end (9): 'porta (u daljnjem tekstu:' / 'Ministarstvo).'; ' prvi put upisan u zimski' / 'semestar studija i koji i'; 'a drugi način neovlašteno' / 'stavljanje u promet, pods'; 'davanje mita, za krivično' / 'djelo iz grupe krivičnih '; 'da i nosioci ostvarivanja' / 'programa rada, za odgovar'; 'ov identitet ( u daljnjem' / 'tekstu: lični podaci), ob'; 'tanjem sazivanja sjednica' / 'upravnog odbora ili saziv'; 'ga direktora u toku rada,' / 'odnosno za vrijeme nezako'; 'auke, kulture i sporta će' / 'posebnim Pravilnikom prop'.",
+    "Hyphens at line ends were kept: the gazette divides no word at a line end (in the issues 8/18 and 19/25 every line that ends in a hyphen ends in the first part of a compound), so the hyphen is the compound's. Compounds so joined (3): Unsko-sanski, Unsko-sanskog, nastavno-naučno.",
+    "Characters the issue's fonts map to wrong code points were corrected before the lines were joined: 'ĉ' to 'č' (359×), 'Ĉ' to 'Č' (83×), 'ţ' to 'ž' (214×), 'Ċ' to 'đ' (128×), 'Ţ' to 'Ž' (2×) (no other character of these fonts is so mapped in the act; 'Ď' and 'Ċ' both stand for a lower-case 'đ', 'ureĎuje', 'provoĊenje').",
+    "Edits applied: 19/25 čl. 1: replace_paragraph čl. 6; 19/25 čl. 2: replace čl. 7; 19/25 čl. 2: replace_paragraph čl. 7; 19/25 čl. 2: insert_paragraph čl. 7."
+  ]
+}

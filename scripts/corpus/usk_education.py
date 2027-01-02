@@ -600,12 +600,19 @@ def unmask(articles: list[dict]) -> list[dict]:
 
 
 def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
-    pages = reordered(pdf_text.page_lines(raw, skip_white=True), act["issue"].get("reorder", ()))
+    # skip_white False: 30/12 sets its text in a separation colour that the white test takes for white (MH-3209)
+    pages = reordered(pdf_text.page_lines(raw, skip_white=act["issue"].get("skip_white", True)),
+                      act["issue"].get("reorder", ()))
     translate = act["issue"].get("translate")
     counts = {}
     if translate:
         plain = cut(joined_lines(pages)[0], act)
         counts = {c: sum(line.count(c) for line in plain) for c in translate[0]}
+    # tables: the recipe's own reader of tables printed across the page; it puts a list-item line in each one's place
+    # and returns the rows to write there (usk_school_staff.py, MH-3209)
+    tables: dict[str, str] = {}
+    if act.get("tables"):
+        pages, tables = act["tables"](translated(pages, translate))
     lines, hyphens = joined_lines(pages, translate, act["issue"].get("keep_numbers", False),
                                   tuple(act.get("breaks", ())))
     lines = cut(lines, act)
@@ -621,6 +628,12 @@ def act_articles(raw: bytes, act: dict) -> tuple[list[dict], dict]:
         split_articles(mask(lines, act.get("numbered_items", False)),
                        line_paragraphs=act.get("line_paragraphs", False),
                        list_item=re.compile(act["list_item"]) if act.get("list_item") else None))
+    for mark, rows_text in tables.items():
+        places = [(a, i) for a in articles for i, p in enumerate(a["paragraphs"]) if mark in p]
+        if len(places) != 1:
+            raise SystemExit(f"{act['title']}: table {mark!r} found {len(places)} times")
+        a, i = places[0]
+        a["paragraphs"][i] = a["paragraphs"][i].replace(mark, rows_text)
     moved = move_titles(articles)
     rows = table_rows(articles, act.get("rows", ()))
     relined = reline(articles, act.get("relines", ()))
@@ -741,9 +754,9 @@ def build(slug: str, offline: bool, compare_copies: bool) -> int:
             "issue": issue["number"], "date": issue["date"],
             "source": f"the issue's masthead ('{issue['masthead']}')"}}),
         "notes": NOTES[slug] + [
-            "Text as extracted (scripts/corpus/usk_education.py): the issue's text layer, glyphs filled in white "
-            "left out (the gazette pads indents with white full stops: '.....samouprave', '(1).Na', 'c).paralelna'; "
-            "they are not seen on the page). "
+            f"Text as extracted (scripts/corpus/{act.get('recipe', 'usk_education.py')}): the issue's text layer"
+            + (", glyphs filled in white left out (the gazette pads indents with white full stops: '.....samouprave', "
+               "'(1).Na', 'c).paralelna'; they are not seen on the page). " if issue.get("skip_white", True) else ". ")
             + (f"The masthead line the PDF draws inside the first page's text was dropped "
                f"({'; '.join(repr(d) for d in report['dropped'])}), as were the running headers and page numbers. "
                if report["dropped"] else "The running headers and page numbers were dropped. ")
