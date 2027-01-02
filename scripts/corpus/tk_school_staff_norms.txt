@@ -1,0 +1,676 @@
+# Norms of five Tuzlanski kanton acts (recognition, cooperatives, professional examination, assessment of non-teaching staff, assessment of teachers),
+# by hand after reading each article (MH-3559). Format and codes: hbz_school_standards_norms.py, tk_school_staff_norms.py.
+@ zakon-o-priznavanju-inostranih-obrazovnih-isprava
+1 | d | LAW | governs the conditions, manner, procedure and subjects of the recognition of foreign educational documents
+2.1 | d | educational document (obrazovna isprava) | a school certificate, diploma, attestation or other public document issued by a competent institution that formally confirms that the holder completed, wholly or partly, an education or acquired a qualification under the rules of the issuing country
+2.2 | d | recognition (priznavanje) | formal confirmation by competent bodies of the value of a foreign educational qualification for access to or continuation of education or for employment; it covers nostrification, equivalence, academic and professional recognition
+2.3 | d | nostrification (nostrifikacija) | full equation of a foreign primary or secondary school document or qualification with the corresponding domestic one, by comparing the content, extent and duration of education and other relevant elements; it may include additional examinations
+2.4 | d | equivalence (ekvivalencija) | equation of documents on education begun abroad with the corresponding document on completed single grades or years, for the continuation of schooling in primary and secondary schools
+2.5 | d | academic recognition (akademsko priznavanje) | formal confirmation of the level of education, knowledge, skills and competences of the holder for the continuation of education in a given study programme and cycle of higher education
+2.6 | d | professional recognition (stručno priznavanje) | formal confirmation of the level of education, knowledge, skills and competences of the holder of a higher education qualification for access to the labour market, that is, employment
+2.7 | d | formal education (formalno obrazovanje) | education in an organised and structured context, in educational institutions and under verified programmes, ending with a public document on the degree of education or a generally recognised qualification
+2.8 | d | non-formal education (neformalno obrazovanje) | education acquired outside the official education system in a flexibly structured context, aimed at training for work and other social activities and at personal development | q: Неформално образовање...лични развој.
+2.8 | d | non-formal education (neformalno obrazovanje) | does not lead to a generally recognised public document, but may end with a formalised check of learning outcomes and a corresponding document on it | q: Ово образовање...исправе о томе.
+3.1 | d | subject of recognition (predmet priznavanja) | educational documents on education begun or completed abroad, or on an acquired qualification, that give the holder access to an assessment of the level of education reached for further education, employment or use of the qualification
+3.2 | d | documents on qualifications acquired in the former republics of the SFRY before 6 April 1992 | are not subject to the recognition procedure | v: acquired_before=1992-04-06 | q: Поступку признавања не подлијежу...1992. године
+3.2 | d | documents whose automatic acceptance is governed by special agreements between BiH or its entities and other countries | are not subject to the recognition procedure | q: као ни исправе...других земаља
+4.1 | c | MIN | carries out nostrification, equivalence and professional recognition of foreign educational documents
+4.2 | c | HEI | carries out academic recognition of foreign educational documents
+4.3 | o | RA | keeps to the international agreements and other documents on the recognition of educational documents that BiH has signed
+5.1 | p | REH | have foreign educational documents recognised under this Law | c: a citizen of BiH, a foreign citizen or a stateless person; has permanent residence (prebivalište) in the Canton
+5.2 | p | REH | have foreign educational documents recognised under this Law | c: a citizen of BiH, a foreign citizen or a stateless person; has no permanent residence in the Canton; needs the recognition for access to or continuation of education or for employment in the Canton
+6 | o | RA | carries out the recognition procedure according to the criteria adopted by the Ministry | q: Поступак признавања...са критеријима
+6 | c | MIN | adopts the criteria for the recognition procedure | q: критеријима које доноси Министарство
+7 | d | nostrification or equivalence procedure | is started at the request of the holder of the document and conducted on the basis of documents, other evidence and data on the qualification
+8.1 | o | REQ | (item а) encloses the foreign educational document in the original, or a duplicate or other copy that fully replaces the original under the rules of the issuing country | c: request for nostrification or equivalence; PASSIVE | q: =а)
+8.1 | o | REQ | (item б) encloses a translation of the document into one of the official languages in BiH certified by a court interpreter, or a certified photocopy of the document where it is in one of those languages | c: request for nostrification or equivalence; PASSIVE | q: =б)
+8.1 | o | REQ | (item ц) encloses the document on education acquired in BiH before the education abroad | c: request for nostrification or equivalence; the person was educated in BiH before; PASSIVE | q: =ц)
+8.1 | o | REQ | (item д) encloses the curriculum of the education acquired | c: request for nostrification or equivalence; PASSIVE | q: =д)
+8.1 | o | REQ | (item е) encloses an extract from the register of births | c: request for nostrification or equivalence; PASSIVE | q: =е)
+8.1 | o | REQ | (item ф) encloses proof of payment of the costs of the procedure and the administrative fee | c: request for nostrification or equivalence; čl. 20 st. (4) frees some applicants of the costs; PASSIVE | q: =ф) | r: čl. 20 st. 4
+8.2 | p | MIN | ask for other documents and data on education (certificate of citizenship and the like) | c: in a nostrification or equivalence procedure; where needed
+9 | c | NC | carries out nostrification and equivalence of documents on completed primary and secondary education and non-formal forms of education | v: count_members=3
+9 | c | MIN | appoints the professional commission of three members | v: count_members=3 | q: стручна комисија од три члана коју именује Министарство
+10.1 | p | MIN | establish the validity of the educational document in the procedure | c: in a nostrification procedure
+10.2 | o | RA | makes nostrification or equivalence conditional on additional examinations passed beforehand | c: the curriculum completed abroad departs considerably from that of the corresponding education in the Canton; PASSIVE
+10.3 | c | MIN | sets by ruling (rješenje) the duty to take the additional examinations and their time limits | r: čl. 10 st. 2
+11.1 | c | MIN | decides by ruling on the request for nostrification or equivalence
+11.2 | o | MIN | adopts the ruling on nostrification or equivalence after the applicant hands in proof of the additional examinations passed | c: additional examinations were found compulsory | r: čl. 10
+11.3 | p | REQ | appeal against the ruling on nostrification or equivalence to the Commission for second-instance administrative decisions of the Government | v: deadline_days=15, deadline_from=the day the ruling is taken over (preuzimanje) | r: čl. 11 st. 1
+12.1 | o | MIN | enters the nostrification clause on the back of the original or certified photocopy of the document and of the certified translations | c: PASSIVE
+12.2 | o | MIN | hands over the original of the document with one copy of the certified translation to the person who filed the request | c: PASSIVE
+12.3 | o | MIN | keeps a photocopy of the document with one copy of the certified translation
+13 | d | academic and professional recognition procedure | is started at the request of the holder of the document and conducted on the basis of documents, other evidence and data on the qualification
+14.1 | o | REQ | (item а) encloses the foreign educational document in the original, or a duplicate or other copy that fully replaces the original under the rules of the issuing country | c: request for academic or professional recognition; PASSIVE | q: =а)
+14.1 | o | REQ | (item б) encloses a translation of the document into one of the official languages in BiH certified by a court interpreter, or a certified photocopy of the document where it is in one of those languages | c: request for academic or professional recognition; PASSIVE | q: =б)
+14.1 | o | REQ | (item ц) encloses the document on education acquired in BiH before the education abroad | c: request for academic or professional recognition; unlike čl. 8 st. (1) item ц) the text does not limit it to persons educated in BiH before; PASSIVE | q: =ц)
+14.1 | o | REQ | (item д) encloses the curriculum of the education acquired, or an equivalent | c: request for academic or professional recognition; PASSIVE | q: =д)
+14.1 | o | REQ | (item е) encloses a certificate of examinations passed during studies, or an equivalent | c: request for academic or professional recognition; PASSIVE | q: =е)
+14.1 | o | REQ | (item ф) encloses a summary of the master's thesis or doctoral dissertation | c: request for academic or professional recognition; recognition of an acquired scientific or artistic degree; PASSIVE | q: =ф)
+14.1 | o | REQ | (item г) encloses an extract from the register of births | c: request for academic or professional recognition; PASSIVE | q: =г)
+14.1 | o | REQ | (item х) encloses proof of payment of the costs of the procedure and the administrative fee | c: request for academic or professional recognition; PASSIVE | q: =х) | r: čl. 20
+14.2 | p | RA | ask for other documents and data on education (certificate of citizenship and the like) | c: in an academic or professional recognition procedure; where needed
+15.1 | c | RA | carries out academic and professional recognition of higher education qualifications | r: čl. 4 st. 1; čl. 4 st. 2 | q: Академско и стручно признавање...овог закона
+15.1 | o | RA | obtains the recommendation of the Centre for Information and Recognition of Qualifications in Higher Education (CIP) | c: academic or professional recognition of a higher education qualification | q: уз обавезу прибављања...(ЦИП)
+15.2 | p | RA | establish the validity of the educational document in the procedure | c: recognition of a higher education qualification
+16.1 | c | HER | decides by ruling on the request for academic recognition
+16.2 | c | MIN | decides by ruling on the request for professional recognition
+16.3 | o | RA | states in the operative part of the ruling the name of the qualification or document and the degree and academic, professional and scientific title in the original language, with the full name of the institution where it was acquired and the country of origin | c: ruling on academic or professional recognition; PASSIVE
+16.4 | o | RA | states in the reasoning of the ruling the reasons relevant to the decision, in particular those for partial or conditional recognition or for refusal | c: PASSIVE | q: У образложењу рјешења...одбијања признавања.
+16.4 | p | RA | include in the reasoning instructions on measures the applicant can take to remove the obstacles to recognition | c: where the circumstances allow | q: Када то околности...признавање квалификације.
+16.5 | p | REQ | appeal against the ruling on academic recognition to the senate of the higher education institution | v: deadline_days=15, deadline_from=the day the ruling is taken over (preuzimanje)
+16.6 | p | REQ | appeal against the ruling on professional recognition to the Commission for second-instance administrative decisions of the Government | v: deadline_days=15, deadline_from=the day the ruling is taken over (preuzimanje)
+17.1 | o | RA | hands over the original of the document with one copy of the certified translation to the person who filed the request | c: PASSIVE
+17.2 | o | RA | keeps a photocopy of the document with one copy of the certified translation | c: the authority that carried out the recognition
+17.3 | o | HEI | sends the Ministry a photocopy of the document with one copy of the translation into an official language in BiH and a photocopy of the ruling on academic recognition | v: deadline_days=30, deadline_from=adoption of the ruling
+18.1 | o | RA | completes the procedure for the recognition of the document | c: PASSIVE | v: deadline_days=60, deadline_from=filing of the request
+18.2 | o | RA | issues the applicant a certificate (potvrda) that the recognition procedure is under way | c: the school or academic year begins before the recognition procedure is completed; PASSIVE
+18.3 | d | certificate that the procedure is under way | serves only as the legal basis for continuing education until the recognition procedure begun is completed | r: čl. 18 st. 2
+19 | o | RA | applies the Administrative Procedure Act | c: in nostrification, equivalence, academic and professional recognition; unless this Law provides otherwise; PASSIVE | r: ZUP
+20.1 | o | REQ | bears the costs of the procedure and the administrative fees for the recognition of foreign documents | c: except the cases of čl. 20 st. (4) | r: čl. 20 st. 4
+20.2 | c | the Ministry, or the higher education institution | prescribes in a special act the amount of the fee for the costs of the procedure, including the possibility of exemption | r: čl. 20 st. 1
+20.3 | o | the Ministry and a public higher education institution | adopt the act on the fee with the consent of the Government of the Canton | r: čl. 20 st. 2
+20.4 | p | REQ | (item а) is free of the costs of the nostrification or equivalence procedure | c: nostrification of a document on completed primary school; for the continuation of regular education in a secondary school | q: =а)
+20.4 | p | REQ | (item б) is free of the costs of the nostrification or equivalence procedure | c: equivalence of a primary school document; for the continuation of regular education in a primary school | q: =б)
+20.4 | p | REQ | (item ц) is free of the costs of the nostrification or equivalence procedure | c: equivalence of a secondary school document; for the continuation of regular education in a secondary school | q: =ц)
+21.1 | d | ruling on nostrification, equivalence, professional or academic recognition | is taken over in person or in another way prescribed by law
+21.2 | p | REQ | authorise another person, by a certified power of attorney, to take over the ruling | c: the applicant cannot take it over in person
+22 | o | RA | keeps a record of the recognition procedures and the documentation | c: according to the rulebook adopted by the Ministry | q: Надлежни органи...у складу са правилником
+22 | c | MIN | adopts the rulebook on records and the keeping of documentation | q: правилником који доноси Министарство
+23 | c | MIN | supervises the application of this Law
+24 | d | LAW | ends, by its entry into force, the Zakon o nostrifikaciji i ekvivalenciji inostranih školskih svjedodžbi (Službene novine Tuzlansko-podrinjskog kantona 12/97) | r: Zakon o nostrifikaciji i ekvivalenciji inostranih školskih svjedodžbi
+25 | o | RA | completes procedures begun under the earlier law in the manner more favourable to the applicant | c: transitional; PASSIVE | r: Zakon o nostrifikaciji i ekvivalenciji inostranih školskih svjedodžbi
+26.1 | o | MIN | adopts the bylaws of čl. 6, 20 and 22 | c: transitional | v: deadline_months=6, deadline_from=entry into force of this Law | r: čl. 6; čl. 20; čl. 22
+26.2 | o | HEI | adopts the bylaw of čl. 20 st. (2) | c: transitional | v: deadline_months=6, deadline_from=entry into force of this Law | r: čl. 20 st. 2
+27 | o | HEI | aligns its acts with this Law | c: transitional | v: deadline_months=6, deadline_from=entry into force of this Law
+28 | d | LAW | enters into force on the eighth day after publication in Službene novine Tuzlanskog kantona | v: entry_into_force_days=8
+@ zakon-o-ucenickim-i-studentskim-zadrugama
+1 | d | LAW | governs the founding of pupils' and students' cooperatives, membership, activity, the rights and duties of members, management, the establishing and distribution of income, the founding and activity of the union of cooperatives and other questions of pupils' and students' cooperatives
+2.1 | d | CO | an independent, non-profit organisation of pupils, students and unemployed youth who join on the principles of solidarity, mutual help and voluntariness, to earn money by their own work for personal and common needs, better schooling conditions, standard of living and social position of the young, working habits and a responsible attitude to work
+2.2 | d | CM | achieves the aims of st. 1 by temporary and occasional work, without the character of an employment relationship, for legal and natural persons | r: čl. 2 st. 1
+3.1 | d | CO | has legal personality
+3.2 | d | CO | acquires legal personality on the day of entry in the court register
+4.1 | p | CO | employ persons for professional, administrative and other work | c: in accordance with the Labour Act | r: Zakon o radu
+4.2 | x | CO | transfer to its employees the rights that the members decide on
+5.1 | o | CO | is liable for its obligations with all its property
+5.2 | d | CM | deal with third persons in the name and for the account of their members | c: the text says 'Zadrugari posluju … svojih članova', though the sense points to the cooperative
+6.1 | p | CO | begin the activity it is registered for | c: only when the Ministry establishes that it meets the technical and other conditions prescribed for the activity
+6.1 | c | MINC | establishes that the cooperative meets the technical and other conditions prescribed for its activity | q: Ministarstvo obrazovanja, nauke...obavljanje te djelatnosti
+6.2 | c | MR | adopts the detailed regulation on the conditions a cooperative must meet to carry out its activity
+6.3 | o | MINC | establishes or checks whether the conditions are met under the rules on administrative procedure | c: PASSIVE | r: ZUP
+7.1 | o | CO | has a name that contains the mark 'učenička' or 'studentska', a name and the seat
+7.2 | p | CO | have an abbreviated name
+8.1 | p | CF | found a cooperative | c: at least 30 pupils of one secondary school, or at least 30 students of the Univerzitet u Tuzli | v: count_min=30
+8.2 | p | CF | found a cooperative | c: by way of exception; at least 30 pupils and employees of one primary school | v: count_min=30
+8.3 | d | founders and members who join later | have the same rights and duties
+8.4 | d | CO | is founded by the conclusion of a founding contract
+8.5 | o* | CF | conclude the founding contract in writing, with the founders' names; the name and seat of the cooperative; its activity; the amount of the members' founding stakes; the founders' rights and duties on the activity, management and legal dealings; the name of the person authorised to convene the founding assembly; other provisions on founding, work and the end of the cooperative
+9.1 | d | statute (statut) | is the basic general act of the cooperative
+9.2 | p | CO | have other general acts | c: in accordance with the law and the statute
+9.3 | o* | CO | regulates in the statute in particular: 1 name, seat and activity; 2 use of funds, fees for work done and how funds are decided on; 3 forming and distribution of income and of the funds; 4 members' rights and duties; 5 representation; 6 the remit of the assembly and other organs and how they decide; 7 appointment and dismissal of the director; 8 rights, duties and responsibilities of employees; 9 informing of members; 10 control of business, disciplinary and material responsibility; 11 conditions for joining, exclusion and the end of membership; 12 the end of the cooperative; 13 publicity of work; 14 other questions of interest
+10.1 | d | membership in a cooperative | is voluntary
+10.2 | d | CF | are members of the cooperative
+10.3 | d | status of member | is acquired by paying the membership fee and signing the application form (pristupnica)
+10.4 | o | CM | proves membership with a membership booklet and renews it every year | c: PASSIVE | v: period_years=1
+10.5 | x | AP | be a member of more than one cooperative at the same time
+11 | d | activity of the cooperative | is set by the founding act, in accordance with the decision on the standard classification of activities, the law and other regulations
+12 | o | the cooperative and the employer | set out in a contract, before the work starts, the rights and duties of the member, the cooperative and the employer
+13.1 | p | CM | have health care | c: it is not secured on another basis | q: Zadrugar ima pravo na zdravstvenu zaštitu, ako ista nije obezbijeđena po drugom osnovu
+13.1 | p | CM | have pension and disability insurance for the case of an accident at work and an occupational disease | q: i na penzijsko...profesionalne bolesti
+13.2 | o | CO | pays the contributions for these rights in accordance with the law | c: PASSIVE | r: čl. 13 st. 1
+14.1 | p | CM | receive a fee for work done in the amount set by the general act of the cooperative
+14.2 | o | CM | gives correct personal data on joining the cooperative
+14.3 | x | CM | hand over the membership card to a person who is not a member of the cooperative and has no right to membership
+15 | o | CO | sets in its acts the bases and criteria for members' fees, the calculation, the time, manner and time limits of payment, how records of work are kept and other questions of payment
+16 | o | EM | secures protection at work for the member under the rules on occupational safety | r: Zakon o zaštiti na radu
+17.1 | p | CM | have compensation for damage suffered at work or in connection with work
+17.2 | o | EM | pays the compensation for damage the member suffered at work or in connection with work | r: čl. 17 st. 1
+18 | d | CM | manage the cooperative by the principle one member, one vote
+19 | d* | organs of the cooperative | are 1 the assembly, 2 the governing board, 3 the supervisory board and 4 the director
+20.1 | d | CA | is the highest organ of the cooperative
+20.2 | d | CA | consists of the members
+20.3 | d | CA | has a president
+20.4 | o | CA | meets at least once a year | v: count_per_year_min=1
+21 | c | CA | (item 1) adopts the statute and other general acts | q: =1.
+21 | c | CA | (item 2) establishes the bases of business policy and measures for carrying them out | q: =2.
+21 | c | CA | (item 3) appoints and dismisses the president and members of the governing board | q: =3.
+21 | c | CA | (item 4) adopts the report on work | q: =4.
+21 | c | CA | (item 5) elects and dismisses the supervisory board and other organs of the cooperative | c: the director is appointed by the governing board (čl. 22 st. 4) | q: =5. | r: čl. 22 st. 4
+21 | c | CA | (item 6) decides on other questions provided for in the statute | q: =6.
+22.1 | d | CB | is the managing organ of the cooperative
+22.2 | o | CB | has three members, one of them the president | v: count_members=3
+22.3 | c | CA | appoints and dismisses the president and members of the governing board
+22.4 | o | CB | (indent 1) carries out the business policy set by the assembly | q: =- izvršava
+22.4 | c | CB | (indent 2) appoints and dismisses the director and gives guidelines for the director's work | q: =- imenuje
+22.4 | c | CB | (indent 3) adopts acts on the internal organisation and other acts necessary for the functioning of the cooperative | c: general acts are adopted by the assembly (čl. 21 item 1) | q: =- donosi | r: čl. 21
+22.4 | o | CB | (indent 4) does other work set by the statute | q: =- obavlja
+23.1 | d | CS | is the organ of internal control and supervision in the cooperative | q: Nadzorni odbor je organ unutrašnje kontrole i nadzora u zadruzi
+23.1 | o | CS | has at least 5 members | v: count_min=5 | q: i broji najmanje 5 članova
+23.2 | o | CS | adopts decisions by a majority of the votes of all its members
+23.3 | p | CSM | set out a separate opinion | c: the member does not agree with a decision of the supervisory board
+24.1 | o | CS | (item 1) controls the whole work and business of the cooperative and the director | q: =1.
+24.1 | o | CS | (item 2) supervises the use of funds | q: =2.
+24.1 | o | CS | (item 3) informs the assembly in writing of the results of supervision, pointing to failings in the work of the director and other employees | q: =3.
+24.2 | o | CS | sends its reports to the Union of pupils' and students' cooperatives of the Canton | c: PASSIVE
+25.1 | o | CD | directs the work of the cooperative
+25.2 | d | CD | has a term of office of 4 years, with the possibility of re-election | v: period_years=4
+25.3 | o | CD | organises and directs the work and business, represents the cooperative towards third persons and is responsible for the lawfulness of its work
+26 | o | CO | sets in the statute how the director and the supervisory board are elected and other questions of their work, duties, rights and responsibilities | c: PASSIVE
+27 | p | CO | acquire funds from the employer where the members are engaged and from other sources | c: for members' personal and common needs, business costs and other needs
+28 | o | CO | (item 1) distributes funds for the personal needs of members according to their work, in the amount set by its general acts | q: =1. | r: čl. 27
+28 | o | CO | (item 2) distributes 9 % of the funds for business costs and other common needs of the members and the cooperative | v: percent=9 | q: =2. | r: čl. 27
+28 | o | CO | (item 3) distributes 1 % of the funds for common needs of cooperatives and members met through the Union | v: percent=1 | q: =3. | r: čl. 27
+29.1 | o | CO | calculates and pays the member the funds of čl. 28 item 1 in the manner and time set by its act, at the latest on the day after the employer's payment | v: deadline_days=1, deadline_from=payment by the employer | r: čl. 28
+29.2 | o | CO | calculates and transfers the funds of čl. 28 item 3 when calculating and paying out the funds | c: PASSIVE | r: čl. 28
+30 | o | CO | keeps a record of fees paid for members' work and calculates tax on the total earnings in accordance with the law
+31.1 | o | CO | directs the surplus of income over expenditure into the fund for members' common needs | c: PASSIVE
+31.2 | d | surplus of income over expenditure | does not have the character of profit | q: Višak prihoda nad rashodima nema karakter dobiti
+31.2 | x | CO | distribute the surplus on the basis of founders' rights or for the personal consumption of employees | c: PASSIVE | q: i ne može se...potrošnju zaposlenih
+32 | o | CO | uses the fund for common needs on the principle of solidarity, for better living, schooling and housing of members and employees, financing of youth programmes and actions, improving the cooperative's business and other purposes of common interest to the members | c: in accordance with the general act of the cooperative; PASSIVE
+33 | p | CO | join the Union
+34.1 | o | UN | gives professional and other help in founding new and running existing cooperatives | q: Savez pruža...postojećih zadruga
+34.1 | o | UN | cooperates with competent bodies on regulations and measures of interest to cooperatives, initiates their adoption and secures their consistent application | q: sarađuje sa nadležnim...jedinstvenu primjenu
+34.1 | o | UN | links cooperatives in business, informs them and cares for good business customs, cooperative principles and business morals | q: vrši poslovno povezivanje...poslovnog morala
+34.1 | c | UN | sets general rules of work and business conduct of its members among themselves and with third persons | q: utvrđuje opća pravila...trećim licima
+34.1 | c | UN | represents the common interests of pupils' cooperatives and concludes collective agreements | q: zastupa zajedničke...kolektivne ugovore
+34.1 | c | UN | sets and issues forms, membership cards and other business documents of its members | q: utvrđuje i izdaje...dokumente članica
+34.1 | c | UN | organises the work of members abroad and does other work of interest to members and cooperatives | q: organizuje rad...zadrugare i zadruge
+34.2 | o | UN | keeps a single record of cooperatives and members | c: PASSIVE
+34.3 | o | CO | regularly sends data by the methodology set by the Union | c: the text does not limit the duty to cooperatives that joined the Union (čl. 33: joining is free) | r: čl. 33
+35 | o | UN | sets in its rules the competence and election of its organs, cooperative audit, the membership fee and other questions
+36.1 | c | UN | adopts general rules on questions of interest to the work of cooperatives | c: after obtaining the opinion of the Ministry
+36.2 | o | CO | keeps to the general rules of the Union | c: the text does not limit the duty to cooperatives that joined the Union | r: čl. 33; čl. 36 st. 1
+36.3 | o | UN | publishes the general rules in Službene novine Tuzlanskog kantona | c: PASSIVE
+37 | d | CO | (item 1) ceases to work if it cannot permanently fulfil its obligations as to the aims it was founded for | q: =1.
+37 | d | CO | (item 2) ceases to work if a final court decision establishes the nullity of its entry in the court register | q: =2.
+37 | d | CO | (item 3) ceases to work if a ban on carrying out the activity is imposed on it | q: =3.
+37 | d | CO | (item 4) ceases to work by merging into another cooperative | q: =4.
+37 | d | CO | (item 5) ceases to work in other cases provided by law | q: =5.
+38 | o | CO | transfers the funds left after it ceases to work to the Union | c: PASSIVE | q: Sredstva, koja preostanu...Savezu zadruge
+38 | o | UN | uses the transferred funds for founding a new cooperative or developing cooperatives in the area where the cooperative that ceased had worked | c: PASSIVE | q: koriste se za osnivanje...sa radom
+39.1 | x | CO | (item 1) enrols a person who does not meet the conditions of čl. 8 | v: fine_min_km=300, fine_max_km=3000 | q: Novčanom kaznom od 300 do 3.000 KM kaznit će se za prekršaj zadruga ako: … =1. | r: čl. 8
+39.1 | x | CO | (item 2) carries out activities contrary to čl. 11 | v: fine_min_km=300, fine_max_km=3000 | q: Novčanom kaznom od 300 do 3.000 KM kaznit će se za prekršaj zadruga ako: … =2. | r: čl. 11
+39.1 | x | CO | (item 3) distributes income contrary to čl. 28 and 29 | v: fine_min_km=300, fine_max_km=3000 | q: Novčanom kaznom od 300 do 3.000 KM kaznit će se za prekršaj zadruga ako: … =3. | r: čl. 28; čl. 29
+39.2 | x | CR | is fined for any of the offences of čl. 39 st. 1 | v: fine_min_km=200, fine_max_km=1000 | r: čl. 39 st. 1
+40.1 | x | CO | (item 1) starts work contrary to čl. 3 and čl. 6 | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =1. | r: čl. 3; čl. 6
+40.1 | x | CO | (item 2) unlawfully restricts members' rights (čl. 13 and 15) | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =2. | r: čl. 13; čl. 15
+40.1 | x | CO | (item 3) does not convene the assembly at least once a year | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =3. | r: čl. 20 st. 4
+40.1 | x | CO | (item 4) does not send the supervisory board's report to the Union | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =4. | r: čl. 24 st. 2
+40.1 | x | CO | (item 5) distributes income and fulfils obligations late | c: čl. 39 st. 1 item 3 fines income distributed contrary to the same čl. 29 | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =5. | r: čl. 29; čl. 30; čl. 39 st. 1
+40.1 | x | CO | (item 6) uses the fund for common needs contrary to the purpose of čl. 31 | c: the purposes of the fund are in čl. 32 | v: fine_min_km=200, fine_max_km=2000 | q: Novčanom kaznom od 200 KM do 2.000 KM kaznit će se za prekršaj zadruga ako: … =6. | r: čl. 31; čl. 32
+40.2 | x | CR | is fined for any of the offences of čl. 40 st. 1 | v: fine_min_km=150, fine_max_km=800 | r: čl. 40 st. 1
+41.1 | x | EM | (item 1) engages a member on work contrary to čl. 11 | v: fine_min_km=250, fine_max_km=2500 | q: Novčanom kaznom od 250 KM do 2.500 KM kaznit će se za prekršaj poslodavac ako: … =1. | r: čl. 11
+41.1 | x | EM | (item 2) engages a member without rights and duties set out with the cooperative | v: fine_min_km=250, fine_max_km=2500 | q: Novčanom kaznom od 250 KM do 2.500 KM kaznit će se za prekršaj poslodavac ako: … =2. | r: čl. 12
+41.2 | x | ER | is fined for any of the offences of čl. 41 st. 1 | v: fine_min_km=150, fine_max_km=1000 | r: čl. 41 st. 1
+42 | x | CM | (item 1) joins several cooperatives at the same time | v: fine_min_km=100, fine_max_km=300 | q: Novčanom kaznom od 100 KM do 300 KM kaznit će se zadrugar ako: … =1. | r: čl. 10 st. 5
+42 | x | CM | (item 2) gives incorrect data on joining the cooperative | v: fine_min_km=100, fine_max_km=300 | q: Novčanom kaznom od 100 KM do 300 KM kaznit će se zadrugar ako: … =2. | r: čl. 14 st. 2
+42 | x | CM | (item 3) hands over the membership card to a person who has no right to membership | v: fine_min_km=100, fine_max_km=300 | q: Novčanom kaznom od 100 KM do 300 KM kaznit će se zadrugar ako: … =3. | r: čl. 14 st. 3
+43 | o | CO | aligns its organisation and general acts with this Law | c: transitional; a cooperative existing when the Law entered into force | v: deadline_months=6, deadline_from=entry into force of this Law
+44 | o | MR | adopts the detailed regulation on the conditions a cooperative must meet to carry out its activity | c: transitional | v: deadline_months=6, deadline_from=entry into force of this Law | r: čl. 6 st. 2
+45 | d | LAW | enters into force on the eighth day after publication in Službene novine Tuzlanskog kantona | v: entry_into_force_days=8
+@ uredba-o-polaganju-strucnog-ispita-u-ustanovama-predskolskog-osnovnog-i-srednjeg-obrazovanja
+1 | d | DEC | governs the traineeship and professional training without employment ('stažiranje'), the manner and conditions of the professional examination, the appointment and composition of the committee, the content of the examination, the certificate and the record, for teachers, professional associates and educators in institutions in the Canton
+2 | d | INS | (item a) public or private preschool institutions, schools, boarding schools or pupils' residences | q: =a)
+2 | d | teacher (nastavnik) | (item b) a person with the profile and qualification prescribed by the curriculum for teaching or upbringing in an institution | q: =b)
+2 | d | professional associate (stručni saradnik) | (item c) a person qualified for the post of pedagogue or pedagogue-psychologist in an institution | q: =c)
+2 | d | educator in preschool institutions (odgajatelj) | (item d) a person who carries out educational activities in a preschool institution with children from 6 months to the age of 6 | v: age_months_min=6, age_years_max=6 | q: =d)
+2 | d | educator in boarding schools and residences (odgajatelj) | (item e) a person who works, after regular teaching, with pupils housed in boarding schools and residences, under a special programme of upbringing | q: =e)
+2 | d | trainee (pripravnik) | (item ф) a person who enters employment for the first time in the occupation they were educated for and must pass the professional examination ('kandidat') | c: A1021 | q: =ф)
+2 | d | person in professional training without employment | (item х) a person for whom the professional examination is a condition for work in their occupation and who is admitted to training for independent work without employment ('kandidat') | c: A1021 | q: =х)
+2 | d | ME | (item и) a person who instructs and supervises the candidate during the traineeship | c: A1021 | q: =и)
+2 | d | EC | (item j) a professional body that prepares and carries out the professional examination | q: =j)
+2 | d | certificate of the passed professional examination (uvjerenje) | (item k) a public document issued to a person who passed the professional examination under this Decree | q: =k)
+2 | d | pedagogical-psychological and methodical-didactic education | (item l) education acquired by studying a group of subjects (pedagogy, psychology, didactics and teaching methods of a subject) at a faculty that educates teachers, organised for teachers who did not study them in regular schooling | c: as amended by 10/21 (published 17 June 2021) | q: =l)
+2 | d | PE | (item м) the examination every candidate must pass before the committee, after meeting the prescribed conditions, to acquire the right to independent work in education | c: inserted by 10/21 (published 17 June 2021) | q: =м)
+3.1 | o | CN | does the traineeship in an institution with the support and supervision of a mentor | c: PASSIVE
+3.2 | d | traineeship period (vrijeme stažiranja) | means a systematic approach to supporting the candidate to meet the conditions for the professional examination
+3.3 | o | CN | does a traineeship of 12 months, after which the candidate acquires the right to take the professional examination | c: except candidates in preschool institutions | v: period_months=12 | q: Стажирање траје 12 мјесеци...стручног испита
+3.3 | o | CN | does a traineeship of eight months | c: in a preschool institution; 'in accordance with the Law on preschool education', whose čl. 49 st. (4) sets 12 months for educators, pedagogues and psychologists | v: period_months=8 | q: осим за кандидате...осам мјесеци | r: Zakon o predškolskom odgoju i obrazovanju
+3.4 | o | CN | does the traineeship | c: the professional examination is a condition for their employment in an institution
+4.1 | d | PE | has the purpose of establishing that the candidate is able to do educational work successfully, independently and professionally
+5.1 | o | INS | appoints as mentor a person with the professional profile and qualification for teaching the subject under the curriculum and at least the higher professional title 'mentor' | c: PASSIVE
+5.2 | p | INS | appoint as mentor an employee of another institution who meets the conditions of this Decree | c: by way of exception; no mentor can be appointed in the home institution under st. (1); with the written consent of the director of the other institution | r: čl. 5 st. 1
+5.3 | x | INS | appoint as mentor a person whose last grade for work was 'dobar' or lower | c: PASSIVE | q: Za mentora se ne može imenovati lice koje je za rad dobilo zadnju ocjenu „dobar“ ili slabiju ocjenu
+5.3 | x | INS | appoint as mentor a person who does not have at least half of the norm of lessons or work in an institution | c: except st. (5), inserted by 1/24; PASSIVE | v: norm_fraction_min=1/2 | q: kao i lice koje...obrazovnoj ustanovi | r: čl. 5 st. 5
+5.4 | p | INS | appoint as mentor an employee of the home or another institution who passed the professional examination in education | c: no person in the home institution meets st. (1) and st. (2) cannot be used; with the prior consent of the Pedagogical Institute; by the criteria the Institute sets | r: čl. 5 st. 1; čl. 5 st. 2
+5.4 | c | PI | sets the criteria for the mentors of st. (4) and gives the prior consent | q: uz prethodno pribavljenu...utvrđuje Pedagoški zavod
+5.5 | p | INS | appoint as mentor a person with less than half of the norm of lessons | c: subjects rarely taught or taught in few lessons; no mentor with at least half of the norm of lessons or work can be appointed for the profile in the home or another institution; with the prior consent of the Pedagogical Institute; the person can adequately fulfil all duties of a mentor within working time, which is established in each case | v: norm_fraction_below=1/2
+5.6 | o | INS | adopts the decision on the appointment of the mentor on the basis of the consent of st. (4) | c: PASSIVE | r: čl. 5 st. 4
+5.7 | c | INB | adopts the decision on the appointment of the mentor | c: of the home institution where the candidate does the traineeship | q: Odluku o imenovanju...pripravnički staž.
+5.7 | o | IND | adopts the ruling (rješenje) on the appointment of the mentor on the basis of that decision | q: Na osnovu ove Odluke...imenovanju mentora.
+5.8 | p | INS | appoint as mentor of a candidate for educator in a boarding school or residence a person with a university degree and the professional examination under the standards for that post | c: PASSIVE
+5.9 | x | ME | train more than two persons at the same time | v: count_max=2
+5.10 | c | PI | gives a professional opinion in disputed cases under this article
+6.1 | d | right to the traineeship and the professional examination | belongs to candidates for educational work in institutions, except institutions whose main activity is adult education, in the cases of items a) to d) | q: ^
+6.1.a | p | CN | do the traineeship and take the professional examination | c: in fixed-term employment with at least 1/3 of the prescribed weekly norm of regular teaching; not in an institution whose main activity is adult education | v: norm_fraction_min=1/3 | q: kandidati koji su zasnovali...pedagoškim standardima
+6.1.a | d | norm of lessons (norma časova) | does not include other forms of direct educational work, extracurricular activities, cooperation with parents, class teacher's work and the like | q: U normu časova...i sl
+6.1.b | p | CN | do the traineeship and take the professional examination | c: engaged in the school without employment for at least 1/3 of the prescribed weekly norm; rights and duties during the traineeship set out in a contract; not in an institution whose main activity is adult education | v: norm_fraction_min=1/3
+6.1.c | p | CN | do the traineeship and take the professional examination | c: financed in a municipal, cantonal, federal or state traineeship project, proved by the contract; not in an institution whose main activity is adult education
+6.1.d | p | CN | begin the traineeship | c: holds the fifth degree of education (V. stepen); at least 3 years of work experience in the occupation after acquiring it; not in an institution whose main activity is adult education | v: work_experience_years_min=3
+6.2 | o | CN | teaches independently at least 2 lessons a week of regular teaching in the subjects of their profile and attends the mentor's lessons for the rest | c: within at least 1/3 of the prescribed weekly norm | v: lessons_per_week_min=2
+6.3 | p | CN | be trained in one of the subjects studied | c: completed a two-subject or multi-subject study
+6.4 | p | INS | admit candidates to a traineeship without employment | c: provided for in the annual work programme
+6.5 | p | CN | do the traineeship in several institutions | c: by way of exception; a teacher of subjects taught in few lessons, on the list set by the Pedagogical Institute; with the prior consent of the Ministry | q: Iznimno, kandidat...više odgojno-obrazovnih ustanova
+6.5 | o | INS | carries out the duties of čl. 8 item b) and čl. 9 st. (1), (4) and (8) | c: the candidate does the traineeship in several institutions; the institution where the candidate has the most lessons | q: obveze utvrđene...najveći fond časova | r: čl. 8 tač. b; čl. 9 st. 1; čl. 9 st. 4; čl. 9 st. 8
+6.5 | c | PI | sets the list of subjects taught in few lessons | q: prema listi nastavnih predmeta koju utvrđuje Pedagoški zavod
+7.1 | o | CNP | does the traineeship in one educational group of preschool education | c: PASSIVE
+7.2 | o | candidate (class teaching; razredna nastava) | does the traineeship in one grade of class teaching | c: PASSIVE
+7.3 | o | candidate (subject or practical teaching) | does the traineeship in the institution according to the candidate's timetable | c: PASSIVE
+7.4 | o | candidate (pedagogue, pedagogue-psychologist or educator in a residence) | does the traineeship according to the work schedule of the professional associate, or of the educator in the group | c: PASSIVE
+8 | o | INS | (item a) plans the engagement of trainees in the annual work programme | q: =a)
+8 | o | INS | (item b) provides a mentor of the appropriate profile to follow the candidate's work | q: =b)
+8 | o | INS | (item c) provides professional consultations with the mentor, director, pedagogue, secretary, professional associates and, where needed, the adviser of the Pedagogical Institute | q: =c)
+8 | o | INS | (item d) trains the candidate in the use of modern media in teaching | q: =d)
+8 | o | INS | (item e) enables the candidate to attend professional training organised by the Pedagogical Institute or a higher education institution for teachers and to take part in the work of the institution's professional bodies | q: =e)
+8 | o | INS | (item f) acquaints the candidate with the documentation and records kept in the institution | q: =f)
+8 | o | INS | (item г) acquaints the candidate with the relevant regulations on education and employment | c: A1021 | q: =г)
+8 | o | INS | (item h) provides other conditions for preparing for the professional examination | q: =h)
+9.1 | o | INT | sets the traineeship plan for each candidate separately, by the demands of the work the candidate is trained for
+9.2 | o | INS | concludes with the candidates a contract on mutual rights and duties in the traineeship
+9.3 | o | INS | opens a file (dosije) for every person in professional training at the start of the traineeship, with a certified copy of the diploma, the diploma supplement, the birth certificate, the contract on status and all other documentation of the traineeship | c: PASSIVE | q: Na početku stažiranja...tokom stažiranja.
+9.3 | o | INS | keeps the contents of the file in the school under the rules on archives | c: PASSIVE | q: Sadržaj dosijea...arhivska djelatnost.
+9.4 | o | INS | appoints a mentor to the candidate | v: deadline_days=15, deadline_from=signature of the contract on professional training
+9.5 | d | traineeship | runs from the signature of the traineeship contract
+9.6 | o | ME | draws up the proposed traineeship plan, which must be adopted at a session of the competent professional body of the institution | v: deadline_days=15, deadline_from=appointment of the mentor
+9.7 | o | INS | gives the candidate pedagogical, methodical, legal and other professional help | c: during the traineeship
+9.8 | o | INS | sends the Pedagogical Institute electronically the notice of the traineeship on Form 1, with data on the institution, the candidate, earlier education and the traineeship | c: at the start of the traineeship | r: Obrazac broj 1
+10.1 | o | ME | sets in the traineeship plan the schedule of all activities, the use of all forms and methods of work, develops the candidate's pedagogical approach, trains the candidate for work with the class and extracurricular activities, encourages teaching aids and innovation, and at the end analyses the aims reached and gives an opinion
+10.2 | d | traineeship plan (plan stažiranja) | contains the name of the institution, basic data on the trainee and mentor, and the planned contents and periods for learning the regulations, organisation of work, planning and direct educational work, on Form 2 | r: Obrazac broj 2
+10.3 | o | ME | follows the plan, keeps the traineeship diary chronologically with the candidate, gives an opinion on the trainee and submits a report to the teachers' council or other professional body
+10.4 | o | ME | keeps the traineeship diary with the candidate and sends it, certified by the institution, to the Pedagogical Institute with the candidate's application for the examination
+10.5 | o | ME | keeps the diary according to the Instruction; the trainee's preparations for the lessons taught are part of it | c: PASSIVE
+10.6 | c | PI | adopts the Instruction for keeping the traineeship diary and publishes it on its website
+11.1 | o | ME | draws up the report on the traineeship plan, which must be adopted at a session of the competent professional body of the institution | c: after the end of the traineeship
+11.2 | d | report on the traineeship plan | is drawn up on the basis of the records in the diary
+11.3 | d | report on the traineeship plan | contains data on the candidate and employment, the manner of the traineeship, knowledge of regulations, pedagogical documentation, general pedagogical work, direct educational work, success of introduction to work and extracurricular activities | q: Izvještaj o realizaciji...vannastavnih aktivnosti.
+11.3 | o | ME | gives at the end of the report an opinion on the candidate's readiness for independent educational work and for the professional examination, on Form 3 | q: Na kraju izvještaja...dio ove uredbe. | r: Obrazac broj 3
+13.1 | o | CN | respects the regulations on education and the code of ethics of employees in education | c: in professional training in an institution
+13.2 | o | CN | does educational work only in the presence of the mentor | c: has not entered employment | q: Kandidati koji nisu...u prisustvu mentora
+13.2 | o | ME | answers for the candidate's actions in direct educational work and verifies the work | c: the candidate has not entered employment | q: mentora koji odgovara...verifikuje njegov rad
+13.3 | d | candidate's working time or lessons | are set by the timetable in the same way as for other teaching staff, with a note of the candidate's status
+13.4 | o | CN | attends the work of the professional bodies of the institution
+14.1 | o | INS | lets the candidate take the professional examination | c: absent from the institution for more than 30 days because of serious illness or childbirth; did all activities of the plan by the end of the contract period; PASSIVE | v: absence_days_above=30
+14.2 | o | INS | lets the candidate continue the traineeship, as a person in professional training without employment, to do the remaining activities of the plan | c: absent from the institution for more than 30 days because of serious illness or childbirth; did not do all activities of the plan by the end of the contract period; PASSIVE | v: absence_days_above=30
+14.3 | o | INS | records the continuation of the traineeship in the documentation of čl. 10 and 11 | c: PASSIVE | r: čl. 10; čl. 11; čl. 14 st. 2
+15.1 | o | CN | passes the pedagogical-psychological and didactic-methodical group of subjects before the traineeship begins | c: did not pass it during studies
+15.2 | d | pedagogical-psychological and didactic-methodical group of subjects | (pedagogy, psychology, didactics and methods) is taken at higher education institutions for teachers under the programme adopted for it
+15.3 | o | HEI | issues a document on the subjects passed
+16.1 | d | CNP | may take the professional examination under the conditions of items a) to c) | q: ^
+16.1.a | o | CNP | has the profile and qualification set by the Law, the integral development programme and the acts of the institution | c: to take the professional examination
+16.1.b | o | CNP | has passed the pedagogical-psychological and didactic-methodical group of subjects at a higher education institution for teachers | c: to take the professional examination; did not pass it during schooling
+16.1.c | o | CNP | has fully carried out the traineeship plan and has the mentor's positive opinion | c: to take the professional examination
+16.2 | d | CNT | may take the professional examination under the conditions of items a) to c) | q: ^
+16.2.a | o | CNT | has the profile and qualification set by the curriculum and the acts of the institution | c: to take the professional examination
+16.2.b | o | CNT | has passed the pedagogical-psychological and didactic-methodical group of subjects at a higher education institution for teachers | c: to take the professional examination; did not pass it during schooling
+16.2.c | o | CNT | has fully carried out the traineeship plan and has the mentor's positive opinion | c: to take the professional examination
+16.3 | d | CNA | may take the professional examination under the conditions of items a) to f) | q: ^
+16.3.a | o | CNA | has the profile and qualification set by the curriculum and the Pedagogical standards | c: to take the professional examination
+16.3.b | o | CNA | has done an empirical study of a problem in education and presented it to the professional body of the institution | c: to take the professional examination
+16.3.c | o | CNA | has held five lessons or activities in teaching or in an educational group of their choice | c: to take the professional examination | v: lessons_min=5
+16.3.d | o | CNA | has held five lessons in the work of the class community | c: to take the professional examination | v: lessons_min=5
+16.3.e | o | CNA | has observed five lessons or activities, with an analysis | c: to take the professional examination | v: lessons_min=5
+16.3.f | o | CNA | has fully carried out the traineeship plan and has the mentor's positive opinion | c: to take the professional examination
+16.4 | d | CNE | may take the professional examination under the conditions of items a) to e) | q: ^
+16.4.a | o | CNE | has the profile and qualification set by the curriculum and the acts of the institution | c: to take the professional examination
+16.4.b | o | CNE | has passed the pedagogical-psychological and didactic-methodical group of subjects at a higher education institution for teachers | c: to take the professional examination; did not pass it during schooling
+16.4.c | o | CNE | has at least eight months of work as educator in a boarding school or residence | c: to take the professional examination; čl. 3 st. (3) as replaced by 10/21 sets a traineeship of 12 months outside preschool institutions | v: work_experience_months_min=8 | r: čl. 3 st. 3
+16.4.d | o | CNE | has held ten workshops, with an analysis | c: to take the professional examination | v: workshops_min=10
+16.4.e | o | CNE | has fully carried out the traineeship plan and has the mentor's positive opinion | c: to take the professional examination
+16.5 | o | CNV | meets the condition of čl. 6 st. (1) item d) | c: in secondary vocational and technical schools; to take the professional examination | q: ^ | r: čl. 6 st. 1 tač. d
+16.5.a | o | CNV | has fully carried out the traineeship plan and has the mentor's positive opinion | c: in secondary vocational and technical schools; to take the professional examination
+17.1 | d | professional examination for educators in residences and boarding schools | is valid only for the work of educator in those institutions
+17.2 | o | educator with the professional examination for preschool institutions | takes the professional examination for work in class and subject teaching
+17.3 | o | educator with the professional examination for preschool institutions | does a traineeship by an adapted programme of 3 months of direct educational work | c: acquires the conditions of st. (2) | v: period_months=3 | r: čl. 17 st. 2
+18.1 | o | INS | issues the certificate of the traineeship with its name, the candidate's name, profile and qualification, the status and work done, the mentor's name, profile, qualification and title, the period, a note that the candidate meets all conditions for the examination and the purpose, signed and sealed
+18.2 | d | documentation of the candidate | is considered not in order | c: the certificate lacks any of the data of st. (1) | r: čl. 18 st. 1
+19.1 | o | CN | files the application for the professional examination
+19.2 | d | application for the professional examination | is filed on Form 4, with the candidate's personal data, data on earlier education and the traineeship, and the part of the examination taken | r: Obrazac broj 4
+19.3 | o | the mentor and the director of the institution | answer for the order and accuracy of the documentation handed in
+20.1 | o | CN | files the application for the professional examination with the Pedagogical Institute | c: PASSIVE | q: Prijava za polaganje...Pedagoškom zavodu.
+20.1.a | o | CN | encloses a certified copy of the diploma with the diploma supplement | c: with the application; PASSIVE
+20.1.b | o | CN | encloses the original or a certified copy of the extract from the register of births | c: with the application; PASSIVE
+20.1.c | o | CN | encloses the original or a certified copy of the CIPS form | c: with the application; PASSIVE
+20.1.d | o | CN | encloses the ruling on the appointment of the mentor | c: with the application; PASSIVE | r: čl. 5 st. 7
+20.1.e | o | CN | encloses the traineeship plan, duly filled in, adopted in time and on Form 2 | c: with the application; PASSIVE | r: Obrazac broj 2
+20.1.f | o | CN | encloses the report on the traineeship plan on Form 3 | c: with the application; PASSIVE | r: Obrazac broj 3
+20.1.g | o | CN | encloses the institution's certificate that the conditions for the examination are met | c: with the application; PASSIVE | r: čl. 18
+20.1.h | o | CNA | encloses the access paper (pristupni rad) | c: with the application; PASSIVE | r: čl. 28
+20.1.i | o | CN | encloses the traineeship diary, which may be returned after the examination is passed | c: with the application; PASSIVE
+20.1.j | o | CN | encloses the certificate of the passed pedagogical-psychological and methodical-didactic group of subjects | c: with the application; a candidate under čl. 15 st. (1); PASSIVE | r: čl. 15 st. 1
+20.2 | o | CN | encloses the ruling on the recognition of the foreign educational document | c: encloses a foreign diploma | r: Zakon o priznavanju inostranih obrazovnih isprava
+20.3 | o | CN | encloses the ruling on the traineeship by an adapted programme and a copy of the certificate of the earlier professional examination | c: has passed the professional examination for independent work in education; takes the special part because of a change of profile
+20.4 | o | INS | keeps certified copies of the documentation in the candidate's file, available to authorised persons for control | c: the institution where the traineeship was done; PASSIVE | r: čl. 20 st. 1
+20.5 | o | CN | hands in proof of payment of the fee for the professional examination | c: after receiving the ruling that approves the examination
+20.6 | o | INS | hands in other documentation of the traineeship (decisions, contracts and the like) | c: at the request of the Pedagogical Institute
+21.1 | o | CN | bears the costs of the first, the make-up and the repeated professional examination
+21.2 | c | PID | adopts the decision on the costs of the professional examination | c: with the consent of the Government of the Canton
+21.3 | d | costs of the make-up examination (popravni ispit) | are half of the amount set for the first examination | v: fraction=1/2
+22.1 | c | PI | assesses, on the application and documentation, whether the conditions for the examination are met | q: Na osnovu podnesene...stručnog ispita
+22.1 | c | PID | adopts the ruling on whether the conditions are met | q: o čemu direktor Pedagoškog zavoda donosi rješenje
+22.2 | o | PI | delivers the ruling to the applicant, the archive and the case file | c: PASSIVE
+22.3 | d | ruling that approves the examination | states the time and place of drawing the lesson, the bank account and the amount to be paid
+22.4 | p | CN | appeal against the ruling to the Ministry, through the Pedagogical Institute | v: deadline_days=15, deadline_from=receipt of the ruling
+23 | c | PID | sets by special decision the dates of the professional examination, by the number of candidates
+24.1 | d | framework programme (Okvirni program) | is the basis of the traineeship; its basic contents are items a) to q) | q: ^
+24.1.a | d | framework programme (Okvirni program) | covers constitutional powers in education
+24.1.b | d | framework programme (Okvirni program) | covers the Universal Declaration of Human Rights
+24.1.c | d | framework programme (Okvirni program) | covers the Convention against Discrimination in Education
+24.1.d | d | framework programme (Okvirni program) | covers the Convention on the Rights of the Child
+24.1.e | d | framework programme (Okvirni program) | covers the laws and bylaws on preschool, primary and secondary education and pupils' residences in the Canton
+24.1.f | d | framework programme (Okvirni program) | covers the activity and organisation of the institution and its role in the education system
+24.1.g | d | framework programme (Okvirni program) | covers the school duties and rights of teachers
+24.1.h | d | framework programme (Okvirni program) | covers planning and programming of educational content
+24.1.i | d | framework programme (Okvirni program) | covers organising, preparing and carrying out educational processes
+24.1.j | d | framework programme (Okvirni program) | covers the functional use of modern media in teaching
+24.1.k | d | framework programme (Okvirni program) | covers communication with pupils and other participants in education
+24.1.l | d | framework programme (Okvirni program) | covers systematic monitoring, evaluation and grading of pupils' achievement
+24.1.m | d | framework programme (Okvirni program) | covers the work of the class teacher and cooperation with parents
+24.1.n | d | framework programme (Okvirni program) | covers education for human rights, freedom of upbringing and education for living together
+24.1.o | d | framework programme (Okvirni program) | covers pedagogical documentation and records
+24.1.p | d | framework programme (Okvirni program) | covers the work of the institution's professional bodies
+24.1.q | d | framework programme (Okvirni program) | covers the particulars of the profession and other work specific to the institution
+24.2 | d | traineeship programme | also covers other specific work from the institution's annual work programme
+24.3 | o | PI | publishes the programme of the professional examination on its website | c: PASSIVE
+25.1 | o | ECP | tells the candidate the lesson or topic, the place and time of the examination and other necessary information | c: before the examination
+25.2 | o | CN | informs the mentor of the time and place of the examination | q: Kandidat je obavezan...obavijestiti mentora
+25.2 | p | ME | attend the examination | q: mentora koji može prisustvovati polaganju
+25.3 | c | ECP | chooses the institution where the examination is taken
+25.4 | o | PI | organises and carries out the examination by a special decision of its director | c: by way of exception; the regular work of the school was interrupted in the school year because of a declared state of natural or other disaster; PASSIVE
+25.5 | c | PID | sets in that decision the time, place and manner of the examination | r: čl. 25 st. 4
+26.1 | o | EC | prepares and carries out the professional examination | q: Pripremu i provođenje polaganja Stručnog ispita vrše komisije
+26.1 | c | PID | forms the committees from experts in the field | q: komisije koje formira...odgovarajuće oblasti
+26.2 | o | EC | has a president and 2 members, chosen for one year, with the possibility of extension | v: count_president=1, count_members=2, period_years=1
+26.3 | o | PID | forms the committees in accordance with the programme of the professional examination | c: PASSIVE
+26.4 | c | the director | sets by decision the fees for the work of the committees | c: in accordance with the decision on working bodies of the Government and administrative bodies of the Canton; the director of the Pedagogical Institute, whom čl. 26 st. (1) names | r: čl. 26 st. 1
+27.1 | d | PE | consists of a general and a special part
+27.2 | d | general part of the professional examination | consists of an oral check of knowledge of the regulations on education
+27.3 | d | special part of the professional examination (educators in preschool institutions) | consists of items a) to c) | q: ^
+27.3.a | o | CNP | carries out a one-day activity under the work programme in an educational group of the right age, set by the Pedagogical Institute after receiving the application | c: special part of the examination
+27.3.b | o | CNP | gives an oral explanation of and talks about the topic held | c: special part of the examination
+27.3.c | o | CNP | explains orally the solution of a concrete problem from practice and is checked on knowledge of the profession | c: special part of the examination
+27.4 | d | special part of the professional examination (class teaching) | consists of items a) to c) | q: ^
+27.4.a | o | candidate (class teaching; razredna nastava) | teaches a lesson or topic in one of the subjects of class teaching after drawing the topic, set by the Pedagogical Institute after receiving the application | c: special part of the examination
+27.4.b | o | candidate (class teaching; razredna nastava) | gives an oral explanation of and talks about the lesson held | c: special part of the examination
+27.4.c | o | candidate (class teaching; razredna nastava) | is checked on the teaching methods of the subject, the use of innovation and of teaching methods and media | c: special part of the examination
+27.5 | d | special part of the professional examination (subject teaching) | consists of items a) to c) | q: ^
+27.5.a | o | candidate (subject teaching; predmetna nastava) | teaches one lesson in a class in the subject, set by the Pedagogical Institute after receiving the application | c: special part of the examination
+27.5.b | o | candidate (subject teaching; predmetna nastava) | gives an oral explanation of and talks about the lesson held | c: special part of the examination
+27.5.c | o | candidate (subject teaching; predmetna nastava) | is checked on the teaching methods of the subject, the use of innovation and of teaching methods and media | c: special part of the examination
+27.6 | d | special part of the professional examination (professional associates) | consists of items a) to c) | q: ^
+27.6.a | o | CNA | defends the access paper, an empirical study of a problem in education | c: special part of the examination | r: čl. 28
+27.6.b | o | CNA | explains orally the solution of a concrete problem from practice | c: special part of the examination
+27.6.c | o | CNA | is checked on knowledge of the profession for the work of the professional associate | c: special part of the examination
+27.7 | d | special part of the professional examination (educators in boarding schools and residences) | consists of items a) to d) | q: ^
+27.7.a | o | CNE | carries out one workshop with a written preparation | c: special part of the examination
+27.7.b | o | CNE | explains orally the solution of a concrete problem from practice | c: special part of the examination
+27.7.c | o | CNE | is checked on the teaching methods of the subject, the use of innovation and of teaching methods and media | c: special part of the examination
+27.7.d | o | CNE | is checked on knowledge of the profession for the work of the educator | c: special part of the examination
+27.8 | d | special part of the professional examination (teachers of practical teaching in secondary schools) | consists of items a) to c) | q: ^
+27.8.a | o | CNV | teaches one lesson of practical teaching | c: special part of the examination
+27.8.b | o | CNV | gives an oral explanation of and talks about the preparation and the lesson held | c: special part of the examination
+27.8.c | o | CNV | is checked on the methods of practical teaching, innovation, teaching methods and media, and on knowledge of the profession | c: special part of the examination
+28.1 | o | CNA | writes the access paper by the methodology of pedagogical-psychological research | c: PASSIVE
+28.2 | o | CNA | has the access paper assessed positively | c: to take the professional examination
+28.3 | p | EC | return the access paper for completion or correction and set the time limits for the corrections and for handing it in again | c: the committee finds the paper not satisfactory
+29.1 | o | CN | takes the special part of the examination first and then the general part
+29.2 | x | CN | take the general part of the examination | c: has not passed the special part, which is eliminatory
+29.3 | o | EC | refers the candidate to a make-up examination, at the earliest in the next examination period | c: the candidate does not pass a part of the examination; PASSIVE | r: čl. 29 st. 1
+29.4 | d | make-up examination (popravni ispit) | is a part of the examination | r: čl. 29 st. 3
+29.5 | d | general part of the professional examination | is public | q: Polaganje općeg dijela ispita je javno
+29.5 | o | EC | sets the general part at the same time for all candidates of the examination period | q: imenovana komisija...ispitnom terminu.
+29.5 | p | ECP | divide the candidates into groups, each with its own date and time | c: more than 10 candidates | v: count_above=10 | q: Ukoliko je broj...vrijeme polaganja.
+29.6 | o | EC | grades each part separately 'položio' or 'nije položio', by a majority of votes
+29.7 | d | CN | has passed the professional examination if both parts are passed; the overall result is 'položio' or 'nije položio'
+30.1 | d | CN | is considered not to have taken the examination | c: does not come to the examination, or declares before it begins that they withdraw
+30.2 | d | CN | is considered not to have passed the examination | c: withdraws from an examination already begun
+30.3 | p | CN | have the scheduled examination postponed on request | c: prevented by illness or other justified reasons
+30.4 | c | EC | decides by a majority of votes whether the postponement is justified and on the new date, and informs the candidate
+30.5 | o | CN | comes to the examination at the set date | c: filed the application and had the examination approved by ruling
+30.6 | o | PI | ends the procedure by a ruling | c: the candidate does not come to the examination; PASSIVE
+31.1 | o | EC | keeps separate minutes of the examination for each candidate | c: PASSIVE
+31.2 | o | EC | enters in the minutes (Form 5) the composition of the committee, the candidate's name and identity card number, the number and date of the ruling, the dates and time of the parts, the questions, the grades of both parts, the members' signatures, the final result and the president's signature | c: PASSIVE | r: Obrazac broj 5
+32.1 | p | CN | do educational or professional work in an institution independently | c: has passed the professional examination
+32.2 | p | CNV | do the work of teacher of practical teaching for a given group of subjects independently | c: holds the fifth degree of education (V. stepen); has passed the professional examination; in some cases the group of subjects may be made more precise
+33 | o | PI | informs the institution the mentor comes from of the candidate's readiness and the result | c: the candidate does not pass the examination | q: Ukoliko kandidat...ishodu ispita
+33 | o | IND | takes that information into account in the next assessment and promotion of the mentor | c: the candidate did not pass the examination; PASSIVE | q: što se mora uzeti...napredovanja mentora
+34.1 | o | PI | issues the certificate (uvjerenje) of the passed professional examination on Form 7, signed by the director | c: the candidate passes the professional examination; PASSIVE | r: Obrazac broj 7
+34.2 | d | certificate of the passed professional examination | contains the candidate's name, the name of one parent, date and place of birth, municipality and state of birth, citizenship, professional title, residence, date of the examination, the teaching work the candidate is trained for, and the number and date of the certificate
+34.3 | o | PI | issues the certificate for educators on Form 8, signed by the director | c: PASSIVE | r: Obrazac broj 8
+34.4 | d | certificate of the passed professional examination for educators | contains the candidate's name, the name of one parent, date and place of birth, municipality and state of birth, citizenship, professional title, residence, date of the examination, the teaching work the candidate is trained for, and the number and date of the certificate
+34.5 | p | CN | receive on request a confirmation (potvrda) of the passed examination on Form 6 | c: has passed the professional examination | q: Nakon položenog...dio ove uredbe. | r: Obrazac broj 6
+34.5 | d | confirmation of the passed examination (potvrda) | contains the candidate's name, the name of one parent, date, place, municipality and state of birth, the date of the examination and the date of the confirmation | q: U Potvrdu se...izdate potvrde.
+34.5 | d | confirmation of the passed examination (potvrda) | is valid until the certificate is issued, at most 6 months | v: period_months_max=6 | q: Potvrda vrijedi...mjeseci.
+34.6 | d | issue of the confirmation | is not subject to the administrative fee
+35.1 | o | PI | keeps a record of persons who passed the professional examination | c: PASSIVE
+35.2 | o | PI | keeps the record in a book on Form 9 and enters the candidate's name, parent's name, year and place of birth, the higher education institution or institution, department and programme, professional title, the institution and work of the traineeship, the lesson or topic, the ruling, the dates of the examination, the questions, the committee members and the number and date of the certificate | c: PASSIVE | r: Obrazac broj 9
+35.3 | o | PI | has the record book bound and its pages numbered | c: PASSIVE
+35.4 | d | BK | is a document of permanent value | v: retention=permanent
+35.5 | p | PI | use the record book for several calendar years | c: PASSIVE
+35.6 | o | PI | closes the book with the last day of the calendar year and certifies it with the last candidate entered | c: the calendar year ends or the book is full; PASSIVE
+35.7 | o | PID | certifies the book
+36 | o | OE | take the professional examination under the corresponding regulations | c: not covered by this Decree
+37.1 | d | professional examination for independent work in institutions | is also valid for a degree or cycle of education acquired later in the same or another profile
+37.2 | c | PI | adopts a special ruling on the recognition of the passed professional examination of the preceding paragraph | r: čl. 37
+38.1 | o | teacher of practical teaching who later acquired a higher degree | takes the special part of the examination again and does a traineeship by an adapted programme of 3 months of direct educational work | c: for work in professional-theoretical teaching; meets the profile set by the curriculum | v: period_months=3
+38.2 | c | INS | adopts the ruling on the candidate's right to take the examination by an adapted programme | c: the home institution
+38.3 | o | CN | encloses with the application the ruling and the documentation on which the adapted traineeship was set
+38.4 | o | INS | appoints a mentor to the candidate after the ruling on the adapted programme | c: PASSIVE
+39.1 | o | AP | passes the general part of the professional examination to acquire the right to independent work in education in the Canton | c: passed the professional examination for work in institutions in another state; holds a diploma issued in BiH or recognised in BiH | q: Лице које је положило...општи дио стручног испита
+39.1 | p | AP | be free of the special part of the professional examination | c: passed the professional examination for work in institutions in another state; holds a diploma issued in BiH or recognised in BiH | q: док се исто ослобађа...стручног испита
+39.2 | o | AP | files the request with the Pedagogical Institute and encloses a certified copy of the diploma (with the ruling on recognition if acquired in another state), the original or a certified copy of the document on the examination in the other state and the programme of that examination | c: passed the professional examination in another state | r: Zakon o priznavanju inostranih obrazovnih isprava
+39.3 | c | PI | decides on the request by a special ruling | r: čl. 39 st. 2
+39.4 | o | PI | states in the ruling the contents of the general part to be taken | r: čl. 39 st. 3
+40 | o | PI | applies the FBiH Administrative Procedure Act to the organisation and conduct of the professional examination | c: PASSIVE | r: ZUP
+41 | p | AP | keep the recognition of a professional examination recognised under earlier regulations | c: transitional; has the document that proves it
+42 | c | PI | resolves disputed cases on the realisation and manner of candidates' professional training
+43 | p | CN | complete the traineeship under the decree of 8/15 or, if more favourable to the candidate, under this Decree | c: transitional; began the traineeship before this Decree entered into force
+44 | d | DEC | ends, by its entry into force, the decree on the professional examination in Službene novine Tuzlanskog kantona 8/15
+45 | d | DEC | enters into force on the day of publication in Službene novine Tuzlanskog kantona | v: entry_into_force_days=0
+@ uredba-o-pravilima-nacinu-i-kriterijima-ocjenjivanja-rada-vannastavnog-osoblja
+1 | d | DEC | sets the rules, procedure, manner and criteria for evaluating and grading the work of non-teaching staff in public institutions of primary and secondary education in the Canton
+2 | d | NT | means the secretary, associate for economic and financial work, clerk, nurse, physiotherapist, caretaker, caretaker-stoker, cleaner-stoker, cleaner, assistant stoker, cleaner-courier, cook, cook-waiter, steward, caretaker-handyman, assistant cook, driver-courier-supplier, storekeeper, porter, laundry worker and administrative worker
+3 | d | assessment of staff | aims at good and professional work and at encouraging staff to achieve exceptional results, to keep improving their knowledge and skills and to advance the work of the institution
+4.1 | o | DIR | assesses the work of a staff member for a period of two calendar years | c: PASSIVE | v: period_years=2
+4.2 | x | DIR | assess for a calendar year the work of a staff member who worked less than six months in it | c: PASSIVE | v: work_months_below=6 | r: čl. 4 st. 1
+5 | d | NT | is assessed under the conditions of items a) to c) | q: ^
+5..a | o | NT | is in employment for an indefinite or fixed term for more than six months in the calendar year | c: to be assessed; čl. 4 st. (2) leaves out only work of less than six months | v: work_months_above=6 | r: čl. 4 st. 2
+5..b | o | NT | has the profile and qualification set by law and the pedagogical standards | c: to be assessed
+5..c | o | NT | has passed the professional examination | c: to be assessed; it is prescribed as a special condition for the post
+6 | d | criteria for assessing staff | are those of items a) to c) | q: ^
+6..a | d | criteria for assessing staff | include expertise, creativity and initiative at work
+6..b | d | criteria for assessing staff | include the quality and extent of the work done and keeping to time limits
+6..c | d | criteria for assessing staff | include respect for working time
+7.1 | d | expertise (stručnost) | is shown in one of the degrees of items a) to d) | q: ^
+7.1.a | d | expertise (stručnost) | is special: knows laws, regulations and the rules of the profession particularly well and improves constantly
+7.1.b | d | expertise (stručnost) | is present: knows laws, regulations and the rules of the profession well and improves regularly
+7.1.c | d | expertise (stručnost) | is satisfactory: knows laws, regulations and the rules of the profession satisfactorily and goes on improving
+7.1.d | d | expertise (stručnost) | is insufficient: knows laws, regulations and the rules of the profession insufficiently and improves insufficiently
+7.2 | d | creativity (kreativnost) | is shown in one of the degrees of items a) to d) | q: ^
+7.2.a | d | creativity (kreativnost) | is special: independently finds the best solutions within the rules and proposes improvements at the post, in the institution and in working bodies
+7.2.b | d | creativity (kreativnost) | is present: often independently finds the best solutions within the rules and proposes improvements at the post, in the institution and in working bodies
+7.2.c | d | creativity (kreativnost) | is partial: very rarely finds the best solutions independently
+7.2.d | d | creativity (kreativnost) | is insufficient: is not independent and often has no acceptable solutions
+7.3 | d | initiative (samoinicijativnost) | is shown in one of the degrees of items a) to d) | q: ^
+7.3.a | d | initiative (samoinicijativnost) | is special: fully independent, needs no guidance, asks for help only where a problem is particularly complex
+7.3.b | d | initiative (samoinicijativnost) | is present: mostly independent, mostly needs no guidance, asks for help only where a problem is complex
+7.3.c | d | initiative (samoinicijativnost) | is partial: independent in less complex work, needs guidance and often asks for help with complex cases
+7.3.d | d | initiative (samoinicijativnost) | is insufficient: rarely independent, often needs guidance and often asks for help
+8.1 | d | quality of work (kvalitet) | is shown, with keeping to time limits, in one of the degrees of items a) to d) | q: ^
+8.1.a | d | quality of work (kvalitet) | is special: nothing in the acts and materials prepared had to be changed and there were no objections
+8.1.b | d | quality of work (kvalitet) | is good: smaller changes were rarely needed and there were rarely objections
+8.1.c | d | quality of work (kvalitet) | is satisfactory: changes were needed and there were objections
+8.1.d | d | quality of work (kvalitet) | is insufficient: changes were often needed and there were often objections
+8.2 | d | extent of work (obim) | is shown in one of the degrees of items a) to h) | q: ^
+8.2.a | d | extent of work (obim) | the work of the post was done in full
+8.2.b | d | extent of work (obim) | the prevailing part of the work of the post was done
+8.2.c | d | extent of work (obim) | the greater part of the work of the post was done
+8.2.d | d | extent of work (obim) | the smaller part of the work of the post was done
+8.2.e | d | extent of work (obim) | besides the own post, a considerable part of the work of an absent staff member or a vacant post was done | c: on the order of the superior
+8.2.f | d | extent of work (obim) | besides the own post, the greater part of the work of an absent staff member or a vacant post was done | c: on the order of the superior
+8.2.g | d | extent of work (obim) | besides the own post, a smaller part of the work of an absent staff member or a vacant post was done | c: on the order of the superior
+8.2.h | d | extent of work (obim) | no other work was done besides the own post
+9 | d | respect for working time | is shown in one of the degrees of items a) to d) | q: ^
+9..a | d | respect for working time | is special: comes on time, does not leave early, does not leave the premises needlessly
+9..b | d | respect for working time | is responsible: mostly comes on time, does not leave early, does not leave the premises needlessly
+9..c | d | respect for working time | is satisfactory: sometimes late, sometimes leaves early or leaves the premises needlessly
+9..d | d | respect for working time | is insufficient: often late, leaves early and leaves the premises needlessly
+10 | c | DIR | assesses the work of staff on forms A and B, which are part of this Decree
+11.1 | d | grades of staff | are given on a scale from 1 to 4 | v: grade_min=1, grade_max=4
+11.2 | d | grade | is the sum of all grades by the headings of form B divided by the total number of criteria
+11.3 | d | final grade | is expressed in words, as items a) to d) set | q: ^ | r: čl. 11 st. 2
+11.3.a | d | final grade | is 'nezadovoljava' | c: average below 1.50 | v: average_below=1.5
+11.3.b | d | final grade | is 'zadovoljava' | c: average from 1.50 to 2.49 | v: average_min=1.5, average_max=2.49
+11.3.c | d | final grade | is 'uspješan' | c: average from 2.50 to 3.49 | v: average_min=2.5, average_max=3.49
+11.3.d | d | final grade | is 'izuzetno uspješan' | c: average of 3.5 and more | v: average_min=3.5
+12.1 | o | DIR | sets work goals for the staff member for the assessment period | c: PASSIVE
+12.2 | c | DIR | sets the work goals of staff
+12.3 | d | work goals | follow from the description and purpose of the post
+13..a | o | DIR | constantly supervises the work of staff and gathers data on success at work and the degree of experience | c: as the direct superior, during the assessment period
+13..b | o | DIR | documents the work of staff by recording and commenting important examples and evidence | c: as the direct superior, during the assessment period
+13..c | o | DIR | lets the staff member see the assessment form and the proposed grade | c: as the direct superior, during the assessment period
+14.1 | o | DIR | adopts the ruling on the final grade by the end of January of the year in which the past two calendar years are assessed | v: deadline_day=01-31
+14.2 | o | DIR | gives special reasons for the grades 'izuzetno uspješan' and 'nezadovoljava' | c: PASSIVE
+14.3 | p | NT | file an appeal – objection (žalba – prigovor) against the ruling with the school board | v: deadline_days=15, deadline_from=receipt of the ruling | r: čl. 14 st. 1
+15.1 | p | NT | have the basic salary raised by 5 % | c: assessed twice in a row with at least 'uspješan' | v: percent=5, count_consecutive=2
+15.2 | p | NT | have the basic salary raised by 10 % | c: assessed twice in a row with 'izuzetno uspješan' | v: percent=10, count_consecutive=2
+16.1 | d | NT | loses the rise of the basic salary of 5 % | c: acquired it under čl. 15 st. (1); assessed below 'uspješan' in the next cycle of two calendar years | v: percent=5 | r: čl. 15 st. 1
+16.2 | d | NT | loses the rise of the basic salary of 10 % | c: acquired it under čl. 15 st. (2); assessed below 'izuzetno uspješan' in the next cycle of two calendar years | v: percent=10 | r: čl. 15 st. 2
+17.1 | o | DIR | assesses the staff member after two calendar years from the start of application of this Decree | c: transitional; found in employment for an indefinite term; at least 10 years of service in education institutions on the day of entry into force; PASSIVE | v: period_years=2, service_years_min=10
+17.2 | p | NT | have the basic salary raised by 5 % | c: transitional; a staff member of st. (1); assessed with at least 'uspješan' | v: percent=5 | r: čl. 17 st. 1
+17.3 | o | DIR | assesses the staff member after one calendar year from the start of application of this Decree | c: transitional; found in employment for an indefinite term; at least 20 years of service in education institutions on the day of entry into force; PASSIVE | v: period_years=1, service_years_min=20
+17.4 | p | NT | have the basic salary raised by 10 % | c: transitional; a staff member of st. (3); assessed with at least 'uspješan' | v: percent=10 | r: čl. 17 st. 3
+17.5 | o | DIR | establishes by a special ruling that the staff member meets the conditions of st. (1) or (3) and sets the work goals in it | c: transitional | r: čl. 17 st. 1; čl. 17 st. 3
+17.6 | d | NT | goes through a new assessment under this Decree | c: after the assessment under st. (1) or (3) | r: čl. 17 st. 1; čl. 17 st. 3
+18 | d | DEC | enters into force on the day of publication in Službene novine Tuzlanskog kantona and applies from 1 January 2019 | v: entry_into_force_days=0, applies_from=2019-01-01
+@ pravilnik-o-ocjenjivanju-rada-i-stjecanju-viseg-strucnog-zvanja
+1 | d | RB | sets the procedure, conditions and manner of assessment and of acquiring a higher professional title for teachers and professional associates of primary and secondary schools and educators in preschool institutions and pupils' residences
+2 | d | RB | has the purpose of setting criteria for assessing the work of teachers, professional associates and educators who achieve exceptional results and advance the work of institutions and education in the Canton
+3.1 | o | DIR | assesses the work of teachers, professional associates and educators on the basis of regular monitoring and results over a period of two years | c: PASSIVE | v: period_years=2
+3.2 | x | DIR | assess the work of a teacher, professional associate or educator who worked in institutions less than six months in the school year | c: PASSIVE | v: work_months_below=6 | r: čl. 3 st. 1
+4 | d | ST | may be assessed under the conditions of items a) to e) | q: ^
+4..a | o | ST | is engaged in the direct educational process, that is, in employment | c: to be assessed
+4..b | o | ST | has the profile and qualification set by the curriculum or the Pedagogical standards | c: to be assessed; OLDPED
+4..c | o | ST | has passed the professional examination that gives the right to independent educational work | c: to be assessed
+4..d | o | ST | has carried out the forms of professional training set by law | c: to be assessed; OLDLAW
+4..e | o | ST | has carried out other tasks of the school's annual work programme and rules, set by the ruling on the 40-hour working week | c: to be assessed | v: hours_per_week=40
+5 | p | ST | acquire a higher professional title, as items a) to f) list them | c: has the qualification prescribed by law and the needed pedagogical, psychological and methodical-didactic education; meets the assessment criteria of this Rulebook; OLDLAW | q: ^
+5..a | d | higher professional titles | are teacher-mentor and teacher-adviser (nastavnik mentor, nastavnik savjetnik)
+5..b | d | higher professional titles | are professor-mentor and professor-adviser (profesor mentor, profesor savjetnik) | c: the school laws in force list no title of professor (primary law čl. 98 st. (3), secondary law čl. 115 st. (3))
+5..c | d | higher professional titles | are professional associate-mentor and professional associate-adviser
+5..d | d | higher professional titles | are teacher of practical teaching-mentor and -adviser
+5..e | d | higher professional titles | are professor of practical teaching-mentor and -adviser
+5..f | d | higher professional titles | are educator-mentor and educator-adviser
+6 | o | DIR | assesses persons with secondary education engaged in the direct educational process under this Rulebook | c: their profile and qualification are not set by the curriculum or the Pedagogical standards; PASSIVE | q: Osobe sa srednjom...ovog pravilnika
+6 | x | person with secondary education engaged in the direct educational process | acquire higher professional titles | c: profile and qualification are not set by the curriculum or the Pedagogical standards | q: ali ne mogu stjecati viša stručna zvanja
+7.1 | d | elements of assessment | are those of items a) to c) | q: ^
+7.1.a | d | elements of assessment | include success in educational work with pupils or children
+7.1.b | d | elements of assessment | include professional work outside teaching (vannastavni stručni rad)
+7.1.c | d | elements of assessment | include professional training (stručno usavršavanje)
+7.2 | o | DIR | also takes into account in the final grade responsibility, a cooperative attitude to colleagues, the code of ethics and professionalism, a report on professional supervision if any, objections and suggestions of the parents' and pupils' councils, and timely fulfilment of duties under the law | c: PASSIVE | r: čl. 7 st. 1
+8 | d | success in work with pupils or children | is assessed by the elements of items a) to i) | q: ^
+8..a | d | success in work with pupils or children | covers methodical creativity in teaching
+8..b | d | success in work with pupils or children | covers the use of modern forms and methods of work and sources of knowledge
+8..c | d | success in work with pupils or children | covers the results achieved in educational work
+8..d | d | success in work with pupils or children | covers cooperation with parents and representatives of the local community
+8..e | d | success in work with pupils or children | covers pupils' results in motor, thinking and social abilities and skills
+8..f | d | success in work with pupils or children | covers the use of different learning styles
+8..g | d | success in work with pupils or children | covers pupils' educational results and their ability to learn independently and for life
+8..h | d | success in work with pupils or children | covers the promotion of human rights and care for a healthy environment
+8..i | d | success in work with pupils or children | covers the attitude to pupils or children and respect for their personality
+9 | d | descriptive grades for the elements of čl. 8 | are those of items a) to e) | q: ^ | r: čl. 8
+9..a | d | descriptive grades for the elements of čl. 8 | include 'naročito se ističe' (stands out particularly)
+9..b | d | descriptive grades for the elements of čl. 8 | include 'ističe se' (stands out)
+9..c | d | descriptive grades for the elements of čl. 8 | include 'dobar' (good)
+9..d | d | descriptive grades for the elements of čl. 8 | include 'zadovoljava' (satisfies)
+9..e | d | descriptive grades for the elements of čl. 8 | include 'ne zadovoljava' (does not satisfy)
+10 | c | DIR | grades success in work with pupils or children on Form 1, on the basis of monitoring and the proposal of the committee, taking into account objections and suggestions of the teachers', parents' and pupils' councils, a report of the Pedagogical Institute's supervisor-adviser and the elements of čl. 7 st. (2) | q: ALL | r: čl. 7 st. 2; Obrazac 1
+10 | c | SB | appoints the committee for the proposed grade, on the proposal of the teachers' council | q: komisije za utvrđivanje prijedloga ocjene koju imanuje školski odbor, na prijedlog nastavničkog vijeća
+11 | d | professional work outside teaching | is valued for the assessment period in points, as items a) to e) set | q: ^
+11..a | d | ST | receives 1 point for a model lesson for the professional group at school level | v: points=1 | q: =1)
+11..a | d | ST | receives 1 point for a lecture at a professional meeting at school level | v: points=1 | q: =2)
+11..a | d | ST | receives 1 point for leading a professional meeting at school level | v: points=1 | q: =3)
+11..a | d | ST | receives 1 point for preparing a thematic exhibition open to the public | v: points=1 | q: =4)
+11..a | d | ST | receives 1 point for preparing a public cultural event in the school | v: points=1 | q: =5)
+11..a | d | ST | receives 1 point for leading a professional group (stručni aktiv) | v: points=1 | q: =6)
+11..a | d | ST | receives 1 point for leading one club | v: points=1 | q: =7)
+11..a | d | ST | receives 1 point for leading one section | v: points=1 | q: =8)
+11..a | d | ST | receives 1 point for preparing and holding a round table, presentation or public discussion planned in the school's annual programme | v: points=1 | q: =9)
+11..a | d | ST | receives 1 point for taking part in adapted programmes for pupils with special needs | v: points=1 | q: =10)
+11..a | d | ST | receives 1 point for mentoring pupils in research projects outside school | v: points=1 | q: =11)
+11..a | d | ST | receives 1 point for preparing competitions at school and municipal level | v: points=1 | q: =12)
+11..a | d | ST | receives 1 point for organising pedagogical education of parents and pupils through workshops | v: points=1 | q: =13)
+11..a | d | ST | receives 1 point for work in school committees | v: points=1 | q: =14)
+11..a | d | ST | receives 1 point for mentoring pupils who win one of the first three places in the organisation of the Pedagogical Institute or the Ministry | c: item b) point 9) gives 2 points for the first three places at a cantonal competition they organise | v: points=1 | q: =15)
+11..b | d | ST | receives 2 points for a model lesson for the professional group at municipal level or wider | v: points=2 | q: =1)
+11..b | d | ST | receives 2 points for a lecture at a professional meeting at municipal level | v: points=2 | q: =2)
+11..b | d | ST | receives 2 points for leading a professional group at municipal level | v: points=2 | q: =3)
+11..b | d | ST | receives 2 points for mentoring a trainee until the report on the traineeship is adopted by the teachers' council | v: points=2 | q: =4)
+11..b | d | ST | receives 2 points for organising competitions and work in the organising committee of cantonal competitions, meetings and shows in the Ministry's calendar | v: points=2 | q: =5)
+11..b | d | ST | receives 2 points for publishing a professional paper in a professional journal or paper | v: points=2 | q: =6)
+11..b | d | ST | receives 2 points for taking part in research in education | c: the Ministry gave its consent | v: points=2 | q: =7)
+11..b | d | ST | receives 2 points for mentoring a student in methodical-pedagogical practice | c: at most 10 students | v: points=2, count_max=10 | q: =8)
+11..b | d | ST | receives 2 points for mentoring pupils who win one of the first three places at a cantonal competition organised by the Pedagogical Institute or the Ministry | v: points=2 | q: =9)
+11..b | d | ST | receives 2 points for work in committees appointed by the Ministry, the Pedagogical Institute or, with the Ministry's consent, non-governmental organisations | c: only one committee is scored | v: points=2, count_max=1 | q: =10)
+11..c | d | ST | receives 3 points for mentoring pupils who win one of the first three places at a state competition | c: except pupils of art schools | v: points=3 | q: =1)
+11..c | d | ST | receives 3 points for mentoring pupils of art schools who win the first place or a special award at a state competition | v: points=3 | q: =2)
+11..c | d | ST | receives 3 points for taking part in brochures and publications for education | v: points=3 | q: =3)
+11..c | d | ST | receives 3 points for taking part in projects of governmental organisations of importance for the school | c: with the Ministry's consent | v: points=3 | q: =4)
+11..c | d | ST | receives 3 points for presenting research in education at a federal or state congress or conference | v: points=3 | q: =5)
+11..c | d | ST | receives 3 points for taking part in writing a curriculum | v: points=3 | q: =6)
+11..c | d | ST | receives 3 points for reviewing a textbook, professional book or manual used in education | c: by competition | v: points=3 | q: =7)
+11..d | d | ST | receives 4 points for mentoring pupils who win one of the first three places at an international competition | v: points=4 | q: =1)
+11..d | d | ST | receives 4 points for mentoring pupils of art schools who win the first place or a special award at an international competition | v: points=4 | q: =2)
+11..d | d | ST | receives 4 points for presenting research at a regional congress or conference | v: points=4 | q: =3)
+11..d | d | ST | receives 4 points for translating a textbook or book for use in teaching | v: points=4 | q: =4)
+11..d | d | ST | receives 4 points for making specialised software to improve teaching | v: points=4 | q: =5)
+11..e | d | ST | receives 5 points for authorship or co-authorship of a textbook, other professional book connected with teaching or software | c: accepted in the Canton or wider | v: points=5 | q: =1)
+11..e | d | ST | receives 5 points for publishing a collection or research paper that advances the educational process | v: points=5 | q: =2)
+11..e | d | ST | receives 5 points for presenting research at a European or world congress or conference | v: points=5 | q: =3)
+11..e | d | ST | receives 5 points for taking part as a researcher in a research project in the region, Europe or the world that helps education | v: points=5 | q: =4)
+12.1 | c | DIR | values professional work outside teaching by examining the documentation in the personal file, on Form 2 | r: čl. 11; Obrazac 2
+12.2 | o | ST | obtains evidence of professional work outside teaching (certificates, rulings, recognitions, written materials and the like) and puts it in the personal file
+13 | d | elements for valuing professional training | are those of items a) to e) | q: ^
+13..a | d | elements for valuing professional training | include training organised by the school
+13..b | d | elements for valuing professional training | include training organised by the Pedagogical Institute or the Ministry
+13..c | d | elements for valuing professional training | include training by professional governmental and non-governmental institutions | c: with the consent of the cantonal ministry, the Federal Ministry of Education or the Ministry of Civil Affairs of BiH
+13..d | d | elements for valuing professional training | include individual training by following professional literature, shown by evidence, a list of bibliographic units and a presentation in the school's professional bodies
+13..e | d | elements for valuing professional training | include preparing and presenting a topic for professional training
+14 | d | professional training | is valued by the descriptions of items a) to c) | q: ^
+14..a | d | professional training | is 'redovno' (regular): regular participation in professional meetings and constant following of professional literature
+14..b | d | professional training | is 'povremeno' (occasional): occasional absence through own fault and occasional following of professional literature
+14..c | d | professional training | is 'izostaje' (absent): constant absence through own fault and no following of professional literature
+15.1 | c | DIR | values professional training after examining the documentation, on Form 3 | r: čl. 13; Obrazac 3
+15.2 | o | DIR | draws up the proposed programme of professional training in the school's annual work programme | c: at the start of the school year
+15.3 | o | ST | gathers and hands the director evidence of other professional training not in the annual programme and the list of bibliographic units read | r: čl. 15 st. 2
+16.1 | o | INS | keeps an individual (personal) file for each teacher, professional associate and educator with the documentation
+16.2 | o | DIR | answers for the timely keeping of the files and the order and accuracy of the data
+16.3 | o | DIR | secures ex officio in the personal file the documents on the professional training of čl. 15 st. (2) | r: čl. 15 st. 2
+17.1 | c | DIR | establishes the final grade, taking into account the elements of čl. 7 | r: čl. 7
+17.2 | o | DIR | establishes the final grade on Form 4 and puts it, with Forms 1, 2 and 3, in the personal file | r: Obrazac 4
+17.3 | o | DIR | adopts a ruling on the final grade, which is delivered to the teacher, professional associate or educator
+18.1 | p | ST | file an objection (prigovor) against the grade with the school board | v: deadline_days=8, deadline_from=receipt of the ruling | r: čl. 17
+18.2 | o | SB | appoints an objections committee from among teachers, professional associates and educators
+18.3 | c | SB | decides on the objection, on the proposal of the objections committee; the decision is final | r: čl. 18 st. 2
+19 | o | DIR | starts ex officio the procedure for acquiring a higher professional title | c: the conditions of this Rulebook are met
+20 | o | ST | hands the director all relevant documentation that can be valued and is not secured ex officio | c: for the procedure for acquiring a higher professional title | r: čl. 16
+21 | d | APM | may acquire the title of mentor under the conditions of items a) to d) | q: ^ | r: čl. 5
+21..a | o | APM | has at least 4 years of work experience in teaching or professional-pedagogical work in an institution after the professional examination | c: to acquire the title of mentor | v: work_experience_years_min=4
+21..b | o | APM | was graded 'ističe se' or 'naročito se ističe' twice in a row | c: to acquire the title of mentor | v: count_consecutive=2 | r: čl. 8; čl. 9
+21..c | o | APM | achieved at least 16 (2 x 8) points for professional work outside teaching | c: to acquire the title of mentor | v: points_min=16 | r: čl. 11
+21..d | o | APM | was valued 'redovno' for professional training twice in a row | c: to acquire the title of mentor | v: count_consecutive=2 | r: čl. 14
+22 | d | APS | may acquire the title of adviser under the conditions of items a) to d) | q: ^ | r: čl. 5
+22..a | o | APS | has at least 8 years of service in teaching or professional-pedagogical work in an institution and the title of mentor acquired before | c: to acquire the title of adviser | v: work_experience_years_min=8
+22..b | o | APS | was graded 'naročito se ističe' twice in a row | c: to acquire the title of adviser | v: count_consecutive=2 | r: čl. 8; čl. 9
+22..c | o | APS | achieved at least 28 (2 x 14) points for professional work outside teaching | c: to acquire the title of adviser | v: points_min=28 | r: čl. 11
+22..d | o | APS | was valued 'redovno' for professional training twice in a row | c: to acquire the title of adviser | v: count_consecutive=2 | r: čl. 14
+23 | c | DIR | adopts the ruling on acquiring the higher professional title | c: the conditions of čl. 19 to 22 are met | r: čl. 19; čl. 20; čl. 21; čl. 22
+24 | p | ST | have a higher salary | c: acquired a higher professional title under this Rulebook | q: Stjecanjem višeg stručnog zvanja prema ovom pravilniku stječe se pravo u pogledu povećanja plaće
+24 | o | ST | is engaged during working time for the Ministry and the Pedagogical Institute on professional-pedagogical work, mentoring of trainees, professional training and other work | c: acquired a higher professional title under this Rulebook; in accordance with a decision of the Ministry | q: obveza na angažiranje...Tuzlanskog kantona.
+25.1 | d | title of mentor or adviser | is acquired for four years and can be acquired again | v: period_years=4
+25.2 | d | procedure for the title of adviser | may be started at the earliest 4 years after the title of mentor was acquired | v: waiting_years_min=4
+25.3 | d | ST | loses the title of mentor or adviser | c: does not meet the conditions of this Rulebook, or has disciplinary measures imposed, or a serious breach of work duties was established
+26 | o | DIR | completes procedures for a higher professional title begun before this Rulebook entered into force under the rulebook in force when they began | c: transitional; PASSIVE
+27 | o | DIR | secures the assessment of teachers, professional associates and educators found in employment on a post that fits their qualification on the day of entry into force and establishes their final grade | c: transitional
+28 | d | Forms 1, 2, 3 and 4 | are annexed to this Rulebook and are part of it
+29 | d | RB | ends, by its entry into force, the rulebook on assessment and higher titles in Službene novine Tuzlanskog kantona 8/08
+30 | d | RB | enters into force on the eighth day after publication in Službene novine Tuzlanskog kantona | v: entry_into_force_days=8

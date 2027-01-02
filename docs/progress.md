@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3559 · Extracted the norms of five Tuzlanski kanton acts: recognition of foreign educational documents (83), pupils' and students' cooperatives (123), professional examination (257), assessment of non-teaching staff (75), assessment of teachers and higher titles (131): 669 norms, every paragraph and item read; 29 leads in documentation/leads/mh-3559-tk-recognition-and-staff.md; the candidate search is filed.
 - 2027-01-02 · MH-3562 · Tier 2, Education: seven Tuzlanski kanton school bylaws ingested (redundancy 5/19, tutoring 18/21 to 3/26, directors 11/16, cooperatives 15/02, foreign qualifications 14/11; 75 articles, 22 edits, no lint entries); no criteria for directors of secondary schools found; norms filed as MH-3869.
 - 2027-01-02 · MH-3527 · Extracted the norms of six Kanton 10 rulebooks on accreditation, diplomas, the recognition fee and professional exams (294 norms, full coverage); search filed as MH-3861
 - 2027-01-02 · MH-3563 · Norms of the Unsko-sanski kanton law on student standard (8/18, 19/25; 453) and rulebook on pupils' homes (3/18; 53), every paragraph and item read; leads in `documentation/leads/mh-3563-usk-student-standard.md` (first: 20 against 15 years of insurance, čl. 59 c vs FBiH labour law čl. 94 c); search MH-3867
