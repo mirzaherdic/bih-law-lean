@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4113",
+  "title": "Title 'doktor/doktorica' after an integrated study of 300 or 360 ECTS: awarded in Kanton Sarajevo (titles rulebook 46/23 čl. 6, Zakon o visokom obrazovanju čl. 88 tač. c) vs no title may be awarded that the framework law or the state titles rulebook does not provide, and the law gives the doctor's title for the third cycle (Okvirni zakon čl. 6 st. 3, 4)",
+  "kind": "permission_conflict",
+  "scope": "entity_vs_state",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 6 st. 4",
+      "quote": "Osim zvanja koja se dodjeljuju honoris causa (počasni doktorat nauka), ne mogu se dodjeljivati nikakva druga zvanja koja nisu predviđena ovim zakonom, odnosno Pravilnikom o korištenju akademskih titula, te sticanju naučnih i stručnih zvanja."
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 6 st. 3",
+      "quote": "Završetkom stepena trećeg ciklusa stiče se akademska titula i naučno zvanje doktora nauka za određenu oblast"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 6 st. 5",
+      "quote": "Pravilnik o korištenju akademskih titula, te sticanju naučnih i stručnih zvanja iz stava 4. ovog člana donosi Vijeće ministara BiH"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o stjecanju i korištenju akademskih titula, stručnih i naučnih/umjetničkih zvanja na visokoškolskim ustanovama na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 46/23, 3/24, 41/24",
+      "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20sticanju%20i%20koristenju%20akademskih%20titula.pdf",
+      "article": "čl. 6",
+      "quote": "Završetkom integrisanog studija koji traje pet ili šest godina studija, sa ostvarenih 300 odnosno 360 ECTS bodova, stiče se akademska titula odnosno zvanje magistar/magistra za određenu stručnu oblast odnosno zvanje doktor/doktorica za određenu stručnu oblast"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 88 tač. c",
+      "quote": "integrisani studij koji vodi do stručnog zvanja magistra ili ekvivalenta odnosno stručnog zvanja doktora ili ekvivalenta"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the higher education institutions that award titles. The state law closes the list: only titles it or the Council of Ministers' rulebook provides. It names a bachelor's title 'ili ekvivalent' for the first cycle, a master's for the second and a doctor's (of science) for the third. The canton lets a graduate of an integrated study, who has done no third cycle, receive the professional title of doctor. Witness: a student of medicine who finishes an integrated study of 360 ECTS on 1. 3. 2025 and is awarded 'doktor medicine'. Priority: two legal orders, no conflict rule of time or speciality between them; the framework law binds the cantonal laws (čl. 63 st. 1). Doubts: (1) the decisive one: whether the state rulebook exists and provides the title. No act list of Službeni glasnik BiH of 2007 to 2026 that could be read shows one, but 66 issues were not conclusive. If it exists and has the title, the pair falls. (2) If it was never adopted, čl. 6 st. 4 may be read as not yet operative for titles the law leaves to the rulebook (first cycle, čl. 6 st. 1); then only the doctor's title, which the law itself ties to the third cycle, could be claimed. (3) 'Ili ekvivalenta' (čl. 5 st. 1) and the exception of čl. 5 st. 3 for medical studies may cover the traditional professional title; 'stručno zvanje doktora' is not 'naučno zvanje doktora nauka'. (4) The List of titles to which the cantonal rulebook sends is not in the corpus, so which studies lead to the title is not read. Related, on the ECTS of integrated studies: BIH-0839. Text: cantonal rulebook 46/23 with 3/24 and 41/24, čl. 6 applied from 1. 10. 2024; the amendment 26/24 is missing; it added čl. 10 st. 3, and its title speaks of one addition.",
+  "found_in": "MH-3481",
+  "found_at": "2027-01-02"
+}

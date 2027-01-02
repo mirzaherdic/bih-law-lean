@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4108",
+  "title": "First governing board of a new public higher education institution in Kanton Sarajevo: the founder's members are appointed by the Government (Zakon o visokom obrazovanju čl. 58 st. 2, 3, 4) vs the founding commission advertises and elects the members of the board (registration rulebook 46/23 čl. 12 st. 3 tač. e)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 58 st. 4",
+      "quote": "Članove upravnog odbora koji su predstavnici osnivača za javne visokoškolske ustanove imenuje Vlada, nakon provedenog javnog konkursa"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 46/23",
+      "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+      "article": "čl. 12 st. 3 tač. e",
+      "quote": "objavljuje konkurs i vrši izbor članova upravnog odbora visokoškolske ustanove;"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o visokom obrazovanju",
+      "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+      "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+      "article": "čl. 58 st. 3",
+      "quote": "Upravni odbor javne visokoškolske ustanove kao visoke škole ima sedam članova – tri imenuje osnivač, a ostale članove imenuje senat visoke škole."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 46/23",
+      "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+      "article": "čl. 12 st. 1",
+      "quote": "Komisija matičara broji najmanje pet članova koju za osnivanje javne visokoškoske ustanove imenuje Vlada"
+    },
+    {
+      "jurisdiction": "state",
+      "rank": "law",
+      "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+      "gazette": "Službeni glasnik BiH 59/07, 59/09",
+      "url": "https://www.hea.gov.ba/Content/Open/105",
+      "article": "čl. 15 st. 1",
+      "quote": "Upravni odbor ima između sedam i jedanaest članova od kojih najmanje jednu trećinu imenuje osnivač"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the Government of the canton and the founding commission (komisija matičara). When the canton founds a public institution, the rulebook lets the commission advertise and elect 'članove upravnog odbora', all of them. The law gives three of seven (college) or four of eleven (university) to the founder and says that the Government appoints them after a public competition. Witness: the canton founds a public college in 2024. For the founder's three seats the Government must appoint; under the rulebook the commission elects. Only these seats are claimed: the others belong to the senate, which does not exist yet at that stage, so for them the rulebook fills a hole. The framework law gives the founder at least a third as well. Priority: one legal order; the law is the higher norm, and the collision stays. Doubts: (1) 'vrši izbor' may be the selection in the competition, after which the Government appoints; then both are honoured. (2) The Government appoints the commission (čl. 12 st. 1), which may be seen as acting for the founder; the law names the Government itself. (3) The law does not know the founding commission at all, and čl. 58 may speak only of an institution already at work. (4) No public institution is known to have been founded under this rulebook: the case is rare. Private founders are not claimed: čl. 58 st. 2 to 6 concern public institutions. Text: 46/23 as published, no amendment found; in force from 3. 11. 2023.",
+  "found_in": "MH-3481",
+  "found_at": "2027-01-02"
+}

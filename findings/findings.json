@@ -222074,5 +222074,486 @@
     "explanation": "Who: a student of a public higher education institution whose tuition is paid from the cantonal budget (Zakon o visokom obrazovanju čl. 32 st. 2) and who wants to move to, or enrol in, a distance study programme. The Norms let students move from one form of study to the other without additional conditions (čl. 8 st. 5) and want enrolment in distance study under the same conditions as in traditional programmes (čl. 9 st. 1). The law defines distance study as an education system of self-financing students, so the budget-financed student could be in it only by becoming self-financing, a condition the Norms exclude. The Norms also widen the case: under čl. 8 st. 4 every programme with at least a third of its hours online is distance study. Priority: the Norms carry out the law (čl. 172a) and stand below it, which names the norm to apply and does not cure the bylaw. Doubts, which is why this is a candidate: (1) the law's words stand in a definition, not in a rule on who may enrol or pay, so whether they forbid budget-financed distance students is a reading; (2) 'ako za to postoje uslovi' in čl. 8 st. 5 may leave room for the law's condition; (3) 'uslovi' of enrolment in čl. 9 st. 1 may mean entry qualifications and not who pays, and 'treba' is weaker than a duty; (4) the law leaves details of distance study to the institution's statute, which is not in the corpus.",
     "found_in": "MH-3480",
     "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4104",
+    "title": "New higher education institution in Kanton Sarajevo: institutional accreditation within one year (Zakon o visokom obrazovanju čl. 49 st. 3) vs the request for it may be filed no earlier than three years after the work permit (accreditation rulebook 48/23 čl. 10 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 49 st. 3",
+        "quote": "Visokoškolska ustanova je u roku od godinu dana dužna izvršiti institucionalnu akreditaciju."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 10 st. 1",
+        "quote": "Visokoškolska ustanova kao novoosnovana visokoškolska ustanova zahtjev za akreditaciju može podnijeti najranije tri godine, a najkasnije pet godina od dana dobijanja dozvole za rad."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 78 st. 1",
+        "quote": "dužna je okončati postupak institucionalne akreditacije najkasnije četiri godine od dobivanja rješenja"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressee: a newly founded higher education institution. The law, under the heading 'Obaveze novoosnovanih visokoškolskih ustanova', gives it one year to carry out institutional accreditation. Accreditation starts with its request (law čl. 79, rulebook čl. 11), and the rulebook does not let it file before three years have passed since the work permit. Witness: an institution that gets its permit and is entered in the Register on 1. 12. 2023. By 1. 12. 2024 it must be accredited; until 1. 12. 2026 it may not apply. No conduct honours both. Priority: both are of one legal order and the rulebook is made under the law (čl. 79 st. 3), so the law prevails as the higher norm; that does not remove the collision (subordinate illegality). No clause of either text yields. Doubts: (1) čl. 49 st. 3 does not say from when the year runs; st. 1 of the article counts from the entry in the Register, and the heading and st. 1 suggest the same day, which is an inference. Counted from a later event, such as the end of the three years, nothing would collide. (2) čl. 78 st. 1 gives four years from the ruling for the same accreditation. MH-221 held the two articles of the law compatible, since one year honours both; if čl. 78 is instead read as the only time limit and čl. 49 st. 3 as left over, the pair falls, and the collision is the one of čl. 78 with the 'najkasnije pet godina' of the rulebook (a separate finding of this issue). (3) 'Izvršiti' could mean to start; the request cannot be filed in the first year either way. Control: for an institution that is no longer new, čl. 10 does not apply. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4105",
+    "title": "Accreditation of a new higher education institution in Kanton Sarajevo: completed at the latest four years after the work ruling (Zakon o visokom obrazovanju čl. 78 st. 1) vs the request may still be filed up to five years after the permit (accreditation rulebook 48/23 čl. 10 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 78 st. 1",
+        "quote": "Visokoškolska ustanova kojoj je izdato rješenje o ispunjavanju uvjeta za rad dužna je okončati postupak institucionalne akreditacije najkasnije četiri godine od dobivanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 10 st. 1",
+        "quote": "Visokoškolska ustanova kao novoosnovana visokoškolska ustanova zahtjev za akreditaciju može podnijeti najranije tri godine, a najkasnije pet godina od dana dobijanja dozvole za rad."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressee: a newly founded higher education institution. The law orders the whole procedure to be over within four years of the ruling on the conditions for work, which the registration rulebook calls the licence (46/23 čl. 14 st. 2); the accreditation rulebook lets the institution first ask for accreditation in the fifth year. Witness: an institution with a ruling of 1. 6. 2020 that files on 1. 9. 2024, four years and three months later. The rulebook allows it; the law has been broken since 1. 6. 2024. An institution that applies early in the fourth year can honour both, so this is a permission against a duty, not two duties. Priority: both are of one legal order and the rulebook is made under the law (čl. 79 st. 3), so the law prevails as the higher norm; that does not remove the collision (subordinate illegality). No clause of either text yields. Doubts: (1) 'najkasnije pet godina' may be read only as an outer limit that permits nothing the law forbids; but the sentence says the institution 'može podnijeti' within these limits, and čl. 34 of the rulebook ties the withdrawal of the permit to that time limit. (2) The day of the ruling (law) and of getting the permit (rulebook) are taken as one day. (3) The witness got its ruling before the law 36/22: čl. 78 st. 1 speaks of every institution 'kojoj je izdato rješenje', and no transitional article excludes it; whether the four years can run from before the law is for a certify session to weigh. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4106",
+    "title": "New institution in Kanton Sarajevo that teaches only four-year first-cycle programmes: accreditation completed within four years of the work ruling (Zakon o visokom obrazovanju čl. 78 st. 1) vs the procedure is carried out only once a whole generation has gone through the study (accreditation rulebook 48/23 čl. 9)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 78 st. 1",
+        "quote": "Visokoškolska ustanova kojoj je izdato rješenje o ispunjavanju uvjeta za rad dužna je okončati postupak institucionalne akreditacije najkasnije četiri godine od dobivanja rješenja."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 9",
+        "quote": "Postupak akreditacije visokoškolske ustanove se provodi za visokoškolsku ustanovu koja je od svog osnivanja izvela barem jednu generaciju studenata trogodišnjeg ili četverogodišnjeg studija od prve godine studija"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 47 st. 4",
+        "quote": "Visokoškolska ustanova može izvršiti upis studenata i početi sa radom nakon upisa u Registar iz stava (2) ovog člana i sudski registar."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 89 st. 1",
+        "quote": "Prvi ciklus iz člana 88. tačka a) ovog zakona traje tri ili četiri studijske godine"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the institution and the Ministry that conducts the procedure. The rulebook opens the procedure only to an institution that has taken at least one generation through a three- or four-year study from its first year (a university on five programmes, a college on one). Students can be enrolled only after the ruling and the two entries (law čl. 47 st. 1, 4), so the first generation of a four-year study finishes four study years after a day that is itself later than the ruling. Witness: a college whose only programme lasts four years, ruling of 1. 6. 2020, first students in October 2020, end of the fourth study year on 30. 9. 2024. The law wants the procedure finished by 1. 6. 2024; before the autumn of 2024 the rulebook has none for it. Self-evaluation, the commission, the visit and its report (čl. 8, 12 to 14) come on top. An institution with a three-year programme can honour both (control). Priority: both are of one legal order and the rulebook is made under the law (čl. 79 st. 3), so the law prevails as the higher norm; that does not remove the collision (subordinate illegality). No clause of either text yields. Doubts: (1) 'izvela generaciju' may be met when the last year's teaching ends, in early summer, which with a ruling given in the autumn leaves a few weeks; the witness has its ruling in June for that reason. (2) The institution chooses the length of its programmes, so it can avoid the clash, but the law allows four years (čl. 89 st. 1) and does not warn of it. (3) Čl. 9 may be read as describing who is accredited rather than forbidding an earlier procedure; 'se provodi za' then says nothing of other institutions, and the pair falls. (4) The witness's ruling is from before the law 36/22, as in the finding on čl. 10. Related: the finding of this issue on the earliest date for the request (čl. 10 st. 1 against law čl. 49 st. 3). Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4107",
+    "title": "Expert commission on the founding of a higher education institution in Kanton Sarajevo: includes a representative of the applicant (registration rulebook 46/23 čl. 10 st. 1 tač. b) vs its members may not be in a conflict of interest with the applicant (Zakon o visokom obrazovanju čl. 42 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 42 st. 3",
+        "quote": "Članovi ekspertne komisije ne smiju biti u odnosu sukoba interesa sa podnosiocem zahtjeva, o čemu su dužni dati pisanu izjavu u skladu sa zakonom."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 46/23",
+        "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+        "article": "čl. 10 st. 1",
+        "quote": "Ekspertnu komisiju za ocjenu elaborata za osnivanje visokoškolske ustanove čine: … b) predstavnik podnosioca zahtjeva;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 46/23",
+        "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+        "article": "čl. 10 st. 5",
+        "quote": "Prije početka rada predsjednik i članovi komisije potpisuju izjavu o nepostojanju sukoba interesa."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressee: the minister, who appoints the commission that judges the founding study; a negative opinion ends the procedure (law čl. 42 st. 4). The rulebook makes a representative of the applicant one of its members; the law forbids a member to be in a conflict of interest with the applicant. Whoever represents the applicant acts for it on the very request the commission judges. Witness: a private founder asks for a college on 1. 3. 2024; the commission needs the founder's representative to be complete under čl. 10 and may not have one under čl. 42. The representative would also have to sign that there is no conflict (čl. 10 st. 5), so the rulebook collides with itself as well. The same commission rules are taken over for member units and status changes (čl. 16 st. 2, 18 st. 2, 20 st. 6, 21 st. 5, 22 st. 5, 23 st. 5), and as a rule the same persons sit in the commission that checks the conditions for work (čl. 13 st. 2, 5). Priority: one legal order; the rulebook is made under the law (čl. 41 st. 5, 42 st. 2), which prevails as the higher norm, so the rulebook is unlawful and the collision stays. Čl. 42 st. 2 sends to the rulebook for the appointment, not for the ban of st. 3. Doubts: (1) 'sukob interesa' is not defined in the law or the rulebook; a certify session has to decide whether it is an open term. The state standards (100/11, Prilog, definition h) define it, for accreditation commissions only, as a professional or private financial interest in the institution judged, which a representative normally has. (2) A representative could be an outside person without any interest of their own; the relation to the applicant is then still one of acting for it. (3) 'U skladu sa zakonom' may point to a law on conflicts of interest, whose wording was not compared. Text: 46/23 as published, no amendment found; in force from 3. 11. 2023.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4108",
+    "title": "First governing board of a new public higher education institution in Kanton Sarajevo: the founder's members are appointed by the Government (Zakon o visokom obrazovanju čl. 58 st. 2, 3, 4) vs the founding commission advertises and elects the members of the board (registration rulebook 46/23 čl. 12 st. 3 tač. e)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 58 st. 4",
+        "quote": "Članove upravnog odbora koji su predstavnici osnivača za javne visokoškolske ustanove imenuje Vlada, nakon provedenog javnog konkursa"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 46/23",
+        "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+        "article": "čl. 12 st. 3 tač. e",
+        "quote": "objavljuje konkurs i vrši izbor članova upravnog odbora visokoškolske ustanove;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 58 st. 3",
+        "quote": "Upravni odbor javne visokoškolske ustanove kao visoke škole ima sedam članova – tri imenuje osnivač, a ostale članove imenuje senat visoke škole."
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o postupku osnivanja i utvrđivanja uslova za upis u Registar akreditovanih visokoškolskih ustanova na području Kantona Sarajevo i Registar akreditovanih studijskih programa visokoškolskih ustanova na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 46/23",
+        "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20postupku%20osnivanja.pdf",
+        "article": "čl. 12 st. 1",
+        "quote": "Komisija matičara broji najmanje pet članova koju za osnivanje javne visokoškoske ustanove imenuje Vlada"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "article": "čl. 15 st. 1",
+        "quote": "Upravni odbor ima između sedam i jedanaest članova od kojih najmanje jednu trećinu imenuje osnivač"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the Government of the canton and the founding commission (komisija matičara). When the canton founds a public institution, the rulebook lets the commission advertise and elect 'članove upravnog odbora', all of them. The law gives three of seven (college) or four of eleven (university) to the founder and says that the Government appoints them after a public competition. Witness: the canton founds a public college in 2024. For the founder's three seats the Government must appoint; under the rulebook the commission elects. Only these seats are claimed: the others belong to the senate, which does not exist yet at that stage, so for them the rulebook fills a hole. The framework law gives the founder at least a third as well. Priority: one legal order; the law is the higher norm, and the collision stays. Doubts: (1) 'vrši izbor' may be the selection in the competition, after which the Government appoints; then both are honoured. (2) The Government appoints the commission (čl. 12 st. 1), which may be seen as acting for the founder; the law names the Government itself. (3) The law does not know the founding commission at all, and čl. 58 may speak only of an institution already at work. (4) No public institution is known to have been founded under this rulebook: the case is rare. Private founders are not claimed: čl. 58 st. 2 to 6 concern public institutions. Text: 46/23 as published, no amendment found; in force from 3. 11. 2023.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4109",
+    "title": "Letter of expectation in an accreditation in Kanton Sarajevo: for a period of up to one year, set by the Ministry (accreditation rulebook 48/23 čl. 28 st. 1) vs for one year at the least and two at the most (state minimum standards 100/11, as amended by 26/19, Prilog)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Odluka o normama kojima se određuju minimalni standardi u području visokog obrazovanja u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 100/11, 26/19, 36/26",
+        "url": "https://www.sluzbenilist.ba/page/akt/MbpOT17hw3E=",
+        "article": "Prilog",
+        "quote": "b) upućivanje pisma očekivanja, na period od jedne do najduže dvije godine, u slučaju kada je više od polovine kriterija ocijenjeno kao u potpunosti ili znatno ispunjeno, a svi ostali kao djelimično ispunjeni"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 28 st. 1",
+        "quote": "upućuje se pismo očekivanja za period do jedne godine, što se bliže određuje rješenjem Ministarstva"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 4 st. 2",
+        "quote": "Standardi i kriteriji koji se primjenjuju u postupku akreditacije određeni su Odlukom o normama kojima se određuju minimalni standardi u području visokog obrazovanja u Bosni i Hercegovini"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "article": "čl. 49",
+        "quote": "postupak i rješenje o akreditaciji i licenciranju visokoškolskih ustanova koje donose ministarstvo Republike Srpske, kantonalna ministarstva i Brčko Distrikt BiH, u skladu s članom 48. alineja 1. ovog zakona"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressee: the cantonal Ministry, which fixes the period in which the institution must remove the shortcomings and apply again. For the same result of the assessment (more than half of the criteria fully or largely met, all the others partly), the state standards give at least one year, the rulebook any period up to one. Witness: a letter of 1. 3. 2024 for six months. The rulebook allows it; the standards do not. A period of exactly one year honours both, so it is a permission against a duty. What hangs on it: an institution that has not improved in time is refused (čl. 29 st. 1 tač. b) and loses its permit. Priority: two legal orders, so neither specialis nor posterior orders them. The framework law binds the accreditation procedure of the cantonal ministries to the Agency's standards (čl. 48 al. 1, 49 al. 6), and the rulebook itself says they apply (čl. 4 st. 2), which points to the state text without being a clause that yields. Doubts: (1) the state sentence describes what the expert commission's report must contain ('mišljenje o ishodu akreditacije i to'), the rulebook the Ministry's ruling; the Agency's recommendation and the ruling rest on that opinion (rulebook čl. 25, 26), but the addressee of the period is not the same on the words. (2) The part on external quality assurance mostly says 'treba', which may be less than a duty. (3) 'Do jedne godine' could be read together with the standards as exactly one year, which would leave the Ministry nothing to set. Both texts applied together from 17. 11. 2023 to 29. 5. 2025: the state wording is that of 26/19 (in force 8. 3. 2019), which 36/26 left alone here. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4110",
+    "title": "Permit of an institution in Kanton Sarajevo whose request for accreditation is refused: withdrawn on the day the refusal becomes legally binding (accreditation rulebook 48/23 čl. 29 st. 2) vs withdrawn by a ruling within 15 days of the refusal (čl. 34)",
+    "kind": "duty_conflict",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 29 st. 2",
+        "quote": "visokoškolskoj ustanovi danom pravomoćnosti rješenja kojim se odbija zahtjev za akreditaciju visokoškolske ustanove ili obnovu akreditacije, oduzima se dozvola za rad/licenca"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 34",
+        "quote": "zahtjev za akreditaciju bude odbijen … Ministarstvo će u roku od 15 dana od dana nastupanja ovih slučajeva donijeti rješenje kojim se visokoškolskoj ustanovi: a) oduzima dozvola za rad i obavljanje djelatnosti visokog obrazovanja"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 26 st. 2",
+        "quote": "Protiv rješenja iz stava (1) ovog člana nije dopuštena žalba, ali se može pokrenuti upravni spor pred nadležnim sudom u roku od 30 dana od dana prijema istog."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressee: the Ministry. Against a refusal the institution may sue within 30 days (čl. 26 st. 2), so the ruling is not legally binding before those days have passed, and not before the court has decided if it sues. Čl. 29 waits for that day; čl. 34 orders the withdrawal within 15 days of the case arising, and the case is that the request 'bude odbijen'. Witness: refusal served on 1. 3. 2024, lawsuit filed on 20. 3. 2024. Čl. 34 wants the permit withdrawn by 16. 3. 2024, čl. 29 not before the judgment. The institution's students and staff depend on which rule is applied. Priority: same act, same day, no clause. Doubts: (1) čl. 34 may mean a refusal that is already legally binding; then the 15 days start on the day of čl. 29 and the two nearly meet, although čl. 29 says the permit goes on that day and čl. 34 by a later ruling. (2) Čl. 34 does not say which refusal it means. If it covers the refusal of a study programme too, čl. 29 st. 2 is the narrower rule for institutions and prevails, so the pair would be settled; but the withdrawal of the institution's whole permit for one refused programme contradicts čl. 29 st. 3, which only stops enrolment and allows a new request, so čl. 34 is more likely about institutions, and the two scopes are then the same. (3) A ruling made within 15 days whose effect is put off until the refusal is binding would honour both; čl. 34 does not provide for it. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4111",
+    "title": "Review (recenzija) of a study programme outside the accreditation of an institution in Kanton Sarajevo: its steps are laid down (accreditation rulebook 48/23 čl. 22 st. 7), although review is by definition carried out only within that accreditation (čl. 2 tač. d, čl. 22 st. 1)",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 22 st. 7",
+        "quote": "Proces recenzije koji nije u sklopu akreditacije visokoškolske ustanove ne obuhvata posjetu recenzenata i sastoji se iz sljedećih koraka:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 2 tač. d",
+        "quote": "\"recenzija studijskih programa\" predstavlja instrument vanjskog vrednovanja studijskih programa koji se provodi samo za pojedinačne studijske programe u sklopu akreditacije visokoškolske ustanove, kao postupak koji prethodi posjeti Komisije stručnjaka;"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 22 st. 1",
+        "quote": "Recenzija studijskih programa se provodi samo za pojedinačne studijske programe u sklopu akreditacije visokoškolske ustanove, kao postupak koji prethodi posjeti Komisije."
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. The definition and čl. 22 st. 1 say twice that a review is carried out only for single study programmes within the accreditation of the institution; st. 7 lays down the steps of a review that is not within it. As defined, no process is both a review and outside the accreditation, so st. 7 has no case. Čl. 16 st. 1 tač. c agrees with the definition: it names the instrument only for programmes accredited within the institution's accreditation. Doubts: (1) 'samo' may limit the kind of programme ('pojedinačne', not a cluster) and not the setting; st. 7 then has its cases, and the words 'u sklopu akreditacije' in st. 1 merely describe the first kind. (2) St. 7 may be meant as an exception or a second, voluntary kind of review; the act does not say so. (3) The state standards (Prilog, as amended by 26/19) count review among the mechanisms for study programmes without tying it to the institution, which explains st. 7 but does not change the definition. The reading of 'samo' decides the finding. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "koji nije u sklopu akreditacije visokoškolske ustanove",
+      "why_unsatisfiable": "čl. 2 tač. d defines a review of study programmes as an instrument carried out only ('samo') within the accreditation of an institution, and čl. 22 st. 1 repeats it; a 'proces recenzije' that is not within the accreditation of an institution is therefore no review in the sense of the act"
+    }
+  },
+  {
+    "id": "BIH-4112",
+    "title": "Accreditation in Kanton Sarajevo with exactly half of the criteria fully or largely met and the other half partly met: none of the three outcomes of the accreditation rulebook 48/23 (čl. 24 st. 3, 26 st. 1) applies",
+    "kind": "gap",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 24 st. 3",
+        "quote": "Uz ocjenu ispunjenosti kriterija za akreditaciju iz stava (2) ovog člana, Komisija konsenzusom utvrđuje konačno mišljenje o ishodu akreditacije, i to:"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 24 st. 3 tač. a",
+        "quote": "ako su u postupku akreditacije svi kriteriji ocijenjeni kao u potpunosti ili znatno ispunjeni"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 24 st. 3 tač. b",
+        "quote": "upućivanje pisma očekivanja ako je u postupku akreditacije više od polovine kriterija ocijenjeno kao u potpunosti ili znatno ispunjeni, a svi ostali kriteriji ocijenjeni kao djelimično ispunjeni"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 24 st. 3 tač. c",
+        "quote": "ako je najmanje jedan kriterij ocijenjen kao neispunjen ili kada je više od polovine kriterija ocijenjeno kao djelimično ispunjeno"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+        "gazette": "Službene novine Kantona Sarajevo 48/23",
+        "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+        "article": "čl. 26 st. 1",
+        "quote": "utvrđuje jedan od tri moguća ishoda akreditacije"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the expert commission, then the Agency and the Ministry, which choose among the same three outcomes (čl. 25 st. 2, 26 st. 1). With no criterion unmet, let F be the criteria met fully or largely and P those met partly. Accreditation needs P = 0, the letter of expectation more than half in F, refusal more than half in P. When F = P none applies. The number of criteria is even in both state lists, so the case can arise: the minimum standards to which čl. 4 st. 2 sends (100/11 with 26/19, Prilog) have ten groups with 34 items for institutions and ten groups with 38 items for study programmes. Witness: a study programme with 19 items largely and 19 partly met. Čl. 28 st. 1 and 29 st. 1 tač. a repeat the same bounds. The state standards have the same three outcomes with the same hole, so nothing there fills it. Mirror of BIH-0339 (Brčko). Doubts: (1) a refusal may be read as what is left when neither other outcome is reached; but tač. c lists its own grounds. (2) Narrow in practice. Gaps have no proof predicate, so the finding stays a candidate. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02",
+    "defect": {
+      "domain": "the outcome of every accreditation procedure of an institution or a study programme: the commission establishes the final opinion on it after grading each criterion, and the Ministry one of three possible outcomes",
+      "domain_norm": 1,
+      "situation": "A study programme is graded on the 38 items of the state criteria: 19 largely met, 19 partly met, none unmet. Not all are fully or largely met (a), not more than half are (b), no criterion is unmet and not more than half are partly met (c).",
+      "searched": [
+        "accreditation rulebook 48/23, all 39 articles, in particular čl. 24, 25, 26, 28 and 29",
+        "Kanton Sarajevo Zakon o visokom obrazovanju čl. 78 to 81: no rule on outcomes, čl. 79 st. 3 and 81 st. 3 send to the rulebook and the Agency's acts",
+        "state Odluka o normama 100/11 with 26/19 and 36/26, Prilog, part on the commission's report: the same three outcomes with the same bounds",
+        "state decisions on criteria 96/16 and 47/17: criteria only, no outcomes",
+        "Okvirni zakon o visokom obrazovanju čl. 48, 49: no outcomes"
+      ],
+      "not_discretion": "Čl. 24 st. 3 ties each outcome to a count of grades ('ako', 'ako je', 'ako je najmanje … ili kada') and čl. 26 st. 1 names three possible outcomes. No rule covers the remaining cases, and nothing lets the commission or the Ministry choose an outcome whose condition is not met."
+    }
+  },
+  {
+    "id": "BIH-4113",
+    "title": "Title 'doktor/doktorica' after an integrated study of 300 or 360 ECTS: awarded in Kanton Sarajevo (titles rulebook 46/23 čl. 6, Zakon o visokom obrazovanju čl. 88 tač. c) vs no title may be awarded that the framework law or the state titles rulebook does not provide, and the law gives the doctor's title for the third cycle (Okvirni zakon čl. 6 st. 3, 4)",
+    "kind": "permission_conflict",
+    "scope": "entity_vs_state",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "article": "čl. 6 st. 4",
+        "quote": "Osim zvanja koja se dodjeljuju honoris causa (počasni doktorat nauka), ne mogu se dodjeljivati nikakva druga zvanja koja nisu predviđena ovim zakonom, odnosno Pravilnikom o korištenju akademskih titula, te sticanju naučnih i stručnih zvanja."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "article": "čl. 6 st. 3",
+        "quote": "Završetkom stepena trećeg ciklusa stiče se akademska titula i naučno zvanje doktora nauka za određenu oblast"
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "law",
+        "act": "Okvirni zakon o visokom obrazovanju u Bosni i Hercegovini",
+        "gazette": "Službeni glasnik BiH 59/07, 59/09",
+        "url": "https://www.hea.gov.ba/Content/Open/105",
+        "article": "čl. 6 st. 5",
+        "quote": "Pravilnik o korištenju akademskih titula, te sticanju naučnih i stručnih zvanja iz stava 4. ovog člana donosi Vijeće ministara BiH"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "bylaw",
+        "act": "Pravilnik o stjecanju i korištenju akademskih titula, stručnih i naučnih/umjetničkih zvanja na visokoškolskim ustanovama na području Kantona Sarajevo",
+        "gazette": "Službene novine Kantona Sarajevo 46/23, 3/24, 41/24",
+        "url": "https://unsa.ba/sites/default/files/dodatak/2024-01/Pravilnik%20o%20sticanju%20i%20koristenju%20akademskih%20titula.pdf",
+        "article": "čl. 6",
+        "quote": "Završetkom integrisanog studija koji traje pet ili šest godina studija, sa ostvarenih 300 odnosno 360 ECTS bodova, stiče se akademska titula odnosno zvanje magistar/magistra za određenu stručnu oblast odnosno zvanje doktor/doktorica za određenu stručnu oblast"
+      },
+      {
+        "jurisdiction": "canton:Sarajevo",
+        "rank": "law",
+        "act": "Zakon o visokom obrazovanju",
+        "gazette": "Službene novine Kantona Sarajevo 36/22, 28/25",
+        "url": "https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf",
+        "article": "čl. 88 tač. c",
+        "quote": "integrisani studij koji vodi do stručnog zvanja magistra ili ekvivalenta odnosno stručnog zvanja doktora ili ekvivalenta"
+      }
+    ],
+    "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the higher education institutions that award titles. The state law closes the list: only titles it or the Council of Ministers' rulebook provides. It names a bachelor's title 'ili ekvivalent' for the first cycle, a master's for the second and a doctor's (of science) for the third. The canton lets a graduate of an integrated study, who has done no third cycle, receive the professional title of doctor. Witness: a student of medicine who finishes an integrated study of 360 ECTS on 1. 3. 2025 and is awarded 'doktor medicine'. Priority: two legal orders, no conflict rule of time or speciality between them; the framework law binds the cantonal laws (čl. 63 st. 1). Doubts: (1) the decisive one: whether the state rulebook exists and provides the title. No act list of Službeni glasnik BiH of 2007 to 2026 that could be read shows one, but 66 issues were not conclusive. If it exists and has the title, the pair falls. (2) If it was never adopted, čl. 6 st. 4 may be read as not yet operative for titles the law leaves to the rulebook (first cycle, čl. 6 st. 1); then only the doctor's title, which the law itself ties to the third cycle, could be claimed. (3) 'Ili ekvivalenta' (čl. 5 st. 1) and the exception of čl. 5 st. 3 for medical studies may cover the traditional professional title; 'stručno zvanje doktora' is not 'naučno zvanje doktora nauka'. (4) The List of titles to which the cantonal rulebook sends is not in the corpus, so which studies lead to the title is not read. Related, on the ECTS of integrated studies: BIH-0839. Text: cantonal rulebook 46/23 with 3/24 and 41/24, čl. 6 applied from 1. 10. 2024; the amendment 26/24 is missing; it added čl. 10 st. 3, and its title speaks of one addition.",
+    "found_in": "MH-3481",
+    "found_at": "2027-01-02"
   }
 ]

@@ -89,7 +89,7 @@ The four acts of MH-3008 named in that title: 234, 65, 214 and 63 norms, every p
 
 Acts: `canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa` (REG), `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` (ACC), `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` (TIT); the law on higher education 36/22 is HEL. Every ACC norm carries the
 condition that it is the wording before 21/25 (29. 5. 2025); TIT čl. 10 st. (3) is missing (26/24) and has no norm. The form Reg-VŠU (REG Prilog 1) has no norm of its own: čl. 26 st. (1) and (2) hold its
-contents. Leads noticed while reading, none searched or decided:
+contents. Leads noticed while reading; all were searched in MH-3481 (BIH-4104 to 4113; dropped pairs in `documentation/leads/mh-3481-ks-higher-rulebooks.md`):
 
 - Time of the first accreditation: ACC čl. 10 st. (1) lets a new institution apply three to five years after the work permit; HEL čl. 78 st. (1) has the procedure completed within four years of the ruling, HEL čl. 49 st. (3)
   within one year.

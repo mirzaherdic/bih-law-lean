@@ -1,0 +1,71 @@
+{
+  "id": "BIH-4112",
+  "title": "Accreditation in Kanton Sarajevo with exactly half of the criteria fully or largely met and the other half partly met: none of the three outcomes of the accreditation rulebook 48/23 (čl. 24 st. 3, 26 st. 1) applies",
+  "kind": "gap",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+      "gazette": "Službene novine Kantona Sarajevo 48/23",
+      "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+      "article": "čl. 24 st. 3",
+      "quote": "Uz ocjenu ispunjenosti kriterija za akreditaciju iz stava (2) ovog člana, Komisija konsenzusom utvrđuje konačno mišljenje o ishodu akreditacije, i to:"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+      "gazette": "Službene novine Kantona Sarajevo 48/23",
+      "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+      "article": "čl. 24 st. 3 tač. a",
+      "quote": "ako su u postupku akreditacije svi kriteriji ocijenjeni kao u potpunosti ili znatno ispunjeni"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+      "gazette": "Službene novine Kantona Sarajevo 48/23",
+      "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+      "article": "čl. 24 st. 3 tač. b",
+      "quote": "upućivanje pisma očekivanja ako je u postupku akreditacije više od polovine kriterija ocijenjeno kao u potpunosti ili znatno ispunjeni, a svi ostali kriteriji ocijenjeni kao djelimično ispunjeni"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+      "gazette": "Službene novine Kantona Sarajevo 48/23",
+      "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+      "article": "čl. 24 st. 3 tač. c",
+      "quote": "ako je najmanje jedan kriterij ocijenjen kao neispunjen ili kada je više od polovine kriterija ocijenjeno kao djelimično ispunjeno"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "bylaw",
+      "act": "Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa",
+      "gazette": "Službene novine Kantona Sarajevo 48/23",
+      "url": "https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf",
+      "article": "čl. 26 st. 1",
+      "quote": "utvrđuje jedan od tri moguća ishoda akreditacije"
+    }
+  ],
+  "explanation": "Candidate only, not formalized. Found in MH-3481. Addressees: the expert commission, then the Agency and the Ministry, which choose among the same three outcomes (čl. 25 st. 2, 26 st. 1). With no criterion unmet, let F be the criteria met fully or largely and P those met partly. Accreditation needs P = 0, the letter of expectation more than half in F, refusal more than half in P. When F = P none applies. The number of criteria is even in both state lists, so the case can arise: the minimum standards to which čl. 4 st. 2 sends (100/11 with 26/19, Prilog) have ten groups with 34 items for institutions and ten groups with 38 items for study programmes. Witness: a study programme with 19 items largely and 19 partly met. Čl. 28 st. 1 and 29 st. 1 tač. a repeat the same bounds. The state standards have the same three outcomes with the same hole, so nothing there fills it. Mirror of BIH-0339 (Brčko). Doubts: (1) a refusal may be read as what is left when neither other outcome is reached; but tač. c lists its own grounds. (2) Narrow in practice. Gaps have no proof predicate, so the finding stays a candidate. Text: the accreditation rulebook is read as published in 48/23, in force from 17. 11. 2023; the amendments in 21/25 (29. 5. 2025) could not be found, so the finding holds for the time up to 29. 5. 2025 and is not claimed for later. The law 36/22 was amended by 28/25, which did not touch the articles cited.",
+  "found_in": "MH-3481",
+  "found_at": "2027-01-02",
+  "defect": {
+    "domain": "the outcome of every accreditation procedure of an institution or a study programme: the commission establishes the final opinion on it after grading each criterion, and the Ministry one of three possible outcomes",
+    "domain_norm": 1,
+    "situation": "A study programme is graded on the 38 items of the state criteria: 19 largely met, 19 partly met, none unmet. Not all are fully or largely met (a), not more than half are (b), no criterion is unmet and not more than half are partly met (c).",
+    "searched": [
+      "accreditation rulebook 48/23, all 39 articles, in particular čl. 24, 25, 26, 28 and 29",
+      "Kanton Sarajevo Zakon o visokom obrazovanju čl. 78 to 81: no rule on outcomes, čl. 79 st. 3 and 81 st. 3 send to the rulebook and the Agency's acts",
+      "state Odluka o normama 100/11 with 26/19 and 36/26, Prilog, part on the commission's report: the same three outcomes with the same bounds",
+      "state decisions on criteria 96/16 and 47/17: criteria only, no outcomes",
+      "Okvirni zakon o visokom obrazovanju čl. 48, 49: no outcomes"
+    ],
+    "not_discretion": "Čl. 24 st. 3 ties each outcome to a count of grades ('ako', 'ako je', 'ako je najmanje … ili kada') and čl. 26 st. 1 names three possible outcomes. No rule covers the remaining cases, and nothing lets the commission or the Ministry choose an outcome whose condition is not met."
+  }
+}

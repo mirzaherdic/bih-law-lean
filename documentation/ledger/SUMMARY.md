@@ -12,15 +12,15 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 23 | 709 | 392 | 301 | 4 | 0 | 2 | 508 | 1425 |
-| finite_case | 16 | 709 | 450 | 212 | 31 | 134 | 347 | 40 | 1387 |
-| threshold_grid | 30 | 709 | 457 | 226 | 60 | 197 | 236 | 24 | 1422 |
-| dead_rule | 21 | 709 | 346 | 268 | 0 | 0 | 10 | 585 | 1344 |
-| impossible_duty | 22 | 709 | 346 | 278 | 0 | 0 | 12 | 572 | 1355 |
-| definition_defect | 19 | 0 | 1057 | 92 | 0 | 0 | 114 | 657 | 1168 |
-| gap | 22 | 709 | 349 | 367 | 0 | 0 | 17 | 475 | 1447 |
-| temporal_scope | 23 | 709 | 344 | 436 | 3 | 0 | 33 | 391 | 1512 |
-| joint_compliance | 14 | 709 | 455 | 95 | 9 | 52 | 596 | 9 | 1273 |
+| semantic | 23 | 709 | 389 | 301 | 4 | 0 | 2 | 511 | 1422 |
+| finite_case | 16 | 709 | 447 | 212 | 31 | 137 | 347 | 40 | 1384 |
+| threshold_grid | 30 | 709 | 454 | 226 | 60 | 200 | 236 | 24 | 1419 |
+| dead_rule | 21 | 709 | 343 | 268 | 0 | 0 | 10 | 588 | 1341 |
+| impossible_duty | 22 | 709 | 343 | 278 | 0 | 0 | 12 | 575 | 1352 |
+| definition_defect | 19 | 0 | 1054 | 92 | 0 | 0 | 114 | 660 | 1165 |
+| gap | 22 | 709 | 346 | 367 | 0 | 0 | 17 | 478 | 1444 |
+| temporal_scope | 23 | 709 | 341 | 436 | 3 | 0 | 33 | 394 | 1509 |
+| joint_compliance | 14 | 709 | 452 | 95 | 9 | 54 | 597 | 9 | 1270 |
 | amendment_regression | 3 | 0 | 605 | 3 | 0 | 172 | 1113 | 43 | 611 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 | banking | 0 | 544 | 160 | 110 | 0 | 11 | 76 | 39 | 814 |
 | company | 0 | 0 | 9 | 9 | 1 | 5 | 19 | 47 | 18 |
 | constitutions | 13 | 64 | 136 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1456 | 722 | 167 | 24 | 85 | 364 | 532 | 2345 |
+| education | 0 | 1456 | 695 | 167 | 24 | 93 | 365 | 550 | 2318 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 904 | 343 | 124 | 7 | 33 | 176 | 206 | 1388 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -52,7 +52,7 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 | canton-bosansko-podrinjski | 3 | 376 | 131 | 55 | 10 | 11 | 87 | 87 | 565 |
 | canton-hercegovacko-neretvanski | 9 | 48 | 121 | 35 | 2 | 18 | 63 | 74 | 213 |
 | canton-posavski | 0 | 376 | 137 | 49 | 6 | 13 | 102 | 147 | 562 |
-| canton-sarajevo | 0 | 240 | 256 | 60 | 8 | 29 | 91 | 116 | 556 |
+| canton-sarajevo | 0 | 240 | 229 | 60 | 8 | 37 | 92 | 134 | 529 |
 | canton-srednjobosanski | 3 | 280 | 95 | 104 | 5 | 16 | 115 | 132 | 482 |
 | canton-tuzlanski | 0 | 336 | 123 | 32 | 11 | 17 | 82 | 149 | 491 |
 | canton-unsko-sanski | 0 | 376 | 118 | 86 | 5 | 19 | 118 | 138 | 580 |
@@ -217,7 +217,10 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 | `canton-posavski/zakon-o-zdravstvenoj-zastiti` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | not_applicable | unsupported |
 | `canton-sarajevo/kolektivni-ugovor-izmedju-vlade-kantona-sarajevo-i-sindikata-policije-kantona-sarajevo` | partial | not_applicable | partial | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/normativi-i-standardi-za-obavljanje-djelatnosti-visokog-obrazovanja-na-podrucju-kantona-sarajevo` | searched | not_applicable | limited | searched | searched | searched | partial | partial | unsupported | not_applicable |
+| `canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
+| `canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-sarajevo/pravilnik-o-postupku-upisa-i-brisanja-naucnoistrazivackog-instituta-kao-ustanove-iz-registra-naucnoistrazivackih-subjekata` | searched | not_applicable | not_applicable | searched | searched | searched | searched | not_applicable | not_applicable | not_applicable |
+| `canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama` | searched | unsupported | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/program-sufinansiranja-boravka-djece-predskolske-dobi-u-privatnim-predskolskim-ustanovama-na-podrucju-kantona-sarajevo-u-skolskoj-2026-27-godini` | partial | partial | partial | searched | searched | searched | partial | partial | not_applicable | not_applicable |
 | `canton-sarajevo/uredba-o-subvencioniranju-boravka-djece-u-predskolskim-ustanovama-na-podrucju-kantona-sarajevo` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | pending |
 | `canton-sarajevo/uredba-o-urbanisticko-tehnickim-uvjetima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
@@ -1275,6 +1278,7 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 - `documentation/screening/mh-3118.json (MH-3118)`
 - `documentation/screening/mh-3144.json (MH-3144)`
 - `documentation/screening/mh-3480.json (MH-3480)`
+- `documentation/screening/mh-3481.json (MH-3481)`
 - `documentation/screening/mh-494.json (MH-494)`
 - `documentation/screening/mh-496.json (MH-496)`
 - `documentation/screening/mh-500.json (MH-500)`
@@ -1384,4 +1388,4 @@ Acts: 1939 (1230 with extracted norms). Techniques: 10. Pairs: 19390.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3492.
+Findings named by `searched` entries (new or related): 3502.

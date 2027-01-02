@@ -1,0 +1,283 @@
+{
+ "issue": "MH-3481",
+ "kind": "sweep",
+ "title": "Kanton Sarajevo: rulebooks on registers, accreditation and academic titles",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+   "fingerprint": "6533894194f74725883e9f2014cd1f8237e35daf074e43f9ff88c149f7742888",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+   "fingerprint": "196deefac11850b00d3d32fbd1a22e2e3caaf4b26538949493aea664fc4b9589",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama",
+   "fingerprint": "ebf0ad171e329c2acb7ae89a39bb69fa21ddc344b714f412f804226a9fece719",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Each rulebook read within itself, the three against each other and against the higher education law, the framework law, the state accreditation criteria and the decision on minimum standards (100/11, 26/19, 36/26). ACC only for the time to 29. 5. 2025 (21/25 is unavailable); TIT without čl. 10 st. 3 and the List. Undecided, not cleared: ACC čl. 27 st. 1 against the longer terms of 36/26. Pairs dropped are in the leads file.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4104",
+     "BIH-4105",
+     "BIH-4106",
+     "BIH-4107",
+     "BIH-4108",
+     "BIH-4109",
+     "BIH-4110",
+     "BIH-4113"
+    ],
+    "related": [
+     "BIH-0837",
+     "BIH-0838",
+     "BIH-0839"
+    ]
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "scripts/bulk/triage.py: eligible groups only in ACC čl. 12, 19 and REG čl. 13; each kind of institution or programme has one rule, so there is no second value for a finite search. Kinds of institution, founder, cycle and outcome read by hand.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "The numbers are periods (ACC čl. 10, 22, 27; HEL čl. 49, 78), member counts, ECTS and a guarantee, each in one rule of the rulebook, and a share computed from grades (ACC čl. 24, 28, 29). Periods and share compared by hand: BIH-4104 to 4106 and BIH-4112. Not searched by the tool.",
+    "whole_act": true
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa"
+    ],
+    "provisions": [
+     "ACC čl. 1–39"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Conditions and references read against the definitions. ACC čl. 22 st. 7 has no case under čl. 2 tač. d.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4111"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Every condition and reference read; the wrong references (REG čl. 8 st. 3, 25 st. 1) leave the rules their cases.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Each duty read with its time and what it needs. Closest: entry in the e-register within 30 days while the Ministry has 12 months to set it up (REG čl. 27, 28), which supposes a register. Duties that cannot be met together are under semantic. Proof of accredited programmes at founding (HEL čl. 45, REG čl. 8) is BIH-0844, already certified.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "68 definitions with HEL, five circles: in the rulebooks only ACC 'akreditacija', which names itself, harmless. Repeated terms have the same words or are two routes to one title (TIT čl. 2).",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa corpus/canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa corpus/canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama corpus/canton-sarajevo/zakon-o-visokom-obrazovanju"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa"
+    ],
+    "provisions": [
+     "ACC čl. 1–39"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "The matters of čl. 1 read against the rules. Exactly half of the criteria met, half partly: no outcome.",
+    "whole_act": true,
+    "findings": [
+     "BIH-4112"
+    ],
+    "related": [
+     "BIH-0339"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "The matters of čl. 1 of each act read against its rules. Titles of specialist and professional studies are left to the statutes (HEL čl. 91).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32",
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Transitional and final articles and meta.json read: ACC čl. 35, REG čl. 30, TIT čl. 14 (čl. 4–7 from 1. 10. 2024), HEL čl. 174. No two regimes at once. ACC after 21/25 (29. 5. 2025) was not searched, since its text is unavailable.",
+    "whole_act": true
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-akreditaciji-visokoskolskih-ustanova-i-studijskih-programa",
+     "canton-sarajevo/pravilnik-o-postupku-osnivanja-i-utvrdjivanja-uslova-za-upis-u-registar-akreditovanih-visokoskolskih-ustanova-i-studijskih-programa"
+    ],
+    "provisions": [
+     "ACC čl. 1–39",
+     "REG čl. 1–32"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "Composition rules of the commissions (ACC čl. 12, 19; REG čl. 10, 13, 16) mix numbers, sources of members and an odd total, not floors on shares of one whole. Not searched by the tool; counted by hand, each can be met. The excluded person of REG čl. 10 is BIH-4107.",
+    "whole_act": true
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-sarajevo/pravilnik-o-stjecanju-i-koristenju-akademskih-titula-strucnih-i-naucnih-umjetnickih-zvanja-na-visokoskolskim-ustanovama"
+    ],
+    "provisions": [
+     "TIT čl. 1–15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3481-ks-higher-rulebooks.md"
+    ],
+    "note": "No composition rule and no shares of one whole.",
+    "whole_act": true
+   }
+  ]
+ }
+}
