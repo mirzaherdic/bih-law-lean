@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3278 · Extracted the norms of the Posavina Canton laws on social protection (491), families with children (133) and veterans' supplementary rights (139); every paragraph and list item covered. Candidate search: MH-3279.
 - 2027-01-02 · MH-3280 · Norms of the two Tuzla Canton laws: social protection (345 norms, 124 articles) and supplementary rights of veterans (206 norms, 68 articles), every paragraph and list item read; leads in the notes, search MH-3281
 - 2027-01-02 · MH-3277 · Ingested 26 Posavina Canton bylaws on families with children (5), veterans (5) and social protection (16), seven with later acts applied (29 edits); no lint entry; the sale of flats (1/10) left out as a one-off, no bylaw on assessment exists in 7/04; follow-ups MH-3600, MH-3601 (norms), MH-3602 (candidates) filed
 - 2027-01-02 · MH-3263 · Ingested the eight bylaws of the Employment Institute of Brčko District (164 articles and twelve forms), transcribed from scans and compared with the Cyrillic copies (none found for the contributions decision); one printing slip entered by the linter; notes say what the texts show on whether the three made under the repealed law still apply; filed the extraction (MH-3598) and the candidate search (MH-3599)

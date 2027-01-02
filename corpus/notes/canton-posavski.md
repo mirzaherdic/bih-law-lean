@@ -241,7 +241,14 @@ Acts: `canton-posavski/zakon-o-pruzanju-besplatne-pravne-pomoci` (6/20; 142 norm
 
 ## Social protection, families with children, veterans (MH-3046)
 
-Acts: `canton-posavski/zakon-o-socijalnoj-zastiti`, `canton-posavski/zakon-o-zastiti-obitelji-s-djecom`, `canton-posavski/zakon-o-dopunskim-pravima-branitelja-u-zupaniji-posavskoj`. No norms yet (MH-3278).
+Acts: `canton-posavski/zakon-o-socijalnoj-zastiti`, `canton-posavski/zakon-o-zastiti-obitelji-s-djecom`, `canton-posavski/zakon-o-dopunskim-pravima-branitelja-u-zupaniji-posavskoj`. Norms: MH-3278 (491, 133 and 139; every paragraph and list item is covered).
+
+How the norms read the texts (MH-3278; conventions: `corpus/conventions/social-protection.md`):
+
+- lists printed '1.', with dashes, or as čl. 4 and 7 of the veterans' law have their norms on the paragraph; `tač.` is used where the act prints 'a)' (and '(1)' to '(3)' in čl. 69 of the social protection law);
+- veterans' law: paragraphs printed '1)' are `st. P`; an article whose only paragraph is '1)' is cited without `st.`, čl. 19 st. (1) with it;
+- a reference wrong as printed stays in `refs` beside the article meant, and a condition says so (social protection law čl. 99, 139, 153, 154, 171; veterans' law čl. 22 st. 4, 25 st. 6, 34 st. 1);
+- čl. 164 of the social protection law prints the fine '30/00 do 300/00 KM', read as 30 to 300 KM.
 
 Readings of the amending laws: `meta.json`, `notes`. Leads for MH-3279, seen while reading, **not findings**:
 
@@ -249,6 +256,7 @@ Readings of the amending laws: `meta.json`, `notes`. Leads for MH-3279, seen whi
   - čl. 18 st. (3): support is never below 100% of the base, while st. (1) makes it a difference and čl. 16 st. (2) gives 80% or 90% for some members;
   - čl. 23 and 24: who counts as able to support themselves, and the exceptions;
   - references: čl. 99 st. (1) cites čl. 91 for the care of čl. 92; čl. 139 st. (1) cites čl. 129 and 130 where the professional staff are in čl. 128 and 129; čl. 154 st. (1) cites an approval under čl. 169, a transitional article; čl. 171 cites the deleted čl. 20 (LINT-00514);
+  - čl. 153 st. (3) cites the inspector's decision 'of čl. 151', which is the appeal; the decision is in čl. 150 (seen in MH-3278);
   - čl. 95 st. (3): an 'appeal' to a court against the Ministry's decision, against the law on administrative disputes;
   - čl. 47 st. (2) bars the disability benefit in placement only for the persons of čl. 56 (children and young adults);
   - čl. 157 to 160: damages, limitation and who sues.
