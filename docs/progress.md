@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3325 · Norms of the FBiH law on patients' rights (40/10: 333 norms, 83 articles) and the rulebook on consent forms (95/13: 50 norms, 9 articles and both forms) extracted, no unread unit; leads for MH-3327 in corpus/notes/fbih--health.md
 - 2027-01-02 · MH-3301 · Extracted the norms of the Kanton 10 social protection law (5/98 with 6/23; 597 norms), the instruction on applying it (42) and the decision on the base of the maintenance aid (5); every paragraph and item linked
 - 2027-01-02 · MH-3363 · Norms of the RS law on health documentation and records (57/22): all 58 articles, 211 norms, every paragraph and list item covered; leads for the search MH-3364 in corpus/notes/rs--health.md
 - 2027-01-02 · MH-3275 · Norms of the Una-Sana Canton social protection law (317) and law on supplementary rights of veterans (291), every paragraph and list item read; conventions and notes. Candidate search: MH-3276.

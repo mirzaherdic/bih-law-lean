@@ -263,6 +263,27 @@ Act: `fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (29/05). All 74 art
   - Čl. 67 st. 2 and čl. 68 st. 2 order a ban on the activity; Zakon o prekršajima čl. 32 st. 3 lets the court impose one, from three months to one year.
   - Čl. 50 st. 2 and čl. 61 give tasks to ministries of Bosnia and Herzegovina, čl. 55 and 56 sanitary supervision at the border to federal inspectors.
 
+## Law on patients' rights and rulebook on the consent forms (MH-3325)
+
+Acts: `fbih/zakon-o-pravima-obavezama-i-odgovornostima-pacijenata` (40/10), `fbih/pravilnik-o-obrascu-saglasnosti-odnosno-pristanka-pacijenta-na-predlozenu-medicinsku-mjeru` (95/13)
+
+- **All 83 and 9 articles and both forms extracted** by `scripts/corpus/fbih_patients_rights_norms.py` (rerun it after a rebuild). The law's paragraphs are cited by position; dashes are "(item k) …" on their paragraph, or on the item
+  in čl. 9 st. 4 a) to c).
+- **Addressees.** Those of MH-125. 'Nadležni zdravstveni radnik' is `health worker (doctor responsible for the treatment; …)`, as čl. 10 st. 1 defines it. Also `heirs of the patient`, `Commission for patients' complaints` and the three
+  health councils. A passive provision has a condition saying that it names no body.
+- **Forms.** `Prilog 1` (consent) and `Prilog 2` (refusal): one norm each for the head, the opening confirmation, the initials, the statements, the choice on receiving the notice, the instruction to sign and each printed confirmation.
+- **References as printed.** Čl. 25 st. 2 excepts 'slučajevi predviđeni u članu 36.', which is on the heirs' access; the giving of data without consent is in čl. 35.
+- **Leads, not findings** (search: MH-3327).
+  - Čl. 53 st. 1: an institution may not deny further treatment to a patient who breaks čl. 51 or 52. Čl. 60 st. 1: the responsible health worker may cancel further care, except emergencies, to a patient who breaks, among others, čl. 51 and 52.
+  - Consent of a child of 15: čl. 22 st. 5 lets the child consent alone outside invasive procedures, operations and termination of pregnancy; čl. 22 st. 1 and rulebook čl. 2 st. 2 and the forms name the representative for every minor.
+  - Čl. 19 st. 1 has no right to refuse a life-saving measure; čl. 17 st. 4 allows a measure against the patient's will only in cases set by law. Rulebook čl. 3 and Prilog 2 do not name the limits of čl. 19 st. 1.
+  - Čl. 29 st. 2 takes the heirs from the law of inheritance, st. 3 gives an exclusive order of its own, which has no heirs beyond parents and adoptive parents.
+  - Čl. 21 st. 1: three dashes, the first two with no conjunction: cumulative or alternative?
+  - Fines: čl. 76 st. 3 leaves out items 1, 9, 14 and 17 for private practice; čl. 77 item 3 excuses a measure without consent where its absence endangers life and health, wider than čl. 20; čl. 78 leaves out čl. 49 and 54 to 56.
+  - Secrecy: čl. 28 st. 4 (release by consent or under the procedure laws) against the records law 37/12 čl. 63 st. 5, and čl. 35 against the data protection law 12/25.
+  - Mental disorders: 37/01 čl. 8 st. 1 asks for written consent to every medical procedure, čl. 18 st. 1 here lets it be oral (čl. 22 st. 3 applies 37/01 accordingly).
+  - The notice of rulebook čl. 6 leaves out the discharge letter of čl. 11 item 10 of the law.
+
 ## Laws on doctors and on nursing and midwifery (MH-3326)
 
 Acts: `fbih/zakon-o-lijecnistvu` (56/13, 69 articles, 198 norms), `fbih/zakon-o-sestrinstvu-i-primaljstvu` (43/13, 53 articles, 163 norms)
