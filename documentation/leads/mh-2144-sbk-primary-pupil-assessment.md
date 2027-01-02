@@ -68,3 +68,9 @@ No schedule was written: no two provisions of the rulebook set an outcome by the
 
 The power (OS čl. 43 st. 4) is from 2001, the Ministry objection (OS čl. 47 st. 5) from 31. 12. 2004, both before the rulebook. PO čl. 14 st. 3 applies to pupils who started school from
 2016/2017 on. All pairs are in force together today.
+
+## Outcome of MH-3030
+
+| Finding | Result |
+|---|---|
+| BIH-3107 | Proved once, stays a candidate for the same reason as BIH-3098 (the proviso of čl. 10 st. 1) |

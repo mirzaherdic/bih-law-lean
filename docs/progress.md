@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3030 · Formalized BIH-3098, 3099, 3100 and 3107 (Srednjobosanski kanton, pupil assessment): four conflicts proved once, all stay candidates with the open reading named; blind cross-check filed as MH-3698.
 - 2027-01-02 · MH-3031 · Srednjobosanski kanton, assessment of primary school pupils: BIH-3102 (numerical vs descriptive grade), 3103 (no number for some pupils with difficulties) and 3104 (objection to a descriptive grade) proved once; BIH-3105 (conduct grade) and 3106 (governing board and councils) rejected with a theorem.
 - 2027-01-02 · MH-2913 · Searched the RS laws on pardon, amnesty, the register of sexual offenders against children and witness protection, and against the criminal code, procedure, execution and juvenile laws and the Constitution: 11 candidates (BIH-4185 to 4195), two schedules; certify MH-3672, MH-3673, MH-3674.
 - 2027-01-02 · MH-3507 · Extracted the norms of the Srednjobosanski kanton standards of primary schools (8/05, 136) and secondary schools (15/02, 151), every paragraph covered; leads on hours, class sizes and references; candidate search filed as MH-3646

@@ -56,3 +56,10 @@ Read on 2026-12-26, all of `corpus/`:
 ## Dates
 
 One version of the rulebook, later than the power in 15/12 (in force 15. 12. 2012). The pairs have a common period from its entry into force in 2013.
+
+## Outcome of MH-3030
+
+| Finding | Result |
+|---|---|
+| BIH-3098 | Proved once, stays a candidate: the proviso of čl. 19 st. 1 as a condition (genuine) or as an exception (čl. 15 st. 1 prevails) |
+| BIH-3099, 3100 | Proved once, stay candidates: whether 15/12 čl. 1 st. (2) takes the matter of čl. 78 and čl. 70 st. 2 away from the school's rules |
