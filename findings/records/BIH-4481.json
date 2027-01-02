@@ -70,7 +70,7 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Who: the centre for social work and two mothers of three children, each with custody by decision of a court, each living with the children in the canton for over three years, the father elsewhere. One is divorced, the other was never married. Čl. 15 st. 4 frees only the divorced one from the conditions about the other parent, so the other is refused. Čl. 30 st. 5 shows that the law knows single mothers where it wants to free them. The same difference returns in čl. 17 st. 3. The state law binds cantonal bodies and names social benefits. Open: whether marital or family status is a ground ('svaka druga okolnost') and whether the difference is justified; čl. 5 item g) lets family laws favour marriage, which hardly covers favouring the divorced over the unmarried. Doubt: čl. 15 st. 4 may be extended by analogy, and 'roditelji' may mean only those who exercise care; then nothing collides. A widowed parent is in a similar position, but there 'roditelji' can more easily be read as the living one. Text: the cantonal law of 22/22 with 14/23 and 2/25 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "explanation": "Who: the centre for social work and two mothers of three children, each with custody by decision of a court, each living with the children in the canton for over three years, the father elsewhere. One is divorced, the other was never married. Čl. 15 st. 4 frees only the divorced one from the conditions about the other parent, so the other is refused. Čl. 30 st. 5 shows that the law knows single mothers where it wants to free them. The same difference returns in čl. 17 st. 3. The state law binds cantonal bodies and names social benefits. Open: whether marital or family status is a ground ('svaka druga okolnost') and whether the difference is justified; čl. 5 item g) lets family laws favour marriage, which hardly covers favouring the divorced over the unmarried. Doubt: čl. 15 st. 4 may be extended by analogy, and 'roditelji' may mean only those who exercise care; then nothing collides. A widowed parent is in a similar position, but there 'roditelji' can more easily be read as the living one. Text: the cantonal law of 22/22 with 14/23 and 2/25 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md). Proved once in MH-3792 (BihLaw.Findings.Bih4481.conflict : GenuineConflict), only if the court finds that never having been married is a ground of čl. 2 of the state law and that the difference is neither justified nor proportionate under čl. 5 (open terms). Čl. 2 does not name marital or family status, but its list ends with 'svaka druga okolnost'; if it is no ground, nothing collides (no_collision_if_no_ground). The two parents are alike: a court decides with whom a child lives whenever the parents do not live together, married before or not (FBiH Porodični zakon čl. 142 st. 1, 2). How the doubts were weighed. (1) 'Roditelji' in čl. 15 st. 1 are both parents: st. 4 frees the divorced parent from the conditions on the other, which would be needless if they bound the caring parent alone. An inference; if only the caring parent counted, or st. 4 were extended by analogy, nothing would collide (no_collision_if_caring_parent_only). (2) The law orders a refusal: the right is had 'pod uvjetima … utvrđenim ovim Zakonom' (čl. 10 st. 2) and a centre that lets a person use a right that does not belong to them is fined (čl. 50 st. 1 b). If it only gave rights, granting both would honour both laws (no_collision_if_only_a_right). (3) Čl. 5 item g is given its widest reach in the second open term. Where the other parent meets the conditions too, both have the supplement (no_collision_if_other_parent_qualifies). A claimant who has lived in the canton for less than three years (čl. 15 st. 2) is left out. Priority: two legal orders; čl. 24 st. 1 of the state law puts it first only in proceedings under that law, and the decision on the supplement is none.",
   "found_in": "MH-3311",
   "found_at": "2027-01-02",
   "open_terms": [
@@ -79,6 +79,22 @@
       "article": "Zakon o zabrani diskriminacije čl. 5",
       "decided_by": "the court in the suit of čl. 12",
       "why": "the law gives no measure of what is objective and reasonable"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list"
+    },
+    {
+      "term": "svaka druga okolnost koja ima za svrhu ili posljedicu da bilo kojem licu onemogući ili ugrožava priznavanje, uživanje ili ostvarivanje na ravnopravnoj osnovi, prava i sloboda",
+      "article": "Zakon o zabrani diskriminacije čl. 2 st. 1",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the list of grounds is open and does not name marital or family status"
     }
-  ]
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4481",
+    "theorem": "BihLaw.Findings.Bih4481.conflict"
+  }
 }

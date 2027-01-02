@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3792 · BIH-4474, 4475, 4476 and 4481 proved once in Lean (Zapadnohercegovački kanton: families law against the FBiH labour and families laws and the state discrimination law); the readings not taken are proved as controls
 - 2027-01-02 · MH-3943 · Cross-check certifies BIH-4233 to BIH-4236 (prison house rules of Sarajevo and Zenica against the FBiH law on the execution of sanctions)
 - 2027-01-02 · MH-3940 · Cross-check: BIH-4189 and BIH-4190 certified (RS register of sexual offenders against the European Convention čl. 8 and Protocol 4 čl. 2); BIH-4191 (pardons the RS law excludes) proved twice, left a candidate because no clause decides what Ustav RS čl. 80 gives the President
 - 2027-01-02 · MH-3942 · Cross-check: BIH-4228, 4229, 4230, 4231 and 4232 certified (house rules of the prison in Sarajevo against the FBiH law on the execution of sanctions: annual rest, its pay, letters to family in prison, control of official letters); both formalizations prove each conflict
