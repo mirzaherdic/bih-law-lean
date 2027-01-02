@@ -70,3 +70,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 - The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882): a list of report forms is one norm on its paragraph whose `action` names every form (item, code, subject), with a `covered` record; the forms on exchange operations,
   payments and tariffs (čl. 6) have a norm each. Each reporting rhythm is its own norm, with `reports_per_year_min` and the deadline; `deadline_hour_of_day` is a clock time, `deadline_date` without a year a day of every year. It adds the
   addressee `bank branch in the FBiH (organisational unit of a bank seated in RS)`. An `applies_from` taken from a 'finansijski datum' is the date of the first report, not the day it is due.
+
+- The Banking Agency's acts on customers (FBiH, MH-3416) keep each act's own word for the same bodies: `provider of financial services (pružalac usluge: banking system entity)`, `… (davalac usluge: …)` in the ombudsman's rules, `… (davalac finansijskih usluga: bank,
+  microcredit organisation, leasing company)`, `bank or microcredit organisation (banka i MKO)`, `creditor (povjerilac: …)`; `client (klijent)` is any client, `client (korisnik: natural person using financial services)` only a natural person. They add `user or guarantor (korisnik, žirant)`,
+  `parties to mediation (strane u postupku posredovanja)`, `ombudsman's office (Ured ombudsmena)`, `candidate for ombudsman`. Keys: `deadline_working_days`; `notice_days_min` for a notice given so many days before a change applies; `deadline_days_max` for an extended deadline in total;
+  `decimal_places`. A paragraph that sets a deadline for the body to ask and another for the person to answer has two norms.

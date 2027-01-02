@@ -131,6 +131,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Administrative fees law (MH-1395) | `notes/fbih.md` |
 | Zakon o materijalnoj podršci porodicama s djecom (MH-1537) | `notes/fbih.md` |
 | Zakon o slobodi pristupa informacijama u FBiH (MH-2331) | `notes/fbih.md` |
+| Complaints, the ombudsman, guarantors, interest and customers' information (MH-3416) | `notes/fbih--banking.md` |
 | Zakon o zaštiti od požara i vatrogastvu (MH-1716) | `notes/fbih--civil-protection.md` |
 | Zakon o privrednim društvima FBiH: norms (MH-2573) | `notes/fbih--companies.md` |
 | Zakon o registraciji poslovnih subjekata u FBiH: norms (MH-81) | `notes/fbih--companies.md` |

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3416 · Extracted 444 norms from eight acts of the FBiH Banking Agency on complaints, the ombudsman, guarantors, interest, banking secrecy and customers' information; no unit unread. Search: MH-3418.
 - 2027-01-02 · MH-3399 · ingested 17 health insurance bylaws of Bosansko-podrinjski kanton: medical devices 6/21 with 6/22 and 5/24, sick pay, ambulance, travel, refunds, treatment elsewhere, rehabilitation, contributions, five decisions for Q1 2027; site-only acts have no gazette number; follow-ups MH-3619 (norms), MH-3620 (search), MH-3621 (rest of the survey)
 - 2027-01-02 · MH-3407 · Norms of the state law on restricting disposal of assets 31/26 (311), the restrictive measures law 25/06 (73, each with the limits of 31/26 čl. 41) and the decision 18/24 (136); every paragraph and item linked
 - 2027-01-02 · MH-3400 · Ingested eight Tuzla health insurance acts: co-payment decision 10/23 with its price list, premium refund 11/23 and 15/23, devices decree 11/22 with three amendments, the list of devices for 2026, sick pay rulebook 7/22 with three amendments, lowest-pay decision 10/22 and control instruction 17/17; corrected the MH-3105 survey. Follow-ups: MH-3622 (norms) and the candidate search blocked by it.

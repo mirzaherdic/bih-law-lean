@@ -8,6 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--constitution.md`: the Constitution of the Federation and the High Representative's decisions on it.
 `corpus/notes/fbih--state-aid.md`: the decrees on state aid under the state law.
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
+`corpus/notes/fbih--banking.md`: the Banking Agency's acts on complaints, the ombudsman, guarantors, interest and customers' information.
 `corpus/notes/fbih--obligations.md`: the law on obligations (contracts, damage, securities), defamation, the securities market.
 `corpus/notes/fbih--criminal-procedure.md`: criminal procedure, children and juveniles in it.
 `corpus/notes/fbih--criminal-law.md`: criminal code, execution of sanctions, misdemeanours.
