@@ -24,6 +24,8 @@
 | BIH-4409 | Instruction čl. 2 st. 1 c vs KSS čl. 19 st. 1 | 240 KM vs difference from income | MH-3756 |
 | BIH-4410 | Instruction čl. 4 st. 1 d vs KSS čl. 136 st. 4, 5 | 92.40 KM vs 89.60 KM | MH-3756 |
 
+MH-3756 proved BIH-4402, 4403, 4406, 4409 and 4410 once; each rests on a reading, with the other one proved as a control (the findings' explanations).
+
 ## 3. Compared and dropped: KSV
 
 - **Other floors** (čl. 47 st. 2, 55 st. 4): beside 'u skladu sa raspoloživim sredstvima', so the amount gives way.
