@@ -149218,9 +149218,13 @@
         "quote": "Izuzetno, federalni vodni inspektor za slučajeve iz tač. 1., 3., 4., 7. i 10. stav 2. ovog člana može donijeti usmeno rješenje i narediti njegovo izvršenje bez odlaganja, s tim što je dužan donijeti pisano rješenje najkasnije u roku od osam dana od dana donošenja usmenog rješenja."
       }
     ],
-    "explanation": "Who: the federal water inspector (a cantonal one by čl. 198 st. 3). Witness: a leaking tank stands above a spring used for drinking water; nothing has reached the water yet, and no sample can show anything. Čl. 188 st. 2 tač. 4 has the inspector decide and order execution at once; čl. 64 st. 4 lets measures for a breach of the water protection rules be taken only on the results of a laboratory analysis, which do not exist and would take days. The leak breaches a rule on water protection (čl. 61 st. 1: the polluter must act at once). Čl. 193 st. 1, which has the inspector act as soon as they learn of an accident, points the same way as čl. 188. Doubts: (1) čl. 188 as the special rule for urgent cases may prevail over čl. 64 (main objection); against it, čl. 64 says 'samo' and names no exception, and it is narrower in another way (only water protection), so the conditions cross; (2) čl. 64 st. 4 may mean only breaches of limit values, for which an analysis makes sense, but its words cover the supervision of all provisions on water protection; (3) measures against a danger may not be measures 'zbog povrede'.",
+    "explanation": "Who: the federal water inspector (a cantonal one by čl. 198 st. 3). Witness: a tank of fuel leaks above a spring used for drinking water, its owner does nothing, and nothing has reached the water yet. Čl. 188 st. 2 tač. 4 has the inspector decide and order execution at once; st. 3 lets the decision be oral first. Čl. 64 st. 4 lets measures for a breach of the water protection rules be taken only on the results of a laboratory analysis, which do not exist and would take days. The owner's inaction breaches such a rule (čl. 61 st. 1: whoever caused the danger must act at once). Čl. 193 st. 1, which has the inspector act as soon as they learn of an accident, points the same way as čl. 188. Formalized and proved once in MH-1975 (BihLaw.Findings.Bih2741.conflict, GenuineConflict). Priority: one act, no clause; čl. 188 also covers dangers without a breach, čl. 64 also breaches without urgency, so the conditions cross, also when only tač. 4 is compared (conflict_point_4_alone). Doubts: (1) main objection: čl. 188 may be meant as the rule for urgent cases, before which čl. 64 gives way; then nothing collides (not_genuine_if_urgency_excepted); against it, čl. 64 says 'samo' and names no exception, and čl. 188 does not mention čl. 64; (2) čl. 64 st. 4 may mean only breaches of limit values, for which an analysis makes sense (no_collision_if_limit_values), but its words cover the supervision of all provisions on water protection; (3) measures against a danger may not be measures 'zbog povrede'; the witness is therefore a case with a breach. With the results in hand nothing collides (no_collision_with_results). Text: 70/06; no amendment was found.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2741",
+      "theorem": "BihLaw.Findings.Bih2741.conflict"
+    }
   },
   {
     "id": "BIH-2742",
@@ -149267,16 +149271,20 @@
         "quote": "Odluka sadrži naročito: granice zona sanitarne zaštite, sanitarne i druge uvjete u pojedinim zonama i druge mjere zaštite, zabrane i ograničenja"
       }
     ],
-    "explanation": "Who: the body that fixes the zones. Witness: a spring lies in one municipality, its recharge area in two cantons. By čl. 68 st. 1 the administration of the municipality of the spring sets the zones and the protective measures; by st. 4 the Government of the Federation adopts the decision, and čl. 66 st. 4 puts the borders of the zones and the measures into that decision. Two bodies are given one task, and a municipal body would bind land outside its area. The same holds inside one municipality (st. 2: the council, not the administration). Doubts: (1) st. 1 may mean the preparatory, expert setting of the zones, which the decision of st. 2 to 5 then adopts (main objection); st. 1 has no word such as 'predlaže', which the act uses elsewhere (čl. 70 st. 1); (2) st. 2 to 5 may be special and leave st. 1 without a case of its own.",
+    "explanation": "Who: the body that fixes the zones. Witness: a spring lies in one municipality, its zones reach into two cantons. By čl. 68 st. 1 the administration of the municipality of the spring sets the zones and the protective measures; by st. 4 the Government of the Federation adopts the decision, and čl. 66 st. 4 puts the borders of the zones and the measures into that decision. Čl. 67 also speaks of zones 'utvrđene odlukom o zaštiti izvorišta', the verb of čl. 68 st. 1. Two bodies are given one task, and a municipal body would bind land outside its area. The same holds inside one municipality (st. 2: the council, not the administration). Formalized and proved once in MH-1975 (BihLaw.Findings.Bih2742.conflict, GenuineConflict). It rests on a reading: st. 2 to 5 are compared as one rule that divides the decision by the extent of the zones and, like st. 1, covers every spring; springs shared with a neighbouring state (st. 6, which names no body) are left out on both sides. Doubts: (1) main objection: st. 1 may mean the preparatory, expert setting of the zones, which the decision then adopts; then nothing collides (no_collision_if_preparatory); st. 1 has no word such as 'predlaže' or 'na prijedlog', which the act uses elsewhere (čl. 70 st. 1, čl. 68 st. 4, čl. 71 st. 3); (2) compared one paragraph at a time, each of st. 2 to 5 is the narrower rule and prevails over st. 1 (settled_st4_alone, settled_paragraph); together they then leave st. 1 no spring at all (st1_left_without_a_case). No words decide between these readings. Text: 70/06; no amendment was found.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2742",
+      "theorem": "BihLaw.Findings.Bih2742.conflict"
+    }
   },
   {
     "id": "BIH-2743",
     "title": "Water permit not used for two years with a justified reason: it stays in force (FBiH Zakon o vodama čl. 118 st. 1 tač. 3) vs the water act is taken away for good (čl. 137 tač. 5)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149309,14 +149317,15 @@
     ],
     "explanation": "Who: the body that issued the permit and its holder. Witness: a small hydropower plant with a permit for 15 years stands still for 26 months because a flood destroyed the intake and the repair waits for a building permit. The reason is justified, so the permit does not end under čl. 118; čl. 137 tač. 5 has the same body withdraw it for good, with no regard to the reason. A water permit is a water act (čl. 107 st. 1). Reading: čl. 118 names non-use without a justified reason, so it leaves the right to one who has such a reason. Doubts: (1) that is an argument a contrario; čl. 118 on the end by law and čl. 137 on withdrawal may stand side by side (main objection), but then the words 'bez opravdanih razloga' have no effect, because the permit is always lost after two years; (2) čl. 118 is about permits only and may be the special rule against čl. 137 on all water acts, which would settle it for the holder.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Čl. 118 st. 1 tač. 3 gives no right to keep an unused permit, so nothing collides; proved in Lean (MH-1975): BihLaw.Findings.Bih2743.not_genuine. Čl. 118 says when a permit ends by itself, not that it lasts otherwise: čl. 129 st. 3, 131 st. 4 and 137 tač. 1 to 4 and 6 end it on grounds čl. 118 does not name. With a good reason čl. 118 is silent and čl. 137 tač. 5 alone governs (only_withdrawal_governs). This is an inference from the act's words, no clause. The words 'bez opravdanih razloga' keep an effect: čl. 135 st. 1 lets a water act be taken away only from a legal person, so a natural person with a good reason keeps the permit (reason_counts_for_natural_person). Read a contrario as a right to keep the permit, čl. 118 would collide (collide_a_contrario), but compared among legal persons it is the narrower rule and prevails (settled_a_contrario_legal_persons); only with natural persons counted in would the conflict be genuine (control: conflict_a_contrario)."
   },
   {
     "id": "BIH-2744",
     "title": "Water permit for a lasting activity: the act sets a time for ending the activity of at most five years (FBiH Zakon o vodama čl. 108 tač. 5) vs a permit for up to 15 years (čl. 117 st. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -149349,7 +149358,8 @@
     ],
     "explanation": "Who: the body that issues a water permit. Witness: a waterworks gets a permit to abstract water for 15 years. Čl. 117 allows it and čl. 129 st. 2 reckons with permits of more than five years. Čl. 108 has every water act, the permit included (čl. 107 st. 1), carry the time by which its activity ends, at most five years; the activity of this permit is the abstraction itself (čl. 116 st. 1: use of water, working regime, discharge). Doubts: (1) 'završetak aktivnosti' may mean the works, which fits the consents that come before building, not the permit that comes after it; čl. 108 does not draw the line, but tač. 3 ('vremensko važenje akta') beside tač. 5 suggests that the validity of the act is another time (main objection); (2) čl. 117 is the special rule for the permit.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No genuine conflict on either reading of čl. 108 tač. 5, proved in Lean (MH-1975). Tač. 3 names the validity of the act ('vremensko važenje akta') and tač. 5 another time, so a permit for 15 years can carry a time of at most five years for ending what is to be ended: BihLaw.Findings.Bih2744.not_genuine. If the activity is the lasting use itself, so that tač. 5 limits the permit, it does collide (collide_if_activity_is_use), but čl. 117 st. 1 is on the water permit alone and čl. 108 on all three water acts (čl. 107 st. 1): lex specialis within the act settles it for čl. 117 (settled_if_activity_is_use, not_genuine_if_activity_is_use). Čl. 108 tač. 5 keeps the two consents, and čl. 129 st. 2 reckons with permits of more than five years."
   },
   {
     "id": "BIH-2745",
@@ -149455,7 +149465,7 @@
     "title": "Planting trees and shrubs in the flood channel: forbidden outright (FBiH Zakon o vodama čl. 96 st. 1 tač. 1) vs forbidden only without the written consent of the water authority (čl. 96 st. 2 tač. 1)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -149479,7 +149489,8 @@
     ],
     "explanation": "Who: the owner of land in the flood channel. Witness: a farmer plants poplars there with the written consent of the water authority. St. 2 tač. 1 forbids planting only without the consent, so allows it with one; st. 1 tač. 1 forbids it outright. The fines differ too: 5,000 to 50,000 KM for a company under čl. 204 st. 1 tač. 12, 2,000 to 20,000 KM under čl. 205 st. 1 tač. 14. Doubts: (1) st. 1 tač. 1 ends 'ako ovim Zakonom nije drugačije određeno', and st. 2 may be such another rule, which settles it (main objection); after 'kao i postavljati rampe' the clause can also be read as limiting only the ramps; (2) st. 1 tač. 1 may concern the channel only along an embankment. If the clause covers the whole item, reject.",
     "found_in": "MH-1640",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Settled by an express clause, proved in Lean (MH-1975): BihLaw.Findings.Bih2747.settled, not_genuine. Čl. 96 st. 1 tač. 1 ends 'ako ovim Zakonom nije drugačije određeno', and st. 2 tač. 1, which forbids planting in the flood area only without the written consent, is such another rule. Two inferences: the proviso covers the whole item and not only the ramps (it closes one list, and the act has no other provision on putting up ramps to which it could refer), and st. 2 allows planting with the consent, since its words 'bez pisane saglasnosti' would otherwise have no effect for planting. Even without the proviso the rule with the consent is the narrower one on planting and prevails (settled_by_specialis_for_planting). Only with the proviso confined to the ramps and st. 2 compared together with the felling it also covers would the conflict be genuine (control: conflict_if_ramps_only_and_whole)."
   },
   {
     "id": "BIH-2748",

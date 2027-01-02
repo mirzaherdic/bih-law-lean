@@ -3,7 +3,7 @@
   "title": "Water permit for a lasting activity: the act sets a time for ending the activity of at most five years (FBiH Zakon o vodama čl. 108 tač. 5) vs a permit for up to 15 years (čl. 117 st. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the body that issues a water permit. Witness: a waterworks gets a permit to abstract water for 15 years. Čl. 117 allows it and čl. 129 st. 2 reckons with permits of more than five years. Čl. 108 has every water act, the permit included (čl. 107 st. 1), carry the time by which its activity ends, at most five years; the activity of this permit is the abstraction itself (čl. 116 st. 1: use of water, working regime, discharge). Doubts: (1) 'završetak aktivnosti' may mean the works, which fits the consents that come before building, not the permit that comes after it; čl. 108 does not draw the line, but tač. 3 ('vremensko važenje akta') beside tač. 5 suggests that the validity of the act is another time (main objection); (2) čl. 117 is the special rule for the permit.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No genuine conflict on either reading of čl. 108 tač. 5, proved in Lean (MH-1975). Tač. 3 names the validity of the act ('vremensko važenje akta') and tač. 5 another time, so a permit for 15 years can carry a time of at most five years for ending what is to be ended: BihLaw.Findings.Bih2744.not_genuine. If the activity is the lasting use itself, so that tač. 5 limits the permit, it does collide (collide_if_activity_is_use), but čl. 117 st. 1 is on the water permit alone and čl. 108 on all three water acts (čl. 107 st. 1): lex specialis within the act settles it for čl. 117 (settled_if_activity_is_use, not_genuine_if_activity_is_use). Čl. 108 tač. 5 keeps the two consents, and čl. 129 st. 2 reckons with permits of more than five years."
 }

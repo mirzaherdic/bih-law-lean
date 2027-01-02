@@ -3,7 +3,7 @@
   "title": "Planting trees and shrubs in the flood channel: forbidden outright (FBiH Zakon o vodama čl. 96 st. 1 tač. 1) vs forbidden only without the written consent of the water authority (čl. 96 st. 2 tač. 1)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Who: the owner of land in the flood channel. Witness: a farmer plants poplars there with the written consent of the water authority. St. 2 tač. 1 forbids planting only without the consent, so allows it with one; st. 1 tač. 1 forbids it outright. The fines differ too: 5,000 to 50,000 KM for a company under čl. 204 st. 1 tač. 12, 2,000 to 20,000 KM under čl. 205 st. 1 tač. 14. Doubts: (1) st. 1 tač. 1 ends 'ako ovim Zakonom nije drugačije određeno', and st. 2 may be such another rule, which settles it (main objection); after 'kao i postavljati rampe' the clause can also be read as limiting only the ramps; (2) st. 1 tač. 1 may concern the channel only along an embankment. If the clause covers the whole item, reject.",
   "found_in": "MH-1640",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Settled by an express clause, proved in Lean (MH-1975): BihLaw.Findings.Bih2747.settled, not_genuine. Čl. 96 st. 1 tač. 1 ends 'ako ovim Zakonom nije drugačije određeno', and st. 2 tač. 1, which forbids planting in the flood area only without the written consent, is such another rule. Two inferences: the proviso covers the whole item and not only the ramps (it closes one list, and the act has no other provision on putting up ramps to which it could refer), and st. 2 allows planting with the consent, since its words 'bez pisane saglasnosti' would otherwise have no effect for planting. Even without the proviso the rule with the consent is the narrower one on planting and prevails (settled_by_specialis_for_planting). Only with the proviso confined to the ramps and st. 2 compared together with the felling it also covers would the conflict be genuine (control: conflict_if_ramps_only_and_whole)."
 }
