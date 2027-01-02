@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4117",
+  "status": "candidate",
+  "found_in": "MH-3509",
+  "found_at": "2027-01-02",
+  "title": "Weekly hours of the timetabler in a secondary school in Kanton 10 with exactly 25 classes and more than two programmes: 3 hours ('od 17 do 25') vs 4 hours ('od 25 do 30') in the same table (Pravilnik o normi rada 7/06 čl. 8)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Pravilnik o normi rada nastavnika i drugih djelatnika u srednjoškolskoj ustanovi",
+      "gazette": "Narodne novine Hercegbosanske županije 7/06",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2006/NN_07_2006.pdf",
+      "quote": "od 17 do 25 razredna odjela | 3 sat"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Pravilnik o normi rada nastavnika i drugih djelatnika u srednjoškolskoj ustanovi",
+      "gazette": "Narodne novine Hercegbosanske županije 7/06",
+      "article": "čl. 8 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2006/NN_07_2006.pdf",
+      "quote": "od 25 do 30 razrednih odjela | 4 sat"
+    }
+  ],
+  "explanation": "Two rows of one table share the number 25: an institution with more than two programmes and exactly 25 classes must count 3 hours a week for the timetabler under the one and 4 under the other. Both rows stand in one paragraph, neither is later and the conditions cross, so no priority rule decides. Doubts: a slip for '26' is likely, since the other bands do not overlap ('do 16', 'od 17', 'iznad 30'), and it can be asked whether the plain sense corrects it; the hours may be read as a norm that the school may exceed, in which case 4 hours would honour both rows."
+}

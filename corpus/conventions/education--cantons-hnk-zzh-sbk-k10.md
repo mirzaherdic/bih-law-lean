@@ -310,6 +310,13 @@ Part of `corpus/conventions/education.md`, which names the other parts; moved he
   value keys: `count_per_half_year` / `_min`, `count_per_day_max`, `count_per_week` / `_max`, `count_consecutive`, `lessons_per_year` / `_above`,
   `lessons_per_week_min` / `_max`, `minutes_max` / `_above`, `written_tests_per_half_year_min`, `oral_tests_per_half_year_min`, `deadline_weeks`,
   `deadline_days_before`, `deadline_teaching_days_before`, `deadline_months_before`, `grades_completed`, `grade_min` / `_max`.
+- The Kanton 10 bylaws on school standards, workload and class size (MH-3509: 9/02, 12/03, 7/06 (two), 5/21 (two); text in
+  `scripts/corpus/hbz_school_standards_norms.txt`) use the MH-229 addressees and the MH-3182 rules for tables. A class size and a teacher's weekly norm are an
+  `obligation`; 'treba', 'valja' stand as a condition. A table of weekly hours is one norm with every task in `action`; where the printed total is not the sum,
+  `hours_per_week_sum_of_rows` beside `hours_per_week_total`. Where 9/02 and 5/21 give different numbers, each norm has a condition naming the other.
+  Addressees added: `teacher (eMatica coordinator; …)`, `(timetabler; satničar)`, `school (head of a branch school; …)`, `(head of practical teaching; …)`, `educator
+  (pupils' residence; odgajatelj)`. Value keys: `grades_count`, `pupils_min` / `_max` / `_above`, `pupils_with_difficulties`, `hours_per_week_teaching`, `_preparation`,
+  `area_m2_per_employee`, `land_m2_per_pupil_min`, `per_classes`, `per_pupils`, `lessons_per_week_increase`.
 - The research law of Zapadnohercegovački kanton and its rulebooks on the register and on the classification of sciences (MH-3496; 7/98, 22/15, 14/17) use the MH-827
   research addressees with `ministry (Ministarstvo prosvjete, znanosti, kulture i športa Županije Zapadnohercegovačke)` in the law and the MH-211 name in the rulebooks.
   'Područje' is area, 'polje' field, 'grana' branch. Register: `research organisation (znanstvena organizacija)`, `applicant for entry in the Register (…)`, `expert commission (stručno

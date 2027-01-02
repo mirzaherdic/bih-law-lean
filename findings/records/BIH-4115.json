@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4115",
+  "status": "candidate",
+  "found_in": "MH-3509",
+  "found_at": "2027-01-02",
+  "title": "Primary school class in Kanton 10 that includes two pupils with lighter difficulties in development: 18 to 25 pupils (Government's decision on pedagogical standards 9/02 čl. 4) vs at most 17 (minister's rulebook 5/21 čl. 6)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_law",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pedagoškim standardima osnovnog školstva u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 9/02",
+      "article": "čl. 4 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2002/NN_09_2002.pdf",
+      "quote": "Razredni odjel u koji su uključeni učenici s lakšim teškoćama u razvoju ima od 18 - 25 učenika, razmjerno broju učenika s teškoćama u razvoju."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/21",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf",
+      "quote": "2 učenika u odjelu | 17 učenika"
+    }
+  ],
+  "explanation": "A regular class with two pupils with lighter difficulties has 18 to 25 pupils under the decision and at most 17 under the table of the rulebook: no number honours both. With one such pupil the rulebook allows 19, so 18 or 19 pupils honour both and nothing collides; and where one of the pupils has a teaching assistant the number is not reduced (čl. 6 st. 2), so the case is a class without an assistant. Priority is the main doubt: both acts are bylaws and neither was issued under the other, so the later rulebook of 2021 would prevail as lex posterior if it could displace the decision. That is unclear, because the law leaves the pedagogical standard, the number of pupils in a class included, to a decision of the Government (Zakon o osnovnom školstvu čl. 8, 17), and the rulebook was issued by the minister; it does not mention the decision, and no act that repeals or amends the decision was found (2002 to 2025; some issues of the gazette could not be searched). Further doubts: the decision speaks of 'lakše teškoće', the rulebook of all pupils with difficulties but only of exactly two, so whether the earlier rule is the special one (then lex specialis and lex posterior point opposite ways) or the conditions cross depends on what is compared; the decision was written for the eight-year school of the law 4/98."
+}

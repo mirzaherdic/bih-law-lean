@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3509 · Norms of six Kanton 10 bylaws on school standards, workload and class size (395 norms, every unit covered); five candidates from the leads (BIH-4114 to 4118), the other leads dismissed with reasons; search MH-3648
 - 2027-01-02 · MH-3414 · Extracted the norms of the RS Banking Agency's twelve decisions on bank restructuring: 504 norms, every paragraph and list item read
 - 2027-01-02 · MH-2847 · Brass knuckles in a street fight in five cantonal public order laws: BIH-2894, 2895, 2912, 2961, 2966 proved once on one reading; they stay candidates, since no words say which item governs such a fight. Cross-check MH-3658; penalty bands split into their own method file
 - 2027-01-02 · MH-2832 · Brčko criminal code against the penal provisions and bars of the other Brčko laws: a misdemeanour beside an offence is settled by the Zakon o prekršajima čl. 61; two bars on convicted persons older than the code are candidates (BIH-4119, 4120; certify MH-3657).

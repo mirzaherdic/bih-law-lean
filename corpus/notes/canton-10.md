@@ -56,6 +56,9 @@ Acts: `canton-10/odluka-o-pedagoskim-standardima-osnovnog-skolstva`,
   (14 to 28), which does not mention the decision. The primary school law čl. 8 leaves the standard to the Government.
 - Tables are given row by row, cells divided by ' | '. Three tables of the primary rulebook 7/06 print
   40 hours where their rows give 39 (čl. 10, pedagogue), 45 (čl. 11, speech therapist) and 37 (čl. 13, secretary); read on the page.
+- **Norms (MH-3509).** Čl. 10, 12 and 13 of the primary rulebook 7/06 and čl. 15 to 17 of the secondary one title their tables "1.", "2.", …, which
+  `check_norms.py` reads as paragraph numbers: a paragraph that its position does not reach is cited on the article, with "paragraph N of the article,
+  counted by position" as a condition. Every norm of 12/03 has the condition that its force is open. What came of the leads: `documentation/leads/mh-3509-k10-school-standards.md`.
 
 ## Qualifications of school staff (MH-3510)
 

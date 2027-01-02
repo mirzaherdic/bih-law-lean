@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1199** · Rejected: **877**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1204** · Rejected: **877**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -42493,6 +42493,47 @@ Candidate only, not formalized. Found in MH-3481. Addressees: the higher educati
 - **Canton Sarajevo**, Zakon o visokom obrazovanju, čl. 88 tač. c (Službene novine Kantona Sarajevo 36/22, 28/25) [source](https://mon.ks.gov.ba/sites/mon.ks.gov.ba/files/2024-01/Zakon%20o%20visokom%20obrazovanju%202022..pdf)
   > integrisani studij koji vodi do stručnog zvanja magistra ili ekvivalenta odnosno stručnog zvanja doktora ili ekvivalenta
 
+### BIH-4114 · Combined class of two grades in a primary school in Kanton 10: at least 16 and at most 24 pupils (Government's decision on pedagogical standards 9/02 čl. 4) vs at most 14 (minister's rulebook 5/21 čl. 4 and 5)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+A primary school that combines two grades in one class must, under the decision, have at least 16 pupils in it, and under the rulebook at most 14: no number of pupils honours both. The rulebook says so twice, for the five-grade branch schools that work in combinations (čl. 4) and for grades VI to IX (čl. 5). 'Može imati najmanje … a najviše' is read as setting limits, not as a mere permission. Priority is the main doubt: both acts are bylaws and neither was issued under the other, so the later rulebook of 2021 would prevail as lex posterior if it could displace the decision. That is unclear, because the law leaves the pedagogical standard, the number of pupils in a class included, to a decision of the Government (Zakon o osnovnom školstvu čl. 8, 17), and the rulebook was issued by the minister; it does not mention the decision, and no act that repeals or amends the decision was found (2002 to 2025; some issues of the gazette could not be searched). Further doubts: čl. 4 of the rulebook covers only combinations in five-grade branch schools, so it is also the narrower rule there, which points to the rulebook as well; the decision was written for the eight-year school of the law 4/98, and it can be asked whether it still governs the nine-year school of the law 12/04.
+
+- **Canton 10**, Odluka o pedagoškim standardima osnovnog školstva u Hercegbosanskoj županiji, čl. 4 st. 2 (Narodne novine Hercegbosanske županije 9/02) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2002/NN_09_2002.pdf)
+  > Kombinirani razredni odjel od dva razreda može imati najmanje 16 učenika, a najviše 24 učenika.
+- **Canton 10**, Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi, čl. 4 st. 1 (Narodne novine Hercegbosanske županije 5/21) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf)
+  > - kombinacija od dva odjela s najviše 14 učenika.
+- **Canton 10**, Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi, čl. 5 st. 2 (Narodne novine Hercegbosanske županije 5/21) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf)
+  > Kombinirani odjel - dva razreda predmetne nastave može imati najviše 14učenika
+
+### BIH-4115 · Primary school class in Kanton 10 that includes two pupils with lighter difficulties in development: 18 to 25 pupils (Government's decision on pedagogical standards 9/02 čl. 4) vs at most 17 (minister's rulebook 5/21 čl. 6)
+
+Severity: medium · Kind: duty conflict · Scope: law vs law
+
+A regular class with two pupils with lighter difficulties has 18 to 25 pupils under the decision and at most 17 under the table of the rulebook: no number honours both. With one such pupil the rulebook allows 19, so 18 or 19 pupils honour both and nothing collides; and where one of the pupils has a teaching assistant the number is not reduced (čl. 6 st. 2), so the case is a class without an assistant. Priority is the main doubt: both acts are bylaws and neither was issued under the other, so the later rulebook of 2021 would prevail as lex posterior if it could displace the decision. That is unclear, because the law leaves the pedagogical standard, the number of pupils in a class included, to a decision of the Government (Zakon o osnovnom školstvu čl. 8, 17), and the rulebook was issued by the minister; it does not mention the decision, and no act that repeals or amends the decision was found (2002 to 2025; some issues of the gazette could not be searched). Further doubts: the decision speaks of 'lakše teškoće', the rulebook of all pupils with difficulties but only of exactly two, so whether the earlier rule is the special one (then lex specialis and lex posterior point opposite ways) or the conditions cross depends on what is compared; the decision was written for the eight-year school of the law 4/98.
+
+- **Canton 10**, Odluka o pedagoškim standardima osnovnog školstva u Hercegbosanskoj županiji, čl. 4 st. 3 (Narodne novine Hercegbosanske županije 9/02) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2002/NN_09_2002.pdf)
+  > Razredni odjel u koji su uključeni učenici s lakšim teškoćama u razvoju ima od 18 - 25 učenika, razmjerno broju učenika s teškoćama u razvoju.
+- **Canton 10**, Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi, čl. 6 st. 2 (Narodne novine Hercegbosanske županije 5/21) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf)
+  > 2 učenika u odjelu | 17 učenika
+
+### BIH-4116 · Number of pupils in a class and group of primary schools in Kanton 10: a matter of the pedagogical standard the Government adopts by decision (Zakon o osnovnom školstvu čl. 8, 17) vs laid down by a rulebook of the minister (5/21 čl. 1, 3)
+
+Severity: medium · Kind: competence · Scope: law vs bylaw
+
+The law lists the number of pupils in a class and group among the matters of the pedagogical standards and norms, and has the Government adopt the decision on the standard on the Ministry's proposal; the minister regulated the same matter in a rulebook of the Ministry's own. Doubts: (1) čl. 8 st. 1 speaks of the decision on the 'Pedagoški standard', st. 2 and čl. 17 of 'Pedagoški standardi i normativi'; the 'normativi' may be thought a separate act whose author the law does not name; (2) the rulebook relies on čl. 17 st. 2 of the law, but the corpus text of čl. 17 has one paragraph and names no one who issues the rules; (3) for secondary schools the law gives the norms to the Ministry (Zakon o srednjem školstvu čl. 103 st. 2), which shows that the legislator names the Ministry where it means it, but may also be read as the general idea. The workload rulebook 7/06, issued by the minister under čl. 70, regulates the 'nastavna i radna norma' of the same item f) and raises the same question.
+
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 8 st. 1 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Odluku o Pedagoškom standardu donosi Vlada Kantona na prijedlog Ministarstva znanosti, prosvjete, kulture i športa.
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 8 st. 2 tač. f (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > normativi o uvjetima rada (broj učenika u razredu i obrazovnoj skupini u nastavnim i izvannastavnim aktivnostima)
+- **Canton 10**, Zakon o osnovnom školstvu, čl. 17 (Narodne novine Hercegbosanske županije 12/04, 12/08) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-znanosti-prosvjete-kulture-i-sporta/2021/Zakon%20o%20osnovnom%20%C5%A1kolstvu.pdf)
+  > Broj učenika 1 razrednih odjela u osnovnoj školi utvrđuje se Pedagoškim standardima i normativima
+- **Canton 10**, Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi, čl. 1 (Narodne novine Hercegbosanske županije 5/21) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf)
+  > Ovim Pravilnikom utvrđuje se broj učenika u redovitom i kombiniranom razrednom odjelu, te odgojno-obrazovnoj skupini u osnovnoj školi.
+- **Canton 10**, Pravilnik o broju učenika u razrednom odjelu u osnovnoj školi, čl. 3 st. 1 (Narodne novine Hercegbosanske županije 5/21) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/05/Narodne-novine-broj-5.pdf)
+  > Razredni odjel ima od 14 do 28 učenika.
+
 ### BIH-4119 · Convicted person as independent provider of social care in Brčko District: barred without a limit of time and after any sentence (Zakon o socijalnoj zaštiti čl. 84) vs no legal consequence after a fine or suspended sentence, and none beyond ten years after the punishment (Krivični zakon čl. 117 st. 2, 119 st. 2, 121 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: law vs law
@@ -48627,6 +48668,41 @@ Candidate only, not formalized. Found in MH-3481. The definition and čl. 22 st.
   > "recenzija studijskih programa" predstavlja instrument vanjskog vrednovanja studijskih programa koji se provodi samo za pojedinačne studijske programe u sklopu akreditacije visokoškolske ustanove, kao postupak koji prethodi posjeti Komisije stručnjaka;
 - **Canton Sarajevo**, Pravilnik o akreditaciji visokoškolskih ustanova i studijskih programa, čl. 22 st. 1 (Službene novine Kantona Sarajevo 48/23) [source](https://sdo.ius.edu.ba/sites/default/files/docs/doc_1.pdf)
   > Recenzija studijskih programa se provodi samo za pojedinačne studijske programe u sklopu akreditacije visokoškolske ustanove, kao postupak koji prethodi posjeti Komisije.
+
+### BIH-4117 · Weekly hours of the timetabler in a secondary school in Kanton 10 with exactly 25 classes and more than two programmes: 3 hours ('od 17 do 25') vs 4 hours ('od 25 do 30') in the same table (Pravilnik o normi rada 7/06 čl. 8)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Two rows of one table share the number 25: an institution with more than two programmes and exactly 25 classes must count 3 hours a week for the timetabler under the one and 4 under the other. Both rows stand in one paragraph, neither is later and the conditions cross, so no priority rule decides. Doubts: a slip for '26' is likely, since the other bands do not overlap ('do 16', 'od 17', 'iznad 30'), and it can be asked whether the plain sense corrects it; the hours may be read as a norm that the school may exceed, in which case 4 hours would honour both rows.
+
+- **Canton 10**, Pravilnik o normi rada nastavnika i drugih djelatnika u srednjoškolskoj ustanovi, čl. 8 st. 3 (Narodne novine Hercegbosanske županije 7/06) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2006/NN_07_2006.pdf)
+  > od 17 do 25 razredna odjela | 3 sat
+- **Canton 10**, Pravilnik o normi rada nastavnika i drugih djelatnika u srednjoškolskoj ustanovi, čl. 8 st. 3 (Narodne novine Hercegbosanske županije 7/06) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2006/NN_07_2006.pdf)
+  > od 25 do 30 razrednih odjela | 4 sat
+
+### BIH-4118 · Speech therapist in a primary school in Kanton 10: the tasks set for the 40-hour working week add up to 45 hours (Pravilnik o normi neposrednog odgojno-obrazovnog rada 7/06 čl. 11)
+
+Severity: low · Kind: impossible duty · Scope: intra act
+
+The article has the speech therapist do the listed tasks, each with its number of hours, 'u okviru 40-satnoga radnoga tjedna', and prints the total as 40; the rows give 45 (read on the gazette page). Doubts: one row is probably misprinted (1 for 6 hours of didactic material would give 40), but nothing in the act says which; the hours may be read as an orientation that the school adapts, since čl. 10 st. 1 sets the norm by the size and needs of the school so that each employee reaches the hours set by law. The tables of the pedagogue (čl. 10, 39 hours) and the secretary (čl. 13, 37 hours) also print 40, but they fall short of the week, so they can be met and are not recorded.
+
+- Duty: Pravilnik o normi neposrednog odgojno-obrazovnog rada po nastavnim predmetima i načinu utvrđivanja broja izvršitelja na odgojno-obrazovnim poslovima u osnovnoj školi, čl. 11 st. 1
+- Situation in its scope: a speech therapist employed full time in a primary school, in any ordinary working week
+- Why it cannot be met: the therapist is to do nine tasks with fixed hours within a week of 40 hours, and the hours of the nine rows are 1 + 30 + 1 + 1 + 6 + 2 + 1,5 + 1 + 1,5 = 45
+
+- **Canton 10**, Pravilnik o normi neposrednog odgojno-obrazovnog rada po nastavnim predmetima i načinu utvrđivanja broja izvršitelja na odgojno-obrazovnim poslovima u osnovnoj školi, čl. 11 st. 1 (Narodne novine Hercegbosanske županije 7/06, 1/24) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/2006/NN_07_2006.pdf)
+  > Logoped u okviru 40 - satnoga radnoga tjedna obavlja sljedeće radne zadaće:
+Radni zadaci | Broj sati
+Logopedska dijagnostika | 1
+Logopedske vježbe | 30
+Priprema tehničkih sredstava | 1
+Priprema jezičnog materijala | 1
+Priprema didaktičkog materijala | 6
+Logopedska dokumentacija | 2
+Stručno usavršavanje | 1,5
+Sudjelovanje u radu stručnih tijela | 1
+Rad s roditeljima | 1,5
+UKUPNO: | 40
 
 ## Rejected candidates
 
