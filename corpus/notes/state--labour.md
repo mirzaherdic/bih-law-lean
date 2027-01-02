@@ -16,6 +16,16 @@ Part of `corpus/notes/state.md`, which names the other parts.
 - **State special laws on public employment** (civil service, police, indirect taxation) are silent on the dismissal of a pregnant woman and send to čl. 34 of the labour law of the institutions, a ban by reason
   (MH-1995). Against the Charter this is no finding: BIH-3316 to 3320, rejected in MH-2364.
 
+## Social security agreement with Slovenia and its implementing agreement (MH-3219)
+
+- Acts: `state/sporazum-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-slovenije` (171 norms) and `state/administrativni-dogovor-o-provodjenju-sporazuma-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-slovenije` (49), with the addressees of the BiH–FRY agreement (MH-438). References to the main agreement in the implementing one are written `Sporazum čl. N`.
+- **Čl. 5 st. 3 and 4** carry a condition: text of the amending agreement of 2010, applied provisionally from 15 June 2011. Wording of 2007: `meta.json`.
+- **Benefit and service**: 'davanje' is a cash benefit only (čl. 1 st. 1 item 13); health care is 'usluga' (item 14). The BiH–FRY agreement uses 'davanje' for both.
+- **Read as printed**, with a condition or note in the norm: čl. 9 st. 4 'oni' (read as the employed persons); čl. 12 st. 3 'u mjestu boravka' for a person who resides in the other state; čl. 23, third sentence, 'U tom slučaju', which follows the sentence on the exception but makes sense only for the rule.
+- **Deadlines for refunds** (implementing agreement čl. 16): three months in general (unless the liaison bodies agree otherwise), two months for undisputed costs. Read as general rule and special rule, not as two deadlines for one case.
+- The implementing agreement names no liaison body for pension insurance in the Brčko District (čl. 2).
+- The dates 7 October 1991 (čl. 36, 37) and 8 October 1991 (čl. 34 st. 5, 35 st. 2, 36 st. 3, 37 st. 1) are the agreement's own; the BiH–FRY agreement uses 6 March 1992.
+
 ## Social security agreement with Croatia and its administrative agreement (MH-3217)
 
 `corpus/state/ugovor-o-socijalnom-osiguranju-izmedju-bosne-i-hercegovine-i-republike-hrvatske` (the Ugovor) and

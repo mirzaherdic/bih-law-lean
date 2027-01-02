@@ -71,6 +71,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o Sudu BiH (MH-2317) | `notes/state--judiciary.md` |
 | Pravila Ustavnog suda BiH (MH-2317) | `notes/state--judiciary.md` |
 | Treaties on maternity protection at work (MH-1970) | `notes/state--labour.md` |
+| Social security agreement with Slovenia and its implementing agreement (MH-3219) | `notes/state--labour.md` |
 | Social security agreement with Croatia and its administrative agreement (MH-3217) | `notes/state--labour.md` |
 | Zakon o plaćama i naknadama u institucijama BiH (MH-1859) | `notes/state--pay.md` |
 | Bylaws of the Council of Ministers on pay in the institutions of BiH (MH-1879) | `notes/state--pay.md` |
