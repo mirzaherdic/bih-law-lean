@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2197 · BIH-3184, 3185, 3186, 3187 and 3192 (rules of procedure of the High Judicial and Prosecutorial Council against the law on the Council) proved once; cross-check filed
 - 2027-01-02 · MH-2273 · Cross-check: BIH-2440 (USK police supplement for special working conditions, rulebook 30% vs law 35%) proved by a second, blind module and certified
 - 2027-01-02 · MH-3572 · Extracted the norms of eight Zeničko-dobojski kanton rulebooks on school staff (discipline 3/20, professional examination 7/24, directors 10/21, supervision and assessment 20/24): 824 norms, coverage complete; the candidate search is filed as MH-3909.
 - 2027-01-02 · MH-3565 · Extracted 489 norms of three Unsko-sanski kanton rulebooks on school staff: promotion in preschools and primary schools (193) and in secondary schools (194), professional exam (102); every paragraph and item read. Leads in documentation/leads/mh-3565-usk-staff-promotion-exam.md; search MH-3870.

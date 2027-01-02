@@ -21,6 +21,8 @@ A special bylaw does not settle a clash with a law (`docs/method/formalizing.md`
 | BIH-3192 | permission_conflict | Immunity lifted by the Council (PV čl. 116) vs immunity without exception (ZV čl. 87 st. 1) |
 | BIH-3193 | duty_conflict | Lost capacity: medical documents (ZV čl. 88 st. 1 tač. f) vs a final decision of another body (PV čl. 117 st. 2) |
 
+BIH-3184 to 3187 and 3192 are proved once (MH-2197), each with the reading that would remove the collision as a control.
+
 ## The leads of the notes, čl. 1–67
 
 | Lead | Outcome | Reason |
