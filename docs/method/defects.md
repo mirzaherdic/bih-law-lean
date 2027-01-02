@@ -145,7 +145,7 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     be decided); such a candidate stays a candidate. Reject a candidate with a theorem where you can:
     `¬ DefinitionUnsatisfiable D` (`not_unsatisfiable_of_satisfied`, a meaning that satisfies them) or
     `¬ DefinitionIndeterminate D` (`not_indeterminate_of_determined`).
-  - **'… organizirana u skladu s ovim zakonom' in a glossary, beside a full definition in another article** ('javna priredba', three cantons; MH-2852, BIH-3346 to 3348, rejected): first look whether the law uses the term for
+  - **'… organizirana u skladu s ovim zakonom' in a glossary, beside a full definition in another article** ('javna priredba', five cantons; MH-2852, MH-3666, BIH-3346 to 3348, 4164, 4165, rejected): first look whether the law uses the term for
     what breaks its rules (a ban, a fine for holding it without a notice) and adds the compliance where it means it ('koja se održava u skladu s odredbama ovog Zakona'). Then the words name what the law governs and set no condition
     (BIH-0419 read 'u skladu sa odredbama ovog Zakona' so too). An inference: prove the condition as a control.
   - **A term defined in the glossary and again, for fewer persons, at the head of its own article** ('poklon', Una-Sana law on officials' property; MH-3535, BIH-4016, rejected): look whether the next paragraphs give rules on the

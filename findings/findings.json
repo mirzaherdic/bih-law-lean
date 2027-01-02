@@ -230012,7 +230012,7 @@
     "title": "'Javna priredba' in the Unsko-sanski law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 5 st. 1)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -230055,14 +230055,19 @@
       "failure": "unsatisfiable",
       "why": "A concert for profit that needs security measures and is held without a report is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
       "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4164",
+      "theorem": "BihLaw.Findings.Bih4164.governed_satisfiable"
+    },
+    "rejected_reason": "Proved in Lean (MH-3666): BihLaw.Findings.Bih4164.governed_satisfiable (and governed_determined). On the candidate's reading, 'u skladu sa ovim Zakonom' a condition of the term, the definitions have no meaning (condition_unsatisfiable: a concert for profit held without a report). But the law does not use the words as a condition. It calls an event held against its rules a 'javna priredba' wherever it deals with one: an event not reported in time is banned (čl. 9 st. 1 tač. a), and whoever 'održi javnu priredbu bez prethodno podnesene prijave' or one 'koja je rješenjem nadležnog organa zabranjena' is fined (čl. 21 st. 1 tač. a, c); with the condition in the term these rules would reach nobody (breach_empty). And where it means only events that keep to it, it says so beside the term (čl. 14 st. 2: 'ometanje ili onemogućavanje održavanja javne priredbe koja se održava u skladu sa odredbama ovog Zakona'), words that would otherwise add nothing (clause_idle). A further sign: čl. 2 tač. f defines the 'organizator' with the same words ('koje u skladu sa ovim Zakonom organizuje javnu priredbu'), and čl. 21 fines the organiser who breaks the law. So čl. 2 names the events this law governs, and čl. 5 st. 1 says which they are: one meaning. This is an inference from the law's own use of the term, no clause. The same answer as for the same words in three other cantons (BIH-3346, 3347, 3348)."
   },
   {
     "id": "BIH-4165",
     "title": "'Javna priredba' in the Zeničko-dobojski law on public events: an event organised in accordance with the law (čl. 2 tač. a) vs a gathering for income that needs security measures (čl. 4 st. 1)",
     "kind": "definition_defect",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -230105,7 +230110,12 @@
       "failure": "unsatisfiable",
       "why": "A concert for profit that needs security measures and is held without a report is a 'javna priredba' by the second definition and is not one by the first; no meaning of the term satisfies both.",
       "reading": "'Organised in accordance with this law' is read by its words: the organiser kept the duties of the law. On the loose reading, an event the law regulates, there is no defect; for the first speaks the plain meaning of the words, for the second that the fines would otherwise be empty."
-    }
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4165",
+      "theorem": "BihLaw.Findings.Bih4165.governed_satisfiable"
+    },
+    "rejected_reason": "Proved in Lean (MH-3666): BihLaw.Findings.Bih4165.governed_satisfiable (and governed_determined). On the candidate's reading, 'u skladu s ovim zakonom' a condition of the term, the definitions have no meaning (condition_unsatisfiable: a concert for profit held without a report). But the law does not use the words as a condition. It calls an event held against its rules a 'javna priredba' wherever it deals with one: an event not reported in time is banned (čl. 8 st. 1 tač. a), one not reported or banned is prevented or broken up (čl. 14 st. 1 tač. e), and whoever 'održi javnu priredbu bez prijave', 'suprotno prijavi' or 'suprotno rješenju policijske stanice o zabrani održavanja' is fined (čl. 17 st. 1 tač. a, b, c); with the condition in the term these rules would reach nobody (breach_empty). And where it means only events that keep to it, it says so beside the term (čl. 13 st. 2: 'ometanje ili onemogućavanje održavanja javne priredbe koja se održava u skladu sa odredbama ovog zakona'), words that would otherwise add nothing (clause_idle). A further sign: čl. 10 st. 1 defines the 'organizator' with the same words ('koje u skladu s ovim zakonom organizuje priredbu'), and čl. 17 fines the organiser who breaks the law. So čl. 2 names the events this law governs, and čl. 4 st. 1 says which they are: one meaning. This is an inference from the law's own use of the term, no clause. The same answer as for the same words in three other cantons (BIH-3346, 3347, 3348)."
   },
   {
     "id": "BIH-4166",
