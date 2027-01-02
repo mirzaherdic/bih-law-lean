@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3681 · RS house rules for prison sentences, benefits outside the prison: BIH-4225, 4226 and 4227 proved once (cross-check MH-4068); BIH-4224 rejected (a rule on the base, not on the time served).
 - 2027-01-02 · MH-3688 · BIH-4254, 4255, 4256 and 4257 (Kanton Sarajevo law and decree on officials' property: two gift definitions, relatives' data on the web, personal number in the log) proved once; cross-check filed
 - 2027-01-02 · MH-3697 · Cross-check certifies BIH-0871 and BIH-0873 (Kanton 10 higher education law) and BIH-0567 (Posavina preschool law)
 - 2027-01-02 · MH-3695 · Proved BIH-4269 to 4272 once (commissions of three in place of school boards, Kanton 10 and HNK, vs 40 % of each sex), as BIH-4045 and 4046; cross-check filed

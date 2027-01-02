@@ -3,7 +3,7 @@
   "title": "Prisoner who comes to prison from liberty, benefits outside the prison: the unserved rest of the sentence counts as served (RS house rules for prison sentences 58/20 čl. 56 st. 1 tač. 1) vs only after a half, a third or a quarter of the sentence has been served (RS law on the execution of sanctions čl. 142 st. 1 to 3)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: the prison director. Witness: a prisoner sentenced to four years comes from liberty, without detention before, and asks for a day outside in the first month. By the words of čl. 56 st. 1 tač. 1 the unserved rest of the sentence is counted into the time served, so every fraction is reached on the first day; by the law at least a quarter must have been served. Doubt: the item probably means that the fraction is worked out from what is left to serve after detention is taken off, a rule on the base and not on the time served. Even so it departs from the law, which takes the fraction of the sentence imposed ('pravosnažno izrečene kazne'), and detention counts into that (Krivični zakonik čl. 59 st. 1). The finding rests on the words as they stand. Čl. 56 st. 2 (no benefits in the preparatory group) is another rule and does not remove it once the prisoner has left that group. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "The claim rests on the item read word for word, which cannot be what it says. Read so, everyone who comes from liberty without detention has reached every share of čl. 142 on the first day (BihLaw.Findings.Bih4224.literal_always_reached), while čl. 56 st. 2 speaks of a prisoner who has already met the formal conditions, čl. 57 says how the length of the sentence is worked out for several sentences, and čl. 55 st. 1 has benefits approved 'у складу са Законом'. What is left is a rule on the base: the share is worked out from what remains to be served after detention is taken off. Whoever has served that share has also served the share the law asks for, as detention counts into the sentence (Krivični zakonik čl. 59 st. 1), so the house rules allow nothing too early (BihLaw.Findings.Bih4224.not_genuine). This is an inference from badly written words, no clause; on the literal reading the conflict would be genuine (conflict_if_literal). With earlier detention the base rule gives a later day than the law; that is another claim, and only if the item is also a ban before that day (conflict_if_base_is_a_ban)."
 }

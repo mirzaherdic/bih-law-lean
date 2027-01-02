@@ -34,7 +34,19 @@
       "quote": "Kriterijumi iz st. 1, 2, 3. i 4. ovog člana ne odnose se na vanredne pogodnosti, kada se odobravaju u izuzetnim slučajevima."
     }
   ],
-  "explanation": "Who: the prison director. Witness: the mother of a prisoner who has not agreed to work dies; the director wants to grant a day for the funeral. The law lists extraordinary leave among the benefits outside the prison, frees it from the conditions of čl. 142 and from the classification group (čl. 141 st. 3), and leaves it to the director; the house rules forbid every benefit outside to this prisoner. The law makes work voluntary (čl. 105 st. 1, 'koji su pristali'). Doubts: (1) čl. 140 st. 1 of the law grants benefits 'za dobro ponašanje i zalaganje na radu', so for the regular benefits the bar may only carry out the law; that is why the witness is the extraordinary one; (2) 'pogodnosti' in čl. 58 may mean the regular ones, because st. 1 speaks of merit. Čl. 59 st. 3 (a prisoner on sick leave from work may not use benefits outside) raises the same question for the same leave. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "explanation": "Who: the prison director. Witness: the mother of a prisoner who has not agreed to work dies; the director wants to grant a day for the funeral. The law lists extraordinary leave among the benefits outside the prison, frees it from the conditions of čl. 142 and from the classification group (čl. 141 st. 3), and leaves it to the director; the house rules forbid every benefit outside to this prisoner. The law makes work voluntary (čl. 105 st. 1, 'koji su pristali'). Doubts: (1) čl. 140 st. 1 of the law grants benefits 'za dobro ponašanje i zalaganje na radu', so for the regular benefits the bar may only carry out the law; that is why the witness is the extraordinary one; (2) 'pogodnosti' in čl. 58 may mean the regular ones, because st. 1 speaks of merit. Čl. 59 st. 3 (a prisoner on sick leave from work may not use benefits outside) raises the same question for the same leave. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Formalized in MH-3681 (BihLaw.Findings.Bih4225.conflict), proved once. The result rests on one open term: whether the case is exceptional is left to the director (čl. 141 st. 2). The main doubt: čl. 140 st. 1 speaks of all benefits, and čl. 142 st. 5 lifts only čl. 142 st. 1 to 4. If effort at work is a condition of the extraordinary leave too, the bar only repeats the law and nothing collides (no_collision_if_effort_required). The theorem takes čl. 140 st. 1 as the ground of the rewards, because only the leave of čl. 141 st. 1 tač. 3 is given 'isključivo kao nagrada' and tač. 4 names events in the family. On the second doubt: the law uses 'pogodnosti koje se koriste van kruga Ustanove' for the whole list of čl. 141 st. 1, the extraordinary leave included; if čl. 58 meant the regular ones only, nothing would collide (no_collision_if_regular_only). A prisoner with lasting unfitness for work (čl. 58 st. 4) and the bars of the law itself (čl. 140 st. 5 to 10, 142 st. 9, 158 st. 8, 203 st. 4, 219 st. 2) are exceptions.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4225",
+    "theorem": "BihLaw.Findings.Bih4225.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "samo u izuzetnim slučajevima",
+      "article": "čl. 141 st. 2",
+      "decided_by": "the prison director or the person the director authorises",
+      "why": "the law lists the events but does not say when a case is exceptional"
+    }
+  ]
 }

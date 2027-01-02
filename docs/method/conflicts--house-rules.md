@@ -21,3 +21,8 @@ other reading as a control.
 - **A rule on what follows from a measure** (čl. 110, BIH-4213, and BIH-4205 in MH-3677, rejected) reaches only what the law lets the measure take: granted benefits, not a right the rules also list among the benefits.
 - **A rule that itself names the limit or the figure** (all visits in an epidemic, six months of work, twenty days: čl. 57, 74, 109; BIH-4210 to 4212, proved once): the clause may cut it down or only repeat that the rules stand below the law. Prove both;
   without words that decide, the finding stays a `candidate`.
+
+## A way of counting that would empty the law
+
+'У вријеме издржане казне … урачунава се … преостали дио неиздржане казне' (RS house rules for prison sentences čl. 56; MH-3681, BIH-4224, rejected): where a bylaw's words, taken literally, leave its law's condition no case in a whole class, and
+its next provisions suppose that the condition is still checked, read them as the rule they can be (here on the base of the share) and prove the literal reading as a control. An inference. It does not reach clear words that only go beyond the law.

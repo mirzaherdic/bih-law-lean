@@ -233277,7 +233277,7 @@
     "title": "Prisoner who comes to prison from liberty, benefits outside the prison: the unserved rest of the sentence counts as served (RS house rules for prison sentences 58/20 čl. 56 st. 1 tač. 1) vs only after a half, a third or a quarter of the sentence has been served (RS law on the execution of sanctions čl. 142 st. 1 to 3)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -233328,7 +233328,8 @@
     ],
     "explanation": "Who: the prison director. Witness: a prisoner sentenced to four years comes from liberty, without detention before, and asks for a day outside in the first month. By the words of čl. 56 st. 1 tač. 1 the unserved rest of the sentence is counted into the time served, so every fraction is reached on the first day; by the law at least a quarter must have been served. Doubt: the item probably means that the fraction is worked out from what is left to serve after detention is taken off, a rule on the base and not on the time served. Even so it departs from the law, which takes the fraction of the sentence imposed ('pravosnažno izrečene kazne'), and detention counts into that (Krivični zakonik čl. 59 st. 1). The finding rests on the words as they stand. Čl. 56 st. 2 (no benefits in the preparatory group) is another rule and does not remove it once the prisoner has left that group. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "The claim rests on the item read word for word, which cannot be what it says. Read so, everyone who comes from liberty without detention has reached every share of čl. 142 on the first day (BihLaw.Findings.Bih4224.literal_always_reached), while čl. 56 st. 2 speaks of a prisoner who has already met the formal conditions, čl. 57 says how the length of the sentence is worked out for several sentences, and čl. 55 st. 1 has benefits approved 'у складу са Законом'. What is left is a rule on the base: the share is worked out from what remains to be served after detention is taken off. Whoever has served that share has also served the share the law asks for, as detention counts into the sentence (Krivični zakonik čl. 59 st. 1), so the house rules allow nothing too early (BihLaw.Findings.Bih4224.not_genuine). This is an inference from badly written words, no clause; on the literal reading the conflict would be genuine (conflict_if_literal). With earlier detention the base rule gives a later day than the law; that is another claim, and only if the item is also a ban before that day (conflict_if_base_is_a_ban)."
   },
   {
     "id": "BIH-4225",
@@ -233366,9 +233367,21 @@
         "quote": "Kriterijumi iz st. 1, 2, 3. i 4. ovog člana ne odnose se na vanredne pogodnosti, kada se odobravaju u izuzetnim slučajevima."
       }
     ],
-    "explanation": "Who: the prison director. Witness: the mother of a prisoner who has not agreed to work dies; the director wants to grant a day for the funeral. The law lists extraordinary leave among the benefits outside the prison, frees it from the conditions of čl. 142 and from the classification group (čl. 141 st. 3), and leaves it to the director; the house rules forbid every benefit outside to this prisoner. The law makes work voluntary (čl. 105 st. 1, 'koji su pristali'). Doubts: (1) čl. 140 st. 1 of the law grants benefits 'za dobro ponašanje i zalaganje na radu', so for the regular benefits the bar may only carry out the law; that is why the witness is the extraordinary one; (2) 'pogodnosti' in čl. 58 may mean the regular ones, because st. 1 speaks of merit. Čl. 59 st. 3 (a prisoner on sick leave from work may not use benefits outside) raises the same question for the same leave. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the prison director. Witness: the mother of a prisoner who has not agreed to work dies; the director wants to grant a day for the funeral. The law lists extraordinary leave among the benefits outside the prison, frees it from the conditions of čl. 142 and from the classification group (čl. 141 st. 3), and leaves it to the director; the house rules forbid every benefit outside to this prisoner. The law makes work voluntary (čl. 105 st. 1, 'koji su pristali'). Doubts: (1) čl. 140 st. 1 of the law grants benefits 'za dobro ponašanje i zalaganje na radu', so for the regular benefits the bar may only carry out the law; that is why the witness is the extraordinary one; (2) 'pogodnosti' in čl. 58 may mean the regular ones, because st. 1 speaks of merit. Čl. 59 st. 3 (a prisoner on sick leave from work may not use benefits outside) raises the same question for the same leave. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Formalized in MH-3681 (BihLaw.Findings.Bih4225.conflict), proved once. The result rests on one open term: whether the case is exceptional is left to the director (čl. 141 st. 2). The main doubt: čl. 140 st. 1 speaks of all benefits, and čl. 142 st. 5 lifts only čl. 142 st. 1 to 4. If effort at work is a condition of the extraordinary leave too, the bar only repeats the law and nothing collides (no_collision_if_effort_required). The theorem takes čl. 140 st. 1 as the ground of the rewards, because only the leave of čl. 141 st. 1 tač. 3 is given 'isključivo kao nagrada' and tač. 4 names events in the family. On the second doubt: the law uses 'pogodnosti koje se koriste van kruga Ustanove' for the whole list of čl. 141 st. 1, the extraordinary leave included; if čl. 58 meant the regular ones only, nothing would collide (no_collision_if_regular_only). A prisoner with lasting unfitness for work (čl. 58 st. 4) and the bars of the law itself (čl. 140 st. 5 to 10, 142 st. 9, 158 st. 8, 203 st. 4, 219 st. 2) are exceptions.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4225",
+      "theorem": "BihLaw.Findings.Bih4225.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "samo u izuzetnim slučajevima",
+        "article": "čl. 141 st. 2",
+        "decided_by": "the prison director or the person the director authorises",
+        "why": "the law lists the events but does not say when a case is exceptional"
+      }
+    ]
   },
   {
     "id": "BIH-4226",
@@ -233397,9 +233410,13 @@
         "quote": "Broj i intenzitet korišćenja pogodnosti van Ustanove, osim pogodnosti iz stava 1. tačka 4) ovog člana dodjeljuju se u skladu sa klasifikaciono-stimulativnom grupom u koju je klasifikovan i raspoređen zatvorenik."
       }
     ],
-    "explanation": "Who: the prison director. Witness: a prisoner of a better group is able and willing to work, but the prison has no suitable job. The house rules give this prisoner the benefits of the group below; the law gives the number and intensity of benefits by the group in which the prisoner was classified and placed. The prisoner so loses benefits for a lack that is the prison's. Doubts: (1) benefits are never owed ('mogu se odobravati'), so the director can grant none and break neither rule; the two collide once any are granted, which both paragraphs regulate ('dodjeljuju se'); (2) the rulebook on classification (59/19), which says what each group gets, is not in corpus/ and may have a rule of its own. The page prints this paragraph without a number, and in the gazette it is probably st. 3; it is cited by its words. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the prison director. Witness: a prisoner of a better group is able and willing to work, but the prison has no suitable job. The house rules give this prisoner the benefits of the group below; the law gives the number and intensity of benefits by the group in which the prisoner was classified and placed. The prisoner so loses benefits for a lack that is the prison's. Doubts: (1) benefits are never owed ('mogu se odobravati'), so the director can grant none and break neither rule; the two collide once any are granted, which both paragraphs regulate ('dodjeljuju se'); (2) the rulebook on classification (59/19), which says what each group gets, is not in corpus/ and may have a rule of its own. The page prints this paragraph without a number, and in the gazette it is probably st. 3; it is cited by its words. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Formalized in MH-3681 (BihLaw.Findings.Bih4226.conflict), proved once, for a case in which the director grants a regular benefit; if nothing is granted neither rule is broken (no_clash_if_nothing_granted). The same conflict stands if the law only lets the director give the benefits of the own group (conflict_as_power). If the group only set the most that may be given, and the law said nothing of the director's power, a lower group's benefits would keep both (no_collision_if_group_is_ceiling). The rulebook on classification (59/19) was searched for again and no text was found; whether it has a rule of its own for prisoners without work is not checked, and such a rule could remove the conflict.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4226",
+      "theorem": "BihLaw.Findings.Bih4226.conflict"
+    }
   },
   {
     "id": "BIH-4227",
@@ -233428,9 +233445,21 @@
         "quote": "dopust do šest dana u toku jedne godine koji se dodjeljuje isključivo kao nagrada za dobro vladanje i ponašanje"
       }
     ],
-    "explanation": "Who: the prison director. Witness: a prisoner has the whole six days of leave and gets one more day for the journey. The house rules allow it; the law sets six days a year as the most. The same holds for the other benefits the law counts in days (čl. 141 st. 1 tač. 4, 5, 6). Doubt: the days may be read as days at the place of stay, without the journey; the law's words are 'slobodan izlaz van kruga Ustanove' for some of them, which starts at the gate, and 'dopust' for this one, which says less. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+    "explanation": "Who: the prison director. Witness: a prisoner has the whole six days of leave and gets one more day for the journey. The house rules allow it; the law sets six days a year as the most. The same holds for the other benefits the law counts in days (čl. 141 st. 1 tač. 4, 5, 6). Doubt: the days may be read as days at the place of stay, without the journey; the law's words are 'slobodan izlaz van kruga Ustanove' for some of them, which starts at the gate, and 'dopust' for this one, which says less. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Formalized in MH-3681 (BihLaw.Findings.Bih4227.conflict), proved once. The result rests on one open term: the director decides when an extension is justified. The days are read as days away from the prison, because čl. 141 st. 1 speaks of benefits used 'van kruga Ustanove'. If they are days at the place of stay, nothing collides (no_collision_if_days_at_destination), nor if the extension is meant only within the six days, as čl. 55 st. 1 ('у складу са Законом') may suggest (no_collision_if_within_law). A leave that stays within six days together with the journey is no case of the conflict (no_collision_below_six). No words decide between the readings.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4227",
+      "theorem": "BihLaw.Findings.Bih4227.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "у оправданим случајевима",
+        "article": "čl. 59 st. 2",
+        "decided_by": "the prison director or the person the director authorises",
+        "why": "the house rules do not say when an extension is justified"
+      }
+    ]
   },
   {
     "id": "BIH-4228",

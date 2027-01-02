@@ -2,10 +2,14 @@
  "id": "BIH-4227",
  "source": {
   "title": "9661c171e20aba6c",
-  "explanation": "cf7074353c7e8c28"
+  "explanation": "b2e7b619fc1cb369",
+  "open_terms.0.decided_by": "146f859965d1ab27",
+  "open_terms.0.why": "f09574d9273d4314"
  },
  "text": {
   "title": "Dopust od šest dana odobren zatvoreniku koji živi daleko: može se produžiti za vrijeme potrebno za putovanje (kućni red RS-a za izvršenje kazne zatvora 58/20 čl. 59 st. 2) naspram najviše šest dana u godini (zakon RS-a o izvršenju sankcija čl. 141 st. 1 tač. 3)",
-  "explanation": "Ko: direktor zatvora. Primjer: zatvorenik ima svih šest dana dopusta i dobije još jedan dan za putovanje. Kućni red to dozvoljava; zakon propisuje šest dana u godini kao maksimum. Isto vrijedi i za druge pogodnosti koje zakon računa u danima (čl. 141 st. 1 tač. 4, 5, 6). Dvojba: dani se mogu tumačiti kao dani u mjestu boravka, bez putovanja; riječi zakona su za neke od njih 'slobodan izlaz van kruga Ustanove', koji počinje na kapiji, a za ovu 'dopust', što kaže manje. Prednost: kućni red je podzakonski akt donesen na osnovu ovog zakona, pa je zakon norma koju treba primijeniti (Ustav RS čl. 108 st. 2); to ne otklanja nedostatak podzakonskog akta. Tekst: kućni red za izvršenje kazne zatvora (58/20) pročitan je sa stranice zatvora u Banjoj Luci, koja prenosi tekst službenog glasila; stranica službenog glasila nije pročitana. Zakon je 63/18 s primijenjenim 55/23 i 29/26 u ovom projektu; službeni prečišćeni tekst ne postoji."
+  "explanation": "Ko: direktor zatvora. Primjer: zatvorenik ima svih šest dana dopusta i dobije još jedan dan za putovanje. Kućni red to dozvoljava; zakon određuje šest dana godišnje kao najviše. Isto vrijedi i za druge pogodnosti koje zakon računa u danima (čl. 141 st. 1 tač. 4, 5, 6). Dvojba: dani se mogu tumačiti kao dani u mjestu boravka, bez putovanja; za neke od njih zakon koristi riječi 'slobodan izlaz van kruga Ustanove', što počinje na kapiji, a za ovu riječ 'dopust', koja kazuje manje. Prednost: kućni red je podzakonski akt na osnovu ovog zakona, pa je zakon norma koju treba primijeniti (Ustav RS čl. 108 st. 2); to ne otklanja nedostatak podzakonskog akta. Tekst: kućni red za izdržavanje kazne zatvora (58/20) pročitan je sa stranice zatvora u Banjoj Luci, koja prenosi tekst iz službenog glasila; stranica službenog glasila nije pročitana. Zakon je 63/18, s tim da su 55/23 i 29/26 primijenjeni u ovom projektu; službeni prečišćeni tekst ne postoji. Formalizirano u MH-3681 (BihLaw.Findings.Bih4227.conflict), dokazan jednom. Rezultat počiva na jednom otvorenom pojmu: direktor odlučuje kada je produženje opravdano. Dani se tumače kao dani izvan zatvora, jer čl. 141 st. 1 govori o pogodnostima koje se koriste 'van kruga Ustanove'. Ako su to dani u mjestu boravka, ništa nije u sukobu (no_collision_if_days_at_destination), a nije ni ako se produženje odnosi samo na produženje unutar šest dana, kako čl. 55 st. 1 ('у складу са Законом') može ukazivati (no_collision_if_within_law). Dopust koji zajedno s putovanjem ostaje unutar šest dana nije slučaj ovog sukoba (no_collision_below_six). Nikakve riječi ne presuđuju između ovih tumačenja.",
+  "open_terms.0.decided_by": "direktor zatvora ili osoba koju direktor ovlasti",
+  "open_terms.0.why": "kućni red ne kaže kada je produženje opravdano"
  }
 }

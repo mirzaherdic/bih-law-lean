@@ -37,10 +37,10 @@ P and J are read from the site of the prison in Banja Luka, not from the gazette
 | BIH-4221 | P 32(2) / E 164(2), 137(5) | two minimums; 'najmanje do dva sata' |
 | BIH-4222 | P 27(2) / P 44(2) | is P 44 the special rule for pay |
 | BIH-4223 | P 49 / P 51 | slip in the formula |
-| BIH-4224 | P 56(1) 1) / E 142(1)–(3) | a rule on the base, badly worded |
-| BIH-4225 | P 58(3) / E 141(1) 4), 142(5) | does 'pogodnosti' cover the extraordinary leave |
-| BIH-4226 | P 58, unnumbered / E 141(3) | the rulebook on classification (59/19) |
-| BIH-4227 | P 59(2) / E 141(1) 3) | days with or without the journey |
+| BIH-4224 | P 56(1) 1) / E 142(1)–(3) | **rejected** (MH-3681): a rule on the base, badly worded. Left: with earlier detention that base gives a later day than the law, a conflict only if the item is also a ban |
+| BIH-4225 | P 58(3) / E 141(1) 4), 142(5) | proved once (MH-3681): is effort at work (E 140(1)) a condition of the extraordinary leave too |
+| BIH-4226 | P 58, unnumbered / E 141(3) | proved once (MH-3681): the rulebook on classification (59/19), searched again on the web by title and number in both scripts on 2 January 2027, no text |
+| BIH-4227 | P 59(2) / E 141(1) 3) | proved once (MH-3681): days with or without the journey |
 
 BIH-3677 was not filed again. Certification: MH-3677 (BIH-4204 to 4208), MH-3678 (4209 to 4213), MH-3679 (4214 to 4218), MH-3680 (4219 to 4223), MH-3681 (4224 to 4227).
 

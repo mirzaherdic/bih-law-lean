@@ -25,7 +25,19 @@
       "quote": "dopust do šest dana u toku jedne godine koji se dodjeljuje isključivo kao nagrada za dobro vladanje i ponašanje"
     }
   ],
-  "explanation": "Who: the prison director. Witness: a prisoner has the whole six days of leave and gets one more day for the journey. The house rules allow it; the law sets six days a year as the most. The same holds for the other benefits the law counts in days (čl. 141 st. 1 tač. 4, 5, 6). Doubt: the days may be read as days at the place of stay, without the journey; the law's words are 'slobodan izlaz van kruga Ustanove' for some of them, which starts at the gate, and 'dopust' for this one, which says less. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists.",
+  "explanation": "Who: the prison director. Witness: a prisoner has the whole six days of leave and gets one more day for the journey. The house rules allow it; the law sets six days a year as the most. The same holds for the other benefits the law counts in days (čl. 141 st. 1 tač. 4, 5, 6). Doubt: the days may be read as days at the place of stay, without the journey; the law's words are 'slobodan izlaz van kruga Ustanove' for some of them, which starts at the gate, and 'dopust' for this one, which says less. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules for prison sentences (58/20) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. The law is 63/18 with 55/23 and 29/26 applied in this project; no official consolidated text exists. Formalized in MH-3681 (BihLaw.Findings.Bih4227.conflict), proved once. The result rests on one open term: the director decides when an extension is justified. The days are read as days away from the prison, because čl. 141 st. 1 speaks of benefits used 'van kruga Ustanove'. If they are days at the place of stay, nothing collides (no_collision_if_days_at_destination), nor if the extension is meant only within the six days, as čl. 55 st. 1 ('у складу са Законом') may suggest (no_collision_if_within_law). A leave that stays within six days together with the journey is no case of the conflict (no_collision_below_six). No words decide between the readings.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4227",
+    "theorem": "BihLaw.Findings.Bih4227.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "у оправданим случајевима",
+      "article": "čl. 59 st. 2",
+      "decided_by": "the prison director or the person the director authorises",
+      "why": "the house rules do not say when an extension is justified"
+    }
+  ]
 }
