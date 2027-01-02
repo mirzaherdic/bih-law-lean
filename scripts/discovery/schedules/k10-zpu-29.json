@@ -1,0 +1,214 @@
+{
+  "act_dir": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije",
+  "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+  "jurisdiction": "canton-10",
+  "canton_name": "10",
+  "rank": "law",
+  "gazette": "Narodne novine Hercegbosanske županije 1/13",
+  "version": "the corpus text of 1/13 (no amendment found)",
+  "id": "k10-zpu-29",
+  "module": "K10Zpu29",
+  "title": "Kanton 10 law on employment mediation čl. 29 st. 1: months of unemployment benefit by completed years at work (godine na radu), from 1 year",
+  "situation": {
+    "name": "Benefit",
+    "doc": "An unemployed person with the right to the benefit, by the time spent at work before the employment ended, in completed years."
+  },
+  "measures": [
+    {
+      "field": "years",
+      "name": "vrijeme provedeno na radu",
+      "unit": "godina",
+      "evidence": {
+        "article": "čl. 29 st. 1 tač. 2",
+        "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Months",
+    "doc": "the number of months for which the benefit is paid",
+    "values": [
+      {
+        "ctor": "m3",
+        "label": "tri mjeseca"
+      },
+      {
+        "ctor": "m6",
+        "label": "šest mjeseci"
+      },
+      {
+        "ctor": "m9",
+        "label": "devet mjeseci"
+      },
+      {
+        "ctor": "m12",
+        "label": "12 mjeseci"
+      },
+      {
+        "ctor": "m15",
+        "label": "15 mjeseci"
+      },
+      {
+        "ctor": "m18",
+        "label": "18 mjeseci"
+      },
+      {
+        "ctor": "m24",
+        "label": "24 mjeseca"
+      }
+    ]
+  },
+  "domain": {
+    "when": [
+      [
+        "ge",
+        "years",
+        1
+      ]
+    ],
+    "doc": "every person with the right to the benefit and at least one completed year at work; the first point begins at eight months, which the grid does not convert, so the domain starts at one year",
+    "evidence": {
+      "article": "čl. 29 st. 1",
+      "quote": "Novčana naknada iz članka 28. ovog Zakona isplaćuje se neuposlenoj osobi:"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 29 st. 1 tač. 1",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1",
+      "when": [
+        [
+          "le",
+          "years",
+          5
+        ]
+      ],
+      "out": "m3",
+      "evidence": "1. tri mjeseca-ako je provela na radu od osam mjeseci do 5 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 2",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.2",
+      "when": [
+        [
+          "ge",
+          "years",
+          5
+        ],
+        [
+          "le",
+          "years",
+          10
+        ]
+      ],
+      "out": "m6",
+      "evidence": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 3",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.3",
+      "when": [
+        [
+          "ge",
+          "years",
+          10
+        ],
+        [
+          "le",
+          "years",
+          15
+        ]
+      ],
+      "out": "m9",
+      "evidence": "3. devet mjeseci-ako je provela na radu od 10 do 15 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 4",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.4",
+      "when": [
+        [
+          "ge",
+          "years",
+          15
+        ],
+        [
+          "le",
+          "years",
+          25
+        ]
+      ],
+      "out": "m12",
+      "evidence": "4. 12 mjeseci-ako je provela na radu od 15 do 25 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 5",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.5",
+      "when": [
+        [
+          "ge",
+          "years",
+          25
+        ],
+        [
+          "le",
+          "years",
+          30
+        ]
+      ],
+      "out": "m15",
+      "evidence": "5. 15 mjeseci-ako je provela na radu od 25 do 30 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 6",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.6",
+      "when": [
+        [
+          "ge",
+          "years",
+          30
+        ],
+        [
+          "le",
+          "years",
+          35
+        ]
+      ],
+      "out": "m18",
+      "evidence": "6. 18 mjeseci-ako je provela na radu od 30 do 35 godina"
+    },
+    {
+      "cite": "čl. 29 st. 1 tač. 7",
+      "norm": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije#cl-29-1.7",
+      "when": [
+        [
+          "gt",
+          "years",
+          35
+        ]
+      ],
+      "out": "m24",
+      "evidence": "7. 24 mjeseca-ako je provela na radu više 35 godina"
+    }
+  ],
+  "readings": [
+    "Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means.",
+    "'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading.",
+    "The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash."
+  ],
+  "outside": [
+    {
+      "article": "čl. 29 st. 1 tač. 1",
+      "quote": "od osam mjeseci",
+      "status": "unsupported",
+      "why": "the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least"
+    },
+    {
+      "article": "čl. 29 st. 2",
+      "quote": "uračunava se samo vrijeme provedeno na radu poslije isteka posljednjeg utvrđenog prava na ovu naknadu",
+      "status": "unsupported",
+      "why": "says which time counts, no condition on the measure"
+    }
+  ],
+  "known": []
+}

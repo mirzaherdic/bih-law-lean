@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4428",
+  "title": "Jobless owner of a company with no or low income in Kanton 10: not an unemployed person (K10 law on employment mediation čl. 3 tač. a) vs deemed unemployed while the income is at most 25 % of the average pay (FBiH law on employment mediation čl. 3 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13",
+      "article": "čl. 3 tač. a",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+      "quote": "a) nema registrirani obrt ili gospodarsko društvo;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 3 st. 2",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "Osobe iz stava 1. tač. a) i f) smatrat će se nezaposlenim ukoliko njihov prihod ne prelazi mjesečno 25% prosječne plaće u toku prethodne godine prema podacima Federalnog zavoda za statistiku."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 3 st. 1 tač. a",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "a) nema registrirano privredno društvo ili drugo pravno lice, odnosno ne ostvaruje dividendu po osnovu udjela u privrednom društvu ili drugom pravnom licu;"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which keeps the records and decides on the rights. Witness: a worker who has owned a dormant company for years loses the job, has no income and looks for work. The cantonal law asks that the person has no registered company, without regard to income; the federal law deems the persons of its item a) unemployed up to the income limit. Doubts: (1) federal čl. 3 st. 2 can be read as speaking only of those who draw a dividend; but item a) names the registered company first, and st. 2 refers to the whole item; (2) federal čl. 3b st. 1 d) ends the record of a person who registers a company, so the witness is one who already had it; (3) whether a canton may narrow the circle the federal law draws is a matter of shared competence. Owners of a craft business are outside: both laws leave them out.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4432",
+  "title": "Pay compensation in Kanton 10 for a father who takes the maternity leave by agreement after the 42nd day: none, as he may claim only if the mother died, left the child or is prevented (maternity decision točka II st. 3) vs every worker has the right while using the leave (K10 Zakon o radu čl. 68 st. 1, čl. 62 st. 4)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. II st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Pravo na naknadu umjesto plaće može ostvariti otac, odnosno usvojitelj djeteta u slučaju smrti majke, ako majka napusti dijete ili ako je majka iz opravdanih razloga spriječena koristiti to pravo."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 68 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "Za vrijeme korištenja porodiljnog dopusta radnik ima pravo na naknadu plaće, sukladno posebnom zakonu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o radu",
+      "gazette": "Narodne novine Hercegbosanske županije 10/22",
+      "article": "čl. 62 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf",
+      "quote": "Nakon 42 dana poslije porođaja pravo na porodiljni dopust može koristiti i radnik - otac djeteta, ako se roditelji tako sporazumiju."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 125 st. 4",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Sredstva za naknadu plaće po osnovu porodiljskog odsustva, osigurat će se u budžetu kantona i isplaćivat će se u ivisini i način koji odredi zakonodavno tijelo kantona."
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute, which decides on the claim. Witness: both parents work and live in Livno; from the third month the father takes the leave by agreement, the mother is well and back at work. The labour law gives the worker on leave the compensation; the decision names three cases for the father and his is none of them. Priority: the decision is a bylaw. The labour law refers to 'poseban zakon'; the FBiH health insurance law leaves the canton's legislature the amount and the manner of payment (čl. 125 st. 4), not the circle of persons. Doubts: (1) 'sukladno posebnom zakonu' may leave the conditions of the right to that law; the decision is no law, but no other act was found; (2) the decision's list for the father can be read as not exclusive. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

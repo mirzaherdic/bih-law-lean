@@ -35,6 +35,7 @@ Value keys and addressees: `corpus/conventions/labour.md` and `social-protection
 - **Support in the first year (5/26).** Čl. 3 st. 1 also admits a birth in the calendar year before the payment, while čl. 4 st. 1 b) asks for a birth in the year of
   payment. Čl. 6 st. 9 and 11 cite st. 7 and 8 where st. 8 and 9 are meant. Čl. 6 st. 12 excludes a formal decision (rješenje).
 - **Instruction 10/25, 2/26.** The forms are not in the corpus; `refs` name them as such.
+- **Candidates (MH-3306)**: BIH-4427 to 4450; the pairs read and not added: `documentation/leads/mh-3306-k10-unemployed-families.md`.
 
 ## Bylaws under the social protection law: training, centres, homes, fees, public call (MH-3304)
 

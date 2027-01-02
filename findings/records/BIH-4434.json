@@ -1,0 +1,54 @@
+{
+  "id": "BIH-4434",
+  "title": "Claim for pay compensation during maternity leave in Kanton 10: filed within 90 days of the birth, with a doctor's certificate for every month up to the end of the leave enclosed (maternity decision točka VI st. 3 item e, st. 5)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. VI st. 3 tač. e",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Liječničke doznake pojedinačno za svaki mjesec počevši od prvog dana korištenja porodiljnog dopusta, pa sve dok porodiljni dopust traje,"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. VI st. 5",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Za ostvarivanje prava na naknadu umjesto plaće stranka je dužna podnijeti zahtjev u roku 90 dana od dana rođenja djeteta."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. VI st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Uz zahtjev se prilaže slijedeća dokumentacija:"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. VI st. 6",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Ukoliko se zahtjev podnese po isteku 90 dana od dana rođenja djeteta, pravo se ostvaruje u razmjernom broju mjeseci od podnošenja zahtjeva pa sve dok koristi porodiljni dopust."
+    }
+  ],
+  "explanation": "Found in MH-3306. Witness: a mother who takes the whole year claims on the 80th day after the birth. The certificates for the remaining months do not exist yet, so they cannot be enclosed; waiting for them makes the claim late and costs the months before it (st. 6). Doubt: the item can be read as certificates delivered month by month after the claim, which is how the payment can work and what 'pojedinačno za svaki mjesec' suggests; the text says 'uz zahtjev se prilaže' and has no rule on later delivery.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "a mother who uses the whole year of leave and files the claim in time, within 90 days of the birth",
+    "why_impossible": "the claim must enclose a doctor's certificate for each month until the end of the leave, and the certificates for months still to come do not exist when the claim is due"
+  }
+}

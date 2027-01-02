@@ -12,15 +12,15 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 795 | 413 | 313 | 4 | 0 | 2 | 563 | 1542 |
-| finite_case | 14 | 795 | 475 | 241 | 46 | 150 | 346 | 44 | 1525 |
-| threshold_grid | 27 | 795 | 485 | 250 | 64 | 226 | 241 | 23 | 1557 |
-| dead_rule | 19 | 795 | 374 | 290 | 0 | 0 | 10 | 623 | 1478 |
-| impossible_duty | 20 | 795 | 368 | 307 | 0 | 0 | 11 | 610 | 1490 |
-| definition_defect | 17 | 0 | 1171 | 117 | 0 | 0 | 120 | 686 | 1305 |
-| gap | 20 | 795 | 377 | 389 | 0 | 0 | 19 | 511 | 1581 |
-| temporal_scope | 21 | 795 | 370 | 458 | 3 | 0 | 52 | 412 | 1644 |
-| joint_compliance | 12 | 795 | 480 | 84 | 24 | 51 | 656 | 9 | 1371 |
+| semantic | 21 | 795 | 406 | 313 | 4 | 0 | 2 | 570 | 1535 |
+| finite_case | 14 | 795 | 468 | 246 | 46 | 152 | 346 | 44 | 1523 |
+| threshold_grid | 27 | 795 | 478 | 257 | 64 | 226 | 241 | 23 | 1557 |
+| dead_rule | 19 | 795 | 367 | 290 | 0 | 0 | 10 | 630 | 1471 |
+| impossible_duty | 20 | 795 | 361 | 307 | 0 | 0 | 11 | 617 | 1483 |
+| definition_defect | 17 | 0 | 1164 | 117 | 0 | 0 | 120 | 693 | 1298 |
+| gap | 20 | 795 | 370 | 389 | 0 | 0 | 19 | 518 | 1574 |
+| temporal_scope | 21 | 795 | 363 | 465 | 3 | 0 | 52 | 412 | 1644 |
+| joint_compliance | 12 | 795 | 473 | 84 | 24 | 51 | 663 | 9 | 1364 |
 | amendment_regression | 3 | 0 | 589 | 2 | 0 | 174 | 1238 | 105 | 594 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -33,10 +33,10 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 | constitutions | 13 | 32 | 168 | 17 | 8 | 40 | 60 | 142 | 230 |
 | education | 0 | 1864 | 854 | 238 | 33 | 80 | 419 | 512 | 2956 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
-| health | 17 | 880 | 408 | 126 | 7 | 36 | 187 | 219 | 1431 |
+| health | 17 | 880 | 399 | 129 | 7 | 36 | 188 | 224 | 1425 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
 | labour | 8 | 40 | 108 | 74 | 0 | 8 | 40 | 52 | 230 |
-| other | 93 | 2896 | 2776 | 1097 | 72 | 298 | 1521 | 2187 | 6862 |
+| other | 93 | 2896 | 2722 | 1113 | 72 | 300 | 1527 | 2217 | 6824 |
 | pensions | 0 | 232 | 148 | 41 | 0 | 20 | 34 | 15 | 421 |
 | procurement | 0 | 24 | 73 | 140 | 0 | 15 | 37 | 71 | 237 |
 | property | 15 | 8 | 77 | 119 | 4 | 23 | 61 | 93 | 219 |
@@ -48,7 +48,7 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 | Legal order | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 3 | 64 | 302 | 82 | 12 | 36 | 92 | 219 | 451 |
-| canton-10 | 7 | 296 | 235 | 87 | 11 | 19 | 109 | 116 | 625 |
+| canton-10 | 7 | 296 | 172 | 106 | 11 | 21 | 116 | 151 | 581 |
 | canton-bosansko-podrinjski | 3 | 376 | 141 | 51 | 11 | 12 | 87 | 89 | 571 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
@@ -111,13 +111,19 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 | `brcko/zakon-o-zastiti-od-klevete-brcko-distrikta-bosne-i-hercegovine` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `brcko/zakon-o-zdravstvenoj-zastiti-u-brcko-distriktu-bosne-i-hercegovine` | searched | limited | unsupported | searched | searched | searched | searched | searched | unsupported | unsupported |
 | `brcko/zakon-o-zdravstvenom-osiguranju-brcko-distrikta-bosne-i-hercegovine` | searched | limited | unsupported | searched | searched | searched | searched | searched | not_applicable | searched |
+| `canton-10/naputak-o-utvrdjivanju-prava-na-obvezno-zdravstveno-osiguranje-osoba-koje-nisu-osigurane-po-drugoj-osnovi` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `canton-10/odluka-o-djecjem-doplatku` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-10/odluka-o-pedagoskim-standardima-osnovnog-skolstva` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
+| `canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | pending |
+| `canton-10/odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
+| `canton-10/odluka-o-visini-iznosa-doplatka-za-djecu` | searched | unsupported | partial | searched | searched | searched | searched | partial | not_applicable | pending |
 | `canton-10/pravilnik-o-broju-ucenika-u-razrednom-odjelu-u-osnovnoj-skoli` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-broju-ucenika-u-razrednom-odjelu-u-srednjim-skolama` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli` | partial | pending | pending | pending | partial | pending | pending | pending | pending | pending |
 | `canton-10/pravilnik-o-normi-neposrednog-odgojno-obrazovnog-rada-u-osnovnoj-skoli-12-03` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-normi-rada-nastavnika-i-drugih-djelatnika-u-srednjoskolskoj-ustanovi` | partial | pending | pending | pending | partial | pending | pending | pending | pending | not_applicable |
 | `canton-10/pravilnik-o-obrascima-nacinu-vodjenja-i-sadrzaju-evidencija-o-pruzenoj-besplatnoj-pravnoj-pomoci` | searched | partial | not_applicable | searched | searched | searched | searched | searched | not_applicable | not_applicable |
+| `canton-10/uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-10/uredba-o-osiguranju-uvjeta-i-nacina-nesmetanog-pristupa-kretanja-boravka-i-rada-osoba-smanjenih-tjelesnih-mogucnosti` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-10/uredba-o-postupku-prijema-u-radni-odnos-u-javnom-sektoru-u-hercegbosanskoj-zupaniji` | searched | partial | searched | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-10/ustav-hercegbosanske-zupanije` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | searched |
@@ -136,6 +142,7 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 | `canton-10/zakon-o-placama-i-naknadama-korisnika-proracuna-hercegbosanske-zupanije` | partial | not_applicable | limited | searched | partial | partial | searched | partial | not_applicable | pending |
 | `canton-10/zakon-o-placama-i-naknadama-policijskih-sluzbenika-kantona-10` | partial | not_applicable | limited | searched | searched | searched | partial | partial | not_applicable | pending |
 | `canton-10/zakon-o-policijskim-sluzbenicima-kantona-10` | stale | unsupported | limited | partial | partial | not_applicable | partial | partial | not_applicable | searched |
+| `canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije` | searched | partial | partial | searched | searched | searched | searched | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-predskolskom-odgoju-i-obrazovanju` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | unsupported | not_applicable |
 | `canton-10/zakon-o-prostornom-uredjenju` | searched | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | not_applicable |
 | `canton-10/zakon-o-prosvjetnoj-inspekciji` | partial | partial | partial | partial | partial | partial | partial | partial | partial | searched |
@@ -1363,6 +1370,7 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-3290.json (MH-3290)`
 - `documentation/screening/mh-3294.json (MH-3294)`
 - `documentation/screening/mh-3300.json (MH-3300)`
+- `documentation/screening/mh-3306.json (MH-3306)`
 - `documentation/screening/mh-3310.json (MH-3310)`
 - `documentation/screening/mh-3311.json (MH-3311)`
 - `documentation/screening/mh-3404.json (MH-3404)`
@@ -1478,4 +1486,4 @@ Acts: 2111 (1316 with extracted norms). Techniques: 10. Pairs: 21110.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3826.
+Findings named by `searched` entries (new or related): 3850.

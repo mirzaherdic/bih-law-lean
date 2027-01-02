@@ -26384,6 +26384,273 @@
       }
     },
     {
+      "schedule": "k10-zpu-29",
+      "pair": [
+        "čl. 29 st. 1 tač. 1",
+        "čl. 29 st. 1 tač. 2"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          5
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpu29",
+        "theorem": "BihLaw.Discovery.K10Zpu29.genuine_c29_1_1_c29_1_2"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [
+        {
+          "id": "BIH-4431",
+          "status": "candidate",
+          "kind": "duty_conflict",
+          "scope": "intra_act"
+        }
+      ],
+      "new": false,
+      "finding_draft": {
+        "title": "Kanton 10 law on employment mediation čl. 29 st. 1: čl. 29 st. 1 tač. 1 and čl. 29 st. 1 tač. 2 both apply at vrijeme provedeno na radu = 5 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 1",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "1. tri mjeseca-ako je provela na radu od osam mjeseci do 5 godina"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 2",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpu-29: at vrijeme provedeno na radu = 5 godina both čl. 29 st. 1 tač. 1 and čl. 29 st. 1 tač. 2 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means. 'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading. The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash. Not modelled: čl. 29 st. 1 tač. 1 (the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least); čl. 29 st. 2 (says which time counts, no condition on the measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-zpu-29",
+      "pair": [
+        "čl. 29 st. 1 tač. 2",
+        "čl. 29 st. 1 tač. 3"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          10
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpu29",
+        "theorem": "BihLaw.Discovery.K10Zpu29.genuine_c29_1_2_c29_1_3"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 law on employment mediation čl. 29 st. 1: čl. 29 st. 1 tač. 2 and čl. 29 st. 1 tač. 3 both apply at vrijeme provedeno na radu = 10 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 2",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "2. šest mjeseci-ako je provela na radu od 5 do 10 godina"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "3. devet mjeseci-ako je provela na radu od 10 do 15 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpu-29: at vrijeme provedeno na radu = 10 godina both čl. 29 st. 1 tač. 2 and čl. 29 st. 1 tač. 3 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means. 'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading. The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash. Not modelled: čl. 29 st. 1 tač. 1 (the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least); čl. 29 st. 2 (says which time counts, no condition on the measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-zpu-29",
+      "pair": [
+        "čl. 29 st. 1 tač. 3",
+        "čl. 29 st. 1 tač. 4"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpu29",
+        "theorem": "BihLaw.Discovery.K10Zpu29.genuine_c29_1_3_c29_1_4"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 law on employment mediation čl. 29 st. 1: čl. 29 st. 1 tač. 3 and čl. 29 st. 1 tač. 4 both apply at vrijeme provedeno na radu = 15 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 3",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "3. devet mjeseci-ako je provela na radu od 10 do 15 godina"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 4",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "4. 12 mjeseci-ako je provela na radu od 15 do 25 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpu-29: at vrijeme provedeno na radu = 15 godina both čl. 29 st. 1 tač. 3 and čl. 29 st. 1 tač. 4 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means. 'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading. The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash. Not modelled: čl. 29 st. 1 tač. 1 (the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least); čl. 29 st. 2 (says which time counts, no condition on the measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-zpu-29",
+      "pair": [
+        "čl. 29 st. 1 tač. 4",
+        "čl. 29 st. 1 tač. 5"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          25
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpu29",
+        "theorem": "BihLaw.Discovery.K10Zpu29.genuine_c29_1_4_c29_1_5"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 law on employment mediation čl. 29 st. 1: čl. 29 st. 1 tač. 4 and čl. 29 st. 1 tač. 5 both apply at vrijeme provedeno na radu = 25 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 4",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "4. 12 mjeseci-ako je provela na radu od 15 do 25 godina"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 5",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "5. 15 mjeseci-ako je provela na radu od 25 do 30 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpu-29: at vrijeme provedeno na radu = 25 godina both čl. 29 st. 1 tač. 4 and čl. 29 st. 1 tač. 5 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means. 'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading. The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash. Not modelled: čl. 29 st. 1 tač. 1 (the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least); čl. 29 st. 2 (says which time counts, no condition on the measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
+      "schedule": "k10-zpu-29",
+      "pair": [
+        "čl. 29 st. 1 tač. 5",
+        "čl. 29 st. 1 tač. 6"
+      ],
+      "witness": {
+        "assignment": 0,
+        "features": {},
+        "point": [
+          30
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zpu29",
+        "theorem": "BihLaw.Discovery.K10Zpu29.genuine_c29_1_5_c29_1_6"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 law on employment mediation čl. 29 st. 1: čl. 29 st. 1 tač. 5 and čl. 29 st. 1 tač. 6 both apply at vrijeme provedeno na radu = 30 godina",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 5",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "5. 15 mjeseci-ako je provela na radu od 25 do 30 godina"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+            "gazette": "Narodne novine Hercegbosanske županije 1/13",
+            "article": "čl. 29 st. 1 tač. 6",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+            "quote": "6. 18 mjeseci-ako je provela na radu od 30 do 35 godina"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zpu-29: at vrijeme provedeno na radu = 30 godina both čl. 29 st. 1 tač. 5 and čl. 29 st. 1 tač. 6 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: Time at work in completed years of 12 months (čl. 27 st. 2), 'od' and 'do' both inclusive. On that reading each point shares its upper end with the lower end of the next (5, 10, 15, 25 and 30 years). The other reading, 'do' exclusive where the next point begins with the same number, removes every collision; the text does not say which it means. 'više 35 godina' (sic, without 'od') is above 35; 'od 30 do 35' ends at 35 inclusive, so exactly 35 years falls in point 6 only. This supports the inclusive reading. The outcome is the number of months the benefit is paid: one person has one duration, so two numbers clash. Not modelled: čl. 29 st. 1 tač. 1 (the lower end is counted in months, the upper in years; the grid does not convert units. Read: nothing below it, as čl. 27 st. 1 asks for eight months at least); čl. 29 st. 2 (says which time counts, no condition on the measure).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-jrm-10",
       "pair": [
         "čl. 10 st. 2",

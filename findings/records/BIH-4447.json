@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4447",
+  "title": "Who establishes that a person over 65 or a child in Kanton 10 is insured for health care: the social work centre, with appeal to the ministry (Naputak 10/25 čl. 2 st. 1, čl. 14 st. 2) vs the cantonal health insurance institute (FBiH Zakon o zdravstvenom osiguranju čl. 53 st. 2; K10 law čl. 47 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 10/25, 2/26",
+      "article": "čl. 2 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
+      "quote": "Upravni postupak za ostvarenje prava na obvezno zdravstveno osiguranje osoba iz članka 1. ovog Naputka u prvom stupnju provodi centar za socijalnu skrb"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Narodne novine Hercegbosanske županije 12/05",
+      "article": "čl. 47 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/ZAKON%20O%20ZDRAVSTVEN%20OSIGURANJU%20HBz.pdf",
+      "quote": "Status osigurane osobe utvrđuje Zavod, a dokazuje se uredno ovjerovljenom zdravstvenom iskaznicom."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 53 st. 2",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "Svojstvo osiguranog lica utvrđuje kantonalni zavod osiguranja, a dokazuje se posebnom ispravom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 10/25, 2/26",
+      "article": "čl. 14 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
+      "quote": "Ministarstvo je mjerodavno za rješavanje u drugom stupnju prava osoba iz članka 1. ovog Naputka."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 10/25, 2/26",
+      "article": "čl. 15 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
+      "quote": "dužni su donijeti rješenje o prestanku prava u roku od 15 dana od dana saznanja tih činjenica"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4443",
+  "title": "Claim for pay compensation during maternity leave in Kanton 10: certificate of citizenship, extract from the birth register and residence registration are enclosed by the applicant (maternity decision točka VI st. 3) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26",
+      "article": "čl. VI st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf",
+      "quote": "Uz zahtjev se prilaže slijedeća dokumentacija: a. Uvjerenje o državljanstvu, b. Izvod iz matične knjige rođenih za dijete, c. Prijava mjesta prebivališta-boravišta (izdana od MUP-a)"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute and the applicant. Witness: a mother who holds none of the three documents claims. The list is older (1/13, as replaced by 6/15) than the ban. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

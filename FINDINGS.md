@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1524** · Rejected: **887**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1548** · Rejected: **887**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -31263,6 +31263,53 @@ Who: the municipal service that sets the fees on town building land. Witness: a 
 - **Federation of BiH**, Zakon o pravima demobiliziranih branilaca i članova njihovih porodica, čl. 36 (Službene novine Federacije BiH 54/19, 29/22, 81/23, 60/24, 59/26) [source](https://web.archive.org/web/20240714122632id_/https://fmbi.gov.ba/wp-content/uploads/2024/02/Zakon-o-pravima-demobiliziranih-branilaca-i-clanova-njihovih-porodica-Sl.-nov.-54-19.pdf)
   > može u jednom slučaju ostvariti pravo na subvencioniranje troškova naknade za pogodnosti i naknade za uređenje građevinskog zemljišta za izgradnju poslovnog prostora netto građevinske površine do 100 m2
 
+### BIH-4427 · Unemployment benefit in Kanton 10 claimed after the 30 days without a justified reason: the right is gained only on a claim within 30 days (K10 law on employment mediation čl. 32 st. 1) vs the benefit is due from the day of the claim for the rest of its time (FBiH law on employment mediation čl. 33 st. 5)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal employment institute, which decides on the claim. Witness: a worker with six years at work (six months of benefit) loses the job on 1 March, is well, and claims on 15 May. The cantonal law takes over st. 1 to 4 of the federal article and leaves out st. 5 and 6; by its words the right is gained only on a claim in time, so the claim is refused. Federal law gives the benefit from 15 May to the end of August. Two legal orders; the federal law says it respects the competences of the cantons (čl. 1 st. 1), and the cantonal law is later (2013). Doubts: (1) 'stječe … ako' is read as exclusive; if it only states the ordinary case, federal st. 5 fills the silence and nothing collides; (2) federal st. 1 has the same words beside st. 5, which shows that there they are not exclusive, while the cantonal law has no such rule. The federal text of čl. 33 is an unofficial consolidation.
+
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 32 st. 1 (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > Pravo na novčanu naknadu stječe neuposlena osoba ako se prijavi i podnese zahtjev u roku od 30 dana od dana prestanka radnog odnosa, odnosno dana odjave obrta ili djelatnosti.
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 33 st. 5 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Ako nezaposlena osoba podnese zahtjev nakon roka iz st. 1. i 2. ovog člana novčana naknada joj pripada od dana podnošenja zahtjeva pa do isteka vremena za koje bi joj pripadalo pravo na novčanu naknadu.
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 32 st. 4 (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > Novčana naknada pripada neuposlenoj osobi od prvog dana po prestanku radnog odnosa, ako podnese zahtjev za novčanu naknadu u roku iz st. 1. i 2. ovog članka.
+
+### BIH-4435 · Unemployed mother in Kanton 10 who has lived there for less than three years: no cash aid (decision 6/23 čl. 3 st. 1 b) vs the federal right needs citizenship and residence in the Federation only, under the conditions of the federal law (FBiH law on support to families with children čl. 9 st. 1, čl. 10 st. 2, čl. 18)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the social work centre or municipal service, which decides in both acts on the same aid (55 % of the lowest pay, 12 months, claim within 60 days: čl. 4 and 6 of the decision, čl. 19 and 20 of the law). Witness: a citizen registered with the employment service moved from Mostar to Livno a year before the birth; the father has lived there no longer than she has. The law gives her the aid at the canton's expense; the decision refuses it. Priority: the decision is a bylaw and the law has the right realised under its own conditions; it leaves cantons only additional rights (čl. 10 st. 3). Doubts: (1) the decision may be read as an additional cantonal right beside the federal one; but it gives the same amount for the same time and no other cantonal act on the federal aid was found; (2) she might claim directly on the law.
+
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 3 st. 1 tač. b (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > b) da ima neprekidno prebivalište na području Hercegbosanske županije u trajanju od najmanje 3 godine prije podnošenja zahtjeva za priznanje prava,
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 9 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Prava iz ovog zakona pod uslovima utvrđenim ovim zakonom ostvaruje lice koje je državljanin Bosne i Hercegovine i koje ima prebivalište na teritoriji Federacije.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 10 st. 2 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Prava iz stava (1) ovoga člana ostvaruju se pod uslovima, na način i po postupku utvrđenim ovim zakonom.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 17 st. 1 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Pravo na novčanu pomoć nezaposlenoj porodilji, u smislu ovoga zakona, ostvaruje porodilja koja nije u radnom odnosu, a radi porođaja i njege svakog rođenog djeteta pod uslovima propisanim ovim zakonom.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 29 st. 2 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Sredstva za ostvarivanje prava iz člana 10. stav (1) tačka b) obezbjeđuju se u budžetima kantona.
+
+### BIH-4438 · Request for the support of 1.200 KM in the first year of a child's life, Kanton 10: granted or refused without a formal decision (Uredba 5/26 čl. 6 st. 12) vs the body decides an administrative matter by a decision, open to appeal (FBiH Zakon o upravnom postupku čl. 200 st. 1, čl. 221 st. 1)
+
+Severity: high · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal ministry. Witness: a mother's request is refused because a residence entry could not be verified; she gets an e-mail and may object by e-mail (st. 8, 9), and is then refused 'konačno' (st. 10), with no decision she could appeal or bring before a court. The procedure law binds cantonal bodies that decide on rights and interests of citizens by directly applying rules; the decree lays down who is entitled, and a verified request 'se odobrava' (st. 7). Priority: only a special federal law may depart from the procedure law (čl. 2). Doubts: whether the support is an 'upravna stvar' or a gift of the budget; the decree speaks of 'može ostvariti', 'može se odobriti', but ties the grant to fixed conditions.
+
+- **Canton 10**, Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta, čl. 6 st. 12 (Narodne novine Hercegbosanske županije 5/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf)
+  > O odobravanju ili odbijanju zahtjeva za odobrenje novčane potpore u bilo kojoj fazi postupka utvrđenog odredbama ove uredbe ne odlučuje se rješenjem.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 200 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Na osnovu činjenica utvrđenih postupku organ nadležan za rješavanje donosi rješenje o stvari koja je predmet postupka.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 1 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > kad u upravnim stvarima, neposredno primjenjujući propise, rješavaju o pravima, obavezama ili pravnim interesima građana, pravnih lica ili drugih stranaka.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 221 st. 1 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Protiv rješenja donesenog u prvom stupnju stranka ima pravo žalbe.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
 ### BIH-4452 · Widow of a civilian victim of war aged 52, or a younger one unfit to earn, West Herzegovina Canton: no family disability allowance before 55 and only if unfit to earn (Zakon o socijalnoj zaštiti čl. 140 st. 1) vs a right at 50, or earlier if unfit (FBiH Zakon o zaštiti civilnih žrtava rata čl. 34)
 
 Severity: high · Kind: permission conflict · Scope: cross jurisdiction
@@ -46260,6 +46307,272 @@ Who: the Cantonal centre for social work, which sets the allowance. Witness: a p
 - **Federation of BiH**, Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom, čl. 25 (Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23) [source](https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm)
   > Stalna novčana pomoć utvrđuje se u mjesečnom iznosu u visini razlike svih prihoda članova domaćinstva i iznosa najnižeg primanja domaćinstva koji se smatra dovoljnim za izdržavanje, u smislu člana 27. ovog zakona.
 
+### BIH-4428 · Jobless owner of a company with no or low income in Kanton 10: not an unemployed person (K10 law on employment mediation čl. 3 tač. a) vs deemed unemployed while the income is at most 25 % of the average pay (FBiH law on employment mediation čl. 3 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal employment institute, which keeps the records and decides on the rights. Witness: a worker who has owned a dormant company for years loses the job, has no income and looks for work. The cantonal law asks that the person has no registered company, without regard to income; the federal law deems the persons of its item a) unemployed up to the income limit. Doubts: (1) federal čl. 3 st. 2 can be read as speaking only of those who draw a dividend; but item a) names the registered company first, and st. 2 refers to the whole item; (2) federal čl. 3b st. 1 d) ends the record of a person who registers a company, so the witness is one who already had it; (3) whether a canton may narrow the circle the federal law draws is a matter of shared competence. Owners of a craft business are outside: both laws leave them out.
+
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 3 tač. a (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > a) nema registrirani obrt ili gospodarsko društvo;
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 3 st. 2 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Osobe iz stava 1. tač. a) i f) smatrat će se nezaposlenim ukoliko njihov prihod ne prelazi mjesečno 25% prosječne plaće u toku prethodne godine prema podacima Federalnog zavoda za statistiku.
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 3 st. 1 tač. a (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > a) nema registrirano privredno društvo ili drugo pravno lice, odnosno ne ostvaruje dividendu po osnovu udjela u privrednom društvu ili drugom pravnom licu;
+
+### BIH-4430 · Conditions for founding private employment agencies in Kanton 10: laid down by the Government of the canton (K10 law on employment mediation čl. 23 st. 3) vs by the Government of the Federation (FBiH law on employment mediation čl. 26 st. 3)
+
+Severity: medium · Kind: competence · Scope: cross jurisdiction
+
+Found in MH-3306. Both laws let private agencies mediate and name, in the same words, a different Government to lay down the conditions and the manner of founding them. An agency seated in the canton would stand under two sets of conditions, and only one Government can be the one the matter belongs to. Each Government could issue rules that agree with the other's, so the clash is about the power, not about a duty: recorded as competence, candidate only. Whether either Government has issued the rules was not searched.
+
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 23 st. 3 (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > Vlada Hercegbosanske županije će svojim propisom utvrditi uvjete i način osnivanja privatnih agencija.
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 26 st. 3 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Vlada Federacije BiH će svojim propisom utvrditi uvjete i način osnivanja privatnih agencija.
+
+### BIH-4432 · Pay compensation in Kanton 10 for a father who takes the maternity leave by agreement after the 42nd day: none, as he may claim only if the mother died, left the child or is prevented (maternity decision točka II st. 3) vs every worker has the right while using the leave (K10 Zakon o radu čl. 68 st. 1, čl. 62 st. 4)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3306. Addressee: the cantonal health insurance institute, which decides on the claim. Witness: both parents work and live in Livno; from the third month the father takes the leave by agreement, the mother is well and back at work. The labour law gives the worker on leave the compensation; the decision names three cases for the father and his is none of them. Priority: the decision is a bylaw. The labour law refers to 'poseban zakon'; the FBiH health insurance law leaves the canton's legislature the amount and the manner of payment (čl. 125 st. 4), not the circle of persons. Doubts: (1) 'sukladno posebnom zakonu' may leave the conditions of the right to that law; the decision is no law, but no other act was found; (2) the decision's list for the father can be read as not exclusive. The FBiH Zakon o radu has the same čl. 62 st. 4 and 68 st. 1.
+
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. II st. 3 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Pravo na naknadu umjesto plaće može ostvariti otac, odnosno usvojitelj djeteta u slučaju smrti majke, ako majka napusti dijete ili ako je majka iz opravdanih razloga spriječena koristiti to pravo.
+- **Canton 10**, Zakon o radu, čl. 68 st. 1 (Narodne novine Hercegbosanske županije 10/22) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf)
+  > Za vrijeme korištenja porodiljnog dopusta radnik ima pravo na naknadu plaće, sukladno posebnom zakonu.
+- **Canton 10**, Zakon o radu, čl. 62 st. 4 (Narodne novine Hercegbosanske županije 10/22) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf)
+  > Nakon 42 dana poslije porođaja pravo na porodiljni dopust može koristiti i radnik - otac djeteta, ako se roditelji tako sporazumiju.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 125 st. 4 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > Sredstva za naknadu plaće po osnovu porodiljskog odsustva, osigurat će se u budžetu kantona i isplaćivat će se u ivisini i način koji odredi zakonodavno tijelo kantona.
+
+### BIH-4433 · Mother in Kanton 10 whose child dies near the end of the maternity leave: pay compensation for one year at most (maternity decision točka IV st. 1) vs the leave is extended by at least 45 days from the death with all rights of maternity leave (K10 Zakon o radu čl. 66)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3306. Addressee: the cantonal health insurance institute. Witness: the leave began on 1 March; the child dies on 20 February of the next year. The leave is extended to 6 April at least, with all rights of maternity leave, among them the compensation (čl. 68 st. 1); the decision ends the compensation after one year, at the end of February. Priority: the decision is a bylaw; the rule of čl. 66 on the loss of a child is also the special one. Doubts: 'najduže jednu godinu' may speak only of the ordinary leave, and 'sva prava' may be met by the rights the decision gives. The FBiH Zakon o radu čl. 66 is the same.
+
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. IV st. 1 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Pravo na naknadu umjesto plaće korisnik prava ostvaruje sve dok koristi porodiljni dopust, a najduže jednu godinu.
+- **Canton 10**, Zakon o radu, čl. 66 (Narodne novine Hercegbosanske županije 10/22) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf)
+  > ako dijete umre prije isteka porodiljnog dopusta, ima pravo produljiti porodiljni dopust za onoliko vremena koliko je, prema nalazu ovlaštenog liječnika, potrebno da se oporavi od porođaja i psihičkog stanja prouzrokovanog gubitkom djeteta, a najmanje 45 dana od porođaja, odnosno od smrti djeteta, za koje vrijeme joj pripadaju sva prava po osnovi porodiljnog dopusta.
+- **Canton 10**, Zakon o radu, čl. 68 st. 1 (Narodne novine Hercegbosanske županije 10/22) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2022/10/Narodne-novine-broj-10.pdf)
+  > Za vrijeme korištenja porodiljnog dopusta radnik ima pravo na naknadu plaće, sukladno posebnom zakonu.
+
+### BIH-4434 · Claim for pay compensation during maternity leave in Kanton 10: filed within 90 days of the birth, with a doctor's certificate for every month up to the end of the leave enclosed (maternity decision točka VI st. 3 item e, st. 5)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Found in MH-3306. Witness: a mother who takes the whole year claims on the 80th day after the birth. The certificates for the remaining months do not exist yet, so they cannot be enclosed; waiting for them makes the claim late and costs the months before it (st. 6). Doubt: the item can be read as certificates delivered month by month after the claim, which is how the payment can work and what 'pojedinačno za svaki mjesec' suggests; the text says 'uz zahtjev se prilaže' and has no rule on later delivery.
+
+- Duty: Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 3 tač. e
+- Situation in its scope: a mother who uses the whole year of leave and files the claim in time, within 90 days of the birth
+- Why it cannot be met: the claim must enclose a doctor's certificate for each month until the end of the leave, and the certificates for months still to come do not exist when the claim is due
+
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 3 tač. e (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Liječničke doznake pojedinačno za svaki mjesec počevši od prvog dana korištenja porodiljnog dopusta, pa sve dok porodiljni dopust traje,
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 5 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Za ostvarivanje prava na naknadu umjesto plaće stranka je dužna podnijeti zahtjev u roku 90 dana od dana rođenja djeteta.
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 3 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Uz zahtjev se prilaže slijedeća dokumentacija:
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 6 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Ukoliko se zahtjev podnese po isteku 90 dana od dana rođenja djeteta, pravo se ostvaruje u razmjernom broju mjeseci od podnošenja zahtjeva pa sve dok koristi porodiljni dopust.
+
+### BIH-4436 · Unemployed foreign mother in Kanton 10 with international protection or permanent residence: no cash aid, as the mother or the father must be a citizen (decision 6/23 čl. 3 st. 1 a, st. 2) vs the federal right also belongs to such foreigners (FBiH law on support to families with children čl. 9 st. 2 and 4)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the body that decides on the aid. Witness: a refugee couple, both foreigners, living in Livno for four years; the mother is unemployed. The decision asks for the citizenship of one parent and has no exception; the law opens the same aid to persons with international protection (st. 4) and to permanent residents covered by a social security agreement (st. 2). The child allowance decision of the same Assembly (10/26 čl. 4 st. 4, 6) has both exceptions. Doubts: the state rulebook 43/17, to which st. 4 refers, was not read, so what it gives such a mother is open; for st. 2 an agreement must regulate the same right. See also the finding on three years of residence.
+
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 3 st. 1 tač. a (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > a) da ima državljanstvo B i H,
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 9 st. 4 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Izuzetno od stava (2) ovoga člana strani državljanin kojemu je priznata međunarodna zaštita u BiH prava iz ovoga zakona ostvaruje u skladu s odredbama Pravilnika o načinu ostvarivanja prava na socijalnu pomoć licima kojima je priznata međunarodna zaštita u Bosni i Hercegovini
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 9 st. 2 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Izuzetno od stava (1) ovoga člana, stranom državljaninu kojemu je odobren stalni boravak na teritoriji Federacije, pripadaju prava iz ovog zakona pod uslovima utvrđenim ovim zakonom i ukoliko je isto pravo regulisano sporazumom o socijalnom osiguranju
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 3 st. 2 (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > Neuposlena rodilja koja ne ispunjava uvjete iz stavka (1) točke a) i b) ovog članka, pravo na naknade iz ove Odluke može ostvariti ako te uvjete ispunjava otac djeteta.
+
+### BIH-4437 · Father of a newborn in Kanton 10 whose mother is unable to care for the child: no cash aid, as he may claim only if she died or left the child (decision 6/23 čl. 3 st. 3) vs he may also claim if she is prevented from caring for it (FBiH law on support to families with children čl. 17 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the body that decides on the aid. Witness: an unemployed father, a citizen living in Livno for ten years; the mother lies in hospital for months after the birth and cannot care for the child. The decision lists the cases with 'samo' and hers is missing; the law names it. The decision itself asks the father for proof that the mother 'iz opravdanih razloga ne može brinuti o djetetu' (čl. 6 st. 4 f), a case its čl. 3 does not admit. Priority: the decision is a bylaw. Doubts: čl. 6 st. 4 f may show that the case was meant to be covered; the mother herself may still claim while she is alive and unemployed.
+
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 3 st. 3 (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > samo u slijedećim slučajevima: a) smrti majke djeteta, ili b) ako majka napusti dijete.
+- **Federation of BiH**, Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine, čl. 17 st. 2 (Službene novine Federacije BiH 52/22, 58/24) [source](https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine)
+  > Izuzetno od stava (1) ovoga člana, u slučaju da majka nije živa ili da je spriječena neposredno brinuti o djetetu ili da je napustila dijete, ovo pravo može ostvariti i otac djeteta pod uslovima propisanim ovim zakonom.
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 6 st. 4 tač. f (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > ako zahtjev podnosi otac djeteta, izvod iz matične knjige umrlih za majku, odnosno dokaz daje majka napustila dijete ili se iz opravdanih razloga ne može brinuti o djetetu
+
+### BIH-4439 · Mother in Kanton 10 who gave birth in the calendar year before the payment and was not paid: may get the support (Uredba 5/26 čl. 3 st. 1) vs the child must be born in the calendar year of the payment (čl. 4 st. 1 b)
+
+Severity: medium · Kind: permission conflict · Scope: intra act
+
+Found in MH-3306. Addressee: the ministry. Witness: a child born on 20 December 2026; the mother applies in January 2027, within the time of čl. 7 (to 15 February of the next year), and is to be paid from the budget of 2027. Čl. 3 names her as a beneficiary; čl. 4 makes birth in the year of the payment a condition, and the exceptions of its st. 2 to 4 do not touch the year. Priority: one act, one date. Doubts: (1) čl. 3 begins 'Pod uvjetima utvrđenim ovom uredbom', so čl. 4 could prevail, which would leave its second half without any case; (2) čl. 3 could be the special rule that widens čl. 4, which settles the pair the other way; (3) the year of the payment may be read as the budget year in which the request was opened.
+
+- **Canton 10**, Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta, čl. 3 st. 1 (Narodne novine Hercegbosanske županije 5/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf)
+  > kao i rodilja koja je ostvarila potomstvo u kalendarskoj godini koja je prethodila kalendarskoj godini u kojoj se iz proračuna Županije za tu godinu vrši isplata na temelju ove uredbe pod uvjetom da joj ta potpora nije isplaćena.
+- **Canton 10**, Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta, čl. 4 st. 1 tač. b (Narodne novine Hercegbosanske županije 5/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf)
+  > da je rođeno u Bosni i Hercegovini u razdoblju od 1. siječnja do 31. prosinca u kalendarskoj godini u kojoj se iz proračuna Županije za tu godinu vrši isplata na temelju ove uredbe.
+- **Canton 10**, Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta, čl. 6 st. 10 tač. b (Narodne novine Hercegbosanske županije 5/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf)
+  > zahtjev konačno odbiti ukoliko utvrdi nepostojanje uvjeta za isplatu novčane potpore.
+
+### BIH-4440 · Support of 1.200 KM for parents in Kanton 10 as a subject of enforcement: never (Uredba 5/26 čl. 10 st. 2) vs not among the claims the FBiH Zakon o izvršnom postupku exempts or limits (čl. 137, 138)
+
+Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the mother's bank account, to which the support was paid. The enforcement law says which claims of the debtor are exempt (čl. 137) or limited (čl. 138); a cantonal support is in neither, and no clause lets a government decree add exemptions. Priority: two legal orders; a decree stands below the law. Doubts: (1) that the two articles are a closed list is an inference; (2) 'prema zakonu' in čl. 6 st. 2 may take in other rules that protect a payment; (3) money on an account is no longer the support itself.
+
+- **Canton 10**, Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta, čl. 10 st. 2 (Narodne novine Hercegbosanske županije 5/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf)
+  > Novčana potpora isplaćena na temelju ove uredbe ne može biti predmet ovrhe.
+- **Federation of BiH**, Zakon o izvršnom postupku, čl. 6 st. 2 (Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm)
+  > Predmet izvršenja su stvari i prava na kojim se prema zakonu može provesti izvršenje radi ostvarenja potraživanja.
+- **Federation of BiH**, Zakon o izvršnom postupku, čl. 137 st. 1 (Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25) [source](https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm)
+  > Izuzeta su od izvršenja primanja po osnovu zakonskog izdržavanja ukoliko se ne radi o potraživanjima iste vrste.
+
+### BIH-4441 · Child allowance in Kanton 10 for a school-age child who attends a special school outside the canton: a certificate of regular schooling 'na području Hercegbosanske županije' must be enclosed (Odluka 10/26 čl. 7 st. 4 h), though the right is given for such a child (čl. 4 st. 3)
+
+Severity: medium · Kind: impossible duty · Scope: intra act
+
+Found in MH-3306. Witness: a child of ten from Livno attends a special school in Mostar from Monday to Friday and is at home at weekends. Čl. 4 st. 3 gives the parent the allowance; the certificate of schooling in the canton, always part of the basic documents and of every yearly renewal (čl. 8 st. 5), cannot exist. Doubts: (1) čl. 4 st. 3 may mean only schools elsewhere inside the canton ('izvan mjesta prebivališta'); then the certificate can be had; (2) the certificate could be read as a condition of its own that limits čl. 4 st. 3, which has no word of it.
+
+- Duty: Odluka o dječjem doplatku, čl. 7 st. 4 tač. h
+- Situation in its scope: the parent of a school-age child who attends a special school in another canton during the working week (čl. 4 st. 3) applies for the allowance
+- Why it cannot be met: no school can certify regular schooling in the canton for a child who goes to school outside it
+
+- **Canton 10**, Odluka o dječjem doplatku, čl. 7 st. 4 tač. h (Narodne novine Hercegbosanske županije 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf)
+  > za dijete školskog uzrasta - o redovitom školovanju na području Hercegbosanske županije
+- **Canton 10**, Odluka o dječjem doplatku, čl. 4 st. 3 (Narodne novine Hercegbosanske županije 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf)
+  > Pravo na dječji doplatak ostvaruje i korisnik za dijete koje se nalazi na specijalnom školovanju izvan mjesta prebivališta ukoliko u ustanovi provodi samo tijekom radnog tjedna.
+- **Canton 10**, Odluka o dječjem doplatku, čl. 7 st. 4 (Narodne novine Hercegbosanske županije 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf)
+  > Osnovnom dokumentacijom, koja se obvezno prilaže uz zahtjev za priznavanje prava na dječji doplatak
+
+### BIH-4442 · Request for the child allowance in Kanton 10: extracts from the birth register, certificates of citizenship and of residence are enclosed by the applicant (Odluka 10/26 čl. 7 st. 4) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal health insurance institute, which decides in the first instance, and the applicant. Witness: a parent who holds none of the documents applies; the facts are in the registers of births and of residence, and the preschool child's insurance (item h) is in the institute's own records. The decision makes the documents obligatory, in the original or a certified copy (st. 9), again at a renewed request (st. 7). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.
+
+- **Canton 10**, Odluka o dječjem doplatku, čl. 7 st. 4 (Narodne novine Hercegbosanske županije 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf)
+  > koja se obvezno prilaže uz zahtjev za priznavanje prava na dječji doplatak, … b) Izvadak iz matične knjige rođenih za svako dijete; c) Uvjerenje o državljanstvu korisnika; d) Uvjerenje o mjestu prebivališta-boravišta
+- **Canton 10**, Odluka o dječjem doplatku, čl. 7 st. 6 (Narodne novine Hercegbosanske županije 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf)
+  > primjenjuju se odredbe Zakona o upravnom postupku Federacije Bosne i Hercegovine, ako Odlukom nije drukčije određeno
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
+### BIH-4443 · Claim for pay compensation during maternity leave in Kanton 10: certificate of citizenship, extract from the birth register and residence registration are enclosed by the applicant (maternity decision točka VI st. 3) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal health insurance institute and the applicant. Witness: a mother who holds none of the three documents claims. The list is older (1/13, as replaced by 6/15) than the ban. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.
+
+- **Canton 10**, Odluka o pravu na naknadu umjesto plaće ženi-majci, za vrijeme odsutnosti s posla radi trudnoće, porođaja i njege djeteta, čl. VI st. 3 (Narodne novine Hercegbosanske županije 1/13, 6/15, 10/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/11/1-13-1.pdf)
+  > Uz zahtjev se prilaže slijedeća dokumentacija: a. Uvjerenje o državljanstvu, b. Izvod iz matične knjige rođenih za dijete, c. Prijava mjesta prebivališta-boravišta (izdana od MUP-a)
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
+### BIH-4444 · Request for cash aid to an unemployed mother in Kanton 10: certificate of citizenship, extract from the birth register, residence registration and proof from the employment service are enclosed by the applicant (decision 6/23 čl. 6 st. 4) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother on the records of the employment service who holds none of the documents applies. The decision applies the procedure law without reservation (čl. 6 st. 2). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.
+
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 6 st. 4 (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > Uz zahtjev se prilaže slijedeća dokumentacija: a) Uvjerenje o državljanstvu, b) Izvod iz matične knjige rođenih za dijete, c) Prijava mjesta prebivališta-boravišta (izdana od MUP-a), d) Dokaz da se neuposlena rodilja nalazi na evidenciji neuposlenih osoba nadležne službe za upošljavanje
+- **Canton 10**, Odluka o pravu na novčanu pomoć neuposlenoj rodilji, čl. 6 st. 2 (Narodne novine Hercegbosanske županije 6/23) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf)
+  > U postupku za ostvarivanje prava po ovoj odluci primjenjuju se odredbe Zakona o upravnom postupku
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
+### BIH-4445 · Request for health insurance of a person over 65 in Kanton 10 who is not insured otherwise: extract from the birth register and certificates of residence, of no craft business and of the family's insurance are enclosed (Naputak 10/25 čl. 3 st. 2) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: a person of 70 who holds none of the certificates applies. Čl. 4 to 8 ask the other categories for the same kinds of documents. Čl. 16 st. 4 lets the body obtain 'i druge dokaze', so beside, not in place of, those listed. Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.
+
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 3 st. 2 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Uz zahtjev, potrebno je dostaviti sljedeću dokumentaciju: … - Izvadak iz matične knjige rođenih, - Uvjerenje o prebivalištu izdano od mjerodavne CIPS- ove službe ne starije od tri mjeseca, - Uvjerenje da nema registriran obrt koje izdaje mjerodavna općinska služba ne starije od tri mjeseca
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 2 st. 2 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > primjenjuju se odredbe Zakona o upravnom postupku Federacije Bosne i Hercegovine, ako ovim naputkom nije drukčije određeno
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 158 st. 4 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 14 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija.
+- **Federation of BiH**, Zakon o upravnom postupku, čl. 2 (Službene novine Federacije BiH 2/98, 48/99, 61/22) [source](https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf)
+  > Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom
+
+### BIH-4447 · Who establishes that a person over 65 or a child in Kanton 10 is insured for health care: the social work centre, with appeal to the ministry (Naputak 10/25 čl. 2 st. 1, čl. 14 st. 2) vs the cantonal health insurance institute (FBiH Zakon o zdravstvenom osiguranju čl. 53 st. 2; K10 law čl. 47 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3306. Addressees: the centre and the institute. Witness: a person of 70 applies and the two bodies judge differently whether another ground of insurance exists. The instruction has the centre decide on the right to compulsory insurance and on its end, with the ministry above it; both laws give the finding of the insured status to the institute. Priority: a minister's instruction stands below the laws. Doubt, and the main one: the centre may decide only whether the canton pays the contribution and then file the registration (čl. 12 st. 1), leaving the status to the institute; then the two decisions have different objects and nothing collides. The instruction's words are 'pravo na obvezno zdravstveno osiguranje'.
+
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 2 st. 1 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Upravni postupak za ostvarenje prava na obvezno zdravstveno osiguranje osoba iz članka 1. ovog Naputka u prvom stupnju provodi centar za socijalnu skrb
+- **Canton 10**, Zakon o zdravstvenom osiguranju, čl. 47 st. 2 (Narodne novine Hercegbosanske županije 12/05) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/ZAKON%20O%20ZDRAVSTVEN%20OSIGURANJU%20HBz.pdf)
+  > Status osigurane osobe utvrđuje Zavod, a dokazuje se uredno ovjerovljenom zdravstvenom iskaznicom.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 53 st. 2 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > Svojstvo osiguranog lica utvrđuje kantonalni zavod osiguranja, a dokazuje se posebnom ispravom.
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 14 st. 2 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Ministarstvo je mjerodavno za rješavanje u drugom stupnju prava osoba iz članka 1. ovog Naputka.
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 15 st. 2 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > dužni su donijeti rješenje o prestanku prava u roku od 15 dana od dana saznanja tih činjenica
+
+### BIH-4448 · Person over 65 in Kanton 10 with no insurance of their own, whose child is insured and does not support them: a certificate that no family member is insured is needed (Naputak 10/25 čl. 3 st. 2) vs insured if not insured on another ground (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13b)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met.
+
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 3 st. 2 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > - Uvjerenje područnog ureda Zavoda za zdravstveno osiguranje nadležnog prema mjestu prebivališta da nitko od članova obitelji (sukladno članku 20. Zakona o zdravstvenom osiguranju F BiH) nije zdravstveno osiguran po drugoj osnovi.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 19 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > 13b. lica nakon navršenih 65 godina života koja imaju prebivalište na teritoriji Federacije, a koja nisu zdravstveno osigurana po drugom osnovu u Bosni i Hercegovini ili drugoj državi
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 20 st. 1 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > 3. roditelj (otac, majka, očuh, maćeha, usvojitelji osiguranika) ako ih osiguranik izdržava,
+
+### BIH-4449 · Person over 65 in Kanton 10 who does not send the yearly life certificate: the right to health insurance ends (Naputak 10/25 čl. 12 st. 5) vs still insured while over 65, resident and not insured otherwise (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13b, čl. 54 st. 6)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the centre and the insurance institute. Witness: a person of 80 is ill at the end of the year and sends no certificate; they are alive, live in Livno and have no other insurance. The instruction ends the right; the law ties it to age, residence and the lack of another ground, and ends the status only when those circumstances end. Priority: a minister's instruction cannot add a ground of loss to a federal law. Doubts: the sentence may mean only that the canton stops paying until the certificate comes; a law may leave the proof of the circumstances to lower rules.
+
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 12 st. 5 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Ukoliko korisnik prava ne postupi na način iz stavka (3) i (4) ovog članka istomu prestaje pravo na obvezno zdravstveno osiguranje.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 19 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > 13b. lica nakon navršenih 65 godina života koja imaju prebivalište na teritoriji Federacije, a koja nisu zdravstveno osigurana po drugom osnovu u Bosni i Hercegovini ili drugoj državi
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 54 st. 6 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > Prestankom okolnosti na osnovu kojih je stečeno svojstvo osiguranog lica, gubi se to svojstvo.
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 12 st. 3 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Korisnici iz članka 3. ovog Naputka obvezni su na kraju kalendarske godine centru/službi dostaviti potvrdu o životu na Obrascu PŽ
+
+### BIH-4450 · Newborn in Kanton 10 whose parents are not insured: the right to health insurance starts on the day of the request (Naputak 10/25 čl. 9 st. 1) vs children are insured from birth (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13a)
+
+Severity: medium · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and the canton pays for them from birth; the instruction gives the right from 20 March. Priority: the instruction is a bylaw of a canton. Doubts: 'od rođenja' may only mark the age group and not the day the right begins; the health insurance law asks that the status be established before rights are used (čl. 53 st. 1).
+
+- **Canton 10**, Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji, čl. 9 st. 1 (Narodne novine Hercegbosanske županije 10/25, 2/26) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf)
+  > Za korisnike prava, koji ispunjavaju uvjete za ostvarivanjem prava iz ovog naputka, pravo se ostvaruje od dana podnošenja zahtjeva, odnosno pokretanja postupka po službenoj dužnosti.
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 19 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > 13a. djeca od rođenja, kao i djeca za vrijeme redovnog školovanja u osnovnim i srednjim školama
+- **Federation of BiH**, Zakon o zdravstvenom osiguranju, čl. 86 (Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22) [source](https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf)
+  > - za djecu od rođenja do polaska u osnovnu školu koja nisu osigurana po drugom osnovu, a u skladu sa članom 19. tačka 13a. Zakona,
+
 ### BIH-4451 · Civilian with 30 % bodily damage from the war, West Herzegovina Canton: no civilian victim of war below 40 % (Zakon o socijalnoj zaštiti čl. 128 st. 1) vs the status from 20 % and priority in employment with it (FBiH Zakon o zaštiti civilnih žrtava rata čl. 10 st. 1, 11 st. 1)
 
 Severity: medium · Kind: permission conflict · Scope: cross jurisdiction
@@ -53691,6 +54004,41 @@ Who: the body that pays the child allowance. Witness: a family with three childr
   > Iznos dodatka na djecu, za djecu, odnosno porodicu iz stava 2. ovog člana se uvećava za 10% iznosa dodatka na djecu za svako dijete
 - **Canton Sarajevo**, Instrukcija o iznosima novčanih davanja po Zakonu o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom, čl. 4 st. 1 tač. a (Službene novine Kantona Sarajevo 20/26) [source](https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/20_26.pdf)
   > Iznos dodatka na djecu (7% od prosječne neto plaće, član 136. stav (3) Zakona) 56,00 KM
+
+### BIH-4429 · Jobless person who farms professionally without being registered as a producer, Kanton 10: unemployed (K10 law on employment mediation čl. 3 tač. b) vs not unemployed, as the person does farming (FBiH law on employment mediation čl. 3 st. 1 tač. c)
+
+Severity: low · Kind: duty conflict · Scope: cross jurisdiction
+
+Found in MH-3306. Addressee: the cantonal employment institute. Witness: a person who lives off an unregistered farm, earns below the income limit and looks for work. The cantonal law excludes only registered producers; the federal law excludes whoever does farming. Doubts: (1) federal item c) applies only from the entry into force of the regulations on agricultural activity (st. 3); which regulation that is was not settled here, and without it nothing collides; (2) 'poljoprivredna djelatnost' may itself mean the activity of a registered producer.
+
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 3 tač. b (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > b) se ne bavi profesionalno poljoprivrednom djelatnošću u smislu da je registrirani poljoprivredni proizvođač;
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 3 st. 1 tač. c (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > c) se ne bavi poljoprivrednom djelatnošću;
+- **Federation of BiH**, Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba, čl. 3 st. 3 (Službene novine Federacije BiH 41/01, 22/05, 9/08) [source](https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf)
+  > Odredba stava 1. tačka c) primjenjivat će se od dana stupanja na snagu propisa koji reguliraju poljoprivrednu djelatnost.
+
+### BIH-4431 · Unemployment benefit in Kanton 10 after exactly five years at work: three months 'od osam mjeseci do 5 godina' vs six months 'od 5 do 10 godina' (K10 law on employment mediation čl. 29 st. 1 points 1 and 2); the points also share 10, 15, 25 and 30 years
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Found in MH-3306. Search: schedule k10-zpu-29 (BihLaw.Discovery.K10Zpu29), collisions at 5, 10, 15, 25 and 30 years, no gap from one year. Witness: a person with exactly five completed years of insurance (čl. 27 st. 3) when the employment ends. Read with both ends included, the list gives three and six months; the points are alternatives of one list and no clause decides. The inclusive reading is supported by the last point, 'više 35 godina': exactly 35 years have a point only if 'od 30 do 35' includes 35. Doubt: 'do 5' may mean below five where the next point begins with the same number, which removes every collision. Same shape as BIH-0804 and BIH-1308. The federal law has the same list (čl. 30 st. 2); its collision was read, not recorded here.
+
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 29 st. 1 tač. 1 (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > 1. tri mjeseca-ako je provela na radu od osam mjeseci do 5 godina
+- **Canton 10**, Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije, čl. 29 st. 1 tač. 2 (Narodne novine Hercegbosanske županije 1/13) [source](https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf)
+  > 2. šest mjeseci-ako je provela na radu od 5 do 10 godina
+
+### BIH-4446 · Entry into force of the decision on the amount of the child allowance of Kanton 10: on the day it is adopted, 21 February 2018, thirty-five days before its publication (3/18 čl. 3) vs regulations of the canton enter into force not before they are published (Ustav HBŽ čl. 29)
+
+Severity: low · Kind: duty conflict · Scope: law vs bylaw
+
+Found in MH-3306. Same shape as BIH-3270 (certified) and BIH-2995. Witness: on 1 March 2018 the health insurance institute asks whether the amount is set. The Government adopted the decision on 21 February 2018 (the gazette page prints the date; read there, as meta.json does not give it); 3/18 is of 28 March 2018. Under čl. 29 it was not in force before that day. The amending decision 4/24, adopted on 20 March 2024 and published on 3 May 2024, was put into force in the same way and applied from 1 March 2024. Priority: the Constitution stands above the decision, which names the norm to apply. Doubt: whether a decision that only fixes an amount is a 'propis'. The clash is about past days. Whether the decision still applies since 10/26 repealed its basis (2/18) is open and does not matter here.
+
+- **Canton 10**, Odluka o visini iznosa doplatka za djecu, čl. 3 (Narodne novine Hercegbosanske županije 3/18, 4/24) [source](https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Odluka-o-visini-doplatka-za-djecu-NN-3-18.pdf)
+  > Ova Odluka stupa na snagu danom donošenja, a objavit će se u „Narodnim novinama Hercegbosanske županije”.
+- **Canton 10**, Ustav Hercegbosanske županije, čl. 29 (Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)) [source](https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf)
+  > Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije.
 
 ### BIH-4454 · Stepfather of a civilian killed in the war who lived with them for four years, West Herzegovina Canton: needs five years of maintenance before the death (Zakon o socijalnoj zaštiti čl. 141 st. 2) vs three years in the common household (FBiH Zakon o zaštiti civilnih žrtava rata čl. 34)
 

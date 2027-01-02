@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4444",
+  "title": "Request for cash aid to an unemployed mother in Kanton 10: certificate of citizenship, extract from the birth register, residence registration and proof from the employment service are enclosed by the applicant (decision 6/23 čl. 6 st. 4) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23",
+      "article": "čl. 6 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+      "quote": "Uz zahtjev se prilaže slijedeća dokumentacija: a) Uvjerenje o državljanstvu, b) Izvod iz matične knjige rođenih za dijete, c) Prijava mjesta prebivališta-boravišta (izdana od MUP-a), d) Dokaz da se neuposlena rodilja nalazi na evidenciji neuposlenih osoba nadležne službe za upošljavanje"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23",
+      "article": "čl. 6 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+      "quote": "U postupku za ostvarivanje prava po ovoj odluci primjenjuju se odredbe Zakona o upravnom postupku"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the social work centre or municipal service and the applicant. Witness: an unemployed mother on the records of the employment service who holds none of the documents applies. The decision applies the procedure law without reservation (čl. 6 st. 2). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

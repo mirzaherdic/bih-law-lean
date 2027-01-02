@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4448",
+  "title": "Person over 65 in Kanton 10 with no insurance of their own, whose child is insured and does not support them: a certificate that no family member is insured is needed (Naputak 10/25 čl. 3 st. 2) vs insured if not insured on another ground (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13b)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 10/25, 2/26",
+      "article": "čl. 3 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
+      "quote": "- Uvjerenje područnog ureda Zavoda za zdravstveno osiguranje nadležnog prema mjestu prebivališta da nitko od članova obitelji (sukladno članku 20. Zakona o zdravstvenom osiguranju F BiH) nije zdravstveno osiguran po drugoj osnovi."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 19",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "13b. lica nakon navršenih 65 godina života koja imaju prebivalište na teritoriji Federacije, a koja nisu zdravstveno osigurana po drugom osnovu u Bosni i Hercegovini ili drugoj državi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 20 st. 1",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "3. roditelj (otac, majka, očuh, maćeha, usvojitelji osiguranika) ako ih osiguranik izdržava,"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the centre that decides. Witness: a widow of 70 in Livno without a pension; her employed daughter is insured but does not support her. She is not insured as a family member, since čl. 20 asks for support, so the law makes her an insured person of point 13b. The institute cannot certify that none of her family members is insured, and her request stays incomplete. Priority: the instruction is a bylaw of a canton. Doubts: (1) 'članovi obitelji' with the reference to čl. 20 may mean only those through whom she would herself be insured; then the daughter does not count; (2) the household list asked for in the same paragraph may limit it to the household. The residence and age conditions are met.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

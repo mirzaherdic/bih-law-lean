@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4450",
+  "title": "Newborn in Kanton 10 whose parents are not insured: the right to health insurance starts on the day of the request (Naputak 10/25 čl. 9 st. 1) vs children are insured from birth (FBiH Zakon o zdravstvenom osiguranju čl. 19 point 13a)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak o utvrđivanju prava na obvezno zdravstveno osiguranje osoba koje nisu osigurane po drugoj osnovi u Hercegbosanskoj županiji",
+      "gazette": "Narodne novine Hercegbosanske županije 10/25, 2/26",
+      "article": "čl. 9 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/01/Naputak.pdf",
+      "quote": "Za korisnike prava, koji ispunjavaju uvjete za ostvarivanjem prava iz ovog naputka, pravo se ostvaruje od dana podnošenja zahtjeva, odnosno pokretanja postupka po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 19",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "13a. djeca od rođenja, kao i djeca za vrijeme redovnog školovanja u osnovnim i srednjim školama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o zdravstvenom osiguranju",
+      "gazette": "Službene novine Federacije BiH 30/97, 7/02, 70/08, 48/11, 36/18, 61/22",
+      "article": "čl. 86",
+      "url": "https://fmoh.gov.ba/uploads/files/Zakon_o_zdravstvenom_osiguranju-30_97_1.pdf",
+      "quote": "- za djecu od rođenja do polaska u osnovnu školu koja nisu osigurana po drugom osnovu, a u skladu sa članom 19. tačka 13a. Zakona,"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the body that decides, and the canton as payer of the contribution. Witness: a child, a citizen resident in Livno, is born on 1 March and treated in hospital; the uninsured parents apply on 20 March. The law makes children insured persons 'od rođenja' and the canton pays for them from birth; the instruction gives the right from 20 March. Priority: the instruction is a bylaw of a canton. Doubts: 'od rođenja' may only mark the age group and not the day the right begins; the health insurance law asks that the status be established before rights are used (čl. 53 st. 1).",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

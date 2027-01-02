@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4437",
+  "title": "Father of a newborn in Kanton 10 whose mother is unable to care for the child: no cash aid, as he may claim only if she died or left the child (decision 6/23 čl. 3 st. 3) vs he may also claim if she is prevented from caring for it (FBiH law on support to families with children čl. 17 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23",
+      "article": "čl. 3 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+      "quote": "samo u slijedećim slučajevima: a) smrti majke djeteta, ili b) ako majka napusti dijete."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o materijalnoj podršci porodicama s djecom u Federaciji Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 52/22, 58/24",
+      "article": "čl. 17 st. 2",
+      "url": "https://web.archive.org/web/20230128225156id_/https://fbihvlada.gov.ba/bs/29-zakon-o-materijalnoj-podrsci-porodicama-s-djecom-u-federaciji-bosne-i-hercegovine",
+      "quote": "Izuzetno od stava (1) ovoga člana, u slučaju da majka nije živa ili da je spriječena neposredno brinuti o djetetu ili da je napustila dijete, ovo pravo može ostvariti i otac djeteta pod uslovima propisanim ovim zakonom."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o pravu na novčanu pomoć neuposlenoj rodilji",
+      "gazette": "Narodne novine Hercegbosanske županije 6/23",
+      "article": "čl. 6 st. 4 tač. f",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/04/Odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji.pdf",
+      "quote": "ako zahtjev podnosi otac djeteta, izvod iz matične knjige umrlih za majku, odnosno dokaz daje majka napustila dijete ili se iz opravdanih razloga ne može brinuti o djetetu"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the body that decides on the aid. Witness: an unemployed father, a citizen living in Livno for ten years; the mother lies in hospital for months after the birth and cannot care for the child. The decision lists the cases with 'samo' and hers is missing; the law names it. The decision itself asks the father for proof that the mother 'iz opravdanih razloga ne može brinuti o djetetu' (čl. 6 st. 4 f), a case its čl. 3 does not admit. Priority: the decision is a bylaw. Doubts: čl. 6 st. 4 f may show that the case was meant to be covered; the mother herself may still claim while she is alive and unemployed.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

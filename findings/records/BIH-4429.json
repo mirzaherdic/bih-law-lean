@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4429",
+  "title": "Jobless person who farms professionally without being registered as a producer, Kanton 10: unemployed (K10 law on employment mediation čl. 3 tač. b) vs not unemployed, as the person does farming (FBiH law on employment mediation čl. 3 st. 1 tač. c)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13",
+      "article": "čl. 3 tač. b",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+      "quote": "b) se ne bavi profesionalno poljoprivrednom djelatnošću u smislu da je registrirani poljoprivredni proizvođač;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 3 st. 1 tač. c",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "c) se ne bavi poljoprivrednom djelatnošću;"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 3 st. 3",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "Odredba stava 1. tačka c) primjenjivat će se od dana stupanja na snagu propisa koji reguliraju poljoprivrednu djelatnost."
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal employment institute. Witness: a person who lives off an unregistered farm, earns below the income limit and looks for work. The cantonal law excludes only registered producers; the federal law excludes whoever does farming. Doubts: (1) federal item c) applies only from the entry into force of the regulations on agricultural activity (st. 3); which regulation that is was not settled here, and without it nothing collides; (2) 'poljoprivredna djelatnost' may itself mean the activity of a registered producer.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

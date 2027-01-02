@@ -1,0 +1,58 @@
+{
+  "id": "BIH-4442",
+  "title": "Request for the child allowance in Kanton 10: extracts from the birth register, certificates of citizenship and of residence are enclosed by the applicant (Odluka 10/26 čl. 7 st. 4) vs a party may not be required to obtain public documents on facts in official records, which are obtained ex officio (FBiH Zakon o upravnom postupku čl. 158 st. 4, čl. 14)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o dječjem doplatku",
+      "gazette": "Narodne novine Hercegbosanske županije 10/26",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf",
+      "quote": "koja se obvezno prilaže uz zahtjev za priznavanje prava na dječji doplatak, … b) Izvadak iz matične knjige rođenih za svako dijete; c) Uvjerenje o državljanstvu korisnika; d) Uvjerenje o mjestu prebivališta-boravišta"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o dječjem doplatku",
+      "gazette": "Narodne novine Hercegbosanske županije 10/26",
+      "article": "čl. 7 st. 6",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf",
+      "quote": "primjenjuju se odredbe Zakona o upravnom postupku Federacije Bosne i Hercegovine, ako Odlukom nije drukčije određeno"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 158 st. 4",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Prilikom rješavanja u upravnom postupku ne smije se od stranaka zahtijevati da pribavljaju uvjerenja i druge javne isprave o činjenicama o kojima organi uprave i institucije iz člana (1) stav (3) ovog zakona vode službene evidencije. Podaci o tim činjenicama pribavljaju se po službenoj dužnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 14",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Organ je dužan po službenoj dužnosti pribavljati podatke o činjenicama o kojima se vodi službena evidencija."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o upravnom postupku",
+      "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+      "article": "čl. 2",
+      "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+      "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal health insurance institute, which decides in the first instance, and the applicant. Witness: a parent who holds none of the documents applies; the facts are in the registers of births and of residence, and the preschool child's insurance (item h) is in the institute's own records. The decision makes the documents obligatory, in the original or a certified copy (st. 9), again at a renewed request (st. 7). Priority: the procedure law gives way only to a special federal law (čl. 2); a cantonal bylaw is none, so its own clause or silence on the procedure does not settle the pair. Same family as BIH-1575 and BIH-1191 (certified) and BIH-4018. Doubts: an applicant who already holds the document obtains nothing new; the list can be read as what the file must hold, completed by the body itself. The ban was written by 61/22.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "BIH-4441",
+  "title": "Child allowance in Kanton 10 for a school-age child who attends a special school outside the canton: a certificate of regular schooling 'na području Hercegbosanske županije' must be enclosed (Odluka 10/26 čl. 7 st. 4 h), though the right is given for such a child (čl. 4 st. 3)",
+  "kind": "impossible_duty",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o dječjem doplatku",
+      "gazette": "Narodne novine Hercegbosanske županije 10/26",
+      "article": "čl. 7 st. 4 tač. h",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf",
+      "quote": "za dijete školskog uzrasta - o redovitom školovanju na području Hercegbosanske županije"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o dječjem doplatku",
+      "gazette": "Narodne novine Hercegbosanske županije 10/26",
+      "article": "čl. 4 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf",
+      "quote": "Pravo na dječji doplatak ostvaruje i korisnik za dijete koje se nalazi na specijalnom školovanju izvan mjesta prebivališta ukoliko u ustanovi provodi samo tijekom radnog tjedna."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o dječjem doplatku",
+      "gazette": "Narodne novine Hercegbosanske županije 10/26",
+      "article": "čl. 7 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/Odluka_o_djecjem_doplatku_.pdf",
+      "quote": "Osnovnom dokumentacijom, koja se obvezno prilaže uz zahtjev za priznavanje prava na dječji doplatak"
+    }
+  ],
+  "explanation": "Found in MH-3306. Witness: a child of ten from Livno attends a special school in Mostar from Monday to Friday and is at home at weekends. Čl. 4 st. 3 gives the parent the allowance; the certificate of schooling in the canton, always part of the basic documents and of every yearly renewal (čl. 8 st. 5), cannot exist. Doubts: (1) čl. 4 st. 3 may mean only schools elsewhere inside the canton ('izvan mjesta prebivališta'); then the certificate can be had; (2) the certificate could be read as a condition of its own that limits čl. 4 st. 3, which has no word of it.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02",
+  "defect": {
+    "duty_norm": 1,
+    "situation": "the parent of a school-age child who attends a special school in another canton during the working week (čl. 4 st. 3) applies for the allowance",
+    "why_impossible": "no school can certify regular schooling in the canton for a child who goes to school outside it"
+  }
+}

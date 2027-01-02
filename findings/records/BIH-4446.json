@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4446",
+  "title": "Entry into force of the decision on the amount of the child allowance of Kanton 10: on the day it is adopted, 21 February 2018, thirty-five days before its publication (3/18 čl. 3) vs regulations of the canton enter into force not before they are published (Ustav HBŽ čl. 29)",
+  "kind": "duty_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Odluka o visini iznosa doplatka za djecu",
+      "gazette": "Narodne novine Hercegbosanske županije 3/18, 4/24",
+      "article": "čl. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Odluka-o-visini-doplatka-za-djecu-NN-3-18.pdf",
+      "quote": "Ova Odluka stupa na snagu danom donošenja, a objavit će se u „Narodnim novinama Hercegbosanske županije”."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "constitution",
+      "act": "Ustav Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+      "article": "čl. 29",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+      "quote": "Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije."
+    }
+  ],
+  "explanation": "Found in MH-3306. Same shape as BIH-3270 (certified) and BIH-2995. Witness: on 1 March 2018 the health insurance institute asks whether the amount is set. The Government adopted the decision on 21 February 2018 (the gazette page prints the date; read there, as meta.json does not give it); 3/18 is of 28 March 2018. Under čl. 29 it was not in force before that day. The amending decision 4/24, adopted on 20 March 2024 and published on 3 May 2024, was put into force in the same way and applied from 1 March 2024. Priority: the Constitution stands above the decision, which names the norm to apply. Doubt: whether a decision that only fixes an amount is a 'propis'. The clash is about past days. Whether the decision still applies since 10/26 repealed its basis (2/18) is open and does not matter here.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4427",
+  "title": "Unemployment benefit in Kanton 10 claimed after the 30 days without a justified reason: the right is gained only on a claim within 30 days (K10 law on employment mediation čl. 32 st. 1) vs the benefit is due from the day of the claim for the rest of its time (FBiH law on employment mediation čl. 33 st. 5)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "high",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13",
+      "article": "čl. 32 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+      "quote": "Pravo na novčanu naknadu stječe neuposlena osoba ako se prijavi i podnese zahtjev u roku od 30 dana od dana prestanka radnog odnosa, odnosno dana odjave obrta ili djelatnosti."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba",
+      "gazette": "Službene novine Federacije BiH 41/01, 22/05, 9/08",
+      "article": "čl. 33 st. 5",
+      "url": "https://fuzip.gov.ba/wp-content/uploads/2022/10/Zakon_o_posredovanju_u_zaposljavanju_i_socijalnoj_sigurnosti_nezaposlenih_osoba_sl_novine_fbih_br_9_08.pdf",
+      "quote": "Ako nezaposlena osoba podnese zahtjev nakon roka iz st. 1. i 2. ovog člana novčana naknada joj pripada od dana podnošenja zahtjeva pa do isteka vremena za koje bi joj pripadalo pravo na novčanu naknadu."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o posredovanju pri upošljavanju i socijalnoj sigurnosti neuposlenih osoba Hercegbosanske županije",
+      "gazette": "Narodne novine Hercegbosanske županije 1/13",
+      "article": "čl. 32 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/Zakon%20o%20posredovanju%20pri%20%20uposljavanju%20i%20socijalnoj%20sigurnosti%20neuposlenih%20osoba%20NN%20HB%201-13.pdf",
+      "quote": "Novčana naknada pripada neuposlenoj osobi od prvog dana po prestanku radnog odnosa, ako podnese zahtjev za novčanu naknadu u roku iz st. 1. i 2. ovog članka."
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the cantonal employment institute, which decides on the claim. Witness: a worker with six years at work (six months of benefit) loses the job on 1 March, is well, and claims on 15 May. The cantonal law takes over st. 1 to 4 of the federal article and leaves out st. 5 and 6; by its words the right is gained only on a claim in time, so the claim is refused. Federal law gives the benefit from 15 May to the end of August. Two legal orders; the federal law says it respects the competences of the cantons (čl. 1 st. 1), and the cantonal law is later (2013). Doubts: (1) 'stječe … ako' is read as exclusive; if it only states the ordinary case, federal st. 5 fills the silence and nothing collides; (2) federal st. 1 has the same words beside st. 5, which shows that there they are not exclusive, while the cantonal law has no such rule. The federal text of čl. 33 is an unofficial consolidation.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4440",
+  "title": "Support of 1.200 KM for parents in Kanton 10 as a subject of enforcement: never (Uredba 5/26 čl. 10 st. 2) vs not among the claims the FBiH Zakon o izvršnom postupku exempts or limits (čl. 137, 138)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Uredba o novčanoj potpori roditeljima u prvoj godini života djeteta",
+      "gazette": "Narodne novine Hercegbosanske županije 5/26",
+      "article": "čl. 10 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2026/10/UREDBA-o-novcanoj-potpori-u-prvoj-godini-zivota-djeteta.pdf",
+      "quote": "Novčana potpora isplaćena na temelju ove uredbe ne može biti predmet ovrhe."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 6 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+      "quote": "Predmet izvršenja su stvari i prava na kojim se prema zakonu može provesti izvršenje radi ostvarenja potraživanja."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o izvršnom postupku",
+      "gazette": "Službene novine Federacije BiH 32/03, 33/06, 39/09, 35/12, 46/16, 19/25",
+      "article": "čl. 137 st. 1",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/37bos.htm",
+      "quote": "Izuzeta su od izvršenja primanja po osnovu zakonskog izdržavanja ukoliko se ne radi o potraživanjima iste vrste."
+    }
+  ],
+  "explanation": "Found in MH-3306. Addressee: the court and the bank that carry out the enforcement. Witness: a creditor with a final judgment for 1.000 KM seeks enforcement on the mother's bank account, to which the support was paid. The enforcement law says which claims of the debtor are exempt (čl. 137) or limited (čl. 138); a cantonal support is in neither, and no clause lets a government decree add exemptions. Priority: two legal orders; a decree stands below the law. Doubts: (1) that the two articles are a closed list is an inference; (2) 'prema zakonu' in čl. 6 st. 2 may take in other rules that protect a payment; (3) money on an account is no longer the support itself.",
+  "found_in": "MH-3306",
+  "found_at": "2027-01-02"
+}

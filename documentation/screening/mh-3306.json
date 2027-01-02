@@ -1,0 +1,329 @@
+{
+ "issue": "MH-3306",
+ "kind": "sweep",
+ "title": "Kanton 10 law on employment mediation, child and maternity allowance bylaws and the health insurance instruction: candidate search",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-10/naputak-o-utvrdjivanju-prava-na-obvezno-zdravstveno-osiguranje-osoba-koje-nisu-osigurane-po-drugoj-osnovi",
+   "fingerprint": "8b78691c2e1da48a4fe7afd823c2ff5a0a23e11874dcb8b2c435ff438c784327",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/odluka-o-djecjem-doplatku",
+   "fingerprint": "065dee712546e722405355eb576284f9fa95cbd44f51edaf0d980d72caa8316e",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci",
+   "fingerprint": "50ae743e4f264d13cb4b62437c525524b215b97760e5aaf28995c33e342e21c7",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji",
+   "fingerprint": "2cca8194f032ae214ceb92183dbe0e7ba0302f7a13a94d204794c84eaadff262",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/odluka-o-visini-iznosa-doplatka-za-djecu",
+   "fingerprint": "d35cfe5839be96ee1011eef6654f988ab3e39e75bb6148591321cee7a77ea15f",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta",
+   "fingerprint": "04effafd00d62685ea0fb97e49edd4fed001f2701bf7e9f10e423ca6d9503beb",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije",
+   "fingerprint": "0b576f0527202acb8ae6da35bd41281985656b364ca9019e056c81263b3cb837",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "Naputak 10/25 čl. 1–18",
+     "Odluka 10/26 čl. 1–15",
+     "maternity decision točke I–IX",
+     "decision 6/23 čl. 1–12",
+     "decision 3/18 čl. 1–3",
+     "Uredba 5/26 čl. 1–12",
+     "law 1/13 čl. 1–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "All seven acts read whole, definitions, scope and transitional articles first, against each other and the laws the lead file lists. Pairs read and not added, with reasons, are there.",
+    "findings": [
+     "BIH-4427",
+     "BIH-4428",
+     "BIH-4429",
+     "BIH-4430",
+     "BIH-4432",
+     "BIH-4433",
+     "BIH-4435",
+     "BIH-4436",
+     "BIH-4437",
+     "BIH-4438",
+     "BIH-4439",
+     "BIH-4440",
+     "BIH-4442",
+     "BIH-4443",
+     "BIH-4444",
+     "BIH-4445",
+     "BIH-4446",
+     "BIH-4447",
+     "BIH-4448",
+     "BIH-4449",
+     "BIH-4450"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law 1/13 čl. 3, 5",
+     "decision 6/23 čl. 3",
+     "maternity decision točka II",
+     "Uredba 5/26 čl. 3, 4",
+     "Naputak 10/25 čl. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Categories of persons are there, but the schedules take one act of one legal order, while these collisions are with federal laws or the labour law; the one inside 5/26 compares the year of birth with the year of payment, a measure against a measure. Read by hand under semantic; no tool searched them."
+   },
+   {
+    "state": "not_applicable",
+    "acts": [
+     "canton-10/odluka-o-djecjem-doplatku",
+     "canton-10/odluka-o-visini-iznosa-doplatka-za-djecu"
+    ],
+    "provisions": [
+     "Odluka 10/26 čl. 1–15",
+     "decision 3/18 čl. 1–3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "One amount and one set of conditions for every beneficiary; no categories with different outcomes.",
+    "whole_act": true
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije"
+    ],
+    "provisions": [
+     "law 1/13 čl. 29 st. 1"
+    ],
+    "evidence": [
+     "scripts/discovery/schedules/k10-zpu-29.json"
+    ],
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-zpu-29"
+    ],
+    "note": "Collisions at exactly 5, 10, 15, 25 and 30 years, one finding; no gap from one year.",
+    "findings": [
+     "BIH-4431"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law 1/13 čl. 3 e, 27, 28, 32, 37, 41",
+     "decision 6/23 čl. 4, 6",
+     "maternity decision točke II, III, VI",
+     "Odluka 10/26 čl. 4, 8",
+     "Uredba 5/26 čl. 7",
+     "Naputak 10/25 čl. 12, 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Shares of an average pay, time limits counted from an event and waiting times: computed values or single thresholds without a second rule on the same measure. Read by hand, not searched by the grid."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Naputak 10/25 čl. 1–18",
+     "Odluka 10/26 čl. 1–15",
+     "maternity decision točke I–IX",
+     "decision 6/23 čl. 1–12",
+     "decision 3/18 čl. 1–3",
+     "Uredba 5/26 čl. 1–12",
+     "law 1/13 čl. 1–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Every condition read for parts that exclude each other. Uredba 5/26 čl. 3 st. 1, second half, would be dead only if čl. 4 prevailed: recorded as a conflict (BIH-4439).",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "found",
+    "provisions": [
+     "Naputak 10/25 čl. 1–18",
+     "Odluka 10/26 čl. 1–15",
+     "maternity decision točke I–IX",
+     "decision 6/23 čl. 1–12",
+     "decision 3/18 čl. 1–3",
+     "Uredba 5/26 čl. 1–12",
+     "law 1/13 čl. 1–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Documents and time limits read for what can exist when due.",
+    "findings": [
+     "BIH-4434",
+     "BIH-4441"
+    ],
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision 6/23 čl. 2",
+     "law 1/13 čl. 3, 4, 22, 36",
+     "the other acts: no definitions of terms"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/naputak-o-utvrdjivanju-prava-na-obvezno-zdravstveno-osiguranje-osoba-koje-nisu-osigurane-po-drugoj-osnovi corpus/canton-10/odluka-o-djecjem-doplatku corpus/canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci corpus/canton-10/odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji corpus/canton-10/odluka-o-visini-iznosa-doplatka-za-djecu corpus/canton-10/uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta corpus/canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije"
+    ],
+    "note": "Three definitions. The one circle listed (Neuposlena rodilja, no_meaning?) comes from the paragraph running on into the definition of Korisnik prava; the first definition does not use its own term. No two definitions of one term in one scope.",
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "Naputak 10/25 čl. 1–18",
+     "Odluka 10/26 čl. 1–15",
+     "maternity decision točke I–IX",
+     "decision 6/23 čl. 1–12",
+     "decision 3/18 čl. 1–3",
+     "Uredba 5/26 čl. 1–12",
+     "law 1/13 čl. 1–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Scope articles (čl. 1 of each act) against the outcomes given. The late claim under law 1/13 čl. 32 is recorded as a conflict with the federal law (BIH-4427). A missing new decision on the amount of the allowance is a failure to implement, not a gap.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "acts": [
+     "canton-10/odluka-o-visini-iznosa-doplatka-za-djecu"
+    ],
+    "provisions": [
+     "decision 3/18 čl. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Force from adoption, before publication. Whether the decision outlived the repeal of 2/18 stays open.",
+    "findings": [
+     "BIH-4446"
+    ]
+   },
+   {
+    "state": "searched_no_defect",
+    "acts": [
+     "canton-10/naputak-o-utvrdjivanju-prava-na-obvezno-zdravstveno-osiguranje-osoba-koje-nisu-osigurane-po-drugoj-osnovi",
+     "canton-10/odluka-o-djecjem-doplatku",
+     "canton-10/odluka-o-pravu-na-naknadu-umjesto-place-zeni-majci",
+     "canton-10/odluka-o-pravu-na-novcanu-pomoc-neuposlenoj-rodilji",
+     "canton-10/uredba-o-novcanoj-potpori-roditeljima-u-prvoj-godini-zivota-djeteta",
+     "canton-10/zakon-o-posredovanju-pri-uposljavanju-i-socijalnoj-sigurnosti-neuposlenih-osoba-hercegbosanske-zupanije"
+    ],
+    "provisions": [
+     "Naputak čl. 17, 18",
+     "Odluka 10/26 čl. 14, 15",
+     "maternity decision točka IX",
+     "6/23 čl. 11, 12",
+     "5/26 čl. 12",
+     "law 1/13 čl. 52–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "Dates, repeals and transitional rules read: all in force together from 18 August 2026; the replaced acts of 11/99, 1/05, 6/15, 2/18 and 6/18 are not compared."
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "Naputak 10/25 čl. 1–18",
+     "Odluka 10/26 čl. 1–15",
+     "maternity decision točke I–IX",
+     "decision 6/23 čl. 1–12",
+     "decision 3/18 čl. 1–3",
+     "Uredba 5/26 čl. 1–12",
+     "law 1/13 čl. 1–55"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3306-k10-unemployed-families.md"
+    ],
+    "note": "No quotas, shares of one whole or composition rules; the one board (law 1/13 čl. 7: five members) has no composition rule.",
+    "whole_act": true
+   }
+  ]
+ }
+}
