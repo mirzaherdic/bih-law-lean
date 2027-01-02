@@ -2,6 +2,29 @@
 
 Part of `corpus/notes/rs.md`, which names the other parts.
 
+## Zakon o dječjoj zaštiti (MH-3252)
+
+Act: `rs/zakon-o-djecjoj-zastiti` (114/17 to 45/25); 254 norms on the whole act. Čl. 53 and 56 are deleted. Every paragraph and item has a norm.
+
+- **Cumulative lists** (čl. 36a st. 1, 36v st. 1) are one norm with each point as a condition.
+- **References left stale** by the amendments (`meta.json` notes) are in `refs` as printed with the provision meant beside them, or a condition says what is meant (čl. 15 st. 4, 24 st. 7, 59, 'čl. 10 st. 1').
+- **The body is often not named**: the norm then binds the Fund or its organisational unit (čl. 4, 27 st. 1, 38), and a condition says so. Such an addressee is our reading: do not rest a conflict on it alone.
+- **Čl. 58 to 58g, 59a** were added by amending laws; 'ovaj zakon' may mean the amending law, and a condition names it. Čl. 58 st. 2 and 58a st. 1 both speak of maternity leave in 2019.
+- **Amounts** rest on the Government's yearly decision (čl. 21), which is not in `corpus/`: compare percentages of this base only with each other.
+
+Leads seen while reading, not searched and not findings (the search is MH-3254):
+
+- First instance: čl. 38 gives it to the organisational unit of the Fund (čl. 59a st. 3: the centres only until the Fund's organisation is brought into line), while `rs/zakon-o-socijalnoj-zastiti` čl. 101 st. 1 tač. v says the centre decides at first instance on rights of child protection.
+- Who bears pay compensation in the first month of maternity leave: čl. 27 st. 3 the employer, from own funds; `rs/zakon-o-radu` čl. 112 st. 4 puts the compensation of st. 1 and 2 on the Fund with no exception. For half-time work compare čl. 31a and 33a (the employer pays, the Fund refunds) with `rs/zakon-o-radu` čl. 111 st. 3 and 113.
+- Loss of the child: čl. 16 st. 4 recognises maternity allowance for at least 60 days, `rs/zakon-o-radu` čl. 108 st. 3 maternity leave for at least 45 days. The first is for the unemployed mother, the second for the employed one, so no conflict by itself.
+- Half-time work: čl. 31 st. 1 and 33 st. 1 offer it to an adoptive parent or a person entrusted with the child beside the parents; `rs/zakon-o-radu` čl. 110 st. 2 only where the parents cannot care for the child. Čl. 31 st. 4 and 33 st. 4 recognise the refund for at most one year at a time.
+- The parent-caregiver up to the child's age of 30 (čl. 36a to 36g) and the supplement after it (`rs/zakon-o-socijalnoj-zastiti` čl. 37a): the carer's upper age of 65 (čl. 36v st. 1 tač. 3) has no counterpart there; 'pomoć i njega drugog lica i lična invalidnina' (čl. 36v tač. 7) may be read as one or both.
+- Čl. 24 st. 1 tač. 1 counts the six months before the month of the claim, st. 5 the six months before its day; st. 6 speaks of income 'realised in that period' by an applicant who realised none.
+- Čl. 17 st. 1 (up to 15, in regular schooling) beside čl. 18 st. 3 (up to 18) and čl. 19 (18 or 26): čl. 17 states no exception.
+- Čl. 28 st. 1 asks for contributions paid in the last year, while čl. 29 st. 3 covers months with no reported base in the last 18.
+- Čl. 11 st. 2 names the adoptive parent, čl. 36 st. 2 the foster parent instead.
+- Čl. 60 keeps the old bylaws until those of čl. 59 are issued; čl. 59a's rulebook is not named.
+
 ## Zakon o socijalnoj zaštiti (MH-3056)
 
 Act: `rs/zakon-o-socijalnoj-zastiti` (37/12 to 59/26); 578 norms on the whole act (26 of them from MH-2526, for BIH-3597). Čl. 30 is deleted. Every paragraph and item has a norm; six long lists
