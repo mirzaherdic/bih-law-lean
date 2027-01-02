@@ -124,6 +124,14 @@ Srednjobosanski kanton, pay law 12/25. Looked at in MH-2132 (BIH-3094, 3095, pro
   only, and that nothing collides if the minister merely confirms the share. Whether two posts differ is an `OpenTerm`.
 - **With a ceiling ('do 30%') nothing collides**: look whether an amendment turned it into a fixed share.
 
+## A canton's base for police salaries against the federal cap of 90%
+
+FBiH police pay law 45/10 čl. 33 st. 1 (MH-2278, BIH-2454, proved twice). Without words that decide, the finding stays a `candidate`.
+
+- **Whether the cap reaches an act that sets only the base** (an agreement with the unions) is open: the sentence opens with the canton's 'propis' on coefficients and ends with a limit on the 'osnovna plaća'. Make it an `OpenTerm`, and
+  prove what collides if it does not (the canton's decision on coefficients, with that base). Certified twins on the 70% floor (BIH-1311, 1433) rest on a cantonal law, not on an agreement.
+- **'Osnovna plaća' against 'plaća'**: prove both readings, and take as witness a post without a supplement and an officer without years of service, where they agree. Say how large a supplement, and how many years counted on the federal side alone, end the collision.
+
 ## A decree that sets what its law keeps for a special law
 
 'Posebnim zakonom utvrđuje se vrijednost koeficijenata … te … iznosi naknada' beside 'Vlada … donijet će uredbe o: … plaćama, naknadama' of the same law (Bosansko-podrinjski kanton police law čl. 107, 141; MH-2218, BIH-3236, certified for the coefficients):
