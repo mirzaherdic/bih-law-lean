@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3663 · BIH-4149 to 4153 proved once (a public event reported late must be banned, five cantons, vs European Convention čl. 10 and Covenant čl. 19), each on the open term of necessity; European Court case law on performances read; cross-check filed
 - 2027-01-02 · MH-3666 · Rejected BIH-4164 and BIH-4165 with theorems ('javna priredba' defined twice in the events laws of USK and ZDK), the answer of BIH-3346 to 3348; no cross-check to file
 - 2027-01-02 · MH-3675 · Proved BIH-4197, 4198 and 4199 once (who disposes of seized objects, no complaints after a direct sale; RS rulebook 91/20); rejected BIH-4196 (only forfeited bail is booked as revenue)
 - 2027-01-02 · MH-3672 · BIH-4185, 4186, 4187 (RS juvenile justice law against the register of sexual offenders against children) and BIH-4188 (report due before the law existed) proved once, left candidates; readings that remove them proved as controls
