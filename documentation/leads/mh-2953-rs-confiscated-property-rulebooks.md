@@ -25,6 +25,8 @@ Short names: **C** the law on the confiscation of property derived from crime (6
 | BIH-4202 | R 55(2) tač. 3 / 55(1) | `impossible_duty`: is (2) a leave to keep the deposit longer |
 | BIH-4203 | K 2(2), 6(1) / C 7(3) | do other posts manage confiscated property |
 
+Outcome of MH-3675: BIH-4196 rejected (R 121 covers only forfeited bail, an inference from R 110 and E 10), BIH-4197, BIH-4198 and BIH-4199 proved once. Open for 4197 and 4198: whether C 65 and 66 cover these objects.
+
 Outcome of MH-3676: BIH-4200 rejected (O 568 and 121(3) give way to special regulations), BIH-4202 rejected (55(2) is an exception that covers the time until the ground is known), BIH-4201 and BIH-4203 proved once.
 
 Outcome of MH-3944 (cross-check): BIH-4203 certified; BIH-4201 proved twice and left a candidate, since no words decide whether the lease must leave the tenant in the property.

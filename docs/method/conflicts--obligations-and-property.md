@@ -31,3 +31,8 @@ Decided in MH-2777 on the Brčko land register law (BIH-3960 to 3962, rejected).
 - **A transitional article that carries old entries over** (čl. 266, 267) reaches what the founding procedure has established (čl. 243), not what another article has already left out (čl. 237 st. 2).
 - **Count the books each law names**: a law on entries 'u zemljišnim knjigama' does not reach the book of deposited contracts, so the older rule on both books is not the narrower one.
 - **A day a ruling must name although it runs from delivery** can be written on the copy at delivery, where the law has the court write on that copy later. No `impossible_duty`.
+
+## 'У виђеном стању' in a rulebook against the liability for defects
+
+RS rulebook 91/20 čl. 34 st. 5, 78 st. 3. The lease chapter of the law on obligations gives way to special regulations (čl. 568; MH-3676, BIH-4200, rejected); the sale chapter has no such article, and čl. 121 st. 3 only extends the seller's rules to other
+contracts, so for a sale by direct agreement the conflict stays (MH-3675, BIH-4199, proved once). Prove as controls čl. 487 by analogy, apparent defects only, and the rule as a mere clause of the contract.

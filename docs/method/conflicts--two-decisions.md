@@ -60,3 +60,12 @@ Decided in MH-2863. All are inferences: say so, and prove the other reading as a
   document alone. Where the later law does not name the case itself, the earlier rule stays the narrower one and the conflict genuine, unlike BIH-3035. Prove as a control that nothing collides if the earlier rule only sets an amount on top.
 - **A register fed by other records is not those records** (Central Register of drivers and vehicles, BIH-3037, rejected): see whether the law has the keepers of the records send it data and regulates the records elsewhere.
 - **Overlapping groups printed on a form that has to be filled in** (age 65 in '51 - 65' and '65 i stariji'; BIH-3172, rejected): a duty to fill in, no leave to choose. If one box honours the form and the article, nothing collides.
+
+## Seized things handed to an agency: the court's choice or the Government's
+
+Decided in MH-3675 on the RS rulebook on confiscated property (91/20 čl. 121) against the misdemeanour law čl. 61 st. 3 and the criminal procedure law čl. 91 st. 3 (BIH-4197, 4198, proved once):
+
+- **A rulebook that treats these things like confiscated property may only repeat a later law** (65/18 čl. 65, 66). Whether that law covers them is open: its definition speaks against, its list of what the Agency manages for. Prove as controls the
+  law that covers them, compared by its item and compared whole; without words that decide, the finding stays a `candidate`, also after a cross-check.
+- **'Повјерени … на основу правоснажних судских одлука', of bail** (BIH-4196, rejected) means bail declared forfeited: the other things in the sentence are finally taken, and the sister rulebook (21/19 čl. 10) tells the two kinds of bail apart. An
+  inference: prove all bail as a control.
