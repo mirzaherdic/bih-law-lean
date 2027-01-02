@@ -78,4 +78,6 @@ Decided in MH-2664: BIH-2616 and 2620 proved once, BIH-2618 and 2619 rejected; t
 
 Decided in MH-2671: BIH-2615 proved once; the reading of KU čl. 5 st. 1 towards the pay law is in the same section.
 
+Decided in MH-1913: BIH-2612, 2613 and 2614 proved once, with čl. 5 st. 1 as giving way to the pay law (open since MH-2754) proved as a control; for BIH-2614 it is also open whether the agreement's 'neradni dani' include Sundays.
+
 Decided in MH-1914: BIH-2617 proved once, with the reading of KU čl. 5 st. 1 towards ZDS left open, as for the police officers' law (BIH-2635).

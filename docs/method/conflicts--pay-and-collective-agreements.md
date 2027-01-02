@@ -49,6 +49,10 @@ Decided in MH-2664 (BIH-2616, 2620, proved once; BIH-2618, 2619, rejected). All 
   rule gives way (čl. 11 st. 4). Whether a law on one matter or one service (pay, civil service, police) is such a 'poseban propis' is not decided by this: look at the agreement's own rule on that matter.
 - **Whether it gives way to the state pay law is open** (MH-2754, BIH-2615, proved twice; MH-2671 had read it as not giving way). For that: čl. 27, 28 and 33 regulate what the law regulates too, and čl. 30 sends to the law only the other allowances. Against: this law is a
   special one on these very allowances, and the agreement's pay chapter keeps work where the law leaves an amount open or sets only a limit (čl. 24 with law čl. 7 st. 4; čl. 25, 26, 29). Prove the clause as `yields` as a control; without words that decide, the finding stays a `candidate`.
+  So too BIH-2612 to 2614 (MH-1913, proved once).
+- **'Neradni dani' (čl. 28 st. 3 b) and Sundays** (MH-1913, BIH-2614): the plain word and the opening words of pay law čl. 36 st. 1 include a Sunday outside the working week; decision 4/09 čl. 3 st. 1 explains the law's word as religious holidays only, and then čl. 30
+  sends Sundays to the law. Prove both; without words that decide, the finding stays a `candidate`.
+- **'In favorem laboratoris' (heading of čl. 5) with st. 2** binds an employer's general act. It does not make the agreement's own sums minimums against a law. Prove the floor as a control.
 - **Whether it gives way to the state police officers' law or the civil service law is open** (MH-1922, BIH-2635, 2636; MH-1914, BIH-2617; proved once): each is the special law of one service, and the agreement's rule would keep the other employees. Prove the clause as `yields` as a control.
 - **'U skladu sa zakonima' (čl. 8)** orders conformity and is no priority clause.
 - **Ask whom the agreement's rule reaches**: it binds its parties (law čl. 91 st. 3, agreement čl. 52), not an entity's pension fund (BIH-2619); 'dogovorom ili medijacijom' (čl. 55) speaks of the parties' disputes (čl. 40), not of an employee's suit (BIH-2618).
