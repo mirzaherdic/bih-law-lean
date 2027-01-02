@@ -262,3 +262,24 @@ Act: `fbih/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (29/05). All 74 art
   - Čl. 41 st. 2 and čl. 28 st. 2 cite 'the expert advisory body of čl. 64'; čl. 64 has two.
   - Čl. 67 st. 2 and čl. 68 st. 2 order a ban on the activity; Zakon o prekršajima čl. 32 st. 3 lets the court impose one, from three months to one year.
   - Čl. 50 st. 2 and čl. 61 give tasks to ministries of Bosnia and Herzegovina, čl. 55 and 56 sanitary supervision at the border to federal inspectors.
+
+## Laws on doctors and on nursing and midwifery (MH-3326)
+
+Acts: `fbih/zakon-o-lijecnistvu` (56/13, 69 articles, 198 norms), `fbih/zakon-o-sestrinstvu-i-primaljstvu` (43/13, 53 articles, 163 norms)
+
+- **Extracted** by `scripts/corpus/fbih_doctors_nurses_norms.py` (rerun it after a rebuild). Paragraphs are cited by position; items 'N)' have `tač.` ids, dashes and the lists printed '1.' (doctors čl. 5 st. 3, nurses čl. 48) are "(item k) …".
+- **Addressees.** Those of MH-125: `health worker (doctor of medicine; liječnik)`, `(foreign doctor; stranac-liječnik)`, `(nurse or midwife; …)`, and `(nurse; …)` where the text leaves midwives out (nurses čl. 24, 25). A passive provision has a condition saying that it names no body.
+- **The two laws are largely the same text**: foreigners, licence, unworthiness, refusal of help, missing equipment, volunteer work, quality. A finding on one is to be checked on the other.
+- **Other laws apply accordingly** where these do not provide otherwise (doctors čl. 67, nurses čl. 50).
+- **References as printed.** Doctors čl. 14 st. 1 ('slučajevima iz stava 1. ovog člana', they are in čl. 12 st. 1) and čl. 56 st. 3 (below).
+- **Leads, not findings** (search: MH-3328).
+  - Doctors čl. 62 items 2, 5, 7 and 11 carry a fine of 250–1.500 KM; čl. 63 applies the penal provisions of the health care law to the same four items (its čl. 230: 250–1.000 KM).
+  - Doctors čl. 62 item 2 fines a breach of 'duties' in čl. 37, which holds only a permission to refuse care.
+  - Doctors čl. 56 st. 3 asks a foreign volunteer for the consent of the Federal Ministry 'in the sense of čl. 12'; čl. 12 st. 2 gives volunteer work to the cantonal ministry. It also asks for the general conditions, while čl. 11 st. 3 frees volunteers
+    who do no direct medical work from the licence.
+  - Doctors čl. 30 st. 2 makes membership of the chamber voluntary for four groups; the health care law, čl. 221 st. 1, obliges health workers to join.
+  - Doctors čl. 42 st. 3 keeps the secret for a doctor called as a witness; the health care law, čl. 138 st. 5, orders the data to be given in criminal and civil procedure and to ministries and chambers.
+  - Doctors čl. 44 st. 4 counts ten years from the final service; the law on records, čl. 64 st. 1, from the last entry or, for the health file, from discharge from hospital.
+  - Nurses čl. 48 item 1 fines any work 'contrary to this Law', beside items 2 to 4 and čl. 49, which sends missing exams and records to the health care law. The harm to a patient of čl. 37 indent 1 has no item of its own.
+  - Nurses čl. 23 speaks of the 'odobrenje za samostalan rad', the other articles of the licence; the health care law, čl. 47 st. 5, uses the two as one.
+  - Nurses čl. 11 st. 6 and čl. 28 st. 4: no regulation found (`corpus/sources/fbih--health-records.md`), though čl. 51 gave six months.

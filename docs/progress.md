@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3326 · Norms of the FBiH laws on doctors (56/13: 198) and on nursing and midwifery (43/13: 163), every paragraph and item linked; leads for the search MH-3328 in corpus/notes/fbih--health.md
 - 2027-01-02 · MH-3362 · Extract norms: RS Zakon o apotekarskoj djelatnosti (119/08 to 90/23, 220 norms) and Zakon o zdravstvenim komorama (35/03, 71 norms), every paragraph and list item linked; leads for the search MH-3364 in corpus/notes/rs--health.md.
 - 2027-01-02 · MH-3297 · Twelve Sarajevo Canton bylaws under the veterans' law ingested (scholarships, housing, return, one-off aid, spa treatment, flats, burial places, working capacity, three instructions on allowances and funerals; 254 articles), amendments and one correction applied (54 edits), no lint finding. The rest, scans and damaged text layers, is MH-3608; norms MH-3609, MH-3610.
 - 2027-01-02 · MH-3289 · Extracted the norms of the Srednjobosanski kanton social protection law (486) and law on supplementary rights of veterans (206); every paragraph and list item covered; leads for the search MH-3290 in the notes.
