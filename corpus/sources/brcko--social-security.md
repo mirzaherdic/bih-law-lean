@@ -19,7 +19,8 @@ law (`corpus/sources/brcko.md`, MH-129).
 - **Pension law assumed**: neither entity's by name. Čl. 63 st. 1 says 'u skladu s entitetskim propisima'; the Institute's rulebook of 2016 leaves it to the entity fund 'u čiju korist se uplata vrši' (čl. 3).
 
 Bylaws: the Employment Institute posts them on `zzzbrcko.org`, a JavaScript app whose pages are JSON (`https://zzzbrcko.org/api/pages/<slug>`: `pravilnici`, `statut`, `zakoni`, `odluka-o-utvrdivanju-obveznika-…`).
-**None is ingested yet: MH-3263.** First pages read, number 2 whole; the server refused connections after eight parallel requests, so fetch one file at a time.
+**All eight are ingested (MH-3263)** by `scripts/corpus/brcko_employment_bylaws.py`; the files, also the Cyrillic copies, and their whole hashes are in `brcko_employment_bylaws_acts.py`. The server refused connections after eight parallel
+requests, so fetch one file at a time. No Cyrillic copy of number 1 was found; number 6 has the Government's consent, number 1 dates its consent in the enacting clause, number 3 needs one (čl. 20) and names none. Whether numbers 2, 7 and 8 still apply: `corpus/notes/brcko.md`.
 
 | No. | Act | File under `zzzbrcko.org/` | State | SHA-256 |
 |---|---|---|---|---|

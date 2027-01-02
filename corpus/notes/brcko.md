@@ -240,6 +240,39 @@ Act: `brcko/zakon-o-zaposljavanju-i-pravima-za-vrijeme-nezaposlenosti`. No norms
 - **Pensions**: čl. 63 needs an entity's pension law and does not say which (`corpus/sources/brcko--social-security.md`); čl. 72 st. 1 tač. h ends the record at 65.
 - **Two transitional rules, two dates**: 'ovog zakona' in čl. 81a is 31/24, in čl. 18a 38/26.
 
+## Bylaws of the Employment Institute of Brčko District (MH-3263)
+
+Acts, all built by `scripts/corpus/brcko_employment_bylaws.py`; short names used below:
+
+- **Records** `brcko/pravilnik-o-vodjenju-evidencija-aktivnom-trazenju-zaposlenja-prijavi-i-javljanju-lica-na-evidenciju-zavoda-za-zaposljavanje-brcko-distrikta-bosne-i-hercegovine` (04-899/25)
+- **Contents** `brcko/pravilnik-o-sadrzaju-evidencija-zavoda-za-zaposljavanje-brcko-distrikta-bosne-i-hercegovine` (04-828/23)
+- **Insurance time** `brcko/pravilnik-o-uslovima-i-nacinu-za-ostvarivanje-prava-na-uplatu-doprinosa-za-penzijsko-invalidsko-osiguranje-nezaposlenih-lica` (04-736/16)
+- **Incentives** `brcko/pravilnik-o-mjerama-za-podsticaj-zaposljavanja` (04-1918/25)
+- **Contributions** `brcko/odluka-o-utvrdjivanju-obveznika-osnovici-i-stopi-doprinosa-kontroli-obracuna-i-uplata-doprinosa-za-obavezno-osiguranje-za-slucaj-nezaposlenosti` (04-786/23)
+- **Statute** `brcko/statut-zavoda-za-zaposljavanje-brcko-distrikta-bosne-i-hercegovine` (04-230/25)
+- **Funds** `brcko/pravilnik-o-koriscenju-sredstava-zavoda-za-zaposljavanje-brcko-distrikta-bih` (2015, 04-649/20)
+- **Grants** `brcko/pravilnik-o-finansiranju-i-sufinansiranju-programa-i-projekata-od-javnog-interesa-udruzenja-fondacija-i-drugih-pravnih-i-fizickih-lica-od-strane-zavoda-za-zaposljavanje-brcko-distrikta-bih` (04-1710/21)
+
+**Do the three under the repealed law 33/04 still apply** (Insurance time, Funds, Grants)? Their texts do not say. The law 1/23 (čl. 82) repeals the old law and no bylaw; čl. 79 st. 1 gives the Institute 90 days to align
+its general acts and no later act repealing these three was found; the Institute listed them as its rulebooks on 3 July 2026. Čl. 80 keeps the old rules for rights and procedures begun before. A finding on them has to say this.
+Cite them as acts the Institute still publishes, not as certainly in force.
+
+No norms yet. Leads read in the texts while ingesting, not searched or decided:
+
+- **Insurance time, after 65**: čl. 10 st. 1 stops the record and the payment at 65; čl. 11 goes on with both until the minimum for a pension is reached. The law čl. 72 st. 1 tač. h and Records čl. 19 st. 1 tač. h end the record at 65 without exception.
+- **Records, employer's unpaid contributions**: čl. 16 st. 1 tač. e excuses not reporting; st. 4 lets the officer put a person back only for tač. a) to d). The excuses of čl. 19 st. 4 and the law čl. 72 st. 4 have no tač. e.
+- **Records, prison**: rights rest for detention or prison of up to three months (čl. 17, with 15 days to report); the law čl. 56 interrupts the benefit only over 90 days and gives 30 days to claim again.
+- **Records, in person**: čl. 13 st. 4 (always in person) against čl. 15 st. 2 (family members report for a woman around childbirth) and st. 1 (no duty during training).
+- **Contents**: čl. 7 and čl. 2 st. 1 tač. d keep records of employers and work permits, which Records čl. 4 st. 1 does not list (st. 2 allows other records).
+- **Incentives, two remedies**: čl. 15 st. 4 an objection, 8 days from posting the list; st. 5 an appeal to the same Board, 8 days from receipt of the director's decision; only the decision on the objection is final (st. 6). Law čl. 48 st. 2 asks for two instances.
+- **Incentives, who decides**: čl. 14 st. 1 (the Board approves the funds) and čl. 15 st. 1 (the director adopts the list by which they are approved).
+- **Incentives, references that look wrong** (same in both copies): čl. 7 st. 5 cites čl. 6 tač. d for training courses (tač. f fits); čl. 7 st. 6 cites its own article; čl. 9 st. 2 cites čl. 7 st. 2 (čl. 8 st. 2 fits);
+  čl. 10 st. 3 cites tač. e for the number of employees (tač. g fits); čl. 12 st. 2 derogates from čl. 12 itself. Čl. 8 st. 3 leaves out tač. c (proof of no bankruptcy), which čl. 10 st. 1 tač. d requires.
+- **Funds, order of payment**: čl. 4 st. 2 and 3 pay the Institute's costs, pay and Board before benefits; Statute čl. 24 st. 1 tač. a puts users' rights first ('prioritetno').
+- **Statute**: čl. 18 st. 4 tač. d cites tač. c, which holds duties, for 'zloupotreba ovlaštenja'; compare the grounds with the law čl. 18 st. 6. Čl. 12 st. 2 sets a gross fee by an average net pay.
+- **Grants**: čl. 5 st. 1 cites 'stav (1) ovog člana' for the applicants of čl. 4 st. 2; čl. 16 st. 6 returns the unspent money in every case of st. 3, st. 7 all of it in tač. c) to f).
+- **Contributions**: čl. 4 st. 2 takes the lowest base from 'propisi entiteta' without saying which entity (compare the law čl. 63, above).
+
 ## Infectious diseases and the smoking ban (MH-3102)
 
 Acts: `brcko/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti-brcko-distrikta-bosne-i-hercegovine` (41/20), `brcko/zakon-o-zabrani-pusenja-i-drugih-oblika-upotrebe-duhana-i-duhanskih-proizvoda-na-javnim-mjestima-u-brcko-distriktu-bosne-i-hercegovine` (53/17, 32/19)

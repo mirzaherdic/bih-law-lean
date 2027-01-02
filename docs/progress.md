@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3263 · Ingested the eight bylaws of the Employment Institute of Brčko District (164 articles and twelve forms), transcribed from scans and compared with the Cyrillic copies (none found for the contributions decision); one printing slip entered by the linter; notes say what the texts show on whether the three made under the repealed law still apply; filed the extraction (MH-3598) and the candidate search (MH-3599)
 - 2027-01-02 · MH-3291 · Extracted 199 norms from the Herzegovina-Neretva Canton law on the supplementary rights of veterans (62 articles, every paragraph and item linked); leads for its candidate search in the canton's notes.
 - 2027-01-02 · MH-3282 · Surveyed Tuzla Canton's bylaws on social protection and veterans' supplementary rights: state and gazette of each, gaps recorded; ingest filed as MH-3593 to MH-3597
 - 2027-01-02 · MH-3252 · Extracted the norms of the RS law on child protection (114/17 to 45/25): 254 norms, every paragraph and item linked; conventions for child protection laws and leads for the candidate search (MH-3254)

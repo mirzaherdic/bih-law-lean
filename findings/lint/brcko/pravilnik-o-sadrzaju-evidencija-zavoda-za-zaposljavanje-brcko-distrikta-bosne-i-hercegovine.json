@@ -1,0 +1,17 @@
+[
+ {
+  "id": "LINT-00655",
+  "category": "repeated_word",
+  "act": "brcko/pravilnik-o-sadrzaju-evidencija-zavoda-za-zaposljavanje-brcko-distrikta-bosne-i-hercegovine",
+  "article": "čl. 1",
+  "quote": "se se",
+  "target": "'se' twice",
+  "word": "se",
+  "paragraph": 1,
+  "offset": 25,
+  "evidence": "'se se' in čl. 1, the same word twice in a row. Not checked against the gazette page.",
+  "certainty": "probable",
+  "lean": "BihLaw.Lint.Generated.BrckoPravilnikOSadrzajuEvidencijaZavodaZaZaposljavanjeBrckoD.lint_00655",
+  "found_in": "MH-3263"
+ }
+]
