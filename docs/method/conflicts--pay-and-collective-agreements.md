@@ -11,7 +11,7 @@ State Zakon o plaćama i naknadama u institucijama BiH (50/08) čl. 58: until it
 
 ## Decisions of the Council of Ministers against the state pay law
 
-Decided in MH-3884 (BIH-2541 to 2544, 2606) and MH-3885 (BIH-2539, 2540, 2607), proved once; BIH-2539, 2540 and 2607 certified in MH-3980. All are inferences: say so, and prove the other reading as a control.
+Decided in MH-3884 (BIH-2541 to 2544, 2606; certified in MH-3979) and MH-3885 (BIH-2539, 2540, 2607; certified in MH-3980). All are inferences: say so, and prove the other reading as a control.
 
 - **A higher upper limit in the decision** collides only as a permission, where the decision also gives the power to set the amount; as a bare limit it does not.
 - **An order of the law to align the bylaws** (čl. 57a), or a new text of the law the decision repeated, ends no decision by itself.
