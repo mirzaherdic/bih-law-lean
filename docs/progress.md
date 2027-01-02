@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2240 · Srednjobosanski kanton police collective agreement: BIH-3246 (surplus for a security obstacle), BIH-3247 (probation prolonged by absence) and BIH-3248 (leave bands) proved once; BIH-3251 (points for three grades) reread, stays a candidate (gap, no proof predicate)
 - 2027-01-02 · MH-2268 · BIH-3281 (Kanton Sarajevo police agreement, floor of the basic salary against the federal cap) proved once on the open term of BIH-2412; stays a candidate
 - 2027-01-02 · MH-2204 · Cross-check of BIH-0603 (Posavski) and BIH-3208 (Unsko-sanski), a firearm against a fleeing vessel: both proved twice; they stay candidates, because the ban on firing only to prevent an escape can be read as a rule for certain cases (conflict) or as a limit on every use (settled), and no words of the acts decide
 - 2027-01-02 · MH-2238 · Certify: BIH-3239, 3241, 3242 and 3243 (Srednjobosanski kanton decree on police allowances against the police pay law) proved once, stay candidates until the cross-check
