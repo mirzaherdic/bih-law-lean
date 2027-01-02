@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1885 · ŽZH interior ministry's agreement 20/24, police pay: BIH-2521, 2523, 2524 proved once, BIH-2522 proved once on two open terms; BIH-2531 stays open (pages of 14/26 and the amendment 16/26 not readable)
 - 2027-01-02 · MH-3966 · Cross-check of BIH-4382, 4384, 4385 (Tuzlanski kanton, permanent and care allowance): each proved twice; BIH-4382 certified, BIH-4384 and 4385 stay candidates because the text leaves the deciding reading open
 - 2027-01-02 · MH-3978 · Cross-check certifies BIH-2949, BIH-0600 and BIH-2945; BIH-2956 (Kanton 10 look-alike firearms) is proved twice and stays a candidate, since no words decide whether the proviso of the ban on category A reaches the approval for category B.
 - 2027-01-02 · MH-3980 · Cross-check of the state pay decisions: BIH-2539, BIH-2540 and BIH-2607 certified; BIH-2605 (travel allowance at exactly 80 km) proved twice, stays a candidate because no words decide whether 'do 80' includes 80.

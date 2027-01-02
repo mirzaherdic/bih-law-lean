@@ -324,4 +324,9 @@ Searched on 2026-12-28 for a change or extension of the Kolektivni ugovor za dje
 - **It exists**: a 'Sporazum o izmjenama i dopunama Kolektivnog ugovora', signed on 25. 5. 2026 and published in Narodne novine ŽZH **16/26**, reported by hercegovina.info (25. 5. and 23. 7. 2026). By that report it extends the agreement to
   11. 9. 2028 and changes čl. 32, the supplements for special conditions, clothing money and pay for a vacant post; daily rest (čl. 13) is not named. It is to apply once the canton's pay laws do.
 - **Text**: not read. The Assembly's gazette archive opens issues to guests only after 365 days. No other copy turned up in two web searches. Press reports are no source for the corpus.
+- **Searched again on 2027-01-02 (MH-1885)**: the gazette date is 16. 7. 2026 (contents list of a commercial database, paragraf.ba, which gives titles only); the ministries of the interior and of finance post no copy (media lists
+  since May 2026), and one more web search found none. Two press reports (hercegovina.info, vrisak.info) add what bears on findings: the changes apply once the police pay law does, and the agreement's provisions on the same
+  matters then cease. Press only: a lead, never a source.
+- **Pp. 847 to 851 of 14/26 (the police pay law)**: still missing. The justice ministry's files of 14/26 (`mpiuzzh.gov.ba/Dokumenti/ZPP/`, `zakon-plac-nakn-14-26.pdf`, `zakon-arh-dj.-14-26.pdf`) hold items 519 and 521, so only
+  the first and the last page of the law (item 520), as the inspection authority's files do.
 - **For the findings on this agreement** (BIH-2521 to 2532, 2564 to 2573): the end 'about 10. 12. 2026' holds only without this extension, and those on supplements and vacant posts meet changed articles.

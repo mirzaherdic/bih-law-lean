@@ -71,4 +71,6 @@ Models: `mh-1053-…`, `mh-1817-…`, `mh-1825-bpk-police-agreement.md`. The can
 - definition_defect: `definitions.py` on KU, ZPS and 14/26: ten definitions, none in KU, no term twice. 'Radno mjesto' (14/26 čl. 2 b) uses the word itself: the post in the ministry's rulebook, readable.
 - temporal_scope: the dates above; they limit BIH-2521, 2523 and 2531, no separate finding.
 
+Result of MH-1885: BIH-2521 to 2524 proved once; BIH-2531 not formalized (čl. 19 of 14/26 and the amendment 16/26 are not readable).
+
 Certify batches: MH-1885 (pay), MH-1886 (leave, transfer, probation, rest).

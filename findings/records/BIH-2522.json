@@ -43,7 +43,25 @@
       "quote": "Plaća iz stava 2. ovog člana se povećava za 0,5 % za svaku punu godinu radnog staža, s tim da ukupno povećanje ne može biti veće od 20 %."
     }
   ],
-  "explanation": "Found in MH-1871. Twin of BIH-1542 (Kanton Sarajevo), BIH-2413 (USK) and BIH-2442 (BPK); BIH-1744 is the same clash of the canton's own pay law from 1. 6. 2026. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, as the act's corpus notes report it: a frame of principles). Addressee: the canton, whose Government signed the agreement and pays the increase. Witness: an officer with ten years and three months of ordinary service: 5,5% against 5%; with exactly ten years on police duty, counted 16 months for 12 (čl. 104 of the canton's police officials law), 7% against 5%. One salary is paid. Priority: the agreement is younger (2024) but a lower act of the canton; no clause of either decides. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 unless it was extended; no issue to 27/25 amends it, and the issues after that were not open to be read. Doubts: (1) 'kantonalni propis' may not take in a collective agreement; (2) 'usklađen' may ask only for the same elements and leave the way of counting to the canton; (3) the 0,5% may be read as a minimum.",
+  "explanation": "Found in MH-1871. Twin of BIH-1542 (Kanton Sarajevo), BIH-2413 (USK) and BIH-2442 (BPK); BIH-1744 is the same clash of the canton's own pay law from 1. 6. 2026. The federal law binds the canton through čl. 1 and 31 to 35 (U-36/11, as the act's corpus notes report it: a frame of principles). Addressee: the canton, whose Government signed the agreement and pays the increase. Witness: an officer with ten years and three months of ordinary service: 5,5% against 5%; with exactly ten years on police duty, counted 16 months for 12 (čl. 104 of the canton's police officials law), 7% against 5%. One salary is paid. Priority: the agreement is younger (2024) but a lower act of the canton; no clause of either decides. Time: the agreement is in force from 11. 9. 2024 for 24 months and then at most 90 days (čl. 62, 67), so to about 10. 12. 2026 by its own text. By press reports the agreement of 25. 5. 2026 on its amendment (16/26 of 16. 7. 2026) extends it to 11. 9. 2028; its text could not be read (searched again in MH-1885, 2 January 2027). Doubts: (1) 'kantonalni propis' may not take in a collective agreement; (2) 'usklađen' may ask only for the same elements and leave the way of counting to the canton; (3) the 0,5% may be read as a minimum. Proved in Lean (MH-1885, conflict) as a conditional conflict, on the two open terms of BIH-1542: whether an agreement the Government concludes as employer is a 'kantonalni propis' (doubt 1), and whether 'usklađen' covers the figure of čl. 7 st. 3 or only its elements (doubt 2; U-36/11, read in MH-1577, does not settle it, and its reasoning favours the elements, as an inference). If both are answered yes, the two collide for every officer who has been on police duty and has under 40 full years (collide_of_duty); if either is answered no, nothing collides (no_collision_if_any_fails). The Lean witness has nine and a half years on duty: 6,5% against 4,5%, and 6,5% against 6% if the federal 'radni staž' takes in increased duration (collide_if_federal_counts_increase). With 0,5% as a minimum nothing collides (compatible_if_minimum, doubt 3). The agreement's čl. 3 st. (3) cannot displace what a federal law asks of the canton. Until those terms are decided the finding stays a candidate, as its twins do. Whether the amendment of 2026 changed čl. 30 is not known; the witness is paid for October 2025.",
   "found_in": "MH-1871",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2522",
+    "theorem": "BihLaw.Findings.Bih2522.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "utvrdit će se kantonalnim propisom",
+      "article": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine čl. 31 st. 1",
+      "decided_by": "the Constitutional Court of FBiH or the court deciding a dispute on the officer's salary",
+      "why": "the law does not say whether a collective agreement the cantonal Government concludes as employer is a cantonal regulation"
+    },
+    {
+      "term": "biti usklađen sa članom 3. stav 2. i čl. 6., 7. i 9. ovog zakona",
+      "article": "Zakon o plaćama i naknadama policijskih službenika Federacije Bosne i Hercegovine čl. 31 st. 1",
+      "decided_by": "the Constitutional Court of FBiH or the court deciding a dispute on the officer's salary",
+      "why": "the law does not say whether a cantonal rule is aligned only with the same figures, or also with the same elements and other figures"
+    }
+  ]
 }
