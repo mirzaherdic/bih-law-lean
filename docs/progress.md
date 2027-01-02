@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3395 · Ingested the five West Herzegovina laws on the public health institute and the health centres of Ljubuški, Široki Brijeg, Grude and Posušje (35/23), 2/25 applied to two of them; filed MH-3614 (norms) and MH-3615 (search).
 - 2027-01-02 · MH-3308 · Norms of the West Herzegovina Canton acts on families with children (law 22/22 to 2/25, instruction 24/22 and 16/23, decisions 3/25 and 12/23) and of its veterans' law (3/20 to 22/22) read whole: 456 norms on 153 articles, every paragraph and item linked; notes with leads and conventions added. The candidate search is MH-3311.
 - 2027-01-02 · MH-3388 · Extracted 487 norms of five health acts: the Kanton 10 health insurance law 12/05 (381) and its rulebooks on founding pharmacies (37), pharmacy working time (18) and the pharmacy register (8), and the HNK rulebook on the free choice of doctor 10/18 (43); every paragraph and item is linked. Next: the search MH-3389.
 - 2027-01-02 · MH-3325 · Norms of the FBiH law on patients' rights (40/10: 333 norms, 83 articles) and the rulebook on consent forms (95/13: 50 norms, 9 articles and both forms) extracted, no unread unit; leads for MH-3327 in corpus/notes/fbih--health.md
