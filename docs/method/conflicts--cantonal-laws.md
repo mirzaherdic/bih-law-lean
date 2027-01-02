@@ -68,6 +68,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   **The same the other way round** (a federal law has the municipal body set the working hours of restaurants, a cantonal law lets it add two hours to 24.00; MH-2077, BIH-2990, rejected): who decides is the federal rule, how far the
   cantonal one, and a decision within the limit keeps both. An inference: prove the free choice as a control. Look whether the limit leaves the body something to decide, and for words on a free choice ('samostalno', 'slobodno').
 
+- **Who sets the price of an institution** (36/99 čl. 45 st. 1 'osnivač', against a canton's 'sama ustanova' for day care; MH-3738, BIH-4292, proved once; the same article in BIH-4416): whether the price is part of the 'rad' that čl. 49 st. 1 leaves to
+  the canton, and whether čl. 45 covers institutions without placement, is open. Prove each as a control; the finding stays a `candidate`.
+- **Articles an amendment puts into a range another article names ('100. do 103.')** (Unsko-sanski kanton čl. 101b, 107; MH-3738, BIH-4289, proved once): one act, so the later date does not decide. The old range, the inserted article as a complete rule of its
+  own, and the older rule compared for the new right alone give three results. Prove each; without words that decide, the finding stays a `candidate`.
+
 - **A cantonal rule on a federal right that is milder than the federal bar** (West Herzegovina, 60/23 čl. 4, 14 st. 1; MH-3967, BIH-4463, proved twice): whether leaving the right is one of the widenings čl. 4 leaves to the cantons is open, and no clause
   decides. Prove both; the finding stays a `candidate`. It does not reach a rule that gives less (BIH-4455) or only names another payer or recipient (BIH-4459, 4460, certified). Read a federal amount as a floor there: cantons may give more.
 
@@ -175,6 +180,11 @@ Decided in MH-2460 on the labour laws of two cantons:
   another paragraph of the article names the local community among the groups. The founder can give it a seat. An inference: prove both seats as the founder's own as a control. It does not reach seats tied to a structure ('predstavnik osnivača', BIH-0785, 0787).
 - **A certificate issued 'u roku sedam dana od … obavijesti o upisu' against a fine for enrolling without it** (Kanton 10 čl. 42, 44, 95; MH-3703, BIH-4281, rejected): the days are the last ones for issuing it, not the first, where the law owes it to a pupil
   who is moving. An inference: prove the certificate that exists only after the enrolment as a control.
+
+- **Herzegovina-Neretva law on veterans** (MH-3749, each proved once). Without words that decide, prove both readings; the finding stays a `candidate`.
+  - **A canton's sale of its own flats to their users, against Zakon o stvarnim pravima čl. 363 st. 1** ('ako posebnim zakonom nije drugačije određeno'; BIH-4348): the question of BIH-4555, whether a cantonal law is such a law.
+  - **Two paragraphs that put one payment on two budgets, by two statuses one person can have** (BIH-4342): they collide if each says which budget bears the payment, not if each only has its budget hold the money.
+  - **A fine on any 'pravno lice' where one item of its list binds only the canton and municipalities** (BIH-4343, ZP čl. 10): read down, that item has no offender left, though the article keeps others. Prove this beside the control of BIH-2823.
 
 ### A cantonal law that bars criminal proceedings
 
