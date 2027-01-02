@@ -58,10 +58,23 @@
       "article": "čl. 2",
       "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
       "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+    },
+    {
+      "jurisdiction": "canton:Unsko-sanski",
+      "rank": "law",
+      "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+      "gazette": "Službeni glasnik Unsko-sanskog kantona 9/26 – prečišćeni tekst, 13/26",
+      "article": "čl. 48",
+      "url": "https://www.sluzbeniglasnikusk.com/do.php?form=download&id=719",
+      "quote": "vodi propisanu evidenciju i prikuplja dokumentaciju o korisnicima socijalne zaštite"
     }
   ],
-  "explanation": "Candidate only, not formalized. Record: documentation/leads/mh-2948-legal-aid-cantons.md. Who: the Institute and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance, on the records of the centre for social work, files a request without the certificate and does not have it. The cantonal law has the request filed with the proofs enclosed; ZUP forbids requiring the party to obtain such a document and has the body obtain the data itself. The shape of BIH-1575 and BIH-2315 (both certified) and BIH-1191. Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2). Doubts: (1) the cantonal article puts the proof on the applicant; that the Institute must require it is an inference, weaker than in BIH-1575, where the rulebook names the documents, because the law says only dokazi. Where the proof may come from anyone, an Institute that obtains it keeps both. (2) Čl. 158 st. 4 speaks of obtaining ('pribavljaju'): an applicant who already holds the document is outside it. (3) čl. 18 st. 2 has other bodies give the Institute their data, but only on the facts in the statement of means, so it does not reach a status. (4) The decision is made 'u skladu' with the federal law on administrative procedure; this may be read as letting ZUP govern the proof too.",
+  "explanation": "Formalized and proved in MH-3539 (BihLaw.Findings.Bih4036.conflict : GenuineConflict), in the form of BIH-1575, BIH-2315 and BIH-4479 (certified). Who: the Institute, an independent cantonal administrative organisation that decides on the request by a ruling (so ZUP binds it, čl. 1 st. 1), and an applicant whose right rests on a status another body has recognised and keeps on record. Witness: a beneficiary of permanent social assistance, on the records of the centre for social work, files a request without the certificate and has none at hand. The centre keeps the record of beneficiaries by the cantonal law on social protection (čl. 48). The cantonal law has the request filed with the proofs enclosed (čl. 17 st. 1), so the Institute has to ask the applicant for the proof; ZUP čl. 158 st. 4 forbids requiring a party to obtain a public document on a fact in official records and has the body obtain the data itself (also čl. 14). Priority: a cantonal law against a federal law; only a special federal law may depart from ZUP (čl. 2), and the cantonal law has no clause by which it gives way. Main doubt, (1): that the Institute must require the proof of the applicant is an inference, and it is weaker than in BIH-1575, where the rulebook lists the documents: the law names no document and says only that the proofs are enclosed. The grounds are that the proofs are enclosures of the applicant's own request and that the law gives the Institute data of other bodies only on the facts in the statement of means (čl. 18 st. 2), not on a status. If the proof may come into the file from anyone, an Institute that obtains it keeps both (apart_if_anyone_may_supply). (2) The decision is made 'u skladu' with the federal law on administrative procedure (čl. 19 st. 1); if that leaves the proof of a recorded fact to ZUP, nothing collides (apart_if_procedure_law_governs_proof). Not taken, because those words speak of the decision and its time, not of the request. No clause decides either point expressly. Outside the conflict: an applicant who holds the document ('pribavljaju'; apart_if_held), a status on no official record (apart_without_record), and a status that has probably changed since (ZUP čl. 164 st. 2; apart_if_changed). Record: documentation/leads/mh-2948-legal-aid-cantons.md.",
   "status": "candidate",
   "found_in": "MH-2948",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4036",
+    "theorem": "BihLaw.Findings.Bih4036.conflict"
+  }
 }

@@ -20,6 +20,8 @@ Decided in MH-3538: BIH-4025, 4031 and 4032 proved once (cross-check MH-4034), B
 
 Certify issues: MH-3538 (BIH-4025, 4026, 4027, 4031, 4032), MH-3539 (BIH-4036 to 4038), MH-3540 (BIH-4028 to 4030).
 
+MH-3539 proved BIH-4036 to 4038 once; the reading they rest on (the Institute must require the proof of the applicant) is an inference, with the other readings as controls in each module.
+
 ## Schedules
 
 | Schedule | Provision | Result |
