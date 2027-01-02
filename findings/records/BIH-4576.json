@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4576",
+  "title": "University in the field of the arts in Bosansko-podrinjski kanton: must carry out five programmes from three fields (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 5 st. 2) vs may be founded without that if it offers all three cycles (Zakon o visokom obrazovanju 3/26 čl. 12 st. 2)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/26",
+      "article": "čl. 5 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf",
+      "quote": "realizira najmanje pet različitih studijskih programa iz najmanje tri naučne/umjetničke oblasti"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "law",
+      "act": "Закон о високом образовању",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 3/26",
+      "article": "čl. 12 st. 2",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf",
+      "quote": "осим универзитета у области умјетности, који се може основати ако нуди академске степене сва три циклуса"
+    }
+  ],
+  "explanation": "Who: a founder of a university in the field of the arts that offers all three cycles in fewer than five programmes or fewer than three fields. The law requires of a university at least five programmes from at least three scientific fields, 'except a university in the field of the arts', which may be founded if it offers the degrees of all three cycles. The decision defines a university by at least five programmes from at least three scientific or artistic fields and has no exception; its words 'naučne/umjetničke' bring the arts under the same minimum. The decision lays down the conditions for carrying out higher education (čl. 1 st. 1), so the arts university the law permits would not meet them. Priority: the law prevails. Doubts: (1) čl. 5 st. 2 is a definition, and the same sentence ends 'u skladu sa zakonom', which may bring the law's exception in, though those words stand next to the standards of teaching and research; (2) the state framework law čl. 10 st. 2 knows no such exception either, so the law itself may be the norm that is out of line (related: BIH-0739); (3) no arts university exists or is planned in the canton as far as the texts read say.",
+  "found_in": "MH-3490",
+  "found_at": "2027-01-02"
+}

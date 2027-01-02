@@ -1,0 +1,204 @@
+{
+ "issue": "MH-3490",
+ "kind": "sweep",
+ "title": "Find candidates: Bosansko-podrinjski kanton, standards for secondary and for higher education, within themselves and against the canton's laws, primary standards and Constitution",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj",
+   "fingerprint": "63a4b5f971a86f20e4820ce11242ca2253929048088021a6add38bad3d83bfac",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja",
+   "fingerprint": "44903603dcedb18f49575b576d11d8b3206695a0bc07d3585ef3f8d8d77810c8",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "secondary standards 10/23 (all)",
+     "decision 13/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Every article read and compared within its act and with the laws, the primary standards and the constitutional articles named in the leads file; dropped pairs are there. State and FBiH laws were not compared.",
+    "findings": [
+     "BIH-4571",
+     "BIH-4572",
+     "BIH-4573",
+     "BIH-4574",
+     "BIH-4575",
+     "BIH-4576",
+     "BIH-4577",
+     "BIH-4578",
+     "BIH-4579"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "secondary standards 10/23 čl. 11, 15 st. 9, 16, 23",
+     "decision 13/26 čl. 12, 18, 20, 23, 25–28"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Subjects, posts and kinds of teaching each have one row with a number. Where two articles number the same post (BIH-4571, BIH-4572) the clash is between two tables of numbers, not a sorting of cases by features; compared by reading, under semantic."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "decision 13/26 čl. 29 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md",
+     "scripts/discovery/schedules/bpk-nvo-29.json",
+     "BihLaw/Discovery/BpkNvo29.lean"
+    ],
+    "note": "Library staff by number of full-time students: fresh Lean search, no overlap, no gap within the table.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only bpk-nvo-29"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "decision 13/26 čl. 41 st. 3"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Counted in library users, a unit the tool does not take. By reading: the rows overlap at 1000 (BIH-4574) and the number of librarians differs from čl. 29 (BIH-4573), both under semantic."
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "decision 13/26 čl. 12 st. 1, 2, 4, 25–28, 29 st. 2, 30, 31 st. 3, 35, 42",
+     "secondary standards 10/23 čl. 4, 5, 7 st. 3, 10, 11, 12, 16 st. 2, 25, 26, 28–31"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Percentages of another number, computed shares of a post, m², numbers of classes, and ranges printed without endpoint words. Compared by hand only."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "the other articles of both acts"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Each remaining number is one condition or one outcome, with no second provision sorting the same cases by it."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "secondary standards 10/23 (all)",
+     "decision 13/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Conditions and references of every article read. The wrong reference of the secondary standards čl. 4 st. 2 leaves its rule alive.",
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "secondary standards 10/23 (all)",
+     "decision 13/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Every duty read with what it needs; the tables of the 40-hour week were added up and can be kept one by one. Clashes between two tables are under semantic.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "secondary standards 10/23 (all)",
+     "decision 13/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Four definitions, no circle, no term defined twice. By reading: the decision's 'univerzitet' and 'studij na daljinu' differ from the law's definitions, which stand in another act (BIH-4576, BIH-4577).",
+    "whole_act": true,
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj corpus/canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja"
+    ]
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "secondary standards 10/23 (all)",
+     "decision 13/26 (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "Read against what each act says it governs. The director's teaching (law čl. 140) is left to standards that do not mention it: the law is not carried out, but the standards promise no such rule.",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "secondary standards 10/23 čl. 34–36",
+     "decision 13/26 čl. 50, 51"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "The secondary standards were in force 55 days before publication (BIH-4579). The decision is in force the day after publication and ends the one of 12/14. The norms of the other candidates govern together today.",
+    "findings": [
+     "BIH-4579"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "decision 13/26 čl. 9, 18, 31",
+     "secondary standards 10/23 čl. 15"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3490-bpk-education-standards.md"
+    ],
+    "note": "No schedule takes these shares and ranges. By reading: the ranges of čl. 18 meet the total of 40 (4 + 20 + 16, 5 + 20 + 15); the staff shares of čl. 9 and 31 bear on different groups and can be kept together by employing more staff. No other floors or quotas on parts of one whole."
+   }
+  ]
+ }
+}

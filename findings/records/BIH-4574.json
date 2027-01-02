@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4574",
+  "title": "Library with exactly 1000 users in Bosansko-podrinjski kanton: no library clerk in the row 'Do 1000 korisnika' vs one in the row 'Od 1000 do 2000 korisnika' (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 41 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/26",
+      "article": "čl. 41 st. 3",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf",
+      "quote": "Do 1000 korisnika | 1 | -"
+    },
+    {
+      "jurisdiction": "canton:Bosansko-podrinjski",
+      "rank": "bylaw",
+      "act": "Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde",
+      "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/26",
+      "article": "čl. 41 st. 3",
+      "url": "https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf",
+      "quote": "Od 1000 do 2000 korisnika | 1 | 1"
+    }
+  ],
+  "explanation": "Who: a higher education institution whose library has exactly 1000 users (enrolled students, staff and outside members together). On their ordinary reading 'do 1000' and 'od 1000' both include 1000, so the first row gives one librarian and no library clerk ('-'), the second one librarian and one clerk (knjižničar, SSS). One table, no clause on priority, neither row contained in the other. The same act avoids this in čl. 29 st. 1 ('Do 250', 'Od 251 do 500'). Doubts: (1) whether 'do 1000' includes 1000 is a reading, the same as in BIH-0270 to BIH-0272 (certified); the next pair of rows ('do 2000', 'Preko 2000') shows that here 'do' includes its number; (2) whether the dash means 'none' or 'not prescribed'.",
+  "found_in": "MH-3490",
+  "found_at": "2027-01-02"
+}

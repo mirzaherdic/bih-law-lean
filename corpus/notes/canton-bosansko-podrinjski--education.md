@@ -22,7 +22,8 @@ Acts: `canton-bosansko-podrinjski/zakon-o-predskolskom-odgoju-i-obrazovanju`, `c
 ## Standards for secondary and for higher education (MH-3183)
 
 Acts: `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj` (SEC),
-`canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja` (HIGH). Every paragraph and item has a norm. Leads, not findings; search: MH-3490.
+`canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja` (HIGH). Every paragraph and item has a norm. Leads, not findings; searched in MH-3490
+(BIH-4571 to 4579; dropped pairs: `documentation/leads/mh-3490-bpk-education-standards.md`).
 
 - **SEC, direct work.** Čl. 15 st. (1) has 24 hours of direct work at a full norm (preparation outside it, 36 together); the law's čl. 118 st. (2) has 25, and st. (3) counts preparation and correction in it. The row
   for a norm of 21 lessons adds up to 25,5 (21 + 1 + 3,5). Column 3 of the other rows leaves 3 hours for all other forms.

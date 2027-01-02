@@ -6,7 +6,7 @@ Generated from `findings/findings.json` by `scripts/render_report.py`. Do not ed
 
 Each finding has four separate axes: its **kind** (a conflict between norms, or another defect: a gap, a dead rule, an impossible duty, a definition defect, an inverted rule); its **proof status** (candidate, proven once, certified, rejected; conflicts, dead rules, impossible duties and definition defects can be certified so far); the **interpretation** it rests on (open terms a body decides, listed with the finding); and **human legal review**, shown only where a lawyer has reviewed the finding. Certified does not mean reviewed.
 
-Certified: **1766** (cross-checked: **1766**) · Candidates: **1653** · Rejected: **888**
+Certified: **1766** (cross-checked: **1766**) · Candidates: **1662** · Rejected: **888**
 
 Corpus coverage: see [corpus/INDEX.md](corpus/INDEX.md).
 
@@ -48193,6 +48193,107 @@ The table gives a class of pupils with moderate mental retardation ('UMR') at le
 - **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 58 st. 3 tač. a (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
   > šest do deset učenika u odjeljenju u kojem su učenici sa istim poteškoćama u razvoju i drugim poteškoćama koje utiču na rast i razvoj
 
+### BIH-4571 · Research hours in the 40-hour week of teachers and assistants in Bosansko-podrinjski kanton: 20 hours (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 17 st. 3, čl. 18 st. 1) vs 15 hours for teachers and 10 for assistants (čl. 23)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a full-time teacher or assistant of a higher education institution, and the institution that divides the 40-hour week. Čl. 17 st. 3 and the table of čl. 18 st. 1 give research 20 hours for both groups. The table of čl. 23 gives it 15 hours for teachers and 10 for assistants and lecturers. Both tables divide the same 40 hours and each adds up to 40, so neither can be read as a minimum that leaves room for the other. The other rows differ too: the activities of čl. 17 st. 2 (mentoring, preparation, bodies, commissions, consultations) take 15 to 16 hours for teachers and 10 for assistants in čl. 18, and 20 and 20 in čl. 23 (rows 2 to 4). The teaching row agrees (5 and 10). One decision, one day, no clause on priority; neither article names an exception. Doubts: (1) čl. 23 stands in the chapter on professional, administrative and technical staff, but its title and first sentence name teachers, assistants, lecturers and laboratory staff; for lecturers (lektori) and laboratory staff čl. 18 has no column; (2) 'zastupljen sa 20 sati' may be read as an average over the year and čl. 23 as a schedule; the text says neither; čl. 18 counts 30 weeks of the study year, čl. 23 names no period, so a reading that gives čl. 23 the other weeks has to be excluded.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 17 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > naučnoistraživačkog/umjetničkoistraživačkog rada koji je u okviru 40-satne radne sedmice zastupljen sa 20 sati
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 18 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Naučnoistraživački/umjetničko-istraživački rad | 20 | 20
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 23 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Naučno-istraživačka djelatnost | 15 | 10 | -
+
+### BIH-4572 · Weekly teaching of the rector, vice-rectors, deans and vice-deans in Bosansko-podrinjski kanton: at least 2 and 3 hours of lectures (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 20 st. 1) vs 20 to 50 % of a norm of at most 5 hours (čl. 25–27)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a teacher appointed rector, vice-rector, dean or vice-dean at a university, and the university that sets the teaching load. The teaching norm of a teacher is 4 to 5 hours a week (čl. 18 st. 1; 5 in čl. 23). The percentages therefore give at most 1 hour for the rector (20 %), 1,5 for a vice-rector (30 %), 2 for a dean (40 %) and 2,5 for a vice-dean (50 %). Čl. 20 st. 1 sets at least 2 hours of lectures for the rector and at least 3 for the other three. So each of the four loads lies below the minimum for the same office. One decision, one day, no clause on priority. Doubts: (1) the main one: if the percentage is only the least load that counts as full, an office holder who lectures 3 hours honours both, and nothing collides; čl. 20 st. 2 lets office holders teach above the norm of st. 1 without pay; the conflict needs the percentage to fix the norm that is due, as its words 'Opterećenjem … smatra se' suggest; (2) the 'director' of čl. 20 st. 1 is one 'na univerzitetu' and the director of čl. 26 is that of a visoka škola, so that office is left out; (3) 'utvrđena nastavna norma' is read as the norm of čl. 18 and 23 in lectures.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 20 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > iznosi minamalno dva sata predavanja sedmično, a nastavna norma prorektora, dekana, direktora i prodekana na univerzitetu iznosi minimalno tri sata predavanja sedmično
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 25 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > smatra se opterećenje od 20% od utvrđene nastavne norme
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 25 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > smatra se opterećenje od 30%od utvrđene nastavne norme
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 26 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > smatra se opterećenje od 40% od utvrđene nastavne norme
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 27 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > smatra se opterećenje od 50% od utvrđene nastavne norme
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 18 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Nastava (realizacija predavanja, vježbi i praktične nastave u skladu sa Zakonom) | od 4 do 5 sati | 10
+
+### BIH-4573 · Number of librarians of a higher education institution in Bosansko-podrinjski kanton with 501 to 1000 full-time students and no more than 1000 library users: two (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 29 st. 1) vs one (čl. 41 st. 3)
+
+Severity: medium · Kind: duty conflict · Scope: intra act
+
+Who: a higher education institution that fixes the number of librarians of its library. Witness: 600 full-time students and, with staff and outside members, 700 users. Čl. 29 st. 1 sets the number of librarians by full-time students: two from 501 to 1000. Čl. 41 st. 3 sets it by all users of the library: one up to 1000. Both say the number 'utvrđuje se' and give one exact figure. The tables also differ with more than 1000 full-time students and no more than 2000 users (2 against 1); they agree below 501 students up to 2000 users. One decision, one day, no clause on priority, and neither table gives way to the other. Doubts: (1) whether the figures are exact or minimums; if minimums, two librarians honour both; čl. 29 speaks of the number of persons employed, without 'najmanje'; (2) čl. 41 stands among the standards of infrastructure and could be read as the staff of one library of an organisational unit, while čl. 29 counts the institution; čl. 41 st. 1 names both institutions and units. The posts 'viši knjižničar' (čl. 29) and 'knjižničar' with secondary education (čl. 41) are not the same and are left out.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 29 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Od 501 do 1000 studenata | 2 | 1
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 29 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Broj uposlenih bibliotekara i viših knjižničara utvrđuje se na osnovu broja upisanih redovnih studenata, kako slijedi
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 41 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Do 1000 korisnika | 1 | -
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 41 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Broj bibliotekara i knjižničara utvrđuje se na bazi broja upisanih studenata, nastavno-naučnog/umjetničkog i stručnog osoblja, te vanjskih korisnika kao punopravnih korisnika biblioteke prema slijedećoj tabeli
+
+### BIH-4575 · Exam of a distance student in an art subject in Bosansko-podrinjski kanton: only on the premises of the unit or at the university's seat (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 16 st. 7) vs may be held outside the seat as a concert, exhibition or performance (Zakon o visokom obrazovanju 3/26 čl. 133 st. 2)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a higher education institution that runs distance study in an art programme and wants to examine a student at a public concert or exhibition outside its seat. The decision orders that all exams of distance students are held 'obavezno i isključivo' on the premises of the organisational unit or at the university's seat. The law, in the article on exams in some forms of teaching, says exams in distance study are 'as a rule' held at the seat of the unit (st. 1) and lets exams in art subjects be held outside it (st. 2); čl. 110 st. 2 allows the same for subjects whose nature requires it. The decision itself lets distance study be organised in the artistic fields (čl. 14 st. 1). Priority: the law stands above the decision, which carries it out; that names the norm to apply and does not cure the bylaw. Doubts: (1) the permission is the institution's, and the stricter bylaw may be read as the use the Government makes of its power to set standards (čl. 2 st. 1 and čl. 24 of the law); (2) st. 2 of čl. 133 does not itself name distance students, but it follows st. 1 in an article on both; (3) premises rented for the concert may count as 'prostorije organizacione jedinice'.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 16 st. 7 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > svi ispiti obavezno i isključivo provode u prostorijama organizacione jedinice, odnosno u sjedištu univerziteta
+- **Canton Bosansko-podrinjski**, Закон о високом образовању, čl. 133 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 3/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf)
+  > Испити из умјетничких предмета могу се одржавати и изван сједишта високошколске установе уколико се ради о испиту који се реализује у форми јавних манифестација као што су концерти, изложбе, представе и други облици презентације умјетничког стваралаштва.
+- **Canton Bosansko-podrinjski**, Закон о високом образовању, čl. 133 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 3/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf)
+  > испити се у правилу одржавају у сједишту организационе јединице
+- **Canton Bosansko-podrinjski**, Закон о високом образовању, čl. 110 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 3/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf)
+  > високошколска установа може организовати полагање испита ван сједишта само ако се ради о испиту из предмета чији карактер то захтијева
+
+### BIH-4577 · Budget-financed student moving to distance study in Bosansko-podrinjski kanton: may do so without additional conditions (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 13 st. 4) vs distance study is a system for self-financing students (Zakon o visokom obrazovanju 3/26 čl. 2 st. 1 tač. bb)
+
+Severity: medium · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a full-time student whose study is paid from the cantonal budget and who wants to move to, or enrol in, distance study. The decision lets students move from one form of study to the other without additional conditions and wants enrolment in distance study under the same conditions as in traditional programmes. The law defines distance study as an education system of self-financing students, so a budget-financed student could be in it only by becoming self-financing, a condition the decision excludes. Under čl. 13 st. 2 of the decision every programme with at least a third of its hours online is distance study, which widens the case. Priority: the law stands above the decision. The same pair of norms exists in Kanton Sarajevo (BIH-4103). Doubts: (1) the law's words stand in a definition, not in a rule on who may enrol or pay; (2) 'ako za to postoje uvjeti' may leave room for the law's condition; (3) 'uvjeti' of enrolment in čl. 15 st. 2 may mean entry qualifications and not who pays, and 'treba' is weaker than a duty; (4) the law leaves details to the institution's statute, which is not in the corpus.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 13 st. 4 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > studenti bez dodatnih uvjetovanja mogu da prelaze sa jednog na drugi oblik studiranja ako za to postoje uvjeti
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 15 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Studentima treba da se omogući upis na studijski program na daljinu pod istim uvjetima koji važe za studijske programe koji se realizuju na tradicionalan način studiranja.
+- **Canton Bosansko-podrinjski**, Закон о високом образовању, čl. 2 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 3/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf)
+  > Студиј на даљину је формализован систем едукације самофинансирајућих студената
+
+### BIH-4578 · Direct work of a secondary school teacher in the 40-hour week in Bosansko-podrinjski kanton: 24 hours with preparation outside them (Pedagoški standardi i normativi za srednje obrazovanje čl. 15 st. 1) vs 25 hours (Zakon o srednjem obrazovanju i odgoju čl. 118 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: a secondary school teacher with a full norm, and the director who divides the 40-hour week (čl. 118 st. 1 of the law). The law gives the teacher 25 hours of direct educational work; the standards' table gives 24 (for example 20 + 1 + 3). The gap is wider if the law's list is followed: st. 3 counts preparation and the marking of written work in the 25 hours, while the table adds 12 hours of preparation to the 24, which makes 36. Priority: the law stands above the standards. It leaves to them the schedule (st. 1) and the norm of regular lessons by subject (st. 3), not the total of direct work. Doubts: (1) 'у складу са Педагошким стандардима и нормативима' in st. 1 may be read as leaving the whole division of the week to the standards; (2) the two acts may count different things under the same name: a school hour or a clock hour, with preparation or without it; (3) čl. 15 st. 2 of the standards allows minimal deviations in exceptional cases, which could reach 25 for a single subject but not for every teacher; (4) the row for a norm of 21 lessons adds up to 25,5 hours, so the heading '24 časa' is not kept inside the table either. The day each norm began to apply: law 10/11, standards 10/23; čl. 15 was changed by 10/25.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za srednje obrazovanje i odgoj, čl. 15 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/25, 10/25, 4/26, 14/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > NEPOSREDNI ODGOJNO-OBRAZOVNI RAD - 24 ČASA
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za srednje obrazovanje i odgoj, čl. 15 st. 1 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/25, 10/25, 4/26, 14/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > Nastavnici predmeta sa normom 20 časova | 20 | 1 | 3 | 12 | 36 | 4 | 40
+- **Canton Bosansko-podrinjski**, Закон о средњем образовању и одгоју, čl. 118 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf)
+  > Наставник, у оквиру четрдесеточасовне радне седмице, има 25 часова непосредног образовно-одгојног рада у средњој школи.
+- **Canton Bosansko-podrinjski**, Закон о средњем образовању и одгоју, čl. 118 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 10/11, 5/16, 9/20, 4/24, 6/25) [source](https://www.bpkg.gov.ba/media/images/2011/07/novine-10-11-1.pdf)
+  > Непосредни образовно-одгојни рад подразумијева: часове редовне наставе са припремом и прегледом писмених задатака/програма
+
+### BIH-4579 · Entry into force of the standards for secondary education in Bosansko-podrinjski kanton: on the day they are adopted, 5 July 2023, 55 days before publication (10/23 čl. 35) vs cantonal regulations enter into force not before they are published (Constitution of the canton čl. 27 st. 2)
+
+Severity: medium · Kind: duty conflict · Scope: law vs bylaw
+
+Who: a secondary school that on a day from 5 July to 28 August 2023 asks whether the new standards or the earlier ones (11/17 with seven amendments, ended by čl. 36) are in force. The Ministry adopted the standards on 5 July 2023 (Broj: 10-34-2267/23) and čl. 35 puts them into force that day, with publication 'naknadno'; the issue that publishes them, 10/23, is of 29 August 2023. Under the Constitution cantonal regulations enter into force as they themselves set, but not before they are published. Priority: the Constitution of the canton stands above the bylaw; that names the norm to apply without removing the clash. The same kind of case is certified for Srednjobosanski kanton (BIH-2994, BIH-2995). Doubts: (1) the main one: the next article, čl. 28 st. 1, says that the Assembly adopts 'zakone, druge propise, te opšte i pojedinačne akte /dalje: propisi/', and čl. 27 stands under the heading on the Assembly's quorum and decisions, so 'kantonalni propisi' may mean only the acts of the Assembly, and then nothing collides; against that, čl. 27 says 'Kantonalni' without that limit, the short form is introduced only after it, and čl. 18 speaks of the canton's own 'propisi' for every competence; (2) the corpus text of the Constitution comes from copies on the canton's site whose letters were restored (meta.json); (3) the wait is over, so the finding matters for decisions taken in those days; (4) no earlier publication was found.
+
+- **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za srednje obrazovanje i odgoj, čl. 35 (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/25, 10/25, 4/26, 14/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
+  > stupaju na snagu danom donošenja, a naknadno će se objaviti u „Službenim novinama Bosansko-podrinjskog kantona Goražde“
+- **Canton Bosansko-podrinjski**, Ustav Bosansko-podrinjskog kantona Goražde, čl. 27 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 8/98 (prečišćeni tekst), 10/00, 5/03, 8/04) [source](https://www.bpkg.gov.ba/media/images/2011/05/ustav_bpk_gorazde.pdf)
+  > Kantonalni propisi stupaju na snagu kako je u njima određeno, ali ne prije nego što budu objavljeni.
+
 ### BIH-4580 · Weekly direct work of an educator in a preschool institution in Bosansko-podrinjski kanton Goražde: 27,5 hours (BPK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, part 'Odgajatelji' (čl. XII) st. 5) vs 30 hours of the 40-hour week (part 'Struktura i opis poslova u okviru 40-satne radne sedmice' (čl. XIII) st. 1)
 
 Severity: medium · Kind: duty conflict · Scope: intra act
@@ -55610,6 +55711,28 @@ The table of class and group sizes gives the choir and the orchestra of a music 
   > OSNOVNA MUZIČKA ŠKOLA … Hor | 12 | 24 | 36 Orkestar | 12 | 24 | 36
 - **Canton Bosansko-podrinjski**, Pedagoški standardi i normativi za osnovni odgoj i obrazovanje, čl. 54 st. 4 tač. c (Službene novine Bosansko-podrinjskog kantona Goražde 10/23, 7/24, 7/25, 10/25, 13/25, 9/26, 10/26) [source](https://bpkg.gov.ba/media/images/2011/07/Broj-10.pdf)
   > u nastavi orkestra i u nastavi hora grupa ima od 20 do 50 učenika
+
+### BIH-4574 · Library with exactly 1000 users in Bosansko-podrinjski kanton: no library clerk in the row 'Do 1000 korisnika' vs one in the row 'Od 1000 do 2000 korisnika' (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 41 st. 3)
+
+Severity: low · Kind: duty conflict · Scope: intra act
+
+Who: a higher education institution whose library has exactly 1000 users (enrolled students, staff and outside members together). On their ordinary reading 'do 1000' and 'od 1000' both include 1000, so the first row gives one librarian and no library clerk ('-'), the second one librarian and one clerk (knjižničar, SSS). One table, no clause on priority, neither row contained in the other. The same act avoids this in čl. 29 st. 1 ('Do 250', 'Od 251 do 500'). Doubts: (1) whether 'do 1000' includes 1000 is a reading, the same as in BIH-0270 to BIH-0272 (certified); the next pair of rows ('do 2000', 'Preko 2000') shows that here 'do' includes its number; (2) whether the dash means 'none' or 'not prescribed'.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 41 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Do 1000 korisnika | 1 | -
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 41 st. 3 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > Od 1000 do 2000 korisnika | 1 | 1
+
+### BIH-4576 · University in the field of the arts in Bosansko-podrinjski kanton: must carry out five programmes from three fields (Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 5 st. 2) vs may be founded without that if it offers all three cycles (Zakon o visokom obrazovanju 3/26 čl. 12 st. 2)
+
+Severity: low · Kind: permission conflict · Scope: law vs bylaw
+
+Who: a founder of a university in the field of the arts that offers all three cycles in fewer than five programmes or fewer than three fields. The law requires of a university at least five programmes from at least three scientific fields, 'except a university in the field of the arts', which may be founded if it offers the degrees of all three cycles. The decision defines a university by at least five programmes from at least three scientific or artistic fields and has no exception; its words 'naučne/umjetničke' bring the arts under the same minimum. The decision lays down the conditions for carrying out higher education (čl. 1 st. 1), so the arts university the law permits would not meet them. Priority: the law prevails. Doubts: (1) čl. 5 st. 2 is a definition, and the same sentence ends 'u skladu sa zakonom', which may bring the law's exception in, though those words stand next to the standards of teaching and research; (2) the state framework law čl. 10 st. 2 knows no such exception either, so the law itself may be the norm that is out of line (related: BIH-0739); (3) no arts university exists or is planned in the canton as far as the texts read say.
+
+- **Canton Bosansko-podrinjski**, Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde, čl. 5 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 13/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-13-26.pdf)
+  > realizira najmanje pet različitih studijskih programa iz najmanje tri naučne/umjetničke oblasti
+- **Canton Bosansko-podrinjski**, Закон о високом образовању, čl. 12 st. 2 (Službene novine Bosansko-podrinjskog kantona Goražde 3/26) [source](https://bpkg.gov.ba/media/images/2011/07/novine-3-26-2-1.pdf)
+  > осим универзитета у области умјетности, који се може основати ако нуди академске степене сва три циклуса
 
 ### BIH-4582 · Length of the full-day programme of a preschool institution in Bosansko-podrinjski kanton Goražde: up to 11 hours (BPK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, part 'Klasifikacija predškolskih ustanova' (čl. VII) st. 4) vs ten and a half hours (BPK Zakon o predškolskom odgoju i obrazovanju čl. 28 st. 2)
 

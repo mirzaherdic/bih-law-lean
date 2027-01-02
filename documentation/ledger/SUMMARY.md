@@ -12,15 +12,15 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 
 | Technique | stale | blocked | pending | partial | limited | unsupported | not_applicable | searched | open |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| semantic | 21 | 741 | 441 | 315 | 4 | 0 | 2 | 591 | 1518 |
-| finite_case | 14 | 741 | 505 | 251 | 47 | 157 | 356 | 44 | 1511 |
-| threshold_grid | 27 | 741 | 515 | 259 | 67 | 237 | 246 | 23 | 1542 |
-| dead_rule | 19 | 741 | 402 | 292 | 0 | 0 | 7 | 654 | 1454 |
-| impossible_duty | 20 | 741 | 396 | 309 | 0 | 0 | 8 | 641 | 1466 |
-| definition_defect | 17 | 0 | 1147 | 119 | 0 | 0 | 118 | 714 | 1283 |
-| gap | 20 | 741 | 405 | 391 | 0 | 0 | 16 | 542 | 1557 |
-| temporal_scope | 21 | 741 | 398 | 469 | 3 | 0 | 47 | 436 | 1629 |
-| joint_compliance | 12 | 741 | 510 | 84 | 24 | 51 | 684 | 9 | 1347 |
+| semantic | 21 | 741 | 439 | 315 | 4 | 0 | 2 | 593 | 1516 |
+| finite_case | 14 | 741 | 503 | 251 | 47 | 157 | 358 | 44 | 1509 |
+| threshold_grid | 27 | 741 | 513 | 259 | 69 | 237 | 246 | 23 | 1540 |
+| dead_rule | 19 | 741 | 400 | 292 | 0 | 0 | 7 | 656 | 1452 |
+| impossible_duty | 20 | 741 | 394 | 309 | 0 | 0 | 8 | 643 | 1464 |
+| definition_defect | 17 | 0 | 1145 | 119 | 0 | 0 | 118 | 716 | 1281 |
+| gap | 20 | 741 | 403 | 391 | 0 | 0 | 16 | 544 | 1555 |
+| temporal_scope | 21 | 741 | 396 | 471 | 3 | 0 | 47 | 436 | 1629 |
+| joint_compliance | 12 | 741 | 508 | 86 | 24 | 51 | 684 | 9 | 1347 |
 | amendment_regression | 3 | 0 | 590 | 2 | 0 | 174 | 1241 | 105 | 595 |
 
 ## By domain (derived from the act's directory name, `DOMAIN_RULES`)
@@ -31,7 +31,7 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 | banking | 0 | 240 | 473 | 110 | 0 | 11 | 77 | 39 | 823 |
 | company | 0 | 0 | 9 | 9 | 1 | 6 | 20 | 45 | 18 |
 | constitutions | 13 | 24 | 176 | 17 | 8 | 40 | 60 | 142 | 230 |
-| education | 0 | 1768 | 882 | 254 | 34 | 89 | 437 | 566 | 2904 |
+| education | 0 | 1768 | 864 | 258 | 36 | 89 | 439 | 576 | 2890 |
 | elections | 4 | 0 | 48 | 1 | 0 | 1 | 1 | 5 | 53 |
 | health | 17 | 880 | 327 | 131 | 8 | 42 | 202 | 273 | 1355 |
 | internal-affairs | 13 | 0 | 29 | 224 | 15 | 38 | 107 | 34 | 266 |
@@ -49,7 +49,7 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | brcko | 3 | 64 | 302 | 82 | 12 | 36 | 92 | 219 | 451 |
 | canton-10 | 7 | 328 | 159 | 102 | 13 | 22 | 118 | 171 | 596 |
-| canton-bosansko-podrinjski | 3 | 376 | 123 | 57 | 12 | 14 | 90 | 95 | 559 |
+| canton-bosansko-podrinjski | 3 | 376 | 105 | 61 | 14 | 14 | 92 | 105 | 545 |
 | canton-hercegovacko-neretvanski | 9 | 104 | 118 | 42 | 6 | 19 | 64 | 78 | 273 |
 | canton-posavski | 0 | 544 | 114 | 51 | 13 | 17 | 131 | 170 | 709 |
 | canton-sarajevo | 0 | 272 | 177 | 101 | 10 | 51 | 123 | 236 | 550 |
@@ -159,8 +159,10 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 | `canton-10/zakon-o-znanstvenoistrazivackoj-djelatnosti` | searched | not_applicable | unsupported | searched | searched | searched | searched | searched | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/kolektivni-ugovor-za-uposlenike-u-ministarstvu-za-unutrasnje-poslove` | partial | not_applicable | partial | partial | partial | partial | partial | partial | not_applicable | not_applicable |
 | `canton-bosansko-podrinjski/odluka-o-privremenom-financiranju-bosansko-podrinjskog-kantona-gorazde-za-period-od-1-1-do-31-3-2025-godine` | partial | not_applicable | partial | partial | partial | partial | pending | partial | not_applicable | not_applicable |
+| `canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja` | searched | not_applicable | limited | searched | searched | searched | searched | partial | partial | not_applicable |
 | `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-osnovni-odgoj-i-obrazovanje` | partial | not_applicable | unsupported | partial | partial | partial | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-predskolski-odgoj-i-obrazovanje` | searched | unsupported | limited | searched | searched | searched | searched | searched | not_applicable | pending |
+| `canton-bosansko-podrinjski/pedagoski-standardi-i-normativi-za-srednje-obrazovanje-i-odgoj` | searched | not_applicable | limited | searched | searched | searched | searched | partial | partial | pending |
 | `canton-bosansko-podrinjski/uredba-o-placama-naknadama-i-platnoj-listi-policijskih-sluzbenika` | partial | not_applicable | not_applicable | partial | partial | not_applicable | partial | partial | not_applicable | pending |
 | `canton-bosansko-podrinjski/uredba-o-urbanisticko-tehnickim-uslovima-za-otklanjanje-arhitektonsko-urbanistickih-barijera-za-kretanje-invalidnih-lica` | searched | partial | partial | searched | searched | partial | searched | partial | partial | not_applicable |
 | `canton-bosansko-podrinjski/ustav-bosansko-podrinjskog-kantona-gorazde` | searched | not_applicable | not_applicable | searched | searched | searched | searched | searched | limited | searched |
@@ -1405,6 +1407,7 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 - `documentation/screening/mh-3480.json (MH-3480)`
 - `documentation/screening/mh-3481.json (MH-3481)`
 - `documentation/screening/mh-3483.json (MH-3483)`
+- `documentation/screening/mh-3490.json (MH-3490)`
 - `documentation/screening/mh-3493.json (MH-3493)`
 - `documentation/screening/mh-3494.json (MH-3494)`
 - `documentation/screening/mh-3499.json (MH-3499)`
@@ -1519,4 +1522,4 @@ Acts: 2115 (1374 with extracted norms). Techniques: 10. Pairs: 21150.
 - `documentation/screening/mh-995.json (MH-995)`
 - `documentation/screening/mh-999.json (MH-999)`
 
-Findings named by `searched` entries (new or related): 3957.
+Findings named by `searched` entries (new or related): 3966.

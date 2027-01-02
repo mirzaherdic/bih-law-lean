@@ -1,0 +1,142 @@
+{
+  "id": "bpk-nvo-29",
+  "module": "BpkNvo29",
+  "title": "BPK Goražde Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 29 st. 1: librarians and senior library clerks, by the number of full-time students",
+  "act_dir": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja",
+  "act": "Odluka o standardima i normativima za obavljanje djelatnosti visokog obrazovanja na području Bosansko-podrinjskog kantona Goražde",
+  "jurisdiction": "canton-bosansko-podrinjski",
+  "canton_name": "Bosansko-podrinjski",
+  "rank": "bylaw",
+  "gazette": "Službene novine Bosansko-podrinjskog kantona Goražde 13/26",
+  "version": "13/26 as published (no amending act found)",
+  "situation": {
+    "name": "Library",
+    "doc": "The library of a higher education institution, by its number of enrolled full-time students."
+  },
+  "measures": [
+    {
+      "field": "students",
+      "name": "broj upisanih redovnih studenata",
+      "unit": "student",
+      "evidence": {
+        "article": "čl. 29 st. 1",
+        "quote": "utvrđuje se na osnovu broja upisanih redovnih studenata"
+      }
+    }
+  ],
+  "outcome": {
+    "kind": "enum",
+    "type": "Staff",
+    "doc": "the number of librarians and of senior library clerks",
+    "values": [
+      {
+        "ctor": "b1v0",
+        "label": "1 | -"
+      },
+      {
+        "ctor": "b1v1",
+        "label": "1 | 1"
+      },
+      {
+        "ctor": "b2v1",
+        "label": "2 | 1"
+      },
+      {
+        "ctor": "b2v2",
+        "label": "2 | 2"
+      }
+    ]
+  },
+  "domain": {
+    "when": [],
+    "doc": "every higher education institution: st. 1 sets the number on the basis of the enrolled full-time students",
+    "evidence": {
+      "article": "čl. 29 st. 1",
+      "quote": "Broj uposlenih bibliotekara i viših knjižničara utvrđuje se na osnovu broja upisanih redovnih studenata"
+    }
+  },
+  "rules": [
+    {
+      "cite": "čl. 29 st. 1 row 1",
+      "norm": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja#cl-29-1",
+      "when": [
+        [
+          "le",
+          "students",
+          250
+        ]
+      ],
+      "out": "b1v0",
+      "evidence": "Do 250 studenata | 1 | -"
+    },
+    {
+      "cite": "čl. 29 st. 1 row 2",
+      "norm": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja#cl-29-1.2",
+      "when": [
+        [
+          "ge",
+          "students",
+          251
+        ],
+        [
+          "le",
+          "students",
+          500
+        ]
+      ],
+      "out": "b1v1",
+      "evidence": "Od 251 do 500 studenata | 1 | 1"
+    },
+    {
+      "cite": "čl. 29 st. 1 row 3",
+      "norm": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja#cl-29-1.3",
+      "when": [
+        [
+          "ge",
+          "students",
+          501
+        ],
+        [
+          "le",
+          "students",
+          1000
+        ]
+      ],
+      "out": "b2v1",
+      "evidence": "Od 501 do 1000 studenata | 2 | 1"
+    },
+    {
+      "cite": "čl. 29 st. 1 row 4",
+      "norm": "canton-bosansko-podrinjski/odluka-o-standardima-i-normativima-visokog-obrazovanja#cl-29-1.4",
+      "when": [
+        [
+          "gt",
+          "students",
+          1000
+        ]
+      ],
+      "out": "b2v2",
+      "evidence": "Više od 1000 studenata | 2 | 2"
+    }
+  ],
+  "readings": [
+    "Measure: the enrolled full-time students, a whole number. 'Do 250' includes 250, because the next row starts at 251; both ends of the two middle rows are included.",
+    "The outcome is the pair of numbers in one row; st. 2 adds senior library clerks by the size of the collection and is not a second number for the same collection."
+  ],
+  "outside": [
+    {
+      "article": "čl. 29 st. 2",
+      "quote": "za svakih narednih 20.000 inventarnih jedinica sistematizira po jedan viši knjižničar",
+      "status": "unsupported",
+      "why": "a computed number, in units of the library's collection"
+    },
+    {
+      "article": "čl. 41 st. 3",
+      "quote": "Od 1000 do 2000 korisnika | 1 | 1",
+      "status": "unsupported",
+      "why": "counted in library users, a unit the tool does not take; compared by hand with this table and within itself (MH-3490)"
+    }
+  ],
+  "variants": [],
+  "known": []
+}

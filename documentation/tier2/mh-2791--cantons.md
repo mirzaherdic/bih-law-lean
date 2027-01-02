@@ -80,7 +80,7 @@ Amendment regression: MH-3022 (done, no candidate). Rest of the searches: MH-302
 | `canton-bosansko-podrinjski/zakon-o-srednjem-obrazovanju-i-odgoju` | 10/11, 5/16, 9/20, 4/24, 6/25 | 927 | 4 / 1 / 1 | `semantic`, `dead_rule`, `impossible_duty`, `gap`, `amendment_regression` |
 | `canton-bosansko-podrinjski/zakon-o-visokom-obrazovanju` | 3/26 | 1047 | 8 / 3 / 1 | `semantic`, `dead_rule`, `impossible_duty`, `gap` |
 
-Pedagogical standards for preschool, primary and secondary schools: MH-3010. Amendment regression: MH-3023. Rest of the searches: MH-3025. Surveyed in MH-3011: a recognition law exists, the education inspection law 17/99 is unavailable, none on research or textbooks; ingest MH-3207; adult, fifth degree and higher education rulebooks: MH-3208, done (16 acts; norms MH-3577 to MH-3579).
+Pedagogical standards for preschool, primary and secondary schools: MH-3010. The standards for secondary and for higher education (13/26) are searched (MH-3490: BIH-4571 to 4579; certify MH-3834, MH-3835). Amendment regression: MH-3023. Rest of the searches: MH-3025. Surveyed in MH-3011: a recognition law exists, the education inspection law 17/99 is unavailable, none on research or textbooks; ingest MH-3207; adult, fifth degree and higher education rulebooks: MH-3208, done (16 acts; norms MH-3577 to MH-3579).
 
 ### Srednjobosanski kanton
 

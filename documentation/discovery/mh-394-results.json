@@ -3705,6 +3705,40 @@
       "known": []
     },
     {
+      "id": "bpk-nvo-29",
+      "title": "BPK Goražde Odluka o standardima i normativima visokog obrazovanja 13/26 čl. 29 st. 1: librarians and senior library clerks, by the number of full-time students",
+      "module": "BihLaw.Discovery.BpkNvo29",
+      "rules": 4,
+      "features": [],
+      "assignments": 1,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 29 st. 2",
+          "status": "unsupported",
+          "why": "a computed number, in units of the library's collection"
+        },
+        {
+          "article": "čl. 41 st. 3",
+          "status": "unsupported",
+          "why": "counted in library users, a unit the tool does not take; compared by hand with this table and within itself (MH-3490)"
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "none",
+          "gaps": "none",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": []
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "bpk-pspo-12",
       "title": "BPK Pedagoški standardi i normativi za predškolski odgoj i obrazovanje, part 'Odgajatelji' (čl. XII) st. 42: the number of cooks by the number of children",
       "module": "BihLaw.Discovery.BpkPspo12",
