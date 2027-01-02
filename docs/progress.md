@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3561 · Extracted the norms of the six Tuzlanski kanton acts on school directors and school boards (criteria 11/14, early dismissal 2/21, decrees 6/21; primary and secondary): 520 norms, coverage complete; the candidate search is filed as MH-3864.
 - 2027-01-02 · MH-3526 · Extracted the norms of five Kanton 10 rulebooks on adult education (3/22: standards, records, duration, public documents; 4/22: public documents): 239 norms, every paragraph and item read; leads in documentation/leads/mh-3526-k10-adult-education.md; candidate search MH-3857.
 - 2027-01-02 · MH-3517 · Extracted the norms of three Srednjobosanski kanton rulebooks: professional-pedagogical supervision (6/15, 5/22, 7/26; 60), governing boards of schools (8/15; 169) and experimental programmes (4/03; 17); every paragraph and list item is linked or recorded. Leads in documentation/leads/mh-3517-sbk-supervision-boards.md; candidate search filed.
 - 2027-01-02 · MH-3504 · Extracted the norms of eight Zapadnohercegovački kanton rulebooks on adult and higher education: 331 norms, every paragraph and item read; leads in documentation/leads/mh-3504-zzh-adult-higher-education.md; search filed as MH-3844.

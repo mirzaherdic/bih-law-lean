@@ -1,0 +1,290 @@
+# Norms of the six Tuzlanski kanton acts on school directors and school boards, written by hand after reading each article of both twins
+# (MH-3561). Format, {primary|secondary} and the codes: tk_directors_boards_norms.py.
+@ canton-tuzlanski/kriteriji-o-utvrdjivanju-uslova-za-izbor-i-imenovanje-direktora-{osnovne|srednje}-skole
+I.1 | d | CRIT | set the conditions on which candidates for director of a {primary|secondary} school founded by the Assembly of the canton are chosen and appointed | r: LAW čl. {108 st. 14|129 st. 15}
+I.2 | o | SCH | announces the competition for director in a daily newspaper, sends it to the employment service of the canton for its notice board and puts it on the school's notice board at the same time | r: LAW čl. {108|129} st. 2
+I.3 | o | SCH | sends the text of the competition to the ministry for its web page at the same time as it is published in the daily newspaper | c: {primary|secondary} school with the status of a public institution;A22 | r: LAW čl. {108|129} st. 4
+I.4 | o* | SCH | states in the competition, besides what the law requires: а) a short description of the director's work, б) the general conditions, ц) the special conditions, д) the documents needed, the issuer of each, the time limit and place for applications, е) how long the competition lasts and how candidates are told of its results | r: LAW čl. {108|129} st. 5
+I.5 | o | CD | submits proof that each general and special condition is met | r: čl. II;čl. III
++ CONC
+II.1 | o | CD | (item а) is a citizen of Bosnia and Herzegovina | c: proof: original or certified copy of the certificate of citizenship | q: ~а
+II.1 | o | CD | (item б) is fit in health for the work of a school director | c: proof: medical certificate of the competent health institution | q: ~б
+II.1 | o | CD | (item ц) is not a person to whom Article IX (1) of the Constitution of Bosnia and Herzegovina applies | c: proof: certified statement of the candidate | r: CONST;LAW čl. {107 tač. б|128 tač. б} | q: ~ц
+II.1 | o | CD | (item д) has not been convicted of a criminal offence (any offence, without a list or a time limit) | c: proof: certified statement of the candidate, until 9/26 a certificate of the competent court;A26 | r: LAW čl. {107 tač. ф|128 tač. ф} | q: ~д
+II.1 | o | CD | (item е) has not been punished for an economic offence and has had no protective measure imposed forbidding the work of a teacher, pedagogue or school director | c: proof: certified statement of the candidate | r: LAW čl. {107 tač. ф|128 tač. ф} | q: ~е
+[P] III.1 | o | CD | (item а) has at least post-secondary education (viša stručna sprema; VI degree or the equivalent) | c: besides the general conditions | v: degree_min=6 | r: LAW čl. 106 st. 2 | q: ~а
+[S] III.1 | o | CD | (item а) has higher education (visoka stručna sprema; VII degree, or the finished first cycle of an undergraduate study of four years) | c: besides the general conditions | v: degree_min=7, study_years_min=4 | r: LAW čl. 127 st. 2 | q: ~а
+III.1 | o | CD | (item б) has passed the professional examination for independent work as a teacher or pedagogue | c: besides the general conditions | q: ~б
+III.1 | o | CD | (item ц) has at least five years of {service (radni staž)|work experience (radno iskustvo)} as a teacher or school pedagogue after acquiring the required degree of education | c: besides the general conditions;proof: certificate issued by the school | v: work_experience_years_min=5 | r: LAW čl. {106|127} st. 2 | q: ~ц
+III.1 | o | CD | (item д) has a programme of work and development of the school for the period of the appointment | c: besides the general conditions | r: LAW čl. {108|129} st. 6 | q: ~д
+III.1 | o | CD | (item е) is not a member of an executive organ of a political party | c: besides the general conditions;proof: certified statement of the candidate | r: LAW čl. {107|128} tač. ц | q: ~е
+III.1 | o | CD | (item ф) has not been dismissed from employment for disciplinary responsibility, nor from the civil service by a disciplinary measure, in the three years before the day the competition was published | c: besides the general conditions;proof: certified statement of the candidate | v: period_years=3 | r: LAW čl. {107|128} tač. е | q: ~ф
+III.1 | o | CD | (item г) has no direct financial or other personal interest in the school that could lead to a conflict of interest with the duty of director | c: besides the general conditions;proof: certified statement of the candidate | r: LAW čl. {107|128} tač. д | q: ~г
+III.1 | o | CD | (item х) has not been director of the school applied to twice (the text does not ask whether the two terms were consecutive or full) | c: besides the general conditions;proof: certified statement of the candidate | v: appointments_max=2 | r: LAW čl. {108 st. 11|129 st. 12} | q: ~х
+III.1 | o | CD | (item и) has not been dismissed through the candidate's own fault from the office of director of an educational institution (no time limit) | c: besides the general conditions | q: ~и
++
+IV.1 | c | PI | gives a positive or a negative expert opinion on a candidate for school director | c: A22 | r: LAW čl. {108|129} st. 8 | q: Критерији на основу...директора школе су
+IV.1 | d | expert opinion of the pedagogical institute (stručno mišljenje) | (А, item а) rests on the programme of work and development of the school for the period of the appointment | c: NEWD | q: ~А.а
+IV.1 | d | expert opinion of the pedagogical institute (stručno mišljenje) | (А, item б) rests on an opinion on the candidate's work so far as a teacher or pedagogue (report on expert supervision) | c: NEWD | q: ~А.б
+IV.1 | d | expert opinion of the pedagogical institute (stručno mišljenje) | (Б, item а) rests on the programme of work and development of the school for the period of the appointment | c: OLDD | q: ~Б.а
+IV.1 | d | expert opinion of the pedagogical institute (stručno mišljenje) | (Б, item б) rests on an opinion on the work of the institution and a grade of the candidate's work in the period as director (report on general supervision of the school) | c: OLDD | q: ~Б.б
+IV.2 | o | PI | gives the opinion within 15 days of receiving the documentation from the school | v: deadline_days=15, deadline_from=receipt of the documentation sent by the school | r: čl. IV st. 1
+V.1 | c | MIN | gives consent to the list of candidates who meet the conditions of points II and III | c: A22 | r: čl. II;čl. III;LAW čl. {108|129} st. 9 | q: Критерији на основу...директора школе су
+V.1 | d | consent of the ministry (saglasnost) | (А, item а) rests on the programme of work and development of the school for the period of the appointment | c: NEWD | q: ~А.а
+V.1 | d | consent of the ministry (saglasnost) | (А, item б) rests on the expert opinion of the pedagogical institute of point IV | c: NEWD | r: čl. IV | q: ~А.б
+V.1 | d | consent of the ministry (saglasnost) | (Б, item а) rests on the programme of work and development of the school for the period of the appointment | c: OLDD | q: ~Б.а
+V.1 | d | consent of the ministry (saglasnost) | (Б, item б) rests on the expert opinion of the pedagogical institute of point IV | c: OLDD | r: čl. IV | q: ~Б.б
+V.1 | d | consent of the ministry (saglasnost) | (Б, item ц) rests on the report on the ministry's supervision of the institution for the period in which the candidate was its director | c: OLDD | q: ~Б.ц
+V.1 | d | report on the ministry's supervision (izvještaj o nadzoru Ministarstva) | (Б, item д) is not drawn up for a person who applied for director of a {primary|secondary} school and is at that time its acting director (v.d.) | c: OLDD;exception from item ц);I21 | q: ~Б.д
+VI.1 | x | MIN | gives consent to appointing again a candidate who has been a director | c: OLDD;the report on the ministry's supervision finds irregularities in the director's work so far | r: čl. V | q: Кандидату из тачке V...досадашњем раду директора
+VI.1 | x | MIN | gives consent to appointing again a candidate who has been a director | c: OLDD;it was found that the candidate's conduct harmed the reputation of the school, the founder or the ministry;I26 | r: čl. V | q: Министарство неће дати сагласност за поновно именовање … ако је констатовано...оснивача или Министарства
+VI.1 | x | MIN | gives consent to appointing again a candidate who has been a director | c: OLDD;in the period as director the candidate did not cooperate with the ministry and the founder;I26 | r: čl. V | q: Министарство неће дати сагласност за поновно именовање … ако, током периода...Министарством и оснивачем
+VI.2 | x | SB | appoints as director or as acting director of the school a candidate who did not get the consent of the ministry | c: PASSIVE | r: LAW čl. {108 st. 10|129 st. 10};LAW čl. {110|131}
+VII.1 | o | SB | opens the applications received | c: after the competition has closed
+VII.2 | o | SB | sends the pedagogical institute a request for its expert opinion, with the applications and the other documentation | c: after it has established that the applications are in time and complete | r: čl. IV;LAW čl. {108|129} st. 8
+VII.3 | o | SCH | sends the ministry, with the request for consent, the documentation with the list of candidates who meet the conditions, the text of the published competition and the expert opinion of the pedagogical institute | c: after the expert opinions have been received | r: čl. V;LAW čl. {108|129} st. 8
+VIII | c | SB | chooses and appoints the director on the basis of the expert opinion of the pedagogical institute, the consent of the ministry and its own assessment of the programme of work and development of the school | c: after the competition procedure | r: čl. IV;čl. V;LAW čl. {108|129} st. 10
+IX | c | MR | interprets the Criteria
+[P] X | d | CRIT | enter into force on the day of their adoption | v: in_force_days_after_adoption=0 | q: Ови критерији ступају на снагу даном доношења
+[P] X | o | MIN | publishes the Criteria in the canton's gazette | c: PASSIVE | q: објавиће се у...кантона“
+[P] X | d | CRIT | end the instruction on the procedure for choosing the director of a primary school (2/05) and the decision on the conditions and criteria for the director of a primary school with the status of a public institution (8/10, 13/10) | q: Ступањем на снагу ових...8/10 и 13/10)
+[S] X.1 | d | CRIT | enter into force on the day of their adoption | v: in_force_days_after_adoption=0 | q: Ови критерији ступају на снагу даном доношења
+[S] X.1 | o | MIN | publishes the Criteria in the canton's gazette | c: PASSIVE | q: објавиће се у...кантона“
+[S] X.2 | d | CRIT | end the earlier criteria for assessing candidates for director of a secondary school
+@ canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-{osnovne|srednje}-skole
+1 | d | RB | regulates in more detail the procedure of establishing the responsibility and of the early dismissal of the director of a {primary|secondary} school founded by the Assembly of the canton | r: LAW čl. {114|135} st. 4
+2 | d | RB | the terms used in the masculine or feminine gender cover both genders
+[P] 3.1 | d | early dismissal (prijevremeno razrješenje) | is dismissal from the office of director before the end of the term, and the Rulebook applies correspondingly also to acting directors | r: čl. 17
+[S] 3.1 | d | early dismissal (prijevremeno razrješenje) | is dismissal from the office of director before the end of the term
+3.2 | d | procedure of early dismissal and of establishing responsibility | is what the school board does from the start of the procedure until the decision under the law and the Rulebook
+4 | x | SB | treats the director as guilty on any ground examined in the procedure | c: until responsibility is established by a final decision (konačna odluka);PASSIVE
+5 | o | SB | resolves a doubt about facts that bear on the decision on early dismissal in the way more favourable to the director | c: PASSIVE
+6 | o | SB | conducts the procedure without delay, with as little cost and loss of time for the participants as possible, and so that all facts relevant for a correct and lawful decision are established | c: PASSIVE
+7 | x | SB | conducts a procedure on the director's responsibility | c: a procedure against the same person for the same breaches and on the same facts ended with a final decision on that responsibility;PASSIVE | q: Ne može se voditi...o njegovoj odgovornosti
+7 | x | SB | conducts a procedure on the director's responsibility | c: the start or the conduct of the procedure is time-barred under the Rulebook;PASSIVE | r: čl. 16 | q: Ne može se voditi postupak za utvrđivanje odgovornosti ravnatelja … ako sukladno ovom...vođenje postupka
+8.1 | o | PROP | submits a reasoned proposal for the early dismissal of the director to the school board | c: PASSIVE
+8.2.a | p | Assembly (Skupština Kantona) | proposes the early dismissal of the director | r: LAW čl. {114|135} st. 1
+8.2.b | p | GOV | proposes the early dismissal of the director | r: LAW čl. {114|135} st. 1
+8.2.c | p | MIN | proposes the early dismissal of the director | r: LAW čl. {114|135} st. 1
+8.2.d | p | educational inspector (nadležna inspekcija za naobrazbu) | proposes the early dismissal of the director | r: LAW čl. {114|135} st. 1
+8.2.e | p | SBM | proposes the early dismissal of the director | c: at least three members of the school board together, which has three members by the law | v: count_min=3 | r: LAW čl. {114 st. 1|135 st. 1};LAW čl. {104 st. 1|124 st. 2}
+8.3 | o | SBM | submits the proposal only through the register of the school (protokol) | c: the text cites 'stavak (1) točka e)', the item is in st. (2) ({LINT-00632|LINT-00633}) | r: čl. 8 st. 2 tač. e
+9.1 | o | SB | conducts the procedure of early dismissal of the Rulebook in the cases of {čl. 113|čl. 134 st. (1)} of the law | c: except the cases of items a) and b);PASSIVE;A26 | r: LAW čl. {113|134 st. 1} | q: Postupak prijevremenog razrješenja...u daljem tekstu: Zakon), izuzev
+9.1.a | d | procedure of early dismissal | is not conducted for an early dismissal at the director's own request | r: LAW čl. {113|134 st. 1} tač. а
+9.1.b | d | procedure of early dismissal | is not conducted for an early dismissal because a condition of čl. 94 of the Labour Act of the FBiH is met | c: the condition is not contrary to the school law | r: LABOUR;LAW čl. {113|134 st. 1} tač. ј
+9.2 | o | SB | ends the procedure within 30 days of the day it was started | c: the procedure is urgent;PASSIVE | v: deadline_days=30, deadline_from=the day the procedure was started | r: čl. 10 st. 1
+9.3 | d | time limit of čl. 9 st. (2) | does not run while the director is temporarily unable to work (sick leave) | c: the inability comes from a serious illness of {čl. 47|čl. 46} st. (8) of the collective agreement for {primary|secondary} education in the canton;A26 | r: čl. 9 st. 2;Kolektivni ugovor za djelatnost {osnovnog|srednjeg} obrazovanja u Tuzlanskom kantonu čl. {47|46} st. 8
+10.1 | d | procedure of early dismissal | counts as started once the school has received the proposal of an authorised proposer | r: čl. 8 st. 2
+10.2 | o | SB | rejects by conclusion (zaključak), at its first following session, a proposal not sent by an authorised proposer, without the duty to carry out the procedure, and informs the one who submitted it | c: the proposal was not sent by an authorised proposer;the information is due if the submitter is known
+10.3 | o | SB | holds a session within three working days of the end of the time limit for the director's statement | c: the school has received a proposal of an authorised proposer | v: deadline_working_days=3, deadline_from=the end of the time limit for the director's statement | r: čl. 10 st. 1;čl. 11 st. 3
+11.1 | p | DIR | makes a statement on the proposal for early dismissal
+11.2 | o | SEC | sends the director the proposal with any accompanying documentation by e-mail within 24 hours of the day it was received, for a statement | v: deadline_hours=24, deadline_from=the day the proposal was received | r: čl. 10 st. 1
+11.3 | o | DIR | submits the statement within two working days of receiving the notice, the day of receipt not counted | c: A26 | v: deadline_working_days=2, deadline_from=receipt of the notice | r: čl. 11 st. 2
+11.4 | d | procedure of early dismissal | goes on | c: the director makes no statement in the time limit or refuses to make one;A26 | r: čl. 11 st. 3 | q: Ako se ravnatelj škole...postupak se nastavlja
+11.4 | o | SEC | as secretary of the school board draws up an official note of the fact | c: the director makes no statement in the time limit or refuses to make one;A26 | r: čl. 11 st. 3 | q: uz obvezu sačinjavanja...školskog odbora
+11.5 | d | time limit of čl. 11 st. (3) | does not run while the director is temporarily unable to work (sick leave) | c: the inability comes from a serious illness of {čl. 47|čl. 46} st. (8) of the collective agreement;A26 | r: čl. 11 st. 3;Kolektivni ugovor za djelatnost {osnovnog|srednjeg} obrazovanja u Tuzlanskom kantonu čl. {47|46} st. 8
+12.1 | o | SBC | presents the facts known so far and opens the discussion | c: after the item of the agenda on the proposal is opened
+12.2 | p | DIR | is represented in the discussion at the session by a lawyer of the director's choice, at the director's own cost
+12.3 | o | SB | acts under čl. 13 after the discussion is closed | r: čl. 13 | q: Nakon zaključivanja rasprave...ovog pravilnika
+12.3 | x | any person | is present at the vote and the decision | c: not a member of the school board | q: Glasovanju i odlučivanju...druge osobe
+13.1 | o | SB | stops the procedure by conclusion (zaključak) | c: it finds that there are no founded reasons for early dismissal, or that the omissions found are not such in their consequences as to require it | q: Kada utvrdi da ne postoje...obustavlja postupak
+13.1 | o | SB | informs the ministry within three days that the procedure was stopped | c: it stopped the procedure | v: deadline_days=3 | q: o tome u roku od tri dana obavještava Ministarstvo
+13.2 | o | SB | draws up a proposal of the decision on early dismissal and asks the ministry for its prior consent | c: it finds that there are founded reasons for early dismissal | r: LAW čl. {114 st. 2|135 st. 3} | q: Kada utvrdi da postoje...prethodne suglasnosti
+13.2 | x | SB | asks for the prior consent of the ministry before it has carried out the procedure of the Rulebook | q: Prethodnu suglasnost Ministarstva...ovim pravilnikom
+13.3 | o | SB | sends the ministry, with the request and the proposal of the decision, the other relevant documentation (minutes of the sessions, the director's statement and the like) | q: Uz zahtjev za davanje...i sl.)
+13.3 | p | MIN | asks for the file to be completed, whenever it finds this necessary | q: U svakom slučaju...dopunu spisa
+13.4.a | p | MIN | orders the school board to remove the shortcomings found, setting the way and the time limit | c: it finds procedural or substantive shortcomings on which the lawfulness or correctness of the decision depends | r: čl. 13 st. 2
+13.4.b | p | MIN | refuses the prior consent | c: there were no procedural or substantive omissions, but the reasons for early dismissal are unfounded | r: čl. 13 st. 2
+13.4.c | p | MIN | refuses the prior consent | c: the omissions found are not such in their consequences as to require early dismissal | r: čl. 13 st. 2
+13.4.d | p | MIN | gives the prior consent to the early dismissal | r: čl. 13 st. 2;LAW čl. {114 st. 2|135 st. 3}
+13.5 | o | SB | acts on the instruction of the ministry and submits a new request for prior consent within three working days | c: it has received the order of st. (4) item a) | v: deadline_working_days=3, deadline_from=receipt of the order | r: čl. 13 st. 4 tač. a
+13.6 | o | SB | stops the procedure by conclusion (zaključak) | c: the ministry refused the prior consent under st. (4) items b) and c) | r: čl. 13 st. 4 tač. b;čl. 13 st. 4 tač. c
+13.7 | o | SB | calls within three working days a session to adopt the final decision on the merits on the early dismissal | c: it has received the consent of the ministry | v: deadline_working_days=3, deadline_from=receipt of the consent | r: čl. 13 st. 4 tač. d
+14.1 | d | decision on early dismissal (odluka) | is final (konačna) | q: Odluka o prijevremenom razrješenju ravnatelja škole je konačna
+14.1 | x | DED | files an objection (prigovor) against the decision | c: PASSIVE | r: LAW čl. {106|127} st. 5 | q: protiv iste se ne može izjaviti prigovor
+14.2 | d | decision on early dismissal (odluka) | can be enforced from the day it is adopted | q: Odluka o prijevremenom...njenog donošenja
+14.2 | p | DED | challenges the decision in civil proceedings (parnični postupak), started within 30 days of receiving it | v: deadline_days=30, deadline_from=receipt of the decision | r: čl. 15;LAW čl. {106|127} st. 5 | q: ista se od strane...njenog zaprimanja
+15.1 | o | SB | sends the decision to the dismissed person by registered post | q: Odluka o prijevremenom...preporučenom pošiljkom
+15.1 | o | SB | sends a scanned copy of the decision to the ministry by e-mail | q: skeniran primjerak...Ministarstvu
+15.2 | d | delivery of the decision (dostavljanje) | counts as proper when the decision has been put on the school's notice board and two working days have passed, the day it was put up not counted | c: the dismissed person refuses to receive the decision | v: deadline_working_days=2, deadline_from=the day the decision was put on the notice board | r: čl. 15 st. 1
+16.1 | d | start of the procedure of early dismissal | is time-barred one year after the omission or the act that leads to the procedure | v: deadline_years=1, deadline_from=the omission or act
+16.2 | d | time limit of čl. 16 st. (1) | does not apply to an early dismissal because the appointment was contrary to the law or other regulations | r: čl. 16 st. 1;LAW čl. {113|134 st. 1} tač. и
+16.3 | d | start of the procedure of early dismissal | is time-barred when the limitation period for the criminal offence has run out | c: the director's conduct has the elements of a criminal offence
+16.4 | o | SB | rejects the proposal to conduct the procedure and for early dismissal | c: the time limit of st. (1) or (3) has run out | r: čl. 16 st. 1;čl. 16 st. 3
+17 | d | RB | applies correspondingly to persons appointed as acting director | r: LAW čl. {110|131}
+18 | o | SB | ends under this Rulebook every procedure of early dismissal started and not ended before its entry into force | c: transitional;PASSIVE
+19 | c | MIN | interprets the Rulebook and gives its authentic meaning
+20 | d | RB | ends the rulebook on the procedure of establishing the responsibility and the early dismissal of the director of a {primary|secondary} school (16/18)
+21 | d | RB | enters into force on the day of its adoption | v: in_force_days_after_adoption=0 | q: Ovaj pravilnik stupa na snagu danom njegovog donošenja
+21 | o | MIN | publishes the Rulebook in the canton's gazette | c: PASSIVE | q: bit će objavljen...kantona“
+@ canton-tuzlanski/uredba-o-uvjetima-kriterijima-postupku-i-nacinu-imenovanja-te-nacinu-rada-skolskog-odbora-za-{osnovne|srednje}-skole
+1 | d | DEC | prescribes in more detail the conditions, criteria, procedure and manner of appointment and the manner of work of the school boards of {primary|secondary} schools founded by the Assembly of the canton | r: LAW čl. {104 st. 16|124 st. 14}
+2 | d | DEC | the terms used in the masculine or feminine gender cover both genders
+3.1 | d | SB | its term is single and lasts four years | v: period_years=4 | r: LAW čl. {104|124} st. 8
+3.2 | d | SBM | does the work in the school board voluntarily and without pay | r: LAW čl. {104|124} st. 10
+4.1 | o | GOV | appoints the school board in line with the school law, the FBiH law on ministerial, government and other appointments and this Decree | c: PASSIVE;B21;B22 | r: LAW;FAPP
+4.2 | c | GOV | appoints the members of the school board | r: LAW čl. {104|124} st. 7
+4.3 | o | GOV | appoints the school board for a term only after a public competition | c: PASSIVE;exception: the temporary school board of čl. 24 | r: čl. 24;LAW čl. {104 st. 3|124 st. 2}
+[P] 4.4 | o | GOV | appoints the member for the founder and the local community president of the school board | c: PASSIVE;B22 | r: LAW čl. 104 st. 3
+[S] 4.4 | o | GOV | appoints the member for the founder and the local community president of the school board | c: GYM;PASSIVE;B22 | r: LAW čl. 124 st. 2
+[S] 4.5 | o | GOV | appoints the member for the founder, who also represents the labour market and the local community, president of the school board | c: TECH;PASSIVE;N22 | r: LAW čl. 124 st. 3
+4.{5|6} | d | SBM | includes the president of the school board | c: {in the sense of this Decree|in the sense of this Decree;numbered (6) by 12/22}
+5.1 | c | MIN | announces the competition for members of the school board
+5.2 | o | MIN | adopts the decision on announcing the competition with the prior consent of the government
+5.3 | d | decision on announcing the competition (odluka o raspisivanju konkursa) | contains the text of the competition | r: čl. 5 st. 2
+5.4 | o | MIN | publishes the competition in a short form in a daily newspaper and the gazette of the FBiH | c: PASSIVE | r: FAPP čl. 8 st. 1 | q: Konkurs se u skraćenom...Federacije Bosne i Hercegovine”
+5.4 | o | MIN | publishes the full text of the competition on the web pages of the government and the ministry | c: PASSIVE | q: integralni tekst konkursa...Ministarstva
+5.5 | o | MIN | states in the short form that the full text can be taken from the web pages of the government and the ministry | c: PASSIVE | r: čl. 5 st. 4
+6.1 | d | competition (konkurs) | its text sets in more detail the list of documents needed and the place, address and way of applying
+6.2 | o | MIN | keeps the competition open for 15 days from its publication in the gazette of the FBiH | c: PASSIVE | v: deadline_days=15, deadline_from=publication in the gazette of the FBiH | r: FAPP čl. 8 st. 2
+6.3 | o | CB | submits the documents asked for in the original or a certified copy
+6.4 | d | certified copy (ovjerena kopija) | is one certified by the competent city or municipal administrative body or a notary | r: čl. 6 st. 3
+[P] 6.5 | o | CB | applies on the special form annexed to the Decree (Prilog I) | c: FOU
+[S] 6.5 | o | CB | applies on the special form annexed to the Decree (Prilog I) | c: FOU;GYM;R22 | q: Пријава на конкурс за члана...(Прилог I)
+[S] 6.5 | o | CB | applies on the special form annexed to the Decree (Prilog II) | c: FLM;TECH;R22 | q: Пријава на конкурс за члана школског одбора испред оснивача, а који...(Прилог II)
+[P] 7.1 | o | MR | appoints a selection committee of five members for the candidate for the founder and the local community | c: B22 | v: count=5 | r: FAPP čl. 9 st. 2
+[S] 7.1 | o | MR | appoints a selection committee of five members for the candidate for the founder and the local community | c: GYM;B22 | v: count=5 | r: FAPP čl. 9 st. 2 | q: Ministar naobrazbe...obrazovnim potrebama … broje po pet članova
+[S] 7.1 | o | MR | appoints a selection committee of five members for the candidate for the founder, the local community and the labour market | c: TECH;B22 | v: count=5 | r: FAPP čl. 9 st. 2 | q: komisiju za izbor kandidata za члана školskog odbora ispred osnivača, lokalne zajednice...pet članova
+7.2 | o | KF | examines the applications and documents, draws up the list of candidates who meet the conditions, interviews them, draws up the ranking list and sends it to the minister | c: B22 | r: čl. 7 st. 1;FAPP čl. 10
+7.3 | o | KF | invites the candidates to the interview by e-mail, telephone or post | r: čl. 7 st. 2 | q: Pozivanje na intervju...putem pošte
+7.3 | o | CB | fills in at the interview a form stating any matter or possibility that could lead to a conflict of interest if appointed | c: {FOU|FOU;FLM} | r: FAPP čl. 11 st. 2 | q: prilikom provođenja intervjua...njegovog imenovanja
+7.3 | p | KF | interviews a candidate by video call | c: the candidate cannot come in person for health or other justified reasons (absence and the like) | q: Iznimno, ukoliko kandidat...video pozivom
+7.4 | o | KF | rejects an application without further examination | c: any one of: it is not made on the form of čl. 6 st. (5), not all documents asked for were submitted, it was handed in after the time limit of čl. 6 st. (2) | r: čl. 6 st. 5;čl. 6 st. 2 | q: Prijavu kandidata...bez daljeg razmatranja
+7.4 | o | KF | draws up a list of the candidates whose applications were rejected as incomplete | c: PASSIVE | q: shodno čemu se...kao nepotpune
+7.5 | o | GOV | appoints the first candidate on the ranking list to the school board | c: except in the case of čl. 10;PASSIVE;B22 | r: čl. 10;FAPP čl. 12 st. 3
+7.6 | p | any person | files an objection (prigovor) against the final appointment under the FBiH law on ministerial, government and other appointments | c: {FOU|FOU;FLM} | r: FAPP čl. 16
+8.1.a | o | CB | has finished higher or post-secondary education or the first cycle of higher education of at least three years with 180 ECTS credits | c: EMP | v: study_years_min=3, ects_credits_min=180
+8.1.b | o | CB | has at least one year of work experience after acquiring the degree of education | c: EMP | v: work_experience_years_min=1
+8.1.c | o | CB | is employed in the school for an indefinite time | c: EMP
+8.2 | o | CB | applies in the school on the special form annexed to the Decree (Prilog {II|III}) to the committee | c: EMP | q: Prijavljivanje kandidata...(Prilog {II|III})
+8.2 | o | TC | appoints the committee of three members | c: candidates from the employees;B22 | v: count=3 | q: komisiji od три члана koju imenuje nastavničko vijeće
+8.3 | o | KE | examines the applications and documents, looks into the candidates' files for the degree of education, the employment for an indefinite time and the work experience, draws up the list of candidates who meet the conditions, interviews them, draws up the ranking lists and sends them to the minister at the latest 15 days after the competition closes | c: B21 | v: deadline_days=15, deadline_from=the day the competition closed | r: čl. 8 st. 2
+8.4 | o | GOV | appoints one candidate from the employees to the school board from the ranking list, on the proposal of the ministry | c: B22 | v: count=1 | r: LAW čl. {104 st. 3|124 st. 2}
+8.5 | p | any person | files an objection (prigovor) against the final appointment under the FBiH law on ministerial, government and other appointments | c: EMP | r: FAPP čl. 16
+9.1 | o | CB | is a parent of a pupil of the school, has finished higher or post-secondary education or the first cycle of higher education of at least three years with 180 ECTS credits, and has at least one year of work experience after acquiring the degree of education | c: PARM;exception from the degree of education: čl. 12 st. (4) | v: study_years_min=3, ects_credits_min=180, work_experience_years_min=1 | r: čl. 12 st. 4
+9.2 | o | CB | applies in the school on the special form annexed to the Decree (Prilog {III|IV}) to the committee | c: PARM | q: Prijavljivanje kandidata...(Prilog {III|IV})
+9.2 | o | PC | appoints the committee of three members | c: candidates from the parents | v: count=3 | q: komisiji od tri (3) člana koju imenuje Vijeće roditelja
+9.3 | o | KP | examines the applications and documents, draws up the list of candidates who meet the conditions, interviews them, draws up the ranking list and sends it through the school to the minister at the latest 15 days after the competition closes | c: B21;B22 | v: deadline_days=15, deadline_from=the day the competition closed | r: čl. 9 st. 2
+9.4 | o | GOV | appoints one candidate from the parents to the school board from the ranking list, on the proposal of the ministry | v: count=1 | r: LAW čl. {104 st. 3|124 st. 2}
+9.5 | p | any person | files an objection (prigovor) against the final appointment under the FBiH law on ministerial, government and other appointments | c: PARM | r: FAPP čl. 16
+10 | p | GOV | appoints the school board without keeping to the order of the ranking list of čl. 7 | c: to secure a composition that suits the national structure of the pupils, parents, school staff and local community by the census in force, with regard to gender and every other equality;B21;B22 | r: čl. 7;LAW čl. {104|124} st. 5
+11 | o | GOV | publishes every appointment of a school board in the canton's gazette | c: PASSIVE | r: FAPP čl. 13
+12.1 | o | CB | meets the general and special conditions of the law and the Decree
++ CONC
+12.2.a | o | CB | is a citizen of Bosnia and Herzegovina | c: every member
+12.2.b | o | CB | is older than 18 and not older than 65 years | c: every member | v: age_years_above=18, age_years_max=65 | r: FAPP čl. 7 st. 1
+12.2.c | o | CB | is fit in health for the work of a school board member | c: every member
+12.2.d | o | CB | was not dismissed from a body of the civil service, at any level of government in Bosnia and Herzegovina, as a result of a disciplinary measure in the three years before the vacant position was published | c: every member | v: period_years=3 | r: FAPP čl. 7 st. 1
+12.2.e | o | CB | has not been convicted of a criminal offence (any offence, without a list or a time limit) | c: every member
+12.2.f | o | CB | is not a person to whom Article IX.1 of the Constitution of Bosnia and Herzegovina applies | c: every member | r: CONST;FAPP čl. 7 st. 1
+12.2.g | o | CB | is not an elected official, a holder of an executive office or an adviser in the sense of the FBiH law on conflict of interest in bodies of government | c: every member | r: Zakon o sukobu interesa u organima vlasti u Federaciji Bosne i Hercegovine
+12.2.h | o | CB | has not been punished for an economic offence and has had no measure imposed forbidding a profession, activity or duty | c: every member
+12.3.a | o | CB | has finished higher or post-secondary education or the first cycle of higher education of at least three years with 180 ECTS credits | c: every member;exception for parents: st. (4) | v: study_years_min=3, ects_credits_min=180 | r: čl. 12 st. 4
+12.3.b | o | CB | has at least one year of work experience after acquiring the degree of education | c: every member | v: work_experience_years_min=1
+12.3.c | o | CB | is not a member of a managing, executive or other organ of a political party | c: every member | r: FAPP čl. 5
+12.3.d | o | CB | has no private financial interest in the school and no obstacle to the appointment set by special regulations | c: every member
+12.3.e | o | CB | resides in the city or municipality in which the school has its seat | c: {FOU|FOU;FLM};B22 | r: LAW čl. {104 st. 3|124 st. 2}
+[P] 12.3.f | o | CB | is employed in the school for an indefinite time | c: EMP | q: da ima status uposlenika škole...iz reda uposlenika)
+[P] 12.3.f | o | CB | is a parent of a pupil of the school | c: PARM | q: status roditelja učenika škole...roditelja učenika škole)
+[S] 12.3.f | o | CB | is employed by an employer who employs an occupation or vocation taught in the school applied to | c: FLM;B22 | r: LAW čl. 124 st. 3
+[S] 12.3.g | o | CB | is employed in the school for an indefinite time | c: EMP | q: da ima status uposlenika škole...iz reda uposlenika)
+[S] 12.3.g | o | CB | is a parent of a pupil of the school | c: PARM | q: status roditelja učenika škole...roditelja učenika škole)
++
+12.4 | p | PC | proposes a person with at least secondary education (IV degree) | c: no candidate from the parents who meets the condition of education applied;the other conditions are met | v: degree_min=4 | r: čl. 12 st. 3 tač. a | q: Iznimno, ukoliko se...(IV stupanj)
+12.4 | o | PC | states and explains this when sending the written proposal to the ministry | c: it proposes a person with secondary education;PASSIVE | q: što se mora navesti...Ministarstvu
+12.5 | x | GOV | appoints an employee of the school as the member for the {founder and the local community|founder and the local community, or the founder, the local community and the labour market,} or for the parents | c: the school whose board is appointed;PASSIVE;B22 | r: LAW čl. {104 st. 3|124 st. 2} | q: za člana školskog odbora ispred...odbor imenuje
+12.5 | d | act of an employee of the school as a school board member for the founder or the parents | has no legal effect and counts as void | c: B22 | q: sve eventualne radnje...{ništavim|ništavnim}
+12.6 | x | GOV | appoints the director, the assistant director or the president of the trade union organisation (trade union trustee) of the school to its school board | c: PASSIVE | r: LAW čl. {104 st. 4|124 st. 13}
+12.7 | o | GOV | dismisses a member and fills the school board by appointing a new member in the way set by the Decree | c: it is found after the appointment that the member did not meet the conditions when appointed or has ceased to meet one of them;PASSIVE | r: čl. 19;LAW čl. {104 st. 11|125 st. 1}
+[P] 12.8 | o* | GOV | takes into account, for candidates who meet the general and special conditions: a) length of work experience in the school's activity, b) degree of education, c) communication and organisation skills, d) a minimum of knowledge of the organisation and activity of the school and the school board, e) ability to do the duty conscientiously and responsibly, f) ability to decide impartially, g) ability to manage finances and people, h) inclination to team work, i) results of work during the career | c: PASSIVE;the committees of čl. 7, 8 and 9 rank the candidates | r: čl. 7;čl. 8;čl. 9
+[S] 12.8 | o* | GOV | takes into account, for all candidates who meet the general and special conditions: a) length of work experience in the school's activity, b) degree of education, c) communication and organisation skills, d) a minimum of knowledge of the organisation and activity of the school and the school board, e) ability to do the duty conscientiously and responsibly, f) ability to decide impartially, g) ability to manage finances and people, h) inclination to team work and results of work during the career | c: PASSIVE;the committees of čl. 7, 8 and 9 rank the candidates | r: čl. 7;čl. 8;čl. 9
++ {FOU|FLM, the only candidates the provision names, although čl. 6 st. (5) has others apply for the founder and the local community in a grammar school, secondary art school or school for pupils with special educational needs};when applying, with the filled in and signed form of čl. 6 st. (5) and a short biography
+12.9.a | o | CB | submits proof of higher or post-secondary education or the first cycle of higher education of at least three years with 180 ECTS credits (certified photocopy of the diploma) | v: study_years_min=3, ects_credits_min=180 | r: čl. 12 st. 3 tač. a
+12.9.b | o | CB | submits proof of work experience (certificate) | r: čl. 12 st. 3 tač. b
+[P] 12.9 | o* | CB | (item c) submits a statement certified by the competent body, not older than three months, 1. of no conviction for a criminal offence, 2. that Article IX.1 of the Constitution of Bosnia and Herzegovina does not apply, 3. of not being an elected official, holder of executive office or adviser under the FBiH law on conflict of interest, 4. of no punishment for an economic offence and no measure forbidding a profession, activity or duty, 5. of not being in an organ of a political party, 6. of no private financial interest in the school and no obstacle set by a special regulation, 7. of residence in the city or municipality of the school (the text names here only the candidate for the local community) | v: document_age_months_max=3 | r: čl. 12 st. 2;čl. 12 st. 3 | q: ~c
+[S] 12.9 | o* | CB | (item c) submits a statement certified by the competent body, not older than three months, 1. of no conviction for a criminal offence, 2. that Article IX.1 of the Constitution of Bosnia and Herzegovina does not apply, 3. of not being an elected official, holder of executive office or adviser under the FBiH law on conflict of interest, 4. of no punishment for an economic offence and no measure forbidding a profession, activity or duty, 5. of not being in an organ of a political party, 6. of no private financial interest in the school and no obstacle set by a special regulation, 7. of residence in the city or municipality of the school, 8. of employment with an employer who employs an occupation or vocation taught in the school (candidate for the founder, the local community and the labour market) | c: B22 | v: document_age_months_max=3 | r: čl. 12 st. 2;čl. 12 st. 3 | q: ~c
++ president of the school board, {FOU|for the founder};after the appointment, to the school;B22
+12.10.a | o | SBP | submits the certificate of citizenship or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. a
+12.10.b | o | SBP | submits an extract from the register of births or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. b
+12.10.c | o | SBP | submits a certificate of fitness in health | r: čl. 12 st. 2 tač. c
+12.10.d | o | SBP | submits a certificate of the civil service body of no dismissal by a disciplinary measure in the three years before the competition was published, or, without work in the civil service in that period, a certified statement of this not older than three months | v: period_years=3, document_age_months_max=3 | r: čl. 12 st. 2 tač. d
++ EMP;when applying, with the filled in and signed form of čl. 8 st. (2) and a short biography
+12.11 | o* | CB | (item a) submits a statement certified by the competent body, not older than three months, 1. of no conviction for a criminal offence, 2. that Article IX.1 of the Constitution of Bosnia and Herzegovina does not apply, 3. of not being an elected official, holder of executive office or adviser under the FBiH law on conflict of interest, 4. of no punishment for an economic offence and no measure forbidding a profession, activity or duty, 5. of not being in an organ of a political party, 6. of no private financial interest in the school and no obstacle set by a special regulation, 7. of employment in the school for an indefinite time | v: document_age_months_max=3 | r: čl. 12 st. 2;čl. 12 st. 3 | q: ~a
++ EMP;after the appointment, to the school
+12.12.a | o | SBM | submits the certificate of citizenship or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. a
+12.12.b | o | SBM | submits an extract from the register of births or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. b
+12.12.c | o | SBM | submits a certificate of fitness in health | r: čl. 12 st. 2 tač. c
+12.12.d | o | SBM | submits a certificate of the civil service body of no dismissal by a disciplinary measure in the three years before the competition was published, or, without work in the civil service in that period, a certified statement of this not older than three months | v: period_years=3, document_age_months_max=3 | r: čl. 12 st. 2 tač. d
++ PARM;when applying, with the filled in and signed form of čl. 9 st. (2) and a short biography
+12.13.a | o | CB | submits proof of higher or post-secondary education or the first cycle of higher education of at least three years with 180 ECTS credits or, in the exception of st. (4), of secondary education (certified photocopy of the diploma) | v: study_years_min=3, ects_credits_min=180 | r: čl. 12 st. 3 tač. a;čl. 12 st. 4
+12.13.b | o | CB | submits proof of work experience (certificate) | r: čl. 12 st. 3 tač. b
+12.13 | o* | CB | (item c) submits a statement certified by the competent body, not older than three months, 1. of no conviction for a criminal offence, 2. that Article IX.1 of the Constitution of Bosnia and Herzegovina does not apply, 3. of not being an elected official, holder of executive office or adviser under the FBiH law on conflict of interest, 4. of no punishment for an economic offence and no measure forbidding a profession, activity or duty, 5. of not being in an organ of a political party, 6. of no private financial interest in the school and no obstacle set by a special regulation, 7. of being a parent of a pupil of the school | v: document_age_months_max=3 | r: čl. 12 st. 2;čl. 12 st. 3 | q: ~c
++ PARM;after the appointment, to the school
+12.14.a | o | SBM | submits the certificate of citizenship or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. a
+12.14.b | o | SBM | submits an extract from the register of births or a certified photocopy of the identity card, not older than three months | v: document_age_months_max=3 | r: čl. 12 st. 2 tač. b
+12.14.c | o | SBM | submits a certificate of fitness in health | r: čl. 12 st. 2 tač. c
+12.14.d | o | SBM | submits a certificate of the civil service body of no dismissal by a disciplinary measure in the three years before the competition was published, or, without work in the civil service in that period, a certified statement of this not older than three months | v: period_years=3, document_age_months_max=3 | r: čl. 12 st. 2 tač. d
++
+13.1 | o | DIR | or the person who replaces the director calls the constituent session of the school board within eight days of receiving the decision on the appointment | c: B21 | v: deadline_days=8, deadline_from=receipt of the decision on the appointment
+13.2 | p | SBM | calls the constituent session: the president or at least two members | c: B22 | v: count_min=2
+14.1 | o | SBP | calls the sessions after the constituent one by a written invitation, in the way set by the Decree
+14.2 | o | SBP | sends the invitation to a regular session at least two days before it, with the date, time, place and the proposed agenda | c: B21 | v: deadline_days=2, deadline_from=counted back from the session
+14.3 | p | MIN | calls a session of the school board | c: the president is prevented or absent, or does not want or refuses to call the session | q: U slučaju spriječenosti...zakazati Ministarstvo
+14.3 | p | SBM | calls a session of the school board, at least two members together | c: the president is prevented or absent, or does not want or refuses to call the session;B22 | v: count_min=2 | q: U slučaju spriječenosti...Ministarstvo ili najmanje два člana školskog odbora
+14.4 | p | SBP | calls a session by telephone, without keeping the time limit of st. (2), in the way the rules of procedure set in more detail | c: urgent cases;PASSIVE | r: čl. 14 st. 2
+14.5 | o | SBP | sends the members the invitation to a regular session, the agenda and the working material by e-mail | c: PASSIVE;B21
+14.6 | o | SBM | proposes the agenda of the session at the same time, as the one who calls it | c: the session is called under st. (3), by the ministry or at least two members | r: čl. 14 st. 3
+14.7 | d | session of the school board (sjednica) | is called to do the work within the competence of the school board | r: LAW čl. {105|126}
+14.8 | o | SEC | acts as secretary of the school board, also when the secretary is a member of it
+14.9 | o | SBM | gives the secretary an e-mail address for communication with the school and for receiving the invitation, working material and other notices | c: at the constituent session or by the next session
+15.1 | c | SB | sets the agenda at the session by a majority of the members present | v: fraction_above_present=1/2
+15.2 | o | SBP | proposes the agenda | c: as a rule (u pravilu)
+16.1 | o | SBP | leads the session
+16.2 | o | SBM | the oldest member presides over the session | c: the president is not present;the school board does not decide otherwise
+16.3 | p | SB | sits and decides validly | c: more than half of all its members are physically present (quorum) | v: fraction_above=1/2
+16.4 | c | SB | decides at sessions by a majority of all its members, in line with its powers by law and other regulations | v: fraction_above=1/2 | r: LAW čl. {105|126} | q: Školski odbor odlučuje...drugim propisima
+16.4 | p | SBM | gives a separate opinion | q: uz mogućnost izdvajanja mišljenja svakog člana
+16.5 | o | SBM | explains a separate opinion and submits it in writing at the latest by the next session | c: the member gave a separate opinion;numbered (5) by 12/22 | q: Član školskog odbora...naredne sjednice
+16.5 | d | separate opinion (izdvojeno mišljenje) | is attached to the minutes of the session and is part of them | c: numbered (5) by 12/22 | q: Izdvojeno mišljenje prilaže...sastavni dio
+16.6 | o | SBP | or the person presiding signs the acts of the school board | c: numbered (6) by 12/22
+17.1 | o | SB | keeps minutes of the session | c: PASSIVE
+17.2 | o | SEC | or another person authorised by the school board keeps the minutes
+17.3 | o* | REC | enters in the minutes at least: a) the date of the session, b) when it began and ended, c) the members present and absent, d) the other persons present, e) the agenda, the outcome of the decisions, the results of the vote or another final outcome of each item
+17.4 | p | SBM | asks for further elements on items of the agenda to be entered in the minutes | q: Svaki član školskog odbora...točke dnevnog reda
+17.4 | o | SBM | dictates the content of that part directly into the minutes and signs it | c: the member asks for it to be entered;the print 'osobi koja vodi zapisnik {dužno|dužna}' leaves open who signs | q: kojom prilikom je...tog dijela zapisnika
+17.5 | o | SBC | signs the minutes of the session together with the person who kept them
+18.1 | p | SBP | sends the written invitation, with the proposed agenda and the material for the item concerned, also to other persons | c: they are invited because of that item;PASSIVE
+18.2 | o | DIR | is present at the session of the school board | c: the school board does not decide otherwise | q: Ravnatelj{ škole|} prisustvuje sjednici školskog odbora
+18.2 | p | DIR | takes part in the discussion on items of the agenda | c: the school board does not decide otherwise | q: može učestvovati...drugačije ne odluči
+18.3 | o | SBP | sends the invitation also to the trade union trustee | c: an item of the agenda decides on rights or legal interests of employees of the school;PASSIVE;R22 | q: Уколико се у оквиру...синдикалном повјеренику
+18.3 | p | UN | is present only at the item that decides on that right or legal interest | c: R22 | q: који присуствује искључиво...правном интересу
+19.1 | o | GOV | appoints one or more members temporarily, for up to 90 days | c: one or more positions became vacant during the term of the school board | v: period_days_max=90 | r: FAPP čl. 4
+19.2 | o | MIN | starts within 3 days the activities for filling the vacant position | c: a position became vacant during the term;B22 | v: deadline_days=3 | r: čl. 19 st. 1
+20 | o | SBM | carries out the duties until dismissed and counts as a member until then | c: the member, also of a temporary school board, asked to be dismissed during the term
+21.1 | o | DIR | informs the ministry of the end of the school board's term at the latest 15 days before it ends | v: deadline_days=15, deadline_from=counted back from the end of the term | q: Ravnatelj{ škole obvezan je| je obvezan}, po službenoj...prije isteka istog
+21.1 | o | DIR | informs the ministry at the latest 15 days before the end of the period of a temporary school board | v: deadline_days=15, deadline_from=counted back from the end of the period | q: 15 dana prije isteka perioda...privremeni školski odbor
+21.1 | o | DIR | informs the ministry that a member asked the school directly for early dismissal | c: a member submitted the request directly to the school;B22 | q: kao i u slučaju...prijevremeno разрјешење
+21.2 | o | SB | informs the ministry and asks for the dismissal of a member | c: a majority of all members finds that the member does not do the duty properly, or the school board finds that the member is not able to do it | v: fraction_above=1/2 | r: LAW čl. {104 st. 11|125 st. 1}
+21.3 | o | DIR | informs the ministry without delay, on learning of it, that a member has ceased to meet a general, special or other condition | r: čl. 12 st. 7
+22.1 | x | SBM | takes part in the work and decisions on rights, duties, responsibilities or other legal interests of a person whose spouse or close relative the member is | r: čl. 22 st. 5
+22.2 | x | SBM | takes part in deciding on matters in which the member, the member's spouse or a close relative has a financial, material or other interest | r: čl. 22 st. 5 | q: Smetnjom za učestvovanje...ili drugi interes
+22.2 | x | SBM | takes part in deciding on matters on which the member already decided in any way in the same procedure | q: odlučivanje o pitanjima...istom postupku
+22.3 | d | decision of the school board taken with a member barred from deciding | has no legal effect and counts as void | c: the vote of that member was decisive | r: čl. 22 st. 1;čl. 22 st. 2
+22.4 | o | SB | calls within three days a new session to decide on the same matter again | c: the case of st. (3) | v: deadline_days=3 | r: čl. 22 st. 3
+22.5 | d | close relative (bliski srodnik) | is a child (born in or out of marriage, adopted, stepchild), father, mother, stepfather, stepmother, adoptive parent, brother or sister, the same relatives (without the child) of the spouse, and a child of a brother or sister of the member or of the spouse | r: čl. 22 st. 1;čl. 22 st. 2
+23 | o | SB | secures the publicity of its work by regular reports to the ministry and by putting written material on the school's web page or in another suitable way | c: PASSIVE
+24.1 | p | GOV | appoints a temporary school board for up to 90 days without a competition | c: the school board cannot be constituted in line with the law, or the appointment procedure cannot be ended in the time limit set by law | v: period_days_max=90 | r: LAW čl. {104 st. 13|125 st. 3};LAW čl. {104 st. 14|125 st. 4};FAPP čl. 4
+24.2 | d | SBM | of a temporary school board, or appointed temporarily under čl. 19 st. (1), has the same powers, duties and responsibilities as a member appointed for a term | r: čl. 19 st. 1;LAW čl. {104 st. 15|125 st. 5}
+24.3 | d | GOV | need not carry out the regular procedure of the Decree to appoint a temporary school board
+24.4 | o | GOV | appoints the temporary school board on the proposal of the ministry
+25 | d | rules of procedure of the school board (poslovnik o radu) | regulate all matters of calling and holding sessions and of the work of the school board that the law and the Decree do not regulate | c: a law or bylaw does not provide otherwise
+26.1 | o | MIN | adopts within 8 days, with the prior consent of the government, a decision that annuls the announced competition for members of the school boards of {primary|secondary} schools for a term of four years and announces it again | c: TRANS | v: deadline_days=8, deadline_from=entry into force of the Decree
+26.2 | o | GOV | appoints the members of temporary school boards under the Decree until members are appointed by competition | c: transitional | r: čl. 24
+27.1 | o | MIN | brings its bylaws on {primary|secondary} education into line with the Decree within 60 days | c: TRANS | v: deadline_days=60, deadline_from=entry into force of the Decree
+27.2 | o | SCH | brings its general acts into line with the Decree within 60 days | c: TRANS | v: deadline_days=60, deadline_from=entry into force of the Decree | r: čl. 27 st. 1
+28.1 | o | SB | adopts new rules of procedure within 30 days | c: TRANS | v: deadline_days=30, deadline_from=entry into force of the Decree
+28.2 | d | earlier rules of procedure of the school board | apply until new ones are adopted or the time limit of st. (1) runs out | c: transitional;they are not contrary to the law and the Decree | r: čl. 28 st. 1
+28.3 | d | earlier rules of procedure of the school board | end on the day the time limit of st. (1) runs out | c: transitional;the school board did not adopt new ones in the time limit | r: čl. 28 st. 1
+29 | d | DEC | ends the decree of 12/20 on the same subject
+30 | d | DEC | enters into force on the day of its adoption | v: in_force_days_after_adoption=0 | q: Ova uredba stupa na snagu danom donošenja
+30 | o | GOV | publishes the Decree in the canton's gazette | c: PASSIVE | q: objavit će se u...kantona“
