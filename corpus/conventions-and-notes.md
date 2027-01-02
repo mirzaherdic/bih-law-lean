@@ -232,6 +232,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Staffing tables (MH-1578, 96/23 čl. 78-97) | `conventions/social-protection.md` |
 | Other value keys of MH-1578 | `conventions/social-protection.md` |
 | Medical assessment (MH-1571, 63/21 and 41/04) | `conventions/social-protection.md` |
+| Una-Sana laws on social protection and on supplementary rights of veterans (MH-3275) | `conventions/social-protection.md` |
 | Military disability (MH-1586, 41/04) | `conventions/social-protection.md` |
 | Rights of veterans (MH-1589, 33/04) | `conventions/social-protection.md` |
 | Demobilised veterans and the control of legality (MH-1609, 54/19 and 82/09) | `conventions/social-protection.md` |

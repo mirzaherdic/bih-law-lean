@@ -159,6 +159,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Unsko-sanskog kantona (MH-2311) | `notes/canton-unsko-sanski.md` |
 | Law and decree on the register of officials' property (MH-2922) | `notes/canton-unsko-sanski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-unsko-sanski.md` |
+| Social protection; supplementary rights of veterans (MH-3275) | `notes/canton-unsko-sanski.md` |
 | Health care laws (MH-213) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o unutarnjim poslovima and Zakon o policijskim službenicima (MH-215) | `notes/canton-zapadnohercegovacki.md` |
 | Zakon o plaćama i naknadama policijskih službenika (MH-797) | `notes/canton-zapadnohercegovacki.md` |

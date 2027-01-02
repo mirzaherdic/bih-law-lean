@@ -201,3 +201,18 @@ Act: `canton-unsko-sanski/zakon-o-pruzanju-besplatne-pravne-pomoci` (22/12 with 
   the criteria were not met) beside čl. 22; čl. 26 a) (the bar exam and three years, for employees of associations too) against the procedure laws; čl. 36 st. (1) (grounds to refuse a defence) against the
   criminal procedure law; čl. 37 st. (2) (as printed, the 30 days fall away when the party has **not** appointed another representative) beside čl. 38 st. (2) (counsel stays until relieved); čl. 41 b) (no
   membership of a political party) against the civil service law.
+
+## Social protection; supplementary rights of veterans (MH-3275)
+
+Acts: `canton-unsko-sanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodice-sa-djecom` (317 norms), `canton-unsko-sanski/zakon-o-dopunskim-pravima-branilaca-i-clanova-njihovih-porodica` (291 norms).
+Conventions: `corpus/conventions/social-protection.md`; candidate search: MH-3276. Read each `meta.json` `notes` for the versions.
+
+- **Citing, social protection.** `st. N` is the N-th printed paragraph. Čl. 41, 42 and 43 occur twice: the norms at the end of the file (ids `#cl-41-1.2`, `#cl-41-2.2`, `#cl-41-3`, `#cl-42.2`, `#cl-43.2`) are of the independent articles of 7/01, and a condition says so.
+- **Citing, veterans.** Čl. 3 has an unnumbered first paragraph: its norm sits on `čl. 3`. The items of čl. 7 st. (1) (a to z with š) have no `tač.` form: 23 norms on the paragraph. Points 1) and 2) at the end of čl. 40 st. (10) are `tač. 1` and `tač. 2`.
+- **Two dates.** Norms written by 13/26 in the social protection law carry 'applies from 1 September 2026'. The transitional articles 130 to 136 are of 2000, and the norms with a day or a period say so.
+- **Leads, not findings, social protection:** čl. 102 st. 2 (aid for a newborn claimed within 3 months of birth) against čl. 107 st. 1 (60 days, for čl. 93 and 100 to 103) and its st. 2 (a late request still counts from its month); čl. 102 st. 2 asks for the conditions of the child allowance, which
+  čl. 90 does not list among the rights; čl. 107 st. 1, whose range 100 to 103 now takes in čl. 101a to 101d; čl. 25 and 115, which name a commission of čl. 9 that is gone; čl. 127 item 5, which cites čl. 99 (half-time pay) for records; čl. 98, which makes the employer pay before childbirth, where čl. 94 refunds what it pays under the
+  centre's decision; čl. 43 and 75, the same duty twice; čl. 7 and 125, two names for the Ministry; čl. 3 st. 4 and 10 st. 4 (any motor vehicle excludes) against the federal law.
+- **Leads, not findings, veterans:** čl. 22 st. (9) and 52 st. (7), which cite the wrong paragraph; čl. 31 st. (2) (business premises up to 150 m2) against čl. 33 st. (1) (100 m2); čl. 22 st. (2) e) and f), where the 0.6 % per month seems to count twice, and h), whose cap of 2 % is reached after five months of service; čl. 9 st. (1), whose last
+  condition reads as its opposite; čl. 40 st. (2) (income **below** 50 % of the minimum pension) against st. (10) b) and čl. 40a (not **above** 50 %), so that exactly 50 % bars a veteran but not a widow; čl. 47 b) (no status or right for a person who already obtained 'a certain right' on any ground) against rights used more than once;
+  čl. 28 st. (5), which dates the signing of the Dayton agreement to 14. 11. 1995; čl. 2 st. (1), (2), (5) and (7), with three different ends of the war period.
