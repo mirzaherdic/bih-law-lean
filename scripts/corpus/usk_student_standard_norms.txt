@@ -1,0 +1,510 @@
+# Norms of the Unsko-sanski kanton law on student standard and rulebook on pupils' homes, by hand after reading each article (MH-3563).
+# Format and codes: hbz_school_standards_norms.py, usk_student_standard_norms.py.
+@ canton-unsko-sanski/zakon-o-studentskom-standardu
+1 | d | LAW | governs the rights, duties and responsibility of students in the field of student standard, the founding, organisation and work of institutions of student standard, the financing of student standard and of student associations, the founding of student associations and other student organisations, supervision over the implementation of the Law, and other matters of student standard
+2.1 | d | LAW | student standard (studentski standard) is the organised activity which secures, in higher education, additional conditions for more accessible, efficient and better education of students
+2.2 | d | LAW | student standard aims to create material, cultural, social, health and other conditions that encourage the acquisition of education, social inclusion and the all-round development of students
+3.1.a | p | ST | have accommodation (smještaj) | c: under čl. 4 and 6 | r: čl. 4; čl. 6
+3.1.b | p | ST | have meals (ishrana) | c: under čl. 4 and 7 | r: čl. 4; čl. 7
+3.1.c | p | ST | have a student scholarship (studentska stipendija) | c: under čl. 4 and 8 | r: čl. 4; čl. 8
+3.1.d | p | ST | have a student loan (studentski kredit) | c: under čl. 4 and 9 | r: čl. 4; čl. 9
+3.1.e | p | ST | have a scholarship for exceptionally gifted students | c: under čl. 4 and 10 | r: čl. 4; čl. 10
+3.1.f | p | ST | have health insurance | c: no further article of the Law governs this right | r: čl. 4
+3.1.g | p | ST | have cultural, artistic, sports and recreational activities and information | c: under čl. 4 and 11 | r: čl. 4; čl. 11
+3.1.h | p | ST | organise (studentsko organiziranje) | c: under čl. 4 and 63 to 73 | r: čl. 4; čl. 63
+4.1 | p | ST | have the rights of čl. 3 st. 1 | c: student of a higher education institution founded by the canton | r: čl. 3 st. 1
+4.2 | p | ST | exercise the rights of čl. 3 st. 1 at any public higher education institution in Bosnia and Herzegovina | c: the study line is not part of the University in Bihać; the residence (prebivalište) is in the canton | r: čl. 3 st. 1
+4.3 | p | STF | exercise the rights of čl. 3 st. 1 | c: in regular schooling at a higher education institution founded by the canton; in accordance with an international treaty | r: čl. 3 st. 1
+4.4 | p | STV | exercise the rights of čl. 3 st. 1 under milder criteria | c: student from a vulnerable social group, child of a šehid, fallen soldier, war military invalid or demobilised soldier, student from a family in material need, child without parental care or from a single-parent family, Roma, person with a disability or with a chronic illness; under the conditions of the Law | r: čl. 3 st. 1 | q: Student iz osjetljivih društvenih grupa...primjenom blažih kriterija
+4.4 | c | MR | prescribe the milder criteria for students from vulnerable social groups | c: in accordance with the powers under the Law | q: blažih kriterija...u daljem tekstu: ministar)
+4.5 | p | STN | have educational work (odgojni rad), that is accommodation in an institution of student standard, with regard for the special needs
+5.1 | c | U | carry out the activity of student standard in accordance with the Law
+5.2 | d | LAW | the regulations on institutions (propisi o ustanovama) apply to the founding and work of institutions of student standard | r: čl. 5 st. 1; Zakon o ustanovama
+6.1 | p | ST | have accommodation in an institution for the accommodation of students | c: GENERAL; the residence (prebivalište) is not in the municipality of the seat of the higher education institution attended | r: čl. 4
+6.2 | p | ST | have accommodation in an institution for the accommodation of students at the economic price | c: student of a higher education institution not founded by the canton or a local self-government unit; finances the schooling himself or herself; the capacity allows it | q: Ukoliko smještajni kapaciteti...po ekonomskoj cijeni
+6.2 | c | UB | set the economic price of accommodation for students who finance their own schooling | c: with the consent of the Ministry | q: po ekonomskoj cijeni koju utvrđuje upravni odbor ustanove uz saglasnost Ministarstva
+6.3 | o | ST | obtain the right to accommodation on the basis of a competition (konkurs) | r: čl. 6 st. 1 | q: Pravo iz stava (1) ovog člana ostvaruje student na osnovu konkursa
+6.3 | o | U | call the competition for accommodation at the latest three months before the start of the academic year | c: PASSIVE | v: deadline_months=3, deadline_from=counted back from the start of the academic year | q: konkursa koji se raspisuje, najkasnije tri mjeseca prije početka akademske godine
+6.3 | o | U | call the competition for students of the second and third cycle after enrolment is completed | c: PASSIVE | q: konkursa koji se raspisuje … za studente drugog i trećeg ciklusa studija - po završetku upisa
+6.4 | c | MR | prescribe the detailed conditions, the criteria for the order of priority and the manner of exercising the right to accommodation and meals, the amount of the user's share in the costs, and other relevant matters
+6.5 | o | MIN | choose private accommodation by a public call for the exercise of the right | c: exceptionally; no registered public institution exists
+6.6 | c | MR | adopt a rulebook on the procedure and criteria for choosing the accommodation of st. 5 | c: R1925 | r: čl. 6 st. 5
+7.1 | p | ST | have three meals a day in an institution of student standard | c: GENERAL; the residence (prebivalište) is not in the place of study; A1925 | v: meals_per_day=3 | r: čl. 4
+7.2 | p | ST | have meals at the price set by the governing board | c: student of a higher education institution not founded by the canton, or who finances the studies himself or herself | q: Pravo na ishranu mogu ostvariti...finansiraju svoje studije
+7.2 | c | UB | set the price of meals for students who finance their own studies | c: with the consent of the Ministry | q: po cijeni koju utvrđuje upravni odbor ustanove studentskog standarda uz saglasnost Ministarstva
+7.3 | c | MR | decide on the exercise of the right to meals under st. 1 and 2 | r: čl. 7 st. 1; čl. 7 st. 2
+7.4 | p | MIN | entrust the meals of students to registered catering businesses | c: in places where no institution of student standard exists; R1925
+7.5 | c | MR | adopt a rulebook on the purpose, manner and conditions of the right to meals in places where no institution of student standard exists | c: I1925 | q: Ministar donosi pravilnik...ne postoji ustanova studentskog standarda
+7.5 | o | MR | make the right to meals available to students irrespective of the place of their residence (prebivalište) | c: in the rulebook on meals in places where no institution of student standard exists; I1925 | q: pri čemu se omogućava...njihovog prebivališta
+8.1 | p | ST | have a student scholarship | c: GENERAL; has lost no year during the studies, or enrols in an academic year for the first time; has the right under the curriculum to enrol in the next academic year; residence (prebivalište) in the territory of the canton | r: čl. 4
+8.2 | c | MR | prescribe the detailed conditions, the criteria for the order of priority, the manner of exercising the right to a student scholarship and the manner of keeping the record of scholarships granted
+9.1 | p | ST | have a student loan | c: GENERAL; enrolled for the first time in the winter semester of the studies; residence (prebivalište) in the territory of the canton | r: čl. 4
+9.2 | c | MR | prescribe the detailed conditions, the criteria for the order of priority, the manner of exercising the right to a student loan and the manner of keeping the record of loans granted
+10.1 | p | STG | have a scholarship for exceptionally gifted students | c: from the third year of studies, or with 120 ECTS credits obtained (basic, master and doctoral academic studies); GENERAL; average grade during the studies of at least 9.00 or 4.5 | v: study_year_min=3, ects_credits_min=120, grade_average_min=9.0, grade_average_min_scale_5=4.5 | r: čl. 4
+10.2 | c | MR | prescribe the detailed conditions for the scholarships for exceptionally gifted students, the criteria for the order of candidates, the manner and procedure of exercising the right, and other relevant matters | r: čl. 10 st. 1
+11.1 | p | U | organise cultural, artistic, sports and recreational activities and information for students | c: in order to achieve better success in learning and a harmonious development of students; in accordance with the Law; PASSIVE
+11.2 | d | LAW | competitions at cantonal, state and international level are a special form of the activities of st. 1 | r: čl. 11 st. 1
+11.3 | c | MR | prescribe by a rulebook the detailed conditions and manner of exercising the rights of st. 1 and 2 | r: čl. 11 st. 1; čl. 11 st. 2
+12.1 | o | ST | use the rights in accordance with the Law and the institution's general act, and behave responsibly towards the property, other students and employees of the institution
+12.2 | d | ST | may be liable in disciplinary and material terms
+12.3 | o | ST | answer in disciplinary proceedings for a breach of a duty | c: the duty was laid down by this Law at the time of the breach
+12.4 | o | ST | answer for material damage caused in the institution | c: caused intentionally or by gross negligence; in accordance with the law
+12.5 | o | U | conduct the procedure for establishing a breach of duty and the student's responsibility under the rules of general administrative procedure, and end it with a ruling (rješenje) | r: Zakon o upravnom postupku
+13.1 | d | LAW | breaches of students' duties may be minor or serious
+13.2 | c | U | prescribe minor breaches of duty by a general act | q: Lakše povrede obaveza propisuju se općim aktom ustanove
+13.2 | d | LAW | serious breaches of duty are prescribed by this Law | r: čl. 13 st. 3 | q: a teže ovim Zakonom
+13.3.a | x | ST | abuse the right to accommodation | c: serious breach of duty
+13.3.b | x | ST | abuse the right to meals | c: serious breach of duty
+13.3.c | x | ST | cede the right to accommodation and meals to a third person | c: serious breach of duty
+13.3.d | x | ST | exercise the right to accommodation and meals on the basis of documents with untrue data | c: serious breach of duty
+13.3.e | x | ST | forge or alter a public document on which the right to accommodation and meals is based | c: serious breach of duty
+13.3.f | x | ST | cause danger, or damage or destroy the property of the institution, of students or of employees | c: intentionally or by gross negligence; serious breach of duty
+13.3.g | x | ST | misappropriate the property of the institution, of students or of employees of the institution | c: serious breach of duty
+13.3.h | x | ST | hold, carry or use weapons, explosive materials, flammable liquids or gases | c: serious breach of duty | r: čl. 24
+13.3.i | x | ST | sell, offer, buy for sale, hold, carry, broker or otherwise put into circulation without authority, or incite or assist the use of, narcotic drugs, psychoactive substances or substances usable in the unlawful production of drugs | c: serious breach of duty | r: čl. 24
+13.3.j | x | ST | use narcotic drugs, psychoactive substances or alcohol in the institution | c: serious breach of duty | r: čl. 24
+13.3.k | x | ST | behave violently, or provoke or take part in a fight or other conflict in the institution or in a public place | c: public peace and order is endangered; serious breach of duty
+13.3.l | x | ST | encourage, organise or take part in activities prohibited in the institution | c: serious breach of duty
+13.3.m | x | ST | take out, damage or destroy records, or enter and alter data in the records kept by the institution | c: serious breach of duty
+13.3.n | x | ST | repeat minor breaches of duty and violations of the house rules or rules of conduct in the institution | c: serious breach of duty
+13.4 | c | U | prescribe the procedure for establishing the breaches of st. 2 | c: printed 'prekršaja iz stava (2) ovog Zakona', read as breaches of duty under čl. 13 st. 2 | r: čl. 13 st. 2
+14..a | d | UC | is the institution of student standard for the exercise of students' rights to accommodation and meals
+14..b | d | UH | is the institution of student standard for the exercise of the right to accommodation
+15.1 | d | UC | is an institution that provides accommodation and meals for students
+15.2 | d | UH | is an institution that provides accommodation for students
+15.3 | o | U | organise the accommodation separately by the sex of the students | c: PASSIVE | r: čl. 15 st. 1; čl. 15 st. 2
+16.1 | p | FC | found an institution | c: the canton, a local self-government unit, or another domestic or foreign legal or natural person
+16.2 | c | ASM | adopt the founding act | c: the founder of the institution is the canton
+17.1.a | o | FC | found an institution only if there is a need for the accommodation and meals of students and for cultural, artistic, sports and recreational activities and information of students
+17.1.b | o | FC | found an institution only if the funds for its founding and work are secured
+17.2 | o | U | start work only if it meets the conditions for founding and those of items a) to c) | r: čl. 17 st. 1 | q: Ustanova može početi sa radom i obavljanjem djelatnosti ako ispunjava uvjete za osnivanje i ima:
+17.2.a | o | U | have the prescribed premises and equipment | c: in order to start work and carry out the activity
+17.2.b | o | U | have the prescribed number and structure of employees employed for an indefinite time | c: in order to start work and carry out the activity
+17.2.c | o | U | have hygienic and technical conditions secured in accordance with the law | c: in order to start work and carry out the activity
+17.3 | o | U | use the guide to good production and hygiene practice and the application of standards in handling food | c: in accordance with the law on food safety
+17.4 | x | FC | be a natural person finally sentenced to unconditional imprisonment of at least three months | v: prison_months_min=3 | q: Osnivač ustanove ne može biti fizičko lice...u trajanju od najmanje tri mjeseca
+17.4 | x | FC | be a natural person convicted of domestic violence, abduction of a minor, neglect and abuse of a minor, incest, taking or giving a bribe, or a criminal offence of the groups against sexual freedom or against humanity and other values protected by international law | c: irrespective of the sanction imposed; printed 'protiv čovječnosti drugih dobara' (without 'i') | q: koje je osuđeno za: krivično djelo nasilje u porodici...bez obzira na izrečenu krivičnu sankciju
+17.4 | x | FC | be a person whose discriminatory conduct has been established in accordance with the law | q: ni lice za koje...diskriminatorno ponašanje
+17.5 | o | U | be entered in the court register once the competent body establishes that the conditions for founding, starting work and carrying out the activity are met
+17.6 | d | U | acquires legal personality on entry in the court register
+17.7 | c | MR | prescribe the detailed conditions for founding, starting work and carrying out the activity of institutions
+17.8 | c | MR | prescribe the standards of quality of students' meals
+17.9 | c | MR | prescribe the standards for the categorisation of facilities of student standard, the categories, and the manner of acquiring and changing a category
+18.1 | o | U | carry out the activity in its seat | c: except in a unit under st. 2 | r: čl. 18 st. 2
+18.2 | p | U | carry out the activity outside the seat, or in another facility, by organising a unit | c: it meets the conditions of the Law; in accordance with the work permit (dozvola za rad) | r: čl. 19
+18.3 | d | UU | has no legal personality | r: čl. 18 st. 2
+19.1 | o | U | start work and carry out the activity only when a ruling has established that it meets the conditions for founding, starting work and carrying out the activity (work permit; dozvola za rad)
+19.2 | o | MIN | decide on the application for a work permit at the latest within three months of its submission | v: deadline_months=3, deadline_from=submission of the application
+20.1 | o | MIN | withdraw the work permit from the institution when its work is prohibited | c: in accordance with the law; PASSIVE, st. 3 names the Ministry | r: čl. 20 st. 3
+20.2 | o | IN | set the institution a time limit for meeting the conditions or removing the irregularities, and inform the founder | c: the body competent for inspection establishes that the institution does not meet the prescribed conditions for work or does not carry out the activity in the prescribed manner | r: čl. 76
+20.3 | o | MIN | prohibit the work of the institution by a ruling and withdraw the work permit | c: the institution has not removed the established irregularities within the time limit set | r: čl. 20 st. 2
+20.4 | d | MIN | the ruling on the prohibition of work and withdrawal of the work permit is final in administrative procedure | r: čl. 20 st. 3
+20.5 | o | MIN | inform the founder of the prohibition of work and the withdrawal of the work permit
+20.6 | p | ST | have accommodation and meals in another institution for the current school year | c: accommodated in an institution whose work is prohibited | q: Studenti koji su smješteni...u drugoj ustanovi
+20.6 | c | MIN | determine the other institution for the students of an institution whose work is prohibited | q: u drugoj ustanovi koju odredi Ministarstvo
+20.7 | o | U | be deleted from the register of the competent court and the register kept by the Ministry | c: the ruling has become finally binding (pravosnažno); PASSIVE | r: čl. 31
+21.1 | o | U | prescribe the measures, manner and procedure of protection and safety of students in the institution | c: in cooperation with the competent body of the local self-government units and other competent bodies and services
+21.2 | o | U | ensure the constant availability of an employee | c: student hall of residence or student centre
+21.3 | o | U | carry out the measures of st. 1 and acquaint students with them in the manner set by its general act | r: čl. 21 st. 1
+21.4 | o | U | ensure the safety and protection at work of its employees | c: in accordance with the law on safety and health at work
+22.1 | o | U | foster relations of mutual understanding and respect for the personality of students and employees | c: PASSIVE
+22.2 | o | E | contribute by their work and overall conduct to a positive atmosphere in the institution
+22.3 | c | UB | prescribe the rules of conduct in the institution | c: starting from the principles of tolerance, mutual cooperation and respect, non-violent resolution of conflicts, respect for privacy and fostering of diversity
+23.1 | x | AP | carry out in the institution activities which openly or covertly endanger, belittle or discriminate against groups and individuals on any ground, or incite such conduct | c: especially on the ground of race, sex, national affiliation, social origin, birth, religion, political or other belief, property status, culture, language, age, sexual orientation, mental or physical disability or constitution
+23.2 | d | LAW | special measures introduced to achieve full equality, protection and advancement of persons or groups in an unequal position are not discrimination
+23.3 | x | AP | insult, behave violently or abuse in the institution
+24 | x | AP | hold, carry or use weapons, explosive materials, flammable liquids or gases in the institution | q: U ustanovi nije dozvoljeno...zapaljivih tečnosti i plinova
+24 | x | AP | sell, offer, buy for sale, hold, carry, broker or otherwise put into circulation without authority, or incite or assist the use of, narcotic drugs, psychoactive substances or substances usable in the unlawful production of drugs, in the institution | q: U ustanovi nije dozvoljeno … prodaja, ponuda...nezakonitoj proizvodnji opojnih droga
+24 | x | AP | use alcohol in the institution | q: U ustanovi nije dozvoljeno … upotreba alkohola
+25 | x | AP | organise or act on behalf of a political party or religion in the institution, or use its premises for those purposes
+26.1 | o | U | have a statute
+26.2 | d | U | the statute is the basic general act, which governs in detail the organisation, manner of work, administration and management of the institution and other matters, in accordance with the law
+27.1 | o | U | have a development plan (razvojni plan)
+27.2 | o | U | include in the development plan the medium-term goal of its development, the priorities in carrying out the activity, the plan of activities and those responsible for them, and other matters relevant to its development
+27.3 | c | UB | adopt the development plan for a period of four years | c: on the proposal of the director | v: period_years=4
+27.4 | o | U | submit the development plan to the Ministry for consent
+28.1 | o | U | adopt an annual work plan that sets the time, place, manner of organising the work and those responsible for the programme of work for the academic year
+28.2 | c | UB | adopt the annual work plan on the basis of the development plan
+28.3 | o | U | adopt the annual work plan by 30 September | v: deadline_annual=30 September
+29.1 | p | U | interrupt its work | c: in the case of force majeure and other cases in which the safety and health of students and employees are endangered
+29.2 | c | UB | decide on the interruption of work | q: Odluku o prekidu rada donosi upravni odbor ustanove
+29.2 | o | UB | inform the founder, or the Ministry, of the interruption of work | q: o tome obavještava osnivača odnosno Ministarstvo
+30 | o | U | cooperate with other institutions in order to improve the activity of student standard | q: Radi unapređivanja obavljanja djelatnosti studentskog standarda, ustanove sarađuju
+30 | p | U | form associations with other institutions | c: in accordance with the law | q: ustanove sarađuju i mogu se udruživati, u skladu sa Zakonom
+31.1.a | o | MIN | keep a register (evidencija, registar) of institutions of student standard
+31.1.b | o | MIN | keep a register of other organisations that carry out particular tasks of the activity of student standard
+31.2 | d | MIN | the data kept in the register on an institution also cover the other activities it carries out
+31.3 | c | MR | prescribe the contents and manner of keeping the register
+32.1 | o | U | keep records and issue documents to students in accordance with the law
+32.2 | o | UC | keep the master record book of students (knjiga matične evidencije) and the student's register card
+32.3 | o | UC | issue the student a student identity card (studentska legitimacija) or electronic card on the basis of the master record book
+32.4 | o | U | keep the master record books of students permanently | v: retention=permanent | r: čl. 32 st. 1 | q: Ustanove iz stava (1) ovog člana trajno čuvaju knjige matične evidencije o studentima
+32.4 | o | U | keep the other records for 10 years | v: period_years=10 | r: čl. 32 st. 1 | q: a ostalu evidenciju 10 godina
+32.5 | o | U | keep the records in written and electronic form and submit the data entered in them to the Ministry | r: čl. 32 st. 1
+32.6 | c | MR | prescribe the contents and manner of keeping the records, the look and contents of the student identity card or electronic card, and the manner and time limits for submitting data from the records to the Ministry
+33 | d | U | its records contain data on the institution, the students and the employees
+34 | d | U | data on the institution are data on its legal status and its status in the system of student standard, on carrying out the basic activity (accommodation, meals, cultural, artistic, sports and recreational activities and information) and other activities, on the development plan, annual work plan and other acts, on its organs, facility and working units, work permit and categorisation
+35.1 | d | LAW | the record on a student consists of the data that determine the student's identity (personal data) and educational, social and health status
+35.2 | d | LAW | personal data on the student are the name and surname, unique identification number, sex, date of birth, place, municipality and state of birth, address, place, municipality and state of living, contact telephone and citizenship
+35.3 | d | LAW | personal data on a parent or guardian are the name and surname, unique identification number, sex, date of birth, place, municipality and state of birth, address, place, municipality and state of living, and contact telephone or e-mail address
+35.4 | d | LAW | data on the student's educational status are data on the higher education institution, the length of education or study programme, the year of studies, the year of enrolment, status, success achieved and disciplinary measures imposed
+35.5 | d | LAW | data on the student's social status are data on the family (number of household members, whether the parents are alive, their education, employment, income, social assistance received), on membership of a vulnerable social group, on the use of accommodation and meals, on the student identity card or electronic card issued, and on the use of a student loan, scholarship and scholarship for exceptionally gifted students
+35.6 | d | LAW | data on the 'social status' are data on the student's health status, on the basis of which the need for additional health or social support is assessed | c: printed 'društveni status', st. 1 names the health status; st. 5 already defines the social status | r: čl. 35 st. 1 | q: Podaci kojima se određuje društveni status su: podaci o zdravstvenom statusu studenta … na osnovu kojih se vrši...socijalne podrške
+35.6 | o | DR | enter the data on the student's health status | q: podaci o zdravstvenom statusu studenta koje unosi izabrani ljekar nadležne zdravstvene ustanove
+36 | d | LAW | the record on employees consists of the name and surname, unique identification number, sex, date of birth, place, municipality and state of birth, address, place, municipality and state of living, contact telephone, level and kind of education, professional development, citizenship, psychophysical and health fitness for work with students and its checks, absence of convictions, kind of employment or engagement and length of insurance, professional examination and licence, assignments, pay and participation in the work of the institution's organs
+37.1 | o | U | collect the data in the records on the basis of documents which the competent bodies issue at the student's request | c: for the purpose of exercising rights in student standard; PASSIVE
+37.2 | o | U | process especially sensitive data only with the written consent of the person | c: in accordance with the law on personal data protection; PASSIVE | r: Zakon o zaštiti ličnih podataka
+38.1 | d | LAW | the data collected are the basis for keeping records in the institution and in the Ministry
+38.2 | d | LAW | the law on personal data protection applies to the keeping of records | r: Zakon o zaštiti ličnih podataka
+39.1 | o | MIN | collect the data on an institution, or other organisation carrying out particular tasks of student standard, for the register | r: čl. 31
+39.2 | o | U | collect the data on students for the record on the exercise of the rights to accommodation and meals, and submit to the Ministry the data on the number of users
+39.3 | o | MIN | collect the data on students for the record of scholarships and scholarships for exceptionally gifted students granted
+39.4 | o | U | collect the data on employees and submit them to the Ministry
+39.5 | x | U | publish on a ranking list personal data of students: the unique identification number, the address of living, telephone numbers and especially sensitive data | c: in the procedure for exercising rights in student standard; PASSIVE
+40 | o | FR | see to the management and disposal of the property used by institutions | c: the founder is the canton or a local self-government unit
+41.1 | d | U | its organs are the director and the governing board
+41.2 | c | FC | govern by the founding act, and the institution by its statute, the conditions for appointing the governing board, its term and composition, the conditions for the director, the director's term and the reasons for the end of office | c: the founder is another legal or natural person
+42.1 | c | F | appoint and dismiss the president and members of the governing board
+42.2 | c | GOV | appoint and dismiss the governing board | c: the founder of the institution is the canton
+42.3 | o | F | appoint the governing board for a period of four years | c: PASSIVE | v: period_years=4
+42.4 | o | F | start the procedure for appointing the president and members of the governing board at the latest three months before the end of their term | c: PASSIVE | v: deadline_months=3, deadline_from=counted back from the end of the term
+42.5.a | x | CB | hold office in a state body or a body of a local self-government unit, or perform tasks incompatible with work in the governing board | c: in order to be appointed
+42.5.b | x | CB | be already appointed to an administrative organ (organ uprave) of another institution of student standard | c: in order to be appointed
+42.5.c | x | CB | have been finally sentenced to unconditional imprisonment of at least six months | c: in order to be appointed | v: prison_months_min=6
+42.5.d | x | CB | be under a measure of protection against domestic violence | c: in order to be appointed
+42.5.e | x | CB | be appointed in other cases in accordance with the law
+42.6 | p | UBM | have a fee (naknada) | c: president and members of the governing board
+43.1 | d | UCB | has five members including the president: two representatives of the founder, one representative of the university from the seat of the institution, one of the students and one of the institution's employees | v: count=5, count_from_founder=2, count_from_university=1, count_from_students=1, count_from_employees=1
+43.2 | c | BIH | propose the representatives of the university | c: the university founded by the canton; in accordance with the university's general act
+43.3 | c | Students' Union (Unija studenata Unsko-sanskog kantona) | propose the representatives of the students
+43.4 | c | E | propose the representatives of the employees by a majority of votes of the total number of employees
+44.1.a | c | UB | adopt the statute and other general acts of the institution
+44.1.b | c | UB | adopt the development plan and annual work plan, and the report on their realisation
+44.1.c | c | UB | adopt the institution's financial plan
+44.1.d | c | UB | adopt the institution's annual public procurement plan
+44.1.e | c | UB | adopt the business report and annual accounts
+44.1.f | o | UB | submit a business report to the founder
+44.1.g | c | UB | call the competition, form the competition commission and make the proposal for appointing the director | r: čl. 47
+44.1.h | c | UB | decide on the rights, duties and responsibilities of the director
+44.1.i | c | UB | consider the results of work and take measures to improve the conditions and results of the institution's work
+44.1.j | c | UB | form the second-instance disciplinary commission
+44.1.k | c | UB | perform other tasks in accordance with the law, the founding act and the statute
+44.2 | c | UBP | lead the work of the governing board
+44.3 | o | UB | take decisions by a majority of votes of the total number of members
+44.4 | p | UNI | attend the sessions of the governing board and take part in its work | c: without the right to decide
+44.5 | o | UB | govern its work by rules of procedure (poslovnik) | c: PASSIVE
+45.1 | o | F | dismiss individual members, including the president, or the whole governing board, before the end of the term in the cases of items a) to f) | q: ^
+45.1.a | o | F | dismiss the member or the board at the personal request | c: before the end of the term
+45.1.b | o | F | dismiss the member | c: before the end of the term; the member is absent from sessions without justification or prevents the work of the board by negligent work
+45.1.c | o | F | dismiss the member or the board | c: before the end of the term; irregularities are established on review of the act of appointment
+45.1.d | o | F | dismiss the member | c: before the end of the term; the authorised proposer starts an initiative for dismissal because the ground on which the member was appointed has ceased
+45.1.e | o | F | dismiss the member or the board | c: before the end of the term; the board takes unlawful decisions or does not take decisions it must take under the law and the statute
+45.1.f | o | F | dismiss the member or the board in other cases in accordance with the law | c: before the end of the term
+45.2 | d | UBM | the term of a newly appointed member lasts until the end of the term of the board as a whole
+46.1 | c | D | manage the institution
+46.2 | o | CD | have higher education of the second degree (master or specialist academic studies, or specialist professional studies), or higher education from basic studies at a faculty of at least four years | v: study_years_min=4
+46.3 | o | CD | have, besides the conditions of st. 2, at least ten years of work in higher education | c: for appointment as director of a student centre | v: work_experience_years_min=10 | r: čl. 46 st. 2
+46.4 | d | D | the term of office lasts four years | v: period_years=4
+46.5.a | x | CD | have been finally sentenced to unconditional imprisonment of at least three months | c: in order to be appointed | v: prison_months_min=3 | q: koje je pravosnažnom presudom...najmanje tri mjeseca
+46.5.a | x | CD | have been convicted of domestic violence, abduction of a minor, neglect and abuse of a minor, incest, taking or giving a bribe, or a criminal offence of the groups against sexual freedom or against humanity and other values protected by international law | c: in order to be appointed; irrespective of the sanction imposed | q: koje je osuđeno za: krivično djelo nasilje...bez obzira na izrečenu krivičnu sankciju
+46.5.a | x | CD | be a person whose discriminatory conduct has been established in accordance with the law | c: in order to be appointed | q: ni lice za koje...diskriminatorno ponašanje
+46.5.b | x | CD | be under a measure of protection against domestic violence | c: in order to be appointed
+46.6 | c | UB | decide on the rights, duties and responsibilities of the director | c: in accordance with the Law and the statute
+47.1 | c | F | appoint the director after a public competition
+47.2 | c | MIN | appoint and dismiss the director on behalf of the founder | c: the founder of the institution is the canton
+47.3 | o | UB | call the public competition for the director at the latest three months before the end of the director's term | v: deadline_months=3, deadline_from=counted back from the end of the director's term
+47.4 | o | UB | form a competition commission of a president and two members | v: count=3, count_president=1, count_members=2
+47.5 | o | UB | choose the president of the commission from the founder's representatives in the board, one member from the employees' representatives and one from the university's representatives in the board | c: PASSIVE
+47.6 | o | K | draw up after the competition a list of candidates who meet the conditions, give an opinion on each, and submit the list with the opinion to the governing board
+47.7 | o | UB | form a new commission | c: the commission has not drawn up the list or submitted the opinion within 30 days of the closing of the competition | v: deadline_days=30, deadline_from=closing of the competition
+47.8 | o | UB | propose one candidate for appointment and submit to the Ministry the opinion on that candidate | c: on the basis of the list and the opinions on all candidates submitted
+47.9 | o | UB | call a new public competition | c: the decision on appointing the director is not taken within three months of the closing of the competition; PASSIVE, st. 3 names the governing board | v: deadline_months=3, deadline_from=closing of the public competition | r: čl. 47 st. 3
+48.1 | o | D | answer for the lawfulness of work and the successful carrying out of the institution's activity
+48.2 | o | D | answer for his or her work to the governing board and the founder
+48.3.a | c | D | act for and represent the institution
+48.3.b | c | D | adopt the act on the organisation and systematisation of posts | c: with the consent of the governing board
+48.3.c | c | D | decide on the use of funds in accordance with the law and answer for approving and using for their purpose the funds set by the financial plan
+48.3.d | o | D | see to the realisation of the development plan
+48.3.e | o | D | see to the extent and quality of the realisation of the educational programme (odgojni program)
+48.3.f | o | D | see to the realisation of the annual work plan
+48.3.g | o | D | see to the assurance of quality and the improvement of the institution's work
+48.3.h | o | D | see to the timely information of employees, professional organs and the governing board on all matters relevant to the work of the institution and those organs
+48.3.i | o | D | propose to the governing board decisions within its competence and see to their implementation
+48.3.j | o | D | take measures to carry out the orders of the inspector, the Ministry and other inspection bodies | r: čl. 77 st. 3
+48.3.k | o | D | submit a report on his or her work to the governing board
+48.3.l | o | D | submit a report on the institution's work to the governing board and the Ministry
+48.3.m | o | D | cooperate with institutions, organisations and bodies of local self-government units
+48.3.n | c | D | perform other tasks in accordance with the law and the institution's general act
+48.4 | c | MIN | give consent to the act on the organisation and systematisation of posts | c: the founder of the institution is the canton | r: čl. 48 st. 3 tač. b
+49.1 | d | D | the office ends by the end of the term, at personal request, by meeting the conditions for the end of employment, and by dismissal
+49.2 | c | F | decide on the end of the director's office | c: after obtaining the opinion of the governing board
+49.3 | p | F | dismiss the director before the end of the term in the cases of items a) to p) | q: ^
+49.3.a | p | F | dismiss the director | c: before the end of the term; a final act of the competent body has established that the institution or the director is liable for a misdemeanour under the Law, an economic offence or a criminal offence in office | r: čl. 77
+49.3.b | p | F | dismiss the director | c: before the end of the term; the competent body has established that the director takes no measures to realise the institution's plans and programmes
+49.3.c | p | F | dismiss the director | c: before the end of the term; the director does not act on an order or measure of the competent body for removing established deficiencies and irregularities
+49.3.d | p | F | dismiss the director | c: before the end of the term; the competent body establishes that the director disposes unlawfully of the institution's funds, business premises, equipment and property
+49.3.e | p | F | dismiss the director | c: before the end of the term; the director obstructs the governing board and employees by proposing unlawful decisions, by incomplete and untimely information, by obstructing the calling of the board's sessions or by calling them contrary to its rules of procedure
+49.3.f | p | F | dismiss the director | c: before the end of the term; the director takes no appropriate measures against an employee who does not perform work duties, physically punishes a student or insults a student's person
+49.3.g | p | F | dismiss the director | c: before the end of the term; records are kept and documents issued in the institution contrary to the law | r: čl. 32
+49.3.h | p | F | dismiss the director | c: before the end of the term; the institution does not secure the keeping of the prescribed records and documentation | r: čl. 32
+49.3.i | p | F | dismiss the director | c: before the end of the term; the institution employs staff contrary to the law
+49.3.j | p | F | dismiss the director | c: before the end of the term; the institution does not carry out the measures of safety and protection of students and employees | r: čl. 21
+49.3.k | p | F | dismiss the director | c: before the end of the term; it is established during the term that the director does not meet the conditions of the Law | r: čl. 46
+49.3.l | p | F | dismiss the director | c: before the end of the term; the governing board does not accept the director's annual report on the institution's work
+49.3.m | p | F | dismiss the director | c: before the end of the term; the director by his or her actions prevents the exercise of employees' rights or has contributed to disturbed relations in the institution
+49.3.n | p | F | dismiss the director | c: before the end of the term; the director causes the institution damage of a larger extent by negligent work or by exceeding powers
+49.3.o | p | F | dismiss the director | c: before the end of the term; the director achieves no results of work, or lacks the knowledge and abilities needed for the office
+49.3.p | p | F | dismiss the director in other cases laid down by law | c: before the end of the term
+50 | d | D | the employment ends on the day the ruling on dismissal is served | c: the director has been dismissed from office | r: čl. 49
+51.1 | c | MR | appoint on behalf of the founder an acting director until the director is appointed | c: the director's office has ended and no competition has been called or the procedure is not completed, or other cases in which the institution has no director
+51.2 | d | AD | the employment on the post from which the acting director was appointed is suspended (miruje) while that office lasts
+51.3 | d | AD | the rights, duties and responsibilities of the director apply also to the acting director
+52.1 | o | CE | be employed on the basis of a competition and under the conditions prescribed by law and of items a) to c) | q: ^
+52.1.a | o | CE | have the appropriate education in accordance with the law and the institution's general act | c: in order to be employed
+52.1.b | o | CE | have the mental, physical and health fitness for work with students | c: in order to be employed
+52.1.c | x | CE | have been finally sentenced to unconditional imprisonment of at least six months | c: in order to be employed | v: prison_months_min=6 | q: nije osuđivano...najmanje šest mjeseci
+52.1.c | x | CE | be a person whose discriminatory conduct has been established in accordance with the law | c: in order to be employed | q: i za koje nije, u skladu sa Zakonom utvrđeno diskriminatorno ponašanje
+53.1 | o | U | employ in accordance with the labour law on the basis of a public competition | c: PASSIVE | r: Zakon o radu
+53.2 | p | U | employ a person for a definite time without a competition in the cases of items a) to c) | q: ^
+53.2.a | p | U | employ a person for a definite time without a competition to replace an absent employee for up to 60 days | v: period_days_max=60
+53.2.b | p | U | employ a person for a definite time without a competition until an employee is taken over, or until the decision on the choice of candidate in the competition is final
+53.2.c | p | U | employ a person for a definite time without a competition until a candidate is chosen | c: no candidate applied to the competition, or none of the candidates meets the conditions
+53.3 | o | U | call a competition for employment for a definite time in the cases of items a) and b) | q: ^
+53.3.a | o | U | employ a person for a definite time by a competition to replace an absent employee for more than 60 days | v: period_days_above=60
+53.3.b | o | U | employ a trainee (pripravnik) for a definite time by a competition
+54..a | o | E | answer for a minor breach of a work duty laid down by the institution's statute | c: 'može odgovarati'
+54..b | o | E | answer for a serious breach of a work duty prescribed by the Law | c: 'može odgovarati' | r: čl. 56
+54..c | o | E | answer for a breach of a prohibition prescribed by the Law | c: 'može odgovarati' | r: čl. 23; čl. 24; čl. 25
+54..d | o | E | answer for material damage caused to the institution | c: 'može odgovarati'; caused intentionally or by gross negligence; in accordance with the law
+55.1 | o | D | temporarily remove an employee from work for a serious breach of a work duty committed | c: PASSIVE, st. 2 names the director | r: čl. 55 st. 2; čl. 56
+55.2 | o | UB | take the decision on removal | c: the director does not remove the employee; the text says 'organ upravljanja' | r: čl. 55 st. 1
+56..a | x | E | commit a criminal offence at work or in connection with work | c: serious breach of a work duty
+56..b | x | E | fail to carry out the measures of safety of students and employees | c: serious breach of a work duty | r: čl. 21
+56..c | x | E | incite the use of alcoholic drinks, or enable, give or fail to report their procurement and use | c: serious breach of a work duty
+56..d | x | E | incite the use of a narcotic or psychoactive substance, or enable, give or fail to report its procurement and use | c: serious breach of a work duty
+56..e | x | E | carry weapons in the institution or its grounds | c: serious breach of a work duty
+56..f | x | E | change without authority data in the records or a public document by deleting, adding, crossing out or omitting data | c: serious breach of a work duty; printed 'primjena podakata', read as promjena podataka (change)
+56..g | x | E | destroy, damage, hide or take out records, or a form of a public document or a public document | c: serious breach of a work duty
+56..h | x | E | keep records incompletely, untimely or negligently | c: serious breach of a work duty
+56..i | x | E | come to work tipsy or drunk, or use alcohol or other intoxicants that reduce working ability | c: serious breach of a work duty
+56..j | x | E | refuse to receive a person supervising the institution's work or to show that person the records | c: serious breach of a work duty
+56..k | x | E | work unlawfully or omit actions and so prevent the exercise of the rights of students or another employee | c: serious breach of a work duty
+56..l | x | E | fail to perform, or perform negligently, untimely or carelessly, the tasks or orders of the director during work, or during an unlawful stoppage of work or strike | c: serious breach of a work duty
+56..m | x | E | abuse rights from the employment | c: serious breach of a work duty
+56..n | x | E | dispose unlawfully of the institution's funds, premises, equipment and property | c: serious breach of a work duty
+56..o | x | E | be absent from work without justification for at least two consecutive working days | c: serious breach of a work duty | v: absence_days_min=2
+56..p | x | E | commit other breaches of a work duty in accordance with a special law | c: serious breach of a work duty
+57.1 | c | D | start and conduct the disciplinary procedure against an employee, take the decision and impose the measure
+57.2 | o | D | start the disciplinary procedure by a written conclusion (zaključak) with the data on the employee, the description of the breach of the prohibition or work duty, the time, place and manner, and the evidence pointing to the breach | c: PASSIVE, st. 1 names the director | r: čl. 57 st. 1 | q: Disciplinski postupak pokreće se pismenim zaključkom … koji sadrži podatke...izvršenje povrede
+57.2 | x | E | object to the conclusion that starts the disciplinary procedure | q: pismenim zaključkom na koji nije dopušten prigovor
+57.3 | o | D | hear the employee | c: PASSIVE | q: Uposleni mora biti saslušan
+57.3 | p | E | present the defence, personally or through a representative, and submit a written defence for the hearing | q: sa pravom da izloži...pismenu odbranu
+57.4 | p | D | hold the hearing without the employee present | c: exceptionally; the employee was duly summoned to the hearing; PASSIVE
+57.5 | d | LAW | the rules of administrative procedure apply accordingly to other matters of the disciplinary procedure | r: Zakon o upravnom postupku
+57.6 | o | D | hold the disciplinary procedure in public | c: except in the cases prescribed by the law on general administrative procedure; PASSIVE | r: Zakon o upravnom postupku
+57.7 | o | D | take after the procedure a ruling by which the employee is found guilty, in which case a disciplinary measure is imposed, or is released from responsibility, or the procedure is discontinued | c: PASSIVE
+57.8 | d | LAW | the right to start the disciplinary procedure lapses six months after the breach and the perpetrator became known, or on the lapse of criminal prosecution for the offence if that period is longer | c: the breach of a work duty has the features of a criminal offence; no limitation period is laid down for other breaches | v: deadline_months=6, deadline_from=knowledge of the breach and of the perpetrator
+57.9 | d | LAW | the limitation period does not run if the disciplinary procedure cannot be started or conducted because the employee is absent or for other justified reasons
+58 | d | LAW | the measures for a breach of a work duty are the end of employment and a fine (novčana kazna) | c: the Law does not set the amount of the fine
+59..a | d | E | the employment ends by the employee's death
+59..b | d | E | the employment ends by agreement of the employer and the employee
+59..c | d | E | the employment ends when the employee reaches 65 years of age and twenty years of insurance | c: unless the employer and the employee agree otherwise | v: age_years=65, insurance_years_min=20
+59..d | d | E | the employment ends when the records show that the employee's employment has lasted forty years | c: unless the employer and the employee agree otherwise | v: service_years=40
+59..e | d | E | the employment ends on the day of service of the finally binding ruling recognising the right to a disability pension because of loss of working ability
+59..f | d | E | the employment ends by termination (otkaz) of the employment contract
+59..g | d | E | the employment ends by expiry of the time for which a fixed-term contract was concluded
+59..h | d | E | the employment ends on the day of starting to serve a prison sentence | c: the employee is sentenced to imprisonment longer than three months | v: prison_months_above=3
+59..i | d | E | the employment ends at the start of a security, educational or protective measure | c: the measure imposed lasts longer than three months | v: period_months_above=3
+59..j | d | E | the employment ends by a finally binding decision of the competent court that results in the end of employment
+60 | o | CAN | secure the funds for the rights in student standard in the amount set yearly by the Government | c: in accordance with the possibilities and the adopted budget of the canton | q: Sredstva za ostvarivanje prava...utvrđenim budžetom kantona
+60 | c | GOV | set yearly the amount of the funds for the rights in student standard | c: in accordance with the possibilities and the adopted budget of the canton | q: u iznosu koji godišnje odredi Vlada Unsko-sanskog kantona
+60 | d | LAW | the funds also come from the users' share in the costs and from donations | q: od učešća u troškovima od strane korisnika usluga , te od donacija
+61.1 | o | ST | take part in financing a part of the costs of accommodation and meals
+61.2 | c | MR | prescribe by a separate rulebook the amount of the costs of accommodation and meals and of the share in them of students, and of foreign students in international exchange
+61.3 | c | MR | adopt the rulebook under which funds are granted for the accommodation and meals of the canton's students in student halls outside the canton
+62.1.a | d | U | acquires funds from those secured by the founder | c: in accordance with the law and the statute
+62.1.b | d | U | acquires funds from the students' share in the costs of accommodation and meals | c: in accordance with the law and the statute
+62.1.c | d | U | acquires funds from donations, gifts and bequests | c: in accordance with the law and the statute
+62.1.d | d | U | acquires funds by carrying out another activity and providing services in accordance with the Law | c: in accordance with the law and the statute
+62.1.e | d | U | acquires funds from other sources in accordance with the law | c: in accordance with the law and the statute
+62.2 | d | U | the financing of the activity is secured through the price of the service
+62.3 | c | MR | set the detailed conditions and manner of setting the price of services | r: čl. 62 st. 2
+62.4 | d | U | accommodation, meals and the reimbursement of material costs are secured through the price of the service | c: the sentence is printed incomplete ('Ustanovama kojima se osigurava smještaj, ishrana, i naknada …, osigurava se kroz cijenu usluge')
+62.5 | c | MR | prescribe the criteria on which the reimbursement of material costs is secured to institutions providing students' rights to cultural and artistic activities and information
+63.1 | p | ST | be represented in the bodies of higher education institutions, associate and act in student organisations at them, and have student elections | q: Studenti imaju pravo na predstavljanje...pravo na studentske izbore
+63.1 | c | MR | prescribe by a separate rulebook the manner of organising students | q: Ministar obrazovanja, nauke, kulture i sporta će posebnim Pravilnikom propisati način organiziranja studenata
+63.2 | p | ST | organise as a students' union, an organisation which protects the interests of students, takes part in decisions in the bodies of higher education institutions and represents students in the canton's system of higher education
+64.1 | d | ST | all students are members of the student organisation
+64.2 | p | SO | act freely at higher education institutions | c: student organisations and associations whose activity is the improvement of studies and meeting students' needs (professional and scientific activity, culture, sport, standard and other)
+64.3 | x | AP | discriminate against students on any ground in the right to membership and work in student organisations, in taking part in elections, in acting in student associations and in other rights under the Law
+64.4 | c | SO | govern by its statute, and that of the association, the participation of postgraduate students in student organisations and associations | c: in accordance with the Law
+65.1 | o | BIH | provide the Students' Union with premises for work | q: Javna ustanova Univerzitet u Bihaću je dužna Uniji studenata Univerziteta u Bihaću osigurati prostor za rad
+65.1 | o | BIH | co-finance the activity of the Students' Union with 0.3% to 1% of the University's adopted budget | v: percent_min=0.3, percent_max=1 | q: sufinansirati njihovu djelatnost...Univerzitet u Bihaću
+65.2 | o | HEI | enable student organisations and associations to dispose autonomously of the funds allocated for their work | c: in accordance with the law
+65.3 | c | HEI | prescribe by a general act the manner of keeping the record of this article | c: the article orders no record ('evidencije iz ovog člana')
+66.1 | o | SU | submit to the Ministry, through the University, a report on the realisation of the programme and the use of the funds granted from the canton's budget
+66.2 | o | SO | submit to the governing board of the higher education institution a report on the realisation of the programme and the use of the funds allocated for its work
+67..a | c | SO | choose the students' representatives in the teaching and research council of the member, the senate and other bodies of the higher education institution, and the council and other bodies of a college
+67..b | c | SO | choose the students' representatives in organisations, institutions and other bodies founded by the higher education institution
+67..c | c | SO | adopt the plan and programme of work of the member and of the higher education institution or college | c: the text does not say that the plan is that of the student organisation at them
+67..d | o | SO | care for the quality of students' life, especially the quality of the study process, student standard, the exercise of students' rights and other matters important to students
+67..e | c | SO | propose to the competent bodies of higher education institutions the plan of financing student activities
+67..f | o | SO | encourage students' extracurricular activities
+67..g | c | SO | adopt the general acts of the student organisation | c: unless the Law provides otherwise
+67..h | c | SO | perform other tasks of interest to the students of the higher education institution
+68.1 | o | SO | have a president | q: Studentska organizacija ima predsjednika
+68.1 | c | SOP | represent and act for the student organisation, coordinate its work and perform other tasks under the general acts of the higher education institution and the student organisation | q: predsjednika koji predstavlja...studentske organizacije
+68.2 | c | student organisation (deputy president; zamjenik predsjednika) | replace the president
+68.3 | d | SOP | the term of the president and the deputy lasts two academic years and may be repeated once | v: period_years=2, reelections_max=1
+68.4 | p | SO | have a presidency and other bodies provided by its statute
+68.5 | d | SO | the term of the student organisation lasts two years and may be repeated once | v: period_years=2, reelections_max=1
+68.6.a | d | SOM | the term ends by the end of the status of student
+68.6.b | d | SOM | the term ends on the day the resignation is submitted
+68.6.c | d | SOM | the term ends | c: has not collected at least 60 ECTS credits in the last two years of studies | v: ects_credits_min=60, period_years=2
+68.6.d | d | SOM | the term ends | c: repeats a year for the second time | v: year_repetitions=2
+68.6.e | d | SOM | the term ends | c: the member is unable to perform the duties because of objective circumstances
+68.6.f | d | SOM | the term ends in other cases provided by the statutes of the student organisation
+68.7 | o | SO | hold elections for a new member | c: the term of a member ended before the time for which the member was elected; PASSIVE
+68.8 | d | SOM | a member elected under st. 7 has a term matching that of the member replaced | r: čl. 68 st. 7
+69.1 | d | SU | is the coordinating body which aligns the work of all student associations (asocijacije) of the University's organisational units on joint programmes, discusses matters of common interest to students and leads activities in international cooperation
+69.2.a | c | SU | align the work of the student associations of the organisational units
+69.2.b | c | SU | follow and promote the interests of students
+69.2.c | c | SU | follow the implementation of the regulations on students
+69.2.d | c | SU | cooperate with the ministry competent for higher education in preparing regulations on students
+69.2.e | c | SU | care for the conditions in which student organisations and associations act at higher education institutions
+69.2.f | c | SU | propose the students' representative in the bodies of international student organisations and other organisations in which students' representatives take part and of which Bosnia and Herzegovina is a member
+69.3 | c | SU | adopt its general acts and its rules of procedure
+69.4 | d | SU | its rules of procedure enter into force when they receive the consent of the majority of the student associations of the organisational units
+69.5 | o | SU | have a president, a deputy president and other bodies | c: in accordance with the general acts of the 'Unija studenata Unsko-sanskog kantona', so printed
+69.6 | d | SU | consists of one representative of each student association of an organisational unit | v: count_per_unit=1
+70.1 | o | SO | work in public
+70.2 | c | MIN | supervise the activity of student organisations
+71.1 | p | ST | take part in the elections for the student organisation of the higher education institution | c: all students; in accordance with the higher education law and the general acts of the institution and of the student organisation | r: Zakon o visokom obrazovanju
+71.2 | x | ST | stand as a candidate for students' representative | c: has not collected at least 60 ECTS credits in the last two years of studies, or repeats a year for the second time | v: ects_credits_min=60, period_years=2, year_repetitions=2
+71.3 | d | SR | is replaced by the deputy, or by the next candidate on the electoral list from which the representative was elected | c: the term ended before the time for which the representative was elected
+72.1 | o | SO | hold the elections (members and deputies) between 15 and 30 March of every second academic year | c: as a rule (u pravilu); PASSIVE | v: first_day=15 March, last_day=30 March, interval_years=2
+72.2 | o | ST | submit the candidacy to the election commission at the latest 10 days before the elections | v: deadline_days=10, deadline_from=counted back from the elections | q: Studenti organizacione jedinice...10 dana prije održavanja izbora
+72.2 | o | EC | publish the candidacies at least 8 days before the elections | c: PASSIVE | v: deadline_days=8, deadline_from=counted back from the elections | q: a objavljuju se najmanje 8 dana prije provođenja izbora
+72.3 | d | EC | has 5 members | v: count=5
+72.4 | c | EC | appoint the polling boards (birački odbori) and establish the list of voters
+72.5 | x | ECM | be at the same time a member of the complaints commission or of a polling board, a candidate in the elections or a member of the student organisation with a valid term
+72.6 | o | SO | prescribe the election procedure by a separate general act, in particular the matters of items a) to l) | q: ^
+72.6.a | o | SO | prescribe the manner of proposing and establishing candidates | c: in the separate general act on the election procedure
+72.6.b | o | SO | prescribe the manner of holding the elections | c: in the separate general act on the election procedure
+72.6.c | o | SO | prescribe the keeping of the list of voters | c: in the separate general act on the election procedure
+72.6.d | o | SO | prescribe the conditions for valid candidacies | c: in the separate general act on the election procedure
+72.6.e | o | SO | prescribe the place and time of the elections | c: in the separate general act on the election procedure
+72.6.f | o | SO | prescribe a duration of voting of not less than 12 hours | c: in the separate general act on the election procedure | v: hours_min=12
+72.6.g | o | SO | prescribe the secrecy of voting | c: in the separate general act on the election procedure
+72.6.h | o | SO | prescribe the manner of checking the identity of candidates, voters and others taking part in the election procedure | c: in the separate general act on the election procedure
+72.6.i | o | SO | prescribe the participation of observers | c: in the separate general act on the election procedure
+72.6.j | o | SO | prescribe what is done when candidates have an equal number of votes | c: in the separate general act on the election procedure
+72.6.k | o | SO | prescribe the complaint about the course and results of the election procedure | c: in the separate general act on the election procedure | r: čl. 73
+72.6.l | o | SO | prescribe the composition and scope of work of the complaints commission | c: in the separate general act on the election procedure | r: čl. 73
+72.7 | o | EC | publish the list of elected candidates after the elections | c: PASSIVE
+72.8 | c | elected candidates (izabrani kandidati) | elect from among themselves by secret ballot the needed percentage of students' representatives for the Senate
+73.1 | c | CC | receive complaints about the course and results of the election procedure, at the level of the higher education institution and of the organisational unit
+73.2 | d | CC | has five members | v: count=5
+73.3 | c | SO | propose two members of the complaints commission and their deputies from among the students | v: count=2 | r: čl. 73 st. 2 | q: Dva člana komisije...predlaže studentska organizacija
+73.3 | c | HER | appoint the two student members of the complaints commission and their deputies | v: count=2 | r: čl. 73 st. 2 | q: a imenuje rektor/direktor visokoškolske ustanove
+73.4 | x | CCM | be at the same time a member of the election commission or of a polling board, a candidate in the elections or a member of the student organisation with a valid term
+74.1.a | d | LAW | supervision includes administrative supervision over the implementation of the Law and of the regulations adopted for its implementation | r: čl. 75
+74.1.b | d | LAW | supervision includes inspection supervision | r: čl. 76
+75.1 | c | MIN | carry out administrative supervision
+75.2 | p | MR | appoint by a ruling a commission or a person to carry out administrative supervision
+75.3 | o | MIN | establish in administrative supervision the facts of the matter supervised | c: PASSIVE
+75.4 | c | MR | establish the state of implementation of the Law and other regulations on the basis of the findings of the commission or the authorised person
+75.5.a | c | MR | warn of irregularities observed and set the measures and time limit for removing them | c: on the basis of administrative supervision
+75.5.b | c | MR | issue instructions, orders and directions | c: on the basis of administrative supervision
+75.5.c | c | MR | order that tasks considered necessary be undertaken or refrained from | c: on the basis of administrative supervision
+75.5.d | c | MR | start the procedure for establishing responsibility | c: on the basis of administrative supervision
+75.5.e | c | MR | directly exercise certain powers | c: on the basis of administrative supervision; the minister assesses that a law or other general act cannot be carried out otherwise
+75.5.f | c | MR | declare void and annul individual acts | c: on the basis of administrative supervision
+76.1 | c | IN | carry out inspection supervision
+76.2.a | c | IN | check whether the institution complies with laws, other regulations and general acts
+76.2.b | c | IN | check whether the conditions of premises, equipment and the necessary professional and other workers are met for starting work, carrying out the activity and an extended activity of the institution
+76.2.c | c | IN | inspect business premises, facilities, plant, devices, objects and goods
+76.2.d | c | IN | order measurements by another professional organisation | c: the institution measures itself or through another professional organisation, and the results give ground for it
+76.2.e | c | IN | hear and take statements from responsible and interested persons
+76.2.f | c | IN | take measures for the exercise of the rights and duties of students, employees and the director
+76.2.g | c | IN | check the procedures of admission to the institution and of issuing the student identity card
+76.2.h | c | IN | check the keeping of the prescribed records in the institution | r: čl. 32
+76.2.i | c | IN | inspect the general and individual acts of the institution, and the invoices issued to the Ministry and the documents on which they were calculated
+76.3.a | c | IN | order the removal of established irregularities and deficiencies and set a time limit | r: čl. 20 st. 2
+76.3.b | c | IN | order by a ruling the execution of a prescribed measure that was ordered and not carried out
+76.3.c | c | IN | prohibit by a ruling actions in the institution that are contrary to the Law
+76.3.d | c | IN | temporarily prohibit by a ruling the work of an institution | c: the institution carries out the activity and does not meet the conditions of premises, equipment and the necessary professional and other workers prescribed by law | r: čl. 20
+76.3.e | c | IN | report a criminal offence or economic offence to the competent body, or request the start of misdemeanour proceedings
+76.3.f | c | IN | inform another body | c: there are reasons for measures within that body's competence
+76.4 | c | IN | perform other tasks in accordance with the law
+76.5 | p | U | appeal to the minister against the inspector's ruling | c: ruling under st. 3 items b), c) and d); no time limit is named | r: čl. 76 st. 3 tač. b; čl. 76 st. 3 tač. c; čl. 76 st. 3 tač. d
+76.6 | d | LAW | the appeal does not stay execution | r: čl. 76 st. 5
+76.7 | d | MR | the ruling on the appeal is final | r: čl. 76 st. 5
+77.1.a | x | U | enable a student to use the rights of student standard contrary to the Law | v: fine_min_km=500, fine_max_km=5000 | r: čl. 3
+77.1.b | x | U | change the name, seat, status or otherwise without the consent of the founder 'of čl. 17' | c: čl. 17 as printed contains no consent of the founder to such changes | v: fine_min_km=500, fine_max_km=5000 | r: čl. 17
+77.1.c | x | U | carry out the activity without the founder's consent, contrary to čl. 18, 19 and 20 | c: čl. 18 to 20 name the Ministry's work permit and contain no consent of the founder | v: fine_min_km=500, fine_max_km=5000 | r: čl. 18; čl. 19; čl. 20
+77.1.d | x | U | fail to prescribe or carry out the measures, manner and procedure of protection and safety of students and employees | v: fine_min_km=500, fine_max_km=5000 | r: čl. 21
+77.1.e | x | U | endanger, belittle or discriminate against students and employees on any ground | v: fine_min_km=500, fine_max_km=5000 | r: čl. 23
+77.1.f | x | U | fail to adopt the development plan, or to submit it to the Ministry | v: fine_min_km=500, fine_max_km=5000 | r: čl. 27
+77.1.g | x | U | fail to keep the prescribed records | v: fine_min_km=500, fine_max_km=5000 | r: čl. 32
+77.2 | x | D | commit, as the responsible person in the institution, a misdemeanour of st. 1 | v: fine_min_km=1000, fine_max_km=5000 | r: čl. 77 st. 1
+77.3 | x | D | fail to take measures to carry out the inspector's orders | v: fine_min_km=5000, fine_max_km=10000 | r: čl. 48 st. 3 tač. j
+78.1 | d | SR | the representatives in the Senate of the University and in the councils of colleges continue their work until students' representatives are elected under the Law, at the longest two years from its entry into force | c: transitional; the Law entered into force on 28. 3. 2018 | v: period_years_max=2
+78.2 | o | SA | align their general acts and organisation with the Law within 6 months of its entry into force | c: transitional; the Law entered into force on 28. 3. 2018 | v: deadline_months=6, deadline_from=entry into force of the Law
+78.3 | o | HEI | align their general acts with the Law and adopt the bylaws under it within 90 days of its entry into force | c: transitional; the Law entered into force on 28. 3. 2018 | v: deadline_days=90, deadline_from=entry into force of the Law
+79 | o | MR | adopt the bylaws under the Law within 90 days of its entry into force | c: transitional; the Law entered into force on 28. 3. 2018 | v: deadline_days=90, deadline_from=entry into force of the Law
+80 | d | LAW | enters into force on the eighth day after publication in the Službeni glasnik Unsko-sanskog kantona | v: entry_into_force_days=8
+@ canton-unsko-sanski/pravilnik-o-radu-doma-ucenika
+1 | d | RB | governs the work of pupils' residences founded by the Assembly of the canton (Dom), the conditions for admitting pupils and the manner of financing accommodation and meals
+2.1 | d | H | is an educational institution that organises educational work, accommodation, meals and other activities of pupils
+2.2 | o | AP | keep to the established rules of conduct in the residence | c: all pupils, other users and workers, and all persons during their stay in the residence
+2.3 | d | RB | applies to pupils also when a part of the educational work is held outside the residence | c: sports tournaments, excursions and the like
+2.4 | d | P | loses the status of user of the residence in accordance with the law and the residence's statute
+3.1 | o | H | have the number of employees set on the basis of the pedagogical standards and norms for secondary education | c: in accordance with the minister's decision on the number of staff; PASSIVE | q: Broj zaposlenih u Domu utvrđuje se...normativa za srednje obrazovanje
+3.1 | c | MR | decide on the number of staff (broj izvršilaca) | q: u skladu sa odlukom o broju izvršilaca koju donosi ministar Ministarstva
+3.2 | o | H | govern the organisation of its work by its statute | c: PASSIVE
+4.1 | p | P | use the residence's educational activities, accommodation and meals | c: regular pupil of a secondary school in the canton; attends school outside the place of permanent residence; citizen of Bosnia and Herzegovina
+4.2 | p | PF | use the residence's services | c: with the consent of the Ministry
+4.3 | p | H | admit students and participants of seminars and courses to unfilled places | c: it does not disturb the regular work and life of the residence
+5 | o | H | admit pupils to accommodation for the duration of the enrolled programme of education | c: the pupil completes the grades successfully and regularly; the pupil respects the residence's rules and the provisions on concluding a contract | q: Dom prima učenike...sklapanju ugovora
+5 | c | HEC | decide on the accommodation for the duration of the programme | c: after a thorough analysis of the conduct and success of each pupil | q: a o čemu odlučuje odgajateljsko vijeće Doma...svakog učenika
+6 | o | H | conclude a contract on mutual rights and duties with each pupil or user of its programmes and services
+7 | o | H | admit pupils by direct admission and on the basis of success in previous education | c: PASSIVE
+8 | o | H | choose first the pupils who meet the conditions of direct admission, then the other pupils by the number of points for success in the last two grades of primary education and by social status | c: more pupils apply than there are places | r: čl. 9; čl. 10
+9.1.a | p | P | be admitted directly | c: both parents are deceased
+9.1.b | p | P | be admitted directly | c: enrolled in a programme of a school that has the residence within it
+9.2 | o | P | prove the status of st. 1 by documents of the competent bodies | c: PASSIVE | r: čl. 9 st. 1
+10.1.a | d | P | has as many points as the average grade in the last two grades of primary education | c: ranking of other pupils (not directly admitted)
+10.1.b | d | P | has an additional 10 points | c: ranking of other pupils; one parent is deceased | v: points=10
+10.1.c | d | P | has 10 points | c: ranking of other pupils; on the basis of the laws named in the item (supplementary rights of veterans and their families; social protection of civilian war victims and protection of families with children, federal and cantonal); income does not exceed 60% of the average personal income in the Federation | v: points=10, income_percent_max=60 | r: Zakon o dopunskim pravima branilaca i njihovih porodica (USK); Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom (FBiH); Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom (USK)
+10.1.d | d | P | has 5 points | c: ranking of other pupils; won one of the first three places at a cantonal competition in the last two grades of primary education | v: points=5, place_max=3
+10.1.e | d | P | has an additional 5 points | c: ranking of other pupils; the conduct grade was exemplary (primjerno) in the last two grades of primary education | v: points=5
+10.1.f | d | P | has 10 points for a special social status | c: ranking of other pupils; lives with one or both parents with a long serious illness, proved by a doctor's certificate | v: points=10
+10.1.g | d | P | has 10 points | c: ranking of other pupils; member of a socially marginalised group | v: points=10
+10.2 | o | P | prove the status by documents of the competent bodies | c: for the rights of st. 1 (printed 'tačke (1)') | r: čl. 10 st. 1
+11.1 | p | H | set additional criteria for admission and stay for special programmes of education and special occupations, and other conditions of special interest to the canton
+11.2 | c | HDS | decide on special conditions of admission in individual cases | c: exceptionally; the case is not laid down by this Rulebook; with the consent of the Ministry
+12.1 | o | H | publish a competition for admission with the number of free places and the conditions, at the same time as the competition for enrolment in the first grade of secondary school
+12.2 | o | H | publish the competition in a daily newspaper of larger circulation | c: PASSIVE | r: čl. 12 st. 1
+12.3 | o | H | agree the contents of the competition with the Ministry
+12.4 | o | H | state in the competition the enrolment dates, the description of the procedures, the manner of application and other matters
+13.1 | c | HK | rank the candidates | q: Postupak rangiranja kandidata vrši komisija
+13.1 | c | HD | appoint the ranking commission | q: komisija koju imenuje direktor
+13.2 | d | HK | consists of a president and two members from among the workers of the residence | v: count=3, count_president=1, count_members=2
+13.3 | c | HS | perform the administrative and professional tasks for the commission
+13.4 | o | HK | draw up the ranking list for admission by points on the documents submitted and publish it on the residence's notice board
+13.5 | p | CP | object to the ranking list to the school board or governing board within eight days of its publication on the notice board | v: deadline_days=8, deadline_from=publication of the ranking list on the notice board | r: čl. 13 st. 4
+13.6 | o | HB | decide on the objection within eight days | v: deadline_days=8, deadline_from=submission of the objection; the text names no starting event | r: čl. 13 st. 5 | q: Školski/Upravni odbor je dužan...dostavljenom prigovoru
+13.6 | c | HB | adopt the final ranking list of candidates | c: after deciding on the objection | q: nakon čega donosi konačnu rang listu kandidata za smještaj u domu
+13.7 | c | HD | issue the ruling on the right to accommodation on the basis of the final ranking list
+14 | o | SH | submit to the Ministry and the pedagogical institute (Pedagoški zavod) a written report on the admission of pupils for each school year by 30 October of the current year | v: deadline_annual=30 October
+15.1 | c | GOV | decide for each school year on the financing of pupils' residences | c: in accordance with the funds planned in the canton's budget
+15.2 | o | GOV | lay down in the decision the criteria, measures and manners of financing the residences' expenditure by purpose, for items a) to d) | c: within the funds set | r: čl. 15 st. 1 | q: ^
+15.2.a | o | GOV | lay down the financing of material expenditure | c: in the decision of st. 1
+15.2.b | o | GOV | lay down the financing of the fees for accommodation and meals | c: in the decision of st. 1
+15.2.c | o | GOV | lay down the co-financing of the fees for accommodation and meals | c: in the decision of st. 1
+15.2.d | o | GOV | lay down the financing of expenditure for material, parts and services of current and investment maintenance | c: in the decision of st. 1
+16.1 | c | HB | set the total price of accommodation and meals in March for the current year | c: with the consent of the minister | v: deadline_annual=March
+16.2 | o | PAR | bear the financing of the pupil's accommodation and meals | c: parents or guardians (skrbnici)
+16.3 | p | SH | co-finance the pupil's accommodation and meals from its own income from the curriculum, and from the canton's budget | c: PASSIVE
+16.4 | o | PAR | bear the difference between the total price of accommodation and the co-financed part | c: parents or guardians (skrbnici)

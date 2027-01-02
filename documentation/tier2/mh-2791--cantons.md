@@ -22,7 +22,7 @@ Education is their own competence, so each has a full set of laws. In the sectio
 | `canton-unsko-sanski/zakon-o-univerzitetu-u-bihacu` | 24/17 – prečišćeni tekst, 25/17, 19/25 | 231 | 1 / 0 / 1 | `semantic`, `finite_case`, `threshold_grid`, `dead_rule`, `impossible_duty`, `gap`, `temporal_scope`, `joint_compliance` |
 | `canton-unsko-sanski/zakon-o-visokom-obrazovanju-na-podrucju-unsko-sanskog-kantona` | 26/24 | 1008 | 7 / 0 / 1 | `semantic`, `finite_case`, `threshold_grid`, `dead_rule`, `impossible_duty`, `gap`, `temporal_scope` |
 
-Rest of the searches: MH-3020; MH-3021 is done (the five laws on higher and adult education, the University, recognition and research: BIH-3981 to 3993; nothing open there). Surveyed in MH-3011: none on textbooks. The law on student standard and seven rulebooks on homes and staff are ingested (MH-3209; norms MH-3563 to MH-3565), and 26 bylaws on pupils, workbooks, financing, higher and adult education (MH-3210; norms MH-3582, MH-3584, MH-3586, MH-3588, MH-3590, MH-3591); still to ingest: MH-3592. No rulebook on school boards was found (MH-676), for which BIH-0275 waits.
+Rest of the searches: MH-3020; MH-3021 is done (the five laws on higher and adult education, the University, recognition and research: BIH-3981 to 3993; nothing open there). Surveyed in MH-3011: none on textbooks. The law on student standard and seven rulebooks on homes and staff are ingested (MH-3209; norms MH-3563, done, search MH-3867; MH-3564, MH-3565), and 26 bylaws on pupils, workbooks, financing, higher and adult education (MH-3210; norms MH-3582, MH-3584, MH-3586, MH-3588, MH-3590, MH-3591); still to ingest: MH-3592. No rulebook on school boards was found (MH-676), for which BIH-0275 waits.
 
 ### Županija Posavska
 

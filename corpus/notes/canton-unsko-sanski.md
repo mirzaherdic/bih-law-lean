@@ -217,3 +217,13 @@ Conventions: `corpus/conventions/social-protection.md`; candidate search: MH-327
 - **Leads, not findings, veterans:** čl. 22 st. (9) and 52 st. (7), which cite the wrong paragraph; čl. 31 st. (2) (business premises up to 150 m2) against čl. 33 st. (1) (100 m2); čl. 22 st. (2) e) and f), where the 0.6 % per month seems to count twice, and h), whose cap of 2 % is reached after five months of service; čl. 9 st. (1), whose last
   condition reads as its opposite; čl. 40 st. (2) (income **below** 50 % of the minimum pension) against st. (10) b) and čl. 40a (not **above** 50 %), so that exactly 50 % bars a veteran but not a widow; čl. 47 b) (no status or right for a person who already obtained 'a certain right' on any ground) against rights used more than once;
   čl. 28 st. (5), which dates the signing of the Dayton agreement to 14. 11. 1995; čl. 2 st. (1), (2), (5) and (7), with three different ends of the war period.
+
+## Zakon o studentskom standardu and Pravilnik o radu doma učenika (MH-3563)
+
+Acts: `canton-unsko-sanski/zakon-o-studentskom-standardu` (453 norms), `canton-unsko-sanski/pravilnik-o-radu-doma-ucenika` (53 norms)
+
+- **Amendments.** 19/25 (in force 6. 8. 2025) changed only čl. 6 st. 6 and čl. 7 st. 1, 4 and 5; those norms say so. Čl. 6 st. 4 and 5 are of 8/18.
+- **Printed slips, in conditions.** Čl. 13 st. 4 ('prekršaja iz stava (2) ovog Zakona'), 17 st. 4, 35 st. 6 ('društveni status' for health data), 56 f ('primjena' for promjena), 62 st. 4 (an incomplete sentence), 65 st. 3
+  (a record the article does not order), 77 st. 1 b and c (a founder's consent that čl. 17 to 20 do not contain).
+- **Two names.** The law says 'Unija studenata Univerziteta u Bihaću' and, in čl. 43 st. 3 and 69 st. 5, 'Unija studenata Unsko-sanskog kantona'; each norm keeps the name printed.
+- **Rulebook.** Its closing part has no article number and so no norm: in force on adoption (27. 12. 2017), repeals 21/13 and the rulebook of 14. 6. 2017. Whether it still applies after 29/25 is open (`meta.json`).
