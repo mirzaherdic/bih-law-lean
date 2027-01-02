@@ -184,6 +184,8 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A certificate issued 'u roku sedam dana od … obavijesti o upisu' against a fine for enrolling without it** (Kanton 10 čl. 42, 44, 95; MH-3703, BIH-4281, rejected): the days are the last ones for issuing it, not the first, where the law owes it to a pupil
   who is moving. An inference: prove the certificate that exists only after the enrolment as a control.
 
+- **A half rate for small incomes against 'svim svojim prihodima' of every adult** (costs of an institution, Zeničko-dobojski kanton čl. 50, 52; MH-3748, BIH-4337, proved once): the conditions cross, but taking out the adult residents makes the half rate the special rule, and
+  taking čl. 50 whole makes the rule on adults the special one. Prove all three; without words that decide, the finding stays a `candidate`, also after a cross-check.
 - **Herzegovina-Neretva law on veterans** (MH-3749, each proved once). Without words that decide, prove both readings; the finding stays a `candidate`.
   - **A canton's sale of its own flats to their users, against Zakon o stvarnim pravima čl. 363 st. 1** ('ako posebnim zakonom nije drugačije određeno'; BIH-4348): the question of BIH-4555, whether a cantonal law is such a law.
   - **Two paragraphs that put one payment on two budgets, by two statuses one person can have** (BIH-4342): they collide if each says which budget bears the payment, not if each only has its budget hold the money.

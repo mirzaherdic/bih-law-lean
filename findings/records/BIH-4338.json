@@ -3,7 +3,7 @@
   "title": "Social care institution founded by a municipality in Zeničko-dobojski kanton that starts work after the mayor's decision: allowed (Zakon o socijalnoj zaštiti čl. 69 st. 1) vs fined 2.000–10.000 KM for starting before the Ministry finds that the conditions are met (čl. 138 st. 1 tač. d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Who: a home for old persons founded by a municipality (čl. 68 st. 1). The mayor issued the decision that it meets the conditions, and it opened. Čl. 69 st. 1 gives that decision to the Minister 'odnosno' the mayor and asks for no second one; the misdemeanour asks only whether the Ministry had found the conditions met, which it never does for such a home. Doubts: (1) 'odnosno' may be read so that the mayor decides only where a law says so, but čl. 68 st. 1 has both the canton and municipalities found institutions, and the article's own short name for the mayor is used again in st. 2; (2) 'Ministarstvo' in čl. 138 may be a loose word for the body of čl. 69, a slip the court would correct in favour of the accused; (3) the Ministry supervises all institutions (čl. 130), but supervision is no finding before the start. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
   "found_in": "MH-3284",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4338",
+    "theorem": "BihLaw.Findings.Bih4338.not_genuine"
+  },
+  "rejected_reason": "Settled within one act (MH-3748, BihLaw.Findings.Bih4338.settled and not_genuine). The fine of čl. 138 st. 1 d) rests on a ban for every institution: no start before the Ministry's finding. Čl. 69 st. 1 lets a municipal institution start on the mayor's decision ('odnosno' pairs each founder with its institutions, as in čl. 68 st. 1). Every start on that decision is a case of the ban, so the mayor's power would never have an effect unless it is the exception; the ban keeps the cantonal institutions and those that start without a decision. The narrower rule prevails. This is an inference, no clause says so; the misdemeanour law points the same way, since a misdemeanour needs an unlawful act (Zakon o prekršajima čl. 2 st. 2, 3). If 'Ministarstvo' is only a loose word for the body of čl. 69, nothing collides either (no_collision_if_body_of_69). Only if the two are read side by side, and the Ministry could make a finding for municipal institutions too, would the conflict be genuine (conflict_if_side_by_side)."
 }

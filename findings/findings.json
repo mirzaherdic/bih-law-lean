@@ -239283,13 +239283,31 @@
         "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
       }
     ],
-    "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4335.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). The clash holds at every age from 60 to 64 and nowhere else (no_collision_outside_band). One inference, as in BIH-2707: the law says who is an old person, and the body decides under the law, so it must refuse the man; if čl. 30 only gave rights, granting both would honour both laws (no_collision_if_only_a_right). The witnesses have no such right under other rules (čl. 6 st. 2): the federal allowance for persons with disabilities needs 90 % of bodily damage and is open to both sexes. The pairs on čl. 22 b), 18 st. 4 and 97 j) have the same shape and are not part of the proof.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4335",
+      "theorem": "BihLaw.Findings.Bih4335.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "the law gives no measure of what is objective and reasonable"
+      },
+      {
+        "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+        "article": "Zakon o zabrani diskriminacije čl. 5",
+        "decided_by": "the court in the suit of čl. 12",
+        "why": "a weighing of means and aim for the measures of the list"
+      }
+    ]
   },
   {
     "id": "BIH-4336",
-    "title": "Person who served a sentence for an offence against the constitutional order of the Federation, more than ten years ago, in Zeničko-dobojski kanton: no right to social protection without a limit of time (Zakon o socijalnoj zaštiti čl. 6 st. 1) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
+    "title": "Person who served a sentence for an offence against the constitutional order of the Federation, more than ten years ago, and claims a right that only the law of Zeničko-dobojski kanton gives (health insurance of an uninsured old person, čl. 18 st. 4): barred without a limit of time (Zakon o socijalnoj zaštiti čl. 6 st. 1) vs bars from a conviction last at most ten years after the punishment and never follow a fine or suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
     "kind": "permission_conflict",
     "scope": "cross_jurisdiction",
     "status": "candidate",
@@ -239330,11 +239348,24 @@
         "article": "čl. 117 st. 2",
         "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
         "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      },
+      {
+        "jurisdiction": "canton:Zeničko-dobojski",
+        "rank": "law",
+        "act": "Zakon o socijalnoj zaštiti, zaštiti civilnih žrtava rata i zaštiti porodice sa djecom",
+        "gazette": "Službene novine Zeničko-dobojskog kantona 4/25 – prečišćeni tekst (13/07, 13/11, 14/12, 3/15, 2/16, 3/17, 16/22, 8/24)",
+        "article": "čl. 18 st. 4",
+        "url": "https://zdk.ba/component/advlisting/?view=download&format=raw&fileId=7785",
+        "quote": "Izuzetno, pravo iz stava (3) ovog člana može se priznati i licima koji nisu korisnici prava iz člana 19. i člana 97. ovog Zakona, pod uslovom da su stariji od 60 godina (žene), odnosno 65 godina (muškarci) i da nisu osigurani po drugom osnovu."
       }
     ],
-    "explanation": "Same question as BIH-1792 to 1805 (certified; BIH-1804 for this canton) and BIH-4010, for a benefit instead of a post. Who: a person over 65, without income or relatives, who served six years of prison for an offence against the constitutional order of the Federation (the FBiH criminal code) eleven years ago. The conviction is not yet deleted (KZ čl. 125), so čl. 6 st. 1 refuses every right of the law, the permanent allowance and placement in a home included; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, and čl. 121 st. 1 lets the person acquire all rights. Second case: a suspended sentence, after which KZ čl. 117 st. 2 allows no consequence at all. Within ten years after prison the bar is one KZ allows and nothing collides. Doubts: (1) the bar may be read as a condition of a benefit and not as a legal consequence of a conviction; čl. 121 st. 1 still leaves only security measures and legal consequences as limits; (2) whether KZ speaks to cantonal laws (decided in BIH-1792); (3) convictions under the state code are outside KZ FBiH and are not claimed. The federal laws on social protection (36/99) and on support to families (52/22) have no such bar; the veterans' law (čl. 36) has one of its own, in the same legal order as KZ, which the canton's veterans' law repeats (čl. 48). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Same question as BIH-1792 to 1805 (certified; BIH-1804 for this canton) and BIH-4010, for a benefit instead of a post. Who: a person over 65 without health insurance, who served six years of prison for an offence against the constitutional order of the Federation (the FBiH criminal code) eleven years ago. The conviction is not yet deleted (KZ čl. 125), so čl. 6 st. 1 refuses every right of the law, health insurance under čl. 18 st. 4 included; under KZ čl. 119 st. 2 every ban from the conviction ended a year ago, and čl. 121 st. 1 lets the person acquire all rights. Second case: a suspended sentence, after which KZ čl. 117 st. 2 allows no consequence at all. Within ten years after prison the bar is one KZ allows and nothing collides. Doubts: (1) the bar may be read as a condition of a benefit and not as a legal consequence of a conviction; čl. 121 st. 1 still leaves only security measures and legal consequences as limits; (2) whether KZ speaks to cantonal laws (decided in BIH-1792); (3) convictions under the state code are outside KZ FBiH and are not claimed. Corrected in MH-3748: the federal law on social protection (36/99) has the same bar in čl. 7 st. 1, for the rights laid down by that law; the law on support to families (52/22) has none; the veterans' law (čl. 36) has one of its own, in the same legal order as KZ, which the canton's veterans' law repeats (čl. 48). Priority: social policy is a shared competence of the Federation and the cantons (Ustav FBiH čl. III.2 e), čl. III.4 j)); the federal law is of the higher order, which names the norm to apply but does not settle a pair of two legal orders. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4336.conflict after prison, conflict_after_suspended after a suspended sentence, both GenuineConflict). Because of 36/99 čl. 7 st. 1 the claim is narrowed: for a right of the federal law (permanent aid, care allowance above 65, a place in an institution) the federal bar closes the right already, unless the later KZ displaces it, which is the question of BIH-3584 and 2217 and is not decided here (no_collision_for_federal_rights). The witness therefore claims a right that only the cantonal law lays down: health insurance under čl. 18 st. 4, for persons without a right of čl. 19 or 97. 'Može se priznati' is read as a right of whoever meets the conditions: the instruction 9/26 čl. 2 says 'ostvaruju'. After prison the result does not need the bar to be a legal consequence of the conviction (conflict_on_either_reading); after a suspended sentence it does (no_collision_after_suspended_if_not_consequence). Within ten years after prison nothing collides (no_collision_within_ten_years), nor if KZ did not speak to cantonal conditions (no_collision_if_not_addressed). The offence of the witness is espionage (KZ čl. 157 st. 1), which stands in the chapter on offences against the constitutional order of the Federation. A further doubt: čl. 6 st. 1 repeats the federal čl. 7 st. 1, so the canton may have thought itself bound to it; that article speaks only of the rights of the federal law.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4336",
+      "theorem": "BihLaw.Findings.Bih4336.conflict"
+    }
   },
   {
     "id": "BIH-4337",
@@ -239381,16 +239412,20 @@
         "quote": "Pri utvrđivanju prihoda, iz stava (1) i (2) ovog člana, iznos prihoda umanjuje se za obavezu korisnika za izdržavanje nekog od članova porodice i za iznos namijenjen ličnim potrebama korisnika smještaja."
       }
     ],
-    "explanation": "Who: a person of 70, alone, without property and with nobody to maintain, whose only income is a pension equal to the minimum pension, placed in a home that costs more. The person is 'lice koje se smješta' of čl. 50 st. 1, and the household's income does not exceed the minimum pension, so čl. 50 st. 3 fixes the share at 50 % of the income; the canton pays the rest (st. 4). Čl. 52 st. 2 orders the same person to pay with all income, less only the sum for personal needs (st. 4), which čl. 55 st. 2 sets at 20 % of the pension. Half and four fifths cannot both be the sum paid. Čl. 50 st. 2 adds a second difference: below 15 % of the average pay per member nobody pays. Doubts: (1) čl. 52 speaks of adults only and may be the special rule; čl. 50 st. 3 is special by income, covers adults in its own words and neither names the other, so neither is wholly the narrower; (2) 'lice iz stava (1)' in st. 3 may mean only the relatives who pay, since the share is taken of 'prihoda lica koje se smješta'; the words of st. 1 name the resident first; (3) the amount for personal needs might be set at half for the poor, but čl. 55 st. 2 gives 20 %. Texts of the official consolidation 4/25, where čl. 50, 52 and 55 are the former 56, 58 and 61. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Who: a person of 70, alone, without property and with nobody to maintain, whose only income is a pension equal to the minimum pension, placed in a home that costs more. The person is 'lice koje se smješta' of čl. 50 st. 1, and the household's income does not exceed the minimum pension, so čl. 50 st. 3 fixes the share at 50 % of the income; the canton pays the rest (st. 4). Čl. 52 st. 2 orders the same person to pay with all income, less only the sum for personal needs (st. 4), which čl. 55 st. 2 sets at 20 % of the pension. Half and four fifths cannot both be the sum paid. Čl. 50 st. 2 adds a second difference: below 15 % of the average pay per member nobody pays. Doubts: (1) čl. 52 speaks of adults only and may be the special rule; čl. 50 st. 3 is special by income, covers adults in its own words and neither names the other, so neither is wholly the narrower; (2) 'lice iz stava (1)' in st. 3 may mean only the relatives who pay, since the share is taken of 'prihoda lica koje se smješta'; the words of st. 1 name the resident first; (3) the amount for personal needs might be set at half for the poor, but čl. 55 st. 2 gives 20 %. Texts of the official consolidation 4/25, where čl. 50, 52 and 55 are the former 56, 58 and 61. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4337.conflict : GenuineConflict): with a pension of 600 KM, taken as the minimum pension, and a place that costs 1.200 KM, čl. 50 st. 3 asks for 300 KM and čl. 52 st. 2 with st. 4 for 480 KM. It also holds if the 'pripadajući dio prihoda' is only what the deductions leave (240 against 480 KM, conflict_if_share_after_deductions). Which article is the special rule is open and decides the result. As proved, the conditions cross: the half rate is for every payer of čl. 50 st. 1 with a small household income, a child with a family pension among them, and čl. 52 st. 2 is for adults of any income. If only the adult residents are taken out of čl. 50 st. 3, the half rate is the narrower rule and prevails (settled_if_adults_compared); if čl. 50 is taken whole, as the rule on every placement, čl. 52 st. 2 is the narrower one and prevails (settled_if_whole_article_compared). For the first comparison speaks that st. 1 names kinds of payers and does not divide the resident by age; that is an inference, no words decide. Nothing collides if st. 3 means only the relatives and others who pay (no_collision_if_others_only), or if half of the income were left for personal needs (no_collision_if_half_deducted). The exemption below 15 % of the average pay (čl. 50 st. 2) is not part of the proof. No bylaw on these costs was found in corpus/.",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4337",
+      "theorem": "BihLaw.Findings.Bih4337.conflict"
+    }
   },
   {
     "id": "BIH-4338",
     "title": "Social care institution founded by a municipality in Zeničko-dobojski kanton that starts work after the mayor's decision: allowed (Zakon o socijalnoj zaštiti čl. 69 st. 1) vs fined 2.000–10.000 KM for starting before the Ministry finds that the conditions are met (čl. 138 st. 1 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -239414,7 +239449,12 @@
     ],
     "explanation": "Who: a home for old persons founded by a municipality (čl. 68 st. 1). The mayor issued the decision that it meets the conditions, and it opened. Čl. 69 st. 1 gives that decision to the Minister 'odnosno' the mayor and asks for no second one; the misdemeanour asks only whether the Ministry had found the conditions met, which it never does for such a home. Doubts: (1) 'odnosno' may be read so that the mayor decides only where a law says so, but čl. 68 st. 1 has both the canton and municipalities found institutions, and the article's own short name for the mayor is used again in st. 2; (2) 'Ministarstvo' in čl. 138 may be a loose word for the body of čl. 69, a slip the court would correct in favour of the accused; (3) the Ministry supervises all institutions (čl. 130), but supervision is no finding before the start. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
     "found_in": "MH-3284",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4338",
+      "theorem": "BihLaw.Findings.Bih4338.not_genuine"
+    },
+    "rejected_reason": "Settled within one act (MH-3748, BihLaw.Findings.Bih4338.settled and not_genuine). The fine of čl. 138 st. 1 d) rests on a ban for every institution: no start before the Ministry's finding. Čl. 69 st. 1 lets a municipal institution start on the mayor's decision ('odnosno' pairs each founder with its institutions, as in čl. 68 st. 1). Every start on that decision is a case of the ban, so the mayor's power would never have an effect unless it is the exception; the ban keeps the cantonal institutions and those that start without a decision. The narrower rule prevails. This is an inference, no clause says so; the misdemeanour law points the same way, since a misdemeanour needs an unlawful act (Zakon o prekršajima čl. 2 st. 2, 3). If 'Ministarstvo' is only a loose word for the body of čl. 69, nothing collides either (no_collision_if_body_of_69). Only if the two are read side by side, and the Ministry could make a finding for municipal institutions too, would the conflict be genuine (conflict_if_side_by_side)."
   },
   {
     "id": "BIH-4339",
@@ -239461,13 +239501,17 @@
         "quote": "Za \"Dječju nedjelju\" tokom cijelog mjeseca oktobra naplaćivat će se novčani iznosi u visini od:"
       }
     ],
-    "explanation": "Twin of BIH-2509 (certified; the federal fine with the same words). Who: a cinema in Zenica that in the first week of October does not add the 1 % to its tickets. The cantonal item fines not charging amounts that a decision of the Government of the Federation set in accordance with čl. 95 of 36/99. That article has not applied since 52/22 began to apply, and čl. 33 of 52/22 sets the amounts itself and provides for no decision, so no amount charged today is of that kind. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the element cannot be read out against the accused. The duty to pay in of čl. 113 st. 1 has the same words and loses its cases too; the federal duty of čl. 33 st. 2 stays. Doubts: (1) the words may be read as naming the amounts of the federal law in force, as in BIH-2509; (2) a decision of the Government adopted under čl. 95 before 52/22 might be held to go on; what čl. 95 said is not in corpus/; (3) part of the defect is a stale reference, but it stands in an element of an offence, not in a pointer. The federal law fines the same conduct of a legal person with 10.000 to 15.000 KM (čl. 44 st. 1); two bodies, two offences (BIH-0887), no pair here. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+    "explanation": "Twin of BIH-2509 (certified; the federal fine with the same words). Who: a cinema in Zenica that in the first week of October does not add the 1 % to its tickets. The cantonal item fines not charging amounts that a decision of the Government of the Federation set in accordance with čl. 95 of 36/99. That article has not applied since 52/22 began to apply, and čl. 33 of 52/22 sets the amounts itself and provides for no decision, so no amount charged today is of that kind. An offence must be laid down before the act (Zakon o prekršajima čl. 4), so the element cannot be read out against the accused. The duty to pay in of čl. 113 st. 1 has the same words and loses its cases too; the federal duty of čl. 33 st. 2 stays. Doubts: (1) the words may be read as naming the amounts of the federal law in force, as in BIH-2509; (2) a decision of the Government adopted under čl. 95 before 52/22 might be held to go on; what čl. 95 said is not in corpus/; (3) part of the defect is a stale reference, but it stands in an element of an offence, not in a pointer. The federal law fines the same conduct of a legal person with 10.000 to 15.000 KM (čl. 44 st. 1); two bodies, two offences (BIH-0887), no pair here. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4339.defect : DeadRule), for omissions in a 'Dječija nedjelja' from 2023 on; 52/22 applies since October 2022 (čl. 50), and before that the item had cases if the Government had made its decision. It rests on the reading of BIH-2509: the amount must be one that a decision of the Government set and that čl. 95 lets it set. The item would have cases if the words are a slip for the amounts of the federal law in force (live_if_slip), or if a decision made under čl. 95 still set the amounts (live_if_old_decision_survives); its basis no longer applies, and 52/22 čl. 33 sets the amounts itself. That such decisions were meant to exist is shown by 36/99 čl. 99, which has the same words. Cantonal čl. 111 st. 2 and 113 st. 1, which the item also cites, set no amount and let nobody set one.",
     "found_in": "MH-3284",
     "found_at": "2027-01-02",
     "defect": {
       "rule_norm": 1,
       "condition": "novčane iznose utvrđene odlukom Vlade Federacije BiH u skladu sa članom 95. Federalnog zakona",
       "why_unsatisfiable": "čl. 95 of 36/99 has not applied since 52/22 began to apply (52/22 čl. 49), and 52/22 čl. 33 st. 1 fixes the amounts itself and leaves the Government nothing to decide, so no amount due today can be one set by a decision of the Government in accordance with čl. 95"
+    },
+    "lean": {
+      "module": "BihLaw.Findings.Bih4339",
+      "theorem": "BihLaw.Findings.Bih4339.defect"
     }
   },
   {

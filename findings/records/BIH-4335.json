@@ -70,7 +70,25 @@
       "quote": "Zakonske mjere i radnje neće se smatrati diskriminacijskim kada se svode na nepovoljno razlikovanje ili različito postupanje ako su zasnovane na objektivnoj i razumnoj opravdanosti."
     }
   ],
-  "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md).",
+  "explanation": "Same question as BIH-2707 and 2817 (both certified for federal benefits). Who: the municipal body deciding on a man and a woman, both 62, both infirm, with the same lasting condition and income, without relatives able to maintain them. Čl. 30 st. 2 makes the woman an old person and not the man, so she gets 5 or 10 % of the average pay (čl. 32) and he is refused. The same ages decide who is unfit for work (čl. 22 b) and who has health insurance without another right (čl. 18 st. 4, 97 j). The state law binds municipal bodies, names social benefits and treats different treatment by sex as discrimination. Outside the years between 60 and 65 nothing collides. Priority: two legal orders, and the cantonal law has no clause giving way; čl. 24 st. 1 of the state law puts it first only in proceedings under that law. Doubts: (1) čl. 5 of the state law: the difference may have an objective and reasonable justification, for example the former pension ages; the cantonal law gives none, and its own čl. 2 st. 2 forbids discrimination by sex; (2) item a) allows temporary special measures for women, item d) ages for retirement; the allowance is called neither; (3) the federal law gives the allowance to everyone only above 65 (čl. 26 st. 1), so the canton adds a right for women rather than taking one from men; the difference in treatment is the same. Found in MH-3284 (documentation/leads/mh-3284-zdk-social-protection-veterans.md). Proved in MH-3748 (BihLaw.Findings.Bih4335.conflict : GenuineConflict), only if a court finds the difference neither justified nor proportionate under čl. 5 of the state law (open terms). The clash holds at every age from 60 to 64 and nowhere else (no_collision_outside_band). One inference, as in BIH-2707: the law says who is an old person, and the body decides under the law, so it must refuse the man; if čl. 30 only gave rights, granting both would honour both laws (no_collision_if_only_a_right). The witnesses have no such right under other rules (čl. 6 st. 2): the federal allowance for persons with disabilities needs 90 % of bodily damage and is open to both sexes. The pairs on čl. 22 b), 18 st. 4 and 97 j) have the same shape and are not part of the proof.",
   "found_in": "MH-3284",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4335",
+    "theorem": "BihLaw.Findings.Bih4335.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "zasnovane na objektivnoj i razumnoj opravdanosti",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "the law gives no measure of what is objective and reasonable"
+    },
+    {
+      "term": "razuman odnos proporcionalnosti između sredstava koja se koriste i cilja koji se nastoji realizirati",
+      "article": "Zakon o zabrani diskriminacije čl. 5",
+      "decided_by": "the court in the suit of čl. 12",
+      "why": "a weighing of means and aim for the measures of the list"
+    }
+  ]
 }
