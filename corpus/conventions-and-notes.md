@@ -230,6 +230,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Military disability (MH-1586, 41/04) | `conventions/social-protection.md` |
 | Rights of veterans (MH-1589, 33/04) | `conventions/social-protection.md` |
 | Demobilised veterans and the control of legality (MH-1609, 54/19 and 82/09) | `conventions/social-protection.md` |
+| The Tuzla Canton laws on social protection and on supplementary rights of veterans (MH-3280) | `conventions/social-protection.md` |
 | The RS law on social protection (MH-3056, 37/12) | `conventions/social-protection.md` |
 | Child protection laws (MH-3252, the RS law 114/17) | `conventions/social-protection.md` |
 | Early retirement of veterans and holders of war honours (MH-1655, 41/13 and 70/05) | `conventions/social-protection.md` |

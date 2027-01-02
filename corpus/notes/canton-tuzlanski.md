@@ -5,6 +5,7 @@ for kinds of act in `corpus/conventions/` (the canton's education laws: `corpus/
 Each section names its acts' directories under `corpus/`.
 The Constitution of the canton: `corpus/notes/canton-tuzlanski--constitution.md`.
 Declarations of property by officials and the protection of schools: `corpus/notes/canton-tuzlanski--officials-property-and-school-protection.md`.
+The social protection law and the law on supplementary rights of veterans: `corpus/notes/canton-tuzlanski--social-protection.md`.
 
 ## Zakon o zdravstvenoj zaštiti Tuzlanskog kantona (MH-168)
 

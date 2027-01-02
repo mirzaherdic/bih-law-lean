@@ -143,6 +143,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Tuzlanskog kantona (MH-2311) | `notes/canton-tuzlanski--constitution.md` |
 | Law and decree on officials' property (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
 | Decree on the technical and physical protection of schools (MH-2977) | `notes/canton-tuzlanski--officials-property-and-school-protection.md` |
+| Social protection; supplementary rights of veterans (MH-3280) | `notes/canton-tuzlanski--social-protection.md` |
 | Pravilnik o uvjetima za rad Kantonalne bolnice (MH-477) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za osnovno obrazovanje (MH-444) | `notes/canton-unsko-sanski.md` |
 | Pedagoški standardi i normativi za srednje obrazovanje (MH-452) | `notes/canton-unsko-sanski.md` |
