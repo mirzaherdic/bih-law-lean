@@ -204,6 +204,7 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | By-laws on veterans of Hercegovačko-neretvanski kanton, part 1 (MH-3292) | canton-hercegovacko-neretvanski--social-protection |
 | By-laws on veterans of Hercegovačko-neretvanski kanton, part 2 (MH-3293) | canton-hercegovacko-neretvanski--social-protection |
 | Kanton Sarajevo: bylaws under the veterans' law (MH-3297) | canton-sarajevo--social-protection |
+| Kanton Sarajevo: law on employment mediation and the unemployed (MH-3299) | canton-sarajevo--social-protection |
 | SBK: health insurance law and bylaws ingested (MH-3394) | canton-srednjobosanski--health |
 | ŽZH: laws on the public health institute and the four health centres (MH-3395) | canton-zapadnohercegovacki--health-and-planning |
 | ŽZH: health insurance bylaws (MH-3396) | canton-zapadnohercegovacki--health-and-planning |

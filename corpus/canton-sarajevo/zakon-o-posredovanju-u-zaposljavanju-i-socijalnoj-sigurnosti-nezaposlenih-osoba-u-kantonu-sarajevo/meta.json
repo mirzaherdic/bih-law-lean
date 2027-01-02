@@ -1,0 +1,49 @@
+{
+  "title": "Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba u Kantonu Sarajevo",
+  "jurisdiction": "canton-sarajevo",
+  "rank": "law",
+  "gazette": "Službene novine Kantona Sarajevo 4/04, 29/09, 18/13, 23/24",
+  "published": {
+    "issue": "4/04",
+    "date": "2004-02-05",
+    "source": "the gazette's masthead in the ministry's copy ('Četvrtak, 5. februara 2004. godine') and the act list"
+  },
+  "source_urls": [
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/Z04-04.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/Z29-09.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/broj_18_13.pdf",
+    "https://mrsri.ks.gov.ba/sites/mrsri.ks.gov.ba/files/23_24_0.pdf"
+  ],
+  "fetched_at": "2027-01-02T05:11:24Z",
+  "consolidated": false,
+  "articles": 47,
+  "paragraphs_by_position": true,
+  "repealed": {
+    "čl. 8": {
+      "by": "29/09 čl. 5",
+      "footnote": "Član 8. briše se."
+    },
+    "čl. 27": {
+      "by": "23/24 čl. 2",
+      "footnote": "Čl. 27. i 28., se brišu."
+    },
+    "čl. 28": {
+      "by": "23/24 čl. 2",
+      "footnote": "Čl. 27. i 28., se brišu."
+    }
+  },
+  "notes": [
+    "Made by the Assembly of Kanton Sarajevo (Broj 01-02-2002/04; the enacting clause names the session of 29. 1. 2004, the signature 5. 2. 2004), published on 5. 2. 2004, in force on the eighth day after publication (čl. 43).",
+    "Amendments applied: 29/09 (22. 10. 2009; Broj 01-02-26153/09), in force on the eighth day after publication; 18/13 (9. 5. 2013; Broj 01-02-10768/13), in force the day after publication; 23/24 (13. 6. 2024; Broj 01-02-32272/24), in force the day after publication. Not an official consolidated text.",
+    "Transitional rules of 18/13, not part of the consolidated text: the first appointment of a director under čl. 40a is the one after its entry into force; the cantonal ministry makes the rulebook of čl. 40a, and the employment service aligns its acts, within 30 days (čl. 3).",
+    "Paragraphs carry no numbers and are cited by position. 23/24 speaks of 'stav (1)' and adds 'st. (2) i (3)' to čl. 6 in text that prints no numbers: none is added.",
+    "Left by the amendments: čl. 10 speaks of 'kriterijima iz člana 9.', which since 29/09 puts the criteria in the Program; čl. 9's own introduction of the short name 'Ministarstvo' moved to čl. 4 st. 2 (29/09 čl. 1). After 23/24 deleted čl. 27 and 28, the law says nothing on refusing an offered job. čl. 6 indent 2 reads 'žena, i drugih', as the words 'pripravnika, volontera' were deleted; the indents 29/09 rewords (čl. 5 indent 6, čl. 6 indent 7, čl. 39 indent 6) end without a comma, as it quotes them.",
+    "Wordings that existed between the amendments: 29/09 čl. 7 replaces in čl. 27 st. 2 'ne može ponovno biti', where 4/04 prints 'ponovo', and its new words are plural ('mogu se') after 'Osoba'; 29/09 čl. 8 deletes two reasons in čl. 28 st. 2, with the comma before them here. Both articles are now deleted.",
+    "Kept as printed: 'iz člana 38.' in čl. 36 (the request is regulated by čl. 34), 'potsticajnih' (čl. 10), 'odnosa odnosno, zaključivanja' (čl. 11), 'obavezne' (čl. 22), 'eventalno' (čl. 40a), 'ocijene' (čl. 40b), 'a koje se negativno odražava' (čl. 40b, 40d).",
+    "Text: the ministry's copies of 4/04 and 29/09 are retyped, not gazette pages; 18/13 and 23/24 are gazette pages. In 4/04 ten words divided by a hyphen inside a line are joined, the indents, which the copy draws as bullets, are written '-', as 29/09 quotes them, and the title 'Novčana naknada' above čl. 32 is that article's heading. The indents of čl. 40a to 40d are '–', as 18/13 prints them. The text layer's 'Bach e lor' is 'Bachelor' on the page.",
+    "Amendment check (2027-01-02, MH-3299): the act lists of every issue of Službene novine Kantona Sarajevo 2001 to the end of 2026 (scripts/corpus/gazette_toc.py --gazette ks) searched for 'POSREDOVANJ', 'NEZAPOSLEN', 'ZAPOSLJAVANJ', 'NEUPOSLEN' and 'ISPRAVK': 4/04, 29/09, 18/13, 23/24 and no other act amending, correcting or repealing the law. Issues that list no act, so unchecked: 12/05, 15/06, 9/07, 18/08, 14, 15 and 17/09, 31/10, 14/13, 26 to 53/14, 5, 27, 36 to 43, 45, 46 and 49/15, 28 and 29/16, 20, 28 and 40/17, 28 and 43/18, 8/19, 3/21; 23/24 itself names only 4/04, 29/09 and 18/13 as the law's issues, which settles those before it. A working group for a draft new law was changed on 24. 4. 2025 (16/25); no new law is listed.",
+    "Extracted by scripts/corpus/ks_unemployed.py; enacting clause, title, running headers and signature left out.",
+    "Edits applied: 29/09 čl. 1: replace čl. 4; 29/09 čl. 2: replace čl. 5; 29/09 čl. 3: replace čl. 6; 29/09 čl. 3: replace čl. 6; 29/09 čl. 4: replace čl. 7; 29/09 čl. 4: delete_paragraph čl. 7; 29/09 čl. 4: delete_paragraph čl. 7; 29/09 čl. 4: delete_paragraph čl. 7; 29/09 čl. 5: repeal čl. 8; 29/09 čl. 6: replace_article čl. 9; 29/09 čl. 7: replace čl. 27; 29/09 čl. 7: replace čl. 27; 29/09 čl. 8: replace čl. 28; 29/09 čl. 9: replace čl. 31; 29/09 čl. 10: replace čl. 39; 18/13 čl. 1: insert_paragraph čl. 7; 18/13 čl. 1: insert_paragraph čl. 7; 18/13 čl. 1: insert_paragraph čl. 7; 18/13 čl. 2: insert_article čl. 40a; 18/13 čl. 2: insert_article čl. 40b; 18/13 čl. 2: insert_article čl. 40c; 18/13 čl. 2: insert_article čl. 40d; 23/24 čl. 1: replace čl. 6; 23/24 čl. 1: replace čl. 6; 23/24 čl. 1: replace čl. 6; 23/24 čl. 1: replace čl. 6; 23/24 čl. 1: replace čl. 6; 23/24 čl. 1: insert_paragraph čl. 6; 23/24 čl. 1: insert_paragraph čl. 6; 23/24 čl. 2: repeal čl. 27.",
+    "Read 2027-01-02. SHA-256: 4/04 75ff3b74d01b5a771c6a912a09befa7d8ff4cb278d4d82ae13349b9e7f857aa0; 29/09 b095d79dba586b5a171210d3639149e0b7139f9455d64d57f329f2c59bf9ef30; 18/13 055e701e263ce746a59ba3fcb4b4153256f8b7c17f9540f21ab4de6b3bf9df8e; 23/24 aa6bc387667b7b69d405675a17e3a4cc2ded5b83dfb70b5f4ecb09b5c1c95c25."
+  ]
+}

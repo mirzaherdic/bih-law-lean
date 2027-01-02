@@ -1,4 +1,4 @@
-# Sources: Kanton Sarajevo: veterans, and the bylaws under the social protection law (that law itself is in the main file).
+# Sources: Kanton Sarajevo: veterans, the unemployed, and the bylaws under the social protection law (that law itself is in the main file).
 
 Part of `corpus/sources/canton-sarajevo.md`, which names the other parts.
 
@@ -57,3 +57,29 @@ Recipe: `scripts/corpus/ks_veterans_bylaws.py`, with each act's issues, files, S
 - free transport: instruction 50/22 (OCR, readable with errors);
 - the Government's decisions on amounts of 12/26 (OCR copies), as far as they contain rules;
 - older items of the list, whose force is unchecked: decrees 31/06, 20/09, 20/11, 16/14 on jobs, instructions 4/04, 16/07, the instruction on non-governmental organisations 12/23, 3/24, 9/24, and three unidentified scans.
+
+## Kanton Sarajevo: law on employment mediation and the unemployed (MH-3299)
+
+Recipe: `scripts/corpus/ks_unemployed.py`; edit list `scripts/corpus/amendments/canton-sarajevo-zakon-o-posredovanju-u-zaposljavanju-….json`. Read on 2027-01-02. Addresses, SHA-256 and
+what was done to the text: the act's `meta.json`.
+
+- **Ingested**: Zakon o posredovanju u zapošljavanju i socijalnoj sigurnosti nezaposlenih osoba u Kantonu Sarajevo, 4/04 (5. 2. 2004) with 29/09, 18/13 and 23/24 applied (30 edits); 47 articles, three of them deleted.
+- **Where**: the labour ministry's list, first page (`https://mrsri.ks.gov.ba/propisi`). The employment service (`https://szks.ba/zakoni/`) has the same files of 4/04, 29/09 and 18/13, byte for byte, and another cut of the gazette
+  page of 23/24 with the same text. 4/04 and 29/09 are retyped copies; their gazette pages were not found free.
+- **Later amendments**: none in the act lists 2001 to the end of 2026 (`gazette_toc.py --gazette ks`; patterns and unchecked issues in `meta.json`). The Government changed a working group for a draft new law on 24. 4. 2025 (16/25).
+- **FBiH law 41/01**: the same list links its amending laws 22/05 and 9/08 (`…/mrsri.ks.gov.ba/files/z22-05.pdf`, `Z09-08.pdf`), which `corpus/SOURCES.md` records as not found on a free official site (MH-280). Not read here.
+
+**Bylaws, left to MH-3771** (none ingested: the files are scans, most with a poor or no text layer)
+
+| Act | Gazette (Službene novine KS) or date | Copy |
+|---|---|---|
+| Pravilnik o načinu ostvarivanja prava na novčanu naknadu i drugih prava za vrijeme privremene nezaposlenosti | consolidated text 19/21 (10. 5. 2021); earlier amendments 2/21, 8/21 | `szks.ba/pravilnici/`: scan without a text layer |
+| Pravilnik o uslovima, načinu i obimu vraćanja primanja koja je nezaposlena osoba ostvarila a na koja nije imala pravo | 20. 3. 2009, not in the act lists | `szks.ba/pravilnici/`: scan, usable OCR |
+| Pravilnik o realizaciji podsticajnih mjera zapošljavanja u Kantonu Sarajevo | October 2018 as the OCR reads, not in the act lists | `szks.ba/pravilnici/`: scan, poor OCR |
+| Pravilnik o proceduri izbora i imenovanja direktora JU "Služba za zapošljavanje Kantona Sarajevo" (čl. 40a) | 25/13, 47/18, 29/20 | not found on the ministry's or the service's list |
+| Uredba o cijeni mjesečne karte za prijevoz nezaposlenih osoba u javnom linijskom prijevozu putnika | 32/20, 35/22, 32/25 (earlier decree: 43/15) | not searched beyond these two lists |
+| Odluka o osnivanju JU "Služba za zapošljavanje Kantona Sarajevo" | consolidated text 11/12; 29/12, 5/13 | `szks.ba/osnivacki-akti/`: scan, unusable OCR |
+| Statut of the service | 2008, changed 2012 and 2016 | both lists: scan, unusable OCR |
+| Program mjera za podsticaj zapošljavanja … (čl. 4, yearly) | 2026: 7. 5. 2026, changed 24. 12. 2026 | `szks.ba/programi-mjera-aktivnih-politika-zaposljavanja/`: scans, poor OCR |
+
+No decision of the Assembly under čl. 32 or 33 (benefit for persons with disabilities and decorated veterans; health insurance) was seen in the act lists searched.
