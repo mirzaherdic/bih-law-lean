@@ -66,7 +66,7 @@ PDF; the corrections are in the `meta.json` notes.
   31, 61, 63, 65; 2018: 73; 2019: 18, 31, 47, 49, 51, 57, 58, 67, 71; 2020: 3, 5, 9, 11, 19, 37, 42, 50; 2021: 37, 55, 72; 2022: 2, 7, 9, 20, 32,
   34, 36, 48, 52, 58, 61, 63, 88; 2023: 33, 67, 69, 73, 89; 2024: 1, 30, 45, 76; 2025: 19, 27, 55, 61, 80; 2026: 1, 5.
 
-Norm extraction: MH-3412. Candidate search: MH-3413.
+Norms: extracted in MH-3412 (`corpus/notes/state--banking.md`). Candidate search: MH-3413.
 
 ## Methodology of payment system oversight, data of payment systems (MH-3411)
 

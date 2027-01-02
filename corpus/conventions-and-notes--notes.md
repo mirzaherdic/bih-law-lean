@@ -29,6 +29,7 @@ Every block of the notes on single acts (`corpus/notes/<legal order>.md`), with 
 | Zakon o zaštiti zdravlja bilja (MH-1662) | `notes/state--agriculture.md` |
 | Law on restricting disposal of assets (31/26), restrictive measures law (25/06) and decision 18/24 (MH-3407) | `notes/state--asset-freezing.md` |
 | Deposit insurance law, statute and decisions (MH-3453) | `notes/state--banking.md` |
+| The Central Bank's decisions on payment systems, settlement finality, instant payments and cash (MH-3412) | `notes/state--banking.md` |
 | Ustav Bosne i Hercegovine (MH-2327) | `notes/state--constitution.md` |
 | Zakon o imunitetu Bosne i Hercegovine (MH-2933) | `notes/state--constitution.md` |
 | Misdemeanour bylaws of the state (MH-2840) | `notes/state--criminal-law.md` |

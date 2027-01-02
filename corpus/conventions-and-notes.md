@@ -7,6 +7,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Laws on free access to information of FBiH (32/01, 48/11) and RS (20/01) (MH-2331) | `conventions/access-to-information.md` |
 | Asylum law (MH-415, state Zakon o azilu) | `conventions/asylum.md` |
 | Banking and AML laws (MH-119) | `conventions/banking.md` |
+| The Central Bank's decisions on payment systems and cash (MH-3412; written in scripts/corpus/state_payment_systems_norms.txt) | `conventions/banking.md` |
 | Banking and AML bylaws (MH-120) | `conventions/banking.md` |
 | The RS Banking Agency's acts on bank customers and the ombudsman (MH-3423) | `conventions/banking.md` |
 | The RS Banking Agency's decisions on bank restructuring (MH-3414) | `conventions/banking.md` |

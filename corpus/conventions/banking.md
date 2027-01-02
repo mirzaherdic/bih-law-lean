@@ -38,6 +38,11 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   `fine_min_km` / `fine_max_km`; the responsible person's (or natural person's) range is a further norm on the paragraph
   that names it. A provision that applies only during a transitional period carries that period as a condition.
 
+- The Central Bank's decisions on payment systems and cash (MH-3412; written in `scripts/corpus/state_payment_systems_norms.txt`) add the addressees `payment system operator (operater platnog sistema)`, `payment system (platni sistem)` and `operating rules of a payment system (pravila rada)` for what a system or its rules must have,
+  `payment system participant (učesnik)`, `payment service provider (pružalac platnih usluga)`, `payment institution or electronic money institution (…)`, and one participant per system: `IPS BiH participant (…)`, with its side or role in the brackets, `BPRV participant (učesnik)`, `giro clearing participant (učesnik u žirokliringu)`. The bank in the cash decisions is `bank`.
+  The principles of oversight ('treba') are an `obligation` of `payment system` whose condition says that the text is a 'should'. A rule that the Central Bank is not liable is a `definition`. Keys: `deadline_hour_of_day` (a clock time, `HH:MM`), `value_date_working_days` (`_min`, `_max`; T+0 is 0), `deadline_seconds` and `period_seconds`
+  (the time limits of Prilog 3), `notice_working_days` (`_min`), `notice_months_min`, `transactions_min` / `transactions_over`, `amount_km_max`. A deadline whose text names no event it runs from has a condition that says so.
+
 - Banking and AML bylaws (MH-120) use the banking and AML addressees of MH-119 and the bylaw conventions of MH-70, MH-76
   and MH-113. A bank's organ, committee or function follows the word: `bank (risk committee)`, `bank (head of internal
   audit)`, `bank (general meeting; skupština)`, `bank employee (compliance function)`; likewise `obliged entity (senior

@@ -1,0 +1,807 @@
+# Norms of eight Central Bank decisions on payment systems and cash (MH-3412); format: state_payment_systems_norms.py
+@ odluka-o-nadgledanju-funkcionisanja-platnih-sistema
+1.1 | d | DEC | governs the oversight (nadgledanje) of payment systems by the Central Bank, through monitoring of their functioning and assessment of their compliance with the principles the Central Bank applies
+1.2 | d | DEC | the aim of oversight is to ensure and improve the safety and efficiency of payment systems and the smooth conduct of payment transactions in BiH, by which the Central Bank supports financial stability
+2 | d | DEC | oversight covers the payment systems which the Central Bank supports or establishes and maintains under čl. 2 st. 3 tač. c of the Zakon o Centralnoj banci BiH, as classified in čl. 6 | | | | =čl. 6; Zakon o Centralnoj banci Bosne i Hercegovine čl. 2 st. 3 tač. c
+%3 | c | CB | carries out oversight of payment systems by {}
++ a | monitoring the functioning of payment systems
++ b | assessing the compliance of payment systems with the principles laid down in čl. 7
++ c | carrying out the activities of a catalyst (aktivnosti katalizatora) | | | čl. 19
+4 | d | DEC | monitoring ensures timely information on the regular operation of the overseen payment system, in order to preserve its stability and efficiency
+5.1 | c | CB | monitors the functioning of a payment system by collecting and analysing statistical data, information, reports and other documents on the overseen system
+*5.2 | d | DEC | monitoring comprises monitoring and analysis of the payment system (a), risk analysis (b) and the production of statistical data and reports (c)
+6.1 | c | CB | classifies payment systems as systemically important, important or other payment systems | | | Centralna banka klasifikuje platne sisteme kao:
+6.1.ta | d | PS | a systemically important payment system (sistemski značajan platni sistem) is one whose disruption, or the disruption of whose participants, can cause serious disturbances in the financial system and endanger financial stability
+6.1.tb | d | PS | an important payment system (značajan platni sistem) is one that meets the conditions of the decision on the methodology of oversight and whose disruption, or the disruption of whose participants, cannot cause serious disturbances in the financial system but may lead to loss of confidence of participants and their clients in the system | | | | Odluka o metodologiji nadgledanja platnih sistema
+6.1.tc | d | PS | other payment systems (ostali platni sistemi) are those that do not meet the conditions of the classes in tač. a and b | | | | čl. 6 st. 1 tač. a; čl. 6 st. 1 tač. b
+6.2 | o | CB | adopts a decision on the methodology of oversight of payment systems, which prescribes in more detail the criteria for their classification | | | | Odluka o metodologiji nadgledanja platnih sistema
+6.3 | o | CB | the appropriate principles of čl. 7 are applied to a payment system on the basis of its classification and in accordance with the decision of st. 2 | PASS
+7.1 | d | DEC | the compliance assessment is an evaluation of the payment system against the principles for payment systems applied by the Central Bank and the rules of other relevant international institutions setting requirements for the oversight of payment systems
+7.2 | o | CB | applies the principles and responsibilities defined in the "Principles for financial market infrastructures" of the CPSS and IOSCO
+%7.3 | o | PS | {} | applied in the assessment of compliance (čl. 7 st. 3), according to the system's classification (čl. 6 st. 3); the text says 'treba' (should)
++ a | principle 1, legal basis: should have a well-founded, clear, transparent and enforceable legal basis for each material aspect of its activities in all relevant jurisdictions
++ b | principle 2, governance: should have clear and transparent governance arrangements that promote the safety and efficiency of the system and support the stability of the financial system as a whole, other relevant public interest considerations and the objectives of relevant stakeholders
++ c | principle 3, framework for the comprehensive management of risks: should have a sound framework for comprehensively managing legal, credit, operational and other risks
++ d | principle 4, credit risk: should effectively measure, monitor and manage its credit exposures to participants and those arising from payment, clearing and settlement, and hold sufficient financial resources to cover its exposure to each participant fully with a high degree of confidence
++ e | principle 5, collateral: should accept collateral with low credit, liquidity and market risks, and set and appropriately apply conservative haircuts and concentration limits | the system requires collateral to manage its own or its participants' credit exposure
++ f | principle 7, liquidity risk: should effectively measure, monitor and manage its liquidity risk and maintain sufficient liquid resources in all relevant currencies for intraday and, where needed, same-day and multiday settlement with a high degree of confidence under various stress scenarios, including the default of the participant and its affiliates that would generate the largest aggregate liquidity obligation in extreme but plausible market conditions
++ g | principle 8, settlement finality: should provide clear and certain final settlement at least by the end of the value date and, where necessary or preferable, on the same day or in real time
++ h | principle 9, money settlements: should conduct its money settlements in central bank money where practicable and available and, if central bank money is not used, minimise and strictly control the credit and liquidity risk arising from the use of commercial bank money
++ i | principle 12, exchange-of-value settlement systems: should eliminate the risk of losing the value of the transaction by making the final settlement of one obligation conditional on the final settlement of the other | the system settles transactions that involve two linked obligations (e.g. securities or foreign exchange transactions)
++ j | principle 13, participant default rules and procedures: should have effective and clearly defined rules and procedures to manage a participant's default, which ensure that the system reacts in time, contains losses and liquidity pressures and continues to meet its obligations
++ k | principle 15, general business risk: should identify, monitor and manage its general business risk and hold sufficient liquid net assets funded by equity to cover potential general business losses, at all times sufficient for the recovery or wind-down of critical operations or services
++ l | principle 16, custody and investment risks: should safeguard its own and its participants' assets, minimise the risk of loss of and delay in access to them, and invest in instruments with minimal credit, market and liquidity risks
++ m | principle 17, operational risk: should identify plausible sources of operational risk, internal and external, and mitigate their impact by appropriate systems, policies, procedures and controls; systems should ensure a high degree of security and operational reliability and have adequate, scalable capacity; business continuity management should aim at timely recovery, also after a wide-scale or major disruption
++ n | principle 18, access and participation requirements: should have objective, publicly disclosed, risk-based criteria for participation that permit fair and open access
++ o | principle 19, tiered participation arrangements: should identify, monitor and manage the material risks to the system arising from indirect participation
++ p | principle 21, efficiency and effectiveness: should be efficient and effective in meeting the requirements of its participants and the markets it serves
++ q | principle 22, communication procedures and standards: should use, or at least accommodate, relevant internationally accepted communication procedures and standards to facilitate efficient payment, clearing, settlement and recording
++ r | principle 23, disclosure of rules, key procedures and market data: should have clear and comprehensive rules and procedures and give participants sufficient information to understand accurately the risks, fees and other material costs of participation; all relevant rules and key procedures should be publicly disclosed
+%8 | p | CB | may carry out {}
++ a | a partial assessment of compliance, against one or more of the applicable principles of čl. 7
++ b | a full assessment of compliance, against all the applicable principles of čl. 7
+%9 | c | CB | assesses the compliance of an individual payment system {} | PASS
++ a | directly, by inspecting the operation of the system (its documentation and the data held by the operator)
++ b | indirectly, by following and analysing information, statistical data, reports and other documents on the system, which the operator submits to the Central Bank at its request
+*10 | d | DEC | the compliance assessment by the Central Bank has these phases: preparations (a), production of a report on the assessment (b) and a rating of the level of compliance (c)
+*11 | o | CB | the preparations for the assessment comprise identifying the payment system assessed (a), defining the type of assessment (b), informing the operator of the type of assessment and the plan for carrying it out (c), and sending the operator a questionnaire to collect information and documents, with a deadline for the answers (d) | the text lists what the preparations comprise (obuhvataju)
+12 | o | OP | submits all requested data and documentation within the deadline the Central Bank set in its request | the system is subject to oversight; at the request of the Central Bank
+13.1 | o | CB | informs the operator of a planned direct inspection of the payment system 20 working days before it begins | except under st. 2 | notice_working_days=20 | | čl. 13 st. 2
+13.2 | p | CB | may begin a direct inspection of a payment system without prior notice | on the basis of reports, information or other documents submitted to it, it finds irregularities in the system's operation that may matter for the safety and stability of the financial system
+14 | o | OP | gives the Central Bank full access to the documentation and the functioning of the information technology of the payment system, and provides copies of specified documents in paper and/or electronic form at its request
+*15.1 | o | CB | after an assessment produces a report containing a short description of the payment system (type, number of participants, basic statistics and other relevant information) (a), the type and manner of the assessment (b), the sources of information (c), the rating of compliance under čl. 17 (d), a description of any irregularities or departures from the principles of čl. 7 (e), and the recommendations the operator must consider and carry out, depending on the rating for each principle assessed (f)
+15.2 | x | ANY | publishing the assessment report, in whole or in part, without the consent of the Central Bank
+16.1 | p | OP | may submit objections to the assessment report to the Central Bank within ten working days of receiving it | | deadline_working_days=10; deadline_from=receipt of the report
+16.2 | p | CB | may check directly the operator's statements in its objections and, if it finds it necessary, produce a supplement to the report | | | Centralna banka može...sačiniti dopunu izvještaja
+16.2 | p | OP | may submit objections to the supplement to the report within five working days of receiving it | | deadline_working_days=5; deadline_from=receipt of the supplement | na koju operater...njenog prijema
+16.3 | o | CB | considers the objections, informs the operator in writing whether they are accepted, and produces a final report which it delivers to the operator, within ten days of receiving the objections to the report or to its supplement | | deadline_days=10; deadline_from=receipt of the objections
+16.4 | o | CB | publishes the final report on its website or in another way it finds applicable | | | | čl. 15 st. 2
+16.5 | o | CB | ensures the confidentiality of certain data, information and documents on the functioning of payment systems and uses them only for the activities that oversight comprises
+17.1 | o | CB | after an assessment rates the payment system's level of compliance with each principle of čl. 7 | | | Nakon izvršene...kako slijedi:
+17.1.ta | d | PS | compliant (usklađen): the system complies fully with the principle
+17.1.tb | d | PS | largely compliant (pretežno usklađen): the system complies to a large extent, with minor irregularities that have no significant effect on its safety and/or efficiency
+17.1.tc | d | PS | partly compliant (djelimično usklađen): there are significant irregularities and/or risks affecting the safety and/or efficiency of the system, but the operator has the capacity to remove them in a short time
+17.1.td | d | PS | non-compliant (neusklađen): the system does not comply with the principle at all
+17.2 | o | CB | rates a principle as "not applicable" (nije primjenjiv) | the principle does not apply to the assessed system because of its specific legal, institutional, structural and/or other characteristics
+18.1 | o | CB | consults the operator on the plan of activities and the deadlines for carrying out the recommendations | after the final assessment report is delivered
+18.2 | c | CB | follows the implementation of the recommendations on the basis of the information and documentation on it | | | Centralna banka prati...o njihovoj primjeni
+18.2 | o | OP | submits information and documentation on the implementation of the recommendations to the Central Bank | the text only mentions it ('koje dostavlja operater') | | na osnovu informacija...operater platnog sistema
+19 | c | CB | takes an active part in the preparation and implementation of innovations in payment systems and analyses their effect on the economy of BiH and on the public policy objectives of safe and efficient payment systems
+20 | c | CB | cooperates on oversight with other relevant institutions in BiH and internationally
+21 | o | GB | adopts the decision on the methodology of oversight of payment systems and other acts governing the Central Bank's oversight activity | | | | Odluka o metodologiji nadgledanja platnih sistema
+22.1 | d | DEC | enters into force on the eighth day after its publication in Službeni glasnik BiH | | deadline_days=8; deadline_from=publication in Službeni glasnik BiH | Ova odluka stupa na snagu...BiH"
+22.1 | d | DEC | applies from 1 January 2023 | | applies_from=2023-01-01 | a primjenjivaće se...godine
+22.2 | o | CB | the decision is also published in Službene novine FBiH, Službeni glasnik RS and Službeni glasnik Brčko distrikta BiH | PASS
+@ odluka-o-konacnosti-poravnanja-u-platnim-sistemima
+1 | d | DEC | governs settlement finality in a payment system, operators and participants, the operation of payment systems, supervision of their operation, the consequences of insolvency proceedings against a participant, the law applicable to the rights and obligations of a participant in insolvency proceedings, and the rights of a collateral taker when insolvency proceedings are opened against the collateral provider
+2.1.-1 | d | PS | a payment system is a system for the transfer of funds with formal and standardised procedures and common rules for the processing, clearing and/or settlement of payment transactions | | | | čl. 3
+2.1.-2 | d | PS | an interoperable payment system is one whose operator has concluded an agreement with the operator or operators of one or more payment systems that includes executing transfer orders between them; such an agreement does not itself make a payment system
+2.1.-3 | d | PART | a participant is an institution, central counterparty, settlement agent, clearing house, system operator or indirect participant
+2.1.-4 | d | PART (indirect; posredni učesnik) | an indirect participant is an institution, central counterparty, settlement agent, clearing house or operator in a contractual relationship with a participant of a system executing transfer orders, which enables it to pass transfer orders through the system, provided that it is known to the operator
+2.1.-5 | d | OP | an operator is the entity responsible for the operation of a payment system; it may also act as settlement agent, central counterparty or clearing house
+2.1.-6 | d | ANY | an institution (institucija, ustanova) is a bank or other credit institution, an investment firm, a public body and public company, the Central Bank of BiH, the European Central Bank and national central banks of member states, a payment institution and an electronic money institution
+2.1.-7 | d | central counterparty (centralna druga ugovorna strana) | a central counterparty is a legal person that interposes itself between the parties to contracts traded on one or more financial markets, becoming the buyer to every seller and the seller to every buyer
+2.1.-8 | d | settlement agent (agent za poravnanje) | a settlement agent is an entity that opens settlement accounts for institutions and/or central counterparties participating in a payment system, through which transfer orders within the system are executed, and, where applicable, grants them credit for settlement
+2.1.-9 | d | clearing house (klirinška organizacija) | a clearing house is an entity responsible for calculating the net positions of institutions, a central counterparty and/or a settlement agent participating in a payment system
+2.1.-10 | d | payment institution (institucija za platni promet) | a payment institution is a legal person licensed by the competent authority to provide and perform payment services in BiH
+2.1.-11 | d | electronic money institution (institucija za elektronski novac) | an electronic money institution is a legal person licensed by the competent authority to issue electronic money in BiH
+2.1.-12 | d | investment firm (investicijsko društvo) | an investment firm is a legal person whose regular business is providing investment services to third parties and/or performing investment activities on a professional basis within the meaning of the law on the securities market
+2.1.-13 | d | PSP | a payment service provider is an entity authorised to provide payment services or perform payment operations under the regulation on payment transactions or payment services
+2.1.-14 | d | ANY | netting (obračunavanje) is the conversion into one net claim or one net obligation of claims and obligations resulting from transfer orders which participants issue to or receive from one or more other participants, so that only the net amount is claimed or owed
+2.1.-15 | d | ANY | a settlement account is an account at the Central Bank of BiH or a settlement agent used to hold funds and to settle transactions between participants in a payment system
+2.1.-16 | d | ANY | a payment order (nalog za plaćanje) is an instruction of a payer or payee to their payment service provider requesting the execution of a payment transaction
+2.1.-17 | d | OP | outsourcing (eksternalizacija) is entrusting third parties by contract with operational activities the operator would otherwise perform itself
+2.1.-18 | d | ANY | a payment transaction is the placing, withdrawing or transferring of funds initiated by the payer, in its name and for its account, or by the payee, irrespective of the underlying obligations between them
+2.1.-19 | d | ANY | an international payment transaction is one executed by two payment service providers of which one is in BiH and the other in another state
+2.1.-20 | d | ANY | a national payment transaction is one executed by the payer's and the payee's payment service providers, or by a single provider, located in BiH
+2.1.-21 | d | ANY | funds (novčana sredstva) are banknotes and coins, electronic money within the meaning of the law on electronic money, and other monetary claims on a payment service provider (book money)
+2.1.-22 | d | ANY | systemic risk is the risk caused by a disruption in a payment system or the inability of participants to meet their obligations connected with its functioning, which results in other participants being unable to meet their obligations or in harm to the safety of payment transactions and the financial system as a whole
+2.1.-23 | d | PS | a business day (radni dan) is the period set by the operating rules that covers all events during one business cycle of the payment system, including settlements during the day and the night
+2.2 | d | DEC | expressions with a gender meaning refer equally to men and women
+%3.1 | d | PS | a payment system in BiH is a system through which transfer orders of čl. 29 are executed and which {} | all conditions of st. 1 must be met | | | čl. 29
++ a | has at least three participants, not counting the operator, settlement agent, central counterparty, clearing house or an indirect participant | | | | participants_min=3
++ b | has common rules and standardised procedures for executing, clearing and settling transfer orders between participants
++ c | has operating rules that fix the moment of acceptance and the moment of irrevocability of a transfer order | | | čl. 30
++ d | is governed by the law of BiH, with at least one participant seated in BiH | | | | participants_seated_in_bih_min=1
++ e | operates in the convertible mark, in another currency, or in several currencies converted into one another in the system
+3.2 | c | CB | decides whether a system meets the conditions of st. 1
+4.1 | c | OP | manages the payment system
+4.2.ta | p | CB | may be the operator of a payment system
+4.2.tb | p | B or other credit institution seated in BiH | may be the operator of a payment system
+4.2.tc | p | electronic money institution seated in BiH | may be the operator of a payment system
+4.2.td | p | payment institution seated in BiH | may be the operator of a payment system
+4.2.te | p | other legal person seated in BiH | may be the operator of a payment system | it is a joint-stock company or a limited liability company
+4.2.tf | p | branch (podružnica), seated in BiH, of a legal person from another state | may be the operator of a payment system
+4.3 | p | OP | may also carry out other activities | unless the law governing those activities provides otherwise
+5.1 | o | OP | ensures the daily safe and stable functioning of the payment system
+%5.2 | o | OP | ensures {} | in proportion to the type, volume and complexity of the operations arising from the operating rules
++ a | that the payment system has an adequate, suitable, reliable and satisfactory information system for all functions under the operating rules, and a business continuity plan
++ b | an organisational structure with a well-defined, transparent and consistent hierarchy of powers and responsibilities, including the staffing structure
++ c | management of the risks to which the payment system is or might be exposed
++ d | an adequate process for storing, controlling and monitoring sensitive payment data and restricting access to them
++ e | the compliance of the payment system with internationally accepted principles for payment systems
+5.3 | p | CB | may prescribe other obligations for the operator
+5.4 | o | OP | informs participants without delay, immediately on learning of it, of a significant operational or security incident that affects or could affect their financial interests, and of all available measures they can take to mitigate its harmful consequences
+5.5 | o | OP | submits to the Central Bank data on participants and indirect participants and on every change of them
+6.1.ta | p | PSP | may be a participant in a payment system
+6.1.tb | p | OP | may be a participant in the payment system it operates
+6.1.tc | p | another payment system or its operator, from BiH or another state | may be a participant in a payment system
+6.1.td | p | other legal person (institution, central counterparty, settlement agent or clearing house) | may be a participant in a payment system | in accordance with the operating rules of the system
+6.2 | p | PART | may act as central counterparty, settlement agent or clearing house, or perform all or only some of these tasks | in accordance with the operating rules of the system
+6.3 | p | PART | may participate in a payment system indirectly or directly, through another participant | as printed: 'posredno ili neposredno, preko drugog učesnika'
+6.4 | o | PSP seated in BiH | informs the Central Bank as soon as possible of every payment system in which it participates, indirectly or directly, and of its operator | whether the system operates in the territory of BiH or of another state
+7.1 | c | CB | establishes payment systems in accordance with the Zakon o Centralnoj banci BiH | | | | Zakon o Centralnoj banci Bosne i Hercegovine
+7.2 | c | CB | is the owner, operator and settlement agent of the payment systems it establishes and adopts their operating rules
+8.1 | c | CB | issues the licence for the operation of a payment system (dozvola za rad platnog sistema) | except for the systems of st. 2 | | | čl. 8 st. 2
+%8.2 | d | CB | issues no licence for {} | exception from st. 1 | | | čl. 8 st. 1
++ a | a payment system that is part of a card payment scheme
++ b | a payment system that consists of a single payment service provider only
++ c | a payment system whose operator is the Central Bank under čl. 7
+8.3 | x | PS | beginning to operate before the licence is issued | the system needs a licence under st. 1
+8.4 | o | OP | informs the Central Bank of the start of operation of the payment system at least 30 days before it, and submits the name and seat of every participant | | notice_days_min=30
+8.5 | o | OP | informs the Central Bank of the intention to start operating the payment system at least 30 days before the start, and submits the operating rules and the name and seat of every participant | the system is part of a card payment scheme or consists of a single payment service provider (st. 2 tač. a and b) | notice_days_min=30 | | =čl. 8 st. 2 tač. a; čl. 8 st. 2 tač. b
+%9.1 | o | legal person seated in BiH that intends to manage a payment system | must meet the condition, for the licence, that {} | all conditions of st. 1 must be met
++ a | the holder of a qualifying holding in the operator is suitable, in particular of good repute and financial standing, in view of the need to ensure reliable and prudent management | | | čl. 10
++ b | the members of the operator's management board or its executive directors are of good repute and have appropriate knowledge and experience for managing a payment system; at an operator that also carries out other activities, there is a responsible person for managing the payment system with good repute and such knowledge and experience, while the members of the management board or executive directors are of good repute | | | čl. 10
++ c | the information system is adequate, suitable, reliable and satisfactory for all functions provided for by the operating rules
++ d | the operating rules contain all elements of čl. 11 and their application ensures adequate protection against systemic risk and other risks connected with the functioning of the system
++ e | the operator has an effective and reliable governance system: well-defined, transparent and consistent lines of authority and responsibility, an effective procedure for identifying, managing, monitoring and reporting risks, and internal controls covering at least risk control, internal audit and compliance, including appropriate administrative and accounting procedures, all adequate, proportionate, reliable and sufficient for the nature, volume and complexity of the system
++ f | it is capable of stable business with an adequate organisational, technical and staffing structure
++ g | the payment system meets all other conditions of čl. 17 st. 1 | reference as printed: čl. 17 st. 1 lists the enclosures of the application
++ h | there are no other reasons that endanger or could endanger the safe and stable operation of the payment system
+9.2 | o | CB | assesses the suitability of a qualifying holder and good repute under čl. 10 | PASS
+*10.1 | o | CB | in assessing the suitability of a qualifying holder takes into account its reputation (a), its financial standing, especially in relation to the type of business of the payment institution in which it has the qualifying holding (b), and the possibility of its influencing the lawfulness of the payment institution's operation (c) | PASS; as printed: 'institucija za platni promet', while čl. 9 concerns the operator of a payment system
+*10.2 | o | CB | in assessing good repute takes into account whether the person achieved successful results in its professional work (a); was finally convicted, is under investigation or is being prosecuted for criminal offences (b); is an associate of a person convicted of an offence prosecuted ex officio (c); or was finally convicted of misdemeanours under laws governing financial business, where that could call into question the lawfulness, safety or stability of payment services (d) | PASS
+11.1 | o | PS | operates according to its operating rules
+11.2 | d | RULES | govern the standardised procedures and common rules for processing, clearing and/or settling payment transactions between the participants
+%11.3 | o | RULES | must contain {}
++ a | the participants by type and a description of their role in the system
++ b | the conditions for participation and for its termination
++ c | the payment transactions cleared and/or settled in the system
++ d | the basic principles of clearing and/or settlement of payment transactions
++ e | the currency or currencies of the system
++ f | the manner and conditions of executing payment transactions, including their form and content
++ g | the procedures for informing participants of clearing and/or settlement
++ h | the manner of protecting data against misuse
++ i | the moment of acceptance and of irrevocability of a transfer order | | | čl. 30
+11.4 | x | OP | changing the operating rules without the prior consent of the Central Bank | PASS
+11.5 | o | OP | submits the request for consent to a change of the operating rules to the Central Bank at least two months before the change | except under st. 6 | notice_months_min=2
+11.6 | p | OP | submits the request for consent to a change of the operating rules at shorter notice | the change is needed for an urgent increase of the security of the system or for another justified reason
+11.7 | c | CB | decides on the operating rules in the licensing procedure
+12.1 | o | RULES | must be objective, non-discriminatory and proportionate where they govern access of payment service providers, and may not restrict access more than necessary to safeguard against specific risks such as settlement, operational and business risk and to protect the financial and operational stability of the system | the payment service provider is a legal person licensed by, or entered in a register of, the competent authority; not for systems of st. 3 | | | čl. 12 st. 3
+%12.2 | x | PS | imposing on payment service providers, payment service users or other payment systems {} | not for systems of st. 3 | | | čl. 12 st. 3
++ a | restrictive rules on effective participation in other payment systems
++ b | rules that discriminate between authorised or between registered payment service providers in their rights and obligations as participants
++ c | restrictions based on institutional status
+12.3 | d | PS | čl. 12 does not apply to payment systems consisting of a single payment service provider only or of payment service providers belonging to the same group
+12.4 | o | PART | gives another payment service provider, at its request, in an objective, proportionate and non-discriminatory manner, the same possibility of sending payment orders through the system | it has allowed a payment service provider that is not a participant to send payment orders through the system; not for systems of st. 3 | | | čl. 12 st. 3
+12.5 | o | PART | gives detailed reasons for every refusal of a request under st. 4
+%13.1 | o | PI | must continuously have established and documented {} | it wishes to participate or participates in a payment system with settlement finality
++ a | measures protecting the funds of payment service users
++ b | governance systems and internal control mechanisms for the payment and/or electronic money services it provides, including administrative, accounting and risk management procedures and rules on using information and communication technology services in line with the regulations on ICT risk management
++ c | a plan for the cessation of its business or of payment services, adapted to its size and business model, with a description of mitigation measures to ensure the execution of unexecuted payment transactions and the termination of existing contracts
+13.2.ta | o | PI | has, as protection measures: an investment policy ensuring that the chosen assets are liquid, safe and low-risk (1); the number and functions of persons with access to the safeguarding account (2); management and reconciliation procedures protecting users' funds from claims of its other creditors, especially in insolvency (3); the contract or draft contract with the bank (4); and its express declaration of compliance with the rules of the payment regulations on protecting users' funds (5) | it protects users' funds by holding them in a separate account with banks or investing them in safe, liquid and low-risk assets as determined by its competent authority; 'depending on the case'
+13.2.tb | o | PI | has established and documented: confirmation that the insurance policy or comparable guarantee was given by an entity outside its group (1); a detailed reconciliation procedure ensuring that the policy or guarantee is at all times sufficient for its duty to protect the funds (2); the duration and conditions of renewal of the cover (3); and a copy of the contract or draft contract of insurance or comparable guarantee (4) | it protects users' funds by an insurance policy of an insurance company or a comparable guarantee of an insurance company or bank
+*13.3 | d | PI | the governance systems and internal control mechanisms of st. 1 tač. b include: a mapping of identified risks with the procedures to assess and prevent them (a); the procedures for periodic and permanent controls with their frequency and staff (b); accounting procedures for records and reporting of financial information (c); the identity and CV of the persons responsible for internal control functions (d); the identity of every person performing an audit that is not statutory (e); the composition of the managing body and, if applicable, the supervisory body or board (f); the manner of supervising outsourced functions so that the quality of internal controls is not impaired (g); the manner of supervising branches in the internal controls (h); and group governance where the institution is a subsidiary of a regulated entity from another state (i)
+13.4 | o | PI | the measures of st. 2 tač. b must prove that the governance procedures, internal control mechanisms and procedures for using ICT services are proportionate, adequate, reliable and sufficient | as printed: 'stava (2) tačke b)', which concerns insurance policies and guarantees; the governance systems are in st. 1 tač. b
+13.5 | p | PI | may participate in a payment system to which the provisions on settlement finality apply only if it obtains a confirmation of the Central Bank that the conditions of st. 1, 2 and 3 are met and delivers it to the operator | it is licensed by the competent authority | | | čl. 13 st. 1; čl. 13 st. 2; čl. 13 st. 3
+13.6 | o | PI | encloses with the request for the confirmation a written self-assessment of meeting the conditions and the documentation proving each of them | only documentation not already submitted for licensing, reporting or supervision
+13.7 | o | CB | decides on the request for the confirmation within three months of the submission of a proper request | | deadline_months=3; deadline_from=submission of a proper request
+13.8 | o | CB | refuses the request for the confirmation by a decision (rješenje) | it establishes, from the submitted documents and information available to it, that the institution does not meet the conditions of st. 1 | | | čl. 13 st. 6
+13.9 | d | PI | st. 6 to 8 apply accordingly where an institution that is already a participant requests a confirmation that it still meets the conditions of st. 1, 2 and 3 | at the request of the operator or under the operating rules
+13.10 | d | CB | the confirmation has the nature of a certificate of facts on which a public body keeps no official records, within the meaning of the law on general administrative procedure
+14.1 | p | OP | may outsource operational or other activities connected with the operation of the payment system | | | Operater platnog sistema može...platnog sistema.
+14.1 | o | OP | requests the prior consent of the Central Bank for an intended outsourcing | before concluding the contract with the provider of outsourcing services | | O namjeravanoj eksternalizaciji...Centralne banke
+%14.2 | o | OP | ensures that an intended outsourcing {}
++ a | does not change the operator's relationship with and obligations to the participants
++ b | does not call into question the compliance of the system's operation with the operating rules and this decision
++ c | does not impair the possibility of supervision by the Central Bank
+14.3 | o | OP | is liable for damage caused by the provider of outsourcing services in connection with the outsourced activity
+14.4 | o | OP | ensures that the Central Bank can carry out direct supervision at the location or at the provider of outsourcing services, and has access to the documentation and data connected with the outsourcing that the provider holds
+15 | d | CB | in procedures before the Central Bank the Zakon o upravnom postupku BiH applies | unless this decision provides otherwise | | | Zakon o upravnom postupku Bosne i Hercegovine
+16 | o | legal person seated in BiH that intends to establish a payment system | submits an application to the Central Bank, which starts the licensing procedure
+%17.1 | o | APP | encloses with the application {}
++ a | its statute, deed of establishment or articles of association
++ b | the operating rules of čl. 11 st. 3
++ c | its financial statements for the last three business years | if applicable | | | financial_statements_years=3
++ d | a business plan with projected financial statements for the next three business years, showing the capacity for stable business with an adequate organisational, technical and staffing structure | | | | projection_years=3
++ e | a description of its governance system and internal control mechanisms, including administrative, accounting and risk management procedures, showing that they are proportionate, adequate, reliable and sufficient
++ f | a description of the procedures for monitoring, resolving and following up security incidents or participants' security-related complaints, including an incident reporting mechanism that takes account of the reporting duty of čl. 44
++ g | its assessment of the system's compliance with internationally accepted principles for payment systems
++ h | a description of the process for storing, controlling, monitoring and restricting access to sensitive payment data
++ i | a description of the business continuity procedures, including a clear identification of critical activities, effective contingency plans and a procedure for regularly testing and reviewing them
++ j | a security policy, a detailed risk assessment and a description of the security controls and risk management measures protecting the participants and the system, which must show how they ensure a high level of technical security and data protection, including the software and IT systems of the payment system or of those to whom activities are outsourced
++ k | a description of the information system proving that it is adequate, suitable, reliable and satisfactory for all functions provided for by the operating rules
++ l | a description of its organisational, technical and staffing structure, where needed of its contractual relationship with those to whom it outsources activities, of its participation in a domestic or international payment system and of the links with other payment systems
++ m | the identity of direct and indirect qualifying holders in the applicant, the amount of their holdings and evidence of their suitability
++ n | the identity of every member of its management board, or every executive director where it has a board of directors, with evidence of good repute and appropriate knowledge and experience in managing a payment system
++ o | the identity of the persons responsible for managing the payment system with evidence of their good repute, knowledge and experience, and of every member of the management board or executive director with evidence of good repute | the applicant also carries out other activities; if applicable
++ p | data on whether the persons of tač. m, n and o were finally convicted of criminal offences prosecuted ex officio or of misdemeanours and, if so, of which and when the judgment became final | | | =čl. 17 st. 1 tač. m; čl. 17 st. 1 tač. n; čl. 17 st. 1 tač. o
++ r | the name of its authorised auditor or audit firm | if the applicant uses one
++ s | a list of persons closely linked with it under the entity laws on banks | | | entity laws on banks
++ t | the names and seats of the participants known to it when applying
+17.2 | d | APP | the data of st. 1 tač. p are data from the criminal or misdemeanour records of the competent authority
+17.3 | o | APP | also submits information and documentation the Central Bank requests during the procedure for clarification it finds necessary for deciding on the licence
+17.4 | o | APP | informs the Central Bank without delay, during the procedure, of all changes to the information and documentation submitted | | | | čl. 17 st. 3
+17.5 | o | APP | encloses evidence that it has paid the Central Bank the fee for processing the application | | | | čl. 25
+18.1 | o | CB | requests a supplement to the application, within the period stated in the request | it considers that not all necessary documentation or information was submitted
+18.2 | d | CB | the period for the decision on a complete application starts to run with the submission of a proper supplement | | | | čl. 19 st. 3
+%19.1 | c | GOV | decides on the application and may adopt {}
++ a | a decision (rješenje) issuing the licence for the operation of the payment system
++ b | a decision (rješenje) refusing the application
+19.2 | d | CB | the decision issuing the licence may be revoked (ukinuto) or annulled (poništeno) in accordance with čl. 22 and 23
+19.3 | o | CB | delivers the decisions of st. 1 to the applicant within three months of the submission of a complete application | PASS | deadline_months=3; deadline_from=submission of a complete application
+19.4 | o | CB | publishes the decision issuing, revoking or annulling the licence in Službeni glasnik BiH, the official gazettes of the entities and Brčko District and on its website | PASS
+20.1 | o | GOV | issues the licence for the operation of the payment system | it finds, from the application, the information of čl. 17 and information available to it, that all conditions of čl. 9 are met
+20.2 | p | CB | may, before deciding on the licence, request the opinion of other competent authorities on circumstances important for the decision
+20.3 | o | AUTH | submit to the Central Bank at its request the data sought for the licensing procedure
+21 | o | GOV | refuses the application for the licence by a decision (rješenje) | it finds that not all conditions of čl. 9 are met
+%22.1 | o | CB | revokes the decision issuing the licence if {}
++ a | the payment system does not start to operate within 12 months of the adoption of that decision | | | | deadline_months=12; deadline_from=adoption of the decision issuing the licence
++ b | the operator notifies the Central Bank in writing that the payment system ceases to operate
++ c | the payment system stops operating for more than six months without interruption | | | | inactivity_months_over=6
++ d | the operator obtained the licence on the basis of untrue or incorrect documentation or data important for managing the payment system
+%22.2 | p | CB | may revoke the decision issuing the licence if {}
++ a | the continued operation of the system could endanger the stability of payment transactions
++ b | the conditions on which the licence was issued are no longer met
++ c | the operator in any way prevents the supervision of the operation of the system
++ d | the operator does not carry out supervisory measures ordered by the Central Bank
+22.3 | o | CB | delivers the decision revoking the licence to the operator without delay
+%23 | d | PS | the decision issuing the licence ceases to be valid {}
++ a | on the day the licence is withdrawn
++ b | by the voluntary cessation of the operator's business
++ c | on the day of the decision on the liquidation of the operator
++ d | on the day of the decision opening bankruptcy proceedings against the operator
++ e | on the day the operator is deleted from the court register, in the case of changes of status
++ f | on the day the decision revoking the licence becomes enforceable or the day set in it, depending on the case | | | čl. 22
+24.1 | o | CB | decisions adopted under this decision must be in writing and reasoned
+24.2 | x | ANY | filing an appeal (žalba) against a decision of the Central Bank under st. 1 (it is not admissible) | | | Protiv rješenja iz stava (1) ovog člana žalba nije dopuštena
+24.2 | p | ANY | may bring an administrative dispute (upravni spor) against a decision of the Central Bank under st. 1 | | | Protiv rješenja...upravni spor
+25 | o | GB | prescribes by a separate decision the fee for processing the application for a payment system licence
+26 | d | CBE | employees of the Central Bank and persons authorised by it are not liable for damage arising in the performance of duties under this decision and rules based on it | unless it is proved that they did or omitted an act intentionally or by gross negligence
+27.1 | o | CB; authorities in BiH (organi); OP; PART | keep secret all data learned in exercising their powers or tasks under this decision and may not disclose them to others | except under st. 2 and, for data received under st. 2, čl. 27 st. 4 | | | čl. 27 st. 2
+%27.2 | d | ANY | it is no breach of secrecy to {} | exception from st. 1 | | | čl. 27 st. 1
++ a | give data in aggregate form from which personal or business data cannot be established
++ b | give data in the cases and manner provided for by this decision
++ c | deliver data for criminal proceedings or the procedure preceding them | requested or ordered in writing by the competent court or another authority competent for investigative acts
++ d | exchange data in accordance with other laws
++ e | exchange data in accordance with international law or an international agreement by which BiH undertook to exchange data
+27.3 | o | natural persons who work or worked in the authorities or legal persons of st. 1; auditors and experts acting on their order | keep the data secret
+27.4 | o | recipients of data under st. 2 (legal persons, authorities and their employees) | use the data exclusively for the purpose for which they were given and may not disclose or make them available to third parties | except in cases prescribed by law
+28 | d | PS | settlement finality arises when the accounts of the participants have been debited and credited so that it can no longer be revoked, set off or annulled
+29 | d | PART | a transfer order (nalog za prenos) is any instruction of a participant to place a certain amount of funds at the disposal of a recipient by an entry in the accounts of banks, the Central Bank or a settlement agent, or any instruction that results in the assumption or discharge of a payment obligation under the operating rules
+30.1 | o | RULES | govern the moment at which a transfer order, issued by a participant or through a third party, is considered accepted in the system
+30.2 | d | PART; third party | the moment of irrevocability is the moment, set by the operating rules, from which neither a participant nor a third party can revoke a transfer order
+30.3 | o | RULES of an interoperable payment system | must be aligned as far as possible with the operating rules of all other interoperable systems as regards the moment of acceptance and the moment of irrevocability | | | Pravila rada platnog sistema koji...interoperabilnih platnih sistema.
+30.3 | d | RULES of an interoperable payment system | the moment of acceptance and of irrevocability under a system's rules is not affected by the rules of the other interoperable systems | unless expressly provided for by the rules of all the mutually interoperable systems | | Na trenutak prihvata...platnih sistema.
+31.1 | d | COURT | the moment of opening insolvency proceedings against a participant is the moment (date, hour and minute) of the adoption of the relevant decision of the court or other competent authority of BiH
+31.2 | d | PART | the opening of insolvency proceedings against a participant has no retroactive effect on its rights and obligations arising from or connected with its participation before the moment of opening, nor on those of a participant in an interoperable system or of its operator that is not a participant
+32.1 | d | PART | transfer orders and netting are valid and binding on third parties when insolvency proceedings are opened against a participant of the system or of another interoperable system, or against an operator of an interoperable system that is not a participant | the transfer orders were accepted in the system under its operating rules before the moment of opening
+32.2 | d | OP | transfer orders accepted after the moment of opening insolvency proceedings and carried out within the business day on which they were opened are valid and binding on third parties only if the operator can prove that, when the orders became irrevocable, it neither knew nor should have known of the opening | exception from st. 1
+32.3 | d | ANY | the nullity or voidability of transactions and contracts concluded before the moment of opening insolvency proceedings does not invalidate the netting carried out
+32.4 | p | OP | the funds available on the settlement account of the participant may be used to meet its obligations in the system or another interoperable system on the business day on which the proceedings are opened | PASS; insolvency proceedings are opened against a participant or the operator of another interoperable system | | U slučaju otvaranja postupka zbog insolventnosti nad učesnikom ili...postupak otvoren.
+32.4 | p | OP | the participant may be granted credit within the system, on the business day on which the proceedings are opened, on the basis of available collateral, to meet its obligations in the system or an interoperable system | PASS; insolvency proceedings are opened against the participant | | U slučaju otvaranja postupka zbog insolventnosti nad učesnikom dopušteno...platnom sistemu.
+33.1 | o | COURT | informs the Central Bank without delay of the opening of insolvency proceedings against a participant
+33.2 | o | CB | forwards the notice of st. 1 without delay to the operator of the payment system whose participant it concerns
+33.3 | o | CB | forwards without delay to the operator concerned a notice of the opening of insolvency proceedings received from the competent authority of another state
+34 | d | PART | the law of the state governing the payment system applies to the rights and obligations arising from or connected with participation in it | insolvency proceedings under domestic law are opened against a participant of a system governed by the law of another state
+35 | d | PART; OP | the opening of insolvency proceedings against a participant, a participant in an interoperable system, its operator that is not a participant or another collateral provider does not affect the right of other participants or the operator to satisfy themselves from the collateral given in connection with participation in the system or the interoperable system
+36 | d | PART; OP | the law of the state in which the register, account or central depository is located applies to the rights of participants, operators and persons acting for their account in financial instruments given as collateral | their rights are lawfully entered in a register, on an account or in a central depository
+37.1 | o | CB | keeps records of the payment systems in BiH and publishes them on its website
+*37.2 | o | CB | the records of payment systems must contain the name of the system (a), the name and seat of the operator (b) and a list of participants (c)
+37.3 | o | CB | payment systems that need no licence of the Central Bank are also entered in the register | PASS | | | čl. 8 st. 2
+37.4 | p | CB | may regulate the scope and content of the records in more detail
+38.1 | c | CB | supervises (nadzor) the payment systems it has licensed and those it has established
+38.2 | d | CB | supervision is checking whether a payment system operates in accordance with this decision, functions safely and stably and ensures access as prescribed by čl. 12
+38.3 | p | CB | may adopt principles, recommendations and guidelines for the operation of payment systems, for the purpose of supervision
+38.4 | c | CB | supervises the operator in the part of its business that concerns managing the payment system
+39.1 | c | CB | supervises the operation of the payment system and its operator in the manner prescribed by this decision
+%39.2 | c | CB | supervises the operator by {}
++ a | off-site supervision: collecting and analysing the reports operators must submit, analysing information from other competent authorities in BiH and abroad, and following business results | as printed: 'off side nadzor'
++ b | on-site supervision: direct supervision of the business of the operator, its branches and the provider of outsourcing services
++ c | ordering supervisory measures
+39.3 | o | CB | in setting the methodology, frequency and intensity of supervision is guided by the volume and complexity of the payment systems in relation to the types of participants, the payment transactions cleared/settled and the riskiness of the systems, with particular regard to systemic risk
+39.4 | c | INSP | authorised employees of the Central Bank, or another professionally qualified person with a special authorisation of the Central Bank, carry out the supervision of st. 2 tač. a and b | | | | čl. 39 st. 2 tač. a; čl. 39 st. 2 tač. b
+40.1 | o | CB | delivers to the operator, at least eight days before direct supervision begins, a notice stating its subject and what the operator must prepare for the authorised persons | except under st. 2 | notice_days_min=8 | | čl. 40 st. 2
+40.2 | p | INSP | may deliver the notice of direct supervision no later than the eve of its beginning | exception from st. 1; the provision names no condition for it
+40.3 | o | OP | enables the authorised persons to carry out direct supervision and ensures appropriate conditions for its undisturbed conduct | | | Operater platnog sistema obavezan je...a naročito:
+%40.3 | o | OP | {}
++ a | enables the authorised person to carry out direct supervision at its seat and at other places where it performs tasks connected with managing the payment system | at the request of the authorised person
++ b | hands over computer printouts, copies of business books, business documentation and administrative or business records, in paper or electronic form | at the request of the authorised person
++ c | ensures the authorised person standard access (interface) to the payment system and management of its database, for computer-assisted supervision
+40.4 | c | INSP | carries out direct supervision during the working hours of the operator and branch and, exceptionally, outside them | outside working hours: if necessary because of the volume and nature of the supervision
+41.1 | o | CB | draws up a record (zapisnik) after supervision of the operator | PASS; except under st. 2 | | | čl. 41 st. 2
+41.2 | d | CB | no record is drawn up | the supervision is carried out under čl. 39 st. 2 tač. a and no illegality or deficiency requiring supervisory measures was found
+42 | p | CB | may by a decision (rješenje) order the operator supervisory measures for timely action to improve the safety and stability of the payment system and to remove established illegalities
+%43.1 | p | CB | may by a decision (rješenje) order the operator supervisory measures if, in carrying out supervision, it establishes {}
++ a | that the operator, by its acts or omissions, acted contrary to a law or other regulation
++ b | weaknesses or deficiencies in the operator's work that do not amount to a breach of regulations
++ c | that the operator needs to take actions and procedures to improve its business
+43.2 | o | CB | sets in the decision the period within which the operator must carry out the ordered measures
+43.3 | p | OP | may request, with reasons, an extension of the period at least 15 days before it expires | | notice_days_min=15 | Operater može...produženje roka | čl. 43 st. 2
+43.3 | o | CB | decides on the request for an extension no later than the expiry of the period set by the decision | | | Operater može...utvrđenog rješenjem
+%44.1 | o | OP | informs the Central Bank without delay {}
++ a | of all facts entered in the court register, every application for entry of data and every entry of a change made
++ b | of every announced or completed change of a qualifying holder | the management board or executive director knew or should have known of it
++ c | of every planned change of a member of the management board or executive director or, where it also carries out other activities, of all changes of the persons responsible for managing the payment system
++ d | of every change of data on participants and of data on new participants joining or existing ones ending their participation
++ e | of every significant operational or security incident
++ f | of the intention to stop managing the payment system and of circumstances for revoking the licence under čl. 22 or for its ceasing to be valid under čl. 23
++ g | of all other changes connected with the conditions for the operation of the system under this decision and/or changing the facts on which the licence was issued
+44.2 | o | OP | submits data on the payment transactions executed through the system | at the request of the Central Bank
+44.3 | o | OP | submits reports, information and data on all matters connected with supervision or other tasks of the Central Bank, including an assessment of the system's compliance with internationally accepted principles for payment systems | at the request of the Central Bank
+45.1 | p | CB | may, in the decision ordering supervisory measures, order the operator to report on their execution within a set period
+45.2 | o | OP | reports to the Central Bank on the execution of the measures within the set period and encloses evidence
+45.3 | p | CB | may order a new supervisory measure | it establishes that the ordered measures were not carried out, or not in the time and manner ordered
+%46.1 | p | CB | may by supervisory measures {}
++ a | temporarily prohibit the management of the payment system
++ b | order that the conditions on which the operator obtained the licence be met
++ c | order an act, omission or toleration to improve the safety and stability of the operator's business and remove established illegalities and irregularities
+46.2 | p | CB | may order the establishment of a separate company for managing the payment system | the operator carries out several activities not closely connected with payment services and payment systems, which impair or could impair its financial stability or hinder supervision
+47.1 | c | CB | cooperates in supervision with other competent authorities in BiH and with the competent authorities of other states
+47.2 | o | AUTH | submit the necessary data or information to the Central Bank at its request
+48 | p | GOV | may adopt a regulation governing particular provisions of this decision in detail
+49.1 | o | CB | aligns all its regulations on payment systems and their supervision with this decision within six months of the start of its application | PASS; čl. 50 names no day of application apart from the entry into force | deadline_months=6; deadline_from=start of application of the decision
+49.2 | d | DEC | this decision applies where provisions of a regulation in force under st. 1 are contrary to it
+50.1 | d | DEC | enters into force on the eighth day after its publication in Službeni glasnik BiH | | deadline_days=8; deadline_from=publication in Službeni glasnik BiH
+50.2 | o | CB | the decision is also published in Službene novine FBiH, Službeni glasnik RS and Službeni glasnik Brčko distrikta BiH | PASS
+@ odluka-o-uspostavljanju-instant-platnog-sistema-bosne-i-hercegovine
+1.1 | d | IPS | is established as a systemically important payment system (sistemski bitan platni sistem) managed by the Central Bank
+2 | c | CB | is the owner and operator of IPS and ensures its functioning
+3 | d | IPS | is intended for the execution and settlement of instant credit transfers in accordance with its operating rules
+4 | c | CB | governs by a separate decision, the operating rules of IPS BiH, the manner of operation, the conditions and criteria for participation, the rights and obligations of participants, settlement procedures, risk/incident management, business continuity, protection measures and other matters important for safety and functioning | | | | Odluka o pravilima rada sistema instant plaćanja Centralne banke Bosne i Hercegovine
+5.1 | d | DEC | enters into force on the day after its publication in Službeni glasnik BiH | | deadline_days=1; deadline_from=publication in Službeni glasnik BiH
+5.2 | o | CB | the decision is published in Službeni glasnik RS, Službene novine FBiH and Službeni glasnik Brčko distrikta BiH | PASS
+@ odluka-o-pravilima-rada-sistema-instant-placanja-centralne-banke-bosne-i-hercegovine
+1 | d | DEC | governs the organisation and operation of IPS BiH, its participants and the conditions of participation, the rights, obligations and responsibilities of participants and the Central Bank, the rules on receiving and executing instant payment orders, settlement and its finality, liquidity management and other matters important for the functioning of the system
+2.1 | d | IPS | ensures the safe, reliable and efficient settlement of instant payment orders
+2.2 | d | DEC | sets the rules and standards for using IPS BiH so as to ensure its safety, stability, protection and reliability
+2.3 | d | IP | the operating rules apply to all participants of IPS BiH
+3.ta | d | IPS | IPS is the abbreviation of the English name of the instant payment system
+3.tb | d | ANY | an instant payment order is an order to execute an instant credit transfer, which can be executed 24 hours a day on every calendar day of the year | | hours_per_day=24
+3.tc | d | ANY | the SCT Inst scheme (SEPA Instant Credit Transfer) is a set of rules, standards and procedures for instant credit transfers that makes funds available to the beneficiary in real time, 24 hours a day, 7 days a week, under the rules of the European Payments Council | | hours_per_day=24; days_per_week=7
+3.td | d | DIR | CMB (credit memorandum balance) is a type of account a direct participant provides for an indirect participant with its own set of limits
+3.te | d | ANY | IBAN is the unique international identification of an account
+3.tf | d | ANY | ESMIG (European single market infrastructure gateway) is an access point enabling financial institutions to connect securely to the payment systems of the Eurosystem
+3.tg | d | IP | a settlement account in IPS BiH is a dedicated account in IPS BiH for settling instant payment transactions
+3.th | d | ANY | BIC is a unique code of eight or eleven characters assigned by SWIFT, used to identify a particular bank in executing transactions
+4.1.ta | p | CB | may be a participant in IPS BiH
+4.1.tb | p | B | may be a participant in IPS BiH
+4.1.tc | p | other payment service provider (ostali pružaoci platnih usluga) | may be a participant in IPS BiH
+4.2 | d | DIR | the direct participants in IPS BiH are the Central Bank and banks
+4.3 | d | IND | the indirect participants in IPS BiH are all other payment service providers
+%5.1 | o | DIR | must, to join IPS BiH, {} | all conditions of st. 1 must be met cumulatively
++ a | have an established connection to ESMIG
++ b | have an authorisation to perform payment operations
++ c | have a reserve account open with the Central Bank
++ d | be successfully tested for working in IPS BiH according to the test scenarios of the Central Bank
++ e | have a settlement account open in IPS BiH
++ f | have signed the statement of acceptance of the operating rules given in Prilog 1 | | | Prilog 1
+5.2 | o | IND | must meet the conditions of st. 1 tač. a, b, d and f and have a contract with a bank that is a direct participant and provides liquidity for it | | | Indirektni učesnik...likvidnost | =čl. 5 st. 1 tač. a; čl. 5 st. 1 tač. b; čl. 5 st. 1 tač. d; čl. 5 st. 1 tač. f
+5.2 | o | DIR | informs the Central Bank of the contract with the indirect participant for which it provides liquidity | | | koja za njega...Centralnu banku
+5.3 | o | CB | adopts an act on the status of participant | the conditions of st. 1 and 2 are met; on the written request of the potential participant
+5.4 | o | IP | submits the information on authorised users of IPS BiH on the form in Prilog 2 | after the act on its status is adopted | | | Prilog 2
+6.1 | o | IP | must provide sufficient funds for executing transactions in IPS BiH | | | Učesnik IPS BiH mora...u IPS BiH.
+6.1 | d | IPS | all transactions sent by a participant are rejected | the participant's funds are insufficient to cover the transactions | | U slučaju nedovoljnog...odbijene
+6.2 | p | DIR | may create a credit memorandum balance (CMB) for the indirect participant it sponsors, which all transactions of that indirect participant then affect
+6.3 | o | DIR | must monitor its CMBs in order to prevent the suspension of work of the indirect participants it sponsors
+6.4 | o | DIR | funds its account (punjenje) through the organisational unit at which it holds its reserve account and defunds it (pražnjenje) on its own, in interaction with IPS BiH | | | Direktni učesnik u IPS BiH...sa IPS BiH.
+6.4 | p | IP | may defund its account also by a written request to the organisational unit at which it holds its reserve account | exceptionally, in case of technical difficulties in communication with IPS BiH | | Izuzetno, u slučaju...račun rezervi
+6.5 | o | DIR | arranges liquidity transfers (funding and defunding) during the working hours of the gross settlement system (BPRV), by a request to the organisational unit at which it holds its reserve account | | | | čl. 6 st. 4
+6.6 | p | CB | may charge fees for non-compliance because of disturbing the IPS BiH service | transactions were rejected because the direct participant did not manage its account properly
+7.1 | o | B | must be a participant of IPS BiH from 1 January 2027 | it executes at least one million transactions, cumulatively in BPRV and giro clearing, from 1 January 2026 to 30 June 2026 inclusive | transactions_min=1000000; participation_from=2027-01-01
+7.2 | o | B | must be a participant of IPS BiH from 1 July of the following year | it achieves over 500 thousand transactions, cumulatively in BPRV and giro clearing, in a calendar year | transactions_over=500000; deadline_date=07-01
+8.1 | c | CB | is the owner and operator of IPS BiH | as printed: 'IPS CBBiH'
+8.2 | d | IPS | operates 24 hours a day, seven days a week, 365 days a year, including weekends and holidays | | hours_per_day=24; days_per_week=7; days_per_year=365
+8.3 | o | CB | keeps a list of active participants, updates it in time and publishes it on its official website
+9.1 | o | CB | makes available to the participants an up-to-date version of the technical documentation necessary for the functioning of IPS BiH
+9.2 | p | CB | may take corrective measures against a participant that does not comply with the operating rules
+9.3 | c | CB | sets, changes, updates and publishes the tariff of fees for IPS BiH services, and calculates and collects them
+9.4 | c | CB | defines the parameters of IPS BiH listed in Prilog 3, which form part of the operating rules | | | | Prilog 3
+9.5 | o | CB | provides participants with operational support and incident management support
+10 | o | CB | ensures the safe and stable functioning of IPS BiH in accordance with these rules and internationally accepted standards for payment infrastructures
+11.1 | p | CB | may restrict the settlement of payment orders between participants and suspend the operation of IPS BiH for a longer or shorter time | if necessary to protect the interests of the Central Bank or the participants | | Centralna banka može...ili učesnika.
+11.1 | d | CB | is not considered liable for the stopping or restriction of the execution of payment orders in such situations | | | Izvršavanje platnih naloga...ograničavanje
+11.2 | d | CB | is not considered liable for the suspension or impeded execution of payment orders | it results from difficulties on the network
+11.3 | d | CB | is not considered liable and bears no consequences or damage for the non-execution, incorrect execution or late execution of a payment order | caused by a participant, a third party or an event that could not be foreseen or avoided
+12 | d | IPS | an instant payment is a payment transaction executed through IPS BiH in which the transfer of funds, the settlement between participants and the making available of the funds to the beneficiary are executed on a gross basis within a maximum time of 10 seconds for completing the transaction, the settlement being irrevocable and final | | deadline_seconds=10
+13.1 | o | IP | payment orders sent to IPS BiH are denominated in BAM | PASS
+13.2 | o | IP | the amount of a single transaction sent to IPS BiH is at most BAM 5,000.00 | PASS | amount_km_max=5000
+13.3 | o | IP | a mobile or electronic payment platform is the mandatory channel for initiating payments in IPS BiH | PASS
+13.4 | p | ANY | a QR code may be used to initiate a payment order in IPS BiH | PASS; in accordance with the specification published by the Central Bank
+14.1 | o | PAYER | must add to an instant payment transaction a time stamp that marks the start of the execution time cycle | | | Učesnik IPS BiH...vremena izvršenja.
+14.1 | d | PAYER | the time stamp marks the time of receipt, when the originator has given its authorisation for the instruction and the participant on the originator's side has received it | | | Vremenska oznaka označava...primio je instrukciju instant plaćanja
+14.2 | o | IP | must generate the time stamps of initiation and all other time stamps of transactions and events concerning IPS BiH using a reliable time source, such as the "NTP stratum 1 server" used by IPS BiH
+14.3 | o | IP | all payment messages must be processed from start to end within the maximum execution time under Prilog 3 | PASS | | | Prilog 3
+15.1.ta | d | PAYER | the maximum execution time is the period from the initiation of the payment to the moment by which the participant that initiated it must receive from IPS BiH a confirmation or a rejection message with the reason code | all payments except physically received payment orders and payments to the Central Bank | | | čl. 15 st. 2; čl. 15 st. 3
+15.1.tb | d | PAYEE | the maximum execution time is the period from the initiation of the payment to the moment by which the participant of the beneficiary must make the funds available to the payment's recipient | all payments except physically received payment orders and payments to the Central Bank | | | čl. 15 st. 2; čl. 15 st. 3
+15.2.ta | d | PAYER | the maximum execution time is the period from the creation of the payment order to the moment by which the participant that initiated the payment must receive from IPS a confirmation or a rejection message with the reason code | a physically received payment order
+15.2.tb | d | PAYEE | the maximum execution time is the period from the creation of the payment order to the moment by which the participant of the beneficiary must make the funds available to the payment's recipient | a physically received payment order
+15.3 | d | PAYER | the maximum execution time is the period from the initiation of the payment to the moment by which the participant that initiated it must receive from IPS BiH a confirmation or a rejection message with the reason code; the time limit for making the funds available does not apply | payments to the Central Bank
+15.4 | o | IP | the maximum execution time must stay the same regardless of the channel of initiation, the number of transactions received at a given moment or any other checks needed
+15.5 | d | IP | no time limit applies to the receipt of debit and credit notifications by the originator and the recipient | | | Budući da dostupnost...korisnika.
+15.5 | o | IP | must send the notification to its client immediately | | | Međutim, učesnik...klijentu
+15.6 | d | PAYER | the IPT1 timeout is the maximum time allowed from the time stamp of initiation to the moment IPS BiH receives the payment message from the participant on the originator's side, as set in Prilog 3 | | | | Prilog 3
+15.7 | d | PAYEE | the IPT2 timeout is the maximum time from the moment IPS BiH forwards the payment message to the participant on the beneficiary's side to the moment IPS BiH must receive that participant's answer, as set in Prilog 3 | | | | Prilog 3
+15.8 | o | IPS | rejects all transactions that exceed the time limits of st. 6 and 7
+15.9 | d | IP | the hard timeout is the maximum time a participant waits for an answer of IPS BiH, counted from the time stamp of initiation, as set in Prilog 3 | | | | Prilog 3
+15.10 | o | PAYER | releases the originator's funds and informs the originator | it receives no message from IPS BiH by the expiry of the hard timeout | | | čl. 15 st. 9
+16.1 | d | IPS | a payment is final when the settlement transaction has been successfully executed and recorded in IPS BiH; after settlement the transfer is irrevocable, unconditional and legally enforceable and is not subject to reversal because of insolvency or other proceedings affecting a participant
+16.2 | d | IPS | operationally, a payment order becomes final and irrevocable when IPS BiH, having validated the positive answer of the participant on the beneficiary's side, debits the settlement account of the participant on the originator's side and at the same time credits that of the participant on the beneficiary's side
+17.1 | o | CB | ensures that participants can generate and download reports in line with the technical documentation of IPS BiH
+17.2 | o | CB | cooperates with participants in resolving any unclear points about reports
+18.1 | o | CB | acts in accordance with data protection, risk management and security control measures, which include, but are not limited to, the relevant laws, regulations and related standards in BiH
+18.2 | o | CB | ensures the confidentiality, integrity and security of its data and information in accordance with the applicable laws, rules and regulations on data protection and risk management and related standards in BiH
+19.1 | o | CB | carries out appropriate procedures for archiving and keeping data in IPS BiH
+19.2 | o | CB | keeps confidential all information obtained through IPS BiH | except in the cases of tač. a to c | | Centralna banka čuva...osim ako:
+%19.2 | d | CB | the duty of confidentiality does not apply where {} | exception from the duty of st. 2
++ a | the information is already publicly available
++ b | the Central Bank knew the information before and did not obtain it under any duty of confidentiality
++ c | disclosure is required under the laws in BiH
+19.3 | o | CB | handles personal data in IPS BiH in accordance with the regulations in force on the protection of personal data
+20 | c | CB | manages, controls and supervises the operation of IPS BiH and oversees and controls the procedures of the participants
+21 | o | CB | takes, in extraordinary circumstances, all necessary measures to ensure the continuation of the reliable, correct and lawful operation of IPS BiH, within two hours at the latest | | deadline_hours=2
+22.1 | o | IP | submits information to the Central Bank on all incidents connected with IPS BiH
+22.2 | o | CB | cooperates with participants in resolving incidents connected with IPS BiH
+22.3 | p | CB | may require a participant to submit additional data, information, documents and other relevant records on an incident it reported
+22.4 | p | CB | may define the corrective measures and the maximum time for carrying them out, with which the participant must comply, in order to resolve an incident and its cause
+23 | d | IPS | supports all types of payment transactions in accordance with its technical documentation
+24 | o | IP | must enable the receipt and sending of instant payment orders
+25.1 | d | IP | an instant payment message provides a field for remittance information, which can carry unstructured data of up to 140 characters | | characters_max=140
+25.3 | o | PAYER | must forward the remittance information supplied by the originator in full and unchanged to the participant on the beneficiary's side
+25.4 | o | PAYEE | must deliver the received remittance information to the beneficiary in full and unchanged
+25.5 | o | IP | must carry out processing, including regular and exception flows, in accordance with these operating rules and the technical documentation of IPS BiH
+25.6 | x | IP | payments with future dates and times (they are not allowed) | PASS
+25.7 | o | IP | must generate in time the time stamps of initiation and all other time stamps for all transactions and events connected with IPS BiH, in accordance with the technical documentation
+25.8 | o | IP | must comply with the obligations on data sets and attributes under the technical documentation
+26.1 | o | IP | all participants are uniquely identified by BIC-11 | PASS
+26.2 | o | IP | the payment accounts of participants' clients are identified by IBAN | PASS
+27.1 | d | PAYER | a recall (opoziv) arises when the participant on the originator's side requests the cancellation of an instant payment transaction
+27.2 | o | IP | must generate a time stamp of initiation when it creates a recall message or a request for recall
+27.3 | p | INIT | may start a recall or a request for recall within the maximum number of days for a recall, that is, within 13 months | the provision names no event the period runs from | deadline_months=13
+27.4 | x | INIT | starting a new request for recall within the maximum number of days for the answer to a recall
+27.5 | o | REC | answers a request for recall within 15 working days | the provision names no event the period runs from | deadline_working_days=15
+28.1 | p | INIT | the participant on the originator's side may start a recall of an instant payment by requesting the cancellation of the transaction; only it may do so, in the name of the originator
+%28.2 | p | INIT | may start a recall in the case of {}
++ a | the sending of a duplicate
++ b | technical problems that led to an erroneous transaction
++ c | a fraudulently initiated instruction
+28.3 | p | INIT | may start a request for recall by the originator after the originator asks it for the return of the funds of a settled instant payment | for a reason other than the sending of a duplicate, technical problems that led to erroneous instant payments or a fraudulently initiated instruction | | | čl. 28 st. 2
+28.4 | p | INIT | may refuse the originator's request to start a recall or a request for recall | it was filed after the number of days for a recall, counted from the execution date of the original transaction | | | čl. 27 st. 3
+28.5 | o | INIT | must inform the originator that the returned amount may be equal to or lower than the original amount
+28.6 | x | INIT | sending a second recall or request for recall of a settled instant payment after the recipient of the recall gave a positive or negative answer
+28.7 | p | INIT | may send a request for a status update at the end of the period for the answer | it received no answer from the recipient of the recall
+28.8 | o | INIT | must comply with the obligations of these operating rules when receiving and processing a returned payment
+28.9 | d | INIT | agrees that the returned amount may differ from the original amount, because the recipient of the recall may decide to charge it a fee | | | | čl. 29 st. 3
+28.10 | o | INIT | must credit the originator's payment account with the amount of the positive answer to the recall
+29.1 | o | REC | must answer a request for recall within 15 working days | the provision names no event the period runs from | deadline_working_days=15
+29.2 | o | REC | returns the funds (returned payment pacs 004) | its answer is positive | | Odgovor na zahtjev...pacs 004).
+*29.2 | o | REC | states the reason, which may be: insufficient funds on the payment account (a), the account is closed (b), a legal reason, clearly explained in text (c), the beneficiary refused consent, if consent is needed (d), the beneficiary gave no answer in time (e), the original transaction was never received (f), its funds have already been returned (g) | its answer is negative | | U slučaju negativnog...već su vraćena
+29.3 | p | REC | may charge the initiator of the recall a fee only where the answer is positive
+30.1 | p | PAYER | may use the investigation procedure in exceptional situations connected with instant payments and a request for recall | it received no confirmation message after the waiting time under Prilog 3 expired | | | Prilog 3
+30.2 | o | IP | must generate a time stamp of initiation when it creates an investigation request message; the stamp marks the start of the execution time cycle of that request
+30.3 | d | IPS | imposes no processing time, sets no end-to-end time limit and makes no checks of the expiry of time limits | reads as part of čl. 30, on investigations
+31.1 | o | IP | must act in accordance with all applicable laws and regulations in BiH and the obligations on AML/CFT (SPN/FTA) and sanctions
+31.2 | o | IP | acts in accordance with applicable procedures and ensures that its internal systems are adequately protected against internal and external risks and security threats
+31.3 | o | IP | ensures the confidentiality, integrity and security of its data and information in accordance with the applicable laws, rules and regulations on data protection, risk management and security issued by the Central Bank or any other regulator in BiH
+31.4 | o | IP | reports to the Central Bank immediately and without delay all security incidents and all fraudulent or suspicious activities within IPS BiH or systems connected with it
+31.5 | o | IP | is responsible for the security and protection of data connected with IPS BiH, even if it entrusts connections or other services to external parties
+31.6 | o | IP | reviews the effect and applicability of its risk and security controls and/or mechanisms and makes the necessary improvements or upgrades to address changing risks and/or threats
+31.7 | o | IP | must ensure that payment orders exchanged through IPS BiH do not breach the laws on preventing money laundering, financing of terrorism or similar offences | | | Učesnik IPS BiH mora osigurati...krivičnim djelima.
+31.7 | o | IP | must report any departure from this to the Central Bank immediately | | | U slučaju bilo kakvog...Centralnoj banci
+31.8 | o | IP | ensures that access rights to IPS BiH are granted in line with the security principles of segregation of duties and least privilege | | | Učesnik IPS BiH dužan je...privilegija.
+31.8 | p | CB | may periodically review those access rights | | | Centralna banka može...prava pristupa
+31.9 | o | IP | must monitor and ensure that its network service provider for IPS BiH at all times provides an active connection to the IPS BiH platform and keeps its status as such provider
+32 | o | IP | establishes appropriate procedures for archiving and record keeping, including setting retention periods, and keeps data, information and records during them in accordance with the relevant regulations on data protection and archiving
+33.1 | o | IP | must be capable of processing instant payment instructions and transactions 24 hours a day on all calendar days of the year | except in periods of permitted interruption of which the Central Bank informs participants in time | hours_per_day=24
+33.2 | o | IP | the obligation of st. 1 also covers all business continuity measures the participant established, or that were established in its name, to ensure uninterrupted processing | | | | čl. 33 st. 1
+33.3 | o | IP | must inform the Central Bank at least two working days in advance of every planned unavailability that could or will affect IPS BiH, with all details of its effect and causes | shorter notice is allowed in exceptional circumstances | notice_working_days_min=2
+33.4 | o | IP | informs its clients immediately of every planned or unplanned unavailability
+33.5 | o | IP | must inform the Central Bank immediately of every unplanned unavailability that could or will affect IPS BiH
+33.6 | o | IP | informs its clients in advance of every planned and unplanned unavailability that may or will affect IPS BiH
+33.7 | o | DIR | informs its indirect participants and the Central Bank immediately of every planned unavailability | it sponsors an indirect participant; the planned maintenance affects services provided to its reachable parties
+33.8 | o | DIR | informs the indirect participant it sponsors and the Central Bank immediately of every unplanned unavailability
+34.1 | p | CB | may suspend or exclude a participant or take other appropriate measures to ensure the safe, efficient and effective operation of IPS BiH | it is established that the participant breached these operating rules
+34.2 | o | CB | informs the other participants in time of the suspension or exclusion of a participant
+34.3 | d | IND | can work in IPS BiH only through another direct participant | its direct participant is suspended or excluded
+35 | p | CB | may suspend a participant, preventing it from working in IPS BiH for a certain period | it establishes that the participant does not comply with the operating rules
+36.1 | o | CB | excludes a participant | it establishes that the participant continuously fails to comply with the operating rules
+36.2 | d | IP | an excluded participant has no right to a refund, in full or in part, of fees incurred and/or paid before the exclusion or after it
+36.3 | d | IP | exclusion is final and irrevocable, and an excluded participant must meet the conditions of čl. 5 to participate again
+37.1 | p | DIR; IND | may withdraw from IPS BiH at its own request | a bank that is a direct participant: only if it is not under the obligation of čl. 7
+37.2 | o | DIR; IND | files the request for withdrawal in writing, three months before the desired date of withdrawal | PASS | notice_months=3
+37.3 | o | DIR | informs its indirect participant when filing the request for withdrawal | it sponsors an indirect participant
+38.1 | o | CB | prevents a bank participating on the originator's side from sending payment orders | the bank fails to meet the reserve requirement in two consecutive periods; in accordance with the Central Bank's regulation on reserve accounts | consecutive_periods=2
+38.2 | o | B | must ensure the receipt of payment orders from other participants | it is prevented from sending orders under st. 1
+39 | c | CB | takes part in resolving disputes arising from participants' non-compliance with the operating rules by making recommendations to them, with the aim of an amicable solution satisfying all interested parties
+40 | p | CB | may establish services for verification of the payee, for alternative identification of participants' clients (alias database) and other similar services | to ensure the safe, reliable and efficient operation of IPS BiH and the settlement of instant payment orders
+41 | d | DEC | enters into force on the day after its publication in Službeni glasnik BiH | | deadline_days=1; deadline_from=publication in Službeni glasnik BiH | Ova odluka stupa...BiH"
+41 | o | CB | the decision is also published in Službene novine FBiH, Službeni glasnik RS and Službeni glasnik Brčko distrikta BiH | PASS | | a objavit će se...distrikta BiH"
+Prilog 1.9 | o | IP | declares in the signed form that it fully accepts the operating rules of IPS BiH | as printed, the form names the 'Odluka o operativnim pravilima za IPS BiH' | | | čl. 5 st. 1 tač. f
+Prilog 1.13 | o | IP | sends the completed statement by post to the Central Bank, Maršala Tita 25, Sarajevo
+Prilog 2.14 | o | IP | states in the form whether an authorised person is activated (new, or with changed authorisations) or deactivated (all authorisations) | | | | čl. 5 st. 4
+Prilog 2.23 | o | IP | sends the completed request by post to the Central Bank, Maršala Tita 25, Sarajevo
+Prilog 3.1 | d | IPS | SCT Inst time-stamp timeout: 7 seconds | | period_seconds=7 | | čl. 9 st. 4
+Prilog 3.2 | d | IPS | hard timeout: 10 seconds | | period_seconds=10 | | čl. 15 st. 9
+Prilog 3.3 | d | PAYER | offset on the originator's side: 1 second | | period_seconds=1
+Prilog 3.4 | d | PAYEE | offset on the recipient's side: 0 seconds | | period_seconds=0
+Prilog 3.5 | d | PAYER | IPT1 timeout: 6 seconds (SCT Inst time-stamp timeout minus the offset on the originator's side) | | period_seconds=6 | | čl. 15 st. 6
+Prilog 3.6 | d | PAYEE | IPT2 timeout: 7 seconds (SCT Inst time-stamp timeout plus the offset on the recipient's side) | | period_seconds=7 | | čl. 15 st. 7
+Prilog 3.7 | d | IPS | maximum execution time for instant payments: 5 seconds | | deadline_seconds=5 | | čl. 14 st. 3; čl. 15
+Prilog 3.8 | d | IPS | investigation offset for payment messages: 2 seconds | | period_seconds=2 | | čl. 30 st. 1
+Prilog 3.9 | d | IPS | investigation timeout: 9 seconds (SCT Inst time-stamp timeout plus the investigation offset) | | period_seconds=9 | | čl. 30 st. 1
+Prilog 3.10 | d | IPS | investigation offset for non-payment messages: 15 working days | | period_working_days=15 | | čl. 30 st. 1
+@ odluka-o-utvrdjivanju-operativnih-pravila-za-bruto-poravnanje-u-realnom-vremenu
+1.1 | d | DEC | sets the conditions under which the Central Bank and commercial banks enter and leave the real-time gross settlement system (BPRV), the conditions for excluding banks from it, its practice and working procedures, the procedures for settling banks' net clearing positions and those for settling participants in special cases
+1.2 | c | CB | prescribes the operating rules and the procedures for settling BPRV participants
+1.3 | o | CB | is responsible for publishing the operating rules of BPRV and all their amendments
+1.4 | o | B (member of BPRV) | aligns its procedures and legal rules concerning BPRV with these operating rules
+2.1 | c | CB | is responsible for the functioning of BPRV, by which it enables participants individual and immediate settlement by crediting and debiting settlement accounts at the Central Bank
+2.2 | d | RTGS | provides settlement between the participants themselves and settlement that participants perform for their customers
+2.3 | d | RP | the participants of BPRV are the Central Bank and banks that meet the conditions of this decision | | | | čl. 6a
+2.4 | o | RTGS | settles all payment orders, regardless of amount, sent by participating banks and the Central Bank, the giro clearing of the Central Bank and other legal persons acting as clearing agents (e.g. card operators) | PASS
+3.1 | c | CB | manages BPRV and keeps the settlement accounts of participants
+3.2 | c | CB | manages, controls and supervises the operation of the BPRV system and oversees the procedures of its participants
+3.4 | o | RP | all regulations of the Central Bank on the operation of BPRV are binding on all participants
+3.5 | o | CB | ensures that BPRV operates in accordance with the core principles for effective oversight of the banking system
+4 | o | CBE | treats as a business secret all knowledge and information held in daily work connected with BPRV | except in the cases of tač. a to c | | Sva saznanja...izuzev:
+%4 | d | CBE | the duty of secrecy does not apply {} | exception from the duty of čl. 4
++ a | where the information and data must be forwarded to institutions authorised under the law
++ b | where the employee holding the data is authorised to present them to the organs of the Central Bank
++ c | to the regular monthly reporting of commercial banks on the number and value of transactions
+5.1 | o | CB | provides a remote back-up BPRV system at the Main Bank of Republika Srpska of the Central Bank in Banja Luka, which enables BPRV to continue in extraordinary circumstances | | | Centralna banka obezbjeđuje...okolnostima.
+5.1 | p | CB | has the right to change the working hours of BPRV in order to complete the settlement safely and successfully | in case of difficulties with settling orders in BPRV | | U slučaju poteškoća...postupka poravnanja | čl. 16 st. 3
+5.2 | p | CB | may restrict the settlement of payment orders between participants and suspend the operation of BPRV for a longer or shorter time | if necessary to protect the interests of the Central Bank or the participants | | Centralna banka može...ili učesnika.
+5.2 | d | CB | is not considered liable for the stopping or restriction of the execution of payment orders in such situations | | | Izvršavanje platnih naloga...ograničavanje
+5.3 | d | CB | is not considered liable for the suspension or impeded execution of payment orders | it results from difficulties on the SWIFT network
+5.4 | d | CB | is not considered liable and bears no consequences or damage for the non-execution, incorrect execution or late execution of a payment order | caused by a participant, a third party or an event that could not be foreseen or avoided
+6.1 | o | RP | is responsible for providing cover on its settlement account | | | Svaki učesnik...za poravnanje.
+6.1 | d | RTGS | payment orders are settled if cover is provided on the settlement account; otherwise they are queued and executed by priority | | | Platni nalozi će biti...prema prioritetu. | čl. 13 st. 2
+6.1 | o | RP | cancels (stops) the order itself | it does not provide sufficient funds on its settlement account by the end of the day | | Ukoliko učesnik ne obezbijedi...(obustaviti) nalog
+6.1 | o | CB | cancels the order | the participant provided no sufficient funds by the end of the day and did not cancel the order itself | | Ukoliko učesnik ne obezbijedi...Centralna banka
+6.2 | o | RP | pays the costs of the Central Bank's services for participation in BPRV, under the regulation on its tariff of fees, by a debit of its reserve account
+6.3 | o | RP | is responsible for the accurate and proper acceptance of an authorised payment order received from another participant during the working hours of BPRV
+6.4 | o | RP | is responsible for its computer applications, their compatibility and connection with BPRV and their reliability, so as not to endanger BPRV, and for providing a remote back-up system | | | Svaki učesnik...rezervnog sistema.
+6.4 | o | RP (recipient) | checks the authenticity of a received payment order | | | Odgovornost učesnika primaoca...platnog naloga
+%6a | o | B | must, to join BPRV, {} | all conditions of čl. 6a must be met
++ a | provide the technical conditions for working in BPRV | | | čl. 7
++ b | be a member of SWIFT | | | čl. 8
++ c | have an authorisation to perform payment operations
++ d | have a reserve account open with the Central Bank
++ e | have a settlement account open in BPRV | | | čl. 6b
++ f | have signed the statement of acceptance of the operating rules for real-time gross settlement | | | čl. 23 st. 2
+6b.1.ta | o | B | must, for opening a settlement account in BPRV, meet the conditions of čl. 6a tač. a, b, c, d and f | all conditions of st. 1 must be met | | | =čl. 6a tač. a; čl. 6a tač. b; čl. 6a tač. c; čl. 6a tač. d; čl. 6a tač. f
+6b.1.tb | o | B | must, for opening a settlement account in BPRV, be successfully tested for participation according to the test scenarios set by the Central Bank | all conditions of st. 1 must be met | | | čl. 7a
+6b.1.tc | o | B | must, for opening a settlement account in BPRV, inform the Central Bank in writing of the date it starts to work in BPRV | all conditions of st. 1 must be met
+6b.2 | o | CB | opens the settlement account in BPRV and informs the bank of the date of work in BPRV | the conditions of st. 1 are met
+7.1 | o | RP | must have appropriate technical equipment, including a back-up system, and elaborated procedures for the safe and uninterrupted operation of the system
+7.2 | o | RP | informs the Central Bank immediately of technical difficulties on its equipment, removes the defects as soon as possible and ensures regular participation in BPRV
+%7a | o | RTGS | the BPRV system is tested {} | PASS
++ a | when a new participant joins BPRV
++ b | when a bank's BIC code changes
++ c | at the request of a participant
++ d | at the request of the Central Bank
+8.1 | o | RP | must have the status of a domestic participant in payment transactions in SWIFT and appropriate SWIFT access
+8.2 | o | RP | must exchange with all other participants control keys and other data BPRV uses to authenticate received messages
+9 | o | RP | provides the necessary number of employees trained and authorised to perform payment operations
+10 | p | RP | may withdraw from BPRV by a written request to the Central Bank
+11.1 | p | CB | may exclude a participant from BPRV temporarily or permanently | the participant does not meet the conditions of participation or breaches the rules, and the Central Bank finds that its further participation could affect the operation of the whole of BPRV
+11.2 | o | CB | excludes a participant from BPRV immediately | PASS; the participant cannot perform payment services because of measures of the authorised agency or supervisory body, or is otherwise prevented from performing them
+12.1 | o | RP | payment orders sent to BPRV are denominated in BAM | PASS
+12.2 | o | RP | payment orders sent to BPRV are in electronic form, completed in accordance with SWIFT standards and the regulations on domestic payment transactions | PASS
+12.3 | o | RP | uses the payment message types MT102, MT103, MT202 and MT205, and completes field 103 in the message header with the service code BAP | until the day of transition to the SWIFT MX format, set by the Governor under st. 4; the Central Bank's notice to banks names 2 November 2026 (meta.json notes) | | | čl. 12 st. 4
+12.4 | o | RP | uses the MX message format and the payment messages pacs.008 and pacs.009 | after the technical and operational preparation of all participants and alignment with ISO 20022, from the date set by the Governor; the Central Bank's notice to banks names 2 November 2026 (meta.json notes) | | Upotreba MX formata...standardom ISO 20022.
+12.4 | o | GOV | sets the exact date of transition to the MX format and informs all participants of it in writing at least 15 days before | | notice_days_min=15 | Guverner Centralne banke...prije istog
+13.1 | d | RTGS | payment orders are final and irrevocable once executed in BPRV
+13.2 | o | RTGS | payment orders are executed by the priority list and, where two or more have the same priority, those that arrived in BPRV earlier are executed first
+13.3 | d | RP | the participant itself sets the priority of payment orders, from 1 to 98; if it states none, priority 98 is presumed | | priority_min=1; priority_max=98
+13.4 | o | RP | monitors and checks the status of the payment orders it sent in BPRV
+14.1 | p | RP | may recall an order queued for execution | | | Učesnik ili Centralna banka...za izvršenje
+14.1 | p | CB | may recall, in the name of a participant, an order queued for execution | the participant fails to do so, or the Central Bank finds it necessary | | Učesnik ili Centralna banka...za izvršenje
+14.2 | p | CB | may recall a payment order in the name of the sending participant | payment transactions are held up for technical reasons and the participant cannot do so itself
+15.1 | o | RP (that received funds by a misdirected payment order) | returns the transferred funds | at the request of the Central Bank or the participant that misdirected the order; within the time of tač. a or b | | Na traženje...doznačena sredstva:
+15.1.ta | o | RP (that received funds by a misdirected payment order) | returns the funds by the end of the working hours | the funds were not booked to the account of the customer, the final beneficiary
+15.1.tb | o | RP (that received funds by a misdirected payment order) | returns the funds immediately after receiving them back from the customer to whose account they were booked | the funds were booked to a customer's account
+15.2 | o | RP (recipient) | contacts the sending participant and asks for the missing data, or returns the payment order to it as soon as possible and no later than the next working day | it cannot book the order because of insufficient or wrong data on it | deadline_working_days=1
+16.1 | d | RTGS | the working days of BPRV are all working days of the year from Monday to Friday
+16.2 | d | RTGS | the non-working days of BPRV are Saturdays, Sundays, 1 and 2 January, 1 and 2 May and, where applicable, other days set by the Governor in accordance with regulations and for justified reasons
+16.3 | d | RTGS | the working day of BPRV begins at 8.00 and ends at 16.00, and payment orders are received in that time | | opens_at=08:00; closes_at=16:00
+16.4 | o | CB | informs participants in the fastest and most suitable way | the working day of BPRV starts late for any reason or must be extended
+16.5 | p | GOV | may order that a day designated as non-working under st. 2 be a working day | exceptionally, when business needs require it | | U izuzetnim slučajevima...radni dan.
+16.5 | o | CB | informs all participants in writing at least eight days before the day designated for work | | notice_days_min=8 | Centralna banka će...za rad
+17.1 | o | RTGS | orders from clearing are settled through the settlement accounts of the clearing participants | PASS
+17.2 | o | ZP; AGENT; CB | act in accordance with the established rules
+17.3 | o | AGENT | informs the Central Bank after clearing of the participants' positions, net debits and net credits, by a clearing report in the electronic form set by the Central Bank
+17.4 | o | CB | checks on the basis of the clearing report whether the net debits can be executed in BPRV through the settlement accounts
+17.5 | o | CB | credits the settlement account of the net creditor immediately after debiting that of the net debtor, in accordance with the clearing report | | | Nakon što Centralna banka...izvještajem.
+17.5 | d | RTGS | the settlement of obligations and claims from clearing is final and irrevocable at the moment the settlement account of the net creditor is credited | | | Poravnanje obaveza...povjerioca.
+17.5 | o | CB | informs BPRV participants of the completion of the settlement of orders from clearing | | | Centralna banka će...iz kliringa
+18.1 | o | CB | settles net obligations from its giro clearing shown in the clearing report by directly debiting the settlement account of the net debtor | PASS
+18.2 | o | CB | the direct debit is executed on the basis of the clearing report, which the Central Bank sends to all clearing participants after the clearing
+18.3 | o | CB | executes the direct debit immediately | PASS; there are sufficient funds on the net debtor's settlement account | | Direktno zaduženje...dovoljno sredstava.
+18.3 | o | CB | executes payment orders from giro clearing with priority | several orders are queued for payment from the settlement account | | Ukoliko u redu...žirokliringa
+18.4 | o | CB | settles the obligations of all net debtors by directly debiting their settlement accounts in favour of the account of the Central Bank and, after all are settled, credits the individual accounts of the net creditors
+18.5 | o | CB | transfers funds in the amount of the net debit position from the reserve account to the settlement account of the participant; the position is settled immediately after the funds are provided | the net debtor has no sufficient funds on its settlement account at the time of the direct debit
+18.6 | d | RTGS | the settlement is not executed, and the operating rules for giro clearing apply | participants cannot provide the funds in any of the previous ways | | | Odluka o operativnim pravilima za žirokliring sistem čl. 16
+18.7 | d | RP (net debtor) | an objection to an obligation from the clearing cannot stop the direct debit of the settlement account | | | Prigovor od strane...za poravnanje.
+18.7 | p | RP | has the right to demand the return of the funds, only after the settlement is completed | an improper debit is established; a sentence of its own after st. 7, without a number | | Ukoliko se ustanovi...povrat sredstava
+19 | o | CB; RP | have prepared plans for extraordinary circumstances with procedures and measures for the continued reliable, correct and lawful operation of BPRV
+20 | o | CB | takes, in extraordinary circumstances, all necessary measures to ensure the continuation of the reliable, correct and lawful operation of BPRV, within two hours at the latest | | deadline_hours=2
+21 | o | CB; RP | ensure that the plans for extraordinary circumstances of čl. 19 can be carried out at a back-up location if needed
+22 | d | RP | failing to ensure the conditions for work at a back-up location, failing to adopt plans for extraordinary circumstances and failing to comply with the Central Bank's measures for such circumstances are a breach of the rules and procedures of BPRV | | | | čl. 11 st. 1; čl. 19; čl. 21
+23.1 | d | DEC | the operating rules 01-766/04 and the decision 01-763/04, both of 19 November 2004, and the decision 01-1403/08 of 9 October 2008 cease to be valid on the day these rules enter into force
+23.2 | o | RP | accepts the operating rules by a written statement, which, besides the authorisation to perform payment operations, is necessary for the status of participant | | | | čl. 6a tač. f
+23.3 | o | RP (with that status under the operating rules 01-766/04) | aligns its acts with these rules and gives the written statement of st. 2 by 30 June 2016, failing which it loses the status of participant | transitional | deadline_date=2016-06-30 | | čl. 23 st. 2
+24 | d | DEC | enters into force 15 days after its publication in Službeni glasnik BiH | | deadline_days=15; deadline_from=publication in Službeni glasnik BiH | Ova operativna pravila...BiH"
+24 | o | CB | the operating rules are also published in Službeni glasnik RS, Službene novine FBiH and Službeni glasnik Brčko distrikta BiH | PASS | | a objaviće se...distrikta BiH"
+@ odluka-o-operativnim-pravilima-za-zirokliring-sistem
+1.1 | d | DEC | sets the operating rules of the giro clearing system, its participants and their responsibility, the conditions for joining, the procedure of clearing and settling net positions and its operation in extraordinary circumstances
+1.2 | d | DEC | its aim is to prescribe uniform rules of work in giro clearing necessary for the smooth conduct of internal payment transactions
+2 | d | ZP | the participants in giro clearing are the Central Bank and banks that meet the conditions of this decision | | | | čl. 9
+3.1 | d | GIRO | operates on the principle of net settlement of orders of at most BAM 10,000.00 | | amount_km_max=10000
+3.2 | o | CB | net positions are calculated through the giro clearing centre (Central Office) and the branches at the Main Bank of Republika Srpska in Banja Luka, the Main Unit Sarajevo and the Main Unit Mostar | PASS
+3.3 | o | CB | net positions are calculated and settled in four daily cycles on a working day, at 9.30, 11.30, 13.30 and 15.30 | PASS | cycles_per_day=4; cycle_1_at=09:30; cycle_2_at=11:30; cycle_3_at=13:30; cycle_4_at=15:30
+3.4 | o | CB | the original orders are forwarded to the banks for final realisation after the final settlement of each daily cycle | PASS
+4.1 | d | GIRO | the working days of giro clearing are Monday to Friday
+4.2 | d | GIRO | the non-working days of giro clearing are Saturday, Sunday, 1 and 2 January, 1 and 2 May and other days set by the Governor in accordance with regulations and for justified reasons
+4.3 | c | GOV | adopts the decision on the work schedule and daily activities of giro clearing
+4.5 | p | GOV | may order that a day designated as non-working under st. 2 be a working day | exceptionally, when business needs require it | | U izuzetnim slučajevima...radni dan.
+4.5 | o | CB | informs all participants in writing at least eight days before the day designated for work | | notice_days_min=8 | Centralna banka će...za rad
+5.1 | o | ZP | needs, to participate, appropriate technical equipment and software whose specification the Central Bank sets | PASS
+5.2 | o | CB | sets the minimum configuration of equipment, provides the necessary software for communication in giro clearing, gives instructions and supplies the documentation on using the equipment and software
+5.3 | c | GOV | adopts the decision on minimum computer configurations and the back-up location for giro clearing
+5.4 | c | GOV | adopts other acts defining the operational work of giro clearing concerning technical equipment and software
+6.1 | o | ZP | provides a primary and a back-up location for the work of giro clearing
+6.2 | o | ZP | the back-up location is put into operation | PASS; the primary location cannot operate
+6.3 | d | CB | the primary location of the giro clearing centre is in Sarajevo and the back-up location at the Main Bank of Republika Srpska of the Central Bank in Banja Luka
+7.1 | c | CB | manages, controls and supervises the giro clearing system and oversees the procedures of its participants
+7.2 | o | CB | ensures that claims and debts arising from giro clearing are settled in accordance with the decision on the operating rules for BPRV | | | | Odluka o utvrđivanju operativnih pravila za bruto poravnanje u realnom vremenu
+7.3 | p | CB | may suspend or restrict the settlement of payment orders between participants and suspend giro clearing for a longer or shorter time | to protect the payment systems
+7.4 | p | CB | may change the working hours of giro clearing | problems in giro clearing and/or the settlement of payment orders in BPRV
+8.1 | d | CB | is not liable for interruptions of giro clearing | caused by problems in the telecommunications network, a participant, a third party, an event that could not be foreseen or avoided, or force majeure
+8.2 | d | CB | is not liable for the non-execution, incorrect execution or late execution of an order | caused by a participant, a third party or an event that could not be foreseen or avoided
+8.3 | d | CB | is not liable for damage arising in the situations of st. 1 and 2 and of čl. 7 st. 3 and 4 | | | | =čl. 8 st. 1; čl. 8 st. 2; čl. 7 st. 3; čl. 7 st. 4
+%9.1 | o | B | must, to join giro clearing, {} | all conditions of st. 1 must be met
++ a | have an authorisation to perform payment operations
++ b | have a reserve account open with the Central Bank
++ c | have a settlement account open in BPRV
++ d | have appropriate technical equipment and software at the primary and the back-up location
++ e | have signed the statement of acceptance of the operating rules for giro clearing | | | Obrazac 1
++ f | be successfully tested for giro clearing according to the test scenarios of the Central Bank
++ g | inform the Central Bank in writing of the date it starts to work in giro clearing
++ h | submit the data on the person authorised to perform payment operations on the form that is part of this decision | | | Obrazac 2
+9.2 | o | CB | informs the bank of the date of the start of its work in giro clearing and includes it in the system | the conditions of st. 1 are met
+%10 | o | GIRO | the giro clearing system is tested {} | PASS
++ a | when a new bank joins the system
++ b | at the request of a participant
++ c | at the request of the Central Bank
+11.1 | o | ZP | orders in giro clearing are denominated in BAM | PASS
+11.2 | o | ZP | orders are exchanged in messages that are compressed, signed and encrypted | PASS
+11.3 | o | ZP | the certificates set by the Central Bank are used for signing and encrypting messages | PASS
+11.4 | o | ZP | the messages used between participants comply with the ISO 20022 standard and the version of the Rulebook of the European Payments Council
+11.5 | c | CB | sets which version of the Rulebook of the European Payments Council is used as current and informs the banks
+12.1 | o | ZP | is responsible for the proper completion, routing and authenticity of orders in giro clearing
+12.2.ta | o | ZP | routes orders to the giro clearing centre | orders to banks whose reserve account is at a different organisational unit of the Central Bank from that of the sending bank
+12.2.tb | o | ZP | routes orders to the giro clearing branch: Sarajevo for banks with a reserve account at the Main Unit Sarajevo, Mostar at the Main Unit Mostar, Banja Luka at the Main Bank of Republika Srpska Banja Luka and the Pale branch | orders to banks whose reserve account is at the same organisational unit of the Central Bank as that of the sending bank
+12.2.tc | o | ZP | sends orders in favour of the Central Bank to the giro clearing centre
+12.3 | o | ZP | is responsible for the accurate and proper acceptance of an authorised order received from another participant during working hours
+13 | o | GIRO | every order is executed on the day it is received in giro clearing, in the settlement cycle by which it was delivered | PASS | deadline_days=0; deadline_from=receipt of the order in giro clearing
+14 | d | GIRO | payment orders of all participants are cleared by establishing the net position of each participant from all its claims and debts for each clearing cycle
+15.1 | o | CB | net positions of participants are settled through BPRV in accordance with the decision on its operating rules | PASS | | | Odluka o utvrđivanju operativnih pravila za bruto poravnanje u realnom vremenu
+15.2 | d | GIRO | settlement is final and irrevocable at the moment when the net positions of all participants have been executed on the settlement accounts in BPRV
+16.1 | o | CB | starts the procedure of recalling the settlement (opoziv poravnanja) | it establishes that net debts and claims cannot be executed because of insufficient funds on the settlement account in BPRV, and the funds cannot be provided under čl. 18 st. 5 of the decision on the operating rules for BPRV | | | =Odluka o utvrđivanju operativnih pravila za bruto poravnanje u realnom vremenu čl. 18 st. 5
+16.2 | o | CB | all orders of the participant without sufficient funds are rejected in the given cycle and the orders of the other participants are settled | PASS
+16.3 | d | ZP (without sufficient funds under st. 1) | is prevented from sending orders until the end of the working day but may receive orders from other participants
+16.4 | o | CB | informs, where needed, the competent institution that controls the work of the bank of the situation under čl. 16
+17.1 | o | GIRO | is carried out by email, by exchanging messages with the Central Bank exclusively in signed and encrypted form, in the centre and the branches | the regular network communication is interrupted
+17.2 | o | CB | processes bank messages sent by email during a clearing cycle in that cycle only if they were received at least 30 minutes before the settlement | PASS | minutes_before_settlement_min=30
+17.3 | o | ZP | files a request for work by email with the giro clearing centre and/or branch; such work is established after the request is accepted and a notice is sent to participants at their authorised email addresses (listed in Obrazac 4) | | | | Obrazac 4
+17.4 | o | ZP | informs the Central Bank by telephone or email of every order sent by email | | | O svakom poslanom nalogu...Centralnu banku
+17.4 | o | CB | confirms by email the receipt of the data to the participant's authorised person | | | koja emailom...osobi učesnika
+17.4 | o | ZP | contacts the responsible persons at the Central Bank | it receives no confirmation within 15 minutes | waiting_minutes=15 | Ako u roku...Centralnoj banci
+17.5 | o | CB | sends the settlement results to the participant by email | PASS; the regular network communication is interrupted when the results are sent | | U slučaju prekida...šalju emailom
+17.5 | o | ZP | confirms by email the receipt of the results | | | učesnik prijem podataka...emailom
+17.6 | d | GIRO | every established exchange of data by email is considered finished at the end of the working day
+17.7 | d | GIRO | work by email ends when the regular network communication is re-established
+18.1 | p | B | may withdraw from giro clearing by a written request to the Central Bank
+18.2 | o | CB | informs the other participants of a bank's withdrawal from giro clearing
+18.3 | o | B | all payments in favour or at the expense of the clients of the withdrawn bank are made in BPRV | PASS; the bank has withdrawn from giro clearing and continues to work in BPRV
+19.1 | p | CB | may temporarily or permanently exclude a participant that does not comply with the rules of giro clearing
+19.2 | o | CB | immediately excludes from giro clearing a bank whose authorisation to perform payment operations was withdrawn
+19.3 | o | CB | proceeds in accordance with st. 2 also in other cases of a prohibition of performing payment operations
+19.4 | o | CB | excludes the bank from giro clearing at the same time, on the same day as from BPRV | the bank withdraws or is excluded from BPRV
+20.1 | c | CB | charges a fee for services in giro clearing in accordance with its regulation on the tariff of fees
+20.2 | c | CB | collects the fee by debiting the banks' reserve accounts
+21.1 | o | ZP | must have a plan for extraordinary circumstances with measures and procedures necessary for the work and functioning of giro clearing
+21.2 | o | CB | takes, in extraordinary circumstances, all measures necessary to ensure the proper work and functioning of giro clearing, within two hours at the latest | | deadline_hours=2
+21.3 | o | ZP | ensures that the plan of st. 1 can be carried out at the back-up location
+21.4 | d | CB | the back-up location for a giro clearing branch is the giro clearing centre | | | Rezervna lokacija...žirokliring centar
+21.4 | o | ZP | routes orders to the giro clearing centre | a giro clearing branch does not function | | u slučaju nefunkcionisanja...žirokliring centar
+22 | o | ZP | aligns its rules and other acts with this decision
+23.1 | o | B | must sign the statement of acceptance of the operating rules of giro clearing before starting to work | | | | Obrazac 1
+23.2 | d | DEC | the statement of st. 1 is part of this decision
+24 | d | DEC | the Odluka o utvrđivanju operativnih pravila za žirokliring (31/16) and its amendment (9/17) cease to be valid on the day this decision starts to apply | | | | Odluka o utvrđivanju operativnih pravila za žirokliring (Službeni glasnik BiH 31/16); Odluka o izmjeni Odluke o utvrđivanju pravila za žirokliring (Službeni glasnik BiH 9/17)
+25.1 | d | DEC | enters into force on the day after its publication in Službeni glasnik BiH | | deadline_days=1; deadline_from=publication in Službeni glasnik BiH | Ova odluka stupa...BiH"
+25.1 | d | DEC | applies from 1 June 2019 | | applies_from=2019-06-01 | a primjenjuje se...godine
+25.2 | o | CB | the decision is published in Službeni glasnik BiH, Službeni glasnik RS, Službene novine FBiH and Službeni glasnik Brčko distrikta BiH | PASS
+Obrazac 1.8 | o | ZP | declares in the signed form that it fully accepts the operating rules for giro clearing | | | | =čl. 9 st. 1 tač. e; čl. 23 st. 1
+Obrazac 1.12 | o | ZP | sends the completed statement by post to the Central Bank, Maršala Tita 25, Sarajevo
+Obrazac 2.6 | o | ZP | marks in the form the giro clearing centre or branch for which access of its authorised person is requested | | | | čl. 9 st. 1 tač. h
+Obrazac 2.24 | o | ZP | sends the completed request by post to the Central Bank, Maršala Tita 25, Sarajevo
+Obrazac 3.6 | o | ZP | marks in the form the giro clearing centre or branch for which the deactivation of its authorised person is requested
+Obrazac 3.25 | o | ZP | sends the completed request by post to the Central Bank, Maršala Tita 25, Sarajevo
+@ odluka-o-kupovini-i-prodaji-efektivnog-stranog-novca-za-devizna-sredstva-komercijalnim-bankama
+1 | d | DEC | governs the purchase and sale of foreign cash in EUR and non-EUR currencies for foreign exchange funds in EUR, which the Central Bank conducts with commercial banks in BiH
+2.1 | c | CB | buys and sells foreign cash for foreign exchange funds on the basis of a bank's request, for the equivalent in foreign exchange funds
+2.2 | d | DEC | non-EUR currency means USD, CHF and GBP
+2.3 | o | CB | foreign cash in a non-EUR currency is bought and sold at the Central Bank's buying or selling rate for that currency on the date of the transaction | PASS
+2.4 | d | CB | a working day is a day on which both the Central Bank and the TARGET system work; the non-working days of the Central Bank are Saturday, Sunday, 1 and 2 January, 1 and 2 May and other days set by the Governor in accordance with regulations and for justified reasons, those of TARGET are defined by the rules of the Eurosystem
+3.1 | o | B | files the request with the organisational unit for banking in the main unit or branch of the Central Bank that keeps its reserve account
+3.2 | o | B; CB | the request is filed by the bank and confirmed by the organisational unit for banking through the software platform of the electronic interbank money market (EMTN) | PASS; except under st. 5 | | | čl. 3 st. 5
+3.3 | o | B | also files a request for the handing over/taking over of foreign cash in accordance with the regulation on handing over/taking over cash in the vaults of the Central Bank
+3.4 | o | B | files the request of st. 3 for EUR with the organisational unit for vault operations in the main unit or branch, and for a non-EUR currency with the Vault Department of the Central Office | PASS
+3.5 | o | B; CB | communicate with the organisational unit for banking by fax or email | communication through EMTN is impossible: the EMTN system is down or, in exceptional circumstances without such a failure, on the bank's reasoned written request
+3.6 | o | B | its authorised persons sign the contract note (zaključnica) on the purchase and sale of foreign cash | in the case of st. 5
+%4.1 | o | VAULT | {}, in accordance with the regulation on handing over/taking over cash in the vaults of the Central Bank | the Central Bank buys foreign cash for the equivalent in foreign exchange funds
++ a | takes over the foreign cash from the bank
++ b | creates the documents on the takeover
+4.2 | o | CB | creates a contract note on the purchase of foreign cash with a value date of two working days (T+2) and confirms the bank's request | after taking over the foreign cash and creating the documents of st. 1; except under st. 5 | value_date_working_days=2 | | čl. 4 st. 5
+4.3 | o | B | delivers the request of st. 2 to the organisational unit for banking at least one hour before the announced deposit | | notice_hours_min=1
+4.4 | p | CB | may refuse the request | it is delivered after the time limit of st. 3
+4.5 | p | CB | foreign cash may be bought with a value date shorter than two working days, that is, one working day (T+1) | PASS; exceptionally, at the bank's request and with the prior approval of the Central Bank | value_date_working_days=1
+4.6 | p | CB | may approve the request of st. 5 | depending on the current availability of foreign exchange reserves, the investment plan and earlier commitments
+4.7 | o | CB | realises the contract note on the purchase of foreign cash on the value date of the execution of the transaction abroad
+5.1 | o | CB | creates a contract note on the sale of foreign cash with a value date of up to two working days from the date of the request and confirms the bank's request | the Central Bank sells foreign cash for the equivalent in foreign exchange funds | value_date_working_days_max=2
+5.2 | o | B | delivers the request of st. 1 to the organisational unit for banking | | | Banka je dužna zahtjev...za bankarstvo
+5.2 | o | B | delivers a T+0 request no later than 12.00 | the request is T+0 | deadline_hour_of_day=12:00 | a ukoliko se radi...12.00 sati
+5.3 | p | CB | may refuse a T+0 request | it is delivered after 12.00 | deadline_hour_of_day=12:00
+5.4 | o | B | delivers to the organisational unit for banking, no later than 12.30, the SWIFT message MT202 (ACK) as evidence of the order/instruction to pay the foreign exchange funds to the Central Bank's account abroad | the request has the value date T+0 | deadline_hour_of_day=12:30
+5.5 | o | CB | hands over the foreign cash to the bank from the competent vault, in accordance with the regulation on handing over/taking over cash, and creates the documents on the handover | the payment to the foreign exchange account is confirmed
+5.6 | o | CB | the foreign cash is handed over on the next working day (T+1) and no later than T+2 | PASS; the request has the value date T+0 and the payment is not realised by the end of the working day for unforeseen reasons, or the competent vault cannot hand over the foreign cash on the same working day | deadline_working_days=1; deadline_working_days_max=2
+5.7 | o | CB | realises the contract note on the sale of foreign cash on the day the foreign cash is handed over to the bank
+6 | c | CB | calculates and collects a fee in accordance with its regulation on the tariff of fees
+7.1 | d | DEC | enters into force on the eighth day after its publication in Službeni glasnik BiH | | deadline_days=8; deadline_from=publication in Službeni glasnik BiH | Ova odluka stupa...BiH"
+7.1 | d | DEC | applies from 1 October 2018 | the changes of 22/21 apply from 1 May 2021 (meta.json notes) | applies_from=2018-10-01 | a primjenjuje se...godine
+7.2 | o | CB | the decision is published in Službene novine FBiH, Službeni glasnik RS and Službeni glasnik Brčko distrikta BiH | PASS
+@ odluka-o-kupovini-i-prodaji-konvertibilnih-maraka-komercijalnim-bankama
+1 | d | DEC | governs the purchase and sale of convertible marks (KM) which the Central Bank conducts with commercial banks in BiH
+2.1 | c | CB | buys and sells KM on the basis of a bank's request, for the equivalent in foreign exchange funds in EUR through an account abroad, or for foreign cash in EUR or a non-EUR currency through the vault of the Central Bank
+2.2 | d | DEC | non-EUR currency means USD, CHF and GBP
+2.3 | o | CB | KM are bought and sold for non-EUR currencies at the Central Bank's selling or buying rate for that currency on the date of the transaction | PASS
+2.4 | d | CB | a working day is a day on which both the Central Bank and the TARGET system work; the non-working days of the Central Bank are Saturday, Sunday, 1 and 2 January, 1 and 2 May and other days set by the Governor in accordance with regulations and for justified reasons, those of TARGET are defined by the rules of the Eurosystem
+3.1 | o | B | files the request for the purchase and sale of KM with the organisational unit for banking in the main unit or branch of the Central Bank that keeps its reserve account
+3.2 | o | B; CB | the request is filed by the bank and confirmed by the organisational unit for banking through the software platform of the electronic interbank money market (EMTN) | PASS; except under st. 5 | | | čl. 3 st. 5
+3.3 | o | B | also files a request for the handing over/taking over of foreign cash in accordance with the regulation on handing over/taking over cash in the vaults of the Central Bank | KM are bought or sold for foreign cash
+3.4 | o | B | files the request of st. 3 for a transaction in EUR with the organisational unit for vault operations in the main unit or branch, and for a non-EUR currency with the Vault Department of the Central Office
+3.5 | o | B; CB | communicate with the organisational unit for banking by fax or email | communication through EMTN is impossible: the EMTN system is down or, in exceptional circumstances without such a failure, on the bank's reasoned written request
+3.6 | o | B | its authorised persons sign the contract note (zaključnica) on the purchase and sale of KM | in the case of st. 5
+4.1 | o | CB | creates a contract note on the purchase of KM with a value date of two working days from the date of the request (T+2), blocks the funds on the bank's reserve account until realisation and confirms the bank's request | KM are bought for the equivalent in EUR foreign exchange funds to the bank's account abroad; except under st. 5 | value_date_working_days=2 | | čl. 4 st. 5
+4.2 | o | B | delivers the request of st. 1 to the organisational unit for banking no later than 13.30 | | deadline_hour_of_day=13:30
+4.3 | o | B | states in the request the reason for the delay | it delivers the request of st. 1 after 13.30 and no later than 14.30 | deadline_hour_of_day=14:30 | Ukoliko banka zahtjev...razlog kašnjenja
+4.3 | p | CB | may approve such a late request | depending on the current availability of foreign exchange reserves, the investment plan and earlier commitments; the request came after 13.30 and no later than 14.30 with the reason for the delay | deadline_hour_of_day=14:30 | Ukoliko banka zahtjev...takav zahtjev
+4.4 | o | CB | refuses the request | PASS; the request of st. 1 is delivered after 13.30, or that of st. 3 after 14.30 or without the reason for the delay | deadline_hour_of_day=13:30; deadline_hour_of_day_with_reason=14:30 | | čl. 4 st. 1; čl. 4 st. 3
+4.5 | p | CB | KM may be bought with a value date shorter than two working days, that is, the same working day (T+0) or one working day (T+1) | PASS; exceptionally, at the bank's request and with the prior approval of the Central Bank | value_date_working_days_min=0; value_date_working_days_max=1
+4.6 | p | CB | may approve the request of st. 5 | depending on the current availability of foreign exchange reserves, the investment plan and earlier commitments
+4.7 | o | B | delivers the request of st. 5 no later than 11.00 for the value date of the same working day (T+0) | the request is T+0 | deadline_hour_of_day=11:00 | Banka je dužna...radni dan (T+0)
+4.7 | o | B | delivers the request of st. 5 no later than 13.00 for the value date of one working day (T+1) | the request is T+1 | deadline_hour_of_day=13:00 | Banka je dužna...radni dan (T+1)
+4.8 | o | CB | refuses the request | PASS; a T+0 request is delivered after 11.00 or a T+1 request after 13.00 | deadline_hour_of_day_t0=11:00; deadline_hour_of_day_t1=13:00 | | čl. 4 st. 7
+4.9 | o | CB | creates a contract note on the purchase of KM and blocks the funds on the bank's reserve account until realisation | KM are bought by handing over foreign cash to the bank
+4.10 | o | CB | confirms the bank's request and hands over the foreign cash to the bank from the competent vault, in accordance with the regulation on handing over/taking over cash in its vaults | after creating the contract note on the purchase of KM
+4.11 | o | CB | realises the contract note on the purchase of KM on the value date of the execution of the transaction abroad or on the day the foreign cash is handed over to the bank
+4.12 | d | B | the realisation of the contract note on the purchase of KM debits the bank's reserve account
+5.1 | o | CB | creates a contract note on the sale of KM with a value date of up to two working days from the date of the request and confirms the bank's request | KM are sold for the equivalent in EUR foreign exchange funds paid to the Central Bank's account abroad | value_date_working_days_max=2
+5.2 | o | B | delivers the request of st. 1 to the organisational unit for banking | | | Banka je dužna zahtjev...za bankarstvo
+5.2 | o | B | delivers a T+0 request no later than 14.00 | the request is T+0 | deadline_hour_of_day=14:00 | a ukoliko se radi...14.00 sati
+5.3 | o | CB | refuses a T+0 request | PASS; it is delivered after 14.00 | deadline_hour_of_day=14:00 | | čl. 5 st. 2
+5.4 | o | CB | confirms a proper request of the bank | | | Centralna banka potvrđuje...zahtjev banke
+5.4 | o | B | delivers to the organisational unit for banking, no later than 14.30, the SWIFT message MT202 (ACK) as evidence of the order/instruction to pay the foreign exchange funds to the Central Bank's account abroad | | deadline_hour_of_day=14:30 | a banka najkasnije...u inostranstvu
+5.5 | o | CB | takes over the foreign cash from the bank in accordance with the regulation on handing over/taking over cash in its vaults, creates a contract note on the sale of KM and confirms the bank's request | KM are sold by taking over foreign cash
+5.6 | o | CB | realises the contract note on the sale of KM on the date on which the bank's payment to the foreign exchange account is confirmed or on the day the foreign cash is taken over | | | Centralna banka realizuje...stranog novca.
+5.6 | o | CB | realises the contract note on the next working day and informs the bank in time | the payment is not realised by 16.30 for unforeseen reasons; the funds are recorded on the statement of the Central Bank's account with the foreign bank or approved on DB-CI or DB-DI no later than 13.00 on the next working day | payment_hour_of_day=16:30; next_day_hour_of_day=13:00; deadline_working_days=1 | Ukoliko uplata...blagovremeno obaviještena
+5.7 | d | B | is considered to have withdrawn from the contracted sale of KM, of which it is informed in writing | the payment is not realised in accordance with st. 6 | | Ukoliko uplata...pisanim putem.
+5.7 | o | CB | returns the foreign exchange funds to the bank's account within a reasonable time, in accordance with the bank's instruction | the funds need to be returned | | Ukoliko je potrebno...na račun banke
+5.8 | d | B | the realisation of the contract note on the sale of KM credits the bank's reserve account
+6 | c | CB | calculates and collects a fee in accordance with its regulation on the tariff of fees
+7.1 | d | DEC | enters into force on the eighth day after its publication in Službeni glasnik BiH | | deadline_days=8; deadline_from=publication in Službeni glasnik BiH | Ova odluka stupa...BiH"
+7.1 | d | DEC | applies from 1 October 2018 | the changes of 22/21 apply from 1 May 2021 (meta.json notes) | applies_from=2018-10-01 | a primjenjuje se...godine
+7.2 | o | CB | the decision is published in Službene novine FBiH, Službeni glasnik RS and Službeni glasnik Brčko distrikta BiH | PASS
