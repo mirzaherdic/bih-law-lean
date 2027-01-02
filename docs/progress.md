@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3423 · Norms of eight RS Banking Agency acts on bank customers and the ombudsman (240 norms, every paragraph and item covered); the candidate search is MH-3426
 - 2027-01-02 · MH-3481 · Searched the three Kanton Sarajevo rulebooks on higher education (registers, accreditation, titles) with every technique: ten candidates, BIH-4104 to 4113; certify issues MH-3649, MH-3650
 - 2027-01-02 · MH-3496 · Extracted the norms of the Zapadnohercegovački kanton research law 7/98 (132) and its rulebooks on the register of research organisations 22/15 (51) and the classification of sciences 14/17 (65); leads documented; search filed as MH-3644.
 - 2027-01-02 · MH-3508 · Extracted 427 norms of the seven HNK bylaws on higher education, scholarships and the education inspectors' card, every paragraph and item read; check_norms.py takes forms such as 'Obrazac UVUR-1'; candidate search filed as MH-3647.

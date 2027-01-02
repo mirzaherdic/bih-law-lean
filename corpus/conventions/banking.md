@@ -64,6 +64,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   id, as the RS Zakon o srednjem obrazovanju does with čl. 173a; norms of the one without numbered paragraphs sit on `čl. N` with a
   condition naming it.
 
+- The RS Banking Agency's acts on bank customers and the ombudsman (MH-3423) keep the client under the act's own term: `client (klijent)`, `client (korisnik)`. They add `financial service provider (davalac usluge)`, `party to the mediation
+  (stranka u postupku posredovanja)` and `person heading the ombudsman (ombudsman)`, the person, beside `ombudsman for banking (Ombudsman za bankarski sistem)`, the unit. `provider_answer_days` is the time the provider had to answer
+  before the user may turn to the ombudsman. The services of a list annexed as a table (`Prilog 1 tač. 1` to `tač. 10`) are definitions; a day of every year is `deadline_date` `MM-DD`.
+
 - The Banking Agency's decision on exchange offices (MH-1877) adds the addressees `exchange dealer (mjenjač: bank or authorised exchange office)`, the decision's own term for both, and `authorised exchange office
   (ovlašteni mjenjač)` where the text names it alone. `notice_hours_min` is the notice a buyer gives. Items printed "1." or with dashes are further norms on the paragraph, or one norm listing them with a `coverage.jsonl` record.
 
