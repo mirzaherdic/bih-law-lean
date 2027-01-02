@@ -289,3 +289,10 @@ Acts: `canton-bosansko-podrinjski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zr
 - **Citing.** Social protection čl. 88 st. (2) numbers the rights '1.' to '11.'; st. (3) and čl. 89–93b cite them as items a) to k), as the gazette prints them (LINT-00515 to 00530). Čl. 58 st. (1) has a second, unnumbered sentence on a line of its own.
 - **Leads, not findings** (search: MH-3288)**.** Čl. 103 st. (1) and (3) let the parent file until 30 April, st. (5) ends the right by 31 March; čl. 105 st. (3) was upheld in U-9/24 (4/25): a candidate about its 60 days
   starts from that judgment; veterans čl. 78 st. (2) finishes pending procedures under the old law, social protection čl. 133 st. (2) under the new one.
+- **Norms of the social protection law** (MH-3286; 446, read whole)**.** Lists lettered in Cyrillic have no `tač.` form: kinds of rights, grounds, percentages and fined acts are one norm per item on the paragraph; conditions, tasks
+  and sources are one norm with a `covered` record. The second sentence of čl. 58 st. (1) is the norm `#cl-58`.
+- **Two bases of pay.** `percent_of_average_pay` is the Canton's average net pay times the Government's coefficient (čl. 3 st. (1)); `percent_of_federation_average_pay` is the Federation's (čl. 111, 113, 115). Čl. 3 st. (1) names čl. 111 and 113 as the
+  exceptions, while the amount stands in čl. 115.
+- **References wrong or stale as printed**: čl. 74 st. (1) 'из става (1) овог члана' (the children are in čl. 73 st. (1)); čl. 112 st. (5) 'из става (4)' (the compensation is in st. (3)); čl. 67 st. (2) speaks of the Minister's decision, st. (1) gives it to
+  the commission; čl. 130 st. (2) f) to i) cite federal čl. 50, 60, 61 and 65 (36/99): 60, 61 and 65 ended with 60/23 čl. 57, and čl. 50 is about institutions. The norms say so.
+- **More leads, not findings** (MH-3288)**.** Čl. 37 st. (5) and (6), 41 st. (5) and (6) and 53 st. (2) let proofs be delivered until 31 March and end the right as of the end of February, the same pattern as čl. 103.
