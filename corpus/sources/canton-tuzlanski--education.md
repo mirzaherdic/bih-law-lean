@@ -163,19 +163,51 @@ Searched on 2026-12-29. A survey: titles and numbers come from the gazettes' con
 
 | Subject | Act | Gazette | State |
 |---|---|---|---|
-| Recognition | Zakon o priznavanju inostranih obrazovnih isprava | 11/11 (item 331, p. 1196), 8/18 (item 389, p. 547), 16/24 (item 1049, p. 2274) | **Exists**, issues readable. The law before it: register of 1997, item 23 |
+| Recognition | Zakon o priznavanju inostranih obrazovnih isprava | 11/11 (item 331, p. 1196), 8/18 (item 389, p. 547), 16/24 (item 1049, p. 2274) | **Ingested** (MH-3200). The law before it: 12/97 |
 | Inspection, education | Zakon o inspekciji za obrazovanje (1996) | ended by the Zakon o prestanku važenja …, 15/11 (item 541, p. 1478) | not in force |
 | Inspection, general | Zakon o inspekcijama Tuzlanskog kantona | 12/20 (p. 1183), 1/22 (p. 1), 11/22 (item 483, p. 1218); correction 5/22 (p. 508) | in force |
-| Pupils' and students' cooperatives | Zakon o učeničkim i studentskim zadrugama | register 1994 to 2005, item 54 of its year | **Exists** by title; year, issue and readability not established |
-| Textbooks | none | – | no title in the registers |
+| Pupils' and students' cooperatives | Zakon o učeničkim i studentskim zadrugama | 3/02 (item 54, p. 169) | **Ingested** (MH-3200) |
+| Textbooks | Zakon o izdavačkoj djelatnosti (publishing; a law on textbooks only was not found) | 3/02 (item 53) | found in MH-3200, not read |
 | Student organising, student and pupil standard | none | – | no title in the registers |
 
 Main bylaws (issue/page from the registers; the Ministry posts most at `https://montk.gov.ba/wp-content/uploads/…`, some with amendments merged; four of the five PDFs opened, all of 2020, are scans without a text layer, so take the text from the gazette):
 
 - **Standards**: preschool 8/19 (p. 771), primary 12/22 (p. 1404), secondary (register 2022, same act list), adult education 15/15 (p. 1734), higher education 8/15 (p. 1127). The Ministry's copies of 2022, 2023 and 2026 show later versions; look for amendments.
-- **Staff**: employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
+- **Staff** (all ingested, see the MH-3200 section): employment in schools 17/17 (p. 1453), amended 2022, 2023, 5/24 (p. 834), 2024, 1/25 (p. 119), 17/25 (p. 2170), 11/26; professional exam 15/18 (p. 1463), amended 2020, 2021, 2024; non-teaching staff 16/18 (p. 1595), 2023; breaches of duty in secondary schools 9/14 (p. 375); criteria for directors 2014, amended 15/21 (pp. 2096, 2097), 2022, 9/26; dismissal of directors 2/21 (pp. 483, 485), 9/26; school boards 6/21 (pp. 787, 800), 2021, 2022; assessment of teachers' work, on the Ministry's site.
 - **Pupils**: assessment, primary 16/15 (p. 1783), 2020, 2024; modular 15/13 (p. 1710), 2020, 2024; secondary, on the Ministry's site, amended 5/20 (p. 310), 15/24 (p. 1905); discipline, primary 2023, secondary 4/24 (p. 738); external matura 2/24 (p. 243), 2024; matura 2/24 (p. 250), 2024, 2025; enrolment in secondary schools 6/24 (p. 944), 2024; special needs, primary 7/19 (p. 693), secondary 17/24 (p. 2313); extra and repeat exams 2011, 8/26; practical teaching 4/24 (p. 742); supervision 2012; house rules 16/23 (pp. 2230, 2244); documentation in primary schools, amended to 7/26.
 - **Higher education**: accreditation 2/26 (older 2/22, p. 170); licensing of programmes 9/22 (p. 1116), of institutions 7/14 (p. 275); titles 10/24 (p. 1326); public documents, amended 4/26; register of institutions 2016, 9/26.
 - **Adult education**: conditions and register 14/15 (pp. 1666, 1674), records 7/17 (p. 608), public documents 12/24 (p. 1628), 2025 (two).
 
 A year alone means that the register's line was read but its issue number was not legible there.
+
+## Recognition law, cooperatives law and the acts on school staff, directors and school boards (MH-3200)
+
+Recipe: `scripts/corpus/tk_school_staff.py` (data: `tk_school_staff_acts.json`; edit lists `scripts/corpus/amendments/canton-tuzlanski-<slug>.json`). Read on 2027-01-01
+from the whole issues on the Assembly's site; URL, date and SHA-256 of each are in the data file and in each `meta.json`.
+
+| Act | Gazette (Službene novine TK; item) | Status |
+|---|---|---|
+| Zakon o priznavanju inostranih obrazovnih isprava | 11/11 (331), 8/18 (389), 16/24 (1049) | **Ingested**, 8 edits; 28 articles |
+| Zakon o učeničkim i studentskim zadrugama | 3/02 (54) | **Ingested** as published; 45 articles |
+| Employment in public schools | 17/17 (737), 1/18 (134), 15/22 (847), 12/23 (763), 5/24 (363), 12/24 (794), 1/25 (154), 17/25 (1033), 11/26 (843) | **Ingested**, 89 edits; 57 articles |
+| Professional exam | 15/18 (730), 10/20 (p. 1047), 10/21 (571), 1/24 (4), 12/24 (703) | **Ingested**, 44 edits; 45 articles |
+| Assessment of non-teaching staff | 16/18 (812), 1/23 (2) | **Ingested**, 1 edit; 18 articles |
+| Assessment of teachers' work and higher titles | 3/10 (58) | **Ingested** as published; 30 articles |
+| Breaches of duty in secondary schools | 9/14 (393) | **Ingested** as published; 20 articles |
+| Criteria for directors, primary / secondary | 11/14 (445 / 446), 15/21 (867 / 868), 20/22 (1146 / 1147), 9/26 (688 / 689) | **Ingested**, 6 edits each; 10 points each |
+| Early dismissal of directors, primary / secondary | 2/21 (267 / 268), 9/26 (683 / 684) | **Ingested**, 6 edits each; 21 articles each |
+| School boards, primary / secondary | 6/21 (310 / 311), 16/21 (881 / 882), 12/22 (541 / 542) | **Ingested**, 34 and 39 edits; 30 articles each |
+
+**How the versions were found.** The chronological registers 1994 to 2025 and the text of 1/26 to 14/26 were searched for acts naming each act. 15/26 to 20/26 return 404.
+Nothing ends the cooperatives law, the assessment rulebook of 2010 or the breaches rulebook of 2014; the school laws the two rulebooks cite have been replaced since. The
+Ministry's list names a breaches rulebook in '2/11'; the registers show only 9/14.
+
+**Quirks.**
+
+- 2/21 and 6/21: the text layer marks most of the text as white; the ordinary reading drops it (`read: drawn`). 11/11 and 3/02 use YU fonts; 3/10 has wrong code points for č, ć, đ.
+- 17/25 and 11/26 omit 1/25 from the amendments they name, 20/22 cites 15/21 as '5/21', 5/24 names the wrong paragraph of čl. 22: each `meta.json` or edit says so.
+- Words quoted in another language than the issue that printed the act replace the corresponding words (a `note` in the edit list where this is not plain).
+
+**Found, not ingested** (the school bylaws are filed for ingestion; the publishing law and the public-sector decree are parked): the cooperatives bylaw 15/02 (item 247); publishing law 3/02 (item 53); criteria for the assessment of foreign
+qualifications 2011 (item 534, under čl. 6 of the recognition law); criteria for redundancy in schools 5/19 (pp. 454, 457); criteria for assessing directors of primary
+schools 11/16 (p. 1053); yearly instructions on hiring for tutoring (18/21 to 2026); decree on hiring in the cantonal public sector 4/19.

@@ -48979,7 +48979,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **7** · broken internal reference: **243** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
+Total: broken reference to another act: **7** · broken internal reference: **246** · impossible date: **1** · reference to a deleted provision: **52** · repeated word: **86**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49504,11 +49504,29 @@ reference to a deleted provision: 3
 - LINT-00538 (probable, reference to a deleted provision) čl. 184: “člana 40. ovoga zakona” → čl. 40. canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 40 reads only '(brisano)'. Deleted by 3/18 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00538`
 - LINT-00539 (probable, reference to a deleted provision) čl. 186: “članom 160. ovoga zakona” → čl. 160. canton-srednjobosanski/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrtava-rata-i-zastiti-porodica-s-djecom čl. 160 reads only '(brisano)'. Deleted by 9/22 čl. 1 (Službene novine Srednjobosanskog kantona 10/05 (prečišćeni tekst), 2/06, 3/18, 9/22, 4/23, 9/25, 1/26, 4/26). Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonSrednjobosanskiZakonOSocijalnojZastitiZastitiCivilnihZ.lint_00539`
 
+### corpus/canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-osnovne-skole
+
+broken internal reference: 1
+
+- LINT-00632 (probable, broken internal reference) čl. 8: “stavka (1) točka e) ovog članka” → čl. 8 st. 1 tač. e. canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-osnovne-skole čl. 8 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point e. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOPrijevremenomRazrjesenjuIPostupkuUt.lint_00632`
+
+### corpus/canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-srednje-skole
+
+broken internal reference: 1
+
+- LINT-00633 (probable, broken internal reference) čl. 8: “stavka (1) točka e) ovog članka” → čl. 8 st. 1 tač. e. canton-tuzlanski/pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-srednje-skole čl. 8 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point e. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOPrijevremenomRazrjesenjuIPodb00c4e2.lint_00633`
+
 ### corpus/canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca
 
 broken internal reference: 1
 
 - LINT-00186 (probable, broken internal reference) čl. 9: “članka 3. točke e) i f) ovog pravilnika” → čl. 3 st. 1 tač. f. canton-tuzlanski/pravilnik-o-uslovima-i-postupku-upisa-lica-u-registar-istrazivaca čl. 3 st. 1 (čl. 3 has a single paragraph) lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOUslovimaIPostupkuUpisaLicaURegistar.lint_00186`
+
+### corpus/canton-tuzlanski/pravilnik-o-uslovima-kriterijima-i-postupku-zaposljavanja-u-javnim-ustanovama-osnovnog-i-srednjeg-obrazovanja
+
+broken internal reference: 1
+
+- LINT-00634 (probable, broken internal reference) čl. 41: “tačke a), c), d), e), i f) stava (1) ovog člana” → čl. 41 st. 1 tač. f. canton-tuzlanski/pravilnik-o-uslovima-kriterijima-i-postupku-zaposljavanja-u-javnim-ustanovama-osnovnog-i-srednjeg-obrazovanja čl. 41 st. 1 lists 5 lettered points (a, b, c, d, e) and no point f. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonTuzlanskiPravilnikOUslovimaKriterijimaIPostupkuZaposlj.lint_00634`
 
 ### corpus/canton-tuzlanski/zakon-o-obrazovanju-odraslih
 

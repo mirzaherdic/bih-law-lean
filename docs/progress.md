@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-01 · MH-3200 · Tuzlanski kanton: recognition law (11/11 with 8/18, 16/24), cooperatives law (3/02) and eleven acts on hiring, professional exam, staff assessment, breaches of duty, directors and school boards ingested with their amendments applied (239 edits, each checked against the gazette); three broken references found by lint; extraction in MH-3559, MH-3560, MH-3561
 - 2027-01-01 · MH-2890 · RS laws on confiscated property (65/18) and on the suppression of corruption (39/16, 91/17) searched within themselves and against the laws they work with: six candidates, BIH-4050 to BIH-4055; certify batch MH-3546.
 - 2027-01-01 · MH-3217 · Extracted the norms of the social security agreement with Croatia (47 articles, 178 norms) and its administrative agreement (18 articles, 37 norms), every paragraph and list item covered; notes in corpus/notes/state--labour.md
 - 2027-01-01 · MH-3198 · Ingested six rulebooks of Županija Posavska on school staff (qualifications in primary and secondary schools, assessment, internship and exam, norm of work, supervision; 149 articles, 112 edits). Follow-ups: norms MH-3557, scoring lists MH-3558

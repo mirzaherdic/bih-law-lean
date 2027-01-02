@@ -1,0 +1,77 @@
+[
+ {
+  "op": "replace",
+  "by": "8/18 čl. 1",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "Министарство образовања, науке, културе и спорта",
+  "new": "Министарство образовања и науке",
+  "words": "Министарство образовања и науке"
+ },
+ {
+  "op": "replace",
+  "by": "8/18 čl. 2",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "old": "из члана 1. овог закона",
+  "new": "на признавање иностраних образовних исправа у складу са овим законом"
+ },
+ {
+  "op": "replace",
+  "by": "8/18 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 1,
+  "old": "одлучује се рјешењем",
+  "new": "одлучује Министарство рјешењем"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "8/18 čl. 3",
+  "article": "čl. 11",
+  "paragraph": 3,
+  "expect": "(3) Рјешење о нострификацији",
+  "text": "(3) Против рјешења из става (1) овог члана може се изјавити жалба Комисији за другостепено управно рјешавање Владе Тузланског кантона у року од 15 дана од дана преузимања рјешења"
+ },
+ {
+  "op": "replace_article",
+  "by": "8/18 čl. 4",
+  "article": "čl. 16",
+  "expect": "(1) О захтјеву за академско ",
+  "paragraphs": [
+   "(1) О захтјеву за академско признавање образовне исправе одлучује ректор односно директор високошколске установе рјешењем.",
+   "(2) О захтјеву за стручно признавање образовне исправе одлучује Министарство рјешењем.",
+   "(3) У диспозитиву рјешења о академском и стручном признавању назив квалификације односно образовне исправе те стечени степен и академски, стручни и научни назив се обавезно наводе на оригиналном језику са пуним називом високошколске установе на којој је квалификација стечена, те земљом поријекла квалификације.",
+   "(4) У образложењу рјешења о академском и стручном признавању се наводе разлози од значаја за одлуку, а нарочито разлози у случају дјелимичног или условног признавања или одбијања признавања. Када то околности случаја допуштају, образложење може садржавати и упутство о мјерама које подносилац захтјева може предузети ради уклањања постојећих запрека за признавање квалификације.",
+   "(5) Против рјешења о академском признавању може се изјавити жалба сенату високошколске установе у року од 15 дана од дана преузимања рјешења.",
+   "(6) Против рјешења о стручном признавању може се изјавити жалба Комисији за другостепено управно рјешавање Владе Тузланског кантона у року од 15 дана од дана преузимања рјешења."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "8/18 čl. 4",
+  "article": "čl. 16",
+  "field": "heading",
+  "old": "(Рјешење о академском односно стручном признавању образовне исправе)",
+  "new": "(Рјешење о академском и стручном признавању образовне исправе)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ },
+ {
+  "op": "replace_article",
+  "by": "16/24 čl. 1",
+  "article": "čl. 5",
+  "expect": "(1) Право на признавање инос",
+  "paragraphs": [
+   "(1) Pravo na priznavanje inostranih obrazovnih isprava u skladu sa ovim Zakonom imaju državljani Bosne i Hercegovine koji imaju prebivalište na području Tuzlanskog kantona (u daljem tekstu: Kantona), kao i strani državljani i lica bez državljanstva koji imaju prebivalište na području Kantona.",
+   "(2) Pravo na priznavanje inostranih obrazovnih isprava imaju i državljani Bosne i Hercegovine, strani državljani i lica bez državljanstva koji nemaju prebivalište na području Kantona, ukoliko im je priznavanje inostranih obrazovnih isprava potrebno u svrhu pristupa obrazovanju, odnosno nastavka obrazovanja ili u svrhu zapošljavanja na području Kantona."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "16/24 čl. 1",
+  "article": "čl. 5",
+  "field": "heading",
+  "old": "(Право на признавање образовних исправа)",
+  "new": "(Pravo na priznavanje obrazovnih isprava)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ }
+]

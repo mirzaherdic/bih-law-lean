@@ -181,3 +181,4 @@ Every section of the source records that only files of cantons hold (`corpus/sou
 | SBK: higher education and adult education bylaws (MH-3192) | canton-srednjobosanski--higher-education |
 | Županija Posavska: education inspection, recognition, textbooks, research (MH-3197) | canton-posavski--education |
 | Županija Posavska: rulebooks on school staff (MH-3198) | canton-posavski--education |
+| Recognition law, cooperatives law and the acts on school staff, directors and school boards (MH-3200) | canton-tuzlanski--education |

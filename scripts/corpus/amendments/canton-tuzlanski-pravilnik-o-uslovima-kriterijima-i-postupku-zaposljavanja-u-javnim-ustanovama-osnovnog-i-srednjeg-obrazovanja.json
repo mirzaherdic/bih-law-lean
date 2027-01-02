@@ -1,0 +1,785 @@
+[
+ {
+  "op": "replace",
+  "by": "1/18 čl. 1",
+  "article": "čl. 1",
+  "paragraph": 1,
+  "old": "poslove i pomoćno-tehničkog osoblja",
+  "new": "poslove, pomoćno-tehničkog i administrativno-tehničkog osoblja",
+  "added": "i administrativno-tehničkog"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 2",
+  "article": "čl. 4",
+  "paragraph": 1,
+  "old": "Obrazac 4 i Obrazac 5)",
+  "new": "Obrazac 4, Obrazac 5 i Obrazac 5a)",
+  "added": "i Obrazac 5a"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 3",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "old": "na adresu škole",
+  "new": "putem pošte (na adresu škole u koju se prijavljuje) ili neposredno na protokol škole (u kojoj se prijavljuje)",
+  "added": "putem pošte (na adresu škole u koju se prijavljuje) ili neposredno na protokol škole (u kojoj se prijavljuje)",
+  "note": "1/18 replaces only the words 'na adresu škole', so 'u koju se prijavljuje' stands twice."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 3",
+  "article": "čl. 5",
+  "after": 3,
+  "expect": "(3) Pored dokumentacije iz s",
+  "text": "(4) Dokumentaciju iz stavaka (2) i (3) ovog članka izabrani kandidat je dužan dostaviti najkasnije u roku od tri dana od dana prihvatanja zaključivanja ugovora o radu."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 3",
+  "article": "čl. 5",
+  "after": 4,
+  "expect": "(4) Dokumentaciju iz stavaka",
+  "text": "(5) U slučaju propuštanja roka iz stavka (4) ovog članka i nedostavljanja dokumentacije iz stavaka (2) i (3) ovog članka, smatrat će se da je kandidat odustao od zaključivanja ugovora o radu, a ravnatelj škole dužan je sa konačne rang-liste vršiti pozivanje sljedeće rangiranih kandidata sukladno odredbama ovog pravilnika."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 3",
+  "article": "čl. 5",
+  "paragraph": 6,
+  "old": "(4) Pod ovjerenom kopijo",
+  "new": "(6) Pod ovjerenom kopijo",
+  "inflected": true,
+  "note": "Renumbered by 1/18 čl. 3."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 4",
+  "article": "čl. 9",
+  "paragraph": 2,
+  "old": "boduje se od dana",
+  "new": "boduje se sa 0,20 bodova za svaki navršeni mjesec od dana"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 4",
+  "article": "čl. 9",
+  "paragraph": 3,
+  "old": "vrši se od dana",
+  "new": "vrši se sa 0,20 bodova za svaki navršeni mjesec od dana"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 4",
+  "article": "čl. 9",
+  "paragraph": 4,
+  "old": " ili na zahtjev škole",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 4",
+  "article": "čl. 9",
+  "paragraph": 5,
+  "old": " ili ne postupi po zahtjevu škole",
+  "new": ""
+ },
+ {
+  "op": "insert_article",
+  "by": "1/18 čl. 5",
+  "after": "čl. 15",
+  "article": {
+   "article": "čl. 15a",
+   "heading": "(Kriteriji za bodovanje administrativno-tehničkog osoblja)",
+   "paragraphs": [
+    "(1) Kriteriji za bodovanje po temelju kojih se vrši prijem u radni odnos administrativno-tehničkog osoblja, su:\na) intervju,\nb) pripadnost nekoj od boračkih kategorija i\nc) radna obveza.",
+    "(2) Pod administrativno-tehničkim osobljem u smislu stavka (1) ovog članka smatra se radno mjesto referenta za administrativna pitanja i druga radna mjesta u školi za koja ovim pravilnikom nije određen drugačiji način bodovanja."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "1/18 čl. 6",
+  "after": "čl. 16",
+  "article": {
+   "article": "čl. 16a",
+   "heading": "(Bodovanje kandidata za rad na poslovima administrativno-tehničkog osoblja)",
+   "paragraphs": [
+    "Bodovanje kandidata za rad na poslovima administrativno-tehničkog osoblja po temelju kriterija iz članka 15a. ovog pravilnika vrši se sukladno člancima 17., 19. i 21. ovog pravilnika."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 2,
+  "old": "poslove i pomoćno-tehničkog osoblja",
+  "new": "poslove, pomoćno-tehničkog i administrativno-tehničkog osoblja",
+  "added": "i administrativno-tehničkog"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 7",
+  "article": "čl. 17",
+  "paragraph": 5,
+  "old": "pomoćno-tehničkog osoblja",
+  "new": "pomoćno-tehničkog i administrativno-tehničkog osoblja"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 8",
+  "article": "čl. 20",
+  "after": 2,
+  "expect": "(2) Dokazi po osnovu kojih k",
+  "text": "(3) Procentualno uvećanje i dodatne bodove po temelju pripadnosti nekoj od boračkih kategorija, ovisno od kategorije po temelju koje ostvaruje pravo, ne može ostvariti kandidat koji nije kumulativno dostavio svu dokumentaciju traženu tekstom natječaja/oglasa, bez obzira na razloge nedostavljanja iste."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "u radnoj obavezi i\nd)",
+  "new": "u radnoj obavezi,\nd)",
+  "inflected": true,
+  "note": "'umjesto veznika „i“ stavlja se zarez'."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 9",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "angažovano u radnoj obavezi).",
+  "new": "angažovano u radnoj obavezi).\ne) ovjerenu izjavu da mu radni odnos nije prestao njegovom krivicom, da po prestanku radnog odnosa nije ostvario pravo na otpremninu, odnosno da nije korisnik prava na obiteljsku mirovinu.",
+  "note": "The full stop that closed item d) stays; 1/18 does not delete it."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 9",
+  "article": "čl. 22",
+  "after": 2,
+  "expect": "(2) Dokazi po osnovu kojih k",
+  "text": "(3) Procentualno uvećanje po osnovu radne obveze ne može ostvariti kandidat koji nije kumulativno dostavio svu dokumentaciju traženu tekstom natječaja/oglasa, bez obzira na razloge nedostavljanja iste."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/18 čl. 10",
+  "article": "čl. 25",
+  "paragraph": 5,
+  "expect": "(5) Listu kandidata koji ne ",
+  "text": "(5) Listu kandidata koji ispunjavaju formalno-pravne uvjete natječaja/oglasa sa utvrđenim brojem bodova, kao i listu kandidata koji ne ispunjavaju formalno-pravne uvjete natječaja/oglasa (navodeći razlog zbog kojeg kandidat ne ispunjava uvjete), komisija za bodovanje dužna je, istodobno sa dostavljanjem lista kandidata komisijama iz stavka (4) ovog članka, postaviti na oglasnu ploču škole, naznačavajući vrijeme njihovog isticanja. Nezadovoljni kandidat može komisiji za bodovanje, u roku od 24 sata od momenta njihovog isticanja, podnijeti zahtjev za preispitivanje liste, iznoseći pri tome svoje primjedbe."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/18 čl. 10",
+  "article": "čl. 25",
+  "paragraph": 6,
+  "expect": "(6) Po zaprimanju zahtjeva i",
+  "text": "(6) Po zaprimanju zahtjeva iz stavka (5) ovog članka komisija za bodovanje dužna je isti neodložno razmotriti, a ukoliko utvrdi utemeljenost iznesenih primjedbi, izmjenit će ili dopuniti listu za koju je traženo preispitivanje.\nNakon isteka roka za podnošenje zahtjeva iz stavka (5) ovog članka, odnosno eventualnih izmjena ili dopuna listi, komisija za bodovanje iste prosljeđuje na odgovarajuće postupanje komisiji za intervju, komisiji za praktičan rad ili komisiji za test stručnog znanja, naznačavajući u kojem dijelu je lista izmijenjena ili dopunjena."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 11",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "a) prezime i ime kandidata",
+  "new": "a) prezime i ime i ime jednog roditelja kandidata"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 11",
+  "article": "čl. 26",
+  "paragraph": 2,
+  "old": "c) sadržaj intervjua,",
+  "new": "c) sadržaj intervjua (pitanja koja su kandidatu postavljena od strane svakog člana komisije za intervju),",
+  "added": "(pitanja koja su kandidatu postavljena od strane svakog člana komisije za intervju)"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 12",
+  "article": "čl. 28",
+  "paragraph": 6,
+  "old": "raspisan konkurs.",
+  "new": "raspisan konkurs odnosno komisiji za intervju (bez naznačenog broja bodova).",
+  "added": "odnosno komisiji za intervju (bez naznačenog broja bodova)"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 12",
+  "article": "čl. 28",
+  "paragraph": 7,
+  "old": "stručnog znanja gubi",
+  "new": "stručnog znanja ili na testu stručnog zvanja ne ostvari 70% od maksimalnog broja bodova gubi"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 13",
+  "article": "čl. 29",
+  "paragraph": 1,
+  "old": "komisije za bodovanje, sa",
+  "new": "komisije za bodovanje za svaku raspisanu radnu poziciju, sa",
+  "added": "za svaku raspisanu radnu poziciju"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 13",
+  "article": "čl. 29",
+  "paragraph": 5,
+  "old": "(Obrazac 9) i za radno mjesto pomoćno-tehničkog osoblja (Obrazac 10)",
+  "new": "(Obrazac 9), za radno mjesto pomoćno-tehničkog osoblja (Obrazac 10) i za radno mjesto administrativno-tehničkog osoblja (Obrazac 11)",
+  "added": "administrativno-tehničkog osoblja (Obrazac 11)",
+  "note": "1/18 prints a stray opening quotation mark before 'administrativno-tehničkog' inside the quoted words; left out."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/18 čl. 14",
+  "article": "čl. 31",
+  "paragraph": 2,
+  "expect": "(2) Prigovor protiv rang-lis",
+  "text": "(2) Ukoliko se prigovor kandidata odnosi na provođenje testa stručnog znanja iz članaka 13. i 28. ovog pravilnika, prigovor se, sukladno stavku (1) ovog članka, izjavljuje Ministarstvu. Ukoliko se u postupku razmatranja prigovora utvrdi osnovanost izjavljenog prigovora, kandidatu u daljem tijeku natječajne procedure pripadaju sva prava koja se vežu za natječajnu proceduru nakon provođenja testa stručnog znanja."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/18 čl. 14",
+  "article": "čl. 31",
+  "after": 2,
+  "expect": "(2) Ukoliko se prigovor kand",
+  "text": "(3) Do donošenja odluke po prigovoru iz stavka (2) ovog članka ne može se okončati natječajna procedura u odnosu na školu i radnu poziciju na koju se kandidat prijavio. U slučaju usvajanja izjavljenog prigovora, natječajna procedura za odnosnu radnu poziciju može se okončati isključivo uz ravnopravno učešće kandidata čiji je prigovor usvojen sa ostalim kandidatima za tu radnu poziciju. O izjavljenom prigovoru i odluci po pitanju istog, Ministarstvo će na odgovarajući način i neodložno obavijestiti odnosnu školu."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 14",
+  "article": "čl. 31",
+  "paragraph": 6,
+  "old": "(5) Prigovori kandidata ",
+  "new": "(6) Prigovori kandidata ",
+  "inflected": true,
+  "note": "Renumbered by 1/18 čl. 14."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 14",
+  "article": "čl. 31",
+  "paragraph": 5,
+  "old": "(4) U cilju izjavljivanj",
+  "new": "(5) U cilju izjavljivanj",
+  "inflected": true,
+  "note": "Renumbered by 1/18 čl. 14."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 14",
+  "article": "čl. 31",
+  "paragraph": 4,
+  "old": "(3) Prigovor se izjavlju",
+  "new": "(4) Prigovor se izjavlju",
+  "inflected": true,
+  "note": "Renumbered by 1/18 čl. 14."
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 15",
+  "article": "čl. 41",
+  "paragraph": 2,
+  "old": " (redovna, paralelna ili specijalna)",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 15",
+  "article": "čl. 41",
+  "paragraph": 3,
+  "old": "od 8,49 do 9,49",
+  "new": "od 8,50 do 9,49"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 16",
+  "article": "čl. 48",
+  "paragraph": 1,
+  "old": "internet stranici.",
+  "new": "internet stranici ili internet stranici Vlade Tuzlanskog kantona.",
+  "added": "ili internet stranici Vlade Tuzlanskog kantona"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 17",
+  "article": "čl. 49",
+  "paragraph": 3,
+  "old": "najkasnije pet dana prije raspisivanja konkursa",
+  "new": "najkasnije do dana zatvaranja natječaja/oglasa"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 18",
+  "article": "čl. 50",
+  "paragraph": 1,
+  "old": "U roku od osam dana od dana stupanja na snagu ovog pravilnika,",
+  "new": "Najkasnije do dana raspisivanja natječaja/oglasa za prijem u radni odnos,"
+ },
+ {
+  "op": "replace",
+  "by": "1/18 čl. 19",
+  "article": "čl. 51",
+  "paragraph": 4,
+  "old": "Ministarstva i po jedan ovlašteni predstavnik reprezentativnog sindikata osnovnog i srednjeg obrazovanja sa područja Tuzlanskog kantona.",
+  "new": "Ministarstva.",
+  "inflected": true,
+  "note": "The rest of the paragraph is deleted."
+ },
+ {
+  "op": "insert_article",
+  "by": "15/22 čl. 1",
+  "after": "čl. 8",
+  "article": {
+   "article": "čl. 8a",
+   "heading": "(Критерији за бодовање кандидата за рад на радном мјесту асистент у настави)",
+   "paragraphs": [
+    "Бодовање кандидата за пријем у радни однос на радно мјесто асистента у настави у основној, односно средњој, школи врши се у складу са овим правилником и по основу сљедећих критерија:\nа) интервју,\nб) припадност некој од борачких категорија и\nц) радна обавеза."
+   ]
+  }
+ },
+ {
+  "op": "insert_article",
+  "by": "15/22 čl. 2",
+  "after": "čl. 12",
+  "article": {
+   "article": "čl. 12a",
+   "heading": "(Критерији за бодовање кандидата за рад на радном мјесту референта за административне послове)",
+   "paragraphs": [
+    "Бодовање кандидата за пријем у радни однос на радно мјесто референта за административне послове у основној, односно средњој, школи врши се у складу са овим правилником и по основу сљедећих критерија:\nа) интервју,\nб) припадност некој од борачких категорија и\nц) радна обавеза."
+   ]
+  }
+ },
+ {
+  "op": "replace",
+  "by": "15/22 čl. 3",
+  "article": "čl. 19",
+  "paragraph": 3,
+  "old": "pripada još četiri dodatna boda,",
+  "new": "pripada još četiri dodatna boda,\nц) члану породице шехида или погинулог борца, припада још 15 додатних бодова,\nд) демобилисаном борцу од минимално 12 мјесеци учешћа у оружаним снагама, припада још 15 додатних бодова."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/23 čl. 1",
+  "article": "čl. 4",
+  "after": 2,
+  "expect": "(2) Prijava na konkurs ili o",
+  "text": "(3) Пријављивање на конкурс кандидат може вршити путем апликативног софтвера за пријављивање и управљање конкурсном процедуром (у даљем тексту: апликација), одобреног посебном одлуком Министарства."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/23 čl. 1",
+  "article": "čl. 4",
+  "after": 3,
+  "expect": "(3) Пријављивање на конкурс ",
+  "text": "(4) По доношењу одлуке из става (3) овог члана, Министарство ће донијети упутство о коришћењу и управљању апликацијом."
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 2",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "old": "tekstom konkursa/oglasa.",
+  "new": "tekstom konkursa/oglasa, односно путем апликације.",
+  "added": "односно путем апликације"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "a) član porodice šehida – rješenje",
+  "new": "a) član porodice šehida – rješenje или увјерење"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "b) ratni vojni invalid – rješenje",
+  "new": "b) ratni vojni invalid – rješenje или увјерење"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "d) dobitnik ratnog priznanja i odlikovanja – rješenje",
+  "new": "d) dobitnik ratnog priznanja i odlikovanja – rješenje или увјерење"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "e) član porodice ratnog vojnog invalida – rješenje",
+  "new": "e) član porodice ratnog vojnog invalida – rješenje или увјерење"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 3",
+  "article": "čl. 20",
+  "paragraph": 2,
+  "old": "g) dijete dobitnika ratnog priznanja i odlikovanja – rješenje",
+  "new": "g) dijete dobitnika ratnog priznanja i odlikovanja – rješenje или увјерење"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/23 čl. 4",
+  "article": "čl. 25",
+  "after": 8,
+  "expect": "(8) Nakon zaprimanja jednog ",
+  "text": "(9) Изузетно, уколико је посебном одлуком Министарства одобрена апликација, Листа кандидата који испуњавају услове и записник о бодовању кандидата се путем апликације експортују у пдф формату, штампају, потписују и истичу на видно мјесто у школи"
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/23 čl. 5",
+  "article": "čl. 29",
+  "after": 5,
+  "expect": "(5) Rang-listu komisija za b",
+  "text": "(6) Изузетно, уколико је посебном одлуком Министарства одобрена апликација, образац из става (5) овог члана се не примјењује, него се Ранг-листе путем апликације експортују у пдф формату, штампају, потписују и истичу на видно мјесто у школи"
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 6",
+  "article": "čl. 30",
+  "paragraph": 1,
+  "old": " i objavi na internet stranici škole (ukoliko ista postoji)",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "12/23 čl. 7",
+  "article": "čl. 34",
+  "paragraph": 1,
+  "old": " i na internet stranici škole (ukoliko škola ima internet stranicu)",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "5/24 čl. 1",
+  "article": "čl. 22",
+  "paragraph": 2,
+  "old": "angažovano u radnoj obavezi,\nd)",
+  "new": "angažovano u radnoj obavezi ili, u slučaju da je poslodavac prestao sa radom, uvjerenje/potvrdu nadležnog registarskog suda da je poslodavac kod kojeg je osoba bila raspoređena u radnu obvezu prestala sa radom i ovjerenu izjavu kandidata ili osobe koja je bila raspoređena u radnoj obvezi o činjenicama vezanim za naziv poslodavca, radno mjesto i period u kojem je osoba bila raspoređena u radnoj obvezi,\nd)",
+  "added": "ili, u slučaju da je poslodavac prestao sa radom, uvjerenje/potvrdu nadležnog registarskog suda da je poslodavac kod kojeg je osoba bila raspoređena u radnu obvezu prestala sa radom i ovjerenu izjavu kandidata ili osobe koja je bila raspoređena u radnoj obvezi o činjenicama vezanim za naziv poslodavca, radno mjesto i period u kojem je osoba bila raspoređena u radnoj obvezi",
+  "note": "5/24 names st. (1) t. c); čl. 22 st. (1) has no items, and the words 'radnoj obvezi' are in st. (2) c)."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/24 čl. 1",
+  "article": "čl. 8a",
+  "after": 1,
+  "expect": "Бодовање кандидата за пријем",
+  "text": "(2) За радно мјесто асистента у настави проводи се посебан интервју, независан од интервјуа за радна мјеста наставника и стручних сарадника, и сачињава посебна ранг листа."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "\nb) prosjek ocjena završenog studija,",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "\nc) intervju",
+  "new": "\nb) intervju",
+  "inflected": true,
+  "note": "Item relettered by 12/24 čl. 2 (in Cyrillic letters there)."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "\nd) praktičan",
+  "new": "\nc) praktičan",
+  "inflected": true,
+  "note": "Item relettered by 12/24 čl. 2 (in Cyrillic letters there)."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "\ne) pripadnost",
+  "new": "\nd) pripadnost",
+  "inflected": true,
+  "note": "Item relettered by 12/24 čl. 2 (in Cyrillic letters there)."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 1,
+  "old": "\nf) radna",
+  "new": "\ne) radna",
+  "inflected": true,
+  "note": "Item relettered by 12/24 čl. 2 (in Cyrillic letters there)."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 3,
+  "expect": "(3) Bodovanje kandidata po o"
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "paragraph": 3,
+  "old": "(4) Za pripravnika se pr",
+  "new": "(3) Za pripravnika se pr",
+  "inflected": true,
+  "note": "Renumbered by 12/24 čl. 2."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/24 čl. 2",
+  "article": "čl. 41",
+  "after": 3,
+  "expect": "(3) Za pripravnika se prima ",
+  "text": "(4) Одговарајући доказ о оствареној просјечној оцјени током студија кандидати достављају на захтјев школе."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 3",
+  "article": "čl. 43",
+  "paragraph": 1,
+  "old": "uslove konkursa, raspisano",
+  "new": "uslove konkursa, или уколико кандидати који испуњавају услове конкурса одустану са наведене позиције, raspisano"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/25 čl. 1",
+  "article": "čl. 8a",
+  "paragraph": 1,
+  "expect": "Бодовање кандидата за пријем",
+  "text": "(1) Bodovanje kandidata za prijem u radni odnos na radno mjesto asistenta u nastavi u osnovnoj odnosno srednjoj školi vrši se sukladno ovom pravilniku i to samo na temelju intervjua"
+ },
+ {
+  "op": "replace",
+  "by": "1/25 čl. 2",
+  "article": "čl. 16",
+  "paragraph": 3,
+  "old": "službe za zapošljavanje i to",
+  "new": "službe za zapošljavanje ili ima potvrdu nadležne porezne uprave za osobe starije od 65 godina da nisu ostvarile pravo na mirovinu i to"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "\na) test stručnog znanja,",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "\nb) intervju",
+  "new": "\na) intervju"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "\nc) pripadnost",
+  "new": "\nb) pripadnost"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 1,
+  "old": "\nd) radna",
+  "new": "\nc) radna"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 2,
+  "old": "članovima 14., 17.",
+  "new": "članovima 17.",
+  "note": "17/25 deletes the number '14'; its full stop and comma go with it."
+ },
+ {
+  "op": "repeal",
+  "by": "17/25 čl. 2",
+  "article": "čl. 13",
+  "expect": [
+   "(1) Kandidat za radno mjesto"
+  ]
+ },
+ {
+  "op": "repeal",
+  "by": "17/25 čl. 3",
+  "article": "čl. 14",
+  "expect": [
+   "Kandidat za radno mjesto sek"
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 4",
+  "article": "čl. 23",
+  "paragraph": 1,
+  "old": "praktičan rad,\nd) komisija za provođenje testa stručnog znanja.",
+  "new": "praktičan rad.",
+  "inflected": true,
+  "note": "Item d) was the last; its full stop closes item c)."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "17/25 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "expect": "(5) Komisiju za provođenje t"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 5,
+  "old": "(6) Ukoliko u školi ne p",
+  "new": "(5) Ukoliko u školi ne p",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 5."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 6,
+  "old": "(7) Ukoliko školski odbo",
+  "new": "(6) Ukoliko školski odbo",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 5."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 7,
+  "old": "(8) Ukoliko je privremen",
+  "new": "(7) Ukoliko je privremen",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 5."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 5",
+  "article": "čl. 24",
+  "paragraph": 8,
+  "old": "(9) Odobrenje Ministarst",
+  "new": "(8) Odobrenje Ministarst",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 5."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 6",
+  "article": "čl. 25",
+  "paragraph": 4,
+  "old": ", komisiji za praktičan rad ili komisiji za provođenje testa stručnog znanja.",
+  "new": " ili komisiji za praktičan rad.",
+  "note": "17/25 quotes the words to be replaced with 'testa stručnog zvanja'."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 6",
+  "article": "čl. 25",
+  "paragraph": 8,
+  "old": " i komisije za provođenje testa stručnog znanja",
+  "new": ""
+ },
+ {
+  "op": "repeal",
+  "by": "17/25 čl. 7",
+  "article": "čl. 28",
+  "expect": [
+   "(1) Nakon zaprimanja liste i"
+  ]
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "17/25 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "expect": "(3) Do donošenja odluke po p"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "17/25 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 2,
+  "expect": "(2) Ukoliko se prigovor kand"
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 2,
+  "old": "(4) Prigovor se izjavlju",
+  "new": "(2) Prigovor se izjavlju",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 9."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 3,
+  "old": "(5) U cilju izjavljivanj",
+  "new": "(3) U cilju izjavljivanj",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 9."
+ },
+ {
+  "op": "replace",
+  "by": "17/25 čl. 9",
+  "article": "čl. 31",
+  "paragraph": 4,
+  "old": "(6) Prigovori kandidata ",
+  "new": "(4) Prigovori kandidata ",
+  "inflected": true,
+  "note": "Renumbered by 17/25 čl. 9."
+ },
+ {
+  "op": "replace",
+  "by": "11/26 čl. 1",
+  "article": "čl. 12",
+  "field": "heading",
+  "old": "(Kriteriji za bodovanje kandidata za rad na radnom mjestu sekretara i saradnika za ekonomsko-finansijske poslove)",
+  "new": "(Критерији за бодовање кандидата за рад на радном мјесту секретара, сарадника за економско-финансијске послове, сарадника за правне, економско-финансијске послове и сарадника за правне, економско-финансијске и административне послове)"
+ },
+ {
+  "op": "replace",
+  "by": "11/26 čl. 1",
+  "article": "čl. 12",
+  "paragraph": 2,
+  "old": "i saradnika za ekonomsko-finansijske poslove,",
+  "new": "сарадника за економско-финансијске послове, сарадника за правне, економско-финансијске послове и сарадника за правне, економско-финансијске и административне послове)",
+  "note": "Written as printed, with the closing parenthesis and without a comma."
+ },
+ {
+  "op": "replace",
+  "by": "11/26 čl. 2",
+  "article": "čl. 29",
+  "paragraph": 5,
+  "old": "i saradnika za ekonomsko-finansijske poslove (Obrazac 9)",
+  "new": "сарадника за економско-финансијске послове, сарадника за правне, економско-финансијске послове и сарадника за правне, економско-финансијске и административне послове (Obrazac 9)",
+  "added": "сарадника за економско-финансијске послове, сарадника за правне, економско-финансијске послове и сарадника за правне, економско-финансијске и административне послове",
+  "note": "The quoted words end with a comma that čl. 29 does not have."
+ }
+]

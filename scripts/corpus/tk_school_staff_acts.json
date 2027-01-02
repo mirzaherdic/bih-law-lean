@@ -1,0 +1,913 @@
+{
+ "issues": {
+  "11/11": {
+   "file": "2011/Sluzbene_TK_broj_11.pdf",
+   "sha256": "05c359b3c2172955caafd15bf0bbb9c34e5b6e8e93c4f7e512724b6cc0462f5e",
+   "date": "2011-07-15",
+   "read": "cyrillic"
+  },
+  "8/18": {
+   "file": "2018/Slu%C5%BEbeneNovineTK%208-18-cirilica-web.pdf",
+   "sha256": "a826a56a1fb7f1cbee90d3b38b9f6239cdfeac55fbaadca8088d0f4ca9c5e815",
+   "date": "2018-05-10"
+  },
+  "16/24": {
+   "file": "2024/SluzbenenovineTKBR.16-2024.pdf",
+   "sha256": "cd163554bd7ff921e533143bccece3b6dd05da9fe1c3e3b135cc874fd77fa736",
+   "date": "2024-12-04"
+  },
+  "3/02": {
+   "file": "2002/sl_novine_3-2002.pdf",
+   "sha256": "ba52f042f64d56d16c46d669674adf8ab8a4eb0c28d1c534d8c0fbcfe34eb410",
+   "date": "2002-03-29",
+   "read": "latin"
+  },
+  "3/10": {
+   "file": "2010/Sluzbene%203%20-%202010.pdf",
+   "sha256": "574a3b78683c7bdc69236f6bed6024c3a761f3b4091b84b04167171e5e615ca1",
+   "date": "2010-02-27",
+   "read": "map",
+   "map": {
+    "þ": "č",
+    "ü": "ć",
+    "ÿ": "đ",
+    "ý": "Č",
+    "û": "Ć"
+   }
+  },
+  "17/17": {
+   "file": "2017/Sluzbene%20novine%20TK%20br.%2017%20-%202017.pdf",
+   "sha256": "a9bd0876a7f0d9c9c9cc9c9e645a00d606f010511a6d5e71a2b4a41c182320af",
+   "date": "2017-12-01"
+  },
+  "1/18": {
+   "file": "2018/Sluzbene%20novine%20TK%20br.%201%20-%202018.pdf",
+   "sha256": "f1fec24660b21cc68317c45ffa78478f58c18a6eea403af40681ed4d2c037967",
+   "date": "2018-01-22"
+  },
+  "15/22": {
+   "file": "2022/SluzbenenovineTK%20BR152022.pdf",
+   "sha256": "6c2d85a9e583176802283635d8dcd3ca6575653b5e2119d137b10b05e7209cf6",
+   "date": "2022-08-19"
+  },
+  "12/23": {
+   "file": "2023/Slu%C5%BEbenenovineTKBR12-20223.pdf",
+   "sha256": "6125ee8f648abca5e54437e5e8ded6cbd0ba5bd2ab6253e37f0075bbc8982df4",
+   "date": "2023-08-02"
+  },
+  "5/24": {
+   "file": "2024/SluzbenenovineTKBR.5-2024.pdf",
+   "sha256": "d61d1a3df026d2df676cc019d6d0800441ee6da898f46dd54e739cd75b1fc4d4",
+   "date": "2024-04-05"
+  },
+  "12/24": {
+   "file": "2024/SluzbenenovineTKBR.12-2024.pdf",
+   "sha256": "009bec3e617bc1aff3d56fe47fcb2782fa89cfba40c92db2870866b04d680a67",
+   "date": "2024-08-29"
+  },
+  "1/25": {
+   "file": "2025/Sluzbene_novine_TK_BR_1-2025.pdf",
+   "sha256": "50e80f7a436b8ada542d7be78db4a0e409db4f65ab377061af10fe7d1735ccf3",
+   "date": "2025-01-23"
+  },
+  "17/25": {
+   "file": "2025/Sluzbene_novine_TK_BR_17-2025.pdf",
+   "sha256": "3aa0be8fd88e955e42c327b5157707139eaeb69d6172394086f9beaf95f7ebac",
+   "date": "2025-12-23"
+  },
+  "11/26": {
+   "file": "2026/Sluzbene_novine_TK_BR_11-2026.pdf",
+   "sha256": "b249e7de9c457a54a61f82e1a1e31df951ccbf8942ef3f0598bfb53acd7e02fd",
+   "date": "2026-08-04"
+  },
+  "15/18": {
+   "file": "2018/Sluzbene%20novine%20TK%20br.%2015%20-%202018.pdf",
+   "sha256": "59a54da34305471af4adfb8d8601f65a2ebeb8e90b14aa924844d1179eacbbd5",
+   "date": "2018-10-19"
+  },
+  "10/20": {
+   "file": "2020/SluzbenenoviniTKr10juni2020.pdf",
+   "sha256": "a41760ad7d28114c2b3a1660aa3e87f5e2e25f4b7ea8dea10f9ad6cdad765aca",
+   "date": "2020-06-25"
+  },
+  "10/21": {
+   "file": "2021/Sluzbene%20novine%20TK%20BR%2010-2021.pdf",
+   "sha256": "138557a87a278f9ecba47898cb7a0c849976bd05f082398e1f58a4bb39d3f3f9",
+   "date": "2021-06-17"
+  },
+  "1/24": {
+   "file": "2024/SluzbenenovineTKBR.1-2024.pdf",
+   "sha256": "e1f806528f6f17031d0ca5aebf6de120bb61c0f2ff87f0d3d99a90c514cb62a5",
+   "date": "2024-01-16"
+  },
+  "16/18": {
+   "file": "2018/SluzbeneNovineTK%20BR.16-2018.pdf",
+   "sha256": "68f8f260df91b9db2a5e162a0e50e69f90b0352d0755eeae878738ba75464bac",
+   "date": "2018-11-29"
+  },
+  "1/23": {
+   "file": "2023/Sluzbene%20novine%20TK%20BR.%201-2023.pdf",
+   "sha256": "83431df5aa3bc9f2fe5a65e5064d458f27fc505e696161a8f29af737d5069ce0",
+   "date": "2023-01-18"
+  },
+  "9/14": {
+   "file": "2014/Sluzbene_novine_TK_br_9_2014.pdf",
+   "sha256": "0f54760369a6bd4a7688f8e44c20c17422457a7d51dad8f488c086f1e98c1a26",
+   "date": "2014-07-23"
+  },
+  "11/14": {
+   "file": "2014/Sluzbene_novine_TK_br_11_2014.pdf",
+   "sha256": "b679f7afe8a4726157b2def572ee5b93c9f2b96b2625a2b0eba38942aad4ee5d",
+   "date": "2014-08-22"
+  },
+  "15/21": {
+   "file": "2021/Sluzbene%20novineTKBR152021.pdf",
+   "sha256": "1567de9d9eef89fd640deb464871c45f4cc3ce8bcd7aa03ba488406aa8bad0ed",
+   "date": "2021-08-10"
+  },
+  "20/22": {
+   "file": "2022/Slu%C5%BEbene%20novineTK%20BR.%2020-2022.pdf",
+   "sha256": "ce01f72ba9a06110a3c185239ebfc846c41427cc12e7887480839c4dbf4ce8d5",
+   "date": "2022-11-21"
+  },
+  "9/26": {
+   "file": "2026/Sluzbene_novine_TK_BR_9-2026.pdf",
+   "sha256": "0296c06b0440a0458ff97052621d23ae1f579efd750489a385d8c39ec6813cee",
+   "date": "2026-06-15"
+  },
+  "2/21": {
+   "file": "2021/Sluzbene%20novine%20TK%20BR.%202-2021.pdf",
+   "sha256": "3d66594970c60467d1b3c356a195901c520f4fd40fa8c16d5d6713371b63e946",
+   "date": "2021-02-15",
+   "read": "drawn"
+  },
+  "6/21": {
+   "file": "2021/Sluzbene%20novine%20TK%20BR.%206-2021.pdf",
+   "sha256": "efc953f93239bab5b9747508410f0bca1559e5ff7a3b40ee1260933921f65ec2",
+   "date": "2021-04-20",
+   "read": "drawn"
+  },
+  "16/21": {
+   "file": "2021/Sluzbene%20novineTKBR162021.pdf",
+   "sha256": "19611ac17965bdf0a2f276b790e502cb0b62e7632f477415809a64acecd3391f",
+   "date": "2021-09-23"
+  },
+  "12/22": {
+   "file": "2022/SluzbenenovineTKBR122022.pdf",
+   "sha256": "14c591b0d7745cfdf8955a081c5c266bc8ad7acce740462baae5aae012268c2a",
+   "date": "2022-07-07"
+  }
+ },
+ "acts": {
+  "zakon-o-priznavanju-inostranih-obrazovnih-isprava": {
+   "title": "Zakon o priznavanju inostranih obrazovnih isprava",
+   "rank": "law",
+   "expected": 28,
+   "issues": [
+    {
+     "number": "11/11",
+     "pages": [
+      283,
+      288
+     ],
+     "start": "о признавању иностраних образовних исправа",
+     "open": [
+      "ОДЈЕЉАК I."
+     ],
+     "fixes": [
+      [
+       "и 22.\nМинистарство",
+       "и 22. Министарство"
+      ]
+     ]
+    },
+    {
+     "number": "8/18",
+     "pages": [
+      1,
+      5
+     ],
+     "start": "ОБРАЗОВНИХ ИСПРАВА"
+    },
+    {
+     "number": "16/24",
+     "pages": [
+      352,
+      356
+     ],
+     "start": "o izmjeni Zakona o priznavanju inostranih"
+    }
+   ],
+   "notes": [
+    "Adopted by the Assembly on 14. 7. 2011 (11/11, item 331). Čl. 24 ends the recognition law of 1997. Not an official consolidated text: the amending acts are applied to the act as adopted. 8/18 (item 389) and 16/24 (item 1049, čl. 5) applied. Not applied: 8/18 čl. 5, a transitional rule (proceedings begun earlier end under 'this law').",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 8/18 and 16/24."
+   ]
+  },
+  "zakon-o-ucenickim-i-studentskim-zadrugama": {
+   "title": "Zakon o učeničkim i studentskim zadrugama",
+   "rank": "law",
+   "expected": 45,
+   "issues": [
+    {
+     "number": "3/02",
+     "pages": [
+      4,
+      10
+     ],
+     "start": "O UČENIČKIM I STUDENTSKIM ZADRUGAMA",
+     "fixes": [
+      [
+       " 4.prava",
+       "\n4.prava"
+      ],
+      [
+       " 5.predst",
+       "\n5.predst"
+      ],
+      [
+       " 6.djelo",
+       "\n6.djelo"
+      ],
+      [
+       " 7.post",
+       "\n7.post"
+      ],
+      [
+       " 8.prava",
+       "\n8.prava"
+      ],
+      [
+       " 9.info",
+       "\n9.info"
+      ],
+      [
+       " 12.pres",
+       "\n12.pres"
+      ],
+      [
+       " 13.javn",
+       "\n13.javn"
+      ],
+      [
+       " 14.osta",
+       "\n14.osta"
+      ],
+      [
+       " 2.utvr",
+       "\n2.utvr"
+      ],
+      [
+       " 3.imen",
+       "\n3.imen"
+      ],
+      [
+       " 5.bira",
+       "\n5.bira"
+      ]
+     ]
+    }
+   ],
+   "paragraphs_by_position": true,
+   "notes": [
+    "Adopted by the Assembly on 28. 2. 2002, promulgated on 11. 3. 2002 (3/02, item 54). The issue prints the law in Bosnian and then in Croatian; the Bosnian text is used. Most paragraphs are not numbered: they are counted by position.",
+    "Items that the issue prints with no space after the number ('4.prava') or run together in one line (čl. 9, 21) are written as separate lines.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): no amendment and no repeal; a bylaw under it is the rulebook on the conditions for the work of cooperatives, 15/02 (item 247), not ingested."
+   ]
+  },
+  "pravilnik-o-uslovima-kriterijima-i-postupku-zaposljavanja-u-javnim-ustanovama-osnovnog-i-srednjeg-obrazovanja": {
+   "title": "Pravilnik o uslovima, kriterijima i postupku zapošljavanja u javnim ustanovama osnovnog i srednjeg obrazovanja na području Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 53,
+   "issues": [
+    {
+     "number": "17/17",
+     "pages": [
+      32,
+      43
+     ],
+     "start": "o uslovima, kriterijima i postupku zapošljavanja",
+     "fixes": [
+      [
+       "domaćinstva\n– 0,5",
+       "domaćinstva – 0,5"
+      ],
+      [
+       "iz reda:\nZnačka",
+       "iz reda: Značka"
+      ]
+     ]
+    },
+    {
+     "number": "1/18",
+     "pages": [
+      84,
+      88
+     ],
+     "start": "o izmjenama i dopunama Pravilnika o uvjetima, kriterijima i postupku zapošljavanja"
+    },
+    {
+     "number": "15/22",
+     "pages": [
+      44,
+      48
+     ],
+     "start": "о допунама Правилника о условима, критеријима и поступку запошљавања"
+    },
+    {
+     "number": "12/23",
+     "pages": [
+      20,
+      24
+     ],
+     "start": "о измјенама и допунама Правилника о условима, критеријима и поступку запошљавања"
+    },
+    {
+     "number": "5/24",
+     "pages": [
+      47,
+      50
+     ],
+     "start": "o dopuni Pravilnika o uvjetima, kriterijima i postupku upošljavanja"
+    },
+    {
+     "number": "12/24",
+     "pages": [
+      54,
+      58
+     ],
+     "start": "о измјенама и допунама Правилника о условима, критеријима и поступку запошљавања"
+    },
+    {
+     "number": "1/25",
+     "pages": [
+      116,
+      122
+     ],
+     "start": "o izmjeni i dopuni Pravilnika o uvjetima, kriterijima i postupku upošljavanja"
+    },
+    {
+     "number": "17/25",
+     "pages": [
+      64,
+      69
+     ],
+     "start": "o izmjenama Pravilnika o uslovima, kriterijima i postupku zapošljavanja"
+    },
+    {
+     "number": "11/26",
+     "pages": [
+      111,
+      118
+     ],
+     "start": "о допунама Правилника о условима, критеријима и поступку запошљавања"
+    }
+   ],
+   "notes": [
+    "Made by the Minister under čl. 79 st. (9) of the primary law (9/15) and čl. 104 st. (11) of the secondary law (17/11); 17/17, item 737, signed 31. 10. 2017. Not an official consolidated text: the amending acts are applied to the act as adopted. 1/18 (item 134), 15/22 (847), 12/23 (763), 5/24 (363), 12/24 (794), 1/25 (154), 17/25 (1033) and 11/26 (843) applied.",
+    "17/25 and 11/26 do not name 1/25 among the amendments; 1/25 names 12/24 by its act number. 1/25 was published, nothing repeals it, and the later acts do not touch its articles (8a, 16), so it is applied.",
+    "References that the amendments left behind, kept as they stand: čl. 24 st. (7) and (8) cite st. (7), now st. (6); čl. 25 st. (6) and čl. 48 name the test of professional knowledge, whose čl. 13, 14 and 28 are deleted; čl. 41 st. (2) cites an item f) that no longer exists; čl. 12 st. (2) has the closing bracket of 11/26 with no opening one. 17/25 čl. 9 renumbers paragraphs (4) to (7) of čl. 31, which had six. 5/24 names čl. 22 st. (1) item c); the words are in st. (2) item c).",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "The forms (obrasci, prilozi) are not transcribed. 17/25 čl. 8 and 11/26 čl. 2 (in part) and 3 change forms only.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only the eight above."
+   ],
+   "repealed": {
+    "čl. 13": {
+     "by": "17/25 čl. 2",
+     "footnote": "Član 13. briše se."
+    },
+    "čl. 14": {
+     "by": "17/25 čl. 3",
+     "footnote": "Član 14. briše se."
+    },
+    "čl. 28": {
+     "by": "17/25 čl. 7",
+     "footnote": "Član 28. briše se"
+    }
+   }
+  },
+  "uredba-o-polaganju-strucnog-ispita-u-ustanovama-predskolskog-osnovnog-i-srednjeg-obrazovanja": {
+   "title": "Uredba o polaganju stručnog ispita u ustanovama predškolskog, osnovnog i srednjeg obrazovanja na području Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 45,
+   "issues": [
+    {
+     "number": "15/18",
+     "pages": [
+      0,
+      16
+     ],
+     "start": "o polaganju stručnog ispita",
+     "fixes": [
+      [
+       "za rad u odgojno\n- obrazovnim",
+       "za rad u odgojno - obrazovnim"
+      ],
+      [
+       "obrazovanja u odgojno\n- obrazovnim",
+       "obrazovanja u odgojno - obrazovnim"
+      ],
+      [
+       "ocjenama:\n„položio",
+       "ocjenama: „položio"
+      ]
+     ]
+    },
+    {
+     "number": "10/20",
+     "pages": [
+      76,
+      79
+     ],
+     "start": "о допуни Уредбе о полагању стручног испита"
+    },
+    {
+     "number": "10/21",
+     "pages": [
+      0,
+      4
+     ],
+     "start": "о измјенама и допунама Уредбе о полагању стручног испита"
+    },
+    {
+     "number": "1/24",
+     "pages": [
+      93,
+      97
+     ],
+     "start": "o izmjenama i dopunama Uredbe o polaganju stručnog ispita"
+    },
+    {
+     "number": "12/24",
+     "pages": [
+      0,
+      4
+     ],
+     "start": "о измјени и допуни Уредбе о полагању стручног испита"
+    }
+   ],
+   "notes": [
+    "Made by the Government on 26. 9. 2018 under čl. 49 of the preschool law (12/09), čl. 92 of the primary law (9/15) and čl. 115 of the secondary law (17/11); 15/18, item 730. Not an official consolidated text: the amending acts are applied to the act as adopted. 10/20, 10/21 (item 571), 1/24 (item 4) and 12/24 (item 703) applied. Not applied, transitional: 10/21 čl. 14 (training begun or ended before it), 1/24 čl. 4 (deadline for criteria and the list of subjects), 12/24 čl. 3 (pending exams end under the decree as amended).",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them. 10/21 čl. 13 prints its paragraph numbers ')1('; they are written '(1)'.",
+    "The forms (obrasci, prilozi) are not transcribed.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only the four above."
+   ],
+   "repealed": {
+    "čl. 12": {
+     "by": "12/24 čl. 2",
+     "footnote": "Члан 12. брише се."
+    }
+   }
+  },
+  "uredba-o-pravilima-nacinu-i-kriterijima-ocjenjivanja-rada-vannastavnog-osoblja": {
+   "title": "Uredba o pravilima, načinu i kriterijima ocjenjivanja rada vannastavnog osoblja u javnim ustanovama osnovnog i srednjeg obrazovanja na području Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 18,
+   "issues": [
+    {
+     "number": "16/18",
+     "pages": [
+      0,
+      12
+     ],
+     "start": "o pravilima, načinu i kriterijima ocjenjivanja"
+    },
+    {
+     "number": "1/23",
+     "pages": [
+      17,
+      21
+     ],
+     "start": "o izmjeni Uredbe o pravilima, načinu i kriterijima",
+     "fixes": [
+      [
+       "Č�lanak 2. (Vannastavno osoblje) ",
+       "Članak 2.\n(Vannastavno osoblje)\n"
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    "Made by the Government on 3. 10. 2018 under čl. 117 st. (4) of the secondary law (17/11) and čl. 96 st. (1) of the primary law (9/15); 16/18, item 812. Not an official consolidated text: the amending acts are applied to the act as adopted. 1/23 (item 2), which replaces čl. 2, applied; it prints 'obrazovanoj'.",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "The forms (obrasci, prilozi) are not transcribed.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 1/23."
+   ]
+  },
+  "pravilnik-o-ocjenjivanju-rada-i-stjecanju-viseg-strucnog-zvanja": {
+   "title": "Pravilnik o ocjenjivanju rada i stjecanju višeg stručnog zvanja nastavnika, profesora i stručnih suradnika u osnovnim i srednjim školama te odgajatelja u predškolskim ustanovama i domovima učenika",
+   "rank": "bylaw",
+   "expected": 30,
+   "issues": [
+    {
+     "number": "3/10",
+     "pages": [
+      5,
+      19
+     ],
+     "start": "o ocjenjivanju rada i stjecanju višeg",
+     "fixes": [
+      [
+       "proﬁ l i stručnu",
+       "profil i stručnu"
+      ],
+      [
+       "proﬁ l i stručna",
+       "profil i stručna"
+      ],
+      [
+       "preze ntacije",
+       "prezentacije"
+      ],
+      [
+       "vanško lskim",
+       "vanškolskim"
+      ],
+      [
+       "kalendaru Mini starstva",
+       "kalendaru Ministarstva"
+      ],
+      [
+       "Federalnog mini starstva",
+       "Federalnog ministarstva"
+      ],
+      [
+       "priru čnika",
+       "priručnika"
+      ],
+      [
+       "stru čne",
+       "stručne"
+      ],
+      [
+       "Evro pe",
+       "Evrope"
+      ],
+      [
+       "obra zovnoj",
+       "obrazovnoj"
+      ],
+      [
+       "nas tavnika",
+       "nastavnika"
+      ],
+      [
+       "st ručni",
+       "stručni"
+      ],
+      [
+       "iz struke\n- koji",
+       "iz struke - koji"
+      ],
+      [
+       "iz članka\n7. ovog",
+       "iz članka 7. ovog"
+      ]
+     ],
+     "divided": [
+      "ocjenji-vanja",
+      "na-stavnom",
+      "pred-školskim",
+      "prona-laženje"
+     ]
+    }
+   ],
+   "notes": [
+    "Made by the Minister of Education, Science, Culture and Sport under čl. 128 and 129 of the secondary law (6/04), čl. 79 of the primary law (6/04) and čl. 58 of the preschool law (12/09); 3/10, item 58. Čl. 29 ends the rulebook of 8/08. The laws it cites have since been replaced; no act that ends the rulebook was found.",
+    "The text layer of 3/10 gives wrong code points for č, ć, đ, Č and Ć; they are replaced one for one. Spaces inside words are closed. Kept as published: 'ovlaćena', 'imanuje', 'Ministrastva', '16(2x8)'.",
+    "The forms (obrasci, prilozi) are not transcribed.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): no amendment and no repeal."
+   ]
+  },
+  "pravilnik-o-laksim-i-tezim-povredama-radnih-duznosti-u-srednjim-skolama": {
+   "title": "Pravilnik o lakšim i težim povredama radnih dužnosti, odgovornosti za materijalnu štetu, organe vođenja postupka, odgovornosti istih i pravila postupka u srednjim školama",
+   "rank": "bylaw",
+   "expected": 20,
+   "issues": [
+    {
+     "number": "9/14",
+     "pages": [
+      22,
+      31
+     ],
+     "start": "о лакшим и тежим повредама радних дужности",
+     "divided": [
+      "по-ступка"
+     ]
+    }
+   ],
+   "first_part": "I ОПШТЕ ОДРЕДБЕ",
+   "notes": [
+    "Made by the Minister of Education, Science, Culture and Sport under čl. 119 of the secondary law (17/11); 9/14, item 393, signed 17. 6. 2014. The law has since been replaced by the consolidated text 10/20; no act that ends the rulebook was found. The Ministry's list also names a rulebook of this title in 2/11; the registers show only 9/14.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): no amendment and no repeal."
+   ]
+  },
+  "kriteriji-o-utvrdjivanju-uslova-za-izbor-i-imenovanje-direktora-osnovne-skole": {
+   "title": "Kriteriji o utvrđivanju uslova na osnovu kojih se vrši izbor i imenovanje kandidata za direktora osnovne škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 10,
+   "issues": [
+    {
+     "number": "11/14",
+     "pages": [
+      70,
+      77
+     ],
+     "start": "о утврђивању услова на основу којих се врши избор и именовање кандидата за директора основне школе",
+     "points": true,
+     "open": [
+      "I"
+     ],
+     "fixes": [
+      [
+       "\nIX Тумачење",
+       "\nČlan IX.\nТумачење"
+      ],
+      [
+       "X Ови критерији",
+       "Član X.\nОви критерији"
+      ],
+      [
+       "I.\n1) Овим",
+       "I.\n(1) Овим"
+      ]
+     ],
+     "divided": [
+      "кан-дидата",
+      "шко-ле"
+     ]
+    },
+    {
+     "number": "15/21",
+     "pages": [
+      74,
+      79
+     ],
+     "start": "о допуни Критерија о утврђивању услова на основу којих се врши избор и именовање кандидата за директора основне школе",
+     "on_title": "I У Критеријима"
+    },
+    {
+     "number": "20/22",
+     "pages": [
+      11,
+      15
+     ],
+     "start": "o izmjenama i dopunama Kriterija o utvrđivanju uslova na osnovu kojih se vrši izbor i imenovanje kandidata za direktora osnovne"
+    },
+    {
+     "number": "9/26",
+     "pages": [
+      48,
+      62
+     ],
+     "start": "о измјенама и допунама Критерија о утврђивању услова на основу којих се врши избор и именовање кандидата за директора основне школе",
+     "on_title": "I У Критеријима"
+    }
+   ],
+   "notes": [
+    "Made by the Ministry of Education, Science, Culture and Sport under čl. 90 st. 16 of the primary law (6/04); 11/14, item 445. Not an official consolidated text: the amending acts are applied to the act as adopted. 15/21 (item 867), 20/22 (item 1146) and 9/26 (item 688) applied.",
+    "The act is divided into points (tačke) I to X; their entries are čl. I to čl. X, cited as tačka I to X. Point I prints its first paragraph number '1)'; it is written '(1)'.",
+    "20/22 names the amendment of 2021 as '5/21'; the act is in 15/21. Kept as published: 'даљеме' (IV).",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only the three above."
+   ]
+  },
+  "kriteriji-o-utvrdjivanju-uslova-za-izbor-i-imenovanje-direktora-srednje-skole": {
+   "title": "Kriteriji o utvrđivanju uslova na osnovu kojih se vrši izbor i imenovanje kandidata za direktora srednje škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 10,
+   "issues": [
+    {
+     "number": "11/14",
+     "pages": [
+      70,
+      77
+     ],
+     "start": "о утврђивању услова на основу којих се врши избор и именовање кандидата за директора средње школе",
+     "points": true,
+     "open": [
+      "I"
+     ],
+     "fixes": [
+      [
+       "\nIX Тумачење",
+       "\nČlan IX.\nТумачење"
+      ]
+     ],
+     "divided": [
+      "до-кументацију"
+     ]
+    },
+    {
+     "number": "15/21",
+     "pages": [
+      74,
+      79
+     ],
+     "start": "о допуни Критерија о утврђивању услова на основу којих се врши избор и именовање кандидата за директора средње школе",
+     "on_title": "I У Критеријима"
+    },
+    {
+     "number": "20/22",
+     "pages": [
+      11,
+      15
+     ],
+     "start": "o izmjenama i dopunama Kriterija o utvrđivanju uslova na osnovu kojih se vrši izbor i imenovanje kandidata za direktora srednje"
+    },
+    {
+     "number": "9/26",
+     "pages": [
+      48,
+      62
+     ],
+     "start": "о измјенама и допунама Критерија о утврђивању услова на основу којих се врши избор и именовање кандидата за директора средње школе",
+     "on_title": "I У Критеријима"
+    }
+   ],
+   "notes": [
+    "Made by the Ministry of Education, Science, Culture and Sport under čl. 130 st. 14 of the secondary law (17/11); 11/14, item 446. Not an official consolidated text: the amending acts are applied to the act as adopted. 15/21 (item 868), 20/22 (item 1147) and 9/26 (item 689) applied.",
+    "The act is divided into points (tačke) I to X; their entries are čl. I to čl. X, cited as tačka I to X.",
+    "20/22 names the amendment of 2021 as '5/21'; the act is in 15/21. Kept as published: 'даљеме' (IV); 9/26 adds words after 'директора', the sentence of VI ends 'директора школе'.",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only the three above."
+   ]
+  },
+  "pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-osnovne-skole": {
+   "title": "Pravilnik o prijevremenom razrješenju i postupku utvrđivanja odgovornosti ravnatelja osnovne škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 21,
+   "issues": [
+    {
+     "number": "2/21",
+     "pages": [
+      119,
+      126
+     ],
+     "start": "o prijevremenom razrješenju i postupku utvrđivanja odgovornosti ravnatelja osnovne",
+     "fixes": [
+      [
+       "iz stavka\n(1) točka e)",
+       "iz stavka (1) točka e)"
+      ]
+     ]
+    },
+    {
+     "number": "9/26",
+     "pages": [
+      48,
+      62
+     ],
+     "start": "о измјенама и допунама Правилника о пријевременом разрјешењу и поступку утврђивања одговорности директора основне"
+    }
+   ],
+   "notes": [
+    "Made by the Ministry of Education and Science under čl. 114 st. (4) of the primary law (10/20); 2/21, item 267. It ends the rulebook of 16/18 on the same subject. Not an official consolidated text: the amending acts are applied to the act as adopted. 9/26 (item 683) applied.",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them. Two divisions are numbered 'V.' in the issue.",
+    "Čl. 9 cites as grounds the article of the school law on dismissal and, by čl. 94, the Labour Act of the FBiH; 9/26 makes the stop of the time limits in čl. 9 and 11 during sick leave depend on a serious illness of the collective agreement.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 9/26."
+   ]
+  },
+  "pravilnik-o-prijevremenom-razrjesenju-i-postupku-utvrdjivanja-odgovornosti-ravnatelja-srednje-skole": {
+   "title": "Pravilnik o prijevremenom razrješenju i postupku utvrđivanja odgovornosti ravnatelja srednje škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 21,
+   "issues": [
+    {
+     "number": "2/21",
+     "pages": [
+      119,
+      126
+     ],
+     "start": "o prijevremenom razrješenju i postupku utvrđivanja odgovornosti ravnatelja srednje",
+     "fixes": [
+      [
+       "iz stavka\n(1) točka e)",
+       "iz stavka (1) točka e)"
+      ]
+     ]
+    },
+    {
+     "number": "9/26",
+     "pages": [
+      48,
+      62
+     ],
+     "start": "о измјенама и допунама Правилника о пријевременом разрјешењу и поступку утврђивања одговорности директора средње"
+    }
+   ],
+   "notes": [
+    "Made by the Ministry of Education and Science under čl. 135 st. (4) of the secondary law (10/20); 2/21, item 268. It ends the rulebook of 16/18 on the same subject. Not an official consolidated text: the amending acts are applied to the act as adopted. 9/26 (item 684) applied.",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "Čl. 9 cites as grounds the article of the school law on dismissal and, by čl. 94, the Labour Act of the FBiH; 9/26 makes the stop of the time limits in čl. 9 and 11 during sick leave depend on a serious illness of the collective agreement.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 9/26."
+   ]
+  },
+  "uredba-o-uvjetima-kriterijima-postupku-i-nacinu-imenovanja-te-nacinu-rada-skolskog-odbora-za-osnovne-skole": {
+   "title": "Uredba o uvjetima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za osnovne škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 30,
+   "issues": [
+    {
+     "number": "6/21",
+     "pages": [
+      7,
+      36
+     ],
+     "start": "o uvjetima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za osnovne",
+     "fixes": [
+      [
+       "komisiji od pet\n(5) članova",
+       "komisiji od pet (5) članova"
+      ],
+      [
+       "komisiji od tri\n(3) člana",
+       "komisiji od tri (3) člana"
+      ],
+      [
+       "stranke, 6.da",
+       "stranke,\n6.da"
+      ],
+      [
+       "propisom, 7.da",
+       "propisom,\n7.da"
+      ]
+     ]
+    },
+    {
+     "number": "16/21",
+     "pages": [
+      1,
+      5
+     ],
+     "start": "o izmjenama i dopunama Uredbe o uslovima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za osnovne"
+    },
+    {
+     "number": "12/22",
+     "pages": [
+      0,
+      10
+     ],
+     "start": "о измјенама и допунама Уредбе о условима, критеријима, поступку и начину именовања, те начину рада школског одбора за основне"
+    }
+   ],
+   "notes": [
+    "Made by the Government on 9. 3. 2021 under čl. 104 st. (16) of the primary law (10/20); 6/21, item 310. It ends the decree of 12/20. Not an official consolidated text: the amending acts are applied to the act as adopted. 16/21 (item 881) and 12/22 (item 541) applied. Not applied, transitional: 16/21 čl. 8 (pending appointments end under the decree) and 12/22 čl. 13 to 16 (annexes, the competition for the new boards, bylaws, new rules of procedure).",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "The forms (obrasci, prilozi) are not transcribed. The annexes (Prilog I to III) are application forms.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 16/21 and 12/22."
+   ]
+  },
+  "uredba-o-uvjetima-kriterijima-postupku-i-nacinu-imenovanja-te-nacinu-rada-skolskog-odbora-za-srednje-skole": {
+   "title": "Uredba o uvjetima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za srednje škole čiji je osnivač Skupština Tuzlanskog kantona",
+   "rank": "bylaw",
+   "expected": 30,
+   "issues": [
+    {
+     "number": "6/21",
+     "pages": [
+      7,
+      36
+     ],
+     "start": "o uvjetima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za srednje",
+     "fixes": [
+      [
+       "komisiji od pet\n(5) članova",
+       "komisiji od pet (5) članova"
+      ],
+      [
+       "i 11/20\n- u",
+       "i 11/20 - u"
+      ],
+      [
+       "stavak 1.\nUstava",
+       "stavak 1. Ustava"
+      ]
+     ]
+    },
+    {
+     "number": "16/21",
+     "pages": [
+      1,
+      5
+     ],
+     "start": "o izmjenama i dopunama Uredbe o uslovima, kriterijima, postupku i načinu imenovanja, te načinu rada školskog odbora za srednje"
+    },
+    {
+     "number": "12/22",
+     "pages": [
+      0,
+      10
+     ],
+     "start": "о измјенама и допунама Уредбе о условима, критеријима, поступку и начину именовања, те начину рада школског одбора за средње"
+    }
+   ],
+   "notes": [
+    "Made by the Government on 9. 3. 2021 under čl. 124 st. (14) of the secondary law (10/20); 6/21, item 311. It ends the decree of 12/20. Not an official consolidated text: the amending acts are applied to the act as adopted. 16/21 (item 882) and 12/22 (item 542) applied. Not applied, transitional: 16/21 čl. 8 (pending appointments end under the decree) and 12/22 čl. 13 to 16 (annexes, the competition for the new boards, bylaws, new rules of procedure).",
+    "The issues are printed in the three official languages in turn; every text keeps the language and script of the issue that printed it, so the text mixes them.",
+    "The forms (obrasci, prilozi) are not transcribed. The annexes (Prilog I to III and IV) are application forms.",
+    "Amendment check: the gazette's chronological registers for 1994 to 2025 and the text of the issues 1/26 to 14/26 were searched for acts naming this one (15/26 to 20/26 are not on the site, read 2027-01-01): only 16/21 and 12/22."
+   ]
+  }
+ }
+}

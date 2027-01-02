@@ -1,0 +1,397 @@
+[
+ {
+  "op": "insert_paragraph",
+  "by": "10/20 čl. 1",
+  "article": "čl. 25",
+  "after": 3,
+  "expect": "(3) Stručni ispit se polaže ",
+  "text": "(4) Изузетно, уколико је усљед проглашеног стања природне или друге несреће током наставне године дошло до прекида редовног рада и функционисања школе, полагање стручног испита организује се и проводи у складу са посебном одлуком директора Педагошког завода."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/20 čl. 1",
+  "article": "čl. 25",
+  "after": 4,
+  "expect": "(4) Изузетно, уколико је усљ",
+  "text": "(5) Одлуком из става (4) овог члана, уређује се вријеме и мјесто, као и начин полагања стручног испита."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "f) Pripravnik je lice koje prvi put zasniva radni odnos u struci za koje se obrazovalo radi stručnog osposobljavanja za samostalan rad (u daljem tekstu: kandidat),",
+  "new": "ф) Приправник је лице које први пут заснива радни однос у занимању за које се образовало, а које је обавезно положити стручни испит (у даљем тексту: кандидат)",
+  "note": "The new text has no punctuation at its end; written as printed."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "\ng) Lice na stručnom osposobljavanju za rad u odgojno - obrazovnim ustanovama je lice koje ima prethodno radno iskustvo u svojoj struci više od jedne godine van odgojno - obrazovnog procesa (u daljem tekstu: kandidat),",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "h) Lice na stručnom osposobljavanju bez zasnivanja radnog odnosa je lice sa odgovarajućom stručnom spremom, koje se osposobljava za samostalan rad u zanimanju za koje je obrazovano, bez zasnivanja radnog odnosa (u daljem tekstu: kandidat),",
+  "new": "х) Лице на стручном оспособљавању без заснивања радног односа је лице којем је стручни испит услов за обављање послова занимања за које се образовало, а које се прима на стручно оспособљавање за самосталан рад без заснивања радног односа (у даљем тексту: кандидат)",
+  "note": "The new text has no punctuation at its end; written as printed."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "i) Mentor je lice koje ima odgovarajući profil i stručnu spremu utvrđenu zakonima i NPP, položen stručni ispit, stečeno stručno zvanje nastavnik-mentor ili nastavnik-savjetnik i izvodi nastavu, a koje podržava i prati rad kandidata, tokom pripravničkog staža radi osposobljavanja za samostalan rad u neposrednom odgojno obrazovnom radu,",
+  "new": "и) Ментор је лице које инструира и надзире кандидата за вријеме обављања стажирања.",
+  "added": "и) Ментор је лице које инструира и надзире кандидата за вријеме обављања стажирања"
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 1",
+  "article": "čl. 2",
+  "paragraph": 1,
+  "old": "l) Pedagoško-psihološko i metodičko-didaktičko obrazovanje je obrazovanje koje se stiče izučavanjem grupe predmeta na fakultetu koji obrazuje nastavnički kadar a sastoji se iz pedagogije, psihologije, didaktike i metodike nastave određenog predmeta, a organizuje se za nastavnike koji tokom redovnog školovanja nisu izučavali ove predmete.",
+  "new": "l) Pedagoško-psihološko i metodičko-didaktičko obrazovanje je obrazovanje koje se stiče izučavanjem grupe predmeta na fakultetu koji obrazuje nastavnički kadar a sastoji se iz pedagogije, psihologije, didaktike i metodike nastave određenog predmeta, a organizuje se za nastavnike koji tokom redovnog školovanja nisu izučavali ove predmete.\nм) Стручни испит је испит који је сваки кандидат обавезан положити пред испитном комисијом, након стицања прописаних услова, како би стекао право на самосталан рад на пословима одгоја и образовања",
+  "note": "The new text has no punctuation at its end; written as printed."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/21 čl. 2",
+  "article": "čl. 3",
+  "expect": "(1) Period stažiranja podraz",
+  "paragraphs": [
+   "(1) Стажирање се обавља у одгојно-образовној установи уз подршку и надзор ментора.",
+   "(2) Вријеме стажирања подразумијева сиситемски приступ пружања подршке кандидату како би испунио услове за полагање стручног испита.",
+   "(3) Стажирање траје 12 мјесеци након чега кандидат стиче право полагања стручног испита, осим за кандидате који стажирање обављају у установама предшколског одгоја и образовања, у складу са одредбама Закона о предшколском одгоју и образовању, чије стажирање траје осам мјесеци.",
+   "(4) Стажирати су обавезни сви кандидати којима је полагање стручног испита услов за заснивање радног односа у одгојно-образовним установама."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 2",
+  "article": "čl. 3",
+  "field": "heading",
+  "old": "(Trajanje stažiranja)",
+  "new": "(Трајање стажирања)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/21 čl. 3",
+  "article": "čl. 4",
+  "paragraph": 2,
+  "expect": "(2) Stručni ispit je ispit k"
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/21 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 8,
+  "expect": "(8) Lica zadužena za rad sa "
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 8,
+  "old": "(9) Mentor može obučavat",
+  "new": "(8) Mentor može obučavat",
+  "inflected": true,
+  "note": "Renumbered by 10/21 čl. 4."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 4",
+  "article": "čl. 5",
+  "paragraph": 9,
+  "old": "(10) U spornim slučajevi",
+  "new": "(9) U spornim slučajevi",
+  "inflected": true,
+  "note": "Renumbered by 10/21 čl. 4."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 5",
+  "article": "čl. 8",
+  "paragraph": 1,
+  "old": "g) kandidatu omogući pristup pravnim propisima koji regulišu oblast obrazovanja,",
+  "new": "г) упозна кандидата са релевантним правним прописима из области образовања и радних односа,"
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/21 čl. 6",
+  "article": "čl. 9",
+  "paragraph": 5,
+  "expect": "(5) Pripravnički staž počinj",
+  "text": "(5) Стажирање тече од момента потписивања уговора о стажирању."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 7",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " u cijelosti i ravnomjerno",
+  "new": ""
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 7",
+  "article": "čl. 10",
+  "paragraph": 1,
+  "old": " po mjesecima",
+  "new": ""
+ },
+ {
+  "op": "replace_article",
+  "by": "10/21 čl. 8",
+  "article": "čl. 14",
+  "expect": "(1) Stažiranje se može preki",
+  "paragraphs": [
+   "(1) Уколико је у току трајања стажирања кандидат био одсутан из одгојно-образовне установе у којој обавља стажирање дуже од 30 дана, усљед теже болести или порођаја, а до истека периода на који је закључен уговор о стажирању је испунио све активности предвиђене планом стажирања, истом ће се омогућити полагање стручног испита.",
+   "(2) Уколико је у току трајања стажирања кандидат био одсутан из одгојно-образовне установе у којој обавља стажирање дуже од 30 дана, усљед теже болести или порођаја, а до истека периода на који је закључен уговор о стажирању није испунио све активности предвиђене планом стажирања, истом ће се омогућити наставак стажирања, у својству лица на стручном оспособљавању без заснивања радног односа, ради испуњења преосталих активности из плана стажирања.",
+   "(3) Наставак стажирања из става (2) овог члана евидентираће се на одговарајући начин у документацији прописаној члановима 10. и 11. ове уредбе."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 8",
+  "article": "čl. 14",
+  "field": "heading",
+  "old": "(Prekid stažiranja i prelazak u drugu odgojno - obrazovnu ustanovu)",
+  "new": "(Прекид стажирања)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ },
+ {
+  "op": "delete_paragraph",
+  "by": "10/21 čl. 9",
+  "article": "čl. 20",
+  "paragraph": 4,
+  "expect": "(4) Ukoliko je kandidat u to"
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 9",
+  "article": "čl. 20",
+  "paragraph": 4,
+  "old": "(5) Kopije dokumentacije",
+  "new": "(4) Kopije dokumentacije",
+  "inflected": true,
+  "note": "Renumbered by 10/21 čl. 9."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 9",
+  "article": "čl. 20",
+  "paragraph": 5,
+  "old": "(6) Nakon dobijanja Rješ",
+  "new": "(5) Nakon dobijanja Rješ",
+  "inflected": true,
+  "note": "Renumbered by 10/21 čl. 9."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 9",
+  "article": "čl. 20",
+  "paragraph": 6,
+  "old": "(7) Odgojno – obrazovna ",
+  "new": "(6) Odgojno – obrazovna ",
+  "inflected": true,
+  "note": "Renumbered by 10/21 čl. 9."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "10/21 čl. 10",
+  "article": "čl. 35",
+  "paragraph": 4,
+  "expect": "(4) Podaci u knjizi su trajn",
+  "text": "(4) Књига евиденције је документ трајне вриједности."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/21 čl. 11",
+  "article": "čl. 36",
+  "expect": "(1) Bibliotekar, viši knjižn",
+  "paragraphs": [
+   "Остали упосленици у одгојно–образовним установама, који нису обухваћени овом уредбом, полажу стручни испит у складу са одговарајућим прописима."
+  ]
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 11",
+  "article": "čl. 36",
+  "field": "heading",
+  "old": "(Stručni ispiti ostalih uposlenika)",
+  "new": "(Стручни испит осталих упосленика)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "10/21 čl. 12",
+  "article": "čl. 37",
+  "after": 1,
+  "expect": "Položen stručni ispit za sam",
+  "text": "(2) О признавању положеног стручног испита из претходног става овог члана посебно рјешење доноси Педагошки завод."
+ },
+ {
+  "op": "replace_article",
+  "by": "10/21 čl. 13",
+  "article": "čl. 39",
+  "expect": "(1) Lice koje je položilo st",
+  "paragraphs": [
+   "(1) Лице које је положило стручни испит за рад у одгојно–образовним установама у другој држави, а које посједује диплому издату на територији Босне и Херцеговине или диплому признату у Босни и Херцеговини, како би стекло право на самосталан рад на пословима одгоја и образовања на подручју Тузланског кантона, дужно је положити општи дио стручног испита док се исто ослобађа обавезе полагања посебног дијела стручног испита.",
+   "(2) Захтјев за полагање општег дјела стручног испита и ослобађање од обавезе полагања посебног дијела стручног испита подноси се Педагошком заводу. Уз захтјев се обавезно доставља овјерена копијa дипломе о завршеном образовању са рјешењем о признавању, уколико се ради о дипломи стеченој у другој држави, оригинал или овјерена копија исправе којом се доказује положен стручни испит за рад у одгојно–образовним установама у другој држави и програм стручног испита одгојно–образовног система државе у којој је испит положен.",
+   "(3) О захтјеву из става (2) овог члана Педагошки завод одлучује посебним рјешењем.",
+   "(4) Рјешење из става (3) овог члана обавезно садржи и садржаје из којих ће бити реализовано полагање општег дијела стручног испита."
+  ],
+  "note": "10/21 prints the paragraph numbers as ')1('; written (1)."
+ },
+ {
+  "op": "replace",
+  "by": "10/21 čl. 13",
+  "article": "čl. 39",
+  "field": "heading",
+  "old": "(Stručni ispit položen po programu druge države)",
+  "new": "(Стручни испит положен по програму друге државе)",
+  "note": "The amending act reprints the title, in its own language, with the article."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 1,
+  "expect": "(1) Za mentora se imenuje li",
+  "text": "(1) Za mentora se imenuje osoba koja ima stručni profil i stručnu spremu za rad na određenom nastavnom predmetu sukladno NPP-u za taj predmet i minimalno stečeno više stručno zvanje ,,mentor“."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 2,
+  "expect": "(2) Ukoliko u matičnoj odgoj",
+  "text": "(2) Iznimno, za mentora se može imenovati uposlenik druge odgojno-obrazovne ustanove koji ispunjava uvjete za imenovanje mentora propisane ovom uredbom, ukoliko u odgojno - obrazovnoj ustanovi koja imenuje mentora (u daljem tekstu: matična ustanova) istoga nije moguće imenovati sukladno stavku (1) ovog članka, a uz pisanu suglasnost ravnatelja odgojno-obrazovne ustanove iz koje se vrši imenovanje mentora."
+ },
+ {
+  "op": "replace_paragraph",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 4,
+  "expect": "(4) Izuzetno, za mentora se ",
+  "text": "(4) Ukoliko u matičnoj ustanovi nema osobe koja ispunjava uvjete iz stavka (1) ovog članka, niti je imenovanje mentora moguće izvršiti sukladno stavku (2) ovog članka, za mentora može biti imenovan uposlenik matične ili druge odgojno–obrazovne ustanove sa položenim stručnim ispitom u naobrazbi, uz prethodno pribavljenu suglasnost Pedagoškog zavoda Tuzlanskog kantona (u daljem tekstu: Pedagoški zavod), a sukladno kriterijima koje utvrđuje Pedagoški zavod."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "after": 4,
+  "expect": "(4) Ukoliko u matičnoj ustan",
+  "text": "(5) U slučaju da matična ustanova, za predmete koji su rijetko zastupljeni ili koji su u odgojno-obrazovnim ustanovama zastupljeni sa manjim brojem časova, za određeni profil stručne spreme ne može imenovati mentora sa najmanje ½ norme časova/rada u matičnoj ustanovi ili drugoj odgojno – obrazovnoj ustanovi, ista može za mentora, uz prethodnu suglasnost Pedagoškog zavoda, imenovati osoba koja ima manje od ½ norme časova, ukoliko takva osoba u okviru svog radnog vremena može adekvatno ispuniti sve obveze mentora propisane ovom uredbom, što se utvrđuje u svakom konkretnom slučaju."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 10,
+  "old": "(9) U spornim slučajevim",
+  "new": "(10) U spornim slučajevim",
+  "inflected": true,
+  "note": "Renumbered by 1/24 čl. 1."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 9,
+  "old": "(8) Mentor može obučavat",
+  "new": "(9) Mentor može obučavat",
+  "inflected": true,
+  "note": "Renumbered by 1/24 čl. 1."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 8,
+  "old": "(7) Kao mentor kandidatu",
+  "new": "(8) Kao mentor kandidatu",
+  "inflected": true,
+  "note": "Renumbered by 1/24 čl. 1."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 7,
+  "old": "(6) Odluku o imenovanju ",
+  "new": "(7) Odluku o imenovanju ",
+  "inflected": true,
+  "note": "Renumbered by 1/24 čl. 1."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 1",
+  "article": "čl. 5",
+  "paragraph": 6,
+  "old": "(5) Na osnovu dobijene s",
+  "new": "(6) Na osnovu dobijene s",
+  "inflected": true,
+  "note": "Renumbered by 1/24 čl. 1."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "1/24 čl. 2",
+  "article": "čl. 6",
+  "after": 3,
+  "expect": "(3) Odgojno – obrazovna usta",
+  "text": "(4) Iznimno, kandidat sa profilom i stručnom spremom nastavnika iz nastavnih predmeta koji su u odgojno-obrazovnim ustanovama zastupljeni sa manjim brojem časova, a prema listi nastavnih predmeta koju utvrđuje Pedagoški zavod, uz prethodnu suglasnost Ministarstva naobrazbe i znanosti Tuzlanskog kantona (u daljem tekstu: Ministarstvo), može stažirati u više odgojno-obrazovnih ustanova, s tim da obveze utvrđene člankom 8. točka b) i člankom 9. stavci (1), (4) i (8) ove uredbe, realizira odgojno-obrazovna ustanova u kojoj kandidat ima najveći fond časova."
+ },
+ {
+  "op": "replace",
+  "by": "1/24 čl. 3",
+  "article": "čl. 22",
+  "paragraph": 4,
+  "old": " obrazovanja i nauke Tuzlanskog kantona",
+  "new": "",
+  "note": "1/24 (Croatian) quotes 'naobrazbe i znanosti Tuzlanskog kantona'."
+ },
+ {
+  "op": "insert_paragraph",
+  "by": "12/24 čl. 1",
+  "article": "čl. 6",
+  "after": 2,
+  "expect": "(2) U okviru najmanje 1/3 pr",
+  "text": "(3) Кандидат са завршеним двопредметним или вишепредметним студијем у току стажирања се може оспособљавати на једном од предмета за које се образовао током студија."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 5,
+  "old": "(4) Iznimno, kandidat sa",
+  "new": "(5) Iznimno, kandidat sa",
+  "inflected": true,
+  "note": "Renumbered by 12/24 čl. 1."
+ },
+ {
+  "op": "replace",
+  "by": "12/24 čl. 1",
+  "article": "čl. 6",
+  "paragraph": 4,
+  "old": "(3) Odgojno – obrazovna ",
+  "new": "(4) Odgojno – obrazovna ",
+  "inflected": true,
+  "note": "Renumbered by 12/24 čl. 1."
+ },
+ {
+  "op": "repeal",
+  "by": "12/24 čl. 2",
+  "article": "čl. 12",
+  "expect": [
+   "(1) Kandidat sa završenim dv"
+  ]
+ }
+]
