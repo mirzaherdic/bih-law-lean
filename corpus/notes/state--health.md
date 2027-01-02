@@ -40,6 +40,24 @@ Acts: `state/konvencija-vijeca-evrope-o-krivotvorenju-medicinskih-proizvoda-i-sl
 - **Stricter law is no conflict**: čl. 2 st. 1 allows it.
 - **Next**: the candidate search, MH-3317.
 
+## The protocols on illicit tobacco trade and on water and health (MH-3318)
+
+Acts: `state/protokol-o-uklanjanju-nezakonite-trgovine-duhanskim-proizvodima`, `state/protokol-o-vodi-i-zdravlju`
+
+- **Norms** (265 and 149): written by hand in `scripts/corpus/tobacco_trade_water_norms.txt` (change them there and run `scripts/corpus/medicrime_tobacco_norms.py`). Tobacco trade čl. 1-31, 32 st. 1 and 5, 36 st. 2, 4, 7, 8, 40; water čl. 1-15. The bodies of the treaties and the final clauses have none (`norms_partial`).
+- **Tobacco trade: nothing applies to BiH before 3 February 2027** (`validity`, and `applies_from` on every norm). A finding may speak only of the time from that day.
+- **Tobacco trade, terms for BiH**: free zones (čl. 12 st. 1) 3 February 2030; markings on cigarettes (čl. 8 st. 3) 3 February 2032, on other tobacco products 3 February 2037. Before those days a law without them breaches nothing. The five years of čl. 8 st. 1 run from the
+  entry into force of the protocol itself (25 September 2018) and concern the global regime.
+- **Tobacco trade, no crime is prescribed**: čl. 14 st. 1 asks that conduct be unlawful, and st. 2 leaves to the party which of it is a crime; a misdemeanour is enough. Čl. 16 st. 3 keeps defences and description to domestic law.
+- **Tobacco trade, how strong each duty is**: licences are firm only for manufacture, import and export (čl. 6 st. 1, and a control system is enough); for retail, growing, transport and wholesale the party only 'nastoji' (st. 2). Čl. 9 and 10 mostly 'prema potrebi'; firm: čl. 9 st. 5 (records four years).
+  Banning internet sale is only to be considered (čl. 11 st. 2); čl. 17 is a recommendation. Čl. 12 st. 2 forbids the mixing itself, in the passive, whoever does it.
+- **Tobacco trade, legal assistance**: čl. 29 st. 6 to 24 apply only between parties with no treaty on legal assistance, čl. 30 st. 1 to 13 likewise give way to an extradition treaty: check that before a pair with the state law on legal assistance. Čl. 29 st. 14 d: maximum penalty under two years; čl. 30 st. 1 c: maximum of at least four.
+- **Water, terms that have run out**: targets (čl. 6 st. 3) 11 January 2014, surveillance, plans and capacities (čl. 8 st. 3) 11 January 2015. Whether BiH did it is a question of fact; only a law that prevents it or sets other terms can be compared.
+- **Water, exceptions to information** (čl. 10 st. 4 and 5): the protocol then asks nothing, so a law that discloses more is no conflict (čl. 4 st. 8 also allows stricter measures). Emissions and discharges are disclosed even as business secrets (st. 5 d).
+- **Wording**: both compared with the English texts; the differences are in each `meta.json`. The water text is the Aarhus Centre's, not the gazette's.
+- **Whom they bind**: the state. Read `docs/method/conflicts.md`, "A treaty that binds only the state", before a pair with a law.
+- **Next**: the candidate search, MH-3319.
+
 ## The biomedicine convention with the protocols on research and cloning (MH-3314)
 
 `state/konvencija-o-ljudskim-pravima-i-biomedicini` (the Convention), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-koji-se-odnosi-na-biomedicinska-istrazivanja` (the research protocol), `state/dodatni-protokol-uz-konvenciju-o-ljudskim-pravima-i-biomedicini-o-zabrani-kloniranja-ljudskih-bica` (the cloning protocol). Norm conventions: `corpus/conventions/human-rights.md`.

@@ -9,7 +9,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/state--agriculture.md`: agriculture, animals, plants and veterinary matters.
 `corpus/notes/state--indirect-taxation.md`: the Indirect Taxation Authority's bylaws on its staff, and the customs policy law.
 `corpus/notes/state--criminal-law.md`: the criminal code of BiH.
-`corpus/notes/state--health.md`: narcotic drugs, their List and bylaws; the MEDICRIME and tobacco control conventions.
+`corpus/notes/state--health.md`: narcotic drugs, their List and bylaws; the MEDICRIME and tobacco control conventions; the protocols on illicit tobacco trade and on water and health.
 `corpus/notes/state--education.md`: education: the treaties on recognition of qualifications, the Western Balkans agreements on higher education and the CEFTA agreements on professional qualifications; the Agency for higher education's minimum standards and its acts on experts for accreditation.
 `corpus/notes/state--labour.md`: treaties on work and social rights, the social security agreements with Croatia, Slovenia, Montenegro and North Macedonia.
 `corpus/notes/state--human-rights.md`: general human rights treaties.

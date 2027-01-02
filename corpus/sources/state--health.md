@@ -35,6 +35,9 @@ The Dutch treaty database (`https://treatydatabase.overheid.nl/en/Treaty/Details
 reservation of BiH to either, which does not prove that none was made; the treaty office of the Council of Europe could not be read. English texts compared in MH-3316: MEDICRIME in an unofficial copy (en.wikisource.org; rm.coe.int refused),
 tobacco from the depositary (`https://treaties.un.org/doc/source/RecentTexts/FCTC_en.pdf`).
 
+The same database (`…/012149_p`, `…/009183_p`, read 2027-01-02, MH-3318) gives BiH's accessions: illicit tobacco trade 5 November 2026, in force 3 February 2027; water and health 13 October 2011, in force 11 January 2012. English texts compared in MH-3318:
+illicit trade in the Official Journal of the EU L 268 of 1 October 2016 (`https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:22016A1001(01)`); water in the UNECE document MP.WAT/2000/1 (unece.org answers 403; its copy of `unece.org/fileadmin/DAM/env/documents/2000/wat/mp.wat.2000.1.e.pdf` on web.archive.org).
+
 Norms: MH-3314 (biomedicine), MH-3316 (MEDICRIME, tobacco), MH-3318 (illicit trade, water); searches that wait for them: MH-3315, MH-3317, MH-3319.
 
 ## Narcotic drugs: the law 8/06, its List and bylaws (MH-3087)

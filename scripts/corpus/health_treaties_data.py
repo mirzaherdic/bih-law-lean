@@ -148,6 +148,11 @@ ACTS = {
              "foreword and contents, the closing formula and Prilog 1-4 (the decision of the Conference of the Parties, history, articles of "
              "the Framework Convention), which are not part of the protocol, and a stray title line printed before čl. 14 st. 4. 'Okvirne "
              "ncije' in čl. 3 is the print's slip.",
+            "Compared with the English text (Official Journal of the EU L 268, 1 October 2016, p. 10; čl. 1-31 and 36) the print agrees "
+             "except: čl. 6 st. 3 b the application's information 'uključuju' the points, in English it 'should include' them; čl. 8 st. 8 "
+             "'prema stavu 9', in English 'subject to paragraph 9'; čl. 21 st. 1 a 'dozvola' for licences and e 'broju predmeta' for 'case "
+             "reference information'; čl. 29 st. 14 b leaves out 'security' among the grounds of refusal; čl. 36 st. 7 'mogu zatražiti', in "
+             "English 'may require'. (MH-3318)",
             LISTS]},
     WATER: {
         "title": "Protokol o vodi i zdravlju uz Konvenciju o zaštiti i korištenju prekograničnih vodotokova i međunarodnih jezera iz 1992.",
@@ -168,6 +173,12 @@ ACTS = {
              " with the English text, or with the gazette if it becomes readable, before a finding is certified on it.",
             "Čl. 4-10 bind a legislator or an authority: measures (4), targets and dates (6), data and reports (7), surveillance and plans "
              "(8), public information (10). Slips of the copy are kept ('koncenzusom', 'ditektno'); the closing formula is left out.",
+            "Compared with the English text (UNECE, MP.WAT/2000/1 of 18 October 1999; čl. 1-15) the copy departs from it: čl. 2 st. 1 'tom "
+             "bolešću', in English 'by the condition … of any waters'; čl. 4 st. 1 'odgovarajuće mjere' and st. 2 'sve potrebne mjere', "
+             "both in English 'all appropriate measures'; čl. 4 st. 2 d 'odgovarajućih' for 'sufficient' safeguards; čl. 5 'moraju "
+             "poštivati', in English 'shall be guided by'; čl. 5 g 'najpovoljnija' for 'most acceptable and sustainable'; čl. 8 st. 1 'na "
+             "prikladan način' for 'as appropriate'; čl. 8 st. 2 other emergencies, in English 'other matters'; čl. 13 st. 2 leaves out "
+             "'which are transboundary impacts'. (MH-3318)",
             LISTS]},
 }
 
