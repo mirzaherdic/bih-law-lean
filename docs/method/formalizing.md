@@ -98,7 +98,7 @@ exception of the permission only under the four conditions of `conflicts.md`, "A
 - **One act under the state criminal code and an entity code** (MH-2455: BIH-3587 to 3590). A different band is no conflict by itself. It is a candidate for a proof only when one act of one person meets both descriptions with all
   their conditions (whose harm, whose territory, where the first offence was committed), and each code says it applies to everyone on its territory (state čl. 8, FBiH čl. 12, RS čl. 10). *Specialis* does not reach across legal orders: where one rule is
   strictly narrower, prove what it would decide in one order as a control and name it as the main objection. Also prove as controls that nothing collides if each code spoke only to its own courts (Zakon o Sudu BiH čl. 7 gives the Court of BiH
-  both codes under conditions and does not choose) or if the act were two offences. Read each code's own maximum of prison (RS thirty years, the others twenty) and its rules on mitigation. The bands themselves: `conflicts.md`, "Two penalty bands for one act".
+  both codes under conditions and does not choose) or if the act were two offences. Read each code's own maximum of prison (RS thirty years, the others twenty) and its rules on mitigation. The bands themselves: `conflicts--penalty-bands.md`, "Two penalty bands for one act".
 - `specialis` compares `scope`s as written in Lean, so a restriction you add to one norm only to
   keep the model small (a case left unmodelled) can make it look special. Put such restrictions in
   the situation type, or in both norms alike.

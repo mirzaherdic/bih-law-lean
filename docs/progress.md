@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2847 · Brass knuckles in a street fight in five cantonal public order laws: BIH-2894, 2895, 2912, 2961, 2966 proved once on one reading; they stay candidates, since no words say which item governs such a fight. Cross-check MH-3658; penalty bands split into their own method file
 - 2027-01-02 · MH-2832 · Brčko criminal code against the penal provisions and bars of the other Brčko laws: a misdemeanour beside an offence is settled by the Zakon o prekršajima čl. 61; two bars on convicted persons older than the code are candidates (BIH-4119, 4120; certify MH-3657).
 - 2027-01-02 · MH-3498 · Ingested eight Zapadnohercegovački kanton school rulebooks: exams, matura, professional exams, gifted pupils, pupils with difficulties, staff qualifications (239 articles and annexes). Filed MH-3652 to MH-3654 (norms) and MH-3655 (four rulebooks found on the way).
 - 2027-01-02 · MH-3430 · Extracted the norms of the Brčko laws on foreign exchange (23/16, 285 norms) and on payment transactions (5/01 with 23/16, 178 norms), every paragraph and item linked; the candidate search is MH-3431
