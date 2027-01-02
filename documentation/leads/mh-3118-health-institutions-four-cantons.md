@@ -14,6 +14,8 @@ Short names: USK = Unsko-sanski, TK = Tuzlanski, ZDK = Zeničko-dobojski, BPK = 
 
 Three members split 3 to 0 or 2 to 1 (33.3 %). BIH-3812 was rejected only because the Izborni zakon has its own one-third rule; neither health law has one. Lead: `out-of-scope/mh-2482.jsonl`, which names no body. Other bodies fixed at three were not searched here.
 
+MH-3545 proved both once (`BihLaw/Findings/Bih4045.lean`, `Bih4046.lean`): čl. 20 st. 1 calls itself 'ova obaveza', and no provision read gives these boards a one-third rule. Seen there and not searched: the supervisory board of three, ZZZ čl. 71 st. 3, 'uz zastupljenost oba pola'.
+
 ## Joint compliance: `BihLaw/Collective/HealthInstitutions.lean`
 
 Each group can be met at once:
