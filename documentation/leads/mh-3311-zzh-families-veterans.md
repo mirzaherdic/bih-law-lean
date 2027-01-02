@@ -29,6 +29,8 @@ support to families with children; DL = FBiH law on demobilised veterans; VL = F
 | BIH-4486 | Z čl. 22 c, d vs VL čl. 29 st. 2, HL čl. 3 st. 2 | Housing: decorated veteran before an invalid (as BIH-4345) | MH-3795 |
 | BIH-4487 | Z čl. 53 vs ZP čl. 10 | Fine on a municipality (as BIH-4343) | MH-3795 |
 
+MH-3793: BIH-4477, 4479 and 4480 proved once; BIH-4478 rejected (N čl. 15 st. 2 states the law's condition itself).
+
 ## 3. The leads of MH-3052 and MH-3308
 
 - **N čl. 6 st. (5)**, 'stavka (1) točke c)': a wrong reference (st. (2) c) is meant); mechanical, no finding. The reference of N čl. 8 st. (1) c) to čl. 5 is out of date since 16/23 (named in BIH-4480).
@@ -71,3 +73,12 @@ support to families with children; DL = FBiH law on demobilised veterans; VL = F
 | Z čl. 5 g (status proved by 17. 11. 2007) vs VL čl. 17 item 7 | Čl. 2 st. 5 of VL covers only the definitions of its own article; cantonal rights |
 | Z čl. 31 st. 2 (rulebook 'u svrhu liječenja' for social aid) | Copied words; lint-like, no finding |
 | Z čl. 48 st. 3 (Government on appeal), 40 | The law names the body; 15 days as in ZUP |
+
+## 5. Decided in MH-3794
+
+- **BIH-4482, proved once.** Čl. 2 st. 5 of VL speaks to whoever makes rules ('kod regulisanja'); that it binds the deciding body too is an inference. The proof takes a rule-maker under Z (čl. 26, 16 st. 3, 31 st. 3) and so holds on both readings.
+  The same witness may remove doubt (1) of BIH-4319 (Posavina), not tried.
+- **BIH-4483, proved once**, on the one-off aid of Z čl. 31, which no federal law on veterans gives, so HL čl. 4 does not matter.
+- **BIH-4484, rejected** as BIH-4396: Z čl. 32 st. 3 closes only the canton's own priority (Z čl. 2, 12, 30 b, 49 st. 1).
+- **Lead, not recorded as a finding**: one post, a demobilised member of the HVO who used the priority once against a demobilised member of the HOS who did not. Z čl. 32 st. 2 prefers the second (the HOS is in Z čl. 3 a), DL čl. 14 st. 2 the first
+  (the HOS is not in DL čl. 2). Compare BIH-4321 first: whether a cantonal order may rank persons whom federal law does not name.

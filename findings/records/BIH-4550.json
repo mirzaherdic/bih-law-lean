@@ -1,7 +1,7 @@
 {
   "id": "BIH-4550",
   "title": "Enrolment in the Catholic school centre and the Gazi Husrev-begova medresa in Kanton Sarajevo: by special criteria the founder adopts (Odluka 11/25 čl. 2 st. 5, čl. 7 st. 1) vs the criteria for the first grade of secondary school are set by the Government (Zakon 27/24 čl. 66 st. 2 tač. b, st. 3)",
-  "kind": "permission_conflict",
+  "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
   "severity": "medium",
@@ -50,10 +50,31 @@
       "article": "čl. 67 st. 1",
       "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
       "quote": "Pravo upisa u prvi razred srednje škole imaju učenici koji se nalaze na rang listi primljenih učenika škole nakon realizacije prijava za upis u prvi razred srednje škole putem informacionog sistema EMIS."
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 11 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "kao i druga pitanja koja su specifična za ovu vrstu škola, uređuje se posebnim ugovorom koji zaključuju Vlada i vjerska zajednica ili crkva"
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the school that enrols. Witness: a pupil of the Catholic primary school applies to the Catholic gymnasium; the founder's criteria, seen by the Ministry but adopted by no public body, decide alone (\"isključivo\"). Under the law criteria the Government has set decide, and the right to enrol comes from the ranking list after applications in EMIS. Priority: law over the Government's decision. Doubts: (1) the Government set the criteria by referring to those of the founder; the law gives it the power to set them and no power to pass it on; (2) čl. 66 may concern public schools only, but it speaks of the secondary school without a limit and the decision itself claims to cover public and private schools (čl. 4 st. 1); (3) agreements with the churches may give the founder this right; the text of the law names none here. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-  "explanation_bs": "Zakon kriterije za upis povjerava Vladi, a odluka dio upisa prepušta posebnim kriterijima osnivača.",
+  "explanation": "Found in MH-3483, proved in MH-3827 under a hypothesis (open_terms). Addressee: the school that enrols. Witness: a pupil of the primary school of the Catholic school centre applies to its gymnasium and to no other school; the founder's criteria, which the Ministry only receives for inspection, decide alone ('isključivo'). Under the law the criteria the Government has set decide. The school cannot apply only the founder's and also the Government's, so the kind is now duty_conflict. Priority: law over the Government's decision, which does not settle the pair. The main doubt, not seen in MH-3483: law čl. 11 st. 3, 4 leaves 'druga pitanja koja su specifična za ovu vrstu škola' to a contract between the Government and the church, and applies the rest of the law to these schools except in those parts. If the enrolment of the church's own pupils and boarders is such a question, čl. 66 does not apply and nothing collides (no_collision_if_specific); the theorem assumes that it is not. For that: the list names organs, hiring, curricula, textbooks and public documents, not enrolment. If the centre is no public institution, čl. 11 st. 3 does not reach it and the assumption is not needed. The contract is not in the corpus (a web search in MH-3827 found none). Other doubts: (1) the Government set the criteria by sending to those of the founder (no_collision_if_by_reference); against it, it does not know them, and the law gives it no power to pass this on; (2) čl. 66 may concern public schools only, but it speaks of the secondary school without a limit, and čl. 4 st. 1 of the decision covers public and private schools. The proof uses čl. 7 st. 1; čl. 2 st. 5, which also covers the Gazi Husrev-begova medresa, says it of a part of the enrolment without 'isključivo'. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon kriterije za upis povjerava Vladi, a odluka upis dijela kandidata u Katolički školski centar prepušta isključivo posebnim kriterijima osnivača. Sukob postoji samo ako upis tih učenika nije pitanje specifično za vjerske škole, koje član 11. stav (3) zakona ostavlja posebnom ugovoru Vlade i crkve ili vjerske zajednice. Taj ugovor nije pronađen.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "open_terms": [
+    {
+      "term": "druga pitanja koja su specifična za ovu vrstu škola",
+      "article": "čl. 11 st. 3",
+      "decided_by": "the Government and the church or religious community in their contract, under court review",
+      "why": "the law names examples and gives no test for what else is specific to church schools; the theorem assumes that the enrolment of these pupils is not such a question"
+    }
+  ],
+  "lean": {
+    "module": "BihLaw.Findings.Bih4550",
+    "theorem": "BihLaw.Findings.Bih4550.conflict"
+  }
 }

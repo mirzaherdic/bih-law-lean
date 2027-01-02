@@ -41,9 +41,22 @@
       "article": "čl. 4",
       "url": "https://web.archive.org/web/20171216045620id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/2005/zakoni/40bos.htm",
       "quote": "Prava iz člana 3. tač. od 1. do 13. ovog Zakona propisat će kantoni prema posljednjem mjestu prebivališta korisnika prava"
+    },
+    {
+      "jurisdiction": "canton:Zapadnohercegovački",
+      "rank": "law",
+      "act": "Zakon o dopunskim pravima branitelja i članova njihovih obitelji",
+      "gazette": "Narodne novine Županije Zapadnohercegovačke 3/20, 17/20, 9/22, 22/22",
+      "url": "https://www.skupstina-zzh.ba/NarodneNovineApp/nn.aspx",
+      "article": "čl. 31 st. 1",
+      "quote": "imaju pravo na jednokratnu novčanu pomoć koju će sukladno osiguranim proračunskim sredstvima dodijeliti Ministarstvo branitelja."
     }
   ],
-  "explanation": "Who: the cantonal and municipal bodies that decide on priority in housing, schooling and employment (cantonal čl. 18, 22, 32). Čl. 8 defines the holder by a closed list of six honours: five of the HVO and the Medalja otpora. The federal law lists twenty, gives every holder all rights of the rules on veterans' protection, the cantonal ones included, and has the cantons lay down the rights of čl. 3 items 1 to 13 for the holders who live there. A holder of the 'Zlatni ljiljan', an order or a police medal is refused under čl. 8 and entitled under the federal law. Separate from the candidate on čl. 3 a) (same issue): a decorated member of the police is a defender under the cantonal law but not a holder of an honour if the honour is a police medal. Priority: two legal orders, no clause. Doubt: čl. 4 of the federal law leaves it to the canton to lay the rights down, so the cantonal law may be seen as incomplete and not as a refusal; but čl. 8 says who 'smatra se' a holder. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus, no official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md).",
+  "explanation": "Who: the canton's ministry for veterans, and a holder of the 'Zlatni ljiljan' who served in the Army of the Republic of BiH, lives in the canton, and asks for the one-off aid for social need after a flood (cantonal čl. 31). Čl. 8 defines the holder of a war honour by a closed list of six: five orders of the HVO and the Medalja otpora. The federal law lists twenty and gives every holder all rights of the rules on veterans' protection, the cantonal ones included. So the ministry has to give the aid and may give it only to persons of čl. 1, among whom the holder is not: no honour of čl. 8, and no other group either, since those are defined through armed forces without the Army (BIH-4482). The same holds for a member of the police with a police medal and less than a year of service (čl. 9). The doubt first recorded, that čl. 4 of the federal law leaves the rights of čl. 3 items 1 to 13 to the canton, does not touch the proof: it rests on the opening words of čl. 3 ('sva prava regulirana … drugim propisima iz oblasti boračko-invalidske zaštite'), and the aid is in none of the items. Nor can the holder be sent to a federal right beside the cantonal one (the ground on which BIH-4484 and BIH-4396 are rejected): no such aid was found in the three federal laws on veterans. Readings, both inferences: (1) 'all rights' puts every federal holder among the persons entitled, under the other conditions of those rules; if it gave the rights only to the holders those rules name, it would give nothing, and nothing would collide (no_collision_if_only_as_named). (2) A right of the persons of čl. 1 bars the ministry from paying others. Holders of one of the six honours, and persons in another group of čl. 1, get the aid under both laws (no_collision_for_persons_of_article_one). Priority: two legal orders, no clause. Text: the cantonal law of 3/20 with 17/20, 9/22 and 22/22 applied in the corpus and the federal laws as consolidated by the project; none is an official consolidated text. Found in MH-3311 (documentation/leads/mh-3311-zzh-families-veterans.md), proved in MH-3794.",
   "found_in": "MH-3311",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4483",
+    "theorem": "BihLaw.Findings.Bih4483.conflict"
+  }
 }

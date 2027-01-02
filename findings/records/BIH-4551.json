@@ -1,6 +1,6 @@
 {
   "id": "BIH-4551",
-  "title": "Pupil from another canton or entity without an external matura and secondary school in Kanton Sarajevo: may be enrolled only behind the last ranked pupil, with no points in place of the matura (Odluka 11/25 čl. 18 st. 3) vs enrolled under the same conditions as pupils of the Canton (Zakon 27/24 čl. 68 st. 1)",
+  "title": "Pupil from another canton or entity without an external matura and secondary school in Kanton Sarajevo: may be enrolled only with at least the points of the last ranked pupil, with no points in place of the matura (Odluka 11/25 čl. 18 st. 3) vs enrolled under the same conditions as pupils of the Canton (Zakon 27/24 čl. 68 st. 1)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
   "status": "candidate",
@@ -61,8 +61,12 @@
       "quote": "Učenici po završetku osnovnog obrazovanja imaju pravo konkurirati za prijem u bilo koju srednju školu u Bosni i Hercegovini. Upis u ove škole zasnivat će se na uslovima jednakopravnog natjecanja."
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the secondary school that enrols. Witness: two pupils with top marks; the matura was not held where the first went to school, in another canton, and the second, of Kanton Sarajevo, missed it for a good reason. The second gets an equivalent of up to 30 points (čl. 18 st. 4), as do pupils from abroad and from schools with foreign programmes (st. 2); the first gets none, is compared with the last admitted pupil without them and even then only \"may\" be enrolled. The law orders the same conditions. Priority: law over the Government's decision; the decision repeats the rule in čl. 22 st. 1, so the clash is also inside it, and the state framework law asks for equal competition. Doubts: (1) \"iste uvjete\" may mean the same formula for all, with zero for an exam not taken; the equivalent for others speaks against it; (2) st. 3 may be an extra way in after the lists are closed, beside an ordinary application. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-  "explanation_bs": "Učenik izvan Kantona bez mature ne dobija ekvivalent bodova koji dobijaju ostali, iako zakon traži upis pod istim uvjetima.",
+  "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the secondary school that enrols. Witness: a citizen with top marks in every subject and year, from a place in BiH outside the Canton where no external matura was held, applies to a gymnasium whose last place went to a candidate with 90 points. Čl. 12 gives this pupil 52 + 24 = 76 points and nothing for the matura, below the minimum of 78 (čl. 17 st. 4), so the decision bars the enrolment; without other points no pupil in this position reaches a gymnasium (gymnasium_out_of_reach). A pupil of the Canton gets an equivalent when no matura is held there or it was missed for a good reason (čl. 18 st. 4): up to 30 matura points, 24 on the list after the coefficient of čl. 12 c), so 100 in all. So do pupils from abroad and from schools with foreign programmes (st. 2). The law orders the same conditions, under which this pupil is enrolled. Priority: law over the Government's decision, which does not settle the pair; the decision repeats the rule in čl. 22 st. 1, and the state framework law asks for equal competition. Doubts, each proved as a control: (1) the same conditions may mean one formula for all, with zero for an examination not taken (no_collision_if_same_formula); the equivalent for others speaks against it; (2) čl. 22 st. 1 might give the equivalent to pupils from outside too (no_collision_if_art22_gives_equivalent); čl. 18 st. 4 says 'kandidat sa područja Kantona Sarajevo' and st. 3 has its own rule for the others; (3) st. 3 may be an extra way in after the lists are closed; no other provision gives these pupils points in place of the matura in an ordinary application either, so the result is the same. Not known: whether pupils from outside may sit the matura in the Canton; the rulebook on it (Službene novine Kantona Sarajevo 25/18, 17/19, 24/19) is not in the corpus. No clause decides (1). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Učenik koji je osnovnu školu završio izvan Kantona, gdje eksterna matura nije organizirana, ne dobija ekvivalent bodova koji u istom položaju dobija učenik s područja Kantona. Ni sa svim peticama ne doseže minimum za gimnaziju (76 od potrebnih 78 bodova). Zakon traži upis pod istim uvjetima. Otvoreno je da li isti uvjeti znače samo istu formulu za sve.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4551",
+    "theorem": "BihLaw.Findings.Bih4551.conflict"
+  }
 }

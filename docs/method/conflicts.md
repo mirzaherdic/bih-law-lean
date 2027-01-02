@@ -11,6 +11,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `docs/method/conflicts--two-decisions.md`: two laws that each ask for the decision, consent or form of another body.
 `docs/method/conflicts--pay-and-collective-agreements.md`: collective agreements against laws and decrees, and the state pay law's clause on earlier pay laws.
 `docs/method/conflicts--convictions.md`: what a criminal code lets follow from a conviction (state, RS, FBiH): bars on rights and posts.
+`docs/method/conflicts--lists-of-documents.md`: a bylaw's list of papers for a request against its law or the procedure law.
 `docs/method/conflicts--taxes-and-contributions.md`: taxes and contributions: the priority clause of the indirect tax procedure law, the RS laws on contributions and on profit tax.
 
 ## What counts as a conflict
@@ -303,7 +304,8 @@ Decided in MH-2640 on the RS Zakon o parničnom postupku:
 ## Nothing paid to the accused, half paid to the family
 
 'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
-payment honours both. An inference: prove the full stop, whoever receives, as a control. The same pair stands in BIH-2584, 4360 and 4465: read there whether the words name the recipient.
+payment honours both. An inference: prove the full stop, whoever receives, as a control. Decided alike for West Herzegovina Canton (MH-3789, BIH-4465). The same pair stands in
+BIH-2584 and 4360: read there whether the words name the recipient.
 
 ## Two waiting times, a residual word, and an implied limit
 

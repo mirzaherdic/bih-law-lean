@@ -34,6 +34,8 @@ No candidate rests on the parts of 8/26 read only in the Government's bill (čl.
 | BIH-4472 | 21 item 2: care allowance without a rule | 36/99 čl. 26, 27 | gap | none: no proof predicate |
 | BIH-4473 | 53 st. 2, 3: training of adults | 36/99 čl. 29 st. 1 | permission_conflict | MH-3791 |
 
+MH-3789: BIH-4457, 4458, 4461 and 4462 are proved once, BIH-4465 is rejected (two recipients, as BIH-2596).
+
 All pairs with 60/23 share one doubt: are 'prava utvrđena ovim Zakonom' the federal rights or separate cantonal ones (60/23 čl. 4)?
 
 ## The leads of the issue

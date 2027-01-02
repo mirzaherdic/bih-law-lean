@@ -9,6 +9,14 @@ State Zakon o plaćama i naknadama u institucijama BiH (50/08) čl. 58: until it
 - **An earlier state law on pay in one institution gives way where it is contrary**, also a special one that čl. 60 does not list: write čl. 58 as an `Exception`. An inference: say so, and prove the pair without it as a control. It does not reach a rule a
   later law wrote: date the provision.
 
+## Decisions of the Council of Ministers against the state pay law
+
+Decided in MH-3884 (BIH-2541 to 2544, 2606, proved once). All are inferences: say so, and prove the other reading as a control.
+
+- **A higher upper limit in the decision** collides only as a permission, where the decision also gives the power to set the amount; as a bare limit it does not.
+- **An order of the law to align the bylaws** (čl. 57a), or a new text of the law the decision repeated, ends no decision by itself.
+- **'Izuzetno od člana 7. ovog zakona' (čl. 7c)** settles a pair inside the law (BIH-2514), not one with a decision that orders another base for the same posts.
+
 ## A collective agreement against a law
 
 An agreement regulates rights 'u skladu sa zakonom i drugim propisima' (FBiH Zakon o radu čl. 141 st. 1): it stands below the law (`rank` `bylaw`).

@@ -32,10 +32,23 @@
       "article": "čl. 66 st. 2 tač. a",
       "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
       "quote": "plan upisa u prvi razred srednje škole (broj kandidata po školama i zanimanjima)"
+    },
+    {
+      "jurisdiction": "canton:Sarajevo",
+      "rank": "law",
+      "act": "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi u Kantonu Sarajevo",
+      "gazette": "Službene novine Kantona Sarajevo 27/24",
+      "article": "čl. 11 st. 3",
+      "url": "https://mo.ks.gov.ba/sites/mo.ks.gov.ba/files/2024-07/Zakon%20o%20osnovnom%20i%20srednjem%20obrazovanju.pdf",
+      "quote": "kao i druga pitanja koja su specifična za ovu vrstu škola, uređuje se posebnim ugovorom koji zaključuju Vlada i vjerska zajednica ili crkva"
     }
   ],
-  "explanation": "Found in MH-3483. Addressee: the founder of a private secondary school. Witness: in June the founder adds one class of 24 pupils to the plan without asking the Government. The decision lets the founder decide, the law allows a change only with the Government's consent. Priority: law over the Government's decision. Doubts: (1) the plan of čl. 2 st. 1 is the plan for public schools, so private schools may not be in it at all, but the exception of st. 3 would then except nothing, and the law speaks of \"broj kandidata po školama\" without limiting it to public ones; (2) the Government adopted the decision and might be said to have consented in advance, without knowing the change. Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
-  "explanation_bs": "Zakon izmjenu plana upisa dopušta samo uz saglasnost Vlade, a odluka je za privatne i vjerske škole prepušta osnivaču.",
+  "explanation": "Found in MH-3483, proved in MH-3827. Addressee: the founder of a private secondary school. Witness: in June the founder of a private gymnasium adds one class of 24 pupils to the plan, within the criteria and standards, without asking the Government. The decision leaves the change to the founder, the law allows it only with the Government's consent. Priority: law over the Government's decision, which does not settle the pair. Doubts, each proved as a control: (1) the plan of čl. 2 st. 1 of the decision is the plan for schools that are public institutions; if the plan of the law is that one too, nothing collides for a private school (no_collision_if_public_only). Against it: the law says 'broj kandidata po školama' without a limit, and the exception of st. 3 would except nothing for private schools. Even then a church school that is a public institution remains (conflict_church). (2) The Government adopted the decision and might be said to have consented in advance (no_collision_if_consent_in_advance); against it, it does not know the change, and the law has no words that let it pass the power on. (3) For schools founded by a church or religious community, law čl. 11 st. 3, 4 leaves questions specific to them to a contract with the Government and takes them out of the rest of the law; where that contract regulates the plan, nothing collides (no_collision_if_contract). No such contract is in the corpus (a web search in MH-3827 found none), so the witness is a private school. No clause decides (1) and (2). Lead: documentation/leads/mh-3483-ks-school-admission-enrolment-recognition.md.",
+  "explanation_bs": "Zakon izmjenu plana upisa dopušta samo uz saglasnost Vlade, a odluka je za privatne i vjerske škole prepušta osnivaču. Otvoreno je da li plan iz zakona obuhvata privatne škole i da li se sama odluka može smatrati saglasnošću unaprijed. Za škole čiji je osnivač vjerska zajednica ili crkva važan je i poseban ugovor iz člana 11. stav (3) zakona, koji nije pronađen.",
   "found_in": "MH-3483",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4549",
+    "theorem": "BihLaw.Findings.Bih4549.conflict"
+  }
 }

@@ -104,6 +104,7 @@ The deliver skill's step 2 says which modules each issue type reads; a tooling i
 | `docs/method/conflicts--data-protection.md` | Its part on the state data protection law of 2025 |
 | `docs/method/conflicts--taxes-and-contributions.md` | Its part on taxes and contributions: read it too when a norm is of a tax law or a law on contributions |
 | `docs/method/conflicts--two-decisions.md` | Its part on two laws that give a decision, consent or form to two bodies |
+| `docs/method/conflicts--lists-of-documents.md` | Its part on a bylaw's list of papers to enclose: read it too when a norm says what is enclosed with a request |
 | `docs/method/conflicts--convictions.md` | Its part on what a criminal code lets follow from a conviction: bars on rights and posts |
 | `docs/method/conflicts--pay-and-collective-agreements.md` | Its part on collective agreements and the state pay law: read it too when a norm is of a collective agreement or sets pay in the institutions of BiH |
 | `docs/method/candidates.md` | Applicable analysis in every candidate search; the coverage ledger; bulk runs; the retrospective sweep |
