@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3366 · Extracted the norms of the RS law on infertility treatment (68/20): all 76 articles, 373 norms, every paragraph and list item linked; title of čl. 19 corrected; leads in corpus/notes/rs--health.md
 - 2027-01-02 · MH-3425 · Norms of the RS Banking Agency's decision on information systems and ICT risks (42/25): 365 norms, all 54 articles, every paragraph and item covered; leads in the notes, the candidate search is MH-3426
 - 2027-01-02 · MH-3404 · Searched the laws on persons with mental disorders of FBiH, RS and Brčko within themselves and against the criminal, non-contentious and misdemeanour laws: four candidates (BIH-4488 to BIH-4491), two consent schedules without a defect; Brčko's rule on insane offenders gives way to the later ZKP čl. 389.
 - 2027-01-02 · MH-3417 · Extract norms: eight FBiH Banking Agency decisions (documenting credit, credit framework, sale of placements, support measures, financial inclusion 91/26 and 85/23, insolvency, declaration of assets): 526 norms, every paragraph and item linked

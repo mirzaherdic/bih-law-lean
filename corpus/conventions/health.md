@@ -156,3 +156,8 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   RVI paraplegičar)`. An annex of clinical criteria has one `obligation` of the health care institution per examination and time limit; its conditions are the indications, alternatives that end in ", or". 'Odmah' is `deadline_from`
   "immediately (odmah)", with no number; 'do 30 dana, a najduže do 45 dana' is `deadline_days` with `deadline_days_max`. Further keys: `percent_above`, `period_months_above`, `period_days_above`, `reference_period_months`, `notice_days`,
   `document_age_days_max`, `delivery_days_max`, `repair_days_max`, `days_after_adoption`, `days_after_publication`.
+
+- The RS law on infertility treatment (MH-3366, 68/20; written by `scripts/corpus/rs_infertility_norms.py`) adds `health care institution (Centre for assisted reproduction; Centar za BMPO)`, `health care institution (Bank of reproductive tissues and/or
+  cells and embryos; Banka)`, `person with special powers and responsibilities (…)`, `Expert Advisory Commission for assisted reproduction (…)`, `spouses or extramarital partners (…)`, `donor of reproductive tissues and/or cells (davalac)`, `donor of embryos (…)` and the two
+  `recipient of …`. A principle ('начело … остварује се') is an `obligation` of the `authority` with a condition that the text names no body; a ban on donors or doctors ('забрањено је') binds `any person`. Keys: `deadline_days_before`, `period_weeks_max`,
+  `degree_of_kinship_max`, `deadline_days_min` with `deadline_months_max`.

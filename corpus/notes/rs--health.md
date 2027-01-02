@@ -58,9 +58,30 @@ Act: `rs/zakon-o-zdravstvenoj-dokumentaciji-i-evidencijama-u-oblasti-zdravstva` 
   - Čl. 35 st. 5 sets half-yearly collective reports and cites no month; st. 6 to 8 except from 'st. 4' instead of st. 5.
   - Compare the fines of čl. 52 with the limits of the RS misdemeanour law and with the health care law for the same acts; čl. 45 with the archive, pharmacy and IZIS rules on storage; čl. 41 st. 2 items 2, 3 and 5 (registers in IZIS) with čl. 36 st. 5 and 6.
 
+## Law on infertility treatment: norms (MH-3366)
+
+Act: `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20)
+
+- **All 76 articles extracted**, 373 norms, by `scripts/corpus/rs_infertility_norms.py`: edit its `.txt`, not `norms.jsonl`. The correction in 85/20 is still not found, so a finding that rests on one word or number should say so.
+- **The title of čl. 19** is printed over two lines; the first had been read as the end of čl. 18. Corrected in MH-3366.
+- **Two kinds of bodies**: the Centre (a unit of a hospital, couples' own cells and embryos) and the Bank (an institution, donated ones). Many articles have one paragraph for each.
+- **Leads seen while reading, not findings; not searched** (the search is MH-3371).
+  - Čl. 17 st. 3: seven members, but the items add up to six (2 + 1 + 1 + 1 + 1).
+  - A single woman (čl. 39 st. 2): čl. 57 item 12 bans donated egg cells together with donated spermatozoa; čl. 13 items 10 and 13 and čl. 36 st. 1 speak only of couples, while čl. 48 st. 1 lets donated cells be used for her.
+  - Čl. 57 item 19 bans choosing the sex with no exception; item 15 and čl. 18 item 6 except the prevention of a hereditary disease connected with the sex.
+  - Čl. 28 st. 9 destroys donated cells after the donor's death, st. 10 gives donated embryos to recipients; čl. 46 and čl. 57 item 2 speak only of tissues and cells.
+  - Čl. 28 st. 2 and 3 (five years, once more five) and čl. 29 st. 3 (unlimited) are both on storage in the Bank: donated and own cells.
+  - Čl. 21 st. 2 has the Bank report reactions only; čl. 16 st. 4 item 3, čl. 20 item 7 and čl. 73 st. 1 item 4 name events as well.
+  - Čl. 24 st. 4 and čl. 59 destroy the documentation within a year after 50 years; čl. 60 st. 3 keeps the Register's data permanently.
+  - Čl. 52 st. 1 lets consent be withdrawn until the transfer begins, čl. 43 st. 3 (recipient) until the transfer is made.
+  - Čl. 73 st. 1 has no item for čl. 54 and 56; payment and trade are left to criminal law (čl. 73 st. 4). Compare with the offences of the RS criminal code.
+  - Čl. 74 st. 1 fines a natural person for čl. 34 and 46 only, not for čl. 55 or 57.
+  - Compare the fines of čl. 73 and 74 and the measure of čl. 73 st. 3 with the limits of the RS misdemeanour law, čl. 15 st. 9 to 11 with the health care law 57/22, and čl. 24, 59 with the documentation law 57/22.
+- **Wrong references as printed** are in `meta.json` (čl. 42 st. 3, 51 st. 2, 53 st. 1, 73 st. 3).
+
 ## Infectious diseases, infertility treatment, transplantation, transfusion and abortion (MH-3098)
 
-Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; norms only of the infectious diseases law (MH-3365 and MH-3369, next two sections).
+Acts: `rs/zakon-o-zastiti-stanovnistva-od-zaraznih-bolesti` (90/17, 42/20, 98/20, 63/22), `rs/zakon-o-lijecenju-neplodnosti-postupcima-biomedicinski-potpomognute-oplodnje` (68/20), `rs/zakon-o-transplantaciji-ljudskih-organa` and `rs/zakon-o-transplantaciji-ljudskih-tkiva-i-celija` (14/10), `rs/zakon-o-transfuzijskoj-djelatnosti` (44/15), `rs/zakon-o-uslovima-i-postupku-za-prekid-trudnoce` (34/08). Ingested; the sections "… norms" of this file name the acts whose norms are extracted.
 
 - **Infectious diseases: the decree's words** (42/20) come from the gazette's edition in the language of the Bosniak people. čl. 58 st. 3 to 5, čl. 61 st. 2 and čl. 63 have them. Do not quote them as the Serbian text.
 - **Infectious diseases: penalties lag behind the duties.** čl. 60 st. 1 t. 15 and čl. 61 st. 1 t. 12 cite čl. 55 st. 1 for the employer's hepatitis B vaccination; since 63/22 that paragraph is on the budget and the employer is in st. 2.

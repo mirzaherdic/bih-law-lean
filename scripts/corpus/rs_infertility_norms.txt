@@ -1,0 +1,374 @@
+# Norms of the RS law on infertility treatment by assisted reproduction (68/20), written by hand after reading each article (MH-3366). Format: rs_pharmacy_chambers_norms.py; codes: rs_infertility_norms.py.
+1 | d | LAW | governs the treatment of infertility by {AR}, the organisation and abolition of the Centre, the founding and end of work of the Bank of {TE}, the kinds of fertilisation and procedures, the right to {AR}, the donation of {TE}, prohibitions, personal data protection, the Republic Register, the promotion of donation and scientific research
+2.1 | d | LAW | "infertility treatment by {AR}": a procedure which, by applying modern and scientific biomedical achievements, enables a male and a female reproductive cell to be joined to achieve pregnancy in a way other than the natural one | in case of infertility or of medical indications for preserving fertility
+2.2 | d | LAW | {AR} is of general interest for Republika Srpska
+3 | o | AU | carry out {AR} only where it is medically justified (principle of medical justification) | infertility treatment by other procedures is not possible or has considerably smaller chances of success, including threatened infertility as a consequence of the development or treatment of a disease; {NB}
+4 | o | AU | carry out {AR} while protecting the individuality of the human being and the integrity of the embryo (principle of protection of the human being) | {NB}
+5 | o | AU | secure the results of {AR} for the individual, the family, society and related scientific research while applying suitable measures to protect human health, fairness and fundamental human rights (principle of general interest) | {NB}
+6 | o | AU | take into account the health, welfare and protection of the rights of the child and the rights of other persons connected with {AR} when deciding on each procedure, especially for the woman undergoing it and the child to be born from it | {NB}
+7 | o | AU | secure equal opportunities for women and men in the application of {AR} (principle of equality) | in accordance with this Law; {NB}
+8 | p | ANY | decide freely on, and freely consent to, {AR} (principle of freedom of decision) | the person undergoes {AR}
+9 | o | AU | carry out {AR} while preserving human dignity, health, welfare and the rights of the child (principle of human dignity) | {NB}
+10 | o | AU | keep all data on persons undergoing {AR}, on {DON} and on the related medical documentation in accordance with this Law and the law governing personal data protection (principle of privacy) | {NB} | | | law governing personal data protection
+11 | o | AU | carry out {AR} in accordance with modern achievements and the development of medical science, with respect for the highest professional standards, the code of professional ethics and the medical-ethical principles based on safe {AR} (principle of safety) | {NB}
+12 | d | LAW | questions this Law does not govern are subject to the regulations on health care, health insurance, records and statistical research in health care, health activities and health chambers, general administrative procedure, criminal legislation, the special register of persons finally convicted of sexual abuse and exploitation of children, personal data protection and family relations
+13@1 | d | LAW | "reproductive cell (reproduktivna ćelija)": an egg cell and a spermatozoon used in {AR}
+13@2 | d | LAW | "egg cell (jajna ćelija)": a female reproductive cell, mature or not
+13@3 | d | LAW | "spermatozoon (spermatozoid)": a male reproductive cell, mature or not
+13@4 | d | LAW | "reproductive tissue (reproduktivno tkivo)": a part of an ovary or testis that contains reproductive cells
+13@5 | d | LAW | "zygote (zigot)": a fertilised egg cell formed by joining an egg cell and a spermatozoon in which two or more pronuclei are observed
+13@6 | d | LAW | "embryo (embrion)": a zygote that by further division becomes multicellular, covering the period up to the eighth week of development | | period_weeks_max=8
+13@7 | d | LAW | "gene (gen)": the basic carrier of individual hereditary traits
+13@8 | d | LAW | "{PGD} (preimplantacijska genetska dijagnostika)": an {AR} procedure involving an in vitro biopsy of an egg cell or embryo by chemical, mechanical or laser means to detect chromosomal and/or genetic anomalies before it is returned to the woman's womb
+13@9 | d | LAW | "{HOM} (homologna vantjelesna oplodnja)": a kind of fertilisation in which the {P}' own reproductive cells are used
+13@10 | d | LAW | "{HET} (heterologna vantjelesna oplodnja)": a kind of fertilisation in which the {T} of one spouse or extramarital partner and the {T} of a donor are used
+13@11 | d | LAW | "donor of {T} (davalac)": a person who donates their own reproductive tissue and/or cell for {HET}
+13@12 | d | LAW | "donors of embryos (davaoci embriona)": {P} who donate their own embryos created in {HOM} to another couple or to a woman in {AR} in order to achieve pregnancy
+13@13 | d | LAW | "recipient of {T} (primalac)": {P} undergoing {AR}
+13@14 | d | LAW | "recipient of embryos (primalac embriona)": {P}, or a woman, undergoing {AR}
+13@15 | d | LAW | "donation (doniranje)": the voluntary giving of {T} by a donor, and by a donor of embryos, intended for use in {AR}
+13@16 | d | LAW | "giving of {T} (davanje)": a medical procedure by which {T} are taken from the body of {P} for {HOM} or from the body of a donor for {HET}
+13@17 | d | LAW | "processing (obrada)": every act done when preparing, handling, preserving and packing {TE} for use in {AR}
+13@18 | d | LAW | "preservation (konzerviranje)": the use of chemical agents, changed environmental conditions or other means in processing to prevent or slow the biological or physical decay of {TE}
+13@19 | d | LAW | "testing (testiranje)": every act used during {AR} to prevent the transfer of infectious or genetic diseases from one spouse or partner to the other or to the recipient
+13@20 | d | LAW | "quarantine (karantin)": a medical procedure of separating {TE}, physically or otherwise, pending a decision on accepting or rejecting them
+13@21 | d | LAW | "freezing and thawing (zamrzavanje, odmrzavanje)": a medical procedure by which reproductive cells and embryos are brought into, or returned from, cryogenic temperatures to physiological temperature
+13@22 | d | LAW | "storage (skladištenje)": keeping {TE} in suitable controlled conditions until distribution
+13@23 | d | LAW | "distribution (distribucija)": the transport of {TE} intended for use in {AR}
+13@24 | d | LAW | "transfer (prenos)": the introduction of reproductive cells and embryos into a woman's reproductive organs
+13@25 | d | LAW | "serious adverse event (ozbiljna neželjena pojava)": every unexpected event connected with the donation, giving, processing, testing, quarantine, freezing, thawing, storage, distribution and transfer of {TE} that may lead to the transmission of infectious diseases, death or danger to life, disability, or prolonged illness or hospitalisation of the recipient
+13@26 | d | LAW | "serious adverse reaction (ozbiljna neželjena reakcija)": an unexpected response, including an infectious disease, of the donor or recipient, connected with the giving of {TE} or their use in humans, that may lead to infectious disease, death or danger to life, disability, or prolonged illness or hospitalisation of the donor or recipient
+13@27 | d | LAW | "quality system in {AR} (sistem kvaliteta)": the establishment of the responsibilities, procedures, processes and means needed for quality management and its application in the Centre and the Bank, covering all activities that directly or indirectly contribute to quality
+13@28 | d | LAW | "standard operating procedures (SOP)": written instructions prescribing the steps of a process, including the materials and methods used and the expected outcome, in accordance with the regulations in force, the acquis of the European Union and the practice and standards of the Council of Europe
+13@29 | d | LAW | "validation (validacija)": documented evidence giving a high degree of assurance that a process and SOP consistently yield a product that meets predetermined specifications and quality properties, the process being validated to assess whether the system is effective for its intended purpose
+13@30 | d | LAW | "qualification (kvalifikacija)": documented evidence giving a high degree of assurance that equipment and/or an environment consistently performs its function and meets predetermined standards and quality requirements
+13@31 | d | LAW | "traceability (sljedivost)": the identification of {TE} in every phase of {AR} or their destruction, including the possibility of identifying the donor, the recipient, the Bank and the Centre, and the related data
+14 | d | LAW | grammatical expressions for the male or female gender cover both genders
+15.1 | o | HG | organise the Centre for {AR} as its own organisational unit | it meets the conditions of premises, staff and equipment for {AR} under this Law and the health care regulations
+15.2 | d | LAW | in the Centre the {T} of {P} are given, processed, tested and transferred, and embryos are preserved, quarantined, frozen, thawed, stored and transferred, in {HOM}, and donated {TE} are transferred in {HET}
+15.3 | d | LAW | the Bank of {TE} is founded as a public or private health care institution | it meets the conditions of premises, staff and equipment for the activity of the Bank; in accordance with this Law and the health care regulations | | Банка репродуктивних...дјелатности Банке
+15.3 | d | LAW | the Bank stops working in accordance with this Law and the health care regulations | | | престаје са радом...здравствене заштите
+15.4 | d | LAW | in the Bank {TE} are donated, given, processed, tested, preserved, quarantined, frozen, thawed, stored, distributed, imported and exported in {HET}
+15.5 | o | HG; B | submit to the Ministry a request and documentation for establishing that the conditions of premises, staff and equipment for {AR} are met
+15.6 | c | M | appoint by a decision (rješenje) the Commission for establishing that the conditions are met
+15.7 | p | COM | receive a fee for the work of its members | the member is not a civil servant employed in the Ministry; in accordance with the health care regulation
+15.8 | o | COM | draw up a record on checking that the conditions are met
+15.9 | o | M | establish by a decision (rješenje) whether the health care institutions meet the conditions | on the basis of the Commission's record | deadline_days=60; deadline_from=submission of the request
+15.10 | d | LAW | the Minister's decision is final and no appeal is allowed against it | | | Рјешење...жалба
+15.10 | p | party | bring an administrative dispute against the Minister's decision before the competent court | the text names no one entitled | | али се може покренути...судом | čl. 15 st. 9
+15.11 | o | HG; B | submit a request for establishing anew that the conditions of premises, staff and equipment are met | 60 days before five years from delivery of the Minister's decision expire | deadline_days_before=60; period_years=5; deadline_from=expiry of five years from delivery of the decision under paragraph 9
+15.12 | o | HG; B | bear the costs of the procedure for establishing that the conditions are met, which are revenue of the budget of the Republic | it submitted the request | | Трошкове поступка...Републике
+15.12 | c | M | set the amount of the costs by a decision (rješenje) | in accordance with the health care regulation | | висину трошкова...заштита
+16.1 | c | DI | appoint and dismiss the person with special powers and responsibilities in the Centre | | | Директор здравствене...Центру за БМПО,
+16.1 | c | DB | appoint and dismiss the person with special powers and responsibilities in the Bank | | | директор Банке именује...у Банци
+16.2 | o | S | have completed a faculty of medicine with a specialisation in gynaecology and obstetrics and {SUB} | the person is in the Centre
+16.3@1 | o | S | have completed a faculty in the field of health and health protection or biological sciences | the person is in the Bank
+16.3@2 | o | S | have at least two years of work experience in {AR} | the person is in the Bank | work_experience_years_min=2
+16.4@1 | o | S | keep the single database for the Republic Register | in accordance with this Law
+16.4@2 | o | S | supervise {AR} or the activity of the Bank
+16.4@3 | o | S | collect, analyse and deliver information on {SR} and {SE} in the donor or recipient | | | прикупља...примаоца
+16.4@3 | o | S | inform the director of the health care institution or the Bank without delay of a suspicion of adverse reactions | | | о сумњи...Банке
+16.4@4 | o | S | secure the establishment of the quality system and the quality management system
+16.4@5 | o | S | submit to the director of the health care institution an annual report on the work within their remit | | interval_years=1
+16.4@6 | o | S | carry out the continuous education of the health workers and health associates employed in the Centre and the Bank
+16.4@7 | o | S | do other work in accordance with this Law
+16.5 | o | DI; DB | deliver the personal data of the person with special powers and responsibilities to the Expert Advisory Commission and the Ministry | in accordance with this Law
+17.1 | c | EAC | carry out expert medical and organisational coordination and direct the work and activities in {AR}, based on the principles of professional ethics and deontology
+17.2 | c | M | appoint and dismiss the president and members of the Expert Advisory Commission | on the proposal of the health care institution with a Centre and of the Bank
+17.3 | d | LAW | the Expert Advisory Commission has seven members | the members listed in items 1) to 5) add up to six as printed | count=7 | Стручну...и то:
+17.3@1 | d | LAW | members of the Commission: two doctors of medicine, specialists in gynaecology and obstetrics with {SUB} | | count=2
+17.3@2 | d | LAW | member of the Commission: a doctor of medicine, specialist in gynaecology and obstetrics with completed postgraduate studies in human reproduction, or a graduate biologist, master reproductive biologist (embryologist) | | count=1
+17.3@3 | d | LAW | member of the Commission: a doctor of medicine, subspecialist in clinical genetics | | count=1
+17.3@4 | d | LAW | member of the Commission: a representative of the Health Insurance Fund of Republika Srpska | | count=1
+17.3@5 | d | LAW | member of the Commission: a representative of the Ministry | | count=1
+17.4 | d | LAW | the term of the Expert Advisory Commission is four years | | period_years=4
+17.5 | o | EAC | adopt its rules of procedure
+17.6 | d | LAW | members of the Expert Advisory Commission have no right to a fee for their work
+18@1 | o | EAC | follow modern achievements in {AR}
+18@2 | c | EAC | give an opinion for {PGD} in {AR}
+18@3 | c | EAC | give an opinion for introducing and using new {AR} procedures in the Centre
+18@4 | c | EAC | adopt the report on the data on {SE} and {SR} and give recommendations to the Centre and the Bank | in accordance with this Law
+18@5 | c | EAC | adopt the report on the records and give recommendations to the Centre and the Bank | in accordance with this Law
+18@6 | c | EAC | give an opinion on an exemption from the ban on using {AR} procedures to choose the sex of the future child | this prevents a hereditary disease connected with the sex of the child
+18@7 | o | EAC | carry out other tasks of importance for the application of {AR}
+19 | o | HW | take part in continuous and additional education, which is both their right and their duty | employed in the Centre or the Bank; in accordance with the health care regulation
+20@1 | o | C; B | establish, carry out and manage a quality system in the area of organisational structure | in accordance with the health care regulations and this Law
+20@2 | o | C; B | establish, carry out and manage a quality system in the area of orderly keeping and storage of documentation and records | in accordance with the periods this Law prescribes
+20@3 | o | C; B | establish, carry out and manage a quality system in the area of quality control, which comprises the qualification and validation of equipment | | | контроле...1. квалификацију и валидацију опреме
+20@3 | o | C; B | (quality control, item 2) secure the qualification of SOPs | | | 2. квалификацију
+20@3 | o | C; B | (quality control, item 3) secure the qualification of documentation | | | 3. квалификацију
+20@3 | o | C; B | (quality control, item 4) secure the qualification and validation of clean premises | | | 4. квалификацију
+20@3 | o | C; B | (quality control, item 5) secure the qualification of cleaning and disinfection of premises | | | 5. квалификацију
+20@3 | o | C; B | (quality control, item 6) secure supervision, change control and requalification of the system | | | 6. надзор
+20@4 | o | C; B | establish, carry out and manage a quality system in the area of qualification of premises and equipment
+20@5 | o | C; B | establish, carry out and manage a quality system in the area of process validation
+20@6 | o | C; B | establish, carry out and manage a quality system in the area of traceability of {TE}
+20@7 | o | C; B | establish, carry out and manage a quality system in the area of reporting on {SE} and {SR}
+21.1 | o | C | establish and carry out a procedure for monitoring and reporting {SE} and {SR} and a procedure for withdrawing from use {TE} that caused or may cause them
+21.2 | o | B | establish and carry out a procedure for monitoring and reporting {SR} and a procedure for withdrawing from use {TE} that caused or may cause them | the paragraph names reactions only, not {SE}
+21.3 | o | DI | deliver to the Expert Advisory Commission a report on the data on {SE} and {SR} | at the end of the current year | interval_years=1 | Директор здравствене...става 1. овог члана
+21.3 | o | DB | deliver to the Expert Advisory Commission a report on the data on {SR} | at the end of the current year | interval_years=1 | директор Банке...става 2. овог члана
+21.4 | c | M | adopt the rulebook on the content and the procedure of delivering reports on {SE} and {SR}
+22.1 | o | C; B | have SOPs for its field of work | | | Центар...рада
+22.1 | o | C; B | acquaint the health worker and health associate it employs with its field of work | | | да са дјелокругом
+22.2 | o | C; B | revise the SOPs as needed and review them once a year | | count_per_year=1
+22.3 | o | C; B | archive old versions of the SOPs and keep them for at least 50 years | | retention_years_min=50
+23.1@1 | o | C | keep records of the kind and number of {T} given, processed, tested and transferred in {HOM}
+23.1@2 | o | C | keep records of the kind and number of embryos preserved, quarantined, frozen, thawed, stored and transferred in {HOM}
+23.1@3 | o | C | keep records of the kind, number and origin of {TE} transferred in {HET}
+23.1@4 | o | C | keep records of the psychological and legal counselling given to {REC}
+23.2@1 | o | B | keep records of the kind and number of {TE} donated, processed, tested, preserved, quarantined, frozen, thawed, stored and distributed
+23.2@2 | o | B | keep records of the origin of donated {TE}
+23.3 | o | C; B | keep the data from the records in written or electronic form for at least 50 years | | retention_years_min=50
+23.4 | o | DI; DB | deliver to the Expert Advisory Commission a report on the records for the previous year | by March of the current year | interval_years=1; deadline_date=March of the current year
+23.5 | p | AU | make the reports on the records available to the public | {NB}
+24.1 | o | C; B | enter the data from the medical documentation of its field of work in the single database
+24.2 | o | C; B | deliver the data from the single database to the Ministry without delay for entry in the Republic Register
+24.3 | o | C; B | keep the medical documentation for at least 50 years in written or electronic form | | retention_years_min=50
+24.4 | o | C; B | destroy the data from the medical documentation | {NB} | deadline_years=1; deadline_from=expiry of the 50-year period under paragraph 3
+24.5 | c | M | adopt the rulebook on the content of the medical documentation of the Centre and the Bank and the procedure of keeping the single database
+25.1 | o | C | secure the traceability of the {TE} of {P} in {HOM} | | | Центар...оплодњи
+25.1 | o | B | secure the traceability of donated {TE} | | | Банка донираних
+25.2 | o | C | assign a unique identification number to the {TE} of {P} in {HOM} for their identification and traceability
+25.3 | o | B | assign a unique identification code to donated {TE} so that {DON} can be correctly identified and the donated {TE} traced
+25.4 | o | B | align the unique identification code with the coding system of the countries of the European Union for identifying {TE} | {NB} | | Јединствени...ембриона
+25.4@1 | o | B | include in the unique identification code at least the identification of the donation, with a unique identification number and the identification of the Bank | {NB}
+25.4@2 | o | B | include in the unique identification code at least the identification of the product, with the product code, the number of the lot sub-group and the expiry date | {NB}
+26.1 | o | C | select, test and assess the {P} in {HOM}, and {REC} in {HET}, before the {T} are given
+26.2 | o | B | select, test and assess {DON} before the donation
+26.3 | o | C; B | document in writing the results of the selection, testing and assessment of {P}, recipients and donors | {NB} | | Резултати...облику
+26.3 | o | C; B | communicate to {DON} every finding that departs from the normal value | {NB}; the recipients and the {P} of {HOM} are not named | | сваки налаз
+26.4 | c | M | adopt the rulebook on the selection, testing and assessment of {P} and recipients in the Centre and of donors in the Bank
+27.1 | o | C | secure that the embryos of {P} in {HOM} are stored in accordance with the SOPs and in controlled conditions
+27.2 | o | B | secure that donated {TE} are stored in accordance with the SOPs and in controlled conditions
+27.3 | o | C; B | move the stored embryos of {P}, or the donated {TE}, to another Centre or another Bank and inform the Ministry without delay | the Centre is abolished as an organisational unit, or the Bank stops working
+28.1 | o | C | store embryos for the period for which the {P} gave written consent, but not longer than five years from when they were given | | period_years_max=5; deadline_from=giving of the embryos
+28.2 | o | B | store donated {TE} for which {DON} gave written consent, but not longer than five years from when they were given | except for the extension under paragraph 3 | period_years_max=5; deadline_from=giving of the tissues, cells or embryos
+28.3 | p | B | extend the storage period of donated {TE} by at most five years | for medically justified reasons; on a written request for extension by {DON}; {NB} | period_years_max=5
+28.4 | o | S | draw up a record on the storage period of donated {TE}, which is kept in accordance with the requirements of traceability | the person is in the Bank; the period was extended under paragraph 3
+28.5 | o | C | require from the {P} from whom the embryos originate a written statement on the further handling of the embryos and unused embryos: whether they want to donate them for {AR} of other persons or for scientific research, or have them destroyed, or spontaneously decompose and be destroyed | after the storage period under paragraph 1 expires
+28.6 | o | B | require from {DON} a written statement on whether they want to donate the {TE} for scientific research or have them destroyed | after the storage period under paragraphs 2 and 3 expires
+28.7 | o | C | let the embryos decompose spontaneously and destroy them | the donors of embryos under paragraph 5 do not state their wish within six months of delivery of the written request; {NB} | deadline_months=6; deadline_from=delivery of the written request
+28.8 | o | B | destroy the {TE}, unused embryos being left to decompose spontaneously and destroyed | {DON} under paragraph 6 do not state their wish within six months of delivery of the written request; {NB} | deadline_months=6; deadline_from=delivery of the written request
+28.9 | o | B | destroy the donated {T} on learning of the death of their donor | | deadline_days=30; deadline_from=learning of the death of the donor
+28.10 | o | B | give the donated embryos to recipients of embryos on learning of the death of their donor | in accordance with this Law
+28.11 | o | C; B | keep the statement on further handling and place it in the medical documentation, of which it is a part | reference as printed: paragraphs 5, 6 and 7 (paragraph 7 governs the case where no statement is given)
+29.1 | p | ANY | store their own {T} in the Bank for their own use, with written consent | a man or woman who, according to modern medical science, is in danger of becoming infertile
+29.2 | p | ANY | (child) keep {T} in the Bank | there is a danger that the child will remain permanently infertile for medical reasons; with the written consent of both parents or the guardian
+29.3 | d | LAW | the storage of the {T} of a man, woman or child in danger of becoming infertile is unlimited
+30.1 | o | B | secure the quality and safety of donated {TE} during distribution
+30.2 | c | M | adopt the rulebook on the procedure of distributing donated {TE}
+31.1@1 | o | HI; B | conclude a written contract with a third party for work that affects the quality and safety of {TE} | the Centre or the Bank entrusts to the third party an act of processing {TE}
+31.1@2 | o | HI; B | conclude a written contract with a third party for work that affects the quality and safety of {TE} | the third party supplies products or services that affect quality assurance and the safety of {TE}, including their distribution
+31.1@3 | o | HI; B | conclude a written contract with a third party for work that affects the quality and safety of {TE} | the Centre or the Bank provides services to another Centre or Bank
+31.2 | o | HI; B | assess and choose the third party on the basis of its ability to meet the conditions this Law prescribes
+31.3 | o | HI; B | keep a list of the contracts with third parties
+31.4 | o | HI; B | deliver a copy of the contract with the third party to the Ministry without delay
+32.1 | d | LAW | the Centre is abolished if it stops meeting the conditions of premises, staff and equipment for {AR} under this Law and the health care regulations
+32.2 | d | LAW | the Bank stops working if it stops meeting the conditions of premises, staff and equipment for its activity under this Law and the health care law
+32.3 | c | DI | abolish the Centre for the reasons of paragraph 1
+32.4 | c | FB | decide that the Bank stops working for the reasons of paragraph 2 | in accordance with this Law and the law governing the system of public services | | | law governing the system of public services
+33.1@1 | d | LAW | a kind of fertilisation in {AR} is intracorporeal fertilisation
+33.1@2 | d | LAW | a kind of fertilisation in {AR} is extracorporeal (in vitro) fertilisation
+33.2 | d | LAW | intracorporeal fertilisation comprises introducing spermatozoa, and/or egg cells together with spermatozoa, into the woman's reproductive organs
+33.3 | d | LAW | extracorporeal fertilisation comprises joining egg and sperm cells outside the woman's body to create an embryo and transferring the embryo into her reproductive organs
+33.4 | d | LAW | intracorporeal and extracorporeal fertilisation may be homologous or heterologous
+34.1 | p | C | fertilise all egg cells taken in the same retrieval | {NB}
+34.2 | o | C | keep the total number of embryos introduced into the woman's body in accordance with modern medical science, professional experience and practice, which makes {AR} successful and limits the risk of multiple pregnancy as far as possible | {NB}
+34.3 | o | C | have the joint written consent of both {P} on the number of embryos introduced | {NB} | | О броју ембриона...супружника
+34.3 | o | C | have the written consent of the woman on the number of embryos introduced | an adult woman with legal capacity who lives alone, is able to exercise parental duty and is in a psychosocial state that justifies expecting that she will be able to perform parental duties; {NB} | | писмена сагласност пунољетне...дужности
+34.4 | o | C | place the consent in the medical documentation, of which it is a part | {NB}
+35.1 | o | C | give priority to {HOM} with the {P}' own reproductive cells | {NB}
+35.2 | d | LAW | controlled ovarian stimulation is used in {HOM} | | | У хомологној...овулације
+35.2 | x | C | transfer more than two embryos into the woman's reproductive organs | in {HOM}; in accordance with Article 34 paragraph 2; except in the cases of paragraph 3; {NB} | count_max=2 | у репродуктивне органе...закона
+35.3@1 | p | C | transfer three embryos into the woman's reproductive organs | the woman is older than 38 | count=3; age_years_above=38
+35.3@2 | p | C | transfer three embryos into the woman's reproductive organs | the woman has unfavourable tests of ovarian reserve in follicles | count=3
+35.3@3 | p | C | transfer three embryos into the woman's reproductive organs | repeated failure of treatment | count=3
+35.3@4 | p | C | transfer three embryos into the woman's reproductive organs | a severe form of male infertility | count=3
+35.3@5 | p | C | transfer three embryos into the woman's reproductive organs | at the special request of both {P}; after they are informed of the possible consequences of multiple pregnancy; with the written consent of both | count=3
+35.3@6 | p | C | transfer three embryos into the woman's reproductive organs | oncological patients | count=3
+36.1@1 | d | LAW | {HET} is carried out | the {T} of one of the {P} cannot be used in {AR}; alternative to item 2
+36.1@2 | d | LAW | {HET} is carried out | {AR} is carried out to prevent the transmission of a hereditary disease to the child; alternative to item 1
+36.2 | d | LAW | {HET} is in vitro fertilisation in which the {T} of a donor are used
+36.3 | p | C | use in {HET} donated embryos of {P} created in {HOM} | the {P} will not use them for their own fertilisation; with their written consent; {NB}
+36.4 | d | LAW | Article 35 paragraphs 2 and 3 (number of embryos transferred) apply to {HET}
+37.1@1 | d | LAW | {AR} is carried out by intrauterine insemination (IUI)
+37.1@2 | d | LAW | {AR} is carried out by in vitro fertilisation (IVF)
+37.1@3 | d | LAW | {AR} is carried out by intracytoplasmic sperm injection (ICSI)
+37.1@4 | d | LAW | {AR} is carried out by the cultivation of reproductive cells and embryos in vitro
+37.1@5 | d | LAW | {AR} is carried out by embryo transfer (ET)
+37.1@6 | d | LAW | {AR} is carried out by freezing, thawing and storing {TE}
+37.1@7 | d | LAW | {AR} is carried out by {PGD}
+37.1@8 | d | LAW | {AR} is carried out by assisted hatching of the embryo (AH), printed as assisted maturing (potpomognuto sazrijevanje embriona)
+37.2 | d | LAW | intrauterine insemination is intracorporeal fertilisation, which may be homologous and/or heterologous
+37.3 | d | LAW | IVF and ICSI are extracorporeal fertilisation, which may be homologous and/or heterologous
+38.1 | p | C | carry out {PGD} in {AR} exclusively for preventive, diagnostic and/or therapeutic purposes | danger of transmitting a hereditary disease, diagnosis of a chromosomal or genetic disease, or need because of a repeatedly unsuccessful {AR} procedure; {NB}
+38.2 | o | HI | submit to the Ministry a request for consent to {PGD} | on the written request of {REC}
+38.3 | c | M | give consent to {PGD} by a decision (rješenje) | on the basis of the opinion of the Expert Advisory Commission
+39.1 | p | ANY | (woman and man) undergo {AR} | both are adults with legal capacity; they need help in treating infertility; they live together; they are able to exercise parental duty and are in a psychosocial state that justifies expecting that they will be able to perform parental duties in the interest of the child
+39.2 | p | W | undergo {AR} | she treated infertility in marriage or an extramarital union and still needs help in treating it; she is able to exercise parental duty and is in a psychosocial state that justifies expecting that she will be able to perform parental duties; exception to paragraph 1
+39.3 | p | ANY | (woman or man with legal capacity) undergo {AR} in {HOM} | they postponed the use of their reproductive cells because their reproductive function might be reduced or lost; they meet the conditions of paragraph 1
+39.4 | c | DOC | establish that the medical indications of paragraphs 1, 2 and 3 exist | with {SUB} or postgraduate studies in human reproduction; employed in a health care institution with a Centre
+39.5 | d | LAW | the right to have {AR} financed from health insurance funds is exercised in accordance with the health insurance regulations
+40 | d | LAW | recipients of {TE} have rights and obligations towards the child conceived and born by using donated {TE} in accordance with the law governing family relations | | | | law governing family relations
+41.1 | p | P; R; RE | receive information on: 1) the state of their health, 2) diagnosis, 3) prognosis of treatment, 4) regulations governing {AR}, 5) the procedure for exercising the right to it at the expense of health insurance, 6) possibilities and risks of infertility treatment, 7) possibilities of choosing the procedure, 8) signing and possible withdrawal of the consent statement, 9) the possibility that a procedure is not carried out for medical or deontological reasons, 10) the order of the procedures, 11) possible ethical problems, 12) other ways of exercising the right to parenthood, 13) the manner and period of keeping {TE}, 14) possible psychological consequences | the persons of Article 39
+41.2 | p | P | receive information on their choice about unused embryos, which may be donated for {AR} of recipients in {HET} or for scientific research, or left to decompose spontaneously and be destroyed | in {HOM}
+41.3 | p | R; RE | receive information on the legal consequences of consent to the procedure and of the birth of a child conceived with donated {TE} | in {HET}
+41.4 | p | P; R; RE | decide on the choice of the {AR} procedure | together with a doctor, specialist in gynaecology and obstetrics, with {SUB} or postgraduate studies in human reproduction, employed in a health care institution with a Centre
+42.1 | o | DOC | give the {P} in {HOM} and the recipients in {HET} the information of Article 41 paragraph 1 items 1) to 13) | before {AR} begins; with {SUB} or postgraduate studies in human reproduction; of the Centre | | | =čl. 41 st. 1
+42.2 | o | DOC | check before every transfer of {TE} whether the consent statement of {DON} exists and whether it was withdrawn | with {SUB} or postgraduate studies in human reproduction; of the Centre
+42.3 | o | PSY | give the {P} in {HOM} and the recipients in {HET} the information on possible psychological consequences | before {AR} begins; of the Centre; reference as printed: Article 40 paragraph 1 item 14 (Article 41 paragraph 1 item 14 presumably meant)
+42.4 | o | JUR | give the recipients in {HET} the information on the legal consequences of consent | before {AR} with donated {TE} begins
+42.5 | o | PSY; JUR | draw up a record on the information given | in {HET} | | | čl. 42 st. 3; čl. 42 st. 4
+42.6 | p | PSY | draw up a record on the information given | in {HOM}
+43.1 | o | C | carry out {AR} only with the written consent of {REC} | {NB}
+43.2 | d | LAW | the consent is an expression of free will formed after the information of Article 41 is given and is given as a statement in the health care institution to the doctor of Article 42 paragraph 1
+43.3 | p | R; RE | withdraw the consent in writing | until the donated {TE} are transferred into the woman's reproductive organs
+43.4 | o | C | place the written consent and its withdrawal in the medical documentation, of which they are a part | {NB}
+43.5 | c | DI | prescribe by a general act the content of the statement of written consent | in accordance with the health care regulation
+44 | d | LAW | the donation of {TE} is voluntary and anonymous
+45 | o | HW | suspend the donation of {TE} and inform the director of the Bank in writing without delay | employed in the Bank; they are not shown written consent that the donation was voluntary
+46 | x | ANY | use donated {T} of donors who are not alive | {NB}
+47.1 | d | LAW | "donor of egg cells": a woman whose egg cells are used to fertilise another woman
+47.2 | p | W | be a donor of egg cells | she takes part in {AR} from which a surplus of her egg cells arose that she wants to donate; exception to paragraph 1
+47.3 | d | LAW | "donor of spermatozoa": a man whose spermatozoa are used to fertilise a woman who is not his spouse or extramarital partner
+47.4 | o | D | be an adult, healthy and with legal capacity
+47.5 | d | LAW | "donors of embryos": {P} who gave up using their embryos in {HOM}
+48.1 | p | C | use donated {TE} for {AR} of one couple of {P} or of one woman of Article 39 paragraph 2 | {NB} | count_max=1
+48.2 | o | C | use the remaining donated {TE} exclusively for a repeated {AR} of the same couple or the same woman | a child or children were born with the donated {TE}; {NB}
+48.3 | p | C | use the remaining donated {TE} for {AR} of another couple or another woman of Article 39 paragraph 2 | no child was born after the completed {AR}; {NB}
+49 | d | LAW | {DON} have no rights or obligations towards the recipients or towards the child conceived and born by using donated {T}
+50.1@1 | p | D; DE | receive, before the donation, information on the regulations governing {AR}
+50.1@2 | p | D; DE | receive, before the donation, information on the consent statement and the possibility of withdrawing it
+50.1@3 | p | D; DE | receive, before the donation, information that they have no legal or other obligation and no rights towards the child or children conceived and born by using donated {TE}
+50.1@4 | p | D; DE | receive, before the donation, information on the health service connected with giving {TE} and on the treatment of possible consequences caused by it
+50.2 | o | S | give {DON} the information of paragraph 1 | the person is in the Bank
+50.3 | c | M | adopt the rulebook on the content of the information on the consequences of consent to the procedure and of the birth of a child conceived with donated {TE}
+51.1 | o | B | carry out the donation of {TE} only with the written consent of {DON} | {NB}
+51.2 | d | LAW | the consent is an expression of free will formed after information is given and is given in the Bank as a statement | reference as printed: the information of Article 49 (Article 50 presumably meant)
+51.3 | o | B | place the consent statement in the medical documentation, of which it is a part | {NB}
+51.4 | c | DB | prescribe by a general act the content of the statement of written consent | in accordance with the health care regulation
+52.1 | p | D; DE | withdraw the consent to donation in writing | until the transfer of the donated {TE} begins
+52.2 | o | D; DE | give the withdrawal of consent in the Bank as a statement
+52.3 | d | LAW | the withdrawal statement of only one of the {P} from whose reproductive cells the embryo was created counts as withdrawal of consent for donated {TE} | exception to paragraphs 1 and 2
+52.4 | o | B | place the withdrawal statement in the medical documentation, of which it is a part | {NB}
+53.1 | o | D; DE | give in the Bank a written statement on the further handling of the {TE} | after withdrawing consent; reference as printed: Article 28 paragraphs 6 and 7 (paragraph 7 is on embryos in the Centre, paragraph 8 on those in the Bank)
+53.2 | o | B | place the statement on further handling in the medical documentation, of which it is a part | {NB}
+54.1 | x | ANY | pay a monetary fee or obtain another material benefit for donated {TE} | except under paragraph 2
+54.2 | d | LAW | the ban does not cover the fee and payment for medical and technical services connected with {AR} or compensation for travel costs connected with the donation
+55 | x | ANY | advertise the supply of or the need for {TE}
+56 | x | ANY | trade in {TE}
+57@1 | x | ANY | give and use {TE} without the written consent of {DON} | in {AR}
+57@2 | x | ANY | use {T} after the death of the donor to make an embryo | in {AR}
+57@3 | x | ANY | enable an embryo to be created by in vitro fertilisation exclusively for scientific research | in {AR}
+57@4 | x | ANY | enable an embryo to be created to obtain genetic material, cells, tissues or organs for therapeutic purposes and transfer it into the body of a human or an animal | in {AR}
+57@5 | x | ANY | enable the creation of embryos with the same hereditary basis or embryos genetically identical to another living or dead person (cloning) | in {AR}
+57@6 | x | ANY | create hybrids for reproduction, or return such cells or embryos into a human being or a life form of non-human origin | in {AR}
+57@7 | x | ANY | create chimeras for reproduction, or return such cells or embryos into a human being or a life form of non-human origin | in {AR}
+57@8 | x | ANY | introduce a spermatozoon, egg cell, embryo or foetus of non-human origin into a human being | in {AR}
+57@9 | x | ANY | introduce a spermatozoon, egg cell, embryo or foetus of human origin into the body of an animal | in {AR}
+57@10 | x | ANY | introduce a sequence of nucleotides into the genome of a human embryo | whether the sequence is of the human species, of another being or synthesised
+57@11 | x | ANY | use mixtures of reproductive cells of two or more donors, or mix spermatozoa of several men or use egg cells of several women, in an {AR} procedure
+57@12 | x | ANY | carry out {AR} with the simultaneous use of donated egg cells and donated spermatozoa
+57@13 | x | ANY | create an in vitro embryo for any purpose other than carrying out {AR}
+57@14 | x | ANY | create an embryo from a whole cell or part of a cell taken from an embryo or foetus, or transfer such an embryo into a woman's body | in {AR}
+57@15 | x | ANY | fertilise an egg cell with spermatozoa specially chosen so that a child of a certain sex is born, or carry out a procedure that increases or secures the chance that the embryo is of a certain sex, or that allows the sex of an in vitro embryo to be determined | except where this prevents a hereditary disease connected with the sex of the child
+57@16 | x | ANY | fuse human gametes with other living cells of non-human origin | in {AR}
+57@17 | x | ANY | enable the development of a human being outside the womb | in {AR}
+57@18 | x | ANY | include a woman who intends to hand over the child to a third person after birth, or offer the services of a surrogate mother by a woman or any other person | with or without payment of a fee or another material or non-material benefit
+57@19 | x | ANY | carry out {PGD}, the selection of gametes or embryos of one sex, or artificial modification of the genetic basis of reproductive cells or embryos to change the genetic basis of the child | in order to choose the sex of the child in an {AR} procedure
+57@20 | x | ANY | create identical twins by artificially dividing an embryo | in {AR}
+57@21 | x | ANY | use the spermatozoa and egg cells of a donor to fertilise a woman related to the donor | related by blood in the direct line regardless of degree, or in the collateral line up to the fourth degree, or related by affinity or adoption | degree_of_kinship_max=4
+57@22 | x | ANY | issue, delete or change data in the donor's file or in the information system without authorisation, or transfer or hand over information | in {AR}
+57@23 | x | ANY | use an in vitro embryo without the written consent of the donor | in {AR}
+58.1 | d | LAW | data on donors, recipients and the child conceived in {AR} are protected and are a professional secret | in accordance with the health care regulation
+58.2 | x | ANY | communicate data on the donor to the recipients, or data on the recipient to {DON}
+58.3 | p | MD | inspect the data of the medical documentation of {DON} | the doctor introduces the {T} or embryo into the recipient; for medically justified reasons
+58.4 | o | HI; B | replace the personal data with the identification code that donors and recipients receive when they register and their data are entered in the single database | {NB}
+58.5 | o | AU | protect the personal data of donors and recipients in accordance with the regulation on personal data protection | {NB} | | | law governing personal data protection
+59 | o | HI; B | keep the data on donors and recipients and all medical documentation and records on {AR} and on mediation in it in written or electronic form for at least 50 years after the {TE} are used | | retention_years_min=50; deadline_from=use of the tissues, cells or embryos | Подаци...Банку
+59 | o | HI; B | destroy the data, documentation and records | | deadline_years=1; deadline_from=expiry of the 50-year period | уништава се
+60.1 | o | MIN | keep the Republic Register (Republički registar)
+60.2 | o | MIN | have in the Republic Register a unique identification number and data on: 1) the Centre or the Bank, 2) the donor of {TE}, 3) donated {TE}, 4) recipients in {AR}, 5) the kind, beginning and duration of {AR}, 6) the birth of a child conceived in {AR}
+60.3 | o | MIN | keep the data entered in the Republic Register permanently | {NB}
+60.4 | c | M | adopt the rulebook on the content and the procedure of keeping the Republic Register
+61.1 | o | MIN | keep the data of the Republic Register in accordance with the regulations on personal data protection | {NB} | | | law governing personal data protection
+61.2 | p | official; S | access the data of the Republic Register | the person who keeps the Register, or the person with special powers and responsibilities in the Centre or the Bank; in accordance with the regulations on personal data protection | | | law governing personal data protection
+61.3 | p | MIN | deliver data of the Republic Register to the court and public prosecutors' offices | in accordance with the regulation on criminal procedure; {NB} | | | law governing criminal procedure
+61.4 | p | MIN | deliver data of the Republic Register to the Republic Institute of Statistics | in accordance with the regulations on personal data protection; {NB} | | | law governing personal data protection
+61.5 | o | official; S | keep the data of and for the Republic Register as a professional secret | the persons of paragraph 2; in accordance with the health care regulation
+61.6 | d | LAW | a breach of the professional secret of paragraph 5 is a serious breach of work duty | in accordance with the labour and health care regulations
+62.1 | p | MD | request inspection of the Republic Register to remove a risk to the health of the child | the doctor treats a child conceived in {AR}; for medical reasons
+62.2 | p | DOC | request inspection of data of the Republic Register that matter for the health and safety of persons undergoing {AR}, or to prevent harm to the health of the recipients and of the child to be born | with {SUB} or postgraduate studies in human reproduction; of the Centre that carries out {AR}
+62.3 | d | LAW | the data that may be inspected are not the personal data of {DON} but only medical data that may matter for the health of the child and the recipients
+63.1 | d | LAW | "promotion (promocija)" of the donation of {TE}: continuously informing citizens of the possibilities and conditions of donation, giving the necessary medical, legal, social, ethical and other data of importance for promotion, data on the Centre and the Bank and other information of importance for {AR}
+63.2 | o | MIN | secure information on the donation of {TE} for the professional and general public, for the purpose of promotion
+63.3 | d | LAW | giving the information of paragraph 2 is not considered advertising
+63.4 | o | MIN | have in the information: 1) legal, medical, social, ethical and other data of importance for promotion, 2) data on the Centre or the Bank, 3) other information of importance for {AR}
+64.1 | p | ANY | carry out scientific research on embryos that became surplus during {AR} | with the written consent of both {P} undergoing {AR}; {NB}
+64.2 | p | ANY | carry out scientific research on {T} | on the basis of the written consent of their donor; {NB}
+65 | c | MIN | carry out administrative supervision over the application of this Law
+66 | c | INS | carry out inspection supervision over the application of this Law | in accordance with the law governing inspections in Republika Srpska | | | law governing inspections
+67.1@1 | c | INS | order the removal of shortcomings of staff, premises and equipment in the Centre and the Bank
+67.1@2 | c | INS | order the keeping of the records this Law prescribes, the delivery of prescribed reports and the keeping of documentation within the prescribed period
+67.1@3 | c | INS | order the reporting of a serious adverse event and a serious adverse reaction in {AR}
+67.1@4 | c | INS | hear and take statements from responsible persons, health workers and associates in the Centre or the Bank and other interested persons
+67.1@5 | c | INS | order the removal of established irregularities and shortcomings in {AR} within a set period | the period is not shorter than 15 days nor longer than six months | deadline_days_min=15; deadline_months_max=6; deadline_from=receipt of the act ordering the measure | наложи...наложена
+67.1@5 | c | INS | order the removal of established irregularities without delay | in urgent cases | | у хитним
+67.1@6 | c | INS | order the removal of shortcomings while the activity of the Bank is carried out
+67.1@7 | c | INS | ban the use of donated {TE} | they were taken contrary to this Law
+67.1@8 | c | INS | ban the giving of {TE} by a person | the person cannot be a donor or did not give written consent to the donation
+67.1@9 | c | INS | ban other acts contrary to this Law and the regulations adopted on its basis
+67.2 | o | INS | file a criminal report with the competent public prosecutor's office | there is a suspicion of acts that constitute the commission of a criminal offence
+68@1 | d | LAW | supervision of the work of the health care institution with a Centre and of the Bank comprises expert supervision
+68@2 | d | LAW | supervision of the work of the health care institution with a Centre and of the Bank comprises internal supervision
+69.1 | d | LAW | expert supervision is regular and extraordinary
+69.2 | c | MIN | carry out regular and extraordinary expert supervision | in accordance with the health care regulation
+70.1 | o | HI | carry out internal supervision of the work of the Centre and of the health workers in {AR}
+70.2 | c | HI | prescribe how internal supervision is carried out
+71.1 | c | M | appoint by a decision (rješenje) the commission for regular expert supervision from among the civil servants employed in the Ministry
+71.2 | c | M | appoint by a decision (rješenje) the commission for extraordinary expert supervision from among the civil servants employed in the Ministry and/or distinguished experts in gynaecology and obstetrics or fertility and sterility | both sexes are represented; on the proposal of the health chamber
+71.3 | d | LAW | members of the commissions have no right to a fee
+71.4 | o | SUP | submit to the Minister a report on the state found and propose the measures to be taken if that state is not satisfactory | after the expert supervision
+71.5 | c | M | adopt a decision (rješenje) with a period for carrying out the proposed measures
+71.6 | c | M | temporarily ban {AR} in the health care institution with a Centre, and the work of the Bank | the ordered measures are not carried out within the set period
+72 | x | SUP | take part in extraordinary expert supervision with a lower professional title than the highest one held by an employee of the supervised institution with a Centre, or of the supervised Bank | the commission is made up of distinguished experts
+73.1@1 | x | LP | carry out {AR} contrary to the conditions of Article 15 | | F73
+73.1@2 | x | LP | fail to appoint the person with special powers and responsibilities in the Centre and the Bank | | F73
+73.1@3 | x | LP | fail to secure the quality system in {AR} | | F73
+73.1@4 | x | LP | fail to establish the procedure for monitoring and reporting {SE} and {SR} and for withdrawing from use {TE} that caused or may cause them | | F73
+73.1@5 | x | LP | fail to secure the SOPs | | F73
+73.1@6 | x | LP | fail to keep records of the data of its field of work | | F73
+73.1@7 | x | LP | fail to keep the single database for the Republic Register | | F73
+73.1@8 | x | LP | fail to secure the traceability of the {TE} of {P} in {HOM}, or of recipients in {HET}, and of donated {TE} | | F73
+73.1@9 | x | LP | fail to select, test and assess {P}, recipients and donors | | F73
+73.1@10 | x | LP | fail to secure the storage of {TE} | | F73
+73.1@11 | x | LP | fail to secure the quality and safety of {TE} during distribution | | F73
+73.1@12 | x | LP | fail to secure a written contract with a third party for all work that affects the quality and safety of {TE} processed in cooperation with third parties | | F73
+73.1@13 | x | LP | allow embryos to be introduced into the woman's body in one egg retrieval procedure contrary to modern medical science, professional experience and practice, or fail to secure the joint written consent of both {P} on the number of embryos | | F73
+73.1@14 | x | LP | fail to secure the written consent of the donor of embryos in {HET} | | F73
+73.1@15 | x | LP | carry out {PGD} in {AR} contrary to Article 38 | | F73
+73.1@16 | x | LP | fail to enable all natural persons to have the right to {AR} in accordance with this Law | | F73
+73.1@17 | x | LP | fail to secure a written statement on the consent, and its withdrawal, of the recipient of {T} and the donor of embryos | the text names the donor of embryos, while Article 43 governs the recipient of embryos | F73
+73.1@18 | x | LP | fail to act in accordance with Article 45 (suspending a donation without written consent) | | F73
+73.1@19 | x | LP | act contrary to Article 46 (use of {T} only of living donors) | | F73
+73.1@20 | x | LP | fail to give {DON} information before the donation | | F73
+73.1@21 | x | LP | fail to secure the written consent of {DON} | | F73
+73.1@22 | x | LP | fail to secure a written statement on the withdrawal of consent of {DON} | | F73
+73.1@23 | x | LP | advertise the need for or the supply of {TE} | | F73
+73.1@24 | x | LP | act contrary to Article 57 (prohibitions in {AR}) | | F73
+73.2 | x | RP | commit a misdemeanour of paragraph 1 | | fine_min_km=1000; fine_max_km=20000
+73.3 | c | court | impose on the legal person, besides the fine, a ban on carrying out health activity for up to six months | {NB}; reference as printed: the fine of paragraph 2 (the fine of the legal person is in paragraph 1) | period_months_max=6
+73.4 | d | LAW | a legal person of paragraph 1 bears criminal liability if it allows a fee to be paid or another material benefit to be obtained for donated {TE}, or trades in {TE} | in accordance with criminal legislation
+73.5 | d | LAW | a legal person of paragraph 1 bears criminal liability if it acts contrary to Article 57 and thereby causes a considerable deterioration of a person's health | in accordance with criminal legislation
+73.6 | d | LAW | the responsible person in the legal person bears criminal liability in the cases of paragraphs 4 and 5
+74.1@1 | x | NP | act contrary to Article 34 (number of embryos) | | F74
+74.1@2 | x | NP | act contrary to Article 46 (use of {T} only of living donors) | | F74
+74.2 | d | LAW | a natural person in the legal person bears criminal liability in the cases of Article 73 paragraphs 4 and 5 | in accordance with criminal legislation
+75@1 | o | M | adopt the rulebook on the content and the procedure of delivering reports on {SE} and {SR} | | Y1
+75@2 | o | M | adopt the rulebook on the content of the medical documentation of the Centre and the Bank and the procedure of keeping the single database | | Y1
+75@3 | o | M | adopt the rulebook on the selection, testing and assessment of {P}, recipients and donors | | Y1
+75@4 | o | M | adopt the rulebook on the procedure of distributing donated {TE} | | Y1
+75@5 | o | M | adopt the rulebook on the content of the information on the consequences of consent to the procedure and of the birth of a child conceived with donated {TE} | | Y1
+75@6 | o | M | adopt the rulebook on the content and the procedure of keeping the Republic Register | | Y1
+76 | d | LAW | this Law enters into force on the eighth day after publication in "Službeni glasnik Republike Srpske" | | days_after_publication=8

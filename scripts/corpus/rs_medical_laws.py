@@ -128,6 +128,7 @@ def build(slug: str, offline: bool) -> None:
                 break
             article["part"] = first
     second_lines = law_lines(lines_of(raws[second], second), {"starts_after": spec.get("second_starts_after")})
+    second_lines = joined(slug, second_lines, spec.get("second_continuations", []))
     for old, new in spec.get("second_fixes", []):   # division titles typed in small capitals, which are not read as titles
         second_lines = [new if line == old else line for line in second_lines]
     compare(slug, articles, fetch_act.split_articles(second_lines, **options), spec["known_differences"])
