@@ -94,3 +94,22 @@ Ended, not to be ingested for the law in force: the rulebook on space, staff and
 - **Acts the social protection law asks for and none found**: čl. 10, 17 st. 4, 18 st. 8, 23, 31 st. 3, 41 st. 2, 49 st. 2, 80 st. 8, 88 st. 4, and the instruction on the school meal. Recorded as unavailable.
 - **Burial costs of displaced persons** (registers: items 163/2010, 505/2011): only the register entries were read; not filed.
 - **Health insurance**: the insurance institute's own acts are in `canton-tuzlanski--health.md` (MH-3105); MH-3400 and MH-3401 do not cover the veterans' acts listed there, MH-3593 does.
+
+## Tuzlanski kanton: earlier texts of the social protection law, read for its wording (MH-3751)
+
+Read on 2027-01-02 from the whole issues at `https://skupstinatk.gov.ba/Dokumenti/sl_novine/<year>/<file>` with the functions of `tk_education.py`.
+**Not ingested**: history of the text in force, for the readings of BIH-4382 to 4385 and 4391. The issues of 2000 and 2002 have a text layer in an old font
+code ('}' for 'ć', '{' for 'š', '~' for 'č').
+
+| Issue | File, SHA-256 | What it shows (numbers of its own text) |
+|---|---|---|
+| 12/00 (item 352) | `2000/sl_novine_12-2000.pdf`, `d3428a7e15488ab64811cc2b9a947a99011891a3ad26d11a2b3ffb8292c577d1` | čl. 6 st. 2: claimed where the person has residence, no length; čl. 16: the permanent allowance is the difference between the sufficient income of čl. 15 (15 %) and the household's income; čl. 17: disability benefits are no income, no source named; čl. 127: today's čl. 109 on liquidity |
+| 5/02 | `2002/sl_novine_5-2002.pdf`, `1f8469fcb7f38ba045d5e44d62a6ee353d5d7ab5b8a36627e4f88c750e89a1f8` | čl. 6 st. 2: after 'prebivalište' the words 'odnosno boravište u posljednjih 6 mjeseci' |
+| 5/12, first consolidated text, Croatian edition | `2012/Sluzbene_novine_TK_broj_5.pdf`, `1b534008fb5f81a3b7bf714f55f6318ed03ffeab5578fd9a0e2525656b9dc8ee` | čl. 14: 16 %; čl. 17 to 19: the care allowance; čl. 92, 93: the canton's own aid for a mother without employment, 15 %; čl. 123: today's čl. 109 |
+| 7/14 (item 248), Serbian edition | `2014/SluzbeneNovineTK_BR_7_2014.pdf`, `61d60327ce6cd49ee492eb6b60d973147adfc045de66c057eb4293cfd5ea7522` | čl. 1 to 3: čl. 17 to 19 deleted, the care allowance struck from čl. 123, every allowance ended |
+| 11/15 (item 594) | `2015/Sluzbene novine TK br. 11 - 2015.pdf`, `674c5549ac0c4d15a06434324231a8bbb7ce002eac464483fda5bee7e00a5227` | čl. 4: today's čl. 15 st. 4 with its list, without 'ostvareni u skladu sa …' |
+| 5/22, Croatian edition | `2022/SluzbennovineTKBR5-2022.pdf`, `de557ba6a7a423701c2b2d9e7e6f33417ae7aec33d5527ef95b48acb94702dd9` | čl. 2: the aid for a mother without employment (čl. 92) only if the canton's budget has the money, under a Government decision; čl. 4: čl. 93 deleted |
+| 19/22 (item 1123) | `2022/Službene novineTK BR. 19-2022.pdf`, `7bf27da0a81844ea0e2e396d5c71192f284a4b0fa4222926d6d0ab1b49731864` | čl. 3: the law on support to families with children added to čl. 15 st. 4, where 'Federalnim zakonom' already stood; čl. 13: today's čl. 79; applied from 9. 10. 2022 |
+
+4/18, 12/20, 22/21, 5/22, 8/22, 10/22 and 14/22 were searched for a change of čl. 15 st. 4: none has one. **13/16 was not found** under the file names
+tried (404); it probably added 'ostvareni u skladu sa …'.

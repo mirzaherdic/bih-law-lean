@@ -3,7 +3,7 @@
   "title": "Aid for an unemployed mother in Tuzlanski kanton: paid as far as the canton's budget is liquid and under a special Government decision (Zakon o socijalnoj zaštiti čl. 109 st. 1) vs 55 % of the lowest pay to every mother who meets the conditions, from the day of birth (FBiH Zakon o materijalnoj podršci porodicama s djecom čl. 19, 20, 29 st. 2)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -54,5 +54,6 @@
   ],
   "explanation": "Who: the cantonal Ministry that pays, and an unemployed mother in Tuzla who meets every condition of 52/22 čl. 18. Cantonal čl. 109 st. 1 names the forms of protection carried out in full: the compensation of pay for an employed mother is among them, the aid for an unemployed mother is not. It therefore falls under 'ostali oblici', carried out as the budget's liquidity allows and under a Government decision. Witness: a month in which the budget is not liquid and the decision provides no payment, or a lower one. The cantonal rule permits that; the federal law has the aid paid at 55 % of the lowest pay and has the canton's budget provide the money. Main doubt: čl. 79 st. 1 has this right exercised 'na način i pod uslovima' of the federal law. If that takes in the payment, it is the special rule and čl. 109 covers only the canton's additional aid (čl. 79 st. 2); čl. 109 makes no such exception although it lists its exceptions one by one. Second doubt: whether a limit by liquidity is a permission to pay less or only a statement on timing. Priority: 52/22 čl. 10 st. 2 has the rights exercised as that law lays down and lets the cantons add rights (st. 3); no clause settles the pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "Decided in MH-3751 (BihLaw.Findings.Bih4391.not_genuine : ¬ GenuineConflict). Čl. 79 st. 1 of the cantonal law sends the right to this aid to the federal law ('ostvaruje se na način i pod uslovima utvrđenim Zakonom o materijalnoj podršci …'), which says how much is paid, from when and how often (čl. 19, 20, 31). It is therefore an exception of the clause on liquidity in čl. 109 st. 1, which keeps the other forms (the canton's additional aid, transport, meals: liquidity_keeps_its_field). The history supports it: čl. 109 repeats čl. 127 of the law of 2000 (12/00), from when the canton set this aid itself (15 % of the average pay, 5/12 čl. 92, 93). 5/22 čl. 2 then had it exercised only 'ukoliko su osigurana sredstva u proračunu Kantona', under a decision of the Government; 19/22 čl. 13 took that condition out and put the reference in its place, to follow 52/22. This is an inference, by the rule for a law that refers a matter to another law (docs/method/conflicts.md; BIH-3605, BIH-3607). Against it: čl. 109 lists its exceptions one by one without this aid, also some that refer to other laws, and čl. 79 st. 1 names the manner and the conditions, not the amount. The conflict without the reference is proved as a control (conflict_without_reference). If the canton in fact pays less or late, it breaks the federal law and its own čl. 79; that is no conflict of norms."
 }

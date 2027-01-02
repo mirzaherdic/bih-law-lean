@@ -3,7 +3,7 @@
   "title": "Permanent allowance in Tuzlanski kanton for a person who moved to the municipality less than six months ago: claimed where the person has had residence or stay in the last six months (Zakon o socijalnoj zaštiti čl. 6 st. 2) vs claimed in the municipality of residence, with no length of residence (FBiH Zakon o osnovama socijalne zaštite čl. 22)",
   "kind": "permission_conflict",
   "scope": "cross_jurisdiction",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: a person unfit for work, without enough income and without relatives able to maintain them, who moved their residence from another canton to Tuzla two months ago. Federal čl. 22 gives the right under three conditions and has it claimed where the person has residence. The canton has it claimed in the municipality where the person has had residence or stay 'u posljednjih šest mjeseci'; no municipality of the canton is one for this person, so the request in Tuzla must be refused. The exception of čl. 6 st. 3 is for returnees only. The former municipality no longer has the residence federal čl. 22 st. 2 asks for. Shape of BIH-2125 (a year in Kanton Sarajevo). Doubts: (1) 'u posljednjih šest mjeseci' may be read only as settling which municipality is competent; the result for the witness is the same. (2) 36/99 čl. 19 st. 2 leaves conditions to the canton only 'ukoliko to nije uređeno ovim zakonom'; whether čl. 22 exhausts them is the open question of BIH-2125 to 2127. (3) čl. 97 and 98 give other forms of help to persons from another canton and to persons without a residence; neither gives this right. Priority: the federal law is of the higher order and the canton regulates 'u skladu sa ustavom i ovim zakonom' (36/99 čl. 8); that names the norm to apply but does not settle a pair across legal orders. Text of the cantonal law: the second consolidated text 18/23 with 7/24 applied; paragraphs by position.",
   "found_in": "MH-3281",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "Decided in MH-3751 (BihLaw.Findings.Bih4383.not_genuine : ¬ GenuineConflict). The six months of čl. 6 st. 2 belong to the stay ('boravište'), not to the residence. The paragraph alone can be read both ways; its history decides. In the law of 2000 (12/00) it ended 'imaju prebivalište, u skladu sa ovim Zakonom', with no length of residence, as the federal law. 5/02 then ordered: after the word 'prebivalište' write 'odnosno boravište u posljednjih 6 mjeseci'. So a second place for claiming came in with its own condition, and nothing was said of the residence. A person who moved to Tuzla two months ago has residence there and may claim the allowance there under both laws. This is an inference from the amending law, not a clause; the reading not taken, six months for the residence too, is proved as a control (conflict_if_residence_too) and would be the conflict of BIH-2125, whose cantonal article asks for a year of residence in words. Not claimed: that the canton also lets a person claim where they only stay, while federal čl. 22 st. 2 names the municipality of residence."
 }

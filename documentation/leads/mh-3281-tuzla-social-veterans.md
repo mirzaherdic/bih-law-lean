@@ -8,7 +8,7 @@ state laws on data protection (čl. 8, 11, 116) and on discrimination (čl. 2, 3
 
 ## Candidates
 
-BIH-4382 to BIH-4400, 19: A in BIH-4382 to 4393, A against B in BIH-4394, B in BIH-4395 to 4400.
+BIH-4382 to BIH-4400, 19 (MH-3751: BIH-4382, 4384, 4385 proved once; BIH-4383, 4391 rejected): A in BIH-4382 to 4393, A against B in BIH-4394, B in BIH-4395 to 4400.
 
 ## The leads of the ingest
 

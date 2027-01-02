@@ -203,6 +203,9 @@ Decided in MH-2460 on the labour laws of two cantons:
   federal law gives the right 'u skladu sa posebnim zakonom' (Zakon o radu čl. 68; BIH-3996, 4331, 4332), whether that law may leave a worker with nothing, and whether another payer may owe it, is open: prove each as a control. Each proved once.
 - **A cantonal list of rights that leaves one out** (BIH-4334, rejected) refuses nothing where it has no 'samo' and the canton's law has the rights carried out under the federal law too. An inference: prove the closed list as a control.
 
+- **A condition that may belong to one place or to two** ('prebivalište odnosno boravište u posljednjih šest mjeseci', TK; MH-3751, BIH-4383, rejected): read the amending law that wrote the words. What it put in as one group
+  ('odnosno boravište u posljednjih 6 mjeseci') keeps its condition to itself. An inference: prove the other reading as a control.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):
