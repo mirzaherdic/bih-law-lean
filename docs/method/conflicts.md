@@ -322,6 +322,11 @@ Decided in MH-2640 on the RS Zakon o parničnom postupku:
   receipt. An inference: prove receipt as handing in as a control.
 - **A bar on a remedy against a judgment 'kojom je brak … razveden'** (čl. 433m; BIH-3950, rejected) reaches the part on the marriage where the family law cuts the judgment into parts. An inference: prove the whole judgment as a control.
 
+## Nothing paid to the accused, half paid to the family
+
+'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
+payment honours both. An inference: prove the full stop, whoever receives, as a control. The same pair stands in BIH-2584, 4360 and 4465: read there whether the words name the recipient.
+
 ## Two waiting times, a residual word, and an implied limit
 
 Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939, rejected). All are inferences: say so, and prove the other reading as a control.
