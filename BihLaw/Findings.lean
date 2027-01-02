@@ -5719,11 +5719,14 @@ import BihLaw.Findings.Bih4295
 import BihLaw.Findings.Bih4296
 import BihLaw.Findings.Bih4302
 import BihLaw.Findings.Bih4304
+import BihLaw.Findings.Bih4305
 import BihLaw.Findings.Bih4306
 import BihLaw.Findings.Bih4307
 import BihLaw.Findings.Bih4308
 import BihLaw.Findings.Bih4309
 import BihLaw.Findings.Bih4310
+import BihLaw.Findings.Bih4311
+import BihLaw.Findings.Bih4312
 import BihLaw.Findings.Bih4313
 import BihLaw.Findings.Bih4313CrossCheck
 import BihLaw.Findings.Bih4314
@@ -5744,6 +5747,7 @@ import BihLaw.Findings.Bih4322
 import BihLaw.Findings.Bih4322CrossCheck
 import BihLaw.Findings.Bih4323
 import BihLaw.Findings.Bih4323CrossCheck
+import BihLaw.Findings.Bih4324
 import BihLaw.Findings.Bih4325
 import BihLaw.Findings.Bih4325CrossCheck
 import BihLaw.Findings.Bih4326

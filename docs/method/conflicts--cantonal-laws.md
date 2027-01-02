@@ -76,8 +76,14 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **A cantonal law that defines a condition the federal law has itself defined, more narrowly** (the same law čl. 23 item 5, in schooling to 19 instead of 27; MH-3970, BIH-4469, certified): collides, since 36/99 čl. 19 st. 2 leaves the canton only what
   'nije uređeno ovim zakonom'. An inference: prove the delegation as a control.
 
-- **'Najviše dva mjeseca prije otpuštanja' (36/99 čl. 44) against a canton's 'najmanje 3 mjeseca'** (MH-3972, BIH-4411, proved twice; the same pair in BIH-4305, 4471): as printed and for one notice the two collide. Nothing collides if the word
+- **'Najviše dva mjeseca prije otpuštanja' (36/99 čl. 44) against a canton's 'najmanje 3 mjeseca'** (MH-3972, BIH-4411, proved twice; the same pair in BIH-4305, proved once in MH-3742, and 4471): as printed and for one notice the two collide. Nothing collides if the word
   is a slip for 'najmanje', only limits what the institution can be required to do, or if two notices count. Prove each as a control; the finding stays a `candidate`.
+- **A canton's 'najviše 5' beside a smaller federal 'najviše'** (persons in a foster family, Posavina čl. 100 st. 2, FBiH 19/17 čl. 21, 22; MH-3742, BIH-4311, rejected): two upper limits, so the smaller number keeps both. Look for cases the
+  federal number leaves out, where the canton's still limits, and for an article that has the right exercised under the federal law (čl. 103a). An inference: prove the free permission as a control.
+- **Appeal against a municipality's decision on help it introduced itself** (Posavina čl. 7, 127 st. 2, ZUP čl. 223 st. 1; MH-3742, BIH-4312, proved once): whether voluntary help that a cantonal law also mentions is within the 'isključiva prava i
+  dužnosti općine' is open. Prove both; the finding stays a `candidate`.
+- **Ages 'do 7', 'od 7 do 15', 'od 15 do 18'** (the same law čl. 16 st. 2; MH-3742, BIH-4324, proved once): the rule on 'do X' in `conflicts.md`. Without the end no age is left without a share, and the act writes 'navršenih' elsewhere: no sign, so it
+  stays a `candidate`.
 - **Words after the last item of a list of income not counted** ('… dodatak za njegu i pomoć druge osobe i ortopedski dodatak osobe s invaliditetom … sukladno … federalnom zakonu', Kanton 10; MH-3972, BIH-4414, proved twice): they may belong to
   all items or to the last. Prove both; the finding stays a `candidate`, also where the history of the list speaks for one.
 - **A group the canton struck from its own list of exemptions** (the parent of a baby who refuses a job, Kanton 10 čl. 28; MH-3972, BIH-4412, certified): read the list as first adopted. The deletion shows that a general reference to the federal
