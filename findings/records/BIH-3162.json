@@ -3,7 +3,7 @@
   "title": "Member of the High Judicial and Prosecutorial Council facing removal: must be let answer the report orally at the Council's session (Poslovnik VSTV čl. 32m st. 3) vs may not attend or take part in the discussion on any question of that procedure (čl. 32n)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -27,5 +27,10 @@
   ],
   "explanation": "Addressee: the member against whom the removal procedure runs, and the Council that holds the session. Witness: the Council considers the commission's report; the member comes to the session to answer it orally. Čl. 32m st. 3 says the member must be given the chance to do so, 'pismeno ili usmeno na sjednici Vijeća'; čl. 32n says the member cannot attend, for 'bilo kojem pitanju' of that procedure. Priority: one act, both articles in the wording of 27/24, no clause. Doubts: (1) čl. 32m st. 3 deals with one moment of the procedure and may be the special rule, an unwritten exception from čl. 32n, which would settle the pair; (2) if the Council may choose the form, it meets both by asking for a written answer, though st. 3 reads as the member's choice; (3) 'prisustvovati, te učestvovati u diskusiji i odlučivanju' may forbid only presence as a member who debates and votes, not being heard. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
   "found_in": "MH-1780",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3162",
+    "theorem": "BihLaw.Findings.Bih3162.not_genuine"
+  },
+  "rejected_reason": "Settled within the act, proved in Lean (MH-2179): BihLaw.Findings.Bih3162.not_genuine (settled). Čl. 32m st. 3 is about one moment of the removal procedure, the session at which the Council considers the commission's report; čl. 32n covers that moment and all the others (the request not yet decided on, the forming of the commission, its time limit, a suspension). The narrower rule prevails. If čl. 32n held at that session too, the words 'usmeno na sjednici Vijeća' would never apply (oral_answer_never_usable_otherwise); with the hearing as its exception čl. 32n keeps its other cases (ban_keeps_a_use) and still bars the member from the debate and the vote. This is an inference: no clause says that čl. 32m st. 3 is an exception. Čl. 32n cut down to that one session would collide with it (conflict_if_ban_cut_to_report), but it says 'bilo kojem pitanju'. If čl. 32n forbids only presence as a member who debates and votes (apart_if_only_as_member), or the Council may ask for a written answer (apart_if_council_chooses_writing), nothing collides either."
 }

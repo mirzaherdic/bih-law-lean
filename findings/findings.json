@@ -170945,16 +170945,20 @@
         "quote": "U postupku glasanja članovi Vijeća ne mogu biti suzdržani."
       }
     ],
-    "explanation": "Addressee: a member of the Council voting at a session. Witness: in a vote on an appointment a member abstains. The rules of procedure give the right to abstain on matters within the Council's competence; the law says members cannot abstain. The exception in tač. c does not remove the clash: it names čl. 14 st. 4 of the law, and today's čl. 14 has three paragraphs. The earlier st. 4, which 63/23 deleted (the Assembly's consolidation still prints it, struck through), forbade abstaining only to members of the disciplinary commissions when deciding on disciplinary liability ('nemaju pravo biti uzdržani prilikom glasanja o odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti'), so the exception never covered the general ban. Priority: the law is the higher act, which names the norm to apply without settling the conflict. Doubt: if the reference is corrected to st. 3, the exception swallows the right and nothing collides, but then the words 'i da se uzdrži od glasanja' have no case. Recusal for a conflict of interest is another matter: a recused member does not vote. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+    "explanation": "Addressee: a member of the Council voting at a session. Witness: in a vote on an appointment a member abstains. The rules of procedure give the right to abstain on matters within the Council's competence; the law says members cannot abstain. The exception in tač. c does not remove the clash: it names čl. 14 st. 4 of the law, and today's čl. 14 has three paragraphs. The earlier st. 4, which 63/23 deleted (the Assembly's consolidation still prints it, struck through), forbade abstaining only to members of the disciplinary commissions when deciding on disciplinary liability ('nemaju pravo biti uzdržani prilikom glasanja o odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti'), so the exception never covered the general ban. Priority: the law is the higher act, which names the norm to apply without settling the conflict. Doubt: if the reference is corrected to st. 3, the exception swallows the right and nothing collides, but then the words 'i da se uzdrži od glasanja' have no case. Recusal for a conflict of interest is another matter: a recused member does not vote. Text of the Council law: the Parliamentary Assembly's unofficial consolidated text (January 2025), compared with the amending acts. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md). Proof (MH-2179): 63/23 čl. 7 wrote st. 3 of the law anew and deleted st. 4, while tač. c is of 35/21 (2021), so its exception means the old st. 4, on disciplinary commissions. It is kept in the proof as an exception and does not reach a vote of the Council on an appointment. If the reference is read as one to today's st. 3, nothing collides (apart_if_reference_to_st3), but no right to abstain is left in the Council (no_right_left_if_reference_to_st3). 'Uzdržati se od glasanja' and 'biti suzdržan' are taken as one thing, voting neither for nor against; if tač. c meant only staying out of the vote, nothing would collide (apart_if_only_staying_out). The words of st. 3 before 63/23 were not read.",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3161",
+      "theorem": "BihLaw.Findings.Bih3161.conflict"
+    }
   },
   {
     "id": "BIH-3162",
     "title": "Member of the High Judicial and Prosecutorial Council facing removal: must be let answer the report orally at the Council's session (Poslovnik VSTV čl. 32m st. 3) vs may not attend or take part in the discussion on any question of that procedure (čl. 32n)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -170978,7 +170982,12 @@
     ],
     "explanation": "Addressee: the member against whom the removal procedure runs, and the Council that holds the session. Witness: the Council considers the commission's report; the member comes to the session to answer it orally. Čl. 32m st. 3 says the member must be given the chance to do so, 'pismeno ili usmeno na sjednici Vijeća'; čl. 32n says the member cannot attend, for 'bilo kojem pitanju' of that procedure. Priority: one act, both articles in the wording of 27/24, no clause. Doubts: (1) čl. 32m st. 3 deals with one moment of the procedure and may be the special rule, an unwritten exception from čl. 32n, which would settle the pair; (2) if the Council may choose the form, it meets both by asking for a written answer, though st. 3 reads as the member's choice; (3) 'prisustvovati, te učestvovati u diskusiji i odlučivanju' may forbid only presence as a member who debates and votes, not being heard. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3162",
+      "theorem": "BihLaw.Findings.Bih3162.not_genuine"
+    },
+    "rejected_reason": "Settled within the act, proved in Lean (MH-2179): BihLaw.Findings.Bih3162.not_genuine (settled). Čl. 32m st. 3 is about one moment of the removal procedure, the session at which the Council considers the commission's report; čl. 32n covers that moment and all the others (the request not yet decided on, the forming of the commission, its time limit, a suspension). The narrower rule prevails. If čl. 32n held at that session too, the words 'usmeno na sjednici Vijeća' would never apply (oral_answer_never_usable_otherwise); with the hearing as its exception čl. 32n keeps its other cases (ban_keeps_a_use) and still bars the member from the debate and the vote. This is an inference: no clause says that čl. 32m st. 3 is an exception. Čl. 32n cut down to that one session would collide with it (conflict_if_ban_cut_to_report), but it says 'bilo kojem pitanju'. If čl. 32n forbids only presence as a member who debates and votes (apart_if_only_as_member), or the Council may ask for a written answer (apart_if_council_chooses_writing), nothing collides either."
   },
   {
     "id": "BIH-3163",
@@ -171016,9 +171025,21 @@
         "quote": "\"nosilac javne funkcije u institucijama na nivou Bosne i Hercegovine\" (u daljnjem tekstu: nosilac javne funkcije) jeste izabrano ili imenovano lice"
       }
     ],
-    "explanation": "Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law). Witness: a business partner of the member applies for a post and the member has a small financial interest in the partner's success; the member steps out, the Council finds the conflict minimal and asks the member to go on, and the member votes. The rules of procedure allow it; čl. 9 st. 2 forbids taking part in debate and decision on such a question, with no exception for small interests (st. 3 excepts only laws and general acts). Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: a law against a bylaw; the higher rank names the norm to apply without settling. Doubts: (1) the reading on coverage above; the Council law has its own rules on conflicts of interest (čl. 10a) and sends the details to the Council's rules (st. 3), which may make it the special regime; (2) a 'minimal' conflict may be one below what čl. 9 st. 2 calls an interest. Within the rules of procedure čl. 32u st. 4 is the special rule against čl. 32t st. 1, so that pair is settled. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md).",
+    "explanation": "Addressee: a member of the Council, for example the one elected by the House of Representatives (čl. 4 st. 1 tač. n of the Council law). Witness: a business partner of the member applies for a post and the member has a small financial interest in the partner's success; the member steps out, the Council finds the conflict minimal and asks the member to go on, and the member votes. The rules of procedure allow it; čl. 9 st. 2 forbids taking part in debate and decision on such a question, with no exception for small interests (st. 3 excepts only laws and general acts). Whether the law on conflict of interest covers the persons of the Council law is a reading: it names neither judges nor members of the Council, but its čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, and tač. m every institution founded by a law of BiH; no provision exempts the judiciary. Priority: a law against a bylaw; the higher rank names the norm to apply without settling. Doubts: (1) the reading on coverage above; the Council law has its own rules on conflicts of interest (čl. 10a) and sends the details to the Council's rules (st. 3), which may make it the special regime; (2) a 'minimal' conflict may be one below what čl. 9 st. 2 calls an interest. Within the rules of procedure čl. 32u st. 4 is the special rule against čl. 32t st. 1, so that pair is settled. Found in MH-1780 (documentation/leads/mh-1780-administrative-disputes-conflict-of-interest.md). Proof (MH-2179): a conflict if the Council determines the conflict of interest to be 'minimal' (open term). Witness in the proof: the member elected by the House of Representatives lets an office for 150 KM a month to a lawyer who applies for the post of a judge; 1.800 KM a year is above the 1.000 KM of čl. 4 tač. f, so the interest is personal and financial even on the narrow reading of 'ličnim i finansijskim'. Three readings remove the collision, and no words decide against them: the members of the Council are outside the law on conflict of interest (apart_if_outside; on its words they are in, as in BIH-3159); a conflict above that law's threshold is never 'minimal' (apart_if_minimal_below_threshold); čl. 32u st. 4 only lifts the duty of the rules themselves to withdraw and leaves the other law standing (apart_if_only_waiver). The last is how BIH-3159 and 3160 were decided, but there the text is worded as an exception from its own act, while here the Council asks for the very act the law forbids.",
     "found_in": "MH-1780",
-    "found_at": "2026-12-26"
+    "found_at": "2026-12-26",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3163",
+      "theorem": "BihLaw.Findings.Bih3163.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "minimalnom sukobu interesa",
+        "article": "čl. 32u st. 4",
+        "decided_by": "the High Judicial and Prosecutorial Council",
+        "why": "the rules of procedure do not say when a conflict of interest is minimal"
+      }
+    ]
   },
   {
     "id": "BIH-3164",

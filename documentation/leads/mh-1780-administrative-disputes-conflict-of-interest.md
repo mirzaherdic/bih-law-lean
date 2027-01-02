@@ -23,13 +23,14 @@ Not here: the rest of PV (MH-1805), the rulebook on reports on property (MH-1800
 | BIH-3164 | duty_conflict | Action against a general act: the Court rules on it (ZUS čl. 1, 19 st. 2) vs rejects it (čl. 25 st. 1 tač. 2, čl. 8) |
 
 BIH-3156 to 3160 were rejected in MH-2178 (no collision, or settled, on each reading taken; the reasons are in the records).
+In MH-2179 BIH-3161 and 3163 were proved once and stay candidates (3163 if the Council determines the conflict to be 'minimal'); BIH-3162 was rejected (čl. 32m st. 3 is the special rule).
 
 **Coverage of ZSSI (BIH-3159, 3160, 3163).** ZSSI names neither judges nor members of the Council. Čl. 4 tač. a takes every 'izabrano ili imenovano lice' in institutions at the level of BiH, tač. m every
 institution founded by a law of BiH, so on the words the members of the Council, the judges of the Court of BiH and the prosecutors of the Prosecutor's Office of BiH are in; judges of entity courts are not.
 The three findings rest on that reading.
 
 **ZV čl. 14 st. 4 before 63/23 deleted it** (Assembly's consolidated PDF, printed struck through): 'Članovi prvostepenih i drugostepenih disciplinskih komisija nemaju pravo biti uzdržani prilikom glasanja o
-odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti.' PV čl. 32i st. 1 tač. c still excepts that paragraph, not the general ban of st. 3.
+odlukama koje se odnose na odlučivanje o disciplinskoj odgovornosti.' PV čl. 32i st. 1 tač. c still excepts that paragraph, not the general ban of st. 3. 63/23 čl. 7 also wrote st. 3 anew; its earlier words were not read (the library copy of 25/04 on the Wayback Machine answered 429, MH-2179).
 
 ## ZUS within itself
 
