@@ -1,0 +1,27 @@
+{
+  "title": "Pravilnik o uvjetima prostora, opreme i kadra, kao i postupku verifikacije zdravstvenih ustanova i laboratorija koje obavljaju transplantacijsku djelatnost",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 21/14, 22/16",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/transpl.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/broj022.pdf_obim_za_tranplantaciju.pdf",
+    "https://mz.ks.gov.ba/node/7550"
+  ],
+  "fetched_at": "2027-01-02T05:58:03Z",
+  "consolidated": false,
+  "articles": 44,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 41 st. 3 with čl. 58 st. 1 alineja 9 of the Zakon o transplantaciji organa i tkiva u svrhu liječenja (75/09, fbih/zakon-o-transplantaciji-organa-i-tkiva-u-svrhu-lijecenja), no. 01-37-1755/14 of 10. 3. 2014, Službene novine Federacije BiH 21/14 of 19. 3. 2014, in force on the eighth day after publication (čl. 44), 27. 3. 2014.",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba), the Bosnian version. The script checks on every run that the Croatian version in the same file has the same articles, paragraphs, list items and numbers; in čl. 25 st. 3 tač. 1 it runs on where the Bosnian one begins a new line.",
+    "Amendment applied by amend.py: 22/16 (no. 01-37-1564/16 of 14. 3. 2016, published 23. 3. 2016, in force 31. 3. 2016, its čl. 2), čl. 43 st. 1: '24' mjeseca replaced by '48'. The first period had ended on 27. 3. 2016. The copy of 22/16 has its letters drawn as outlines; it was rendered (render_outlines.py) and its Bosnian version typed into scripts/corpus/transcribed/fbih-transplantacija-22-16-37-18.txt.",
+    "Amendments: 22/16, no other act in the act lists of Službene novine FBiH 2012–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match TRANSPLANT --match MATIČNIH --match TKIV --match MOŽDAN --match PRESAĐIV; read 2027-01-02, MH-3343). Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Čl. 14, 16, 18, 21, 24 and 26 are one sentence with three lists, each numbered from 1): departments, premises ('u pogledu prostora mora imati'), constant availability ('te osiguranu stalnu dostupnost'). The leads stand on lines of their own, as printed.",
+    "Kept as printed: 'biopsija jetre' in čl. 24 tač. 7, on the heart programme; 'prvi hirurgu najmanje' (čl. 20), 'kao i postupku verifikacije' (čl. 1), 'podudarosti' (čl. 31), 'fiologija' (čl. 34), 'iz stava (1) alineja 1)' for numbered items (čl. 10 st. 3, čl. 36 st. 4, čl. 37), 'alineje 11) stava (1)' in čl. 36 st. 4, although the documents are listed in st. 3, 'iz st. (2) i (3) ovog pravilnika' (čl. 41 st. 4), 'uvjeta prostora, opreme i za obavljanje' (čl. 38 st. 5). Čl. 5 st. 2 tač. 1 cites 59/13 by the title of the rulebook 61/04, which 59/13 repealed."
+  ],
+  "published": {
+    "issue": "21/14",
+    "date": "2014-03-19",
+    "source": "act list of Službene novine FBiH 21/14 on sluzbenilist.ba (gazette_toc.py, MH-3343)"
+  }
+}

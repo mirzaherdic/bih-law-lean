@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3343 · Ingested six FBiH bylaws on transplantation (247 articles, 2 annexes): premises 21/14 with 22/16, brain death 59/13 (42/19 not found), tissue 69/12, supervision of tissue banks 90/12, exchange of organs 101/13, stem cells 69/12 with 37/18 (88/26 not found); no lint errors; norms MH-3806, search MH-3807
 - 2027-01-02 · MH-3369 · Extracted the norms of the RS law on infectious diseases, čl. 39 to 67 (213 norms; the law now has 598 and is complete, `norms_partial` removed). Provisions worded by the decree 42/20 are marked as not the Serbian text; three more references that miss their target are noted. Next: candidate search MH-3370.
 - 2027-01-02 · MH-3424 · Norms of six RS Banking Agency acts extracted (127 norms, full coverage): bank reports, interbank fees, register of banks, statement of assets, and the two decisions on the Investment-Development Bank; leads in corpus/notes/rs--finance.md.
 - 2027-01-02 · MH-3411 · Ingested two Central Bank decisions published only on its site: the methodology of payment system oversight (12 articles, Prilog 1 by principle, Prilog 2) and the data payment systems report (9 articles). Neither is in the three official gazettes that čl. 70 of the Central Bank law names. No lint errors. Next: MH-3804 (norms), MH-3805 (search).

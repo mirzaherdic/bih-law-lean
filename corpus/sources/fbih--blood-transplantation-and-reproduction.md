@@ -22,12 +22,6 @@ The four rulebooks on blood that stood here are ingested (next section, MH-3342)
 
 | Act | Gazette | Where |
 |---|---|---|
-| Premises, equipment and staff for transplantation | 21/14; 22/16 | node 7550, `transpl.pdf` and `broj022.pdf_obim_za_tranplantaciju.pdf` |
-| Cooperation in exchange of organs | 101/13 | node 7557, `101.pdf` |
-| Supervision of tissue banks | 90/12 | node 7590 |
-| Establishing brain death | 59/13 | node 7602; its amendment 42/19 was not found |
-| Premises of tissue banks | 69/12 | node 7613 |
-| Stem cells of peripheral blood | 69/12; 37/18 | node 7615, KS `18%2520broj%252069%2520od%252012.pdf`; `microsoft_word_-_broj037.pdf` (drawn letters, no text); 88/26 was not found |
 | Assisted reproduction: conditions for institutions | 3/20 | `https://fmoh.gov.ba/stranica/31/lijecenje-neplodnosti-biomedicinski-pomognutom-oplodnjom` links it and the next three rows |
 | Consent form, destruction record, register, adverse events | 11/20 (four) | same page |
 | Reporting (replaces the 11/20 form) | 4/23 | same page |
@@ -64,3 +58,28 @@ Read on 2. 1. 2027. Recipe: `scripts/corpus/fbih_blood_bylaws.py`; the facts on 
   Ministry's site, the health ministry of Kanton Sarajevo (node 7608 has only 29/11) and the main and legislation pages of
   uip-zzh.com. The act holds the text of 2011, which says so in its `meta.json`; nothing may be concluded from it
   for the time after 8. 12. 2021.
+
+## FBiH bylaws on transplantation, tissue banks and stem cells (MH-3343)
+
+Read on 2. 1. 2027. Recipe: `scripts/corpus/fbih_transplantation_bylaws.py`; the facts on each text are in the acts' `meta.json`, the full addresses in `source_urls`. All files are on mz.ks.gov.ba, with a page per act at `https://mz.ks.gov.ba/node/N`.
+
+| Act | Gazette | Node | Compared with |
+|---|---|---|---|
+| Premises, equipment and staff for transplantation | 21/14; 22/16 applied | 7550 | the Croatian version: one line break differs |
+| Establishing brain death | 59/13 | 7602 | the Croatian version, čl. 1–9 |
+| Premises of tissue banks, explantation and transplantation of tissue | 69/12 | 7613 | nothing: one version in the file |
+| Work and supervision of tissue banks | 90/12 | 7590 | the Croatian version, čl. 1–5 |
+| Cooperation in the exchange of organs | 101/13 | 7557 | nothing: one version in the file |
+| Stem cells of peripheral blood | 69/12; 37/18 applied | 7615 | the Croatian version, čl. 1–9 |
+
+- **Drawn letters.** 22/16 and 37/18 have their letters as outlines; they were rendered (`render_outlines.py`) and typed. The
+  annexes of 69/12 (tissue) and 101/13 are page images, typed from renderings (`scripts/corpus/transcribed/`).
+- **Amendments.** The act lists of Službene novine FBiH 2012–2026 name 22/16, 42/19 (19. 6. 2019), 37/18 and 88/26 (11. 11. 2026),
+  and none of 69/12 (tissue), 90/12 and 101/13. Issues 2012/072, 2018/090, 2019/059, 061, 2022/004 and 005 are not conclusive.
+  The Federal Ministry's list of health regulations of 20. 7. 2023 agrees for 22/16, 42/19 and 37/18.
+- **Not found: 42/19** (brain death) **and 88/26** (stem cells). Searched on 2. 1. 2027: fmoh.gov.ba (the law's page, the page of the
+  transplantation centre, the lists of regulations), mz.ks.gov.ba nodes 7540–7625, uip-zzh.com documents 1–10, and web search by
+  title and issue. So the brain death act is the text before June 2019, and the stem cells act the text before November 2026.
+- **Not in the file:** the form of 59/13 (Obrazac broj 1, record of brain death).
+- **Not found: 65/10**, the rulebook on stem cells from cord blood, to which 69/12 čl. 1 refers.
+- A quick look on the same pages showed no text of 3/14, 9/14, 15/14, 25/10, 35/18, 21/18 or 9/19 either.

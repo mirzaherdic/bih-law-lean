@@ -1,0 +1,26 @@
+{
+  "title": "Pravilnik o načinu, postupku i medicinskim kriterijima za utvrđivanje moždane smrti osobe čiji se organi i tkiva mogu uzimati radi presađivanja u svrhu liječenja",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 59/13 (42/19 not included)",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/35%2520broj%252059%2520od%252013%2520mozdana%2520smrt.pdf",
+    "https://mz.ks.gov.ba/node/7602"
+  ],
+  "fetched_at": "2027-01-02T05:58:03Z",
+  "consolidated": false,
+  "articles": 23,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 28 st. 2 with čl. 58 st. 1 alineja 6 of the Zakon o transplantaciji organa i tkiva u svrhu liječenja (75/09, fbih/zakon-o-transplantaciji-organa-i-tkiva-u-svrhu-lijecenja), no. 01-37-4084/13 of 24. 7. 2013, Službene novine Federacije BiH 59/13 of 31. 7. 2013, in force on the eighth day after publication (čl. 23), 8. 8. 2013. Čl. 22 repeals the rulebook 61/04.",
+    "NOT the text in force: the amendment 42/19 of 19. 6. 2019 ('Pravilnik o izmjeni Pravilnika …') was not found in a free source, so what it changes is not known. Searched on 2027-01-02 (MH-3343), besides the searches of MH-3092: fmoh.gov.ba (the law's page, the transplantation centre's page, the list of regulations of 20. 7. 2023), mz.ks.gov.ba (nodes 7540–7625), uip-zzh.com and web search. Read no provision as the law after June 2019 without it.",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba), the Bosnian version. The script checks on every run that the Croatian version, which the file has up to čl. 10, has the same paragraphs, list items and numbers in čl. 1 to 9.",
+    "Not ingested: Obrazac broj 1, 'Zapisnik o utvrđivanju moždane smrti' (čl. 21), which is not in the file.",
+    "Amendments: 42/19, no other act in the act lists of Službene novine FBiH 2012–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match TRANSPLANT --match MATIČNIH --match TKIV --match MOŽDAN --match PRESAĐIV; read 2027-01-02, MH-3343). Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "The raised zero of '35 °C' (čl. 9) and '36,5 °C' (čl. 12), in the text layer '35 0 C' and '36,50 C', is written as a degree sign. Two sections are numbered '2.' ('Klinički pregled', 'Potvrdni testovi'). Kept as printed: 'mmHh', 'Pa CO2' (čl. 12), 'apneja testa' beside 'apnea testa', 'Guilian-Barreovog sindrom', a lead numbered '(1)' before '(2)' in čl. 18 and 19."
+  ],
+  "published": {
+    "issue": "59/13",
+    "date": "2013-07-31",
+    "source": "act list of Službene novine FBiH 59/13 on sluzbenilist.ba (gazette_toc.py, MH-3343)"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Pravilnik o postupku prikupljanja, pohranjivanja i upotrebe matičnih ćelija periferne krvi",
+  "jurisdiction": "fbih",
+  "rank": "bylaw",
+  "gazette": "Službene novine Federacije BiH 69/12, 37/18 (88/26 not included)",
+  "source_urls": [
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/18%2520broj%252069%2520od%252012.pdf",
+    "https://mz.ks.gov.ba/sites/mz.ks.gov.ba/files/2023-08/microsoft_word_-_broj037.pdf",
+    "https://mz.ks.gov.ba/node/7615"
+  ],
+  "fetched_at": "2027-01-02T05:58:03Z",
+  "consolidated": false,
+  "articles": 40,
+  "paragraphs_by_position": true,
+  "notes": [
+    "Rulebook of the Federal Minister of Health under čl. 27 st. 3 with čl. 58 st. 1 alineja 5 of the Zakon o transplantaciji organa i tkiva u svrhu liječenja (75/09, fbih/zakon-o-transplantaciji-organa-i-tkiva-u-svrhu-lijecenja), no. 01-37-4771/12 of 10. 8. 2012, Službene novine Federacije BiH 69/12 of 17. 8. 2012, in force on the eighth day after publication (čl. 40), 25. 8. 2012.",
+    "NOT the text in force since November 2026: the supplement 88/26 of 11. 11. 2026 ('Pravilnik o dopuni Pravilnika …') was not found in a free source. Searched on 2027-01-02 (MH-3343), besides the searches of MH-3092: fmoh.gov.ba (the law's page, the transplantation centre's page, the list of regulations of 20. 7. 2023), mz.ks.gov.ba (nodes 7540–7625), uip-zzh.com and web search.",
+    "Text: gazette pages with a Unicode text layer posted by the Ministry of Health of Kanton Sarajevo (mz.ks.gov.ba), the Bosnian version. The script checks on every run that the Croatian version, which the file has up to čl. 9, has the same paragraphs, list items and numbers in čl. 1 to 9.",
+    "Amendment applied by amend.py: 37/18 (no. 01-37-2829/18 of 8. 5. 2018, published 16. 5. 2018, in force 24. 5. 2018, its čl. 2), a new čl. 38. The copy of 37/18 has its letters drawn as outlines; it was rendered (render_outlines.py --text) and typed into scripts/corpus/transcribed/fbih-transplantacija-22-16-37-18.txt.",
+    "Amendments: 37/18 and 88/26, no other act in the act lists of Službene novine FBiH 2012–2026 on sluzbenilist.ba (gazette_toc.py --gazette fbih --match TRANSPLANT --match MATIČNIH --match TKIV --match MOŽDAN --match PRESAĐIV; read 2027-01-02, MH-3343). Not conclusive: 2012/072, 2018/090, 2019/059, 061, 2022/004, 005. The lists give titles only, so a repeal inside another act would not show.",
+    "Čl. 1 st. 3 leaves cord blood to the rulebook 65/10, which is not in the corpus: no free text was found.",
+    "Paragraphs are not numbered and are cited by position; list items ('–') are cited as 'alineja'. The raised letters 'o' of čl. 10 are written as degree signs ('-80 °C do -196 °C'). Two divisions are numbered IV. Kept as printed: 'darovalaca' (čl. 38, from 37/18) beside 'darivatelja'."
+  ],
+  "published": {
+    "issue": "69/12",
+    "date": "2012-08-17",
+    "source": "act list of Službene novine FBiH 69/12 on sluzbenilist.ba (gazette_toc.py, MH-3343)"
+  }
+}
