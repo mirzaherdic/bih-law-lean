@@ -37,4 +37,15 @@ Unsko-sanski kanton (MH-3740). Without words that decide, a finding stays a `can
 
 FBiH law on demobilised veterans čl. 21 st. 2, 26 st. 1 tač. b (a care allowance and the income limit; MH-3704, BIH-4284, proved once): prove as controls the exception for the proof on entry only, with and without a change after the
 recognition, one notion of income in both articles, and the shared cases alone. The exception keeps cases čl. 26 does not reach, so the rule of BIH-2694 does not settle the pair. Without words that decide, the finding stays a `candidate`.
-The law of Kanton Sarajevo has the same pair (BIH-4404): read which income and whose its article on the end names.
+The law of Kanton Sarajevo has the same pair (BIH-4404; MH-3755, proved once): the same answer and the same controls.
+
+## The subsistence allowance and the terms of the Kanton Sarajevo veterans' law
+
+31/22 with 8/24 and 13/25. Formalized in MH-3755, each proved once. No words decide any of them: prove the readings; without words that decide, the finding stays a `candidate`, also after a cross-check.
+
+- **A floor on the lowered amount beside a ceiling on the year's total** (čl. 59 st. 4, 61 st. 3; BIH-4401): first look what can lower the amount (here only the coefficient, since FBiH pensions are never adjusted downwards), which gives both rules one condition.
+  Prove as controls a general article by which every right is realised 'u skladu sa raspoloživim budžetskim sredstvima' (čl. 6 st. 2) as a clause for the budget, and the floor before the coefficient (the reading of BIH-2818).
+- **The family goes on with a pending claim, beside 'ne može se prenijeti na drugo lice' for one right** (čl. 73 st. 2, 60 st. 6; BIH-4407): the ban may repeat the general ban that has the exception, the family may get only the arrears, and *specialis* points either way.
+  'Smrću korisnika' does not reach who died before the decision.
+- **One term defined by two federal laws in two paragraphs of the article on terms** (čl. 2 st. 1 tač. e, st. 5; BIH-4408): the one reference may only name the category. See whether later articles repeat conditions one of the two definitions already has.
+- **The supplement for a war honour and a cantonal income limit** (BIH-4405): as BIH-4406 (`conflicts--cantonal-laws.md`). Prove too the cantonal conditions of 54/19 čl. 20, and a 'dodatak' that is no 'naknada'.
