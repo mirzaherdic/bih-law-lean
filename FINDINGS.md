@@ -49302,7 +49302,7 @@ Who: the Central Bank. Witness: it buys six-month treasury bills of the governme
 
 Slips found mechanically by `scripts/lint/run.py` (`findings/lint.json`): cross-references whose target does not exist in the text, dates that do not exist, fixed deadlines already past when the act was published, and words printed twice. Each has a Lean theorem (`BihLaw/Lint/Generated/`): from the article list, paragraph counts and list items copied from `articles.jsonl`, that the target is not there; from the date read, that the day does not exist or fell before publication; from the paragraph copied, that it prints the word twice. *Probable* means the result rests on unnumbered paragraphs, our own consolidation, a reference that names no act, a date in digits, or a repetition not checked against the gazette page.
 
-Total: broken reference to another act: **9** · broken internal reference: **260** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **96**
+Total: broken reference to another act: **9** · broken internal reference: **262** · impossible date: **2** · reference to a deleted provision: **52** · repeated word: **96**
 
 ### corpus/brcko/pravilnik-o-primjeni-vaspitnih-preporuka-prema-maloljetnim-uciniocima-krivicnih-djela
 
@@ -49988,6 +49988,13 @@ repeated word: 2
 
 - LINT-00067 (probable, repeated word) čl. 96: “godine godine”. 'godine godine' in čl. 96, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00067`
 - LINT-00068 (probable, repeated word) čl. 115: “i i”. 'i i' in čl. 115, the same word twice in a row. Not checked against the gazette page. Lean: `BihLaw.Lint.Generated.CantonUnskoSanskiZakonOVisokomObrazovanjuNaPodrucjuUnskoSans.lint_00068`
+
+### corpus/canton-zapadnohercegovacki/pravilnik-o-blizim-uvjetima-glede-prostora-opreme-i-kadra-za-ljekarnicku-djelatnost
+
+broken internal reference: 2
+
+- LINT-00663 (probable, broken internal reference) čl. 43: “stavka (1) točke g) ovog članka” → čl. 43 st. 1 tač. g. canton-zapadnohercegovacki/pravilnik-o-blizim-uvjetima-glede-prostora-opreme-i-kadra-za-ljekarnicku-djelatnost čl. 43 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point g. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Text consolidated by scripts/corpus/amend.py; the provision was edited there. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOBlizimUvjetimaGledeProsto.lint_00663`
+- LINT-00664 (probable, broken internal reference) čl. 46: “stavka (1) točke k) ovog članka” → čl. 46 st. 1 tač. k. canton-zapadnohercegovacki/pravilnik-o-blizim-uvjetima-glede-prostora-opreme-i-kadra-za-ljekarnicku-djelatnost čl. 46 st. 1 prints no lettered points at any level, as lines or in its text, so it has no point k. A point cited in a paragraph without points of that kind is often a paragraph or article number left over from an amendment; the reference is wrong as printed, but what was meant is a reading. Lean: `BihLaw.Lint.Generated.CantonZapadnohercegovackiPravilnikOBlizimUvjetimaGledeProsto.lint_00664`
 
 ### corpus/canton-zapadnohercegovacki/zakon-o-oruzju-i-streljivu
 

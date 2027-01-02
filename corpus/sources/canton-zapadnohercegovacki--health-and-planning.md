@@ -176,20 +176,20 @@ need a login and were not read.
 
 ## ŽZH: health institution laws and health insurance bylaws not yet in the corpus (MH-3105)
 
-Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below were **not in the corpus** then and may not be cited until ingested (the five laws are in it since MH-3395, next section). 'Site only' means that no gazette number was found: the ingest looks for one first.
+Searched on 2026-12-30. A survey: titles and numbers come from the gazettes' contents, registers and enacting clauses and from the institute's site; the acts below are **not in the corpus**, except where the table says 'Ingested', and may not be cited until they are. 'Site only' means that no gazette number was found: the ingest looks for one first.
 
 **Basis.** The gazette's archive gives every issue older than 365 days to a guest (`scripts/corpus/zzh_pay_base.py`, `archive(year, number)`), which MH-796 did not know. The institute's site is `https://zzozzh.com` ('Prava osiguranika'; paths below under `/wp-content/uploads/`), the Ministry's page 'Propisi' is at `https://mzrss-zzh.com`. No cantonal insurance law exists. Ingest: MH-3395 (laws), MH-3396 (bylaws).
 
 | Subject | Act | Gazette (Narodne novine ŽZH) | State |
 |---|---|---|---|
 | **Laws on single health institutions** | Zavod za javno zdravstvo; Dom zdravlja Ljubuški, Široki Brijeg, Grude, Posušje | 35/23, items 767 (p. 1194), 768, 769 (p. 1202), 770, 771 (p. 1210); changes 2/25, items 51 and 52 (pp. 122–123) | **Ingested** (MH-3395) |
-| Co-payment | Decision | 1/17; earlier 1/06, 3/07, 3/09, 5/10 | Readable |
-| Medical devices | Decree | 3/19, changes 23/21, 33/23, 27/25; earlier 17/08, 20/09, 19/11 | Readable; list of February 2026 site only (`testNewSite/wp-content/uploads/2026/02/Lista-pomagala-veljaca-2026.pdf`) |
-| Sick pay | Decision U-V-12-48-9-II/20 of 31. 8. 2020, change of 14. 5. 2022 | none | Site only (`2021/05/odluka-o-naknadi-place-2020.pdf`, `2025/03/`) |
-| Travel costs, funeral costs | Decisions of 31. 1. 2023 | none | Site only (`2023/02/`) |
-| Pharmacies | Rulebook | 13/21, changes 38/23, 15/24, 2/25; earlier locations 3/19 | Readable |
-| Free choice of doctor | Rulebook | 6/08 | Readable |
-| Examination of the dead | Instruction | 24/22, changes 33/22, 19/23, 24/25 | Readable |
+| Co-payment | Decision on who pays the premium (no amounts) | 1/17; earlier 1/06, 3/07, 3/09, 5/10 | **Ingested** (MH-3396, below); earlier ones readable |
+| Medical devices | Decree | 3/19, changes 23/21, 33/23, 27/25; earlier 17/08, 20/09, 19/11 | **Ingested** (MH-3396); list of February 2026 site only (`testNewSite/wp-content/uploads/2026/02/Lista-pomagala-veljaca-2026.pdf`) |
+| Sick pay | Decision U-V-12-48-9-II/20 of 31. 8. 2020, change of 14. 5. 2022 | none | **Ingested** (MH-3396) from the site (`2021/05/odluka-o-naknadi-place-2020.pdf`, `2025/03/`) |
+| Travel costs, funeral costs | Decisions of 31. 1. 2023 | none | **Ingested** (MH-3396) from the site (`2023/02/`) |
+| Pharmacies | Rulebook | 13/21, changes 38/23, 15/24, 2/25; earlier locations 3/19 | **Ingested** (MH-3396) |
+| Free choice of doctor | Rulebook | 6/08; new rulebook 14/26 | 6/08 **ingested** (MH-3396); 14/26 unavailable |
+| Examination of the dead | Instruction | 24/22 (33/22, 19/23 and 24/25 only appoint examiners) | **Ingested** (MH-3396) |
 | Medicines | Lists | 9/16, 14/17, 23/17, 12/18, 13/21, 18/22 (item 455), 8/25 | Readable; lists, low priority |
 | Other | Contributions 10/09, changes 11/14, 14/23; uninsured clergy 25/23; the institute's statute 12/11 (earlier 11/02, 17/07) | as named | Readable |
 
@@ -218,3 +218,26 @@ Both amending laws change only the seat (čl. 5 st. (3)); the versions of 2023 a
 **Not ingested**: the founding acts that čl. 27 ends: the decree on the Zavod (7/02, 6/09, 13/14) and the four decisions of 1994 of the Ministry of Health of the Croatian Republic of Herceg-Bosna. They no longer apply, and no act in the corpus needs them.
 
 **Next**: norms MH-3614, then the search for contradictions MH-3615.
+
+## ŽZH: health insurance bylaws (MH-3396)
+
+Done on 2027-01-01 and 2027-01-02 with `scripts/corpus/zzh_health_bylaws.py` (notes of each act: `zzh_health_bylaws_notes.py`, copied into `meta.json`; the SHA-256 of every issue and file is there too).
+
+| Act | Version in the corpus | Text from |
+|---|---|---|
+| Decision on paying the co-payment premium | 1/17 | gazette archive |
+| Decree on orthopaedic and other devices | 3/19 with 23/21, 33/23, 27/25 | gazette archive |
+| Decision on sick pay | U-V-12-48-9-II/20 with U-V-12-16-3/22 | institute's site, scans transcribed by hand |
+| Decision on travel costs | U-V-12-23-4/23 | institute's site |
+| Decision on funeral costs (same session, listed in the same row) | U-V-12-23-3/23 | institute's site |
+| Rulebook on premises, equipment and staff of pharmacies | 13/21 with 38/23, 15/24, 2/25 | gazette archive |
+| Rulebook on the free choice of doctor | 6/08 | gazette archive |
+| Instruction on the examination of the dead | 24/22 | gazette archive |
+
+- **Later changes.** Read: the first six pages (contents) of the 110 issues of 2017 to 2020 in the archive, and Paragraf's register of the gazette's contents from 19/20 to 25/26, titles and numbers only. Nothing later than the versions above, except the next point.
+- **14/26 (10. 6. 2026), a new rulebook on the free choice of doctor: unavailable.** The register gives its title, the same as that of 6/08, and the Ministry's public call of 3. 11. 2026 (Broj: 08-1-37-220/26) applies its čl. 4 st. (1). The archive closes it to guests until June 2027; the sites of the Ministry, the institute and the health centres and a web search do not have it. The text of 6/08 is therefore not to be cited as the law after June 2026.
+- **10/26 and 11/26**: a new rulebook on the register of verified pharmacies (13/21 čl. 53), closed to guests until 2027.
+- **No gazette number** for the decisions on sick pay, travel and funeral costs: neither the acts nor the register name one. They say they are posted on the institute's notice board and site. The form Prilog 1 of the travel decision is not in the file.
+- **Device list.** The institute's list of February 2026 (`Lista-pomagala-veljaca-2026.pdf`) differs from 27/25 in one amount: 1.11.10, revision knee prosthesis, 1.500 KM in the gazette and 5.000 KM in the institute's list. The corpus keeps the gazette's.
+- **Not ingested**: the co-payment amounts (no act in force found that sets them; the decision in the corpus refers to another decision of the Government), the superseded versions, which no act in the corpus needs, and the other rows of the survey above.
+- **Next**: MH-3628 extracts the norms of the eight acts; MH-3629, blocked by it, searches for contradictions.
