@@ -3,7 +3,7 @@
   "title": "Foster carer trained by the IN Service PRIDE model: no duty to attend additional training (FBiH training programme for 2026, point 27.2) vs prescribed training at least once every year (Zakon o hraniteljstvu čl. 36 st. 7, 50 st. 5)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -34,7 +34,12 @@
       "quote": "Hranitelj kao i njegov bračni, odnosno vanbračni partner najmanje jedanput godišnje, a na prijedlog centra po potrebi i češće učestvuje u edukacijama."
     }
   ],
-  "explanation": "Who: a carer with a contract who completed the IN Service PRIDE training in an earlier year. The programme, the act that prescribes the training (law čl. 48 st. 1 and 2), frees that carer from its additional training, whenever PRIDE was completed. The law asks every carer to take part in the prescribed training at least once every year and has no exception for earlier training. A carer who attends nothing in 2026 does what the programme allows and breaks the law. Doubts for the certify session: (1) 'po ovom Programu edukacija' may lift only the programme's own duty (point 12.3, 24.1) and leave that of the law untouched, which could be met by a basic training or a repeated PRIDE training; an absence of one duty is then no permission against another; čl. 37 i) also gives carers training held by the centre or other providers, though čl. 50 st. 5 asks for the 'propisane' ones; (2) the programme's target group is applicants (point 5) and point 27 may speak of them alone, not of carers with a contract; but additional training is for 'hranitelji' in law čl. 48 st. 4; (3) čl. 50 st. 5 adds 'u skladu sa procjenom stručnog tima', which may bear on whether, not only on which, training is needed. Point 27.1 (basic training) is not part of this: it accepts PRIDE in place of a training done once. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.",
+  "explanation": "Who: a carer with a contract who completed the IN Service PRIDE training in an earlier year. The programme, the act that prescribes the training (law čl. 48 st. 1 and 2), frees that carer from its additional training, whenever PRIDE was completed. The law asks every carer to take part in the prescribed training at least once every year and has no exception for earlier training. A carer who attends nothing in 2026 does what the programme allows and breaks the law. Doubts for the certify session: (1) 'po ovom Programu edukacija' may lift only the programme's own duty (point 12.3, 24.1) and leave that of the law untouched, which could be met by a basic training or a repeated PRIDE training; an absence of one duty is then no permission against another; čl. 37 i) also gives carers training held by the centre or other providers, though čl. 50 st. 5 asks for the 'propisane' ones; (2) the programme's target group is applicants (point 5) and point 27 may speak of them alone, not of carers with a contract; but additional training is for 'hranitelji' in law čl. 48 st. 4; (3) čl. 50 st. 5 adds 'u skladu sa procjenom stručnog tima', which may bear on whether, not only on which, training is needed. Point 27.1 (basic training) is not part of this: it accepts PRIDE in place of a training done once. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25. Decided in MH-3080: rejected, doubt (1) holds (BihLaw.Findings.Bih2727.not_genuine; control: genuine_if_free_permission).",
   "found_in": "MH-1619",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2727",
+    "theorem": "BihLaw.Findings.Bih2727.not_genuine"
+  },
+  "rejected_reason": "No collision (BihLaw.Findings.Bih2727.not_genuine; MH-3080). Point 27.2 says that whoever completed IN Service PRIDE has no duty to attend the additional training 'po ovom Programu edukacija': it is an exception of the programme's own duty (the additional training of point 12.3, for applicants, whom point 5 names as the target group). It says nothing on the yearly training the law asks of a carer with a contract (čl. 36 st. 7, 50 st. 5), and a carer who takes part once a year breaches nothing in the programme. An inference from the words 'po ovom Programu edukacija', not a clause: read as a free permission to attend no additional training, the point would collide with the law (genuine_if_free_permission). Decided as BIH-3289."
 }

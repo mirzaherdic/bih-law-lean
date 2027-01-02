@@ -66,6 +66,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     centre of business in one article and for a unit in the next).
   - **'Navedeno u' another item, with a number that item seems to exclude** (a weapon listed by a magazine for more than 10 rounds that holds at most three; weapons law of Kanton Sarajevo čl. 6, the same item in five other cantons; MH-2047,
     BIH-2929, rejected): see whether the two numbers can be about two states or parts of one thing (two removable magazines). An inference: prove both measured at one moment as a control.
+  - **A formula that has lost a word** ('zbir aritmetičkih svih pojedinačnih ocjena', FBiH training programme for foster carers, point 23.4; MH-3080, BIH-2728, rejected): where a word left standing has a meaning only with the lost one, and
+    with it the result fits the scale and the limit the act uses, read it so. An inference: prove the formula without that word as a control.
   - **Before a dead rule on a document no longer issued, read the text before the last amendment**: documents issued under it may still be held (certificates of report for weak air weapons, weapons law of Zeničko-dobojski kanton čl. 11a st. 2;
     MH-1988, BIH-2788, rejected). An inference where no transitional rule speaks: prove the rule with new documents only as a control.
   - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750; MH-2047, BIH-2930; rejected): a general condition taken

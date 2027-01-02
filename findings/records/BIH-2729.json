@@ -25,12 +25,24 @@
       "quote": "Izostanak odabranog edukatora s edukacije bez prethodne ili blagovremene najave predstavlja osnov za gubitak statusa edukatora i skidanje s Liste certifikovanih edukatora."
     }
   ],
-  "explanation": "Who: an educator chosen to hold a training. The duty covers every justified impediment and sets one time limit, three days before the training, with no word on impediments that arise later, the commonest kind (illness, accident, a death in the family). Point 22.6 makes absence without prior or timely notice a ground for losing the status, with no exception either. Doubts for the certify session: (1) the duty may be read as reaching only impediments known three days ahead, but the text excepts none; (2) under 'prethodne ili blagovremene' a notice given on the eve is a prior one, so the sanction can be avoided even where the time limit of point 22.5 cannot be kept; this softens the effect, not the duty; (3) 'održavanje edukacije' may mean the whole training of up to 30 days or each module; the case exists on both readings. Same shape as BIH-1599 (craftsman's notice of resumption). Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.",
+  "explanation": "Who: an educator chosen to hold a training. The duty covers every justified impediment and sets one time limit, three days before the training, with no word on impediments that arise later, the commonest kind (illness, accident, a death in the family). Point 22.6 makes absence without prior or timely notice a ground for losing the status, with no exception either. Doubts for the certify session: (1) the duty may be read as reaching only impediments known three days ahead, but the text excepts none; (2) under 'prethodne ili blagovremene' a notice given on the eve is a prior one, so the sanction can be avoided even where the time limit of point 22.5 cannot be kept; this softens the effect, not the duty; (3) 'održavanje edukacije' may mean the whole training of up to 30 days or each module; the case exists on both readings. Same shape as BIH-1599 (craftsman's notice of resumption). Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25. Proved in MH-3080 (BihLaw.Findings.Bih2729.defect, ImpossibleDuty), if the Ministry holds the impediment to be justified (open term). Witness: the training is on day 10, the educator falls ill on day 9. The duty fails exactly when the impediment shows in the last three days (impossible_iff); one known earlier can be announced in time (met_if_known). The one premise no article writes is that an impediment cannot be notified before it is known or can be foreseen. The finding depends on the reading, doubt (1): if the duty holds only where the impediment is known three days ahead, it can always be met (knownInTime_meetable). That is the more sensible rule, but point 22.5 does not write the condition, and the educator who falls ill the day before would then have no duty to say so; the same choice as in BIH-1999 (certified). Unlike BIH-2757, the educator does not choose the day from which the time runs. Doubt (2) concerns the sanction, not the duty.",
   "found_in": "MH-1619",
   "found_at": "2026-12-25",
   "defect": {
     "duty_norm": 1,
     "situation": "A training is held on Friday. The educator falls ill on Thursday and had no earlier reason to expect it; the illness justifies the absence.",
     "why_impossible": "Notice was due on Tuesday at the latest. On Tuesday there was no impediment to notify, and from Thursday on every notice is late."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2729",
+    "theorem": "BihLaw.Findings.Bih2729.defect"
+  },
+  "open_terms": [
+    {
+      "term": "opravdane spriječenosti",
+      "article": "čl. 22 st. 5",
+      "decided_by": "the Federal Ministry of Labour and Social Policy, which keeps the list of educators",
+      "why": "the programme gives no grounds and no criteria for what justifies an absence"
+    }
+  ]
 }

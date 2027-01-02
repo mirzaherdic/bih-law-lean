@@ -339,3 +339,4 @@ Decided in MH-1975 on the FBiH Zakon o vodama. All are inferences: say so, and p
 
 One article has an authority issue a mark for every thing, another lets it be issued only on certain documents (FBiH veterinary medicines law čl. 39, 40a; MH-1992, BIH-2804, rejected): first look for a power of the same authority that brings
 the document about (čl. 32 st. 2, 'koje odredi Ministarstvo'). If using it keeps both, nothing collides. An inference: prove the duty without that power as a control.
+So too 'nemaju obvezu pohađanja … po ovom Programu edukacija' (FBiH training programme for foster carers, point 27.2; MH-3080, BIH-2727, rejected): a waiver of a duty 'under this act' leaves the law's own duty alone.

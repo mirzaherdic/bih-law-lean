@@ -3,7 +3,7 @@
   "title": "Educator loses the status with a final grade below three (FBiH training programme for 2026, point 23.5): the grade is the sum of all trainees' grades divided by the five criteria only, so with six trainees it is never below six (points 18, 23.3, 23.4)",
   "kind": "dead_rule",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -43,12 +43,17 @@
       "quote": "koje se sastoje od minimalno 6 (slovima: šest) i maksimalno 16 (slovima: šesnaest) polaznika"
     }
   ],
-  "explanation": "Who: educators and the Ministry that keeps their list. Each trainee gives a grade of 1 to 5 on each of five criteria (points 23.2, 23.3), and all trainees must fill in the evaluation (point 24.3). The final grade is the sum of all single grades divided by the number of criteria, not also by the number of trainees. A group has at least six (point 18): the lowest result is 6 × 5 × 1 / 5 = 6, the highest 80. A grade below three does not occur, so the sanction never applies, though it is plainly meant for a scale of 1 to 5. Doubts for the certify session, serious ones: (1) 'zbir aritmetičkih svih pojedinačnih ocjena' has lost a noun; read as 'aritmetičkih sredina' (the mean per criterion), the result lies between 1 and 5 and the rule works. The scan was read again: the word is missing there too. If this repair is taken, reject the finding; (2) if only one or two trainees fill in the questionnaire, or stay to the end, the literal sum can be below three (2 × 5 / 5 = 2), so the rule is dead only with point 18 read as the size of the group that grades and point 24.3 as kept; (3) the grade could be reckoned for each trainee apart, but 'svih' and 'konačna' speak of one. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25.",
+  "explanation": "Who: educators and the Ministry that keeps their list. Each trainee gives a grade of 1 to 5 on each of five criteria (points 23.2, 23.3), and all trainees must fill in the evaluation (point 24.3). The final grade is the sum of all single grades divided by the number of criteria, not also by the number of trainees. A group has at least six (point 18): the lowest result is 6 × 5 × 1 / 5 = 6, the highest 80. A grade below three does not occur, so the sanction never applies, though it is plainly meant for a scale of 1 to 5. Doubts for the certify session, serious ones: (1) 'zbir aritmetičkih svih pojedinačnih ocjena' has lost a noun; read as 'aritmetičkih sredina' (the mean per criterion), the result lies between 1 and 5 and the rule works. The scan was read again: the word is missing there too. If this repair is taken, reject the finding; (2) if only one or two trainees fill in the questionnaire, or stay to the end, the literal sum can be below three (2 × 5 / 5 = 2), so the rule is dead only with point 18 read as the size of the group that grades and point 24.3 as kept; (3) the grade could be reckoned for each trainee apart, but 'svih' and 'konačna' speak of one. Time: the programme applies from 25. 2. 2026 to 28. 2. 2027 (point 28.1), the law all along. The programme for 2025 (read on the scan, not ingested) has the same words; that for 2027 was not posted on 2026-12-25. Decided in MH-3080: rejected, doubt (1) holds (BihLaw.Findings.Bih2728.not_dead; control: dead_if_plain_sum).",
   "found_in": "MH-1619",
   "found_at": "2026-12-25",
   "defect": {
     "rule_norm": 1,
     "condition": "konačnom ocjenom nižom od tri",
     "why_unsatisfiable": "With at least six trainees (point 18), each giving at least 1 on each of five criteria (points 23.2, 23.3), the sum of all grades is at least 30 and the final grade of point 23.4 (sum divided by five) at least 6, never below three."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2728",
+    "theorem": "BihLaw.Findings.Bih2728.not_dead"
+  },
+  "rejected_reason": "The rule is not dead (BihLaw.Findings.Bih2728.not_dead, ¬ DeadRule; MH-3080). 'Zbir aritmetičkih svih pojedinačnih ocjena' has lost a noun; 'aritmetičkih' has a meaning only with 'sredina'. Read so, the final grade is the sum of the means of the five criteria divided by five. It lies between 1 and 5 (mean_on_scale), and six trainees who give a 2 on every criterion bring it below three. Dividing by the number of criteria, not of grades, and a limit of three on a scale of 1 to 5 (point 23.3) point the same way. An inference, not a clause: with the word struck out, the sum of all grades divided by five would never be below three in a group of six or more (dead_if_plain_sum). What is left is a word missing in point 23.4."
 }
