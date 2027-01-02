@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-1978 · BIH-2751, BIH-2752 and BIH-2753 rejected (no collision, proved): trainee standing in for the lawyer, deletion of a legal associate, trainee after the conditions for the bar exam are met (FBiH Zakon o advokaturi 1/25); no cross-check needed
 - 2027-01-02 · MH-1904 · Allowances in the institutions of BiH: BIH-2579, 2580, 2581 proved once; BIH-2582 rejected (six sixths of the holiday allowance are the whole)
 - 2027-01-02 · MH-3979 · Cross-check certifies BIH-2541, 2542, 2543, 2544 and 2606 (Council of Ministers' decisions against the state pay law: allowances for boards, pay base after a late budget, overtime).
 - 2027-01-02 · MH-1988 · Weapons law of Zeničko-dobojski kanton within itself: BIH-2787 (air weapon in two categories) proved once, stays a candidate on the grouping of 'ili' and 'i'; BIH-2788 (certificates from before 13/18 still exist) and BIH-2789 (lex specialis) rejected with theorems

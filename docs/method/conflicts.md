@@ -212,6 +212,14 @@ FBiH Zakon o lovstvu čl. 54 against a canton's list of prohibited weapons. Deci
 - **A body engaged 'za vršenje poslova' of a commission whose composition the law fixes** (FBiH veterans' law čl. 47 st. 1, 8; MH-3941, BIH-2701, proved twice): whether the composition binds it or it replaces the commission decides the
   result. Prove both; without words that decide, the finding stays a `candidate`.
 
+## Trainees and associates in a law on a profession
+
+FBiH Zakon o advokaturi, within itself. Decided in MH-1978 (BIH-2751 to 2753, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **'Baviti se' an activity reserved to a profession** is practising it as an occupation, where the act says so elsewhere ('kao zanimanjem', čl. 5); it does not reach a trainee who stands in for the lawyer.
+- **'Provede brisanje' and 'donosi rješenje o brisanju'** are two steps, which two bodies can take, where the act has a separate rule on the decision. 'Shodno' takes over no rule on a matter the chapter itself regulates (also BIH-2267).
+- **Two articles on when a status ends, one of them with a period of grace**: where the other would end it on the day the period begins, the period is its exception, provided the other keeps cases of its own.
+
 ## 'Smatra se' with and without a proviso on proof
 
 One law deems a fact ('smatra se da je …') 'ako … drugačije ne dokaže', the other deems the same fact without the proviso. Decided in MH-1627 (BIH-1324, rejected):

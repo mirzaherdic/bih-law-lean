@@ -3,7 +3,7 @@
   "title": "Deletion of a legal associate from the register: the regional bar association deletes within 15 days (FBiH Zakon o advokaturi čl. 42 st. 3 with st. 6) vs the decision on deletion is made by the Bar Association (čl. 73 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,10 @@
   ],
   "explanation": "Who: legal associates and both levels of the bar. Witness: an associate starts serving a prison sentence of a year, a ground in čl. 42 st. 1 tač. i and in čl. 73 st. 1 tač. k. Under čl. 42 st. 3 and 6, and čl. 99 st. 1 tač. d, the regional bar association decides and deletes; under čl. 73 st. 2 the competent body of the Bar Association does. It matters for the remedy: a regional decision is open to appeal to the Bar Association (čl. 43 st. 3, 120 st. 2), a final decision of the Bar Association only to a court (čl. 121). Each rule reaches cases the other does not (čl. 42 st. 1 has the loss of the Federation's citizenship and unpaid dues; čl. 73 st. 1 has the end of the employment contract), so neither is narrower. Against čl. 99 st. 1 tač. d alone, čl. 73 st. 2 is the narrower rule and prevails: the generated module BihLaw.Discovery.FbihZadv73 proves that pair settled. Doubts: (1) 'shodno' may adapt čl. 42 st. 3 so that the body is the one of čl. 73; (2) deciding on deletion (čl. 73) and carrying it out (čl. 42, 'provede brisanje') may be two steps by two bodies. The parallel pair for trainees, čl. 86 st. 3 against čl. 99 st. 1 tač. d, is settled by specialis and not recorded. The text is the Parliament's copy of the law as adopted, not the gazette page.",
   "found_in": "MH-1642",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in Lean (MH-1978): BihLaw.Findings.Bih2752.not_genuine. Čl. 42 st. 3 orders the regional bar association to carry the deletion out within 15 days ('provede brisanje'); čl. 73 st. 2 says who adopts the decision on it ('rješenje … donosi'). The act keeps the two apart for lawyers too, where čl. 43 st. 1 has its own rule on the decision, and both associations keep the registers (čl. 103 st. 1). So the Bar Association can decide and the regional one delete (no_collision). Even if it were one act of one body, čl. 42 is applied to associates only 'shodno' (st. 6), so where the chapter on associates has no rule of its own, and on the body it has one (not_genuine_if_one_act; 'shodno' read as in BIH-2267); čl. 42 st. 3 then keeps the grounds čl. 73 does not list (shodno_keeps_cases). Both are inferences: no clause says so. The regional association's power to decide on the end of the right (čl. 99 st. 1 tač. d, čl. 43 st. 1 with čl. 75) covers everybody in the registers, so čl. 73 st. 2 is the narrower rule and prevails (settled_over_regional_decision). Only if deciding and deleting are one act and čl. 42 is taken over whole would the conflict be genuine (conflict_if_one_act_and_taken_whole). Not decided here: whether 15 days are enough beside an appeal (BIH-2754). The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2752",
+    "theorem": "BihLaw.Findings.Bih2752.not_genuine"
+  }
 }

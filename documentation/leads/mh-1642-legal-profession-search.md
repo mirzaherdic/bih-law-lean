@@ -11,9 +11,9 @@ rulebooks of the Bar Association are not either.
 | Finding | Provisions | Point |
 |---|---|---|
 | BIH-2749, 2750 (`dead_rule`) | čl. 68 st. 1, čl. 77 st. 1 with čl. 6 st. 1 tač. i | associate and trainee must have an employment contract and not be employed (rejected in MH-2677: the rule has cases) |
-| BIH-2751 | čl. 26 st. 1, čl. 84 st. 2 | trainee standing in for the lawyer |
-| BIH-2752 | čl. 42 st. 3 and 6, čl. 73 st. 2, čl. 99 st. 1 tač. d | who deletes an associate |
-| BIH-2753 | čl. 76 st. 3, čl. 79 tač. l, čl. 86 st. 2 and 3 | trainee after the conditions for the bar exam are met |
+| BIH-2751 | čl. 26 st. 1, čl. 84 st. 2 | trainee standing in for the lawyer (rejected in MH-1978: no collision) |
+| BIH-2752 | čl. 42 st. 3 and 6, čl. 73 st. 2, čl. 99 st. 1 tač. d | who deletes an associate (rejected in MH-1978: no collision) |
+| BIH-2753 | čl. 76 st. 3, čl. 79 tač. l, čl. 86 st. 2 and 3 | trainee after the conditions for the bar exam are met (rejected in MH-1978: no collision) |
 | BIH-2754 | čl. 42 st. 3, čl. 120 st. 2 and 3 | deletion in 15 days against the delaying effect of an appeal |
 | BIH-2755 | čl. 44 st. 1 and 2, čl. 7 st. 2 | new entry after a security measure |
 | BIH-2756 (`dead_rule`) | čl. 44 st. 1, čl. 114 st. 1 and 6 | a permanent measure that does not exist |

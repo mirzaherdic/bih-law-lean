@@ -149816,7 +149816,7 @@
     "title": "Trainee lawyer standing in for the lawyer at a hearing: allowed (FBiH Zakon o advokaturi čl. 26 st. 1) vs a trainee may not provide the legal aid of čl. 4, which includes representation (čl. 84 st. 2, čl. 4 tač. d)",
     "kind": "permission_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149849,14 +149849,19 @@
     ],
     "explanation": "Who: trainee lawyers, the lawyers who send them to court, and their clients. Witness: a trainee represents the client at a hearing in place of the lawyer in whose office they work. Čl. 26 st. 1 allows it; čl. 84 st. 2 says that a trainee may not engage in the legal aid of čl. 4, and representation is item d) there. Neither rule is the narrower one as written: čl. 26 also covers legal associates, čl. 84 also covers the other kinds of legal aid. Doubts: (1) 'baviti se' may mean practising on one's own account, not standing in for a lawyer; čl. 84 st. 1, on work within the lawyer's authority, supports that; (2) for trainees alone and representation alone čl. 26 st. 1 can be taken as the special rule; (3) 'pod uvjetima predviđenim zakonom' may point to the procedure laws, or to čl. 84 itself. The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-1978): BihLaw.Findings.Bih2751.not_genuine. 'Baviti se pružanjem pravne pomoći' in čl. 84 st. 2 is read as in čl. 5 st. 1 ('Pružanjem pravne pomoći kao zanimanjem mogu se baviti samo advokati'): practising it as one's own occupation. A trainee who replaces the lawyer under čl. 26 st. 1 acts in the lawyer's place, on instructions (čl. 84 st. 1) and on the lawyer's responsibility (čl. 26 st. 2). Čl. 76 st. 1 has the trainee trained by legal work in the office, and čl. 4 also lists drafting and advice, so a ban on every act of čl. 4 would leave no such work. This is an inference: čl. 84 st. 2 leaves out 'kao zanimanjem'. The conditions 'predviđeni zakonom' are, in civil proceedings, those of the Zakon o parničnom postupku čl. 306 (the client's express authority, a first-instance court, employment with the lawyer), which also lets a trainee stand in. If čl. 84 st. 2 did forbid every act, čl. 26 st. 1 would, for the trainee, be the narrower rule and prevail (settled_if_every_act); otherwise it would never apply to a trainee. Only with the associates of čl. 26 counted in would the conditions cross and the conflict be genuine (conflict_if_every_act_and_list_whole). The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2751",
+      "theorem": "BihLaw.Findings.Bih2751.not_genuine"
+    }
   },
   {
     "id": "BIH-2752",
     "title": "Deletion of a legal associate from the register: the regional bar association deletes within 15 days (FBiH Zakon o advokaturi čl. 42 st. 3 with st. 6) vs the decision on deletion is made by the Bar Association (čl. 73 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149898,14 +149903,19 @@
     ],
     "explanation": "Who: legal associates and both levels of the bar. Witness: an associate starts serving a prison sentence of a year, a ground in čl. 42 st. 1 tač. i and in čl. 73 st. 1 tač. k. Under čl. 42 st. 3 and 6, and čl. 99 st. 1 tač. d, the regional bar association decides and deletes; under čl. 73 st. 2 the competent body of the Bar Association does. It matters for the remedy: a regional decision is open to appeal to the Bar Association (čl. 43 st. 3, 120 st. 2), a final decision of the Bar Association only to a court (čl. 121). Each rule reaches cases the other does not (čl. 42 st. 1 has the loss of the Federation's citizenship and unpaid dues; čl. 73 st. 1 has the end of the employment contract), so neither is narrower. Against čl. 99 st. 1 tač. d alone, čl. 73 st. 2 is the narrower rule and prevails: the generated module BihLaw.Discovery.FbihZadv73 proves that pair settled. Doubts: (1) 'shodno' may adapt čl. 42 st. 3 so that the body is the one of čl. 73; (2) deciding on deletion (čl. 73) and carrying it out (čl. 42, 'provede brisanje') may be two steps by two bodies. The parallel pair for trainees, čl. 86 st. 3 against čl. 99 st. 1 tač. d, is settled by specialis and not recorded. The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-1978): BihLaw.Findings.Bih2752.not_genuine. Čl. 42 st. 3 orders the regional bar association to carry the deletion out within 15 days ('provede brisanje'); čl. 73 st. 2 says who adopts the decision on it ('rješenje … donosi'). The act keeps the two apart for lawyers too, where čl. 43 st. 1 has its own rule on the decision, and both associations keep the registers (čl. 103 st. 1). So the Bar Association can decide and the regional one delete (no_collision). Even if it were one act of one body, čl. 42 is applied to associates only 'shodno' (st. 6), so where the chapter on associates has no rule of its own, and on the body it has one (not_genuine_if_one_act; 'shodno' read as in BIH-2267); čl. 42 st. 3 then keeps the grounds čl. 73 does not list (shodno_keeps_cases). Both are inferences: no clause says so. The regional association's power to decide on the end of the right (čl. 99 st. 1 tač. d, čl. 43 st. 1 with čl. 75) covers everybody in the registers, so čl. 73 st. 2 is the narrower rule and prevails (settled_over_regional_decision). Only if deciding and deleting are one act and čl. 42 is taken over whole would the conflict be genuine (conflict_if_one_act_and_taken_whole). Not decided here: whether 15 days are enough beside an appeal (BIH-2754). The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2752",
+      "theorem": "BihLaw.Findings.Bih2752.not_genuine"
+    }
   },
   {
     "id": "BIH-2753",
     "title": "Trainee lawyer who has met the conditions for the bar exam and not yet passed it: deleted when the traineeship runs out (FBiH Zakon o advokaturi čl. 79 tač. l with čl. 76 st. 3) vs the status ends only if the exam is not passed two years after that (čl. 86 st. 2 and 3)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -149947,7 +149957,12 @@
     ],
     "explanation": "Who: every trainee who does not pass the bar exam at once. Witness: a trainee acquired the right to take the exam three months ago and has not passed it. The traineeship lasts until the conditions for the exam are met (čl. 76 st. 3), and its running out is a ground for deletion (čl. 79 tač. l): the trainee is to be deleted now. Čl. 86 st. 2 and 3 end the status, and order the deletion, only when two years have passed since the right was acquired. The conduct at stake is the deletion on that day. Doubts: (1) čl. 86 may be read as the last possible end, not as a right to stay; then there is no collision, but its two years would have no use; (2) čl. 86 can be called the special rule on the time after the conditions are met, and the running out in čl. 79 tač. l be read through it; (3) the condition of experience for the bar exam is in a law outside this one and is taken as a fact. The text is the Parliament's copy of the law as adopted, not the gazette page.",
     "found_in": "MH-1642",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision, proved in Lean (MH-1978): BihLaw.Findings.Bih2753.not_genuine. Čl. 86 st. 2 is read as the rule for the time after the conditions for the bar exam are met, an exception from čl. 79 tač. l. The traineeship ends when the right to take the exam is acquired (čl. 76 st. 3), so without the exception every trainee who has no extension would be deleted at once, and the two years of čl. 86 st. 2 would never apply to them (two_years_idle_without_exception). With it, čl. 79 tač. l keeps two separate kinds of cases: trainees who have passed the exam, and trainees whose four years have run out before they met the conditions (deletion_keeps_cases). This is an inference: no clause says it. If the two years are only the last possible end and give no right to stay, nothing collides either (no_collision_if_last_end). For trainees without an extension čl. 86 st. 2 is the narrower rule and prevails (settled_without_extension). Only side by side, with the extended trainees of čl. 76 st. 5 counted in, would the conditions cross and the conflict be genuine (conflict_side_by_side). When the conditions for the bar exam are met is laid down outside this law and taken as a fact. The text is the Parliament's copy of the law as adopted, not the gazette page.",
+    "lean": {
+      "module": "BihLaw.Findings.Bih2753",
+      "theorem": "BihLaw.Findings.Bih2753.not_genuine"
+    }
   },
   {
     "id": "BIH-2754",

@@ -3,7 +3,7 @@
   "title": "Trainee lawyer standing in for the lawyer at a hearing: allowed (FBiH Zakon o advokaturi čl. 26 st. 1) vs a trainee may not provide the legal aid of čl. 4, which includes representation (čl. 84 st. 2, čl. 4 tač. d)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Who: trainee lawyers, the lawyers who send them to court, and their clients. Witness: a trainee represents the client at a hearing in place of the lawyer in whose office they work. Čl. 26 st. 1 allows it; čl. 84 st. 2 says that a trainee may not engage in the legal aid of čl. 4, and representation is item d) there. Neither rule is the narrower one as written: čl. 26 also covers legal associates, čl. 84 also covers the other kinds of legal aid. Doubts: (1) 'baviti se' may mean practising on one's own account, not standing in for a lawyer; čl. 84 st. 1, on work within the lawyer's authority, supports that; (2) for trainees alone and representation alone čl. 26 st. 1 can be taken as the special rule; (3) 'pod uvjetima predviđenim zakonom' may point to the procedure laws, or to čl. 84 itself. The text is the Parliament's copy of the law as adopted, not the gazette page.",
   "found_in": "MH-1642",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision, proved in Lean (MH-1978): BihLaw.Findings.Bih2751.not_genuine. 'Baviti se pružanjem pravne pomoći' in čl. 84 st. 2 is read as in čl. 5 st. 1 ('Pružanjem pravne pomoći kao zanimanjem mogu se baviti samo advokati'): practising it as one's own occupation. A trainee who replaces the lawyer under čl. 26 st. 1 acts in the lawyer's place, on instructions (čl. 84 st. 1) and on the lawyer's responsibility (čl. 26 st. 2). Čl. 76 st. 1 has the trainee trained by legal work in the office, and čl. 4 also lists drafting and advice, so a ban on every act of čl. 4 would leave no such work. This is an inference: čl. 84 st. 2 leaves out 'kao zanimanjem'. The conditions 'predviđeni zakonom' are, in civil proceedings, those of the Zakon o parničnom postupku čl. 306 (the client's express authority, a first-instance court, employment with the lawyer), which also lets a trainee stand in. If čl. 84 st. 2 did forbid every act, čl. 26 st. 1 would, for the trainee, be the narrower rule and prevail (settled_if_every_act); otherwise it would never apply to a trainee. Only with the associates of čl. 26 counted in would the conditions cross and the conflict be genuine (conflict_if_every_act_and_list_whole). The text is the Parliament's copy of the law as adopted, not the gazette page.",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2751",
+    "theorem": "BihLaw.Findings.Bih2751.not_genuine"
+  }
 }
