@@ -1,4 +1,4 @@
-# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers, credit and organs, and on recovery plans, audit, disclosure and temporary limits
+# Notes on single acts: Federation of BiH: the Banking Agency's acts on banks' customers, credit and organs, and on recovery plans, audit, disclosure, temporary limits, outsourcing and ICT
 
 Part of `corpus/notes/fbih.md`, which names the other parts. Norm conventions: `corpus/conventions/banking.md`; sources: `corpus/sources/fbih--banking.md`.
 
@@ -94,3 +94,41 @@ Acts in `corpus/fbih/`: `odluka-o-uslovima-za-dokumentovanje-…` (documentation
 - The two decisions on financial inclusion carry their dates in `validity`; only the norms on entry into force repeat `applies_from`.
 - In the credit framework, the numbered points under a letter (čl. 4 st. 2 tač. a, čl. 8 st. 3 tač. b) have no `tač.` form: they are in the norm of the letter or further norms on it.
 - Prilog 1 and 2 of the decision on the sale of placements (forms) are not in the corpus; the norms of čl. 15 name them.
+
+## Outsourcing, and ICT systems and ICT risk (MH-3421)
+
+Acts in `corpus/fbih/`: `odluka-o-upravljanju-eksternalizacijom-u-banci` (outsourcing decision, 75/22; 33 articles, 247 norms) and `odluka-o-upravljanju-informaciono-komunikacionim-sistemom-i-ikt-rizikom-u-banci` (ICT decision, 16/25; 57 articles, 396 norms). Every article was read; coverage by paragraph and item is complete without review records. The norms are written in `scripts/corpus/fbih_outsourcing_ict_norms.txt`.
+
+**What applies when**
+
+- The ICT decision applies from 31. 12. 2025 (čl. 57), the day by which banks had to align (čl. 56 st. 2).
+- The outsourcing decision's deadlines to align are past: 31. 12. 2022 (čl. 32 st. 2) and, for existing contracts, 12 months from the entry into force of 29. 9. 2022 (st. 3). Its čl. 32 st. 1 repeals 81/17 'danom početka primjene', but no article names such a day.
+
+**Errors of the text, recorded as printed (with a condition where the norm depends on it)**
+
+- ICT čl. 5 st. 1 tač. a), b), c) cite 'člana 4. tačka a)', 'b)', 'f)' without the paragraph; they are those of čl. 4 st. 1.
+- ICT čl. 4 st. 1 tač. f): the words 'uslove za njihovo provođenje, nadzire … i najmanje jednom godišnje analizira iste' are printed as the end of point 7). Read as applying to all seven acts.
+- ICT čl. 25 st. 8 cites st. 6 for the pooled TLPT, which st. 7 describes.
+- Outsourcing čl. 29 goes from p) to r); there is no q).
+
+**Readings**
+
+- Outsourcing čl. 4 st. 1: one permission whose conditions a) to f) must all be met.
+- Outsourcing čl. 7 st. 3 allows material activities to go to points 1) and 2) of čl. 2 st. 1 tač. d). That natural persons (point 3) are thereby excluded is an inference, left in a condition.
+- Outsourcing čl. 30 st. 4: the two grounds are joined by 'te ukoliko'. Whether both are needed is left open in the norm.
+- The ICT decision cites the outsourcing decision in čl. 45, 47 to 50; each cited provision was read there and fits.
+
+**Places to compare in the search MH-3422 (leads, not findings)**
+
+- Ending a contract on material activities: notice to the Agency at the latest 30 days before 'raskid' (outsourcing čl. 28 st. 5); 'otkaz … sa trenutnim efektom' is among the measures of čl. 26 st. 6, and the Agency itself may order the end (čl. 21 st. 1 tač. f). The words differ: 'raskid', 'otkaz'.
+- Law on banks čl. 77 st. 1 bans outsourcing licensed banking and financial services without an exception; outsourcing čl. 4 st. 2 allows cases laid down 'drugim zakonima i propisima i ovom odlukom', and čl. 6 tač. e) counts such activities as material.
+- Law on banks čl. 77 st. 3 and 4: control functions may not be outsourced, except segments of internal audit with the Agency's consent; outsourcing čl. 4 st. 5 allows 'aktivnosti podrške kontrolnim funkcijama' and asks only for the notification of čl. 28.
+- Law on banks čl. 76 st. 5 lets the Agency prohibit outsourcing on one ground (risks not adequately managed); outsourcing čl. 30 st. 4 adds 'te ukoliko' the exposure to one provider.
+- TLPT: 'banka je dužna … najmanje jednom u intervalu od tri godine' (ICT čl. 25 st. 1), while the Agency determines which banks must do it (čl. 26 st. 2).
+- ICT audit report by 31 March (ICT čl. 8 st. 4) and the audit decision's day for the yearly reports (31 May, čl. 17 st. 1); the audit decision's čl. 9 st. 4 calls it a separate report 'u skladu sa odlukama Agencije'.
+- ICT audit every year by an external auditor (ICT čl. 8 st. 5); internal audit of high-risk material outsourcing every year, of all material outsourcing at least once in five years (outsourcing čl. 27 st. 1).
+- Contracts on ICT services for priority functions: notification 'pravovremeno', respecting outsourcing čl. 28 to 30 (ICT čl. 45 st. 4), which allow the contract only after the Agency's notice (čl. 28 st. 3). A priority function (ICT čl. 2 tač. oo) and a material activity (outsourcing čl. 6) are defined differently.
+- Policies to the Agency: the outsourcing policy 7 days after adoption (outsourcing čl. 31 st. 3); the ICT acts every year and immediately after a change (ICT čl. 53 st. 2), the ICT reports 7 days after adoption (st. 3).
+- Data abroad: no storage in a state with lower data protection standards than BiH (outsourcing čl. 24 st. 4), beside the state data protection law of 2025 on transfers; protective copies and a local data centre in BiH (ICT čl. 34, čl. 36 tač. d).
+- ICT čl. 2 defines 'dostupnost' (tač. l) and 'raspoloživost' (tač. ss) in nearly the same words, the one for information and processes, the other for assets.
+- The Director's instructions due within 6 months of 13. 3. 2025 (ICT čl. 55) are not in the corpus.

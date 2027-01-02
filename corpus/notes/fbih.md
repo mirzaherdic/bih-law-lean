@@ -9,7 +9,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/fbih--bank-risks.md`: the Banking Agency's decisions on liquidity, interest rate and currency risk.
 `corpus/notes/fbih--state-aid.md`: the decrees on state aid under the state law.
 `corpus/notes/fbih--finance.md`: taxes, contributions, revenue, budget, debt, accounting, banking.
-`corpus/notes/fbih--banking.md`: the Banking Agency's acts on complaints, the ombudsman, guarantors, interest, customers' information, credit, the sale of placements, support measures, financial inclusion, banks' organs, recovery plans, external audit, disclosure and temporary limits.
+`corpus/notes/fbih--banking.md`: the Banking Agency's acts on complaints, the ombudsman, guarantors, interest, customers' information, credit, the sale of placements, support measures, financial inclusion, banks' organs, recovery plans, external audit, disclosure, temporary limits, outsourcing and ICT risk.
 `corpus/notes/fbih--obligations.md`: the law on obligations (contracts, damage, securities), defamation, the securities market.
 `corpus/notes/fbih--criminal-procedure.md`: criminal procedure, children and juveniles in it.
 `corpus/notes/fbih--criminal-law.md`: criminal code, execution of sanctions, misdemeanours.

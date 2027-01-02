@@ -23,6 +23,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | The RS Banking Agency's acts on reports, the register, the statement of assets and the Investment-Development Bank (MH-3424) | `conventions/banking.md` |
 | The state law on deposit insurance, the Agency's statute and decisions (MH-3453; written in scripts/corpus/state_deposit_insurance_norms.txt) | `conventions/banking.md` |
 | The RS Banking Agency's decision on information systems and ICT risks (MH-3425) | `conventions/banking.md` |
+| The Banking Agency's decisions on outsourcing and on ICT systems and ICT risk (FBiH, MH-3421; written in scripts/corpus/fbih_outsourcing_ict_norms.txt) | `conventions/banking.md` |
 | Border control and Border Police (MH-878, the state Zakon o graničnoj kontroli and Zakon o Graničnoj policiji BiH) | `conventions/border-and-residence.md` |
 | Aliens (MH-966, the state Zakon o strancima) | `conventions/border-and-residence.md` |
 | Residence (MH-878, the state Zakon o prebivalištu i boravištu) | `conventions/border-and-residence.md` |
