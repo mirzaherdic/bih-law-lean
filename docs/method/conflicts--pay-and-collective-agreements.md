@@ -106,3 +106,10 @@ Srednjobosanski kanton, pay law 12/25. Looked at in MH-2132 (BIH-3094, 3095, pro
 - **The criteria belong to the whole supplement**, since the paragraph names that of st. 1 and the extra for single posts has a paragraph of its own ('Uz dodatak …'). An inference: prove as controls that the paragraph prevails if it covers some posts
   only, and that nothing collides if the minister merely confirms the share. Whether two posts differ is an `OpenTerm`.
 - **With a ceiling ('do 30%') nothing collides**: look whether an amendment turned it into a fixed share.
+
+## A decree that sets what its law keeps for a special law
+
+'Posebnim zakonom utvrđuje se vrijednost koeficijenata … te … iznosi naknada' beside 'Vlada … donijet će uredbe o: … plaćama, naknadama' of the same law (Bosansko-podrinjski kanton police law čl. 107, 141; MH-2218, BIH-3236, certified for the coefficients):
+
+- **An order to adopt a decree on a subject is no exception of the reservation** where it would leave the words 'posebnim zakonom' without any case. An inference: prove the power of the Government, and 'zakonom' as any regulation, as controls.
+- **Look whether a federal law gives the matter to the cantonal government** (45/10 čl. 34, supplements and allowances of police officers). Then the decree may have its basis there: leave that matter out of what is certified.

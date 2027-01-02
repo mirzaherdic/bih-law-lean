@@ -100,7 +100,9 @@ theorem conflict : GenuineConflict law decreeCoefficients :=
   ⟨.coefficientValues, ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl rfl, clash _⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
 
-/-- The same for the travel allowance of čl. 106 st. 1 tač. a, whose amount Uredba čl. 17 st. 2 sets. -/
+/-- The same for the travel allowance of čl. 106 st. 1 tač. a, whose amount Uredba čl. 17 st. 2 sets.Not part of what is certified (MH-2218): FBiH
+Zakon o plaćama i naknadama policijskih službenika (45/10) čl. 34 has the cantonal government set the amount of this allowance, which may
+give the decree a basis (`BihLaw.Findings.Bih3236CrossCheck.travel_compatible_under_federal_law`). -/
 theorem conflict_allowance : GenuineConflict law decreeTravel :=
   ⟨.travelAllowance, ⟨Norm.applies_of_no_exceptions rfl trivial, Norm.applies_of_no_exceptions rfl rfl, clash _⟩,
     unsettled_of_rank_ne (by decide) (fun h => h) (fun h => h)⟩
