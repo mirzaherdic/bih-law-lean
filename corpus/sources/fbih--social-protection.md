@@ -205,6 +205,9 @@ Recipe `scripts/corpus/fbih_veterans_laws.py`; edits and transcriptions under th
   list of it did not answer on 2026-12-25; it was read in MH-1586); the gazette's issue pages (titles only); web searches.
 - **What judgments say of the amendments** (leads, not texts): `portalfo1.pravosudje.ba/vstvfo-api/vijest/download/92918` names an objection to the finding under čl. 4 of 63/15, and a rule against a percentage under 20 % for the wounded and captured under čl. 1 st. 1 of an amending rulebook (the rule the law has in čl. 3 st. 5 since 90/17);
   `…/92928` cites čl. 8 with 41/04, 29/11, 63/15 and 22/16.
+- **Searched again on 2027-01-02 (MH-3077)**, with the amendments 15/13, 17/13 and 34/18 of the other two rulebooks: web searches and the gazette's pages of 21/24 and 16/25 (titles only): **not found**. An excerpt of **14/11** (čl. 1 to 6, then it breaks off; the rest for subscribers) is at
+  `http://www.podaci.net/_gBiH/propis/Pravilnik_o_radu/P-rlkimv04v1114.html`, a private collection: by čl. 2 the Institute's commissions in the control work by 82/09, the veterans' law and the rulebooks of 41/04. Not ingested. Judgment `…/92918` recounts the amending rule (not under 20 %) after a judgment of the Supreme Court of 4. 2. 2021, without the gazette number;
+  `…/92848` describes the Institute's first-instance commission for persons under the veterans' law in 2014 and 2016; `https://vsud-fbih.pravosudje.ba/vstvfo-api/vijest/download/126006` cites čl. 2 st. 1 tač. 5 and čl. 13a, which the text of 2004 does not have.
 - `FMBI/2020/05/PRAVILNIK-O-SARADNJI-U-POSTUPKU-MEDICINSKOG-VJESTACENJA-ZDRAVSTVENOG-STANJA-1.pdf` is, despite its name, an agreement of the Ministry and the Institute under 82/09 čl. 16, not a rulebook; not ingested.
 
 ## Early retirement of veterans (41/13 to 6/26) and holders of war honours (70/05 to 6/26) (MH-1655)

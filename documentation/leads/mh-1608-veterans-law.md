@@ -30,6 +30,7 @@ The law's text is consolidated by the project from the Ministry's copies.
 | BIH-2708 | law čl. 3, 10, 12 | gap | a total between two groups; twin of BIH-2598 |
 
 Certify: MH-1952 (BIH-2692 to 2695), MH-1953 (BIH-2691, 2698, 2699, 2700, 2706, 2707). MH-1967 (BIH-2701; the law on the Institute is in the corpus since MH-1954). BIH-2702 to 2705 wait for the missing amendments.
+MH-3077: BIH-2701 proved once, on the reading that čl. 47 st. 1 binds the Institute (two other readings as controls); BIH-2702 to 2705 still wait, the texts were searched again and not found.
 
 ## The leads of MH-1589
 
