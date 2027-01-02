@@ -3,7 +3,7 @@
   "title": "Decision on an application filed at a mission abroad: taken over in person or by a representative (state Zakon o strancima čl. 83 st. 3) vs delivered with the foreigner personally present (rulebook čl. 77 st. 2)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A foreigner applied through a mission and sends a representative with a power of attorney to take over the notice and the residence permit there. The law allows it, and so does st. 1 of the same article of the rulebook, which names the mission too; st. 2 has the decision delivered with the foreigner personally present. Doubts: st. 2 may govern only decisions that refuse the application, st. 1 being about approved ones (its text says 'odluka po zahtjevu', any decision); the permit may have to be put into the passport, which does not itself require the holder to be there.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3063",
+    "theorem": "BihLaw.Findings.Bih3063.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-2121 (BihLaw.Findings.Bih3063.not_genuine : ¬ GenuineConflict). The first doubt holds. The law's rule is about approved applications only. For these the rulebook has a rule of its own, čl. 77 st. 1, which repeats the law's and names both the representative and the mission (DKP). St. 2 is left with the other decisions on applications filed abroad: refusal, rejection, discontinuation (keeps_its_field). This is an inference from the two paragraphs and no clause. Signs for it: the mission in st. 1 is above all the place for those who applied there, and would be left with hardly anybody if st. 2 took them out; st. 1 speaks of taking over the decision and the permit, st. 2 of serving a decision and names no permit; st. 3 drops the personal presence where its conditions are not met and sends to čl. 4 of the law, so to the Zakon o upravnom postupku, by which service on a representative counts as service on the party (čl. 76 st. 3). The reading not taken, as a control: if 'odluka po zahtjevu' were every decision, the approval too, the conflict would be genuine (conflict_if_every_decision)."
 }

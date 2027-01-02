@@ -25,7 +25,11 @@
       "quote": "ako je zahtjev podnesen neblagovremeno"
     }
   ],
-  "explanation": "A foreigner asks for an extension ten days before the residence expires, after the time limit of at least 15 days (čl. 82 st. 5), and has paid the fine. The law says that such an application is not rejected; the rulebook orders every untimely application rejected and does not repeat the exception. Doubt: 'neblagovremeno' may be read through the law, as untimely and not saved by čl. 85 st. 2; the law itself calls the late application one filed against the time limits (st. 1 tač. c) and needs an exception to save it.",
+  "explanation": "Who: foreigners who apply for approval or extension of temporary residence after the time limit but while the visa, the visa-free stay or the residence still runs, and have paid the fine. Witness: an extension asked for ten days before the residence runs out, when the last day was 15 days before (čl. 82 st. 5). The law says that such an application is not rejected; the rulebook orders an untimely application rejected and has no exception. PROVED in MH-2121 (conflict). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Only rejection for lateness is meant: an application not filed in person or without biometric data is rejected anyway (čl. 85 st. 1 tač. a, b). Main doubt, which no words decide: 'neblagovremeno' is not defined in the rulebook, which sets no time limit of its own. Read through the whole law, it could mean untimely and not saved by čl. 85 st. 2; then nothing collides (no_collision_if_read_through_the_law). For that reading: čl. 79 as a whole repeats čl. 85 of the law. Against it: by the law's own words the saved application is filed against the time limits, which is why it needs an exception and a fine, and čl. 79 names the article of the law where it depends on one (st. 2), but not in tač. c. Found in MH-1729.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3062",
+    "theorem": "BihLaw.Findings.Bih3062.conflict"
+  }
 }

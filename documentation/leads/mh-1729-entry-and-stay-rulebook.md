@@ -58,3 +58,8 @@ Not judged here: who receives the certificate of identity (P čl. 34 st. 3, Z č
 ## Decided in MH-2122
 
 BIH-3064 rejected (the rulebook is silent on minors; a clash only *a contrario*). BIH-3065 and BIH-3067 proved once; the latter rests on the border control law čl. 45 st. 2, since Z čl. 17 st. 3 asks for no form of the consent.
+
+## Decided in MH-2121
+
+BIH-3063 rejected (P čl. 77 st. 1 has its own rule for approved applications, the law's). BIH-3058 and BIH-3062 proved once, each with a reading on which nothing collides and no words that decide: the general rule on filing abroad (P čl. 25 st. 2), and
+'neblagovremeno' read through Z čl. 85 st. 2. Neither cites a Tier 1 act, so no cross-check is filed.

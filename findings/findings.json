@@ -165821,11 +165821,24 @@
         "article": "čl. 29a st. 2",
         "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
         "quote": "Zahtjev se podnosi lično u prostorijama organizacione jedinice Službe."
+      },
+      {
+        "jurisdiction": "state",
+        "rank": "bylaw",
+        "act": "Pravilnik o ulasku i boravku stranaca",
+        "gazette": "Službeni glasnik BiH 25/16, 83/22, 57/24",
+        "article": "čl. 25 st. 2",
+        "url": "https://www.sluzbenilist.ba/page/akt/CzpjWXFhAes=",
+        "quote": "Ako se zahtjev podnosi u inostranstvu, zahtjev se podnosi u prostorijama DKP-a BiH."
       }
     ],
-    "explanation": "A parent wants a first temporary residence for a minor who is enrolled in a school in BiH, is a national of a state that needs a visa and has not entered with a Visa D. The law lets the Service's unit receive the application only from a holder of a Visa D or a visa-free national, and has every other filed through the mission abroad; an application filed otherwise is rejected (čl. 85 st. 1 tač. a). The rulebook has the application of a pupil in primary or secondary school filed in person at the premises of the Service's unit and names no mission. Doubt: the general rule of the rulebook (čl. 25 st. 2, filing at a mission abroad) may be read into čl. 29 and 29a; their text names only the Service's premises, and is the special rule. Both are in the text of 57/24.",
+    "explanation": "Who: parents who apply for a first temporary residence for a minor enrolled in a primary or secondary school in BiH. Witness: the child is abroad, is a national of a state that needs a visa and has no Visa D. The law lets the Service's unit receive a first application only after entry with a Visa D or from a visa-free national (čl. 82 st. 3), has the others filed through a mission (st. 2) and rejects one filed otherwise (čl. 85 st. 1 tač. a). The rulebook has the application for a minor pupil filed in person at the premises of the Service's unit and names no mission. PROVED in MH-2121 (conflict, for čl. 29 and 29a), and as a permission conflict for the parent who files through the mission as the law allows (conflict_abroad). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Main doubt, which no words decide: the rulebook's general rule, čl. 25 st. 2, has applications made abroad filed at a mission. If it stays in force beside čl. 29 and 29a, these speak only of applications filed in BiH and nothing collides (no_collision_if_general_rule_kept). For that reading: čl. 29 and 29a st. 1 ask for the evidence of čl. 27, which has rules for an application filed through a mission (st. 5, and st. 13, added by the same 57/24). Against it: čl. 29 st. 2 and 29a st. 2 speak of the application without a limit to BiH, and for applications in BiH čl. 25 st. 1 already names the Service's premises, so the sentence would add little. A second limit: a pupil who first obtains a Visa D files at the Service and keeps both texts (no_collision_with_visa_d), so the duty conflict is about an application made without it; the permission to file at a mission does not depend on this. Čl. 29 and 29a are in the text of 57/24. Found in MH-1729.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3058",
+      "theorem": "BihLaw.Findings.Bih3058.conflict"
+    }
   },
   {
     "id": "BIH-3059",
@@ -166024,16 +166037,20 @@
         "quote": "ako je zahtjev podnesen neblagovremeno"
       }
     ],
-    "explanation": "A foreigner asks for an extension ten days before the residence expires, after the time limit of at least 15 days (čl. 82 st. 5), and has paid the fine. The law says that such an application is not rejected; the rulebook orders every untimely application rejected and does not repeat the exception. Doubt: 'neblagovremeno' may be read through the law, as untimely and not saved by čl. 85 st. 2; the law itself calls the late application one filed against the time limits (st. 1 tač. c) and needs an exception to save it.",
+    "explanation": "Who: foreigners who apply for approval or extension of temporary residence after the time limit but while the visa, the visa-free stay or the residence still runs, and have paid the fine. Witness: an extension asked for ten days before the residence runs out, when the last day was 15 days before (čl. 82 st. 5). The law says that such an application is not rejected; the rulebook orders an untimely application rejected and has no exception. PROVED in MH-2121 (conflict). Priority: a bylaw against its law, so nothing settles the pair and the law is the norm to apply (law_prevails). Only rejection for lateness is meant: an application not filed in person or without biometric data is rejected anyway (čl. 85 st. 1 tač. a, b). Main doubt, which no words decide: 'neblagovremeno' is not defined in the rulebook, which sets no time limit of its own. Read through the whole law, it could mean untimely and not saved by čl. 85 st. 2; then nothing collides (no_collision_if_read_through_the_law). For that reading: čl. 79 as a whole repeats čl. 85 of the law. Against it: by the law's own words the saved application is filed against the time limits, which is why it needs an exception and a fine, and čl. 79 names the article of the law where it depends on one (st. 2), but not in tač. c. Found in MH-1729.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3062",
+      "theorem": "BihLaw.Findings.Bih3062.conflict"
+    }
   },
   {
     "id": "BIH-3063",
     "title": "Decision on an application filed at a mission abroad: taken over in person or by a representative (state Zakon o strancima čl. 83 st. 3) vs delivered with the foreigner personally present (rulebook čl. 77 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -166066,7 +166083,12 @@
     ],
     "explanation": "A foreigner applied through a mission and sends a representative with a power of attorney to take over the notice and the residence permit there. The law allows it, and so does st. 1 of the same article of the rulebook, which names the mission too; st. 2 has the decision delivered with the foreigner personally present. Doubts: st. 2 may govern only decisions that refuse the application, st. 1 being about approved ones (its text says 'odluka po zahtjevu', any decision); the permit may have to be put into the passport, which does not itself require the holder to be there.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3063",
+      "theorem": "BihLaw.Findings.Bih3063.not_genuine"
+    },
+    "rejected_reason": "Decided in MH-2121 (BihLaw.Findings.Bih3063.not_genuine : ¬ GenuineConflict). The first doubt holds. The law's rule is about approved applications only. For these the rulebook has a rule of its own, čl. 77 st. 1, which repeats the law's and names both the representative and the mission (DKP). St. 2 is left with the other decisions on applications filed abroad: refusal, rejection, discontinuation (keeps_its_field). This is an inference from the two paragraphs and no clause. Signs for it: the mission in st. 1 is above all the place for those who applied there, and would be left with hardly anybody if st. 2 took them out; st. 1 speaks of taking over the decision and the permit, st. 2 of serving a decision and names no permit; st. 3 drops the personal presence where its conditions are not met and sends to čl. 4 of the law, so to the Zakon o upravnom postupku, by which service on a representative counts as service on the party (čl. 76 st. 3). The reading not taken, as a control: if 'odluka po zahtjevu' were every decision, the approval too, the conflict would be genuine (conflict_if_every_decision)."
   },
   {
     "id": "BIH-3064",
