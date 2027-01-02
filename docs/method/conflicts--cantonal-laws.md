@@ -117,6 +117,9 @@ Decided in MH-2460 on the labour laws of two cantons:
 - **Another canton's resident placed by the centre of the home and by the centre of the place** (Kanton Sarajevo čl. 58b st. 2; BIH-2129, proved once): the second decision may be the placement or only a consent to the admission. Prove both; the finding stays a `candidate`.
 - **'Novčana naknada za pomoć i njegu' in 36/99 čl. 27 st. 3** (BIH-2130, proved once): the name of one allowance, or every benefit for care, also the 'dodatak' of war invalids. No words decide. Prove both; the finding stays a `candidate`.
 
+- **An item in a list of a board's powers against a federal ban on the act** ('odlučuje o korištenju zajmova i kredita', Zenica Institute čl. 20 tač. p, FBiH debt law 45/25 čl. 14 st. 1; MH-3124, BIH-2008, proved twice): the item may allow the act, or only say which
+  body decides where the law allows it. No words decide. Prove both; the finding stays a `candidate`. A federal clause on collisions (čl. 14 st. 3) names the law to apply and does not settle a pair with a cantonal law.
+
 ### A cantonal law that bars criminal proceedings
 
 Decided in MH-1985 on weapons handed in voluntarily (BIH-2776, 2777, 2778, proved once):

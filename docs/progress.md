@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3124 · Cross-check: BIH-2008 (loans of the Zenica Institute for Health and Food Safety) proved twice, stays a candidate: čl. 20 tač. p may only say which body decides, and the Institute's classification in the general government sector is unknown
 - 2027-01-02 · MH-3080 · BIH-2725 and 2729 proved once, BIH-2726 proved on one of two readings (stay candidates; cross-check MH-4022); BIH-2727 and 2728 rejected (FBiH training programme for foster carers 2026)
 - 2027-01-02 · MH-3079 · BIH-2714, 2715, 2716, 2718 and 2719 (bodies of the FBiH institutions of social protection) proved once; BIH-2714 turned round to dismissals between publication and application, its recorded direction proved no collision
 - 2027-01-02 · MH-3083 · BIH-2978 proved once (stays a candidate, cross-check filed); BIH-2977 rejected (čl. 13 of the war honours law sends the gaining of the pension to the pension law) and BIH-2979 rejected (the later federal income limit prevails, as BIH-2819)

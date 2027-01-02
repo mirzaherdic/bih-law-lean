@@ -2533,6 +2533,7 @@ import BihLaw.Findings.Bih2005
 import BihLaw.Findings.Bih2005CrossCheck
 import BihLaw.Findings.Bih2006
 import BihLaw.Findings.Bih2008
+import BihLaw.Findings.Bih2008CrossCheck
 import BihLaw.Findings.Bih2009
 import BihLaw.Findings.Bih2009CrossCheck
 import BihLaw.Findings.Bih2010
