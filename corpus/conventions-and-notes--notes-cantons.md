@@ -55,6 +55,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Zakon o arhivskoj građi (MH-2134) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o pružanju besplatne pravne pomoći (MH-2947) | `notes/canton-hercegovacko-neretvanski.md` |
 | Statut Grada Mostara (MH-2933) | `notes/canton-hercegovacko-neretvanski.md` |
+| Zakon o dopunskim pravima branilaca i članova njihovih porodica (MH-3051, MH-3291) | `notes/canton-hercegovacko-neretvanski.md` |
 | Zakon o osnovnom odgoju i obrazovanju (MH-778) | `notes/canton-hercegovacko-neretvanski--education.md` |
 | Secondary school law (MH-779) | `notes/canton-hercegovacko-neretvanski--education.md` |
 | Preschool, education inspection, recognition and adult education laws (MH-780) | `notes/canton-hercegovacko-neretvanski--education.md` |
