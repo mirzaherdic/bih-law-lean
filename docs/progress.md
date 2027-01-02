@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2287 · Cross-check of BIH-2470 to 2474 (ZDK and SBK police salary bases 2024 to 2026 against the federal 90% cap): all proved twice, stay candidates, since the text leaves open whether the cap of čl. 33 st. 1 reaches an act that sets only the base
 - 2027-01-02 · MH-2278 · Cross-check of BIH-2454 (USK police salary base 2024 against the federal 90% cap): proved twice, stays a candidate, since the text leaves open whether the cap of čl. 33 st. 1 reaches an agreement on the base
 - 2027-01-02 · MH-2100 · Cross-check: BIH-2282 and BIH-2283 certified; BIH-2278 proved twice, stays a candidate (čl. 19 st. 4 may only say that arbitration does not stop the budget)
 - 2027-01-02 · MH-2276 · Cross-check certifies BIH-2433, 2434, 2435 (refund to an investor by releasing him from the fee for the use of building land, against čl. 63 st. 6 of 67/05) and BIH-2437 (who sets the manner of payment in Srednjobosanski kanton)

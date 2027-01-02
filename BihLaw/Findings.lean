@@ -3274,10 +3274,15 @@ import BihLaw.Findings.Bih2466CrossCheck
 import BihLaw.Findings.Bih2468
 import BihLaw.Findings.Bih2468CrossCheck
 import BihLaw.Findings.Bih2470
+import BihLaw.Findings.Bih2470CrossCheck
 import BihLaw.Findings.Bih2471
+import BihLaw.Findings.Bih2471CrossCheck
 import BihLaw.Findings.Bih2472
+import BihLaw.Findings.Bih2472CrossCheck
 import BihLaw.Findings.Bih2473
+import BihLaw.Findings.Bih2473CrossCheck
 import BihLaw.Findings.Bih2474
+import BihLaw.Findings.Bih2474CrossCheck
 import BihLaw.Findings.Bih2476
 import BihLaw.Findings.Bih2477
 import BihLaw.Findings.Bih2478
