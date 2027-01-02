@@ -3,7 +3,7 @@
   "title": "Refusal of treatment by a mentally ill patient who can understand it: excluded from the right to refuse (Brčko Zakon o zdravstvenoj zaštiti čl. 32 st. 1) vs treatment only with the patient's written consent, which may be withdrawn at any time (Zakon o zaštiti lica s mentalnim poremećajima čl. 6)",
   "kind": "permission_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "Candidate only, not formalized (MH-3115). Situation: a person with a mental illness who can understand the nature and consequences of a proposed procedure refuses it; there is no emergency (čl. 7 st. 1) and no involuntary placement (čl. 7 st. 3). The health care law takes the right to refuse from persons with a mental illness, without regard to their capacity. The law on persons with mental disorders (12/06) lets such a person be treated only with their written consent and fines treatment without it (čl. 41 tač. a). The older rule is the narrower one (only those able to decide), the later law (in force 11 November 2011) is the general one, so lex specialis and lex posterior point opposite ways. Doubts: (1) 'izuzev' is read a contrario, as 'may not refuse'. It may only leave these persons to the special law, which čl. 35 names and čl. 33 st. 1 reserves for leaving an institution; then nothing collides. (2) Čl. 30 st. 2 and 3 of the health care law ask every patient's written consent and let it be withdrawn, without excepting the mentally ill, which speaks for that reading. (3) 'Mentalna bolest' and 'mentalni poremećaj' are two terms; čl. 3 tač. a of the special law covers both disorders and illnesses.",
   "found_in": "MH-3115",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4079",
+    "theorem": "BihLaw.Findings.Bih4079.not_genuine"
+  },
+  "rejected_reason": "Rejected in MH-3550 on the reading of 'izuzev'; proved in Lean on that reading: BihLaw.Findings.Bih4079.not_genuine. Čl. 32 st. 1 of the health care law gives every patient the right to refuse treatment 'izuzev lica oboljelih od mentalnih bolesti'. An exclusion from a right is neither a ban on refusing nor a licence to treat: for these persons the paragraph is silent, and čl. 6 of the law on persons with mental disorders governs alone (treatment only with the written consent of those who can decide, which they may withdraw). Grounds: čl. 30 st. 2 and 3 of the same health care law ask for every patient's written consent and let every patient withdraw it, without excepting the mentally ill, so a licence to treat them against their will would contradict the act itself (licence_contradicts_own_act), and treatment contrary to čl. 30 is fined (čl. 176 st. 1 tač. h); the act has its own rule on treatment without consent (čl. 34, emergencies), which does not name them; čl. 35 refers to the special law. The exclusion keeps a use for those who cannot decide (čl. 6 st. 3, 4 and čl. 7 of the special law). This is an interpretation, not a proof. Reading not taken: a contrario, the mentally ill may be treated despite refusal; then the earlier special law and the later general one point opposite ways and the conflict is genuine (genuine_if_licence)."
 }

@@ -43,7 +43,19 @@
       "quote": "lica starija od 65 godina života"
     }
   ],
-  "explanation": "Candidate only, not formalized (MH-3115). Situation: an insured person over 65 has as chosen family doctor one in private practice who works under a contract with the Fund (the law foresees this: čl. 144, 149 st. 1 tač. a). The practice has the laboratory tests needed for the diagnosis done by another institution under a contract of čl. 146 st. 1. Čl. 146 st. 3 has the patient bear the costs, without exception. Čl. 8 st. 4 has the health care of the groups of st. 2, where compulsory insurance covers it, provided from the insurance funds. The conditions cross (čl. 146 also covers uninsured patients and persons outside the groups; čl. 8 covers all care), one act and rank, no clause that orders them. Doubts: (1) 'koja je obuhvaćena obaveznim zdravstvenim osiguranjem' may be read so that services under čl. 146 are not covered at all; then nothing collides. The insurance law lists diagnostics as part of primary care (čl. 2 tač. 5), but the basic package itself is not in corpus/. (2) Čl. 146 may be meant only for practices without a contract with the Fund, whose patients pay directly (insurance law čl. 17 st. 2); it does not say so. (3) Čl. 146 st. 3 may only say that the patient, and not the referring practice, pays, which leaves the insurer's duty to the patient untouched. Čl. 28 st. 13 (the patient pays for a second opinion that agrees with the first) raises the same question.",
+  "explanation": "Situation: an insured person over 65 has as chosen family doctor one in private practice who works under a contract with the Fund (the law foresees this: čl. 144, 149 st. 1 tač. a). The practice has the laboratory tests needed for the diagnosis done by the nearest health institution under a contract of čl. 146 st. 1; that institution has a contract with the Fund too. Čl. 146 st. 3 has the patient bear the costs, without exception, and a patient is anyone, 'osigurano ili neosigurano' (čl. 2 tač. h). Čl. 8 st. 4 has the health care of the groups of st. 2, where compulsory insurance covers it, provided from the insurance funds in accordance with the insurance law; that law has the Fund pay the providers it has a contract with (čl. 17) and exempts persons over 65 from a personal share (čl. 82 st. 3). Proved in MH-3550 (BihLaw.Findings.Bih4077.conflict) on two hypotheses about one open term: compulsory insurance covers the tests, and the person's hospital treatment (the second only shows that čl. 8 st. 4 also governs other care). The insurance law counts diagnostics as part of primary care (čl. 2 tač. 5), but the basic package or the plan and program that replaces it (čl. 22) is not in corpus/. The conditions cross (čl. 146 also covers the uninsured; čl. 8 all covered care), one act and rank, no clause that orders them. Readings that would remove the collision, which the text does not state, each with a control theorem: (1) čl. 146 st. 3 itself says that these services are not covered (no_collision_if_not_covered); (2) čl. 146 is meant only for practices without a contract with the Fund (no_collision_if_direct_payers_only); (3) čl. 146 st. 3 only says that the referring practice does not pay, which leaves the insurer's duty untouched (no_collision_if_practice_only_freed).",
   "found_in": "MH-3115",
-  "found_at": "2027-01-01"
+  "found_at": "2027-01-01",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4077",
+    "theorem": "BihLaw.Findings.Bih4077.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "obuhvaćena obaveznim zdravstvenim osiguranjem",
+      "article": "čl. 8 st. 4",
+      "decided_by": "the Health Insurance Fund, which sets the basic package with the Assembly's approval, or the plan and program of the Department of Health until then (Zakon o zdravstvenom osiguranju čl. 22)",
+      "why": "the law leaves the list of covered services to these acts, which are not in the corpus"
+    }
+  ]
 }

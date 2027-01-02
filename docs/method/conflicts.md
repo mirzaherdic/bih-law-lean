@@ -309,6 +309,11 @@ Decided in MH-2634 on the RS law on the execution of sanctions (BIH-3937 to 3939
 - **'Drugim', 'ostalim' before a class** leaves out whoever the paragraphs before it name, also at a shared end of two bands.
 - **A limit read a contrario** ('duže od 24 sata smatra se') against a wider rule of the same act without the limit: compare the scopes before proving. The implied rule is usually the narrower one, so the pair is settled.
 
+## Words that take a class out of a right
+
+Decided in MH-3550 (BIH-4079, rejected): 'Pacijent ima pravo da odbije …, izuzev lica oboljelih od mentalnih bolesti' gives these persons no right there; it is no ban and no licence to treat them. Look for the act's general rule that still covers them (consent of every patient)
+and the special law that governs them. An inference: prove the a contrario reading as a control.
+
 ## Founding a new register from old books
 
 Decided in MH-2777 on the Brčko land register law (BIH-3960 to 3962, rejected). All are inferences: say so, and prove the other reading as a control.
