@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3534 · Cross-check of BIH-2900, 2963, 2964, 2968 and 2969 (noise from a balcony, ŽZH, HNK, Kanton 10): all proved twice, all stay candidates, since no words decide how the item on flats stands to the definition of a public place. New: for BIH-2964 and 2968 comparing the sentence on flats alone settles the pair only if the music item is divided too.
 - 2027-01-02 · MH-3215 · Proved BIH-3984, 3985 and 3988 once (Unsko-sanski kanton: police entry into higher education institutions, tuition at the University of Bihać), with the readings not taken as controls; cross-check filed as MH-4027
 - 2027-01-02 · MH-3533 · Cross-check: BIH-2799 and BIH-2800 certified (an epidemic closure under two fine ranges, ZDK and TK); BIH-2801 and BIH-2913 (a drunk person's quarrel, TK and BPK) proved twice, stay candidates: one misdemeanour or two is open
 - 2027-01-02 · MH-3081 · BIH-2816 (exactly 18 months of war service: 1 or 2 more days of leave) proved once, stays a candidate until its cross-check. BIH-2818 (two quantities), BIH-2819 and BIH-2820 (the later federal law prevails) rejected, each with a theorem and the other reading as a control. Rule for the twins in docs/method/conflicts.md.
