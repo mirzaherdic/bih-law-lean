@@ -71,6 +71,10 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
 - The Banking Agency's decision on exchange offices (MH-1877) adds the addressees `exchange dealer (mjenjač: bank or authorised exchange office)`, the decision's own term for both, and `authorised exchange office
   (ovlašteni mjenjač)` where the text names it alone. `notice_hours_min` is the notice a buyer gives. Items printed "1." or with dashes are further norms on the paragraph, or one norm listing them with a `coverage.jsonl` record.
 
+- The Brčko laws on foreign exchange and payment transactions (MH-3430) use the foreign exchange addressees of MH-1869 (`corpus/notes/fbih--finance.md`) and, for payments, `bank (initial; inicijalna banka)`, `bank (destination; odredišna banka)`,
+  `bank (receiving the payment order; banka primalac)`, `bank (sending; banka pošiljalac)`, `originator (nalogodavac)`, `sender (pošiljalac)`, `beneficiary (primalac)`, `third-party processor (procesor treća strana)`, `enterprise or entrepreneur (preduzeće, preduzetnik)`.
+  `deadline_bank_days` counts bank days ('bankovni / bankarski dan'; 0 is the same day), `deadline_working_days` working days. A fine printed as one amount ('od 1.500 KM') is `fine_km`.
+
 - The Banking Agency's decision on bank reports (FBiH 89/24, MH-1882): a list of report forms is one norm on its paragraph whose `action` names every form (item, code, subject), with a `covered` record; the forms on exchange operations,
   payments and tariffs (čl. 6) have a norm each. Each reporting rhythm is its own norm, with `reports_per_year_min` and the deadline; `deadline_hour_of_day` is a clock time, `deadline_date` without a year a day of every year. It adds the
   addressee `bank branch in the FBiH (organisational unit of a bank seated in RS)`. An `applies_from` taken from a 'finansijski datum' is the date of the first report, not the day it is due.

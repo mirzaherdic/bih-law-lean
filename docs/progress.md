@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3430 · Extracted the norms of the Brčko laws on foreign exchange (23/16, 285 norms) and on payment transactions (5/01 with 23/16, 178 norms), every paragraph and item linked; the candidate search is MH-3431
 - 2027-01-02 · MH-3510 · Kanton 10: rulebooks on the qualifications of primary (1/12 with 3/12, 1/14, 6/19, 2/20) and secondary school staff (1/12 with 1/14, 6/19, 5/20) ingested, 31 articles, 19 edits; no later amendment in the issues to 10/25; norms: MH-3656
 - 2027-01-02 · MH-3423 · Norms of eight RS Banking Agency acts on bank customers and the ombudsman (240 norms, every paragraph and item covered); the candidate search is MH-3426
 - 2027-01-02 · MH-3481 · Searched the three Kanton Sarajevo rulebooks on higher education (registers, accreditation, titles) with every technique: ten candidates, BIH-4104 to 4113; certify issues MH-3649, MH-3650

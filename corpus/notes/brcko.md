@@ -301,7 +301,7 @@ Norms: MH-3386 (516 and 53; `scripts/corpus/brcko_public_health_norms.py`). Wron
 
 Acts: `brcko/zakon-o-deviznom-poslovanju-u-brcko-distriktu-bosne-i-hercegovine` (23/16), `brcko/zakon-o-platnim-transakcijama-brcko-distrikta-bosne-i-hercegovine` (5/01, 23/16)
 
-Ingested, no norms. Both apply from 1. 1. 2017 in their present form. Leads read in the text while ingesting, not searched or decided:
+Norms: MH-3430 (285 and 178; `scripts/corpus/brcko_foreign_exchange_norms.py`). Both apply from 1. 1. 2017 in their present form. Leads read in the text while ingesting, not searched or decided:
 
 - **Foreign exchange, investment works abroad**: čl. 11 gives eight working days ('osam radnih dana') to bring the profit in; čl. 59 st. 1 tač. b fines after 'osam dana'.
 - **Foreign exchange, whose conditions**: čl. 7 st. 3 lets the bank apply the conditions of its seat; čl. 60 st. 1 tač. f fines acting against 'propisu Vlade (član 7 stav 3)'.
@@ -315,3 +315,10 @@ Ingested, no norms. Both apply from 1. 1. 2017 in their present form. Leads read
 - **Payments, companies**: čl. 36a to 36h speak of 'preduzeća' and 'preduzetnici'; čl. 2 tač. 16 defines 'pravno lice'. čl. 2 tač. 15 'sredstva' counts cash, tač. 2 defines it.
 - **Payments, priority**: čl. 38 puts this law above every other law on the matter; compare 23/16 on foreign exchange čl. 8 (the same duties of the receiving bank) and the law on banks.
 - **Both, credit to the payee**: payments čl. 18 and foreign exchange čl. 8 st. 6, at the latest the next banking day.
+- **Citing (MH-3430)**: foreign exchange čl. 2 st. 1 nests items '1)' under its letters: they are further norms on the letter. The second '(3)' of čl. 47 has no `st.` form: its norm is on `čl. 47`, with a condition.
+- Read while extracting norms (MH-3430), not searched or decided:
+  - **Foreign exchange, start**: čl. 67 ends the application of the FBiH law 36/98 when this law enters into force; čl. 68 applies this law only from 1. 1. 2017.
+  - **Foreign exchange, duties without a fine**: čl. 59 st. 1 tač. b leaves out the remaining funds of čl. 11 tač. c; tač. e and f name investments and real estate abroad, not in the District (čl. 15 st. 2, čl. 17 st. 2);
+    tač. y and z cover čl. 47 st. 1 and 3, not the exchange offices' duty of st. 2; čl. 60 st. 1 tač. t leaves out the cheques of čl. 45 st. 1.
+  - **Foreign exchange, length of the ban**: čl. 59 st. 5 sets 'u najkraćem trajanju od tri do šest mjeseci', čl. 60 st. 5 'u trajanju od tri do šest mjeseci'.
+  - **Payments, when the payee is paid**: čl. 18 st. 1 says 'odmah', st. 2 at the latest the next bank day.

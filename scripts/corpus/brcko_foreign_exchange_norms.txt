@@ -1,0 +1,484 @@
+# Norms of the Brčko laws on foreign exchange and on payment transactions (MH-3430); format: brcko_foreign_exchange_norms.py
+@ zakon-o-deviznom-poslovanju-u-brcko-distriktu-bosne-i-hercegovine
+1 | d | LAW | governs payment and dealings between residents and non-residents in foreign means of payment and in convertible marks, dealings between residents in foreign means of payment, the purchase and sale of means of payment, and the physical transfer and unilateral transfers of property from the District abroad and from abroad into the District that do not have the features of performing a transaction between residents and non-residents
+2.1.ta | d | R | residents are legal persons seated in BiH, except their representative offices outside BiH | | | pravna lica sa sjedištem...izvan Bosne i Hercegovine
+2.1.ta | d | R | residents are branches and other organisational parts of foreign legal persons entered in the register of the competent authority in BiH, and representative offices of foreign legal persons where that is not contrary to the regulations of BiH on the matter | | | podružnice i drugi...ovo pitanje
+2.1.ta | d | R entrepreneur (rezident – preduzetnik) | residents are entrepreneurs (craftsmen and traders) who independently carry out an activity to earn income and are registered with the competent authority | | | preduzetnici (obrtnici...kod nadležnog organa
+2.1.ta | d | RNP | residents are natural persons with permanent residence in BiH, except those whose temporary stay abroad lasts longer than one year | | stay_abroad_years_max=1 | fizička lica s prebivalištem...od jedne godine
+2.1.ta | d | RNP | residents are foreign nationals staying in BiH on a residence permit or work visa for more than 183 days, except diplomatic and consular representatives of foreign countries and their family members | | stay_days_over=183 | fizička lica - strani...njihovih porodica
+2.1.ta | d | R | residents are diplomatic, consular and other missions from BiH abroad financed from the budget, and citizens of BiH employed in them with their family members | | | diplomatska, konzularna i druga...njihovih porodica
+2.1.tb | d | N | non-residents are persons not listed in tač. a | | | | čl. 2 st. 1 tač. a
+2.1.tc | d | ANY | dealings (poslovanje) are the conclusion and realisation of current and capital transactions, that is, making payments, collections and transfers
+2.1.td | d | B | a bank is a legal person founded and operating under the entities' banking regulations that has an operating licence of the Agencija za bankarstvo FBiH or the Agencija za bankarstvo RS
+2.1.te | d | CB | the Central Bank is a legal person operating under the Zakon o Centralnoj banci BiH and acting within its powers | | | | Zakon o Centralnoj banci Bosne i Hercegovine
+2.1.tf | d | ANY | foreign means of payment are foreign exchange (devize), foreign cash, and cheques and other monetary instruments denominated in a foreign currency and cashable in it
+2.1.tg | d | ANY | foreign exchange (devize) is monetary claims on abroad
+2.1.th | d | ANY | foreign cash (banknotes and coins) is a monetary claim on the central bank or state that issued the money
+2.1.ti | d | ANY | cheques and other monetary instruments denominated in a foreign currency and cashable in it are monetary claims on the issuer
+2.1.tj | d | ANY | securities are securities under the regulations on the securities market
+2.1.tk | d | ANY | domestic securities are securities issued by a resident, and depositary receipts issued abroad on the basis of a domestic security
+2.1.tl | d | ANY | foreign securities are securities not defined as domestic securities | | | | čl. 2 st. 1 tač. k
+2.1.tm | d | ANY | the foreign exchange market covers the purchase and sale of foreign exchange and foreign cash
+2.1.tn | d | ANY | exchange operations (mjenjački poslovi) are the purchase and sale of foreign cash and of cheques in a foreign currency, with natural persons | as printed: "fizičkim licima"
+2.1.to | d | ANY | current transactions are transactions concluded between residents and non-residents whose purpose is not a transfer of capital
+2.1.tp | d | ANY | payments and transfers on current transactions include due payments on foreign trade transactions and other current transactions with abroad, including services | | | dospjela plaćanja na osnovu...uključujući i usluge
+2.1.tp | d | ANY | payments and transfers on current transactions include due payments of interest on credits and of net profit of other investments | | | dospjela plaćanja kamata...drugih ulaganja
+2.1.tp | d | ANY | payments and transfers on current transactions include payment of the due part of a credit's principal, withdrawal of direct investments and transfer of profit from direct investments | | | plaćanje dospjelog dijela...direktnih investicija;
+2.1.tp | d | ANY | payments and transfers on current transactions include transfers in favour of natural persons: workers' remittances, pensions, disability benefits and other social income; transfers of taxes and fees of interstate cooperation; insurance compensation; transfers under final and enforceable court decisions; winnings in games of chance; concession fees, membership fees and penalties; and moderate remittances for family maintenance | | | prenos u korist fizičkih lica...izdržavanje porodica
+2.1.tq | d | ANY | capital transactions are transactions between a resident and a non-resident that are not current transactions; they include 1) direct investments, 2) investments in real estate, 3) securities transactions, 4) transactions with shares in investment funds, 5) credit transactions, 6) deposit transactions, 7) payments under insurance contracts under the insurance regulations and 8) unilateral transfers of property, personal and physical
+2.1.tr | d | ANY | direct investments are all investments of residents abroad and of non-residents in the District that the investor makes with the intention of establishing lasting economic relations and gaining significant influence on the management of a legal person, under the regulations on foreign investment and on foreign trade
+2.1.ts | d | ANY | lasting economic relations and significant influence on management mean founding a legal person or increasing its capital in the investor's full ownership, founding a part of a legal person (branch), buying an existing legal person into full ownership, or investing to carry out the activity of an individual entrepreneur | | | osnivanje pravnog lica...preduzetnika pojedinca
+2.1.ts | d | ANY | lasting economic relations and significant influence on management mean investing in a new or existing legal person by which the investor gains in total 10% or more of the capital or 10% or more of the voting rights, after the conditions of the first indent are met | as printed: "poslije ispunjenja uslova iz alineje 1 ove tačke" | percent_min=10 | ulaganje u novo ili...ove tačke
+2.1.ts | d | ANY | lasting economic relations and significant influence on management mean credits for establishing lasting economic relations with a term of five years or longer, if they do not have the character of a subordinated claim (subordinated credits) | | period_years_min=5 | kredite radi uspostavljanja...(subordinirani krediti)
+2.1.tt | d | ANY | investments in real estate are payments for acquiring ownership of real estate by residents abroad and by non-residents in the District
+2.1.tu | d | ANY | securities transactions are transactions on the capital and money markets and with investment funds that are not direct investments; capital market securities are shares, bonds and other debt securities issued in series with a maturity over one year; money market securities are those issued in series with a maturity up to one year, such as treasury bills, commercial papers, certificates of deposit and bankers' acceptances | | maturity_years_over_capital_market=1; maturity_years_max_money_market=1
+2.1.tv | d | ANY | credit transactions (krediti i zajmovi) are legal transactions between a resident and a non-resident concluded in foreign exchange in accordance with law; they include commercial and financial credits and sureties and guarantees | | | Kreditni poslovi...jamstva i garancije
+2.1.tv | d | ANY | commercial credits are deferred payments or advance payments for goods and services and a bank's financing of them (a credit to the debtor for foreign trade in goods and services, or settlement of the obligation at the debtor's order directly to the supplier); purchases of claims (factoring and forfaiting) count as commercial credits if the underlying transaction has the features of one | | | komercijalni krediti odgođena...vanjskotrgovinskom prometu
+2.1.tv | d | ANY | financial credits are all credits except those of tač. s third indent, also all forms of financing based on commercial transactions in which the resident is not a contracting party, and those in which the resident is one; sureties and guarantees are not financial credits | | | finansijski krediti su svi...ne ubrajaju jamstva i garancije | čl. 2 st. 1 tač. s
+2.1.tv | d | ANY | loans (zajmovi) are loans and transactions between a resident and a non-resident by which the resident takes a loan from or gives one to the non-resident, under this law and the laws on obligations | | | zajmovi i poslovi između...obligacioni odnosi
+2.1.tv | d | ANY | bank guarantees are those banks give in favour of a non-resident on credit transactions with abroad and on credit transactions between two non-residents abroad | | | bankarske garancije...u inostranstvu;
+2.1.tv | d | ANY | sureties and other means of security are those which resident legal persons, under this law, give in favour of non-resident lenders on credit transactions with abroad and on credit transactions between two non-residents abroad | | | jamstva i druga sredstva...nerezidenta u inostranstvu
+2.1.tw | d | ANY | deposit transactions arise from a deposit contract between a non-resident and a bank or between a resident and a non-resident financial institution; a contract on a current or other account counts as one, under the regulations on obligations and payment operations
+2.1.tx | d | ANY | payments under insurance contracts are payments of premiums and insured sums under contracts between a non-resident insurer and a resident beneficiary or a resident insurer and a non-resident beneficiary, under the insurance regulations
+2.1.ty | d | ANY | unilateral transfers are transfers of property from the District abroad or from abroad into the District without the features of performing a transaction between a resident natural person and a non-resident natural person; they can be personal and physical | | | Jednostrani prenosi su prenosi...lični i fizički
+2.1.ty | d | ANY | a personal transfer of property is a transfer from the District abroad or from abroad into the District, including gifts and aid, annuities, inheritance, settling an immigrant's debt in the home country, transfer of emigrants' property abroad and the income of persons employed in BiH who are not residents | | | lični prenos imovine...nisu rezidenti
+2.1.ty | d | ANY | a physical transfer is every transfer of cash in convertible marks, foreign cash, cheques and materialised securities from the District abroad or from abroad into the District | | | fizički prenos je svaki...u Distrikt
+3.1 | o | RN | use foreign exchange (devize) for payments abroad | unless this law provides otherwise
+3.2 | c | GOV | may prescribe the conditions under which residents and non-residents may also use foreign cash for payments abroad (exception to st. 1)
+4.1 | o | RN | pay, collect, transfer and pay out in the District in convertible marks, between residents, between residents and non-residents and between non-residents | exceptions in st. 2 and the bylaw of st. 4 | | | čl. 4 st. 2; čl. 4 st. 4
+%4.2 | p | RN | may pay, collect and transfer in foreign exchange and foreign cash (exception to st. 1) {} | | | | čl. 4 st. 1
++ a | for foreign exchange lending in the District under this law
++ b | for repayment of a foreign exchange credit in the District
++ c | for collecting insurance premiums and paying claims in insurance business with non-residents, and with residents carrying out investment works and business activity abroad
++ d | for the sale and purchase of goods from consignment warehouses, in free zones and in duty-free shops
++ e | for the purchase and sale of securities denominated in a foreign currency
++ f | for payout of foreign cash from a foreign exchange savings book or account, and for transfer of foreign exchange from one such savings book or account to another
++ g | for the purchase and sale, or payment and collection, of claims and debts from foreign trade transactions of resident legal persons and entrepreneurs under čl. 7 st. 3 and čl. 24 | | | čl. 7 st. 3; čl. 24
++ h | for payment of a deposit as security
+4.3 | o | RLE | deposit foreign cash earned under this law on their foreign exchange account at a bank by the next working day at the latest | | deadline_working_days=1; deadline_from=the day the foreign cash is earned
+4.4 | c | GOV | adopts, on the proposal of the Finance Directorate, the bylaw setting the other grounds on which payment, collection and transfer in the District may be made in foreign exchange and foreign cash
+5 | p | ANY | may contract in foreign exchange in the District | payment and collection are made in convertible marks
+6 | p | RN | may freely pay, collect and transfer on current and capital transactions between residents and non-residents, in accordance with this law
+7.1 | c | B | carries out payment, collection and transfer on current and capital transactions between residents and non-residents, in accordance with this law
+7.2 | x | B | carry out an order for payment or transfer abroad | the payment or transfer is not in accordance with this law
+7.3 | o | B | apply the conditions prescribed according to its seat under which payment, collection and transfer on current and capital transactions between residents and non-residents may be made by set-off of debts and claims, assignment of claims, assumption of debt or another form of settlement
+7.4 | x | RN | pay for capital transactions with payment cards
+7.5 | x | R | make a payment or give an order for payment abroad on the basis of a simulated contract or other inauthentic documents, or conclude a contract that does not state the real value
+8.1 | o | BP | carry out the sender's payment order only if there is adequate cover on the sender's account
+*8.2 | o | BP | carry out a payment order that is a) properly filled in and authorised or authentic, b) properly identifies the destination bank and c) identifies the payee with a certain degree of certainty
+8.3 | o | BP | carry out the instructions in the order on the bank day the order is received or on another value date, if there is one, whichever is later | | deadline_bank_days=0; deadline_from=the later of receipt of the order and the value date
+*8.4 | o | BP | give the sender information on a) the conditions of carrying out the payment order, b) the time needed from giving the order to payout to the payee, c) the way commission and other costs are calculated, if any, and d) the exchange rate applied
+*8.5 | o | BP | give the sender, after the payment order is carried out, information on a) the payment made, b) the original amount of the payment, c) the amount of all costs and commissions the sender must pay and d) the value date
+8.6 | o | bank | pay the payee by crediting the account, by the next bank day after completion of the transfer at the latest | PASS | deadline_bank_days=1; deadline_from=completion of the transfer
+9 | o | R | bring into the District foreign exchange earned abroad, or transferred abroad and not used there, in accordance with this law
+10.1 | o | RLE | collect and bring into the District means of payment for the export of goods or services within six months of the export customs clearance or of the performance of the service | | deadline_months=6; deadline_from=the day of export customs clearance or of performance of the service
+10.2 | d | ANY | an export of goods or services with an agreed collection term longer than six months from export customs clearance or performance of the service, or one not collected within the time limit of st. 1, is considered a credit transaction with abroad | | period_months_over=6
+10.3 | o | R | bring into the District, within six months of the payment made, means of payment from the sale of paid goods that are abroad and are delivered directly abroad | | deadline_months=6; deadline_from=the day of the payment made
+10.4 | d | ANY | collection for exported goods and performed services within business activity in free customs zones is governed by the regulations on that activity
+10.5 | c | GOV | adopts, on the proposal of the director of the Finance Directorate, the bylaw on the conditions and manner of recording the transactions of st. 2
+%11 | o | RLP | bring into the District within eight working days of completion of the investment works, or by the expiry of the guarantee period, {} | | deadline_working_days=8; deadline_from=the day the investment works are completed
++ a | the profit from carrying out investment works abroad
++ b | the foreign exchange the client of the investment works kept, under the guarantee periods, as security for good performance
++ c | all remaining funds on the account
+12 | o | RLE | bring into the District, within eight working days of the day the profit is stated, the profit from business activity abroad not used for the purposes set by the regulations on foreign trade policy and foreign trade | | deadline_working_days=8; deadline_from=the day the profit is stated
+%13.1 | d | ANY | the day of collection is the day {}
++ a | foreign exchange is paid in to the account at a bank
++ b | the goods are cleared through customs or the service is performed by which the export is paid
+13.2 | d | RLE | the day of collection is the day the foreign exchange is remitted to the person's account abroad | the resident legal person or entrepreneur was allowed to keep foreign exchange on an account abroad
+14.1 | o | RLE | import into the District goods or services paid for in advance within six months of the payment | | deadline_months=6; deadline_from=the day of the payment for the goods or service
+14.2 | o | R | return the amount paid in advance within eight days of the expiry of the time limit of st. 1 | the goods or service were not imported within the time limit of st. 1 | deadline_days=8; deadline_from=expiry of the time limit of st. 1
+14.3 | d | ANY | an import of goods or services paid in advance with an agreed term longer than six months from the payment is considered a credit transaction with abroad | | period_months_over=6
+14.4 | d | ANY | payment for the import of goods or services within business activity in free customs zones is governed by the regulations on that activity
+14.5 | c | GOV | adopts, on the proposal of the Finance Directorate, the bylaw on the conditions and manner of recording the transactions of st. 3
+15.1 | p | R | may freely pay and transfer capital for acquiring, selling and liquidating direct investments abroad | only if the transaction is registered and carried out under the regulations on foreign trade policy and foreign trade
+15.2 | p | N | may freely pay and transfer capital for acquiring, selling and liquidating direct investments in the District | only if the transaction is registered and carried out under the regulations on foreign trade policy and foreign trade
+16.1 | p | N | may freely transfer abroad the profit made by direct investment | all obligations for taxes and contributions have been settled in the District
+16.2 | p | ANY | may freely transfer abroad the remainder of the liquidation or bankruptcy estate | all obligations for taxes and contributions have been settled in the District
+16.3 | o | ANY | prove settlement of tax obligations by the certificate on settled taxes and contributions issued by the Tax Administration of the District's Finance Directorate and the certificate on settled taxes issued by the Indirect Taxation Authority of BiH | PASS
+17.1 | p | R | may remit funds abroad to acquire ownership of real estate abroad | the resident has settled the obligations for taxes and contributions; the resident presents the documents of čl. 16 st. 3 to the bank; unless a separate law or international treaty provides otherwise | | | čl. 16 st. 3
+17.2 | p | N | may pay for acquiring ownership of real estate in the District | unless a separate law or international treaty provides otherwise
+18.1 | p | RLP | may pay for the purchase of foreign securities on a foreign capital market | the purchase is made through authorised participants of the securities market in BiH or through a foreign participant on the foreign capital market; in accordance with the securities market regulations, international treaties and other separate regulations
+18.2 | p | RNP | may pay for the purchase of foreign securities on foreign and domestic capital markets | the purchase is made through authorised participants of the securities market in BiH; in accordance with the securities market regulations, international treaties and other separate regulations
+18.3 | p | N | may pay for the purchase of domestic securities | the purchase is made through authorised participants of the securities market in BiH; in accordance with the regulations on the securities market, foreign investment and other separate regulations
+19.1 | p | R | may pay for the purchase of foreign short-term securities on foreign and domestic markets | only if the purchase is made through authorised participants of the securities market in BiH; in accordance with the regulations in force
+19.2 | p | N | may pay for the purchase of domestic short-term securities | in accordance with the regulations on dealings with short-term securities and other regulations in force
+20 | o | ANY | invest in foreign investment funds in accordance with the regulations on dealings with securities on the capital market | PASS
+21.1 | p | RN | may freely pay and collect on credit transactions | the transaction was concluded in accordance with law
+21.2 | x | B | grant a resident a credit in foreign exchange | except to a resident legal person or entrepreneur to pay for the import of goods and services from abroad
+21.3 | p | R | may repay in foreign exchange a foreign exchange credit granted in the District
+21.4 | x | RLE | grant foreign exchange credits to one another
+21.5 | o | R | use financial credits from abroad through a bank or a foreign exchange account abroad opened under čl. 30 st. 4 | exception in st. 6 | | | čl. 30 st. 4; čl. 21 st. 6
+21.6 | p | R | may use financial credits from abroad through a bank abroad (exception to st. 5) | the credit contract provides for payment of goods and services directly to the supplier, or the credit repays an earlier credit concluded abroad (refinancing)
+21.7 | o | R | obtain, when granting credits and issuing guarantees and sureties in favour of a non-resident, instruments securing collection that make the credit transaction, guarantee or surety safe
+21.8 | x | RN | grant non-residents financial credits with a maturity shorter than one year | except credits granted by banks and credits residents grant to establish lasting economic relations; the text names no actor (passive) | maturity_years_min=1
+21.9 | x | RN | lend in domestic currency between residents and non-residents
+22.1 | o | RN | conclude in writing credit transactions and credits for establishing lasting economic relations under čl. 2 tač. s third indent | PASS | | | =čl. 2 st. 1 tač. s
+22.2 | p | B | may conclude credit transactions with abroad in its own name and for its own account, in its own name and for another's account, and in another's name and for another's account
+22.3 | x | R | conclude credit transactions with abroad other than in their own name and for their own account | the resident is not a bank
+23.1 | d | R | responsible for performing the obligations of a concluded contract on a credit transaction with abroad are the resident who concluded it, the resident by whose authorisation and for whose account it was concluded, and the bank or resident legal person that buys the claim from that resident or assumes the debt to the non-resident
+23.2 | d | DB | does not guarantee the performance of obligations on credit transactions with abroad
+23.3 | d | ANY | a contract on a credit transaction with abroad concluded contrary to st. 2 is void | reference as printed: st. 2 (which only says that the District gives no guarantee)
+24.1 | p | bank or resident legal person | may buy from a resident a claim on a credit granted to a non-resident, and assume a resident's debt to a non-resident on a credit transaction with abroad
+24.2 | o | bank or resident legal person | carry out the transactions of st. 1 only on the basis of a credit transaction with abroad
+24.3 | p | N | may buy from residents claims and debts on credit transactions with abroad | only under the conditions and in the manner set by the government on the proposal of the Finance Directorate
+24.3 | c | GOV | sets, on the proposal of the Finance Directorate, the conditions and manner in which non-residents may buy from residents claims and debts on credit transactions with abroad | | | pod uslovima i na način...Direkcije
+25.1 | o | R | report to the Finance Directorate on credit transactions concluded under this law
+25.2 | c | DIR | may determine that other transactions between residents and non-residents whose economic purpose equals that of a credit transaction are classed as credit transactions for reporting
+25.3 | c | GOV | adopts, on the proposal of the director of the Finance Directorate, the bylaw setting the forms for reporting on credit transactions with abroad
+26 | p | R | may pay insurance premiums under a contract with an insurance company not registered in BiH | the regulations on insurance business in BiH allow such a contract
+27.1 | o | INS | collect premiums from residents in convertible marks and from non-residents in foreign exchange, foreign cash and convertible marks | exception in st. 3 | | | čl. 27 st. 3
+27.2 | o | INS | pay claims to residents in convertible marks and to a non-resident in convertible marks or in foreign exchange and foreign cash | exception in st. 3 | | | čl. 27 st. 3
+27.3 | p | INS | may collect a premium from and pay a claim to residents in foreign exchange (exception to st. 1 and 2) | on the basis of carrying out investment works and other activities abroad
+27.4 | p | ANY | may agree on an insurance premium in foreign exchange and payment of the claim to a non-resident in foreign exchange | for a purchase on credit abroad
+28.1 | o | ANY | make personal and physical transfers of foreign means of payment and of domestic currency in accordance with this law | PASS
+28.2 | c | GOV | adopts, on the proposal of the Finance Directorate, the bylaw on the conditions and manner of personal and physical transfers of foreign means of payment and of domestic currency | the bylaw may not be contrary to the relevant regulations of BiH
+29 | x | B | hold foreign exchange on accounts with non-residents | except with foreign banks
+30.1 | o | RLE | hold foreign exchange on their foreign exchange account at a bank, or sell it to that bank
+30.2 | p | R | may have foreign exchange accounts at a bank abroad for carrying out current and capital transactions under this law
+30.3 | p | RNP | may hold foreign exchange on their foreign exchange account or as foreign exchange savings deposits at a bank, freely dispose of the funds and withdraw foreign cash
+30.4 | c | GOV | adopts, on the proposal of the Finance Directorate, the bylaw on the conditions and manner of opening foreign exchange accounts abroad
+31.1 | p | N | may open at a bank an account in a foreign currency and in convertible marks
+31.2 | o | N | hold foreign exchange earned under this law on a foreign exchange account at a bank, or sell it to that bank
+31.2 | p | N | may freely dispose of the funds on the foreign exchange account | | | sredstvima na računu slobodno raspolaže
+31.3 | x | N | hold on an account at a bank convertible marks not earned by collection on current or capital transactions allowed by this law
+31.4 | x | N | buy from a bank foreign exchange above the equivalent of the domestic currency earned under this law
+32 | p | N | may transfer funds abroad | the non-resident obtains certificates that there are no unsettled customs and tax obligations
+33.1 | o | B | establish the identity of the resident or non-resident when opening a foreign exchange account, an account in convertible marks or a foreign exchange savings book and when carrying out payment transactions, and act under the regulations on preventing money laundering and the financing of terrorist activities
+33.2 | o | B | ensure the secrecy of data on foreign exchange accounts and keep them in accordance with the regulations
+34 | o | B | apply the laws and bylaws of the entity where it has its seat to the conditions of opening, the manner of keeping and the closing of accounts of residents and non-residents
+%35.1 | d | ANY | the foreign exchange market consists of all purchases and sales of foreign exchange and foreign cash in BiH within the banking system of BiH made directly between {}
++ a | banks and residents, and banks and non-residents
++ b | banks
++ c | banks and residents carrying out exchange operations
+35.2 | x | ANY | buy or sell foreign exchange and foreign cash outside the foreign exchange market
+36.1 | p | B | buys and sells foreign exchange and foreign cash on the foreign exchange market in its own name and for its own account, in its own name and for the account of a resident or non-resident, and in the name and for the account of a resident or non-resident
+36.2 | p | B | may buy foreign exchange and foreign cash on foreign markets
+37.1 | p | ANY | may buy and sell foreign exchange and foreign cash on the foreign exchange market spot and forward
+37.2 | d | ANY | a spot purchase or sale is one due immediately and within two working days at the latest | | deadline_working_days=2
+37.3 | d | ANY | a forward purchase or sale is one carried out within a time limit longer than two working days from the conclusion of the contract | | period_working_days_over=2
+38.1 | p | bank; resident legal person or entrepreneur (exchange office) | may carry out exchange operations | the residents other than banks have a contract with a bank, an authorisation of the Finance Directorate and are registered for exchange operations
+38.2 | o | bank; resident legal person or entrepreneur (exchange office) | carry out exchange operations: a bank in its own name and for its own account, other resident legal persons and entrepreneurs in their own name and for the account of the bank
+38.3 | o | EO | carry out exchange operations on the basis of a contract on exchange operations with a bank, concluded for a fixed period of up to one year | | period_years_max=1
+38.4 | o | EO | submit the application for an authorisation to carry out exchange operations to the Finance Directorate
+38.5 | c | GOV | adopts, on the proposal of the Finance Directorate, the bylaw on the conditions and manner of carrying out exchange operations and the conditions for issuing the authorisation
+%39 | o | EO | submit to the Finance Directorate with the application for an authorisation {} | | | | čl. 38 st. 3; čl. 38 st. 4
++ a | the contract on exchange operations concluded between a bank and the resident legal person or entrepreneur
++ b | the decision from the court register showing that the legal person or entrepreneur is registered for exchange operations
++ c | the decision of the competent authority that the minimum technical conditions for work under the regulations in force are met
+40.1 | o | DIR | refuse the application for an authorisation to carry out exchange operations | it finds that the resident legal person or entrepreneur does not meet the conditions of čl. 38 and 39 | | | =čl. 38; čl. 39
+%40.2 | o | DIR | withdraw the authorisation to carry out exchange operations
++ a | | the resident legal person or entrepreneur does not start the operations within 90 days of the day the authorisation is issued | | | deadline_days=90; deadline_from=the day the authorisation is issued
++ b | | the authorisation was obtained on the basis of untrue documents or untruly presented data
++ c | | after the authorisation was issued, circumstances or reasons arise because of which the resident legal person or entrepreneur no longer meets the conditions on which it was given
+41.1 | d | ANY | the domestic currency is the convertible mark (KM)
+41.2 | c | CB | sets the official exchange rate of the convertible mark under the Zakon o Centralnoj banci BiH | | | | Zakon o Centralnoj banci Bosne i Hercegovine
+41.3 | d | ANY | the convertible mark is bought and sold for the euro at the rate and under the conditions of the Zakon o Centralnoj banci BiH, and its rate to other foreign currencies is formed by supply and demand on the foreign exchange market | as to other currencies: unless the Central Bank determines otherwise | | | Zakon o Centralnoj banci Bosne i Hercegovine
+41.4 | o | B | publicly display and publish the exchange rates at which it buys and sells foreign exchange and foreign cash
+42.1 | p | ANY | may freely bring into the District from abroad foreign cash, payment cards and cheques in a foreign currency | with the duty of declaration under čl. 45 | | | čl. 45
+42.2 | p | ANY | may freely take payment cards abroad
+43 | c | DIR | prescribes the amount up to which resident and non-resident natural persons may freely take convertible marks out of the District abroad, and the conditions under which banks may do so, in accordance with the regulations of BiH and the entities
+44.1 | c | GOV | sets, on the proposal of the Finance Directorate, the amount of foreign cash and cheques in a foreign currency that a resident natural person may take out of the District abroad
+44.2 | c | GOV | sets, on the proposal of the Finance Directorate, the conditions under which a non-resident may take abroad foreign cash and cheques in a foreign currency acquired under the law
+45.1 | o | RN | declare to the customs authority, when crossing the state border, every bringing in or taking out of foreign cash, convertible marks and cheques | the amount exceeds the amounts prescribed by the government
+45.2 | o | representative, responsible person or authorised person of a legal person or entrepreneur | declare to the customs authority foreign cash, convertible marks and cheques carried across the state border for the legal person or entrepreneur | the amount exceeds the amounts prescribed by the government
+46.1 | c | CTRL | may temporarily seize foreign cash, cheques and convertible marks | on reasonable suspicion that an offence or crime was committed
+46.2 | o | CTRL | deposit temporarily seized foreign cash, cheques and convertible marks on the Single Treasury Account, on a separate temporary account, within two days of the seizure, where they stay until the offence or criminal proceedings end | PASS | deadline_days=2; deadline_from=the day of seizure
+46.3 | o | CTRL | issue a receipt for the means of payment seized | PASS
+47.1 | o | B | report on foreign exchange transactions under this law to the banking agency competent by the bank's seat
+47.2 | o | exchange office seated in the District (mjenjačnica) | inform the Finance Directorate of foreign exchange transactions under this law
+47.3 | c | SUPB | prescribes, within its competence, for banks, exchange offices and other residents and non-residents the content, time limits and manner of reporting on foreign exchange transactions under this law | | | | čl. 48
+47#4 | o | B | give the competent authority access to the business books and make other necessary documents available | reference: the second paragraph printed "(3)"; the duty is laid on those bound to report under st. 1 | | | =čl. 47 st. 1
+48 | c | SUPB | supervise the application of this law: the competent banking agencies, the Finance Directorate and the customs authorities, each within its competence
+%49.1 | o | supervisory body of the District (nadzorno tijelo) | with one another and with the bodies of BiH and the entities, {}
++ a | exchange the information needed in supervision
++ b | give notice of irregularities found that matter for the work of another supervisory body
+49.2 | d | SUPB | delivering or exchanging data on a supervised person needed in supervision with the bodies of st. 1 is not considered a breach of official secrecy | | | | čl. 49 st. 1
+49.3 | p | SUPB | may regulate the content and manner of mutual notification and exchange of information by a separate agreement or other acts
+50.1 | c | banking agency (FBiH or RS) | supervise the foreign exchange business of a bank or exchange office according to its seat
+50.2 | c | DIR | supervises the foreign exchange business of an exchange office seated in the District
+51.1 | c | DIR | supervises the application of this law and the business of residents and non-residents when they carry out their business or other activity in the territory of the District
+%51.2 | o | RN | {} | they carry out their business or other activity in the territory of the District | | | čl. 51 st. 1
++ a | let the inspector of the Finance Directorate carry out inspection without hindrance and have access to the business
++ b | make available to the inspector of the Finance Directorate the necessary documents and the data on the activity the resident carries out abroad
+52.1 | d | customs authority (carinski organ) | the powers and measures of the customs authorities in controlling the taking out of the District abroad and the bringing into it from abroad of foreign cash, convertible marks and cheques in passenger, goods and postal traffic are laid down by the regulations of BiH
+52.2 | c | customs authority (carinski organ) | may temporarily seize at the border crossing, issuing a receipt, convertible marks, foreign cash and cheques from a resident or non-resident | they exceed the amount set by the government
+%53 | o | RN | {} | | | | čl. 48
++ a | let the supervisory bodies of čl. 48 carry out inspection without hindrance and have access to the business
++ b | give the supervisory bodies of čl. 48 all necessary documents and information on the activity the resident carries out abroad
+54 | x | ANY | criminal offence: engage without authorisation in buying or selling foreign cash or organise a network of resellers or intermediaries; punished by a fine or imprisonment of up to three years | the value of the cash traded exceeds 50,000 KM | threshold_km=50000; prison_max_years=3
+55 | x | RESP (of a legal person) | criminal offence: by concluding contracts, organising business or otherwise, achieve for a legal person the purchase or sale of foreign cash or mediate in it contrary to this law, or organise exchange operations in the legal person contrary to this law; punished by a fine or imprisonment of six months to five years | the amount of foreign cash traded exceeds 50,000 KM | threshold_km=50000; prison_min_months=6; prison_max_years=5
+56.1 | x | RLP | pay or give an order for payment abroad on the basis of a simulated contract or other inauthentic documents, or conclude a contract that does not state the real value | | fine_min_km=10000; fine_max_km=15000
+56.2 | x | RESP (of a legal person, resident or non-resident legal person) | commit an act of st. 1 | | fine_max_km=3000
+56.3 | x | RNE | commit an act of st. 1 | | fine_km=1500
+56.4 | x | RNN | commit an act of st. 1 | | fine_km=1500
+57.1 | x | R | fail to agree on and obtain from the non-resident instruments securing collection when granting a credit or issuing a guarantee or surety in favour of a non-resident | | fine_min_km=5000; fine_max_km=10000
+57.2 | x | RESP (of the resident) | commit an act of st. 1 | | fine_km=3000
+%58.1 | x | RLP | {} | | fine_min_km=10000; fine_max_km=15000
++ a | carry out exchange operations contrary to čl. 38
++ b | fail to let the control of the business be carried out without hindrance, give access to the business or make available the necessary documents and the data requested | reference as printed: čl. 54 (a criminal offence, the duty is in čl. 53 and čl. 51 st. 2) | | čl. 53; čl. 51 st. 2
+58.2 | x | NLP | commit the act of st. 1 tač. b | | fine_min_km=10000; fine_max_km=15000 | | čl. 58 st. 1 tač. b
+58.3 | x | RESP (of a resident or non-resident legal person) | commit an act of st. 1 | | fine_km=3000
+58.4 | x | resident entrepreneur (rezident – preduzetnik) | commit an act of st. 1 | | fine_km=1500
+58.5 | x | RNN | commit an act of st. 1 | | fine_km=1500
+58.6 | c | COURT | may, besides the fine, impose the protective measure of a ban on exchange operations or another activity that was the subject of the control, for three to six months | for an offence of st. 1; the text names no actor (passive) | ban_min_months=3; ban_max_months=6
+%59.1 | x | BLN | {} | | fine_min_km=10000; fine_max_km=15000
++ a | carry out an order for payment or transfer abroad contrary to čl. 7 st. 2
++ b | fail to bring into the District, within eight days of the performance of the investment works or the expiry of the guarantee period, the profit from investment works abroad and the foreign exchange the client kept as security for good performance | the time limit is printed as "osam dana", in čl. 11 as "osam radnih dana" | | | deadline_days=8; deadline_from=the day the investment works are performed or the guarantee period expires
++ c | fail to bring into the District under this law the profit from business activity abroad
++ d | fail to return the amount paid in advance for goods or services not imported within six months of the payment, within eight days of the expiry of the six months | | | | deadline_days=8; deadline_from=expiry of the six months from the payment
++ e | pay and transfer capital for acquiring, selling and liquidating direct investments abroad contrary to čl. 15
++ f | pay and transfer funds for acquiring ownership of real estate abroad contrary to čl. 17
++ g | pay for the purchase of foreign securities on the domestic and foreign capital markets contrary to čl. 18 st. 1
++ h | pay for the purchase of domestic securities contrary to čl. 18 st. 3
++ i | pay for the purchase of foreign short-term securities on the foreign and domestic money markets contrary to čl. 19 st. 1
++ j | pay for the purchase of domestic short-term securities contrary to čl. 19 st. 2
++ k | carry out transactions with shares in investment funds contrary to čl. 20
++ l | as a bank, grant a credit contrary to čl. 21 st. 2
++ m | grant foreign exchange credits to one another
++ n | fail to use financial credits from abroad through a bank or a foreign exchange account abroad opened under this law
++ o | use financial credits through a bank abroad contrary to čl. 21 st. 6
++ p | grant non-residents financial credits with a maturity shorter than one year when this law does not allow it | | | | maturity_years_min=1
++ q | as residents and non-residents, lend in domestic currency
++ r | conclude credit transactions contrary to čl. 22
++ s | conclude purchases of claims on a credit granted to a non-resident or assumptions of a resident's debt to a non-resident contrary to čl. 24 st. 1
++ t | conclude purchases of claims on a credit granted to a non-resident or assumptions of a resident's debt to a non-resident contrary to čl. 24 st. 2
++ u | as a non-resident, buy claims and debts contrary to the government's regulation
++ v | collect an insurance premium or pay a claim contrary to čl. 27
++ w | transfer funds from a foreign exchange account or an account in convertible marks before settling the obligations of čl. 32
++ x | as a bank, fail to ensure the secrecy of data
++ y | fail to act under the prescribed duty of reporting of čl. 47 st. 1
++ z | fail to give the competent authority access to the business books and to make other necessary documents available | the duty is in the second paragraph of čl. 47 printed "(3)"
+59.2 | x | RESP (of a bank, resident legal person or non-resident legal person) | commit an act of st. 1 | | fine_km=3000
+59.3 | x | RNE | commit an act of st. 1 | | fine_km=1500
+59.4 | x | RNN | commit an act of st. 1 | | fine_km=1500
+59.5 | c | COURT | may, besides the fine, impose the protective measure of a ban on carrying out the activity, in the shortest duration of three to six months | for an offence of st. 1; imposed on a resident legal person and an entrepreneur; the text names no actor (passive); as printed: "u najkraćem trajanju od tri do šest mjeseci" | ban_min_months=3; ban_max_months=6
+%60.1 | x | BLN | {} | | fine_min_km=10000; fine_max_km=15000
++ a | use foreign exchange contrary to this law
++ b | use foreign cash contrary to the government's regulations
++ c | pay, collect, transfer and pay out in the District contrary to this law
++ d | fail to deposit foreign cash on their foreign exchange account at a bank
++ e | fail to pay and collect on current and capital transactions through a bank
++ f | pay, collect and transfer on current and capital transactions contrary to the government's regulation | čl. 7 st. 3, cited, names no regulation of the government but the conditions prescribed according to the bank's seat
++ g | pay for capital transactions with payment cards
++ h | as a bank, act contrary to čl. 8 st. 2, 3, 4 and 5
++ i | fail to bring into the District foreign exchange earned abroad, or transferred abroad and not used there
++ j | as a bank, fail to hold foreign exchange in accordance with law
++ k | have foreign exchange accounts at a bank abroad contrary to the government's regulation
++ l | fail to hold at a bank foreign exchange earned under this law
++ m | hold on an account at a bank convertible marks not earned by collection on current and capital transactions allowed by this law
++ n | buy from a bank foreign exchange above the equivalent of the convertible marks earned under this law
++ o | buy or sell foreign exchange or foreign cash outside the foreign exchange market
++ p | buy and sell convertible marks at a rate and under conditions contrary to čl. 41 st. 3
++ q | fail to publicly display and publish the exchange rates at which they buy and sell foreign exchange and foreign cash
++ r | take convertible marks out of the District contrary to the Finance Directorate's regulation
++ s | take foreign cash and foreign cheques out of the District contrary to the government's regulation
++ t | fail to declare to customs every bringing in or taking out of foreign cash and convertible marks | the value exceeds the amounts prescribed by the government
+60.2 | x | RESP (of a bank, resident legal person or non-resident legal person) | commit an act of st. 1 | | fine_min_km=2500; fine_max_km=3000
+60.3 | x | RNE | commit an act of st. 1 | | fine_km=1500
+60.4 | x | RNN | commit an act of st. 1 | | fine_km=1500
+60.5 | c | COURT | may, besides the fine, impose the protective measure of a ban on carrying out the activity, for three to six months | for an act of st. 1; imposed on a resident legal person and an entrepreneur; the text names no actor (passive) | ban_min_months=3; ban_max_months=6
+%61.1 | x | RLP | {} | | fine_min_km=1500; fine_max_km=12000
++ a | fail to bring into the District means of payment for the export of goods or services within six months of the export customs clearance or the performance of the service | | | | deadline_months=6; deadline_from=the day of export customs clearance or of performance of the service
++ b | fail to bring into the District, within six months of the payment made, means of payment from the sale of paid goods that are abroad and are delivered directly abroad | | | | deadline_months=6; deadline_from=the day of the payment made
++ c | fail to import into the District goods or services paid for in advance within six months of the payment | | | | deadline_months=6; deadline_from=the day of the payment for the goods or service
++ d | fail to report to the Finance Directorate on credit transactions with abroad concluded under this law
+61.2 | x | RESP (of the resident legal person) | commit an act of st. 1 | | fine_min_km=1500; fine_max_km=3000
+61.3 | x | resident entrepreneur (rezident – preduzetnik) | commit an act of st. 1 | | fine_km=1500
+61.4 | c | COURT | may, besides the fine, impose the protective measure of a ban on carrying out the activity, for three to six months | for an act of st. 1; imposed on a resident legal person and an entrepreneur; the text names no actor (passive) | ban_min_months=3; ban_max_months=6
+%62 | x | RNP | {} | | fine_km=1500
++ a | pay for the purchase of foreign securities on foreign and domestic capital markets contrary to čl. 18
++ b | pay a life insurance premium abroad to a non-resident insurance company contrary to čl. 26
++ c | make a personal and physical transfer of funds contrary to the government's regulation
+63.1 | o | COURT | impose, besides the fine, the protective measure of seizure of objects used in, intended for or resulting from the offence | for the offences of čl. 58 to 61; exception in st. 3; the text names no actor (passive) | | | =čl. 58; čl. 59; čl. 60; čl. 61; čl. 63 st. 3
+63.2 | c | COURT | may seize the objects of st. 1 even if they are not the offender's property or not at the offender's disposal | PASS
+63.3 | c | COURT | may seize only part of the objects used in, intended for or resulting from the offence (exception to st. 1) | the motives or other circumstances of the offence show that seizing the whole object is not justified; the text names no actor (passive)
+64.1 | o | ANY | pay fines, material gain and means of payment, and proceeds of selling objects used in, intended for or resulting from a crime or offence, to the JRT | PASS; JRT is not defined in this law
+64.2 | o | ANY | pay foreign cash, foreign exchange and other means of payment seized as the object of a crime or offence to the JRT account | PASS; JRT is not defined in this law
+65 | d | ANY | proceedings begun before this law entered into force and not finally concluded continue under the law in force when they were started | transitional provision; the proceedings began before this law entered into force; they are not finally concluded
+66.1 | o | CA | adopt the implementing regulations provided for by this law within six months of its entry into force | PASS | deadline_months=6; deadline_from=entry into force of this law
+66.2 | o | CA | pay particular attention, when adopting the implementing regulations, to harmonising them as far as possible with the regulations of BiH, the Federation of BiH and Republika Srpska
+67 | d | ANY | the Zakon o deviznom poslovanju (Službene novine FBiH 36/98) ceases to apply when this law enters into force | | | | Zakon o deviznom poslovanju (Službene novine Federacije BiH 36/98)
+68 | d | LAW | enters into force on the eighth day after its publication in the Službeni glasnik Brčko distrikta BiH and applies from 1 January 2017 | | deadline_days=8; deadline_from=publication in the Službeni glasnik Brčko distrikta BiH; applies_from=2017-01-01
+@ zakon-o-platnim-transakcijama-brcko-distrikta-bosne-i-hercegovine
+1 | d | LAW | governs payment transactions in convertible marks and sets how the participants in payment transactions act in the territory of Brčko District BiH
+%2 | d | ANY | {}
++ 1 | account (račun): any account opened under an agreement or contract between a client and a bank, whether a current, giro or any other account, for carrying out a payment transaction
++ 2 | cash (gotov novac): paper banknotes of convertible marks and coins of convertible marks and fenings
++ 3 | adequate cover (odgovarajuće pokriće): a sufficient amount of available funds for carrying out payment orders
++ 4 | agreement (sporazum): the contractual relation between a bank and a client governing dealings with the account (opening, duration, changes and the like) and the use of payment orders
+2.t5 | d | bank | bank: a legal person that takes cash deposits or other collectable funds, on a banking licence issued by the competent institution or, if founded by law as a bank, as such | | | 1. Pravno lice...kao banka
+2.t5 | d | bank | bank: a legal person other than that of point 1 authorised by law to take deposits or take part in payment transactions | | | 2. Pravno lice...transakcijama
+2.t5 | d | CB | bank: the Central Bank | | | 3.Centralnu banku
+2.t5 | d | bank | a branch or other organisational part of a bank counts as a separate bank for reckoning the time within which, and determining the place at or from which, an act is to be done or a notice or order delivered | | | Filijala ili drugi...ili nalog
+%2 | d | ANY | {}
++ 6 | bank day (bankovni dan): the part of the day during which the bank is open for receiving, processing and transferring payment orders and other notices on payment transactions
++ 7 | Central Bank: the Centralna banka Bosne i Hercegovine
++ 8 | clearing (kliring): the exchange and processing of interbank payment orders to calculate the bilateral or multilateral net amounts each bank owes or is owed for settling the payment orders in each clearing cycle
++ 9 | convertible mark: the domestic currency of BiH issued by the Central Bank
++ 10 | client (klijent): an individual, any legal or natural person, including a bank, that has an account at a bank
++ 11 | destination bank (odredišna banka): the bank identified in the payment order by which payment is made to the creditor by credit transfer, or where the debtor's account is opened in a debit transfer; it receives the last payment order; in a credit transfer it is the creditor's bank, in a debit transfer the debtor's bank
++ 12 | electronic (elektronski): transmission by telecommunication (on-line) or direct handing over of tapes, diskettes or similar media (off-line)
++ 13 | execution (izvršenje): carrying out the instructions in the payment order
++ 14 | intermediary bank (banka posrednik): a receiving bank that is neither the initial nor the destination bank
++ 15 | funds (sredstva): cash and deposits held on a bank account
++ 16 | legal person (pravno lice): includes enterprises, associations and public institutions
++ 17 | initial bank (inicijalna banka): the bank that receives the first payment order initiating the payment transaction; in a credit transfer it is the debtor's bank, in a debit transfer the creditor's bank
+2.t18 | d | ANY | originator (nalogodavac): the sender of the first payment order, which initiates the payment transaction; in a credit transfer the originator is the debtor, in a debit transfer the creditor | | | "Nalogodavac" označava...nalogodavac je povjerilac
+%2 | d | ANY | {}
++ 19 | passbook account (račun u banci za koji se izdaje knjižica): an account on which the bank informs the client of payments in and out by entering them in a book it issued to the client and the client presents at every change on the account
++ 20 | creditor (povjerilac): the party that receives the payment in a payment transaction
++ 21 | payment order (nalog za plaćanje): an unconditional instruction to a bank to pay out or pay in a certain sum of money from a named account
++ 22 | payment transaction (platna transakcija): a transfer of funds from the debtor's account to the creditor or the creditor's account; a transfer between two accounts of the same or different clients, natural or legal persons, is one
++ 23 | debtor (dužnik): the party that has the obligation to pay in a payment transaction
++ 24 | beneficiary (primalac): the participant whose bank is to receive the last payment order in the payment transaction; in a credit transfer the creditor, in a debit transfer the debtor
++ 25 | receiving bank (banka primalac): the bank to which the sender's payment order is addressed
++ 26 | reserve account (račun rezervi): the account a bank must open and keep in the books of the Central Bank's head office and main units under the Zakon o Centralnoj banci BiH | | | Zakon o Centralnoj banci Bosne i Hercegovine
++ 27 | sender (pošiljalac): an individual, natural or legal person, that gives a payment order to the receiving bank
++ 28 | third-party processor (procesor - treća strana): a bank or other legal person authorised to carry out payment operations, or to carry out clearing or settlement by computer or electronically
++ 29 | value date (datum valute): the bank day on which the payment order is to be carried out by the originator's instruction
++ 30 | restitution (restitucija): restoring the previous state by compensating the injured party for damage; compensation may include actual damage and lost profit; this law provides only for monetary restitution
++ 31 | interbank settlement (međubankarsko poravnanje): settling the amounts debited by payment orders, or performing a bank's obligation arising from another bank's payment order or from clearing
+3.1 | p | NP | may open accounts in convertible marks and make payment transactions through them | under the conditions agreed with an organisation authorised for internal payment operations | | Fizička lica mogu otvoriti...unutrašnji platni promet
+3.1 | o | NP | open an account in convertible marks at the employer's request | | | Fizička lica će otvoriti...poslodavca
+3.1 | p | NP | may have more than one account at one or more banks | | | Fizička lica mogu posjedovati...više banaka
+3.2 | o | EE | open accounts in convertible marks at a bank of their choice and make payment transactions through them under this law | | | Preduzeća i preduzetnici će...ovog zakona
+3.2 | p | EE | have the right to have more than one account at one or more banks | | | imaju pravo posjedovati...više banaka
+4.1 | d | ANY | a payment transaction is either a credit transfer or a debit transfer of funds, beginning with the originator's payment order, which instructs the initial bank to carry it out
+4.2 | d | ANY | a credit transfer is a payment transaction initiated by the debtor by issuing a payment order to their bank with the instruction to transfer funds from the debtor's account to the creditor or the creditor's account
+4.3 | d | ANY | a debit transfer is a payment transaction initiated by the creditor by instructing the creditor's bank to collect from the debtor's account on the basis of the debtor's authorisation
+5.1 | d | ANY | an intrabank transfer is a transfer between a debtor and a creditor with accounts at the same bank, an interbank transfer one between a debtor and a creditor with accounts at different banks
+5.2 | o | bank (of the debtor; of the creditor) | carry out a payment transaction so that the debtor's bank debits the debtor's account and the creditor's bank records the credit on the creditor's account or otherwise makes the funds available, in accordance with the originator's instructions | | | Platna transakcija...instrukcijama nalogodavca
+5.2 | o | bank (sending; banka pošiljalac) | settle every interbank payment order with the receiving bank in the manner of čl. 12 | in an interbank transfer | | U medjubankarskom transferu...ovog zakona | čl. 12
+6.1 | d | ANY | the participants in an intrabank transfer are the originator, the bank as both initial and destination bank, and the beneficiary; those in an interbank transfer are the originator, the initial bank, the destination bank and the beneficiary, and one or more intermediary banks may be involved
+6.2 | d | ANY | in a credit transfer the originator is the debtor, the initial bank the debtor's bank, the destination bank the creditor's bank and the beneficiary the creditor
+6.3 | d | ANY | in a debit transfer the originator is the creditor, the initial bank the creditor's bank, the destination bank the debtor's bank and the beneficiary the debtor
+6.4 | p | bank | may, besides acting for a client, act in its own name and for its own account | in an interbank transfer
+6.5 | o | ANY | involve at least one intermediary bank in the payment transaction | whenever the initial bank does not settle directly with the destination bank; the text names no actor (passive)
+6.6 | p | bank | may act for a client or a correspondent bank located outside BiH, in accordance with the regulations in force
+6.7 | d | CB | a payment transaction may be made from or to an account at the Central Bank, and this law then treats the Central Bank as any other bank
+7.1 | p | BEN | may revoke the authorisation given to the originator by informing the destination bank in writing or electronically | in a debit transfer; with the creditor's consent; before completion of the payment transaction
+7.2 | d | DEST | notice received of the beneficiary's death or a judgment on loss of legal capacity has the same effect as the beneficiary's notice of revocation under st. 1 | in a debit transfer
+7.3 | p | CL | has the right to the return of the amount debited | the account was debited for payment orders carried out in a debit transfer; the client disputes the originator's authorisation and objects to the debit in writing within seven days of learning of it; except where the destination bank has proof of the authorisation the client gave the originator | deadline_days=7; deadline_from=the day the client learns of the debit
+8.1 | p | SEN | may issue a payment order in writing or electronically | PASS
+8.2 | o | ORIG | identify the beneficiary and the destination bank accurately in the payment order | | | Nalogodavac u nalogu...odredišnu banku
+8.2 | p | BP | need not establish that the name and the number agree, and may pay on the basis of the number alone | a participant in the payment transaction is identified in the payment order by name and account number | | Kada je na nalogu...na osnovu broja
+9 | d | ORIG | the originator initiates the payment transaction by issuing a payment order to the initial bank; in an intrabank transfer there is only one payment order | | | Platnu transakciju inicira...jedan nalog za plaćanje
+9 | o | BP | carry out its sender's payment order by issuing a corresponding payment order to the next receiving bank, so that the last payment order is sent to the destination bank; there are at least two payment orders | in an interbank transfer; the receiving bank is not the destination bank | count_min=2 | Kod medjubankarskih transfera...odredišnoj banci
+9 | d | BP | every payment order in an interbank transfer orders the receiving bank to carry out the payment transaction as instructed in the originator's payment order | | | U medjubankarskom transferu...nalogodavca
+10.1 | o | BP | carry out the sender's payment order only when there is adequate cover on the sender's account | in a credit transfer
+10.2 | o | INI | carry out the originator's payment order only when it has been given proof of the authorisation by the beneficiary and proof that the funds are secured | in a debit transfer | | Kod debit-transfera...osiguranju sredstava
+10.2 | p | INI | need not provide the originator with funds, not even as a provisional credit, before completion of the debit transfer | unless agreed otherwise | | Ako nije drugačije...završetka debit-transfera
+10.2 | d | INI | a credit given to the originator's account before completion of the debit transfer is provisional, and the originator's account may be debited for its amount if the debit transfer is not completed as provided in čl. 22 | | | Ukoliko u debit-transferu...ovog zakona | čl. 22
+*10.3 | o | BP | carry out only payment orders that 1. are properly filled in and authorised or authentic, 2. properly identify the destination bank and 3. identify the beneficiary with a certain degree of certainty
+10.4 | o | BP | inform the sender of the refusal immediately | it refuses to carry out the sender's payment order
+10.5 | o | BP | carry out the instructions in the order on the bank day the order is received or on the value date, if there is one, whichever is later | | deadline_bank_days=0; deadline_from=the later of receipt of the order and the value date | Banka primalac je obavezna...kasniji
+10.5 | p | BP | may set a cut-off time after which every order received counts as received the next day | not earlier than 12.00 of the current day | cutoff_hour_of_day_min=12 | Banka primalac može...sljedećeg dana
+10.6 | o | initial bank in a credit transfer; destination bank in a debit transfer | process several payment orders or other lawful instructions to withdraw funds from the account received during one bank day in the order prescribed by the Zakon o finansijskom poslovanju Brčko Distrikta BiH | more than one was received during one bank day | | | =Zakon o finansijskom poslovanju Brčko Distrikta Bosne i Hercegovine
+11.1 | d | SEN | a payment order is considered cancelled when the sender, in person or through a representative, sends a properly authorised or certified cancellation order and the receiving bank receives it in time and in a manner that lets it act on it, before carrying out the sender's original instructions
+11.2 | p | BP | may, after carrying out the sender's payment order, itself issue a cancellation order to the next receiving bank in the manner of st. 1 | at the sender's request | | Nakon izvršenja naloga...ovog člana
+11.2 | d | DEST | a cancellation order issued to the destination bank by its sender has effect only when it reaches the destination bank before the payment transaction is completed | | | Nalog o poništenju izdat...završena
+11.3 | o | SEN | identify in the cancellation order the payment order to be cancelled accurately, and give it to the receiving bank in writing or electronically
+11.4 | d | BP | a payment order the receiving bank has not carried out is withdrawn on expiry of the fifth bank day from receipt at the receiving bank or from the value date, whichever is later | | deadline_bank_days=5; deadline_from=the later of receipt of the order and the value date | istekom petog...kasniji
+11.4 | d | BP | a payment order the receiving bank has not carried out is withdrawn when the receiving bank learns of the sender's death or of the taking away of the sender's legal powers | | | kada banka primalac sazna...pošiljaoca
+11.4 | d | BP | a payment order the receiving bank has not carried out is withdrawn when the receiving bank has been closed by the competent authorities | | | kada je banka primalac zatvorena...vlasti
+11.5 | d | ANY | no order cancelling or withdrawing a payment order has effect after completion of the payment transaction
+12.1 | o | bank | settle interbank payment orders on the banks' reserve accounts at the Central Bank, under the Zakon o Centralnoj banci | one of the three ways of settlement | | Na računima rezervi...Centralnoj banci | Zakon o Centralnoj banci Bosne i Hercegovine
+12.1 | o | bank | settle interbank payment orders by crediting or debiting an account, other than the reserve account, that a bank has at one or more other banks, for each payment order or for a group of orders, in which case settlement is made at the end of the clearing cycle | one of the three ways of settlement | | Odobravanjem ili...klirinškog kruga
+12.1 | o | bank | settle interbank payment orders in any other way in which the obligation can be performed | one of the three ways of settlement | | Na bilo koji...izvršiti
+12.2 | d | ANY | settlement under st. 1 point 1 is made when it is completed under the Central Bank's regulations on dealings with reserve accounts |  |  | Poravnanje iz stava 1 tačka 1...računima rezervi | čl. 12 st. 1
+12.2 | d | ANY | settlement under st. 1 point 2 by debiting an account is made when the debit is recorded on the account | exception in st. 3 |  | Poravnanje iz stava 1 tačka 2 koje se vrši zaduženjem...na računu | čl. 12 st. 1
+12.2 | d | ANY | settlement under st. 1 point 2 by crediting an account is made when the credit is recorded on the account | exception in st. 3 |  | Poravnanje iz stava 1 tačka 2 koje se vrši odobrenjem...na računu | čl. 12 st. 1
+12.2 | d | ANY | settlement under st. 1 point 3 is made as laid down by the laws that determine when an obligation is performed |  |  | Poravnanje iz stava 1 tačka 3...ispunjena | čl. 12 st. 1
+12.3 | d | ANY | settlement under st. 1 point 2 of bilateral or multilateral net amounts of payment orders under an agreement or rules on interbank clearing and settlement is made when it is completed in accordance with the agreement or rules (exception to st. 2) | except for the Central Bank |  |  | čl. 12 st. 1
+13 | p | bank | may engage an agent, a third-party processor, for any act in carrying out payment transactions | | | Za obavljanje bilo...procesora treću stranu
+13 | p | TPP | may act in the bank's name as an intermediary in communication | in accordance with the bank's authorisation | | posrednik u komunikaciji
+13 | p | TPP | may act in the bank's name as an interbank clearing intermediary through which information can be passed on to the Central Bank | in accordance with the bank's authorisation | | medjubankarski klirinški...Centralnoj banci
+13 | p | TPP | may act in the bank's name as the bank's agent for the client's account | in accordance with the bank's authorisation | | agent banke za račun klijenta
+13 | p | TPP | may act in the bank's name as the place to which payment orders the bank sends or receives are sent and received, where clients can have direct access for sending and receiving payment orders | in accordance with the bank's authorisation | | mjesto na koje...naloga za plaćanje.
+14.1 | o | TPP | be authorised to carry out payment operations, and act in clearing and payment services under the Zakon o Centralnoj banci and other regulations | | | | Zakon o Centralnoj banci Bosne i Hercegovine
+14.2 | p | bank or other organisation authorised for payment operations | may be a third-party processor in the name of another bank
+15 | d | bank | is fully responsible for every act or omission of the third-party processor, besides being responsible for its own relations with the processor
+*16.1 | o | TPP | refuse a payment order sent directly by a client | except where 1. the client did so in accordance with the bank's authorisation; except where 2. in a credit transfer the processor acts as the bank's agent for the client's account and that account has adequate cover; except where 3. the processor has received an authorisation from the bank
+16.2 | d | TPP | a client's payment order the third-party processor has accepted is considered the originator's instruction to the initial bank, carried out by a corresponding payment order of the initial bank sent to the processor for forwarding to the destination bank
+16.3 | d | TPP | a payment order received by the third-party processor is considered received by the bank acting as destination bank | the bank authorised the processor to receive payment orders sent to the bank; as printed: "primljen od banke"
+17 | d | ANY | a credit transfer is considered carried out when the funds are credited to the destination bank and the payment transaction debits the originator's account for the amount of the payment order; in an interbank credit transfer the funds are credited when the interbank settlement is completed, which includes the sending of the sending bank's payment order
+18.1 | o | DEST | pay the beneficiary immediately the amount of the payment order it received | after completion of the credit transfer
+18.2 | o | DEST | pay the beneficiary by crediting the account, by the next bank day after completion of the credit transfer at the latest | | deadline_bank_days=1; deadline_from=completion of the credit transfer | Isplata primaocu...credit-transfera
+18.2 | o | DEST | inform the beneficiary immediately that the funds are available at the destination bank, and pay the beneficiary as ordered | no such account is opened, or such an instruction was given | | U slučaju kad...naloženo
+19.1 | d | DEST | the credit transfer is carried out after the destination bank pays the beneficiary | the beneficiary has no account at the destination bank, or the account is closed or blocked for future inflows
+19.2 | o | DEST | refuse the payment order and inform its sender of the refusal | the beneficiary or their account is not identified in the order with an adequate degree of certainty; unless the destination bank is convinced that it is carrying out the originator's intention
+19.3 | d | DEST | a payment to the beneficiary, or the assumption of the obligation to pay, is final and irrevocable, and the credit transfer is considered completed, while every receiving bank may have claims on its sender | the destination bank paid the beneficiary or assumed the obligation to pay before the funds were paid in to its account | | Kada je odredišna banka...svog pošiljaoca
+19.3 | p | DEST | may give the assumed obligation to pay the beneficiary directly to the beneficiary or within an interbank agreement | | | Preuzetu obavezu...sporazuma
+20 | d | ANY | a debt of the originator to the beneficiary is considered paid after completion of the payment transaction | the credit transfer is made to repay the debt, in the amount of the debt
+21.1 | d | DEST | a debit transfer is considered carried out when the destination bank debits the beneficiary's account under the instruction in the payment order and has not reversed or refused it by the end of the bank day or within a shorter time limit of the clearing rules, operating procedures, practice or regulations | | deadline_bank_days=0 | Debit-transfer se smatra...ili propisima
+21.1 | d | DEST | a debit transfer is completed at the end of the next bank day after receipt of the payment order, even before the beneficiary's account is debited | the payment order orders the bank to debit an identifiable account opened with it; the payment order was not properly refused by that time | deadline_bank_days=1; deadline_from=receipt of the payment order | Kada se nalogom...tog vremena
+21.2 | p | DEST | may refuse the payment order until the time limit of st. 1 expires | it has its sender's authorisation for settlement of any amount paid to that sender; it informs the sender and the initial bank, if they are two separate banks, of the refusal in time and adequately
+21.3 | o | bank (sending; banka pošiljalac) | inform its own sender of the refusal, by the next bank day after the day it received the notice of refusal at the latest | the bank is not the initial bank | deadline_bank_days=1; deadline_from=the day the bank received the notice of refusal | Svaka banka pošiljalac u platnoj...o odbijanju.
+21.3 | p | bank (sending; banka pošiljalac) | has the right to obtain settlement from its sender | the bank is not the initial bank; it was informed of the refusal of the payment transaction | | Svaka banka pošiljalac, osim...od tog pošiljaoca
+21.4 | o | INI | inform the originator of the refusal immediately, and by the next bank day at the latest | it has received the notice of refusal | deadline_bank_days=1; deadline_from=receipt of the notice of refusal | Nakon što je...nalogodavca o odbijanju
+21.4 | p | INI | may withdraw any provisional credit given to the originator's account or collect from the originator any payment made to them on the payment order | it has received the notice of refusal | | može povući...za plaćanje
+*21.5 | d | DEST | may be liable to the beneficiary for wrongly refusing a payment order | it refused the order although it had 1. knowledge of the beneficiary's authorisations in the debit transfer; although it had 2. adequate identification in the payment order of the destination bank where the beneficiary's existing account is kept; although it had 3. the possibility of adequate cover on the account
+22 | d | DEST; BP | becomes liable to its sender in the amount of the payment order | after completion of the debit transfer; the receiving bank receives payment from the previous receiving bank | | Po okončanju debit-transfera...naloga za plaćanje
+22 | o | DEST; BP | make every such payment by the next bank day after the obligation arose at the latest | | deadline_bank_days=1; deadline_from=the day the obligation arose | Svako takvo plaćanje...obaveza
+22 | d | INI | is indebted to the originator in the amount of the originator's payment order, and any provisional credit given to the originator becomes final | on receipt of the payment; subject to čl. 7 st. 3 | | Po prijemu uplate...konačan | čl. 7 st. 3
+22 | p | INI | need not release the funds to the originator | until the account is finally credited | | Dok se konačno...sredstva
+22 | d | ANY | any transfer of funds before completion of the debit transfer is considered provisional | unless agreed otherwise | | Osim ako nije...privremenim
+23 | d | ANY | a debt of the beneficiary to the originator is fully discharged after completion of the payment transaction, and the initial bank becomes the originator's debtor in the amount of the originator's payment order | an authorised debit transfer in the amount of the debt was carried out
+24.1 | d | SEN | is responsible for a payment order or cancellation issued in person or under the sender's authorisation, or for an order the receiving bank verified by a security procedure accepted in business and agreed between the bank and the sender | | | Pošiljalac je odgovoran...između banke i pošiljaoca
+24.1 | o | SEN | prove that the payment order or its cancellation was issued by an unauthorised person | an unauthorised person issued or cancelled the payment order | | Ako je izdavanje...to dokaže
+24.2 | d | ANY | a security procedure may include algorithms or other codes, identifying words or numbers, encryption, telephone checks and the like; comparing the signature on a payment order or communication with the client's authorised signatories is not in itself a security procedure
+25.1 | d | BP | is not liable to the sender | the credit transfer was completed accurately and on time | | Banka primalac nije odgovorna...blagovremeno završen
+25.1 | o | SEN | compensate the receiving bank for any loss it suffered in properly carrying out the sender's instructions in the payment order, including the amount of the order, justified operating costs, commission and interest | the credit transfer was completed accurately and on time | | u tom slučaju...kamatu
+25.2 | d | SEN | guarantees to its receiving bank that its payment order is legitimate, given in accordance with the authorisation of the originator and the beneficiary, and authentic and valid | in a debit transfer
+26.1 | p | ORIG | has no obligation to the initial bank and has the right to have the account credited again with any amount debited to cover the payment order | the credit transfer was not completed | | Kada credit-transfer...naloga za plaćanje
+26.1 | p | ORIG | has the right to compensation from the initial bank of all costs and commission and of interest on any amount returned | the credit transfer was not completed | | Osim toga...vraćen
+26.2 | p | INI | has the same rights to compensation of the amounts of payment orders as the originator, against every receiving bank and the destination bank that did not carry out the payment transaction | it carried out the originator's instruction
+26.3 | d | ANY | the rights of this article do not depend on fault of any participant in the payment transactions
+27.1 | d | BP | is liable for all the damage caused | it acted with gross negligence in carrying out the instructions in the payment order
+27.2 | p | ORIG | has the right to compensation from the initial bank or from the bank that acted with gross negligence | a bank other than the initial bank acted with gross negligence | | U slučaju postupanja...s krajnjom nepažnjom.
+27.2 | d | bank | between two banks the one that acted with gross negligence is liable, and if both did, liability is divided by the degree of fault of each | | | U odnosu dvije...svake od njih
+28 | d | SEN | every sender is responsible for the amount of its own payment order, and the bank that made the mistake has the right to the return of the excess paid | the credit transfer was completed but not as ordered; the amount paid to the beneficiary exceeds that of the originator's payment order | | kada iznos plaćen...plaćenog iznosa
+28 | o | bank (that made the mistake) | pay the difference, with the right to compensation of that amount from the originator | the credit transfer was completed but not as ordered; the amount paid to the beneficiary is lower than that of the originator's payment order | | kada je iznos isplaćen...od nalogodavca
+28 | o | bank (that made the mistake) | honour the original instruction of the payment order, the credit transfer being considered not carried out, with the right to the return of the amount from the person paid by mistake | the payment was made to a beneficiary other than the one named in the originator's payment order | | kada je plaćanje...isplaćen
+29.1 | p | CL | may withdraw, or be paid by the bank under a payment order, the positive balance on the account for which there is adequate cover | under the conditions of the agreement between the client and the bank
+29.2 | d | ANY | st. 1 does not apply when the amount on the account is subject to suspension, attachment or a similar procedure for satisfying creditors, when the account is closed, suspended or blocked, and in other cases set by law
+30.1 | o | bank | act with ordinary care in carrying out payment orders
+30.2 | o | CL | act with ordinary care, to ensure that payment orders are clear and unambiguous, in order to prevent forgery or unauthorised issue or alteration of payment orders
+30.3 | o | bank | carry out ambiguous payment orders acting with ordinary care in interpreting them, in good faith and without knowledge that it acts contrary to the sender's real will
+31.1 | o | bank | deliver to its client at least once a month a statement with all changes on the account since the last statement and the final balance | except for a passbook account | reports_per_month_min=1
+31.2 | o | bank | update the passbook when the client presents it, recording at every update each entry in or out since the last one and the final balance | the account is a passbook account
+31.3 | o | CL | examine the updated passbook and the balance with ordinary care and report any discrepancy, disputed credit or debit to the bank without delay | | | Klijent mora...zaduženje
+31.3 | o | bank | check all the statements in the client's report and, if it finds irregularities, make all necessary changes on the passbook account | the client made a report | | Banka je u obavezi...knjižica
+32 | x | bank | give any information on an account to anyone but the client, being bound to respect secrecy | except where the law provides otherwise or the client authorised it
+33 | x | bank | change the terms of the agreement unilaterally without first informing the client at least 30 days before the changes take effect | | notice_days_min=30 | Banka ne može...tih izmjena
+33 | d | ANY | changes contrary to this provision are invalid | | | Izmjene koje su...nevažeće
+34 | o | bank | keep agreements and acts governing relations between the bank and the client in accordance with this law | | | Sporazumi i akti...ovog zakona
+34 | p | bank | may by those agreements and acts increase the client's rights | | | povećati prava klijenta
+34 | p | bank | may by those agreements and acts specify in more detail the elements of each party's ordinary care and the manner of delivering notices and information | | | detaljnije utvrditi...informacija
+35 | d | ANY | chapter VIII of this law may be applied to accounts opened in any currency | unless a separate law provides otherwise
+36.1 | o | bank | make the agreement fair and set out the rights and obligations clearly in simple language, for it to bind the client | PASS
+36.2 | o | bank; client (klijent) | perform the duties of this law, the regulations and the agreement in good faith
+36a | o | enterprise or entrepreneur (preduzeće, preduzetnik); administrative body or other institution of the District | keep monetary funds on accounts at banks and make all payments through those accounts | enterprises and entrepreneurs: carrying out a registered activity under the laws of the District; exceptions in čl. 36b | | | čl. 36b
+%36b.1 | p | EE | may make cash payments for {} | carrying out a registered activity under the laws of the District; not for payment of products in wholesale trade (st. 2); reference as printed: exception to čl. 37 (the mayor's duty to issue rules, while the duty to pay through bank accounts is in čl. 36a) | | | čl. 36a; čl. 36b st. 2; čl. 37
++ a | pay-out of employees' wages and other personal income and allowances | there is no commercial bank or organisation authorised for internal payment operations in the place of payment; the place of payment is a settlement without a road connection more than twice a day to the nearest place with a commercial bank | | | connections_per_day_max=2
++ b | pay-out of advances for travel costs and daily allowances for official travel in the country and abroad
++ c | purchase of agricultural products and forest fruits, medicinal herbs, and industrial and other secondary raw materials from a natural person
++ d | paying a claim to a natural person under insurance of property and persons | the single amount of the claim does not exceed 5,000 KM | | | amount_km_max=5000
++ e | paying a fee to consular and diplomatic missions
++ f | paying for products, services and other obligations to another legal person or a natural person entrepreneur | the single amount paid does not exceed 5,000 KM per invoice, decision on payment and contract | | | amount_km_max=5000
++ g | paying out funds to natural persons under approved microcredits | it is not contrary to the regulations on the organisation and work of microcredit organisations
++ h | purchase of foreign cash and cheques for supplying authorised exchange offices with cash
+36b.2 | x | EE | pay in cash for products in wholesale trade under the exceptions of st. 1
+36b.3 | o | EE | document all payments in and out in cash with authentic accounting documents, recorded and kept for the periods set by law, and make them available to the competent control bodies
+36c | p | EE | may withdraw cash from their accounts at banks for the purposes of čl. 36b
+36d.1 | p | EE | may hold cash in the till up to the cash maximum (blagajnički maksimum) set by an internal act
+36d.2 | o | EE | set the amount of the cash maximum by an internal act, on the basis of the average daily pay-outs of the till in the previous month and of other conditions that influence the need to hold cash in the till
+36d.3 | d | EE | cash earned under čl. 36e does not count towards the cash maximum | | | | čl. 36e
+36e.1 | o | EE | record cash earned in the regular carrying out of the registered activity under the accounting regulations, and pay it in to their account within 7 days at the latest | | deadline_days=7
+36f | c | Tax Administration (Porezna uprava) | controls the application of this law, in accordance with the regulations on the competences of the Finance Directorate of Brčko District BiH or of the Tax Administration
+36g.1 | x | enterprise (pravno lice – preduzeće) | act contrary to čl. 36a, 36b, 36c and 36e | | fine_min_km=500; fine_max_km=3000 | | =čl. 36a; čl. 36b; čl. 36c; čl. 36e
+36g.2 | x | RESP (of the enterprise) | commit an act of st. 1 | | fine_min_km=300; fine_max_km=1700
+36h | x | entrepreneur (preduzetnik) | act contrary to čl. 36a, 36b, 36c and 36e | | fine_min_km=100; fine_max_km=500 | | =čl. 36a; čl. 36b; čl. 36c; čl. 36e
+37 | o | Mayor (gradonačelnik) | prescribe the form and content of payment orders, the rules for transferring payment orders, clearing and settling interbank payment orders, the bank's duties, the procedures and rules for receiving payment orders and carrying out payment transactions, the elements of the agreement on a bank account and the information a bank must give clients
+38 | d | LAW | its provisions apply in case of a collision with the provisions of other laws governing this matter
+39 | d | LAW | enters into force on the eighth day after its publication in the Službeni glasnik Brčko Distrikta BiH | | deadline_days=8; deadline_from=publication in the Službeni glasnik Brčko Distrikta BiH
