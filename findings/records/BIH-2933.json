@@ -3,7 +3,7 @@
   "title": "Trophy cold weapon in Kanton Sarajevo: the owner must enclose a certificate that it was disabled, which no authorised workshop may give (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 34 st. 3, čl. 59 st. 1, čl. 5 st. 1 tač. a item 14)",
   "kind": "impossible_duty",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -59,5 +59,10 @@
     "duty_norm": 1,
     "situation": "A sabre kept as a family memory, never disabled and without any document, is acquired and must be reported within eight days.",
     "why_impossible": "The certificate that it was disabled can come only from an authorised workshop, which may take in only a weapon with a valid document (čl. 59 st. 1); the first document for this weapon is the certificate of report, issued after the report the other certificate must accompany."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2933",
+    "theorem": "BihLaw.Findings.Bih2933.not_impossible"
+  },
+  "rejected_reason": "Proved in Lean (MH-2046): BihLaw.Findings.Bih2933.not_impossible. The certificate of čl. 34 st. 3 proves that the weapon was disabled (čl. 59 st. 2: issued after the work is done). The definition of a trophy weapon (čl. 5 st. 1 tač. a item 14) asks for the disabling only of firearms and air weapons; a cold weapon is a trophy because it is kept as a memory. So for a sabre there is nothing the certificate could prove, and st. 3 asks for it where the law asks for the disabling; read so, every trophy can be reported as čl. 34 wants. The split is this law's own: the laws of Tuzlanski (čl. 3 st. 1 tač. m) and Unsko-sanski kanton (čl. 2 st. 1 tač. 14) want cold trophies disabled too. This is an inference from the definition; st. 3 itself makes no difference between kinds of trophies. By its letter it could not be met for a sabre without a document, which no workshop may take in (control: impossible_if_literal)."
 }

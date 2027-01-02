@@ -132,6 +132,12 @@ No words decide; the finding stays a `candidate`, also after a cross-check.
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, BIH-2783, proved once): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control.
 
+**A duty to hand a thing to an authority and a duty to apply for its registration** (weapons law of Kanton Sarajevo čl. 85, 86; MH-2046, BIH-2925, rejected) can both be kept unless 'predati' means giving it up for good. See how the act uses the word:
+where it means that, it may add 'na uništenje', 'bez prava na naknadu'. An inference: prove the giving up as a control.
+
+**A number in a definition of a document against another in the article that issues it** (the same law, čl. 5, 33; BIH-2932, proved once): first show that both mean one document, then prove as controls that nothing collides if the definition only
+describes, and that the article prevails if the definition limits every issue.
+
 ## A fixed ban against a treaty freedom with limits
 
 A law forbids something to a class of persons, or orders an authority to refuse it, with no exception and no weighing; a treaty gives everyone the freedom and allows only limits 'potrebna' or 'neophodan u demokratskom društvu'.

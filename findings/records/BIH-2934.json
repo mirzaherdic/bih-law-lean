@@ -3,7 +3,7 @@
   "title": "Are empty cases and bullets ammunition in Kanton Sarajevo? Named as ammunition (Zakon o nabavljanju, držanju i nošenju oružja i municije čl. 5 st. 1 tač. b item 1) and excluded as non-explosive components (čl. 5 st. 2 tač. i)",
   "kind": "definition_defect",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -47,5 +47,10 @@
     "failure": "unsatisfiable",
     "why": "A brass case is ammunition under st. 1 tač. b item 1, which names 'čahure', and is not under st. 2 tač. i, because it is a non-explosive component.",
     "reading": "St. 2 is taken as a second definition for the whole act ('u smislu ovog zakona') and not as an exception to st. 1, since st. 1 refers to the exceptions of st. 2 only for firearms (tač. a item 2)."
-  }
+  },
+  "lean": {
+    "module": "BihLaw.Findings.Bih2934",
+    "theorem": "BihLaw.Findings.Bih2934.exception_satisfiable"
+  },
+  "rejected_reason": "Proved in Lean (MH-2046): BihLaw.Findings.Bih2934.exception_satisfiable (and exception_determined). On the candidate's reading, st. 2 a second definition beside st. 1, no meaning of 'municija' satisfies both for an empty brass case (control: beside_unsatisfiable). But the law says what st. 2 is: st. 1 tač. a item 2 calls its items 'izuzeci' ('osim izuzetaka u stavu (2) ovog člana'), and st. 2 is one sentence with one list for weapons and ammunition, so it cannot be a list of exceptions for the first and a second definition for the second. It takes out things st. 1 itself calls 'oružje' or 'municija' ('dekorativno oružje', 'lažna municija'). With st. 2 as the exceptions the definitions fix one meaning: a whole round, a primer and powder are ammunition, an empty case and a bullet without explosive are not. An inference: tač. b does not repeat the reference to st. 2. What remains is a drafting slip: item 1 names 'čahure' with no effect for empty ones (case_word_idle). The same answer as for Bosansko-podrinjski kanton, where a heading says it."
 }

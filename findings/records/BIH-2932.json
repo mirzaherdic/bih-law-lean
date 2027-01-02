@@ -25,7 +25,25 @@
       "quote": "\"kolekcionarska dozvola\" je isprava za sakupljanje i držanje starog oružja koja se izdaje fizičkom, pravnom licu i obrtniku odnosno kolekcionaru koje posjeduje više od deset komada različitog registrovanog oružja"
     }
   ],
-  "explanation": "Who: the police department and a collector who owns exactly nine (or ten) registered old weapons and no others, and meets all other conditions. Čl. 33 st. 1 has the document issued from nine pieces; the definition says the collector's permit is issued to who has more than ten. The department either issues it or refuses. Doubts: (1) the definition may only describe the document and not set a condition; then čl. 33 alone decides and nothing collides (control); (2) čl. 33 st. 1 speaks of the 'odobrenje za sakupljanje starog oružja' and may mean by it the approval of čl. 9 st. 1 tač. f, with the permit of tač. h left to the definition; but st. 1, 2 and 3 treat collectors as well and give the number nine for them; (3) the definition counts all registered weapons, čl. 33 only old ones, so the witness owns no others. Neither rule is narrower.",
+  "explanation": "Who: the police department and a collector who owns exactly nine (or ten) registered old weapons and no others, and meets all other conditions. Čl. 33 st. 1 and 2 have the collector's document issued from nine pieces on; the definition says the collector's permit is issued to who has more than ten. The department either issues it or refuses. Formalized and proved once in MH-2046 (BihLaw.Findings.Bih2932.conflict, GenuineConflict); it rests on two determinations of the commission (open_terms). That both articles speak of one document follows from čl. 12 st. 8, 'kolekcionarsku dozvolu iz člana 33. ovog zakona'; čl. 9 st. 1 lists the approval to collect old weapons (tač. f) and the permit (tač. h) apart, and if čl. 33 gave a collector only the first, nothing would collide (no_collision_if_two_documents). Main objection: the definition may only describe the document and set no condition, as the one of the 'odobrenje za držanje oružja' does (item 2 names legal persons only, čl. 9 gives it to natural persons too); then čl. 33 alone decides (no_collision_if_description). Against it: this definition gives a number of its own. Second objection: the definition is taken as a rule for applicants with ten pieces or fewer, so the conditions cross; compared as a limit on every issue of the permit, čl. 33 is the narrower rule and prevails (settled_if_general_limit). No words of the act decide either. The definition counts all registered weapons, čl. 33 only old ones, so the witness owns no others. The laws of Tuzlanski and Unsko-sanski kanton have more than ten in their article on the permit too (čl. 31 st. 2 of each), which suggests that the number nine was changed in one place only.",
   "found_in": "MH-1673",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2932",
+    "theorem": "BihLaw.Findings.Bih2932.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "raspolaže prostornim i tehničkim uslovima za smještaj i čuvanje, kojima se obezbjeđuje da staro oružje ne dođe u posjed neovlaštenih lica",
+      "article": "čl. 33 st. 1",
+      "decided_by": "the commission of the police department (čl. 33 st. 4, čl. 11 st. 10)",
+      "why": "the law sets no measure for the space"
+    },
+    {
+      "term": "da ne postoje druge okolnosti koje ukazuju da bi oružje moglo biti zloupotrijebljeno",
+      "article": "čl. 11 st. 4 tač. f",
+      "decided_by": "the commission of the police department (čl. 33 st. 4, čl. 11 st. 10)",
+      "why": "the list of circumstances is open ('kao i druge okolnosti')"
+    }
+  ]
 }

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2046 · Weapons law of Kanton Sarajevo within itself: BIH-2932 (collector's permit from nine pieces or from more than ten) proved once; BIH-2925 (hand in or register), 2933 (trophy sabre) and 2934 (empty cases) rejected with theorems and the readings not taken as controls; method notes added
 - 2027-01-02 · MH-2038 · Weapons law of Županija Posavska within itself: BIH-2881 (one weapon in two categories), 2882, 2883, 2884 (two fine ranges) and 2890 (lending a sports pistol) proved once, with the readings that would settle them as controls.
 - 2027-01-02 · MH-2014 · State animal welfare law against FBiH veterinary and hunting laws: BIH-2857 (circuses), 2858 (slaughter without examination), 2861 (raising game) proved once; BIH-2860 (dogs in a hunting ground) and 2862 (falconry, hunting dogs) rejected with theorems
 - 2027-01-02 · MH-2044 · BIH-2919 rejected (Kanton Sarajevo weapons law vs FBiH Zakon o lovstvu čl. 54: a limit on the means of hunting, no right to hold a weapon), with both readings of 'do 60 cm' and the free-permission reading proved as controls; rule added to docs/method/conflicts.md. BIH-2927 and BIH-2928 were decided in MH-2684.

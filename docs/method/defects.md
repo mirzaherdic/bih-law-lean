@@ -69,6 +69,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.
+  - **A certificate of a fact the definition asks for only in some kinds of a thing** ('potvrda o onesposobljenosti' for a trophy sabre, weapons law of Kanton Sarajevo čl. 34 st. 3; MH-2046, BIH-2933, rejected) is owed for those
+    kinds. An inference: prove the letter of the duty as a control.
   - **A last hour for a ban that a late report itself brings about** ('mora se donijeti najkasnije 24 sata prije', RS law on public assembly čl. 13; MH-2658, MH-2729, BIH-3801, proved twice): a duty that remains, or the limit of the
     power, after which nothing is asked. Prove both; without words that decide, the finding stays a `candidate`. A deadline for deciding an appeal the act orders to be decided is another matter (BIH-3344).
   - **A duty to send something to a recipient described by a relation** (the court 'na čijem području zavještalac ima prebivalište', the institution that holds the information) is owed where there is such a recipient: no impossible duty
@@ -105,6 +107,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
   - **'… organizirana u skladu s ovim zakonom' in a glossary, beside a full definition in another article** ('javna priredba', three cantons; MH-2852, BIH-3346 to 3348, rejected): first look whether the law uses the term for
     what breaks its rules (a ban, a fine for holding it without a notice) and adds the compliance where it means it ('koja se održava u skladu s odredbama ovog Zakona'). Then the words name what the law governs and set no condition
     (BIH-0419 read 'u skladu sa odredbama ovog Zakona' so too). An inference: prove the condition as a control.
+  - **'U smislu ovog zakona ne smatra se …' after a list of definitions** (MH-2046, BIH-2934, rejected): first look whether the act calls that paragraph 'izuzeci', also in a definition of another term. Then it is an exception and the
+    definitions have a meaning. An inference: prove the two paragraphs side by side as a control.
   - `BihLaw/DefinitionsDemo.lean` proves fixture BIH-9004 (household and family member, indeterminate), two
     definitions of one term in one scope (unsatisfiable), the MH-349 circle through a negation on the reading that
     makes it a paradox, and the supervision circle with its least meaning; the repaired sets and the other reading
