@@ -124,3 +124,5 @@ are enough under ECHR 6 and 8. Both need case law that is not in `corpus/`. The 
 
 BIH-4243, 4244 and 4246 proved once, each doubt a control. BIH-4245 rejected: the Minister heads the Ministry and makes its rulings (FBiH law on administration 35/05 čl. 56, 70), so one ruling honours both;
 an inference. The same wording in another prison's house rules is no candidate.
+
+Cross-check (MH-3946): BIH-4237 and 4238 certified. BIH-4239 and 4241 proved twice and left candidates: whether L 41 st. 2 protects the beard or only the means to care for it, and whether the items of S 95 are compared whole, no words decide.
