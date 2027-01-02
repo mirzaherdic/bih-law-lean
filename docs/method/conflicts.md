@@ -255,7 +255,16 @@ Decided in MH-2640 on the RS Zakon o parničnom postupku:
 
 'Osobi … ne isplaćuju se novčana primanja' while proceedings for a war crime last, against half of the benefits paid to the family during custody (FBiH law on civilian victims of war čl. 13 st. 4, 14 st. 2; MH-3068, BIH-2596, rejected): two recipients, so one
 payment honours both. An inference: prove the full stop, whoever receives, as a control. Decided alike for West Herzegovina Canton (MH-3789, BIH-4465). The same pair stands in
-BIH-2584 and 4360: read there whether the words name the recipient.
+BIH-2584 (13/25 čl. 22 st. 4, 23 st. 2; MH-3067, rejected alike) and in BIH-4360: read there whether the words name the recipient.
+
+## The FBiH law on persons with disabilities beside itself and older laws
+
+13/25 with 36/26. Decided in MH-3067 (BIH-2585, 2586, 2589, rejected). All are inferences: say so, and prove the other reading as a control.
+
+- **How the act has a condition proved shows what the condition covers**: a bar on whoever is placed in an 'ustanova zatvorskog tipa', proved by a 'kopija presude' (čl. 20 st. 2, 31 st. 4 g), does not reach custody.
+- **An exclusion under the heading 'Uslovi za ostvarivanjem prava'** whose absence the applicant must prove is a condition of the right. A choice another law gives to whoever 'ispunjava uvjete' of both laws does not reach it.
+- **'Prava iz ovog člana' where one paragraph only keeps a right given elsewhere** (36/99 čl. 26 st. 2, 4): read the law as it stood when the words were written, with articles ended since (`scripts/corpus/amendments/`). If another
+  article then had its own rule for that right, the words mean the right the article itself gives.
 
 ## Two waiting times, a residual word, and an implied limit
 

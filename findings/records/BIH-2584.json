@@ -3,7 +3,7 @@
   "title": "Benefits of a beneficiary detained on a charge of a crime of čl. 22: nothing is paid until the proceedings end (FBiH law 13/25 čl. 22 st. 4) vs half is paid to the family during detention (čl. 23 st. 2)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the centre for social work and the Ministry paying the benefits of a person who maintains a family, is charged with a war crime (a crime of čl. 22 st. 1) and is in detention. Čl. 22 st. 4: no money benefits are paid until the proceedings end. Čl. 23 st. 2: half of the benefits is paid to the family members the beneficiary maintains while detention lasts, for a charge of any crime. The rules on what is given back confirm two regimes: after an acquittal čl. 22 st. 5 pays the person all that was withheld, čl. 23 st. 2 only the 'withheld half'. Priority: one law, one date; neither rule is the special one: čl. 22 st. 4 also covers accused persons at liberty, čl. 23 st. 2 also detention for other crimes. 36/26 limited čl. 23 st. 1 to the crimes of čl. 22 but left st. 2 as it was. Main doubt: čl. 22 st. 4 says 'licu … ne isplaćuju se', and čl. 23 st. 2 pays the family; read so narrowly, both can be honoured by paying the family half. Against it: the benefits are one sum, čl. 22 st. 5 speaks of all of it as withheld from the person. Comparison: the veterans' law (33/04 čl. 37 st. 2) pays the half precisely where the charge is for the excluded crimes and has no full stop beside it. The same two provisions stand in the law on civilian victims of war (60/23 čl. 13 st. 4 and čl. 14 st. 2); not recorded apart. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
   "found_in": "MH-1559",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision: one payment honours both articles (theorem BihLaw.Findings.Bih2584.not_genuine, proved in MH-3067), as in the twins BIH-2596 and BIH-4465. Čl. 22 st. 4 stops payment to the person ('Licu … ne isplaćuju se novčana primanja'); čl. 23 st. 2 orders half paid to the members of the family the person maintains. Half to the family and nothing to the person meets both. This is an inference from the words, not a clause. For it: čl. 23 st. 2 covers custody whatever the charge, also after 36/26 limited st. 1 of the same article; 'zadržana' primanja (čl. 22 st. 5) are what was withheld, which beside čl. 23 st. 2 is the other half, so nothing is paid twice on an acquittal (nothing_paid_twice); and the FBiH veterans' law (33/04) čl. 37 st. 2 pays half to the family in custody precisely where the charge is for the crimes that exclude the right. That the family of an accused at liberty gets nothing is a difference, not a contradiction. The reading not taken, a stop of the benefits whoever receives them, is the control conflict_if_full_stop."
 }

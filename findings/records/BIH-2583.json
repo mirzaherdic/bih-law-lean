@@ -3,7 +3,7 @@
   "title": "Disability benefits of a person serving a sentence for a crime of čl. 22: withheld 'while serving' from the 'beneficiary' (FBiH law 13/25 čl. 23 st. 1 after 36/26), but whoever is convicted of such a crime is no longer a beneficiary (čl. 22 st. 1 to 3)",
   "kind": "dead_rule",
   "scope": "amendment",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -50,5 +50,6 @@
   },
   "explanation": "Who: a person with disability convicted by a final judgment of a crime of čl. 22 (attack on the constitutional order, crimes against humanity, war crimes) and sentenced to six months or more. Čl. 22 takes the right away for good: such a person cannot have the rights of the law (st. 1), loses the right recognised before (st. 2), and the right ends with the day the judgment becomes final (st. 3). Čl. 23 st. 1 withholds the rights of a 'korisnik prava' with the same conviction, only while the sentence is served. From the day of the final judgment there is no such beneficiary, so the rule has no case. Before 36/26 (in force 23. 5. 2026) čl. 23 st. 1 spoke of a sentence for any crime and had its own field; 36/26 čl. 7 limited it to 'djela iz člana 22.' and emptied it. Side effect: prisoners for other crimes now keep the benefits. Main doubt for the certify session: 'korisnik prava' may mean whoever was a beneficiary. Then the rule has cases, but says the same as čl. 22 for the time in prison, and read a contrario (the rights come back after prison) it clashes with čl. 22 st. 2; recorded once, as the dead rule. Second doubt: a right recognised by mistake after the final judgment, until the decision is set aside; čl. 22 st. 1 says such a person cannot have it. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
   "found_in": "MH-1559",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Not a dead rule (theorem BihLaw.Findings.Bih2583.not_dead, proved in MH-3067). 'Korisnik prava' in čl. 23 st. 1 is read as the person whose right was recognised by a decision, not as one to whom it still belongs. This is an inference from the words, not a clause. For it: the rule itself says that the rights do not belong to this 'korisnik' ('ne pripadaju ta prava'); čl. 22 st. 5 and 23 st. 2 call 'korisnik' a person who is paid nothing or whose half is withheld; and the end of the right is established by a decision of its own (čl. 22 st. 3), so a person can be in prison with the old decision still standing. The rule then only repeats for the time in prison what čl. 22 already says (same_result): superfluous since 36/26 čl. 7, which is no defect kind. The reading not taken, a person to whom the right still belongs, is the control dead_if_right_still_held. If the rule were read to imply that the rights return after prison, that narrower rule would prevail over čl. 22 st. 2 within the act (settled_if_return_implied); the text does not say so."
 }

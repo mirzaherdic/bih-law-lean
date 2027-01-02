@@ -141468,7 +141468,7 @@
     "title": "Disability benefits of a person serving a sentence for a crime of čl. 22: withheld 'while serving' from the 'beneficiary' (FBiH law 13/25 čl. 23 st. 1 after 36/26), but whoever is convicted of such a crime is no longer a beneficiary (čl. 22 st. 1 to 3)",
     "kind": "dead_rule",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -141515,14 +141515,15 @@
     },
     "explanation": "Who: a person with disability convicted by a final judgment of a crime of čl. 22 (attack on the constitutional order, crimes against humanity, war crimes) and sentenced to six months or more. Čl. 22 takes the right away for good: such a person cannot have the rights of the law (st. 1), loses the right recognised before (st. 2), and the right ends with the day the judgment becomes final (st. 3). Čl. 23 st. 1 withholds the rights of a 'korisnik prava' with the same conviction, only while the sentence is served. From the day of the final judgment there is no such beneficiary, so the rule has no case. Before 36/26 (in force 23. 5. 2026) čl. 23 st. 1 spoke of a sentence for any crime and had its own field; 36/26 čl. 7 limited it to 'djela iz člana 22.' and emptied it. Side effect: prisoners for other crimes now keep the benefits. Main doubt for the certify session: 'korisnik prava' may mean whoever was a beneficiary. Then the rule has cases, but says the same as čl. 22 for the time in prison, and read a contrario (the rights come back after prison) it clashes with čl. 22 st. 2; recorded once, as the dead rule. Second doubt: a right recognised by mistake after the final judgment, until the decision is set aside; čl. 22 st. 1 says such a person cannot have it. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "Not a dead rule (theorem BihLaw.Findings.Bih2583.not_dead, proved in MH-3067). 'Korisnik prava' in čl. 23 st. 1 is read as the person whose right was recognised by a decision, not as one to whom it still belongs. This is an inference from the words, not a clause. For it: the rule itself says that the rights do not belong to this 'korisnik' ('ne pripadaju ta prava'); čl. 22 st. 5 and 23 st. 2 call 'korisnik' a person who is paid nothing or whose half is withheld; and the end of the right is established by a decision of its own (čl. 22 st. 3), so a person can be in prison with the old decision still standing. The rule then only repeats for the time in prison what čl. 22 already says (same_result): superfluous since 36/26 čl. 7, which is no defect kind. The reading not taken, a person to whom the right still belongs, is the control dead_if_right_still_held. If the rule were read to imply that the rights return after prison, that narrower rule would prevail over čl. 22 st. 2 within the act (settled_if_return_implied); the text does not say so."
   },
   {
     "id": "BIH-2584",
     "title": "Benefits of a beneficiary detained on a charge of a crime of čl. 22: nothing is paid until the proceedings end (FBiH law 13/25 čl. 22 st. 4) vs half is paid to the family during detention (čl. 23 st. 2)",
     "kind": "duty_conflict",
     "scope": "intra_act",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -141564,14 +141565,15 @@
     ],
     "explanation": "Who: the centre for social work and the Ministry paying the benefits of a person who maintains a family, is charged with a war crime (a crime of čl. 22 st. 1) and is in detention. Čl. 22 st. 4: no money benefits are paid until the proceedings end. Čl. 23 st. 2: half of the benefits is paid to the family members the beneficiary maintains while detention lasts, for a charge of any crime. The rules on what is given back confirm two regimes: after an acquittal čl. 22 st. 5 pays the person all that was withheld, čl. 23 st. 2 only the 'withheld half'. Priority: one law, one date; neither rule is the special one: čl. 22 st. 4 also covers accused persons at liberty, čl. 23 st. 2 also detention for other crimes. 36/26 limited čl. 23 st. 1 to the crimes of čl. 22 but left st. 2 as it was. Main doubt: čl. 22 st. 4 says 'licu … ne isplaćuju se', and čl. 23 st. 2 pays the family; read so narrowly, both can be honoured by paying the family half. Against it: the benefits are one sum, čl. 22 st. 5 speaks of all of it as withheld from the person. Comparison: the veterans' law (33/04 čl. 37 st. 2) pays the half precisely where the charge is for the excluded crimes and has no full stop beside it. The same two provisions stand in the law on civilian victims of war (60/23 čl. 13 st. 4 and čl. 14 st. 2); not recorded apart. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision: one payment honours both articles (theorem BihLaw.Findings.Bih2584.not_genuine, proved in MH-3067), as in the twins BIH-2596 and BIH-4465. Čl. 22 st. 4 stops payment to the person ('Licu … ne isplaćuju se novčana primanja'); čl. 23 st. 2 orders half paid to the members of the family the person maintains. Half to the family and nothing to the person meets both. This is an inference from the words, not a clause. For it: čl. 23 st. 2 covers custody whatever the charge, also after 36/26 limited st. 1 of the same article; 'zadržana' primanja (čl. 22 st. 5) are what was withheld, which beside čl. 23 st. 2 is the other half, so nothing is paid twice on an acquittal (nothing_paid_twice); and the FBiH veterans' law (33/04) čl. 37 st. 2 pays half to the family in custody precisely where the charge is for the crimes that exclude the right. That the family of an accused at liberty gets nothing is a difference, not a contradiction. The reading not taken, a stop of the benefits whoever receives them, is the control conflict_if_full_stop."
   },
   {
     "id": "BIH-2585",
     "title": "Money for the care allowance of a person with disability who had it before 65 and is now older: from the cantonal budget (FBiH law on the basics of social protection 36/99 čl. 26 st. 4, with st. 2) vs wholly from the federal budget (FBiH law 13/25 čl. 43 st. 2)",
     "kind": "duty_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -141613,14 +141615,15 @@
     ],
     "explanation": "Who: the budgets that must hold the money for a person with 100 % damage who was given the care allowance (dodatak za njegu i pomoć od drugog lica) at 50 under 36/99 and is 70 today. 36/99 čl. 26 st. 2 keeps that right after 65, and st. 4 puts the money for 'the rights of this article' in the budget of the canton. 13/25 took over the existing beneficiaries (čl. 50 st. 1) and secures the money for their rights 'u potpunosti' in the federal budget (čl. 43 st. 2). Čl. 53 of 13/25 ended čl. 18a to 18p of 36/99 but not čl. 26. Priority: 13/25 is later; čl. 26 is the closer rule on persons over 65 who had the right before, while čl. 43 st. 2 covers every beneficiary with disability: an earlier special against a later general rule. Doubts: (1) st. 4 may mean only the allowance of the old and infirm of st. 1, which the canton regulates (st. 3 names st. 1 alone, st. 4 does not); (2) čl. 26 st. 2 rests on a right 'prema ovom Zakonu' whose provisions no longer apply, so the right may live only in 13/25 and st. 4 with st. 2 may have no object; (3) čl. 50 st. 1 with čl. 43 may be read as a closed later regulation of all existing beneficiaries, which would settle the pair by lex posterior. In practice the federal ministry pays (čl. 43 st. 1); a canton is not asked to. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision: the two rules on money speak of two benefits (theorem BihLaw.Findings.Bih2585.not_genuine, proved in MH-3067). 'Prava iz ovog člana' in 36/99 čl. 26 st. 4 is read as the right that article itself gives, the 'novčana naknada' of the old and infirm in st. 1; st. 2 gives no right but says that the 'dodatak' of persons with disabilities, given elsewhere in the law, is not lost at 65. This is an inference, not a clause (st. 3 names st. 1, st. 4 does not). For it: 14/09 čl. 16 wrote čl. 26 into a law whose čl. 18n st. 1 put the money for this very 'dodatak' (čl. 18a st. 1 tač. 2) in the budget of the Federation, and left čl. 18n as it was; st. 2 sends the person back to 'ovaj Zakon', of which čl. 18n was part; the benefits have two names. 13/25 čl. 53 ended čl. 18a to 18p and its čl. 43 st. 2 took the place of čl. 18n. If st. 4 did cover st. 2, compared whole it would cross with čl. 43 st. 2 and the later law would prevail (settled_if_whole_article). Only if compared for the persons of st. 2 alone would it be special and earlier and the conflict genuine (control conflict_if_st2_alone)."
   },
   {
     "id": "BIH-2586",
     "title": "Care allowance of a beneficiary in detention at the canton's cost: no right in a prison-type institution paid wholly by the canton (FBiH law 13/25 čl. 20 st. 2) vs half of the benefits goes to the family during detention (čl. 23 st. 2)",
     "kind": "duty_conflict",
     "scope": "amendment",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -141653,7 +141656,8 @@
     ],
     "explanation": "Who: the bodies paying the benefits of a person with disability who has the care allowance, maintains a family and is held in detention in a department of a prison, for a crime outside čl. 22. The law on the execution of criminal sanctions puts the costs of detention on the canton (čl. 236 st. 2 and 3, until cantonal rules on detention). So čl. 20 st. 2 gives no right to the care allowance: nothing of it is due. Čl. 23 st. 2 orders half of the benefits for recognised rights, the care allowance among them, to be paid to the family, and keeps the other half for the beneficiary after an acquittal. The other benefits (lična invalidnina, ortopedski dodatak) are not touched by čl. 20 st. 2. Priority: one law; čl. 20 st. 2 is special for the kind of benefit, čl. 23 st. 2 for the time of detention and the family. The bar has other cases (prison for a misdemeanour, homes); a convict's prison is paid by the federal budget (čl. 6 and 156 of the same law), so there it does not apply. Doubts: (1) 'ne može ostvariti' may bar only a new claim; but the heading of čl. 20 speaks of 'isključenje od korištenja'; (2) detention may not be 'smještaj' in an institution: čl. 31 st. 4 g) proves it by a copy of a judgment, which a detained person has not; (3) čl. 23 st. 2 may be meant as the whole rule for detention; (4) detention ordered by the Court of BiH follows state law. The words on a prison-type institution are from 36/26 čl. 5 (in force 23. 5. 2026), which did not touch čl. 23 st. 2; before, st. 2 named only homes and nothing collided. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision: nobody falls under both rules (theorem BihLaw.Findings.Bih2586.not_genuine, proved in MH-3067). 'Smješteno u … javnu ustanovu zatvorskog tipa' in čl. 20 st. 2 is read as placed there by a judgment; custody has its own rule in čl. 23 st. 2. This is an inference, not a clause. For it: čl. 31 st. 4 g), written by 36/26 together with the bar, proves the placement by a 'kopija presude iz koje je vidljivo da je lice smješteno u ustanovu zatvorskog tipa', which a person in custody under a court's ruling does not have; the law says 'pritvor' where it means custody; and the bar keeps cases in prison, a sentence for a misdemeanour, which the canton pays (law on the execution of criminal sanctions čl. 236 st. 1 and 3; bar_keeps_prison_case). If custody did count, nothing would collide either as long as the half is taken of the benefits still due (not_genuine_if_half_of_what_is_due). Only if custody counts and the half is taken of every benefit once recognised would the conflict be genuine (control conflict_if_custody_is_placement)."
   },
   {
     "id": "BIH-2587",
@@ -141843,7 +141847,7 @@
     "title": "War veteran with disability who qualifies for the care allowance under two laws: may choose either (FBiH law on the rights of veterans 33/04 čl. 33 st. 2) vs cannot have the allowance for persons with disabilities if the veterans' one is open to them (FBiH law 13/25 čl. 19 st. 2)",
     "kind": "permission_conflict",
     "scope": "law_vs_law",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "low",
     "norms": [
       {
@@ -141867,7 +141871,8 @@
     ],
     "explanation": "Who: a war-disabled veteran of group I who has a right to the care allowance under the veterans' law, and who also has 100 % damage by the Institute's assessment and needs constant care. The veterans' law lets such a person choose to use the allowance under that law or under another regulation. 13/25 excludes whoever has or can have the allowance under the veterans' rules: the choice of 13/25 is refused. Priority: same order and rank; the veterans' law is earlier and about disabled veterans only, 13/25 is later and bars veterans, their families and civilian victims alike: earlier special against later general rule. Doubts: (1) čl. 33 st. 2 gives the choice to those who 'ispunjavaju uvjete' of the other regulation; if not having the veterans' allowance is one of the conditions of 13/25, the veteran never meets them and nothing collides; the certify session should prove both readings; (2) čl. 19 st. 2 may be read as the later and closer rule on its own allowance. Effect: small. The veterans' allowance is higher (100 to 200 % of the full base, 13/25: 50 or 100 % of half of it), so the choice matters mainly for whoever wants to stay with one decision. Čl. 33 st. 1 of the veterans' law (choice for the lična invalidnina) needs a right acquired under the other law, which 13/25 čl. 18 st. 3 prevents: no clash there. Outside the acts the issue names, found while reading čl. 19 st. 2. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
     "found_in": "MH-1559",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "rejected_reason": "No collision: the choice does not reach this allowance (theorem BihLaw.Findings.Bih2589.not_genuine, proved in MH-3067). The veterans' law čl. 33 st. 2 gives the choice to those who also 'ispunjavaju uvjete' of the other law. Not having the allowance open under the veterans' rules is read as one of the conditions of 13/25, so a veteran who has it never meets them. This is an inference, not a clause. For it: čl. 19 of 13/25, st. 2 included, has the heading 'Uslovi za ostvarivanjem prava na dodatak za njegu i pomoć od drugog lica'; čl. 31 st. 4 c) asks for proof, before the request is decided, that the right is not and cannot be had under the veterans' rules, like the proof of citizenship; and čl. 33 st. 2 leaves the conditions of the other law to that law. It keeps its meaning for other laws without such a condition. The reading not taken, an exclusion that stands beside the conditions, would be an earlier special choice against a later general ban and a genuine conflict (control conflict_if_exclusion_is_no_condition)."
   },
   {
     "id": "BIH-2590",

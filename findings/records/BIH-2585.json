@@ -3,7 +3,7 @@
   "title": "Money for the care allowance of a person with disability who had it before 65 and is now older: from the cantonal budget (FBiH law on the basics of social protection 36/99 čl. 26 st. 4, with st. 2) vs wholly from the federal budget (FBiH law 13/25 čl. 43 st. 2)",
   "kind": "duty_conflict",
   "scope": "law_vs_law",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Who: the budgets that must hold the money for a person with 100 % damage who was given the care allowance (dodatak za njegu i pomoć od drugog lica) at 50 under 36/99 and is 70 today. 36/99 čl. 26 st. 2 keeps that right after 65, and st. 4 puts the money for 'the rights of this article' in the budget of the canton. 13/25 took over the existing beneficiaries (čl. 50 st. 1) and secures the money for their rights 'u potpunosti' in the federal budget (čl. 43 st. 2). Čl. 53 of 13/25 ended čl. 18a to 18p of 36/99 but not čl. 26. Priority: 13/25 is later; čl. 26 is the closer rule on persons over 65 who had the right before, while čl. 43 st. 2 covers every beneficiary with disability: an earlier special against a later general rule. Doubts: (1) st. 4 may mean only the allowance of the old and infirm of st. 1, which the canton regulates (st. 3 names st. 1 alone, st. 4 does not); (2) čl. 26 st. 2 rests on a right 'prema ovom Zakonu' whose provisions no longer apply, so the right may live only in 13/25 and st. 4 with st. 2 may have no object; (3) čl. 50 st. 1 with čl. 43 may be read as a closed later regulation of all existing beneficiaries, which would settle the pair by lex posterior. In practice the federal ministry pays (čl. 43 st. 1); a canton is not asked to. Lead of MH-1547. Text: 13/25 from its gazette pages; 36/26 from the Parliament's text as adopted, its gazette page was not read; the amendments were applied by the project.",
   "found_in": "MH-1559",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "No collision: the two rules on money speak of two benefits (theorem BihLaw.Findings.Bih2585.not_genuine, proved in MH-3067). 'Prava iz ovog člana' in 36/99 čl. 26 st. 4 is read as the right that article itself gives, the 'novčana naknada' of the old and infirm in st. 1; st. 2 gives no right but says that the 'dodatak' of persons with disabilities, given elsewhere in the law, is not lost at 65. This is an inference, not a clause (st. 3 names st. 1, st. 4 does not). For it: 14/09 čl. 16 wrote čl. 26 into a law whose čl. 18n st. 1 put the money for this very 'dodatak' (čl. 18a st. 1 tač. 2) in the budget of the Federation, and left čl. 18n as it was; st. 2 sends the person back to 'ovaj Zakon', of which čl. 18n was part; the benefits have two names. 13/25 čl. 53 ended čl. 18a to 18p and its čl. 43 st. 2 took the place of čl. 18n. If st. 4 did cover st. 2, compared whole it would cross with čl. 43 st. 2 and the later law would prevail (settled_if_whole_article). Only if compared for the persons of st. 2 alone would it be special and earlier and the conflict genuine (control conflict_if_st2_alone)."
 }

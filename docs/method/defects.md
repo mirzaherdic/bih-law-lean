@@ -70,6 +70,8 @@ How they are recorded (`scripts/check_findings.py` enforces it):
     MH-1988, BIH-2788, rejected). An inference where no transitional rule speaks: prove the rule with new documents only as a control.
   - **A rule that takes over another article's conditions and adds its own** ('ispunjava uvjete propisane članom 6. …, a koji je zaključio ugovor o radu'; MH-2677, BIH-2749, 2750; MH-2047, BIH-2930; rejected): a general condition taken
     over ('da nije u radnom odnosu') is read beside the special one of the same sentence, as meant for other cases, where the act elsewhere assumes the special one is met. An inference: say so, and prove the literal reading as a control.
+  - **'Korisnik prava' in a rule on someone who has lost the right** (13/25 čl. 22, 23 st. 1; MH-3067, BIH-2583, rejected): whoever was given the right by a decision, where the rule itself says that the right does not belong to this
+    person. Then it is superfluous, not dead. An inference: prove the holder of a right still valid as a control.
   - **A certificate 'o izmirenim obavezama'** is no impossible duty for a debtor that owes: read first who issues it and from what. Where the law has it issued on request from the official record, with no
     condition that nothing is owed, it can always be filed. An inference: prove the strict reading as a control (MH-2447, BIH-3699; MH-2461, BIH-3711, both rejected).
     Where the one who must file it is not the debtor, also read whether the authority gives it the data.
