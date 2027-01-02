@@ -18,6 +18,8 @@ Read on 2026-12-26, all of `corpus/`:
 | BIH-3107 | PO čl. 10 st. 1 vs čl. 23 st. 1 (written checks) | As BIH-3098, the same rule for secondary schools |
 | BIH-3108 | Gap: PO čl. 23 st. 3 (numbers for 35, 70, 105 and more than 105 lessons) | As BIH-3101 |
 
+Decided in MH-3031: BIH-3102, 3103 and 3104 proved once; BIH-3105 and 3106 rejected, each with a theorem (reasons in the records).
+
 ## Read and dropped: rulebook against the laws
 
 | Pair | Why |

@@ -3,7 +3,7 @@
   "title": "A parent's objection to the conduct grade in primary school in Srednjobosanski kanton: a further objection to the Ministry if the teachers' council rejects it (Zakon o osnovnoj školi čl. 47 st. 5) vs the decision of the teachers' council is final (rulebook on the assessment of primary school pupils 5/10, 7/16, 7/20, čl. 11 st. 6)",
   "kind": "permission_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "low",
   "norms": [
     {
@@ -45,5 +45,6 @@
   ],
   "explanation": "Found in MH-2144 (documentation/leads/mh-2144-sbk-primary-pupil-assessment.md). Concerned: the parent or pupil whose objection to the conduct grade the teachers' council has rejected. The law gives an objection to 'utvrđenu ocjenu' at the end of the second half-year (čl. 47 st. 1) and, if the council rejects it, a further one to the Ministry (st. 5, from 17/04). It uses the same verb for conduct: 'Ocjenu vladanja … utvrđuje' (čl. 49 st. 3). The rulebook calls the council's decision on the conduct grade final. Witness: a conduct grade at the end of the school year, a parent's objection in time, rejected by the council. Priority: the law is above the rulebook; that does not settle a subordinate illegality. Doubts: (1) the main one: čl. 47 may cover only grades in subjects. St. 4 has a commission check the pupil's knowledge and st. 6 the exclusion of the subject teacher, čl. 49 on conduct stands after it, and disciplinary measures have their own appeal (čl. 55 st. 4). Then nothing collides. (2) 'Konačna' may mean final in the school only. Text: the rulebook in the Croatian edition of the Ministry's copy of 5/10 (no gazette page of 5/10 could be read), with 7/16 and 7/20 applied from the gazette by the project; the law in the Bosnian edition of 11/01 with 17/04 applied by the project, not an official consolidated text. Čl. 6–12 and 92–99 of the law are missing from the source, so a rule there is not excluded.",
   "found_in": "MH-2144",
-  "found_at": "2026-12-26"
+  "found_at": "2026-12-26",
+  "rejected_reason": "Decided in MH-3031 (BihLaw.Findings.Bih3105.not_genuine : ¬ GenuineConflict). Čl. 47 of the law is about grades in subjects and the general success drawn from them, so no objection falls under both norms (no_common_situation). Every objection the council accepts goes to a commission that checks the pupil's knowledge (st. 4: 'osnovat će komisiju koja će provjeriti znanje učenika'), and the subject teacher may be excluded from it (st. 6); for a conduct grade an accepted objection would lead nowhere. The time limit runs from the telling of the pupil's success (st. 2), which čl. 44 st. 2 and 45 st. 1 draw from the grades in subjects. Conduct comes afterwards in čl. 49 ('ocjenjuje se i vladanje'), with its own grades and graders and no remedy. This is an inference from the article's structure, not a clause. The literal reading, on which 'utvrđenu ocjenu' takes in the conduct grade (čl. 49 st. 3 also says 'utvrđuje'), is proved as a control (conflict_if_conduct_covered): there the conflict would be genuine. BIH-3104 differs: a descriptive grade is given for a subject and covers achievements."
 }
