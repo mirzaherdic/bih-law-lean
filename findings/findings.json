@@ -165333,7 +165333,7 @@
     "title": "Identity card for a foreigner under 18 with permanent residence: issued to every such foreigner (state Zakon o strancima čl. 94 st. 1) vs issued to a foreigner who has turned 18 (rulebook čl. 89 st. 3)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -165366,7 +165366,12 @@
     ],
     "explanation": "A sixteen-year-old is given permanent residence and applies for the identity card within eight days of the personal number. The law has the card issued to a foreigner with permanent residence and obliges the foreigner to apply, with no age; the rulebook has it issued to one who has turned 18. Doubt: the conflict rests on reading čl. 89 st. 3 a contrario, as naming who gets the card; read as fixing only how long an adult's card is valid, it says nothing about minors and nothing collides. No other provision of the rulebook deals with the card of a minor (čl. 85 to 91), and čl. 87 st. 3 repeats the duty to apply without an age.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3064",
+      "theorem": "BihLaw.Findings.Bih3064.not_genuine"
+    },
+    "rejected_reason": "Decided in MH-2122 (BihLaw.Findings.Bih3064.not_genuine : ¬ GenuineConflict). The doubt holds: čl. 89 st. 3 of the rulebook orders a card for a foreigner who has turned 18 and fixes its validity at five years; it has no 'samo' and no ban, so it says nothing on a foreigner under 18 (silent_on_minors), and issuing the card for five years honours both texts in every case (no_collision). A ban could come only a contrario, and the rulebook read whole speaks against it: čl. 87 st. 3 obliges every foreigner with a personal number to apply, čl. 88 st. 3 and čl. 89 st. 2 (documents, confirmation of receipt and collection) have no age, and no article says that a minor's application is refused. The state law on the identity card of citizens words its rule on validity in the same way (čl. 17 st. 1) and says in other articles who has a card (čl. 3, 8). This is an inference and no clause. For the other reading: the law gives five years to everybody (čl. 94 st. 3), so the words on the age add little if they exclude nobody; on that reading the conflict is genuine (conflict_a_contrario, a control)."
   },
   {
     "id": "BIH-3065",
@@ -165413,9 +165418,13 @@
         "quote": "Ako se zahtjev za vizu podnosi na granici, stranac ne mora imati putničko zdravstveno osiguranje ako takvo osiguranje nije moguće pribaviti na tom graničnom prelazu ili iz humanitarnih razloga."
       }
     ],
-    "explanation": "A technician must enter at once for an unforeseeable professional reason, applies for a visa at the border and has no travel health insurance, which is not sold at that crossing. The law requires proof of the insurance for a Visa C, exempts only holders of diplomatic passports and professional groups that already have it, and orders refusal when the conditions of čl. 31 are not met; the rulebook does not require it. Where the reason is humanitarian, in the interest of BiH or an international obligation, the law itself allows a visa (čl. 37 st. 3), so the witness has none of these. Doubts: čl. 34 st. 7 lists the conditions of a visa at the border and does not name the insurance; if that list is complete, čl. 31 does not apply there and nothing collides (čl. 34 st. 6 departs only from st. 1 and 2 of its own article); the Ministry regulates the issue of visas at the border (čl. 40 st. 6), which does not say that it may lift a condition of the law The law's own rule on the visa at the border (čl. 34 st. 6) opens it for professional reasons 'Izuzetno od st. (1) i (2) ovog člana', which departs from who issues the visa, not from čl. 31.",
+    "explanation": "Who: foreigners who apply for a short-stay visa (Viza C) at the border. Witness: a technician called to an urgent repair that could not be foreseen applies at the crossing and has no travel health insurance, which is not sold there. The law requires proof of the insurance for a Visa C (čl. 31 st. 2; 'osim' means 'besides', as st. 3 on the duty to give that proof shows) and orders refusal when the conditions of čl. 31 are not met (čl. 37 st. 1 tač. a); the rulebook says the insurance is not needed. PROVED in MH-2122 (BihLaw.Findings.Bih3065.conflict, GenuineConflict). Exceptions of the law, none of them the witness's case: holders of diplomatic passports and exempted professional groups that already have the insurance (čl. 31 st. 3); a visa for humanitarian reasons, in the interest of BiH or under international obligations (čl. 37 st. 3), so the rulebook's second case, humanitarian reasons, is not claimed (no_collision_humanitarian); a treaty or a decision (čl. 20); diplomatic status (čl. 124 st. 1); applicants for international protection (čl. 127). Main doubt: čl. 34 st. 7 lists conditions of a visa at the border and does not name the insurance; if the list were complete, čl. 31 would not apply there and nothing would collide (no_collision_if_border_list_complete). Not taken, on the law's words: st. 7 says 'samo pod uslovom', so each condition is necessary and nothing says they are enough; čl. 34 st. 6 calls the visa a Viza C and departs only from st. 1 and 2 of its own article; the grounds of refusal of čl. 37 st. 1 cover applications at the border (tač. h) and include čl. 31 (tač. a); čl. 39 st. 1 tač. l annuls or revokes any visa of a foreigner without valid insurance. Čl. 40 st. 6 lets the Ministry regulate the issue of visas at the border and does not say that it may lift a condition of the law. A visa for airport transit (Viza A) is outside čl. 31 st. 2, and there the rulebook's rule meets nothing. Priority: a bylaw against a law, so nothing settles the pair and the law is the norm to apply (law_prevails). Found in MH-1729.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3065",
+      "theorem": "BihLaw.Findings.Bih3065.conflict"
+    }
   },
   {
     "id": "BIH-3066",
@@ -165484,9 +165493,13 @@
         "quote": "Smatra se da stranac maloljetnik posjeduje saglasnost zakonskog zastupnika ako"
       }
     ],
-    "explanation": "A twelve-year-old foreigner crosses the border with a teacher on a school trip, is on the list of participants certified by the school, and has no consent or power of attorney from the parents. The border control law requires the certified consent of both parents, and the aliens law a certified power of attorney for the person accompanying the child or the parents' consent; the rulebook deems the consent to exist because the child is on the list (tač. b; for a sports or cultural event tač. c asks for a list that nobody certifies). Doubt: the rulebook may be read as fixing how the parents' consent is proved, on the assumption that parents agreed to the trip; the certified consent of the border control law is a document, which a school list is not. The border control law (7/25) is later than this rule (25/16). BIH-1705 is another question (whose consent the two laws require).",
+    "explanation": "Who: foreign children under 14 who cross the border on a school trip or with a group going to a sports or cultural event. Witness: a pupil of twelve with an own passport travels with a teacher and is on the list of participants certified by the school; the parents agreed to the trip but signed no certified consent. The border control law says the child must have the certified consent of both parents (čl. 45 st. 2); the rulebook deems the child to have the consent because of the list, and only a child who fails a condition of its article is returned (čl. 6 st. 4, 5). PROVED in MH-2122 (BihLaw.Findings.Bih3067.conflict, GenuineConflict), also for the list of an event, which nobody certifies (conflict_event). Doubts, settled from the text: (1) the list may only prove that the parents agreed; but the border control law asks for a certified document of the parents, which by the rulebook's own st. 3 bears the signature of the giver, and the school certifies who takes part. So it collides even if the rule is one on proof (conflict_even_if_agreed); only if the list itself were the certified consent would nothing collide (no_collision_if_list_is_consent). (2) The child may still need the certified paper of st. 2 (no_collision_if_paper_still_needed); then tač. b would do nothing for a school trip, which always has an escort. The aliens law (čl. 17 st. 3) asks for a certified power of attorney of the escort, or, for a child without one, for a consent in no stated form: it collides where the parents gave neither (conflict_aliens_law), not where they agreed and the list only shows it (no_collision_aliens_law_if_agreed). The finding therefore rests on the border control law. Whose consent the two laws ask for is BIH-1705. Priority: a bylaw against a law, so nothing settles the pair and the law is the norm to apply (law_prevails); the border control law (7/25) is also later than the rule (25/16). Found in MH-1729.",
     "found_in": "MH-1729",
-    "found_at": "2026-12-25"
+    "found_at": "2026-12-25",
+    "lean": {
+      "module": "BihLaw.Findings.Bih3067",
+      "theorem": "BihLaw.Findings.Bih3067.conflict"
+    }
   },
   {
     "id": "BIH-3068",

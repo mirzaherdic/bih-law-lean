@@ -3,7 +3,7 @@
   "title": "Identity card for a foreigner under 18 with permanent residence: issued to every such foreigner (state Zakon o strancima čl. 94 st. 1) vs issued to a foreigner who has turned 18 (rulebook čl. 89 st. 3)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,10 @@
   ],
   "explanation": "A sixteen-year-old is given permanent residence and applies for the identity card within eight days of the personal number. The law has the card issued to a foreigner with permanent residence and obliges the foreigner to apply, with no age; the rulebook has it issued to one who has turned 18. Doubt: the conflict rests on reading čl. 89 st. 3 a contrario, as naming who gets the card; read as fixing only how long an adult's card is valid, it says nothing about minors and nothing collides. No other provision of the rulebook deals with the card of a minor (čl. 85 to 91), and čl. 87 st. 3 repeats the duty to apply without an age.",
   "found_in": "MH-1729",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih3064",
+    "theorem": "BihLaw.Findings.Bih3064.not_genuine"
+  },
+  "rejected_reason": "Decided in MH-2122 (BihLaw.Findings.Bih3064.not_genuine : ¬ GenuineConflict). The doubt holds: čl. 89 st. 3 of the rulebook orders a card for a foreigner who has turned 18 and fixes its validity at five years; it has no 'samo' and no ban, so it says nothing on a foreigner under 18 (silent_on_minors), and issuing the card for five years honours both texts in every case (no_collision). A ban could come only a contrario, and the rulebook read whole speaks against it: čl. 87 st. 3 obliges every foreigner with a personal number to apply, čl. 88 st. 3 and čl. 89 st. 2 (documents, confirmation of receipt and collection) have no age, and no article says that a minor's application is refused. The state law on the identity card of citizens words its rule on validity in the same way (čl. 17 st. 1) and says in other articles who has a card (čl. 3, 8). This is an inference and no clause. For the other reading: the law gives five years to everybody (čl. 94 st. 3), so the words on the age add little if they exclude nobody; on that reading the conflict is genuine (conflict_a_contrario, a control)."
 }

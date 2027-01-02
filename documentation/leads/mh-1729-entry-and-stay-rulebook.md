@@ -54,3 +54,7 @@ Not judged here: who receives the certificate of identity (P čl. 34 st. 3, Z č
 - P čl. 84 and Z čl. 103; P čl. 93 st. 4 and 95 st. 2 (two different records): consistent. P čl. 92 st. 2 and Z čl. 96 st. 8: keeping the shorter period keeps both.
 - P čl. 6 st. 1 and the border control law čl. 45 st. 2: whose consent is needed is BIH-1705.
 - P čl. 20 st. 9, 27 st. 4, 62 st. 2, 75 st. 4, 77 st. 3: wrong or doubtful references, a matter for lint and not findings.
+
+## Decided in MH-2122
+
+BIH-3064 rejected (the rulebook is silent on minors; a clash only *a contrario*). BIH-3065 and BIH-3067 proved once; the latter rests on the border control law čl. 45 st. 2, since Z čl. 17 st. 3 asks for no form of the consent.
