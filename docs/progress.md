@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3944 · Cross-check of BIH-4201 and BIH-4203 (RS confiscated property). BIH-4203 (official card after a move to an unlisted post) certified. BIH-4201 (late request of the existing tenant) proved twice and left a candidate: whether the lease must leave the tenant in the property is open.
 - 2027-01-02 · MH-3788 · BIH-4455, 4459, 4460 and 4463 proved once in Lean (West Herzegovina Canton social protection law against FBiH 60/23); BIH-4456 rejected with a theorem; the readings not taken are proved as controls
 - 2027-01-02 · MH-3939 · Cross-check: BIH-4104, 4105, 4106 and 4107 (higher education accreditation and founding, Kanton Sarajevo) proved a second time and certified; BIH-4107 if representing the applicant is a conflict of interest
 - 2027-01-02 · MH-3934 · Cross-check of BIH-3287, 3288, 3290 (FBiH private practice rulebook against the health care law): BIH-3288 certified; BIH-3287 and 3290 proved twice and left candidates, since the texts leave open a reading that removes the collision.
