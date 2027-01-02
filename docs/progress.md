@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3302 · Extracted 414 norms of the Kanton 10 law on employment mediation (1/13) and six bylaws on child and maternity allowances, support in the first year and health insurance of the uninsured; every paragraph and item read. Whether the child allowance amount (3/18, 4/24) survives 10/26 stays open.
 - 2027-01-02 · MH-3283 · Extracted the norms of the Zenica-Doboj social protection law (4/25, 481 norms) and law on supplementary rights of veterans (15/24, 171 norms), every paragraph and item linked; corrected a paragraph split in čl. 92 of the former.
 - 2027-01-02 · MH-3278 · Extracted the norms of the Posavina Canton laws on social protection (491), families with children (133) and veterans' supplementary rights (139); every paragraph and list item covered. Candidate search: MH-3279.
 - 2027-01-02 · MH-3280 · Norms of the two Tuzla Canton laws: social protection (345 norms, 124 articles) and supplementary rights of veterans (206 norms, 68 articles), every paragraph and list item read; leads in the notes, search MH-3281

@@ -93,3 +93,6 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   paragraph, `action` ending with '(item đ)' or '(indent 2)'. 'Passive: the text names no body' is a condition wherever the Institute is our reading. Value keys: `insurance_months_over`, `insurance_years_min` / `_max` / `_over` (time in unemployment insurance, not the pension service), `insured_years_max`
   (pension insurance paid), `percent_of_own_average_pay` (the person's own pay; never compare it with MH-3055's `percent_of_average_net_pay`, a share of the average of all), `percent_of_lowest_net_pay_min`, `percent_of_average_net_pay_max`, `interval_days_max`, `interval_days_max_beneficiary`, `waiting_months`,
   `ownership_percent_over`, `distance_km_max`, `instalments_max`, `employment_months_min`.
+
+- Cantonal employment mediation law (MH-3302, Kanton 10 1/13) keeps the words and value keys of MH-3055 (`unemployed person (neuposlena osoba)`, `private agency (privatna agencija)`) and uses `Cantonal Employment Institute (Županijski zavod za upošljavanje)` with its organs in brackets
+  (`governing board; Upravno vijeće`, `director; ravnatelj`) and `branch offices of the Cantonal Employment Institute (ispostave za upošljavanje)`. Further value keys: `percent_of_average_pay_over`, `consecutive_terms`.

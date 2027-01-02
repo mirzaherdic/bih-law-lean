@@ -22,6 +22,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Ustav Hercegbosanske županije (MH-2253) | `notes/canton-10.md` |
 | Free legal aid (MH-2950) | `notes/canton-10.md` |
 | Social protection and maternity acts (MH-3053) | `notes/canton-10.md` |
+| Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302) | `notes/canton-10.md` |
 | School rulebooks: assessment, special needs, matura, enrolment (MH-3195) | `notes/canton-10.md` |
 | Internal affairs laws (MH-188) | `notes/canton-bosansko-podrinjski.md` |
 | Zakon o prostornom uređenju i građenju Bosansko-podrinjskog kantona Goražde (MH-190) | `notes/canton-bosansko-podrinjski.md` |

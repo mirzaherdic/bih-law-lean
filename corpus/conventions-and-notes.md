@@ -169,6 +169,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Strike, safety at work and labour disputes in RS and Brčko (MH-2325) | `conventions/labour.md` |
 | Employment mediation and unemployment benefits (MH-3055, the FBiH law 41/01) | `conventions/labour.md` |
 | Employment mediation and unemployment benefits in RS (MH-3250, the law 30/10 to 114/25 and the rulebook 6/26) | `conventions/labour.md` |
+| Cantonal employment mediation law (MH-3302, Kanton 10 1/13) | `conventions/labour.md` |
 | Laws on advocates (MH-1635, the FBiH Zakon o advokaturi 1/25) | `conventions/legal-profession.md` |
 | Laws on free legal aid of Županija Posavska and Kanton 10 with their rulebooks on records (MH-2950: 6/20, 1/22; 9/16, 4/17; the table WHO of scripts/corpus/legal_aid_zp_k10_norms.py) | `conventions/legal-profession.md` |
 | Cantonal laws on free legal aid (MH-2945: Kanton Sarajevo 1/12, Zeničko-dobojski 1/14 with its two rulebooks of 2/14, Tuzlanski 17/23) | `conventions/legal-profession.md` |
@@ -240,6 +241,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Parent carers (MH-3243, FBiH 75/21) | `conventions/social-protection.md` |
 | Zenica-Doboj laws (MH-3283) | `conventions/social-protection.md` |
 | The Goražde law (MH-3286, BPK 8/22) | `conventions/social-protection.md` |
+| Bylaws on child and maternity allowances and on health insurance of the uninsured (MH-3302, Kanton 10) | `conventions/social-protection.md` |
 | Tax acts (MH-76, the tax bylaws; the same words as MH-75 drafted for the tax laws) | `conventions/tax.md` |
 | State law on free zones (MH-2242, 99/09) | `conventions/tax.md` |
 | Law on the Indirect Taxation Authority (MH-1514, state 89/05; Bosnian) | `conventions/tax.md` |

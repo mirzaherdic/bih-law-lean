@@ -295,6 +295,20 @@ Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu
 - In the maternity decision, točka III st. 1 holds two sentences on separate lines (10/26): the numbers 10/26 gives the later
   paragraphs fit only so. Točka VI st. 4 cites 'točke II. stavka 2.' for the father, whose paragraph is now st. 3.
 
+## Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302)
+
+Norms: `scripts/corpus/hbz_employment_maternity_norms.py` writes them for the law 1/13 and the six bylaws of MH-3053; run it again after a rebuild.
+Value keys and addressees: `corpus/conventions/labour.md` and `social-protection.md`, MH-3302.
+
+- **Law 1/13.** Čl. 51 prints the offences of the legal person and of the responsible person as one paragraph: two norms on `čl. 51`. Čl. 29 st. 2
+  cites čl. 28 for the time at work, which is in čl. 27; čl. 17 and 36 cite the cantonal Labour Act 13/98, 7/05, while the one in the corpus is 10/22.
+- **Amount of the child allowance.** 3/18, 4/24 (50 KM) was adopted under 2/18, which 10/26 čl. 15 st. 2 repeals without naming it; 10/26 čl. 6 gives the
+  Government the same power again. Whether it still applies stays open: its norms carry the doubt as a condition.
+- **Cash aid for the unemployed mother.** The pay decision (1/13 to 10/26) čl. II st. 2 takes its amount from 6/23 čl. 4 st. 2: 55 % of the lowest pay in the Federation.
+- **Support in the first year (5/26).** Čl. 3 st. 1 also admits a birth in the calendar year before the payment, while čl. 4 st. 1 b) asks for a birth in the year of
+  payment. Čl. 6 st. 9 and 11 cite st. 7 and 8 where st. 8 and 9 are meant. Čl. 6 st. 12 excludes a formal decision (rješenje).
+- **Instruction 10/25, 2/26.** The forms are not in the corpus; `refs` name them as such.
+
 ## School rulebooks: assessment, special needs, matura, enrolment (MH-3195)
 
 - **Numbers.** The assessment, supervision (7/18), advancement (4/18) and discrimination (7/24) acts print paragraph numbers; the others are cited by position, and the
