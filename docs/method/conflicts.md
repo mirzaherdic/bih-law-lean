@@ -132,6 +132,11 @@ shuts out, the conditions cross and the later right prevails; if the ban is only
 So too within one act, a judge's right to know the evidence against them beside the secrecy of the investigation 'izuzev za Vijeće' (Zakon o VSTV-u čl. 68 tač. a, 71 st. 1; MH-2181, BIH-2362, proved twice): compared whole the conditions cross and the
 conflict is genuine, compared by the file the right is special and prevails.
 
+## Carried out until one procedure ends, not carried out until another does
+
+FBiH law on local self-government čl. 19 st. 4 ('Do donošenja arbitražne odluke budžet se izvršava') against the stay of a review, čl. 20 st. 2 (MH-2100, BIH-2278, proved twice): a command to carry the act out, or only that the first procedure stops nothing.
+Prove both; without words that decide, the finding stays a `candidate`. The cantonal laws that copy the two rules get the same answer.
+
 ## A law that refers a matter to another law
 
 One article of a law says that a matter is laid down by another law ('Odredbama Zakona o … propisani su …'), and another of its articles has a rule that meets that law. Decided in MH-2439 on the law on courts of Brčko, čl. 38 st. 1 (BIH-3605, 3607, rejected; BIH-3606, certified):
