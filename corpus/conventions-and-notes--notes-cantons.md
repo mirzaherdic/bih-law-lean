@@ -103,6 +103,7 @@ Every block of the notes on acts of the cantons (`corpus/notes/canton-*.md`), wi
 | Admission of school workers, enrolment, recognition of certificates: norms (MH-3178) | `notes/canton-sarajevo--education.md` |
 | Rulebooks on registers, accreditation and academic titles (MH-3175) | `notes/canton-sarajevo--education.md` |
 | Rulebooks on adult education (MH-3181) | `notes/canton-sarajevo--education.md` |
+| Decree on medical devices 22/20 to 39/26 (MH-3391) | `notes/canton-sarajevo--health.md` |
 | Preschool standards (MH-3180) | `notes/canton-sarajevo--preschools.md` |
 | Police officials law (MH-197) | `notes/canton-srednjobosanski.md` |
 | Zakon o prostornom uređenju and Zakon o građenju (MH-199) | `notes/canton-srednjobosanski.md` |

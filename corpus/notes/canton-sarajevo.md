@@ -3,6 +3,7 @@
 Notes on single acts of Kanton Sarajevo (`canton-sarajevo`); the conventions of a kind of act are in `corpus/conventions/`, the
 sources in `corpus/sources/canton-sarajevo.md`.
 Preschool standards: `corpus/notes/canton-sarajevo--preschools.md`.
+Health care and health insurance: `corpus/notes/canton-sarajevo--health.md`.
 
 - The KS Zakon o državnoj službi u Kantonu Sarajevo (MH-822; 31/16 with 45/19 and 6/25,
   `canton-sarajevo/zakon-o-drzavnoj-sluzbi-u-kantonu-sarajevo`), read for the candidate search (MH-823); leads, not findings:

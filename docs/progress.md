@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3391 · Extracted the norms of the Sarajevo Canton decree on medical devices (22/20 with six amendments, 77 articles): 350 norms, every paragraph and list item linked; the norms of its List are MH-3612
 - 2027-01-02 · MH-3416 · Extracted 444 norms from eight acts of the FBiH Banking Agency on complaints, the ombudsman, guarantors, interest, banking secrecy and customers' information; no unit unread. Search: MH-3418.
 - 2027-01-02 · MH-3399 · ingested 17 health insurance bylaws of Bosansko-podrinjski kanton: medical devices 6/21 with 6/22 and 5/24, sick pay, ambulance, travel, refunds, treatment elsewhere, rehabilitation, contributions, five decisions for Q1 2027; site-only acts have no gazette number; follow-ups MH-3619 (norms), MH-3620 (search), MH-3621 (rest of the survey)
 - 2027-01-02 · MH-3407 · Norms of the state law on restricting disposal of assets 31/26 (311), the restrictive measures law 25/06 (73, each with the limits of 31/26 čl. 41) and the decision 18/24 (136); every paragraph and item linked

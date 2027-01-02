@@ -85,6 +85,16 @@ MH-638. Read it, after the README, to extract norms from acts of this kind; note
   column 'Израда – стандард материјала' (make and material standard) is in the quote only. The notes' norms are written by
   hand in the data file; a passive note that names no body gets the Fund with a condition saying so.
 
+- Cantonal decrees on medical devices (MH-3391, Kanton Sarajevo 22/20) use the MH-125 and MH-126 addressees and name the institute's organ after the
+  word: `cantonal health insurance institute (Zavod …; director, direktor)`, `(…; governing board, Upravni odbor)`, `(…; Commission,
+  Komisija)`; they add `council of specialist doctors (konzilij / konzilijum; its members)` and `Heart Team (multidisciplinarni Heart Team)`. A right
+  'odobrava se' / 'obezbjeđuje se' is a `permission` of the insured person; 'može se odobriti' a `permission` of the institute. A list of the contents of a
+  contract, record or proposal is one norm naming every item, with a `covered` record. A norm that leaves something to the List has a
+  condition that names its entries (`Lista A` to `Lista F`). Value keys: `age_years_above` / `age_months_above` ('stariji od', 'iznad', 'preko': the age itself is outside),
+  `hearing_loss_db` / `hearing_loss_db_above`, `frequencies_count_min`, `doses_per_day` / `doses_per_day_above`, `count_per_day`,
+  `count_per_month_max`, `supply_months`, `insurance_months_min_continuous` / `insurance_months_min_interrupted` with `reference_period_years`,
+  `wait_months_min` / `wait_months_max`, `percent_above`, `extension_percent`, `remaining_use_percent_min`, `window_days_before` / `window_days_after`.
+
 - Treaties on medicines and tobacco (MH-3316, the MEDICRIME Convention and the WHO Framework Convention on Tobacco Control). 'Ugovorna strana', 'članica' and 'potpisnica' are `state party (država članica)`; a duty to make an act criminal or to ban it is an
   `obligation` of the state, never a prohibition for the offender or the trader. The strength of the duty stays visible: 'nastoji' and 'radi na' are 'endeavours to' in `action`, 'bi trebala' (should), 'po potrebi' and 'u skladu s nacionalnim pravom' conditions; a measure
   the list only offers as an example ('mogu uključivati') is a `permission`. Where the print departs from the English text, the norm follows the print and `action` or a condition names the difference. A time limit that runs from the entry into force
