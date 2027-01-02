@@ -71,3 +71,4 @@ MH-3077 and MH-3941 (cross-check): BIH-2701 proved twice, still a candidate, on 
 
 - **Proved once**: BIH-2691 (main doubt: čl. 9 st. 3 confined to claims that rest on a wound) and BIH-2700. **Rejected**: BIH-2698 (čl. 9 st. 5 is the narrower rule), BIH-2699 (čl. 35 is on first claims), BIH-2706 (60/23 is the later law and the conditions cross).
 - **For BIH-2589**, the twin of BIH-2706: čl. 33 st. 2 covers every other regulation, so compared whole it is not narrower than 13/25 čl. 19 st. 2 either. Check that law's own conditions before deciding.
+- **Cross-checked** (MH-3950): BIH-2700 certified; BIH-2691 proved twice, stays a candidate (whether čl. 9 st. 3 reaches illness is open).

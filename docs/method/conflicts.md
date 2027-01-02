@@ -134,6 +134,7 @@ So too an article that ends a right at the age limits of another and leaves out 
 
 **Not where the permission keeps other cases** (pistols may not be lent, sports weapons may, and these include pistols; MH-2038, BIH-2890, proved once): the conditions cross. Prove as controls the permission for the shared case alone, and the ban as its limit.
 No words decide; the finding stays a `candidate`, also after a cross-check.
+So too a definition with several grounds against 'samo' on one of them (FBiH veterans' law čl. 3 st. 1, 9 st. 3, illness and wound; MH-3950, BIH-2691, proved twice): prove the one ground alone, the 'samo' confined to its own ground, and the 'samo' as a limit.
 
 **One thing in two classes, one banned 'osim ako ovim zakonom nije drugačije propisano'** (a weapon in categories A and B; MH-1987, BIH-2783, proved once): whether the rule on the other class is such a provision decides the pair. Look for provisions that
 allow the banned class by name. An inference: prove the pair settled by the proviso as a control.

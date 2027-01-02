@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3950 · Cross-check certifies BIH-2700 (care allowance degree of a wholly helpless war invalid); BIH-2691 (war invalid through illness) proved twice, stays a candidate
 - 2027-01-02 · MH-3959 · Cross-check certifies BIH-4313, 4314 (if the agreement regulates the same right: open term), 4315 and 4317 (Posavina Canton family law on maternity benefit); BIH-4316 proved twice, stays a candidate (labour law čl. 1, and whether the cap is on leave or pay)
 - 2027-01-02 · MH-3958 · Cross-check: BIH-4438 (Kanton 10 support for parents, no formal decision) and BIH-4440 (the same support, no enforcement) certified; each rests on an open term.
 - 2027-01-02 · MH-3957 · Cross-check of four findings on social care in Kanton 10: BIH-4424 (founder's consent to exceptional aid) and BIH-4425 (exam before the year of traineeship, dead rule) certified; BIH-4423 (proof of unfitness asked of carers) and BIH-4426 (urgent enforcement against review) proved twice and left candidates, because the text leaves the deciding reading open.
