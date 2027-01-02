@@ -1,6 +1,7 @@
 """Tests of the lawyer-review packet generator (MH-658). The fixtures are fictional; the last test runs the real
 selection."""
 import copy
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -39,15 +40,14 @@ class Phrases(unittest.TestCase):
 
     def test_phrase_must_be_verbatim(self):
         articles = [{"texts": ["(1) Rok za žalbu je osam dana.\n(2) Žalba ne odlaže izvršenje."]}]
-        ok = {"claim_bs": "x 'Rok za žalbu je osam dana' y", "question_en": "'ne odlaže … izvršenje'",
-              "question_bs": ""}
+        ok = {"claim_bs": "x 'Rok za žalbu je osam dana' y", "question_bs": "'ne odlaže … izvršenje'"}
         self.assertEqual(packets.phrase_problems("BIH-9999", ok, articles), [])
         bad = dict(ok, question_bs="'rok za žalbu je petnaest dana'")
         self.assertEqual(len(packets.phrase_problems("BIH-9999", bad, articles)), 1)
 
     def test_cyrillic_text_quoted_in_latin(self):
         articles = [{"texts": ["Трошкови издавања картице сноси осигураник."]}]
-        sel = {"claim_bs": "'snosi osiguranik'", "question_en": "", "question_bs": ""}
+        sel = {"claim_bs": "'snosi osiguranik'", "question_bs": ""}
         self.assertEqual(packets.phrase_problems("BIH-9999", sel, articles), [])
 
 
@@ -76,14 +76,13 @@ class Consolidation(unittest.TestCase):
 
     def test_unofficial_is_not_called_official(self):
         line = packets.temporal_lines(self.META, [])[1]
-        self.assertIn("not an official consolidated text", line)
         self.assertIn("nije službeni prečišćeni tekst", line)
         self.assertIn("Neslužbeni prečišćeni tekst", line)
 
     def test_official(self):
         meta = copy.deepcopy(self.META)
         meta["consolidation"].update(status="official", label="")
-        self.assertIn("an official consolidated text, established by the Parliamentary Assembly of BiH",
+        self.assertIn("službeni prečišćeni tekst, utvrdilo ga je nadležno tijelo: Parlamentarna skupština BiH",
                       packets.temporal_lines(meta, [])[1])
 
     def test_consolidated_without_record_fails(self):
@@ -100,8 +99,15 @@ class RealSelection(unittest.TestCase):
         self.assertEqual(len(files), 21)
         for name, text in files.items():
             if name != "README.md":
-                self.assertIn("Not reviewed by a lawyer", text)
-                self.assertIn("## 8. Response", text)
+                self.assertIn("Nalaz nije pregledao pravnik", text)
+                self.assertIn("## 8. Odgovor", text)
+
+    def test_packets_hold_no_english(self):
+        """A lawyer in BiH reads only Bosnian (CLAUDE.md). Links and law texts aside, no common English word."""
+        files, _ = packets.build(packets.load_selection(), packets.load_findings())
+        for name, text in files.items():
+            plain = re.sub(r"https?://\S+|`[^`]*`", "", text)
+            self.assertEqual(re.findall(r"\b(?:the|and|of|with|for|not|which|amendments?|their)\b", plain, re.I), [], name)
 
 
 if __name__ == "__main__":

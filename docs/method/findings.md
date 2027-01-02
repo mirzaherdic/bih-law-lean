@@ -33,7 +33,7 @@ Never pick an id by looking for the highest one (other sessions do the same at t
       "article": "čl. 12 st. 1", "url": "https://…", "quote": "Rok za žalbu je osam dana …" }
   ],
   "explanation": "Plain English: who is affected, what each article requires, why both cannot be followed.",
-  "explanation_bs": "Optional, in Bosnian.",
+  "explanation_bs": "In Bosnian. Optional, but required before the finding goes to a lawyer (CLAUDE.md, Language).",
   "lean": { "module": "BihLaw.Findings.Bih0007", "theorem": "BihLaw.Findings.Bih0007.conflict",
             "cross_check": { "module": "BihLaw.Findings.Bih0007CrossCheck",
                              "theorem": "BihLaw.Findings.Bih0007CrossCheck.conflict", "issue": "MH-130" } },
