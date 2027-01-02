@@ -30,6 +30,8 @@ Acts: `state/zakon-o-jedinstvenom-maticnom-broju`
 - **Text.** The Assembly's unofficial consolidation without the words it prints struck through, plus 84/15, which it lacks. Two
   departures from 103/11 and one lost item (čl. 15 item 3) are put right; `meta.json` lists them.
 - Unnumbered paragraphs cited by position; items '1.' in čl. 5, 15 and 30 have no `tač.` form.
+- **Čl. 56 ends 'svi zakoni i propisi kojima su se do tada regulisala pitanja vezana za JMB'** (28. 3. 2002). Before pairing čl. 18 with an older act that enters the number in a record, decide whether the
+  clause reaches a single item of an act on another matter. The words do not say; prove both (MH-2172, BIH-2360, proved twice, stays a candidate).
 - The transitional time limits (čl. 37, 40–50) ran from the entry into force of the 2001 law; the norms keep them.
 - **Leads, not findings.** čl. 3 st. 3: the authority that decided at first instance also decides the appeal 'as second-instance body', and
   st. 4 adds an appeal to the Ministry of Civil Affairs (as in the identity card law, čl. 7). čl. 8 gives the number to the authority of the
