@@ -34,7 +34,19 @@
       "quote": "посјете једном недјељно родитеља, усвојилаца, старалаца, брачног друга, лица са којим је засновао ванбрачну заједницу, усвојеника, дјеце и осталих сродника у правој линији, а у побочној линији до четвртог степена сродства"
     }
   ],
-  "explanation": "Who: the head of the unit. Witness: an aunt (third degree, collateral line) wants to visit this week; the treatment service makes no proposal and the head does not approve. The house rules give the weekly right only for the close family and leave visits of 'other persons' to the head's approval; the law gives the juvenile the weekly visit of collateral relatives to the fourth degree. 'Uža porodica' is not defined in the house rules. Doubt: nothing collides if 'uža porodica' is read as the whole circle of the law, but the words 'close family' then lose their meaning. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
+  "explanation": "Formalized and proved in MH-3677 (BihLaw.Findings.Bih4206.conflict : GenuineConflict, if an aunt is not 'ужа породица'). Who: the head of the unit. Witness: an aunt (third degree, collateral line) comes for the week's first visit and the head has not approved it. The house rules give the weekly right only for the close family and leave visits of 'other persons' to the head, who 'may' approve them; the law gives the juvenile the weekly visit of collateral relatives to the fourth degree. Every relative of the law's circle outside the close family is such a case (collides). Doubts and how they were decided. (1) The main one: the house rules do not define 'уже породице'. If it were the law's whole circle, nothing would collide (no_collision_if_close_family_is_law_circle). Not taken: the word 'уже' would lose its meaning; the juvenile law uses the same words elsewhere (čl. 151 st. 1 tač. s) and not for this circle; the RS law on health care (čl. 16) puts collateral relatives to the fourth degree in the 'šira porodica', for its own purposes. The term stays open, so the theorem has it as a hypothesis. (2) Čl. 5 of the house rules allows only restrictions necessary for the measure, 'у складу са Законом'. If it took every restriction beyond the law out of the other rules, nothing would collide (no_collision_if_clause5_limits). Not taken: the clause may only repeat that the rules stand below the law, and čl. 51 st. 2 itself names the limit, the head's approval, and read so it would keep little of its field. No words decide between the two (compare BIH-4210 to 4212). The division into close family and other persons is that of the law on the execution of sanctions for prisoners (čl. 97 st. 1); for juveniles the juvenile law provides otherwise, so that rule does not apply (its čl. 11). Priority: the house rules are a bylaw under this law, so the law is the norm to apply (law_prevails; Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2964-rs-house-rules.md.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "lean": {
+    "module": "BihLaw.Findings.Bih4206",
+    "theorem": "BihLaw.Findings.Bih4206.conflict"
+  },
+  "open_terms": [
+    {
+      "term": "чланова уже породице",
+      "article": "čl. 51 st. 1",
+      "decided_by": "the head of the unit, under the supervision of the Ministry and the court",
+      "why": "the house rules do not define the close family; the theorem supposes that an aunt is outside it"
+    }
+  ]
 }

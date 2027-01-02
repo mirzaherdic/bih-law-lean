@@ -3,7 +3,7 @@
   "title": "Juvenile whose benefits were withdrawn as discipline, stay with the spouse or partner: a benefit they may not use for 30 days to six months (RS house rules of the correctional home 31/12 čl. 103 tač. e, čl. 110) vs a right once a month for up to three hours (RS law on children and juveniles in criminal proceedings čl. 151 st. 1 tač. k)",
   "kind": "duty_conflict",
   "scope": "law_vs_bylaw",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -36,5 +36,6 @@
   ],
   "explanation": "Who: the correctional home. Witness: a juvenile or younger adult with a partner is given the measure of withdrawal of benefits for three months and asks for the stay of that month. The house rules list the stay among the benefits inside the home, and bar the juvenile from using benefits; the law gives the stay as a right of every juvenile in an institution, and lets discipline take away only benefits that were granted (čl. 155 st. 1). Its list of benefits (čl. 152 st. 1) does not name the stay. Without discipline the house rules also differ: benefits 'may' be approved (čl. 102 st. 1). Doubt: čl. 103 tač. e may mean stays beyond the monthly one, since čl. 152 st. 3 of the law lets the head grant other benefits; the words do not say so. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
   "found_in": "MH-2964",
-  "found_at": "2027-01-02"
+  "found_at": "2027-01-02",
+  "rejected_reason": "Nothing collides, proved in Lean (MH-3677): BihLaw.Findings.Bih4205.not_genuine. Čl. 110 of the house rules does not say what the disciplinary measure takes away, only what follows from a measure already imposed, and for how long. The measure is the law's (čl. 155 st. 1) and takes only 'dodijeljene pogodnosti', benefits that were granted; the month's first stay with the spouse or partner is a right (čl. 151 st. 1 tač. k), not a granted benefit. The house rules admit for discipline only measures 'predviđene Zakonom' (čl. 93 st. 1), so čl. 110 does not bar that stay. Čl. 103 tač. e and čl. 110 keep their field: stays beyond the monthly one, which the head may grant (law čl. 152 st. 3) and which can be withdrawn (still_bars). In the same way the head's power to approve benefits, to be used 'u skladu sa Zakonom' (čl. 102 st. 1, 2), does not reach the right (not_genuine_approval). This is an inference, not a clause, and the same as in BIH-4213 on the same čl. 110. The reading not taken, that every stay is a benefit, is proved as a control (conflict_if_stay_itself, conflict_approval_if_stay_itself); for it speaks that tač. e has no word like 'češće' (tač. d) or 'prošireno' (tač. đ). A home that refused the monthly stay would break the law; the two provisions do not order it. Text: the house rules (31/12) are read from the page of the prison in Banja Luka, not from the gazette page."
 }

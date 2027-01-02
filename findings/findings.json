@@ -232376,16 +232376,28 @@
         "quote": "Zakonom se može propisati da se samo na osnovu odluke suda može odstupiti od načela nepovredivosti slobode i tajnosti dopisivanja i drugih oblika opštenja, ako je to neophodno radi provođenja krivičnog postupka ili radi bezbjednosti Republike."
       }
     ],
-    "explanation": "Who: the correctional home. Witness: the home listens to a juvenile's call to a friend for a reason of its own and tells the juvenile; no court has decided on it. The house rules take such listening as allowed. The Constitution lets only a law provide for it, only on the basis of a court decision, and only for criminal proceedings or the security of the Republic. The juvenile law gives no such power: its čl. 151 st. 1 tač. z names calls as a right, without listening. Same constitutional rule as in BIH-3940 (čl. 96 st. 2 of the law on the execution of sanctions, for prisoners), but here the power stands only in a bylaw. Doubts: (1) čl. 48 st. 6 may only say what happens where another act, with a court decision, allows listening; then nothing collides. 'Iz bezbjednosnih i drugih razloga' speaks for a power of the home. (2) The decision that imposed the measure may be thought to be the court decision, as discussed in BIH-3940. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers.",
+    "explanation": "Formalized and proved in MH-3677 (BihLaw.Findings.Bih4204.conflict : GenuineConflict, if the home finds that there are reasons of security or others). Who: the correctional home. Witness: the home listens to a juvenile's call to a friend and tells the juvenile; no court has decided on the juvenile's calls. The house rules take such listening as allowed. The Constitution lets a law depart from the secrecy of communication only on the basis of a court decision, and only where necessary for criminal proceedings or the security of the Republic. The witness supposes that the listening is necessary and that a law provides for it, which favours the house rules: the missing court decision is enough. The juvenile law itself says nothing on listening; its čl. 11 applies the law on the execution of sanctions where it does not provide otherwise, and čl. 96 st. 2 of that law lets a prison director order the control of calls for security, without a court (BIH-3940, certified). Doubts and how they were decided. (1) The main one: čl. 48 st. 6 has no 'može' and may only say that the juvenile is told where something else allows listening; then nothing collides (no_collision_if_only_tell). Not taken: the paragraph names the grounds itself, 'and other reasons' included, and it cannot be about listening a court orders in criminal proceedings, which would be pointless if the juvenile were told. That it gives a power is an inference. (2) The decision that imposed the measure may be thought to be the court decision (no_collision_if_measure_is_enough). Not taken, as in BIH-3940: it says nothing on calls. (3) Čl. 5 of the house rules allows only restrictions necessary for the measure, 'у складу са Законом'. If it took every restriction beyond the law out of the other rules, nothing would collide (no_collision_if_clause5_limits). Not taken: the clause may only repeat that the rules stand below the law, and čl. 48 st. 6 itself names the limit, listening. No words decide between the two (compare BIH-4210 to 4212). Priority: the Constitution is the norm to apply (constitution_prevails; čl. 108 st. 1), which does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. Lead: documentation/leads/mh-2964-rs-house-rules.md.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4204",
+      "theorem": "BihLaw.Findings.Bih4204.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "из безбједносних и других разлога",
+        "article": "čl. 48 st. 6",
+        "decided_by": "the correctional home",
+        "why": "the house rules do not say what reasons of security are or what the other reasons are"
+      }
+    ]
   },
   {
     "id": "BIH-4205",
     "title": "Juvenile whose benefits were withdrawn as discipline, stay with the spouse or partner: a benefit they may not use for 30 days to six months (RS house rules of the correctional home 31/12 čl. 103 tač. e, čl. 110) vs a right once a month for up to three hours (RS law on children and juveniles in criminal proceedings čl. 151 st. 1 tač. k)",
     "kind": "duty_conflict",
     "scope": "law_vs_bylaw",
-    "status": "candidate",
+    "status": "rejected",
     "severity": "medium",
     "norms": [
       {
@@ -232418,7 +232430,8 @@
     ],
     "explanation": "Who: the correctional home. Witness: a juvenile or younger adult with a partner is given the measure of withdrawal of benefits for three months and asks for the stay of that month. The house rules list the stay among the benefits inside the home, and bar the juvenile from using benefits; the law gives the stay as a right of every juvenile in an institution, and lets discipline take away only benefits that were granted (čl. 155 st. 1). Its list of benefits (čl. 152 st. 1) does not name the stay. Without discipline the house rules also differ: benefits 'may' be approved (čl. 102 st. 1). Doubt: čl. 103 tač. e may mean stays beyond the monthly one, since čl. 152 st. 3 of the law lets the head grant other benefits; the words do not say so. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "rejected_reason": "Nothing collides, proved in Lean (MH-3677): BihLaw.Findings.Bih4205.not_genuine. Čl. 110 of the house rules does not say what the disciplinary measure takes away, only what follows from a measure already imposed, and for how long. The measure is the law's (čl. 155 st. 1) and takes only 'dodijeljene pogodnosti', benefits that were granted; the month's first stay with the spouse or partner is a right (čl. 151 st. 1 tač. k), not a granted benefit. The house rules admit for discipline only measures 'predviđene Zakonom' (čl. 93 st. 1), so čl. 110 does not bar that stay. Čl. 103 tač. e and čl. 110 keep their field: stays beyond the monthly one, which the head may grant (law čl. 152 st. 3) and which can be withdrawn (still_bars). In the same way the head's power to approve benefits, to be used 'u skladu sa Zakonom' (čl. 102 st. 1, 2), does not reach the right (not_genuine_approval). This is an inference, not a clause, and the same as in BIH-4213 on the same čl. 110. The reading not taken, that every stay is a benefit, is proved as a control (conflict_if_stay_itself, conflict_approval_if_stay_itself); for it speaks that tač. e has no word like 'češće' (tač. d) or 'prošireno' (tač. đ). A home that refused the monthly stay would break the law; the two provisions do not order it. Text: the house rules (31/12) are read from the page of the prison in Banja Luka, not from the gazette page."
   },
   {
     "id": "BIH-4206",
@@ -232456,9 +232469,21 @@
         "quote": "посјете једном недјељно родитеља, усвојилаца, старалаца, брачног друга, лица са којим је засновао ванбрачну заједницу, усвојеника, дјеце и осталих сродника у правој линији, а у побочној линији до четвртог степена сродства"
       }
     ],
-    "explanation": "Who: the head of the unit. Witness: an aunt (third degree, collateral line) wants to visit this week; the treatment service makes no proposal and the head does not approve. The house rules give the weekly right only for the close family and leave visits of 'other persons' to the head's approval; the law gives the juvenile the weekly visit of collateral relatives to the fourth degree. 'Uža porodica' is not defined in the house rules. Doubt: nothing collides if 'uža porodica' is read as the whole circle of the law, but the words 'close family' then lose their meaning. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
+    "explanation": "Formalized and proved in MH-3677 (BihLaw.Findings.Bih4206.conflict : GenuineConflict, if an aunt is not 'ужа породица'). Who: the head of the unit. Witness: an aunt (third degree, collateral line) comes for the week's first visit and the head has not approved it. The house rules give the weekly right only for the close family and leave visits of 'other persons' to the head, who 'may' approve them; the law gives the juvenile the weekly visit of collateral relatives to the fourth degree. Every relative of the law's circle outside the close family is such a case (collides). Doubts and how they were decided. (1) The main one: the house rules do not define 'уже породице'. If it were the law's whole circle, nothing would collide (no_collision_if_close_family_is_law_circle). Not taken: the word 'уже' would lose its meaning; the juvenile law uses the same words elsewhere (čl. 151 st. 1 tač. s) and not for this circle; the RS law on health care (čl. 16) puts collateral relatives to the fourth degree in the 'šira porodica', for its own purposes. The term stays open, so the theorem has it as a hypothesis. (2) Čl. 5 of the house rules allows only restrictions necessary for the measure, 'у складу са Законом'. If it took every restriction beyond the law out of the other rules, nothing would collide (no_collision_if_clause5_limits). Not taken: the clause may only repeat that the rules stand below the law, and čl. 51 st. 2 itself names the limit, the head's approval, and read so it would keep little of its field. No words decide between the two (compare BIH-4210 to 4212). The division into close family and other persons is that of the law on the execution of sanctions for prisoners (čl. 97 st. 1); for juveniles the juvenile law provides otherwise, so that rule does not apply (its čl. 11). Priority: the house rules are a bylaw under this law, so the law is the norm to apply (law_prevails; Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2964-rs-house-rules.md.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4206",
+      "theorem": "BihLaw.Findings.Bih4206.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "чланова уже породице",
+        "article": "čl. 51 st. 1",
+        "decided_by": "the head of the unit, under the supervision of the Ministry and the court",
+        "why": "the house rules do not define the close family; the theorem supposes that an aunt is outside it"
+      }
+    ]
   },
   {
     "id": "BIH-4207",
@@ -232487,9 +232512,21 @@
         "quote": "посјете два пута мјесечно и других лица која не ометају извршење васпитне мјере, с тим да забрану посјете ових лица може да изрекне руководилац установе који ће рјешењем дати образложење за доношење такве одлуке"
       }
     ],
-    "explanation": "Who: the head of the unit. Witness: a friend who does not disturb the measure comes for the first visit of the month; nobody has forbidden the visits, and the treatment service has made no proposal. Under the house rules there is no visit without approval, and the head 'may' approve. Under the law the juvenile has a right to two such visits a month, and it takes a ruling with reasons to stop them. Doubt: whether the person disturbs the measure has to be judged by someone, and the approval may be read as that judgment; but the law turns the order round, with the visit as the rule and the ban as the reasoned exception. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
+    "explanation": "Formalized and proved in MH-3677 (BihLaw.Findings.Bih4207.conflict : GenuineConflict, if the friend does not disturb the execution of the measure). Who: the head of the unit. Witness: a friend comes for the month's first visit; nobody has forbidden the visits, the treatment service has proposed nothing and the head leaves the visit unapproved. Under the house rules there is no visit without approval, and the head 'may' approve. Under the law the juvenile has a right to two such visits a month, and it takes a ruling with reasons to stop them. Doubts and how they were decided. (1) The main one: someone has to judge whether the person disturbs the measure, and the approval may be only that judgment, to be given when the person does not; then nothing collides (no_collision_if_judgment). Not taken: the house rules do not name that test and say 'може', and the law turns the order round, with the visit as the rule and the ban as the reasoned exception. (2) Čl. 5 of the house rules allows only restrictions necessary for the measure, 'у складу са Законом'. If it took every restriction beyond the law out of the other rules, nothing would collide (no_collision_if_clause5_limits). Not taken: the clause may only repeat that the rules stand below the law, and čl. 51 st. 2 itself names the limit, the head's approval, and read so it would keep little of its field. No words decide between the two (compare BIH-4210 to 4212). That the house rules name the head of the unit and the law the head of the institution does not matter here: neither has made a ruling. Priority: the house rules are a bylaw under this law, so the law is the norm to apply (law_prevails; Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2964-rs-house-rules.md.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4207",
+      "theorem": "BihLaw.Findings.Bih4207.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "која не ометају извршење васпитне мјере",
+        "article": "čl. 151 st. 1",
+        "decided_by": "the head of the institution, by a ruling with reasons",
+        "why": "the law does not say when a visitor disturbs the execution of the measure"
+      }
+    ]
   },
   {
     "id": "BIH-4208",
@@ -232527,9 +232564,27 @@
         "quote": "посјете два пута мјесечно и других лица која не ометају извршење васпитне мјере, с тим да забрану посјете ових лица може да изрекне руководилац установе који ће рјешењем дати образложење за доношење такве одлуке"
       }
     ],
-    "explanation": "Who: the head of the unit. Witness: the head forbids the visits of the juvenile's father, who could have a bad influence. The house rules allow it for 'certain persons', family not excepted. The law gives the weekly visit of parents without a limit and, in the item on other persons, names a ban 'of these persons' only, by a ruling with reasons. Doubts: (1) 'određenih lica' may be read as the other persons of čl. 51 st. 2 alone; the paragraph does not say so; (2) a limit for the child's own good may follow from čl. 1 of the law (best interests of the child) or from a family court's decision; the witness supposes no such decision. Čl. 57 on epidemics is a separate finding. Discipline is not at issue here (BIH-3677). Priority: the house rules are a bylaw under this law, so the law is the norm to apply (Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists.",
+    "explanation": "Formalized and proved in MH-3677 (BihLaw.Findings.Bih4208.conflict : GenuineConflict, if the father could have a bad influence on the re-education). Who: the head of the unit. Witness: on the proposal of the treatment service the head forbids the visits of the juvenile's father. The house rules allow it for 'certain persons', family not excepted. The law gives the weekly visit of parents without a limit and, in the item on other persons, names a ban 'of these persons' only. Doubts and how they were decided. (1) 'Одређених лица' may be only the other persons of čl. 51 st. 2; then nothing collides (no_collision_if_only_others). Not taken: the paragraph does not say so, it follows both the right of the close family and the approval for others, and for others the head can simply not approve, so a ban 'изузетно' has its main use against those who have the right. (2) The best interests of the child, named in čl. 1 of the law, may limit the right; then nothing collides where contact is against them (no_collision_if_against_interests). The theorem reads čl. 1 as an aim that gives the head no such power, but the conflict does not depend on it: it stays where a bad influence is possible and contact is still not against the child's interests (conflict_if_interest_limits), and for a resident who has come of age (conflict_of_age; čl. 2, 125, 168 st. 4). (3) Čl. 5 of the house rules allows only restrictions necessary for the measure, 'у складу са Законом'. If it took every restriction beyond the law out of the other rules, nothing would collide (no_collision_if_clause5_limits). Not taken: the clause may only repeat that the rules stand below the law, and čl. 51 st. 5 itself names the limit, a ban on visits. Against this: it does not say which persons it means, and would keep a field, the other persons whom the law lets the head ban. No words decide between the two (compare BIH-4210 to 4212). The witness supposes that no court has restricted the father's contact. Denying visits for reasons of security (law on the execution of sanctions čl. 96 st. 4) is not at issue, nor are the ban in an epidemic (čl. 57, BIH-4210) and discipline (BIH-3677). Priority: the house rules are a bylaw under this law, so the law is the norm to apply (law_prevails; Ustav RS čl. 108 st. 2); that does not cure the bylaw. Text: the house rules of the correctional home (31/12) are read from the site of the prison in Banja Luka, which reprints the gazette's text; the gazette page was not read. Paragraphs are cited by position, because the page prints no numbers. The law is 13/10 with 61/13 and 68/20 applied in this project; no official consolidated text exists. Lead: documentation/leads/mh-2964-rs-house-rules.md.",
     "found_in": "MH-2964",
-    "found_at": "2027-01-02"
+    "found_at": "2027-01-02",
+    "lean": {
+      "module": "BihLaw.Findings.Bih4208",
+      "theorem": "BihLaw.Findings.Bih4208.conflict"
+    },
+    "open_terms": [
+      {
+        "term": "могла негативно да утичу на процес преваспитања малољетника",
+        "article": "čl. 51 st. 5",
+        "decided_by": "the head of the unit, on the proposal of the treatment service",
+        "why": "the house rules do not say what a bad influence on the re-education is"
+      },
+      {
+        "term": "најбољи интереси дјетета",
+        "article": "čl. 1",
+        "decided_by": "the head of the institution, under the supervision of the court",
+        "why": "the law does not say what the best interests of a child are; the main theorem does not rest on it, only conflict_if_interest_limits"
+      }
+    ]
   },
   {
     "id": "BIH-4209",

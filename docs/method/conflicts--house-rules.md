@@ -18,6 +18,6 @@ Decided in MH-3678 on the RS house rules of the correctional home (31/12), whose
 other reading as a control.
 
 - **A power to limit that names no measure or extent** (čl. 48 st. 2, BIH-4209, rejected) stops where the law's right begins, if it keeps a field beyond that right.
-- **A rule on what follows from a measure** (čl. 110, BIH-4213, rejected) reaches only what the law lets the measure take.
+- **A rule on what follows from a measure** (čl. 110, BIH-4213, and BIH-4205 in MH-3677, rejected) reaches only what the law lets the measure take: granted benefits, not a right the rules also list among the benefits.
 - **A rule that itself names the limit or the figure** (all visits in an epidemic, six months of work, twenty days: čl. 57, 74, 109; BIH-4210 to 4212, proved once): the clause may cut it down or only repeat that the rules stand below the law. Prove both;
   without words that decide, the finding stays a `candidate`.
