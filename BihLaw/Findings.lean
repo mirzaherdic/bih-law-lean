@@ -2990,6 +2990,7 @@ import BihLaw.Findings.Bih2301
 import BihLaw.Findings.Bih2302
 import BihLaw.Findings.Bih2303
 import BihLaw.Findings.Bih2304
+import BihLaw.Findings.Bih2305
 import BihLaw.Findings.Bih2306
 import BihLaw.Findings.Bih2307
 import BihLaw.Findings.Bih2307CrossCheck

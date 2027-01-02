@@ -63,4 +63,6 @@ and the A-5 of Z form 16 supports the reading that Z čl. 98 st. 1 e) meant form
   and 2302 are proved once.
 - **"Samo kolone 3, 4, 5" is not clearly the special rule for later acts**: the forms divide columns 3 to 6, and no others, into rows for the sub-numbers.
   BIH-2303 and 2304 are proved once; the readings that would settle them are proved beside the conflict, and the doubt stays in the findings.
-- **BIH-2305 is left a candidate** (at most five formalizations per issue) and has its own certify issue.
+- **BIH-2305 is proved once** (MH-2145; left over by MH-1745, at most five formalizations per issue). The situation is the making of the one receipt stamp, so čl. 51 st. 5
+  and form 12 have the same scope; read document by document, the rule on values would be the special one. Čl. 99 st. 1 reaches the stamp, since čl. 98 st. 1 f) counts form 12
+  among the forms. The FBiH rulebook has the same stamp (form 2) and has the sum noted on the document (čl. 26 st. 4), not in a field, so no such pair.
