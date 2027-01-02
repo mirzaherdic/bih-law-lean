@@ -24,6 +24,8 @@ three sessions of the new term (`id=8084`, `8087`, `8092`) do not name it, and t
 | BIH-2889 | ŽZH čl. 82 st. 1 tač. i, st. 2 vs čl. 84 st. 1 tač. c (carrying) | permission_conflict |
 | BIH-2890 | ŽP čl. 33 st. 1 (no lending of pistols) vs st. 2 (lending sports weapons) | permission_conflict |
 
+**Decided in MH-2039**: BIH-2887 and 2889 proved once, BIH-2888 rejected (*lex specialis*). No new ŽZH law found on 2. 1. 2027.
+
 ## Dropped, against federal law
 
 - **ŽP čl. 64 st. 2, 'neće odgovarati za nelegalno posjedovanje'**: category B. The KZ does not punish holding what citizens may acquire, so this lifts only the canton's own misdemeanour (as USK čl. 81 in MH-1650). ŽZH čl. 89 st. 5

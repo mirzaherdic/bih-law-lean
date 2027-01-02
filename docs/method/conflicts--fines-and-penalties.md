@@ -146,6 +146,10 @@ from them. Ask first how many misdemeanours there are (čl. 2 st. 1: each is the
   - the heavier item is the class and the lighter one names noise 'iz vozila': the lighter one is special and prevails (Kanton 10 čl. 8 st. 2 and 3, BIH-2967, rejected).
   - the heavier item is on music 'bez odobrenja' (BIH-2899, 2962, proved once): only its limb on too loud recorded music is narrower than the item on noise. Take a live performance over loudspeakers, and prove the limbs one by one.
   - the lighter item is the class and the other is on songs beside banners and graffiti (BIH-2896, proved once): the words may mean songs that disturb by their content. Prove both; the finding stays a `candidate`, also after a cross-check.
+- **Two penal items that cite one article of the same law** (ŽZH weapons law; MH-2039). Compare what each cites:
+  - the same article in the same words: the conditions are equal (BIH-2887, proved once).
+  - one item names a paragraph, the other the whole article ('postupi protivno odredbama članka 75.'): the article is a class, compared whole, and the item on the paragraph prevails (BIH-2888, rejected). An inference: prove the paragraph alone as a control.
+  - one item joins that article to another one, or to other persons (BIH-2889, proved once): compared one by one the conditions are equal, compared whole the other item prevails. Without words that decide, prove both; the finding stays a `candidate`, also after a cross-check.
 - **Two points that punish breaches of different rules**, though by one act: two misdemeanours, no collision.
 - **Two laws of one body**: čl. 12 st. 3 does not separate them. Apply the same-rule test; if they are one, specialis and posterior come next.
 - **Two points of one weapons law on one omission** (MH-1987, BIH-2784 to 2786, proved once). All are inferences: say so, and prove the other reading as a control. A point an amendment added beside an older one it does not mention: no *posterior* inside one act.

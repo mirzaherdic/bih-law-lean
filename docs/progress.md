@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-2039 · ŽZH weapons law within itself: BIH-2887 (lending) and BIH-2889 (carrying) proved once and sent to cross-check; BIH-2888 (record of old weapons) rejected, lex specialis; no new ŽZH weapons law found; method note on two penal items citing one article
 - 2027-01-02 · MH-1922 · Certify: BIH-2635, 2636 and 2639 (state police officers' law against the collective agreement 14/25 and the decision on accommodation) proved once in Lean and sent to a cross-check; BIH-2637 rejected (the police law čl. 84 st. 2 sends to the pay law) and BIH-2638 rejected (lex specialis within one act), each with a theorem.
 - 2027-01-02 · MH-2012 · Certify state veterinary law and plant health law within themselves: BIH-2849 (open term), BIH-2850 and BIH-2854 (definition_defect) proved once; BIH-2852 and BIH-2853 rejected with theorems; rule on fixed fines on the spot added to the method
 - 2027-01-02 · MH-3568 · Extracted the norms of the two Zeničko-dobojski kanton rulebooks on school documentation and records (primary 11/18: 196 norms; secondary and pupils' residences 5/19, 15/19, 15/20: 291 norms), every paragraph and item read; leads recorded, candidate search filed

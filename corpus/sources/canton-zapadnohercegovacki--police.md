@@ -186,7 +186,7 @@ recipe (`https://mupzzh.gov.ba/wp-content/uploads/`).
 communiqués of the 2nd and 3rd sessions of the new term (`id=8087`, `id=8092`, the last of 23. 12. 2026). When it is adopted,
 5/17 is to be replaced. MH-1666 (25. 12. 2026): the Assembly added to its 26th session (10. 6. 2026) and adopted a
 conclusion accepting the report on the public debate on the draft (communiqué `id=7077`); no adopted law was found there, in the later communiqués or on the Ministry's site. MH-2037 (28. 12. 2026): the same, with
-  every item linked on the Assembly's front page up to `id=8092`. The laws on public events and peaceful assembly (17/24) do not touch 4/09.
+  every item linked on the Assembly's front page up to `id=8092`. MH-2039 (2. 1. 2027): the same; the front page still ends at `id=8092`, and the Ministry's page lists only 5/17 to 2/21. The laws on public events and peaceful assembly (17/24) do not touch 4/09.
 
 ## ŽZH: base for police salaries, 2024 to 2026 (MH-1842)
 

@@ -3,7 +3,7 @@
   "title": "Legal person that keeps no record of its old and trophy weapons in Županija Zapadnohercegovačka: fine of 500–4.000 KM (Zakon o oružju i streljivu čl. 82 st. 1 tač. p) vs 1.000–15.000 KM (čl. 83 st. 1 tač. j)",
   "kind": "permission_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "medium",
   "norms": [
     {
@@ -54,5 +54,10 @@
   ],
   "explanation": "Who: the misdemeanour court and a museum with an approval to collect old weapons that keeps no record of them. Čl. 82 tač. p) names the breach of čl. 75 st. 2; čl. 83 tač. j) every breach of čl. 75, so this one too. The same omission of the same person against the same rule is one misdemeanour, and both ranges bound the one fine. Witness: a fine of 10.000 KM, allowed by čl. 83 and above the ceiling of čl. 82. The responsible person: 100–2.000 KM (čl. 82 st. 2) and 100–500 KM (čl. 83 st. 2), so 1.000 KM is allowed by the first and above the ceiling of the second. If they were two misdemeanours each range would bound its own fine and nothing would collide (FBiH Zakon o prekršajima čl. 24; control `no_collision_if_two`). Read as two duties only, the ranges share amounts and nothing collides; that doubt is the one weighed in BIH-0096. Specialis is the main doubt: tač. p) names one paragraph, tač. j) the whole article, so tač. p) may be the special point and prevail. Against that, the paragraphs of čl. 75 put different duties on different persons (sports clubs, collectors, repairers, ranges, dealers), alternatives that docs/method/conflicts.md compares one by one, and for st. 2 the two points then say the same. Prove both. A mitigated fine (Zakon o prekršajima čl. 19) can go below a minimum, never above a ceiling: take the witness above the ceiling. A new cantonal weapons law was in public debate in April 2026 and was not found adopted on 25. 12. 2026: check again before certifying.",
   "found_in": "MH-1668",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2888",
+    "theorem": "BihLaw.Findings.Bih2888.not_genuine"
+  },
+  "rejected_reason": "Settled by lex specialis within the act, proved in Lean (MH-2039): BihLaw.Findings.Bih2888.not_genuine (settled, more_specific). Both items punish a collector that keeps no record of its old and trophy weapons, and the ranges collide for a fine of 10.000 KM (collide). But čl. 82 st. 1 tač. p names this one breach ('ne vodi propisanu evidenciju (članak 75. stavak (2))'), while čl. 83 st. 1 tač. j names the breach of the provisions of čl. 75 as a class, which is compared whole (docs/method/conflicts--fines-and-penalties.md, 'Two fine ranges for one act'). Every case of tač. p is a case of tač. j; tač. j also has the records of clubs, repairers, ranges and dealers and the permanent keeping and handing over of all records (st. 6). So tač. p prevails: 500 to 4.000 KM, and for the responsible person 100 to 2.000 KM (settled_responsible). Each item keeps a use. The result is the same if only the collector's own duties are compared, since a collector that made the record and did not keep it falls under tač. j alone (settled_for_collectors). This is an inference, no clause. The reading not taken cuts tač. j down to čl. 75 st. 2 alone; then the conditions are equal and the conflict is genuine (genuine_if_paragraph_alone)."
 }
