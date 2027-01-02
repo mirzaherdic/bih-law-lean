@@ -239,6 +239,7 @@ Every block of the conventions for kinds of act (`corpus/conventions/<domain>.md
 | Rights of veterans (MH-1589, 33/04) | `conventions/social-protection.md` |
 | Demobilised veterans and the control of legality (MH-1609, 54/19 and 82/09) | `conventions/social-protection.md` |
 | The Tuzla Canton laws on social protection and on supplementary rights of veterans (MH-3280) | `conventions/social-protection.md` |
+| Cantonal families law and veterans' law (MH-3308, the West Herzegovina laws 22/22 and 3/20) | `conventions/social-protection.md` |
 | Cantonal law on supplementary rights of veterans (MH-3296, Kanton Sarajevo 31/22) | `conventions/social-protection.md` |
 | Yearly instruction on amounts (MH-3296, Kanton Sarajevo 20/26) | `conventions/social-protection.md` |
 | The RS law on social protection (MH-3056, 37/12) | `conventions/social-protection.md` |

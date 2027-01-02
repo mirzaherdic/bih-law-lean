@@ -8,7 +8,7 @@ Parts of this file, split off by subject (`scripts/split_doc.py`); read the one 
 `corpus/notes/canton-zapadnohercegovacki--spatial-planning.md`: spatial planning and construction;
 `corpus/notes/canton-zapadnohercegovacki--education.md`: education laws and the rulebooks of MH-3188;
 `corpus/notes/canton-zapadnohercegovacki--education-bylaws.md`: rulebooks on schools, adult, higher and vocational education (MH-3189);
-`corpus/notes/canton-zapadnohercegovacki--social-protection.md`: social protection and civilian war victims (MH-3307).
+`corpus/notes/canton-zapadnohercegovacki--social-protection.md`: social protection and civilian war victims (MH-3307), families with children and supplementary rights of veterans (MH-3308).
 
 ## Health care laws (MH-213)
 

@@ -1,4 +1,4 @@
-# Notes on single acts: Zapadnohercegovački kanton: social protection and civilian war victims.
+# Notes on single acts: Zapadnohercegovački kanton: social protection and civilian war victims, families with children, supplementary rights of veterans.
 
 Part of `corpus/notes/canton-zapadnohercegovacki.md`, which names the other parts.
 
@@ -18,3 +18,29 @@ Act: `canton-zapadnohercegovacki/zakon-o-socijalnoj-zastiti-zastiti-civilnih-zrt
   čl. 201 ('do donošenja ovog Zakona', although čl. 202 ends the old regulations on entry into force).
 - **Leads for the candidate search (MH-3310), not examined here**: čl. 32 st. 1 (8 days) and čl. 127 (15 days) for reporting a change; čl. 16 (60 for women, 65 for men)
   and čl. 23 point 2 (65 for all), čl. 140 (55 and 65); čl. 129 has no group for 50%; čl. 84 st. 7 excludes an appeal against the decision.
+
+## Families with children; supplementary rights of veterans (MH-3308)
+
+Acts: `canton-zapadnohercegovacki/zakon-o-zastiti-obitelji-s-djecom` (the law),
+`canton-zapadnohercegovacki/naputak-o-postupku-ostvarivanja-prava-iz-zakona-o-zastiti-obitelji-s-djecom` (the Naputak), the three decisions
+`canton-zapadnohercegovacki/odluka-o-utvrdjivanju-visine-…` of 3/25 and 12/23,
+`canton-zapadnohercegovacki/zakon-o-dopunskim-pravima-branitelja-i-clanova-njihovih-obitelji` (the veterans' law).
+
+- **Amounts.** The decisions of 3/25 (500 and 550 KM a month) were probably replaced by 1/26, not found; the norm on each amount says so in
+  its conditions. State no amount for 2026 from them. The equipment of a newborn is 500 KM once (12/23); no later decision was found.
+- The decisions of 3/25 enter into force on the day they were adopted (31 January 2025), before their publication (11 February 2025), and
+  apply from 1 January 2025.
+- **References wrong as printed**, named in the norms' conditions or action: Naputak čl. 6 st. (5) cites 'stavka (1) točke c)' (meant: st. (2) c));
+  Naputak čl. 8 st. (1) c) cites the exceptions of čl. 5 'stavak (3) ili (4)', which 16/23 moved to st. (4) and (5) when it inserted st. (3);
+  veterans' law čl. 3 a) and čl. 6 st. (1) cite st. (1) of čl. 3, which numbers no paragraph.
+- **The Naputak and the law differ** (leads for the search MH-3311, not judged here): Naputak čl. 13 st. (3) f) asks an employed mother for proof of
+  one year of residence of hers or of the father, and the law's čl. 21 sets only nine months of service (čl. 4 st. (1) asks for residence, without a
+  period); Naputak čl. 16 st. (2) b) counts the year of residence back from the opening of the maternity leave, the law's čl. 30 st. (4) from the birth;
+  Naputak čl. 18 st. (3) ends the support of a mother not employed when the child is placed in care, a ground the law does not have.
+- **Children's Week**: čl. 43 st. (1) has the amount collected during the whole of October, čl. 52 st. (1) fines not collecting it 'za vrijeme “Dječjeg
+  tjedna”', which čl. 42 st. (1) makes the first week of October.
+- **Subsistence benefit** (veterans' law čl. 35–44): the service for veterans' protection decides, the Ministry of Veterans on appeal (čl. 38, 40); for the
+  other rights paid by the Canton it is the Ministry and then the Government (čl. 48 st. (2) and (3)). In čl. 41 st. (1) the income condition
+  printed after f) is a condition of the norms on b) to f); g) (17/20) has none.
+- čl. 31 st. (2) of the veterans' law repeats čl. 16 st. (2), with 'u svrhu liječenja', although its aid is for social need. čl. 54 st. (2) prints its fine
+  (500 to 1,000) without a currency; its norm has it in KM, as in st. (1).
