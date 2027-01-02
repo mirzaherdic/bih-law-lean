@@ -128,6 +128,8 @@ describes, and that the article prevails if the definition limits every issue.
 
 Brčko law on persons with mental disorders čl. 14 st. 1 against the later health care law čl. 41 st. 1 (MH-3550, MH-3971, BIH-4080, proved twice): compared by the file, the ban is special and earlier and the conflict genuine; compared whole, with everyone the ban
 shuts out, the conditions cross and the later right prevails; if the ban is only about other persons, nothing collides. Prove all three; without words that decide, the finding stays a `candidate`.
+So too within one act, a judge's right to know the evidence against them beside the secrecy of the investigation 'izuzev za Vijeće' (Zakon o VSTV-u čl. 68 tač. a, 71 st. 1; MH-2181, BIH-2362, proved twice): compared whole the conditions cross and the
+conflict is genuine, compared by the file the right is special and prevails.
 
 ## A law that refers a matter to another law
 
