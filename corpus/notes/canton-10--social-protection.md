@@ -21,6 +21,7 @@ Acts: `canton-10/zakon-o-socijalnoj-skrbi`, `canton-10/odluka-o-pravu-na-naknadu
   (review delays enforcement) stands beside the urgent decisions of čl. 174; čl. 192 st. 5 counts the 15 days for an objection from the receipt of the
   objection; čl. 196 gives 15 days for the report and 20 for its delivery; čl. 132 cites čl. 122 for services that are in čl. 125; the instruction asks
   proof of unfitness of men under 65 and women under 60, the ages of čl. 30.
+- **Searched (MH-3305)**: BIH-4411 to 4426, `documentation/leads/mh-3305-k10-social-protection.md`. BIH-4422 cites the decision of 10/23: whoever replaces it (MH-3512) rereads it on the new text.
 
 ## Employment mediation, child and maternity allowances, health insurance of the uninsured (MH-3302)
 

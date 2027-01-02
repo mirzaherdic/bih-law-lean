@@ -1,0 +1,125 @@
+{
+ "act_dir": "canton-10/zakon-o-socijalnoj-skrbi",
+ "act": "Zakon o socijalnoj skrbi",
+ "jurisdiction": "canton-10",
+ "canton_name": "10",
+ "rank": "law",
+ "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+ "version": "Narodne novine Hercegbosanske županije 5/98, 6/23, as read in corpus/",
+ "id": "k10-zss-68",
+ "module": "K10Zss68",
+ "title": "Kanton 10 social protection law čl. 68 st. 1, 2 and čl. 69 st. 1: the school through which a child is trained for life and work, by age and by finished primary education",
+ "situation": {
+  "name": "TrainingChild",
+  "doc": "A child hindered in development who is to be trained for independent life and work, by completed years of age and by whether primary education is finished."
+ },
+ "measures": [
+  {
+   "field": "age",
+   "name": "navršene godine života",
+   "unit": "godina",
+   "evidence": {
+    "article": "čl. 68 st. 1",
+    "quote": "do navršenih 15 godina života"
+   }
+  }
+ ],
+ "features": [
+  {
+   "field": "finishedPrimary",
+   "kind": "bool",
+   "name": "završeno osnovno obrazovanje",
+   "evidence": {
+    "article": "čl. 69 st. 1",
+    "quote": "daje dijete završilo osnovno obrazovanje"
+   }
+  }
+ ],
+ "outcome": {
+  "kind": "enum",
+  "type": "School",
+  "doc": "the school through which the right is exercised",
+  "values": [
+   {
+    "ctor": "primary",
+    "label": "osnovno školovanje"
+   },
+   {
+    "ctor": "secondary",
+    "label": "srednje škole"
+   }
+  ]
+ },
+ "rules": [
+  {
+   "cite": "čl. 68 st. 1",
+   "norm": "canton-10/zakon-o-socijalnoj-skrbi#cl-68-1",
+   "given": [],
+   "when": [
+    [
+     "le",
+     "age",
+     15
+    ]
+   ],
+   "out": "primary",
+   "evidence": "do navršenih 15 godina života kroz osnovno školovanje u redovnim školama"
+  },
+  {
+   "cite": "čl. 68 st. 2",
+   "norm": "canton-10/zakon-o-socijalnoj-skrbi#cl-68-2",
+   "given": [
+    [
+     "finishedPrimary",
+     false,
+     "nisu bila u stanju završiti osnovno školovanje"
+    ]
+   ],
+   "when": [
+    [
+     "le",
+     "age",
+     18
+    ]
+   ],
+   "out": "primary",
+   "evidence": "do navršenih 18 godina života ukoliko zbog fizičkih ili psihičkih smetnji nisu bila u stanju završiti osnovno školovanje"
+  },
+  {
+   "cite": "čl. 69 st. 1",
+   "norm": "canton-10/zakon-o-socijalnoj-skrbi#cl-69-1",
+   "given": [
+    [
+     "finishedPrimary",
+     true,
+     "daje dijete završilo osnovno obrazovanje"
+    ]
+   ],
+   "when": [
+    [
+     "ge",
+     "age",
+     15
+    ]
+   ],
+   "out": "secondary",
+   "evidence": "sa navršenih 15 godina, odnosno 18 godina života ostvaruju pravo na školovanje i osposobljavanje za samostalni život i rad kroz redovne srednje škole ili srednje škole specijalnog tipa koje mogu imati internatski smještaj, ako su ispunjeni slijedeći uvjeti:\n- daje dijete završilo osnovno obrazovanje"
+  }
+ ],
+ "readings": [
+  "'Do navršenih 15 godina' is taken as at most 15, as the tool reads 'do'; if the limit is the birthday itself the two rules do not meet at 15.",
+  "'Odnosno 18 godina' in čl. 69 st. 1 is the age of the children of čl. 68 st. 2, who finish primary school later; the lower age, 15, is used.",
+  "'Daje dijete' is the gazette's slip for 'da je dijete'."
+ ],
+ "outside": [
+  {
+   "article": "čl. 69 st. 1",
+   "quote": "da postoji vjerojatnost da se osposobljavanje djeteta može postići u trajanju od četiri godine",
+   "status": "unsupported",
+   "why": "The likelihood of training within four years is a forecast by the professional commission, an open term."
+  }
+ ],
+ "variants": [],
+ "known": [],
+ "no_domain_why": "The act does not say that every child has one of the two outcomes."
+}

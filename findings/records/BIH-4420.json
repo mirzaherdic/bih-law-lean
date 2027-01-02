@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4420",
+  "title": "Director of a centre for social care in Kanton 10 who was fined or given a suspended sentence for a listed offence: must be dismissed (Zakon o socijalnoj skrbi čl. 104) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 104",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "Ravnatelja centra za socijalnu skrb razrješuje osnivač na način utvrđen Zakonom o ustanovama, te ako je: • pravomoćno osuđen za kazneno djelo protiv života i tijela"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 118 st. 1 tač. a",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Krivični zakon Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+      "article": "čl. 117 st. 2",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+      "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+    }
+  ],
+  "explanation": "Shape of the certified BIH-2665. Addressee: the municipality as founder. Witness: a director is given a suspended sentence for causing bodily injury through negligence. Čl. 104, in the paragraph on dismissal (the sixth of the article), has the founder dismiss a director finally convicted of an offence against life and body and names no sentence. Losing a function in a legal person is a legal consequence of a conviction (KZ čl. 118 st. 1 tač. a), and none can follow a suspended sentence. Doubts: (1) 'razrješuje' may be a power, as in čl. 42 of the cantonal Zakon o ustanovama ('može razriješiti'); then the founder can honour both by keeping the director; (2) the dismissal may be read as loss of trust, not a consequence of the conviction; (3) the competence of the federal general part over the canton. Priority: two legal orders, no clause settles the pair. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

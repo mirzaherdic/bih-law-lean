@@ -1,0 +1,230 @@
+{
+ "issue": "MH-3305",
+ "kind": "sweep",
+ "title": "Kanton 10 social protection law, its instruction and the base of the maintenance aid, within themselves, with each other and against the FBiH laws they meet",
+ "date": "2027-01-02",
+ "acts": [
+  {
+   "dir": "canton-10/zakon-o-socijalnoj-skrbi",
+   "fingerprint": "0033c6439bcced586548b3471fabe98518807826d2bc234907edc34443fa45cd",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/naputak-za-primjenu-zakona-o-socijalnoj-skrbi",
+   "fingerprint": "1c7a3bc363cf8501f290da69c4fc4a7b1768e5cac1f5f4a347627c8bab800f83",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  },
+  {
+   "dir": "canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje",
+   "fingerprint": "dca81859c4560406dd6f3e884725f7a53c8fd09d2d73ae36804b1357ec661592",
+   "coverage": {
+    "paragraphs_unread": 0,
+    "paragraphs_ambiguous": 0,
+    "items_unread": 0,
+    "items_ambiguous": 0
+   }
+  }
+ ],
+ "techniques": {
+  "semantic": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–243 (all)",
+     "instruction čl. 1–6 (all)",
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The three acts read whole, alone and together, and against the FBiH articles listed in the leads file. Dropped pairs with their reasons are there, and the laws not read are named there.",
+    "findings": [
+     "BIH-4411",
+     "BIH-4412",
+     "BIH-4413",
+     "BIH-4414",
+     "BIH-4415",
+     "BIH-4416",
+     "BIH-4417",
+     "BIH-4418",
+     "BIH-4419",
+     "BIH-4420",
+     "BIH-4421",
+     "BIH-4422",
+     "BIH-4423",
+     "BIH-4424",
+     "BIH-4426"
+    ],
+    "related": [
+     "BIH-4132",
+     "BIH-2126",
+     "BIH-2130",
+     "BIH-2132",
+     "BIH-0381"
+    ],
+    "whole_act": true
+   }
+  ],
+  "finite_case": [
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 14, 28, 30, 50–58, 82–86, 151",
+     "instruction čl. 3, 4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The categories of users, kinds of care and grounds of exclusion are yes/no conditions, but inside each act they lead to one outcome or to rights that can stand together; where outcomes differ, the other rule stands in another act (law against instruction, canton against FBiH), and a schedule takes one act. Compared by reading, not searched by the tool."
+   }
+  ],
+  "threshold_grid": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 68 st. 1, 2",
+     "law čl. 69 st. 1"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md",
+     "scripts/discovery/schedules/k10-zss-68.json",
+     "BihLaw/Discovery/K10Zss68.lean"
+    ],
+    "note": "Age and finished primary school against the school through which the right is exercised. Fresh Lean search: one raw overlap, at exactly 15 with primary school finished (st. 1 of čl. 68 and of čl. 69). Dropped after rereading: both articles give a right, neither forbids the other school, and the overlap exists only if 'do navršenih 15' includes the birthday. No gap was searched, as the act names no such domain.",
+    "command": [
+     "python3 scripts/discovery/run.py --search --only k10-zss-68"
+    ]
+   },
+   {
+    "state": "unsupported",
+    "provisions": [
+     "law čl. 20, 29, 48–51, 55, 58, 72, 74, 97, 216",
+     "decision točka I"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Limits and amounts are shares or multiples of the base, of the average pay or of the price of a place: computed values of several measures. Compared by reading. Whether 130 KM is at least 10% of the average pay (čl. 20) was not decided: the law does not say net or gross and the corpus has no pay statistics."
+   },
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law čl. 12, 91, 96, 104, 109, 116, 117, 120, 124, 128, 132, 147, 173, 174, 185, 190, 192, 196, 199, 204, 231–235",
+     "instruction čl. 2–4"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The other amounts and periods are deadlines, fine ranges or single conditions of different measures, with no second rule of the same act on the same case. Triage gave one eligible group, čl. 104: years of experience and months of an acting director, two measures."
+   }
+  ],
+  "dead_rule": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 1–243 (all)",
+     "instruction čl. 1–6 (all)",
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Every joined condition and in-text reference read.",
+    "findings": [
+     "BIH-4425"
+    ],
+    "whole_act": true
+   }
+  ],
+  "impossible_duty": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–243 (all)",
+     "instruction čl. 1–6 (all)",
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "Every duty read with its time limit and starting event. Čl. 174 st. 2 (written decision eight days from the request), čl. 192 st. 5 and the enclosures of the instruction (čl. 3 items 3, 7) are looked at in the leads file.",
+    "whole_act": true
+   }
+  ],
+  "definition_defect": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–243 (all)",
+     "instruction čl. 1–6 (all)",
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "definitions.py finds no definition, circle or pair in the three acts. The five terms of law čl. 2 (bullets the tool does not take) and čl. 24, 30, 133 and instruction čl. 4 st. 2 were read by hand: 'samac' and 'obitelj' fit together, and foster care is described twice with the same content.",
+    "command": [
+     "python3 scripts/corpus/definitions.py corpus/canton-10/zakon-o-socijalnoj-skrbi corpus/canton-10/naputak-za-primjenu-zakona-o-socijalnoj-skrbi corpus/canton-10/odluka-o-visini-osnovice-pomoci-za-uzdrzavanje"
+    ],
+    "whole_act": true
+   }
+  ],
+  "gap": [
+   {
+    "state": "searched_no_defect",
+    "provisions": [
+     "law čl. 1–243 (all)",
+     "instruction čl. 1–6 (all)",
+     "decision točke I–IV (all)"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The domain of law čl. 1 (users, rights, procedure, institutions, supervision) read against the chapters. No time limit for the review of čl. 174a and no fine for some duties are silence; the Zakon o upravnom postupku and the Zakon o ustanovama apply beside the law (čl. 13, 94, 160).",
+    "whole_act": true
+   }
+  ],
+  "temporal_scope": [
+   {
+    "state": "found",
+    "provisions": [
+     "law čl. 174, 174a, 236–243",
+     "6/23 čl. 49–51",
+     "instruction čl. 1, 6",
+     "decision točke III, IV"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The instruction (3/21, 8/21) is older than 6/23 and was not found adapted to it (BIH-4424). Čl. 174a came with 6/23 beside čl. 174 of 1998 (BIH-4426). The decision entered into force before its publication (BIH-4422); a later decision of 3/25 that repeals it is not in the corpus (MH-3512).",
+    "findings": [
+     "BIH-4422",
+     "BIH-4424",
+     "BIH-4426"
+    ]
+   }
+  ],
+  "joint_compliance": [
+   {
+    "state": "not_applicable",
+    "provisions": [
+     "law čl. 20, 118"
+    ],
+    "evidence": [
+     "documentation/leads/mh-3305-k10-social-protection.md"
+    ],
+    "note": "The composition of the home's board (three, one, one) and the shares of family members (added up, not parts of one whole) give no duties that compete for one limited quantity."
+   }
+  ]
+ }
+}

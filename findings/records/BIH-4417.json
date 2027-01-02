@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4417",
+  "title": "Home in Kanton 10 whose founder closes it and has more than ten residents left after six months: the ministry takes over the building and equipment without compensation (Zakon o socijalnoj skrbi čl. 117 st. 4) vs ownership may be taken or limited in the public interest with compensation (FBiH Zakon o stvarnim pravima čl. 20)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 117 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "objekt i opremu preuzima, bez naknade osnivaču, Ministarstvo nadležno za poslove socijalne skrbi koje će skrbiti o korisnicima dok se njihov smještaj ne riješi"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 115 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "trgovačko društvo, udruga i druga domaća i strana pravna i fizička osoba može osnovati dom socijalne skrbi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o stvarnim pravima",
+      "gazette": "Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)",
+      "article": "čl. 20",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+      "quote": "Pravo vlasništva može u javnom interesu biti oduzeto ili ograničeno uz naknadu, u skladu sa zakonom."
+    }
+  ],
+  "explanation": "Addressee: the ministry. Witness: a company closes its home; after the six months of st. 1 twelve residents are still there, and the ministry takes over the company's building for up to six months. The cantonal law has it do so without compensation; the federal law ties a limitation of ownership in the public interest to compensation. Doubts: (1) 'u skladu sa zakonom' may let a special law decide whether compensation is due, and čl. 8 st. 4 of the same law leaves that to special laws for goods of general interest; (2) the founder caused the situation by not finding other places (st. 2, 3), so the takeover may be seen as making good a duty rather than a limitation in the public interest; (3) the founder may not own the building. Priority: two legal orders, no clause of either settles the pair; the federal law is the later one (66/13). The FBiH law on expropriation is not in the corpus and was not read. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

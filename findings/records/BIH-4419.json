@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4419",
+  "title": "Person charged with an offence punishable by up to five years who wants to provide counselling or home care independently in Kanton 10: barred once an investigation or criminal proceedings run (Zakon o socijalnoj skrbi čl. 143 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 143 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "ne može obavljati osoba protiv koje se vodi istražni ili kazneni postupak"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+      "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+      "article": "čl. 19",
+      "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+      "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+    }
+  ],
+  "explanation": "Shape of BIH-3435 (civil service of Kanton 10) and the certified BIH-3302. Addressee: the ministry that decides on the approval (čl. 144). Witness: an investigation is opened against an applicant for an offence punishable by up to three years; there is no indictment and no judgment. The cantonal law bars the person from that moment, earlier still than the indictment; under the federal law the consequence begins with the convicting judgment, and for graver offences with the confirmation of the indictment. Doubts as in the siblings: čl. 19 may speak only of rights a person already has, or the bar may be a condition of the activity; then nothing collides. Priority: two legal orders, no clause settles the pair. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

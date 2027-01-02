@@ -26651,6 +26651,60 @@
       }
     },
     {
+      "schedule": "k10-zss-68",
+      "pair": [
+        "čl. 68 st. 1",
+        "čl. 69 st. 1"
+      ],
+      "witness": {
+        "assignment": 1,
+        "features": {
+          "finishedPrimary": true
+        },
+        "point": [
+          15
+        ]
+      },
+      "verdict": "genuine",
+      "lean": {
+        "module": "BihLaw.Discovery.K10Zss68",
+        "theorem": "BihLaw.Discovery.K10Zss68.genuine_c68_1_c69_1"
+      },
+      "constraints_broken": [],
+      "duplicate_of": [],
+      "new": true,
+      "finding_draft": {
+        "title": "Kanton 10 social protection law čl. 68 st. 1, 2 and čl. 69 st. 1: čl. 68 st. 1 and čl. 69 st. 1 both apply at navršene godine života = 15 godina (finishedPrimary = true)",
+        "kind": "duty_conflict",
+        "scope": "intra_act",
+        "status": "candidate",
+        "severity": "medium",
+        "norms": [
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o socijalnoj skrbi",
+            "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+            "article": "čl. 68 st. 1",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+            "quote": "do navršenih 15 godina života kroz osnovno školovanje u redovnim školama"
+          },
+          {
+            "jurisdiction": "canton:10",
+            "rank": "law",
+            "act": "Zakon o socijalnoj skrbi",
+            "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+            "article": "čl. 69 st. 1",
+            "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+            "quote": "sa navršenih 15 godina, odnosno 18 godina života ostvaruju pravo na školovanje i osposobljavanje za samostalni život i rad kroz redovne srednje škole ili srednje škole specijalnog tipa koje mogu imati internatski smještaj, ako su ispunjeni slijedeći uvjeti:\n- daje dijete završilo osnovno obrazovanje"
+          }
+        ],
+        "explanation": "Found by the MH-394 threshold-grid search with finite features on k10-zss-68: at navršene godine života = 15 godina (finishedPrimary = true) both čl. 68 st. 1 and čl. 69 st. 1 apply and fix different outcomes. Priority: crossing conditions in one act: no priority rule settles it (GenuineConflictAt proved at the grid point). Readings taken as input: 'Do navršenih 15 godina' is taken as at most 15, as the tool reads 'do'; if the limit is the birthday itself the two rules do not meet at 15. 'Odnosno 18 godina' in čl. 69 st. 1 is the age of the children of čl. 68 st. 2, who finish primary school later; the lower age, 15, is used. 'Daje dijete' is the gazette's slip for 'da je dijete'. Not modelled: čl. 69 st. 1 (The likelihood of training within four years is a forecast by the professional commission, an open term.).",
+        "found_in": "MH-394",
+        "found_at": "2026-12-16"
+      }
+    },
+    {
       "schedule": "ks-jrm-10",
       "pair": [
         "čl. 10 st. 2",

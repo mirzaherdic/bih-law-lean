@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4414",
+  "title": "Care allowance of an elderly person in Kanton 10 when the household's income for the maintenance aid is worked out: counted, as the list of exceptions names only the allowance of persons with disabilities under the federal law (Zakon o socijalnoj skrbi čl. 24) vs money received for care by another person is not counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+  "kind": "duty_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 24 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "smatraju se sva financijska i materijalna sredstva koja samac ili obitelj ostvari po osnovu rada, mirovine, prihoda po osnovu prava iz braniteljsko-invalidske zaštite i zaštite civilnih žrtava rata, prihoda od imovine ili na drugi način"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 24 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "ne uračunava se novčana naknada za tjelesno oštećenje, dječji dodatak, nagrade, otpremnine, alimentacije, stipendije, jednokratne pomoći te osobna invalidnina, dodatak za njegu i pomoć druge osobe i ortopedski dodatak osobe s invaliditetom i osobe ometene u tjelesnom i duševnom razvoju sukladno važećem federalnom zakonu iz oblasti socijalne skrbi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 27 st. 3",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma, novčane naknade za pomoć i njegu od strane drugog lica, dodatka na djecu i stipendije učenika i studenata"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 26 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Novčanu naknadu za pomoć i njegu od drugog lica mogu ostvariti lica iznad 65 godina života"
+    }
+  ],
+  "explanation": "Addressee: the centre for social care. Witness: a household applies for the maintenance aid; the grandmother, 78, receives the cantonal allowance for help and care (čl. 50, 55), which is the allowance of federal čl. 26 st. 1 for persons over 65. Federal čl. 27 st. 3 names exactly that allowance and forbids counting it. Cantonal čl. 24 st. 1 counts all means received 'na drugi način', and st. 2 takes out the 'dodatak za njegu i pomoć' of persons with disabilities 'sukladno važećem federalnom zakonu', not the cantonal 'doplatak za pomoć i njegu'. Main doubt: the words 'osobe s invaliditetom … sukladno …' may belong to the orthopaedic supplement only, or 'dodatak za njegu i pomoć' may be meant for every such allowance (čl. 52 itself writes 'Dodatak za pomoć i njegu' for the cantonal one); then nothing collides. BIH-2130 is the reverse case in Kanton Sarajevo, about allowances of other laws. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

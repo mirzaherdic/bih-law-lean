@@ -1,0 +1,45 @@
+{
+  "id": "BIH-4425",
+  "title": "Social care trainee in Kanton 10 who passes the professional exam before a year of traineeship is over may stay a trainee until then (Zakon o socijalnoj skrbi čl. 186 st. 2), but the right to sit the exam arises only after that year (čl. 186 st. 1)",
+  "kind": "dead_rule",
+  "scope": "intra_act",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 186 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "Ako vježbenik položi stručni ispit prije isteka roka iz stavka 1. ovoga članka može ostati u svojstvu vježbenika do isteka toga roka."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 186 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "Nakon isteka godine dana obavljenog vježbeničkog staža stručni djelatnici stječu pravo polaganja stručnog ispita pred ispitnim povjerenstvom ministarstva nadležnog za poslove socijalne skrbi."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 185 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "Vježbenički staž za djelatnike s visokom i višom stručnom spremom traje 12 mjeseci, a za djelatnike srednje stručne spreme 6 mjeseci."
+    }
+  ],
+  "explanation": "St. 2 supposes an exam passed before the year of st. 1 has run; st. 1 lets nobody sit it before. So the condition of st. 2 cannot be met. With čl. 185 st. 1 st. 1 also puts the exam of staff with secondary education, whose traineeship lasts six months, out of reach, unless the traineeship is extended (čl. 185 st. 2): they never complete a year of it. Doubts: (1) a commission might let a trainee sit the exam early although the trainee has no right to it; then st. 2 has a case; (2) 'roka iz stavka 1.' may have been meant for the traineeship of čl. 185 st. 1, and the exam in another field (čl. 189) is another exam. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02",
+  "defect": {
+    "rule_norm": 1,
+    "condition": "položi stručni ispit prije isteka roka iz stavka 1. ovoga članka",
+    "why_unsatisfiable": "Under st. 1 the right to sit the exam before the ministry's commission arises only after a year of completed traineeship, and that year is the period st. 2 names, so no trainee can have passed the exam before it runs out."
+  }
+}

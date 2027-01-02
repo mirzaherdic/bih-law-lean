@@ -237584,6 +237584,750 @@
     "explanation": "Who: the body that pays the child allowance. Witness: a family with three children, one of them with an established disability of 90 %. The basic amount in 2026 is 56 KM (7 % of 800 KM). St. 4 and st. 5 each add a share of 'iznosa dodatka na djecu': 28 KM and 5.60 KM, together 89.60 KM. The instruction gives 92.40 KM, which is 56 × 1.5 × 1.1: it takes the 10 % on the amount already raised. The difference is 2.80 KM a child each month, in the family's favour. Priority: the law stands over the instruction. Doubts: (1) 'iznos dodatka' in st. 5 may be the amount the family has after st. 4, and then 92.40 KM is right. (2) st. 3 lets the Ministry set the basic amount and gives only a minimum, so a higher payment may be within its power; but the instruction sets the basic amount at 56 KM and cites st. 4 and 5 for this item. Text: the instruction as published; the law as consolidated by the project, not an official consolidated text. Record: documentation/leads/mh-3300-ks-veterans-law.md."
   },
   {
+    "id": "BIH-4411",
+    "title": "Notice before a social care institution discharges a resident it can no longer care for, Kanton 10: at least three months before (Zakon o socijalnoj skrbi čl. 96) vs at most two months before (FBiH Zakon o osnovama socijalne zaštite čl. 44)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 96",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "ustanova je obvezna, najmanje 3 mjeseca prije otpuštanja korisnika, obavijestiti Centar za socijalnu skrb koji je donio odluku o smještaju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 44",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "ustanova je dužna, najviše dva mjeseca prije otpuštanja tog lica, obavijestiti centar za socijalni rad koji je donio odluku o njegovom smještaju"
+      }
+    ],
+    "explanation": "Addressee: an institution of social care in Kanton 10. Witness: a resident's condition changed so that the home has no conditions for suitable treatment, and the home fixes the day of discharge. The canton wants the centre told at least three months before that day, the federal law at most two months before; no single day of notice meets both. Discharge contrary to čl. 44 is a misdemeanour of the institution (federal čl. 98 st. 1). Doubts: (1) 'najviše' may be a slip for 'najmanje'; the corpus text keeps it, and as 'at least two months' the longer cantonal notice would honour both; the gazette page of 1999 was not read. (2) Two notices, one three months and one two months before, might be said to meet both; each article speaks of one notice, and the federal one puts a limit on how early it is given. (3) The canton regulates the work of institutions (federal čl. 49 st. 1), but čl. 44 itself regulates this notice. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4412",
+    "title": "Maintenance aid in Kanton 10 for a mother with a baby, registered as unemployed, who turns down a job: deemed able to support herself and refused (Zakon o socijalnoj skrbi čl. 25, 27, 28) vs counted as prevented from working and entitled under three conditions (FBiH Zakon o osnovama socijalne zaštite čl. 22, 23)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 25",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Pravo na pomoć za uzdržavanje nema samac niti član obitelji koji: • može sam sebe uzdržavati"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 27",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "osoba može sama sebe uzdržavati ako je uredno prijavljena kod službe za zapošljavanje te odbije ponuđeno zaposlenje neovisno o stručnoj spremi"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 28",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "Odredbe iz članka 27. ovoga Zakona ne odnose se na:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 19",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "na način i pod uvijetima propisanim ovim i Federalnim Zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 22 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 23 tač. 4",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "roditelji, očuh, maćeha ili usvojilac koji se stara o jednom ili više djece do jedne godine života, a nema članove porodice ni srodnike koje su po zakonu obavezni da ga izdržavaju"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 19 st. 2",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+      }
+    ],
+    "explanation": "Witness: a single mother of a five-month-old child, without income and without relatives obliged or able to maintain her, is registered with the employment service and turns down an offered job to care for the child. Federal čl. 23 item 4 counts her as prevented from working, so she meets the three conditions of čl. 22 st. 1. Cantonal čl. 27 deems whoever refuses a job able to support themselves and čl. 25 then denies the aid. Čl. 28 exempts the wholly unfit, children of 15 to 18, students to 26, persons with lasting impairments and carers of an ill relative, but neither a pregnant woman nor the parent of a baby (federal čl. 23 items 3 and 4). The same clash meets a regular student aged 26, whom federal čl. 23 item 5 covers up to 27 (if the word 'dijete' there reaches that age). Main doubt: federal čl. 19 st. 2 leaves the conditions of these rights to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading taken for BIH-2125, 2126, 2127 and 2132 is that a right whose conditions the federal article lists is regulated. If the list is only a minimum, nothing collides. Second doubt: cantonal čl. 19 gives the aid also under the conditions of the federal law; read as bringing in čl. 23, it would exempt her, but čl. 25 and 27 have no such words and name their exceptions in čl. 28. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4413",
+    "title": "Maintenance aid in Kanton 10 for the owner of property that could be sold or let, or for a household that gave property away: refused (Zakon o socijalnoj skrbi čl. 25, 26, 32) vs a right under three conditions, none about property (FBiH Zakon o osnovama socijalne zaštite čl. 22 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 26 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "osoba može sama sebe uzdržavati ako prihode može ostvariti prodajom imovine ili davanjem u zakup ili najam imovine koja ne služi njoj ni članovima njezine obitelji za podmirenje osnovnih životnih potreba"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 25",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Pravo na pomoć za uzdržavanje nema samac niti član obitelji koji: • može sam sebe uzdržavati"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 32",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Samac ili obitelj koji su ostvarili sredstva prodajom imovine ili su darovali svoju imovinu nemaju pravo na pomoć za uzdržavanje za razdoblje za koje iznos pomoći odgovara visini osnovice za plaćanje poreza na promet nekretninama."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 22 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 19 st. 2",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+      }
+    ],
+    "explanation": "Sibling of BIH-2126 (Kanton Sarajevo). Witness: a man of 70 without income and without relatives able to maintain him gave his second flat to a nephew last year. He meets the three federal conditions; cantonal čl. 32 takes the right away for as long as the aid would add up to the value of the gift. The same under čl. 26 for an owner of a plot that brings no income but could be sold. Main doubt: federal čl. 19 st. 2 leaves the conditions of these rights to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading taken for BIH-2125, 2126, 2127 and 2132 is that a right whose conditions the federal article lists is regulated. If the list is only a minimum, nothing collides. Second doubt: property that can be turned into money bears on 'nemaju dovoljno prihoda za izdržavanje' (item 2), and čl. 27 st. 1 lets the canton say which income counts; the gift of čl. 32 gives no income at all, so it is the clearer case. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4414",
+    "title": "Care allowance of an elderly person in Kanton 10 when the household's income for the maintenance aid is worked out: counted, as the list of exceptions names only the allowance of persons with disabilities under the federal law (Zakon o socijalnoj skrbi čl. 24) vs money received for care by another person is not counted (FBiH Zakon o osnovama socijalne zaštite čl. 27 st. 3)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 24 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "smatraju se sva financijska i materijalna sredstva koja samac ili obitelj ostvari po osnovu rada, mirovine, prihoda po osnovu prava iz braniteljsko-invalidske zaštite i zaštite civilnih žrtava rata, prihoda od imovine ili na drugi način"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 24 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "ne uračunava se novčana naknada za tjelesno oštećenje, dječji dodatak, nagrade, otpremnine, alimentacije, stipendije, jednokratne pomoći te osobna invalidnina, dodatak za njegu i pomoć druge osobe i ortopedski dodatak osobe s invaliditetom i osobe ometene u tjelesnom i duševnom razvoju sukladno važećem federalnom zakonu iz oblasti socijalne skrbi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 27 st. 3",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "ne uzimaju se u obzir prihodi ostvareni na ime novčane naknade, odnosno invalidnine za oštećenje organizma, novčane naknade za pomoć i njegu od strane drugog lica, dodatka na djecu i stipendije učenika i studenata"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 26 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Novčanu naknadu za pomoć i njegu od drugog lica mogu ostvariti lica iznad 65 godina života"
+      }
+    ],
+    "explanation": "Addressee: the centre for social care. Witness: a household applies for the maintenance aid; the grandmother, 78, receives the cantonal allowance for help and care (čl. 50, 55), which is the allowance of federal čl. 26 st. 1 for persons over 65. Federal čl. 27 st. 3 names exactly that allowance and forbids counting it. Cantonal čl. 24 st. 1 counts all means received 'na drugi način', and st. 2 takes out the 'dodatak za njegu i pomoć' of persons with disabilities 'sukladno važećem federalnom zakonu', not the cantonal 'doplatak za pomoć i njegu'. Main doubt: the words 'osobe s invaliditetom … sukladno …' may belong to the orthopaedic supplement only, or 'dodatak za njegu i pomoć' may be meant for every such allowance (čl. 52 itself writes 'Dodatak za pomoć i njegu' for the cantonal one); then nothing collides. BIH-2130 is the reverse case in Kanton Sarajevo, about allowances of other laws. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4415",
+    "title": "Training for life and work in Kanton 10 of an adult of 42 who became disabled at 41, or of a child who would need more than four years: no right (Zakon o socijalnoj skrbi čl. 69) vs a right of every child and adult whose abilities and age allow training (FBiH Zakon o osnovama socijalne zaštite čl. 29 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 69 st. 3",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "ako to pravo ne mogu ostvariti po nekom drugom osnovu a najkasnije do navršenih 40 godina života"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 69 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "da postoji vjerojatnost da se osposobljavanje djeteta može postići u trajanju od četiri godine"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 29 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Osposobljavanje za život i rad ostvaruju djeca ometena u psihofizičkom razvoju i odrasla lica sa umanjenim psihofizičkim sposobnostima bez obzira na uzrok nastanka invalidnosti odnosno radne sposobnosti, ako to pravo ne mogu ostvariti po nekom drugom osnovu, a koja se prema psihofizičkim sposobnostima i godinama života, mogu osposobiti za rad."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 19 st. 2",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+      }
+    ],
+    "explanation": "Sibling of BIH-2132 (Kanton Sarajevo, the four years). Witness: a person of 42 lost a hand at 41, has no such right from insurance, and the professional institution finds that the person can be trained for another job. Federal čl. 29 gives the right to adults too and asks whether ability and age allow training; the canton ends it at 40 whatever the finding. Second case: a child of 16 with finished primary school who can be trained, but in five years. Main doubt: federal čl. 19 st. 2 leaves the conditions of these rights to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading taken for BIH-2125, 2126, 2127 and 2132 is that a right whose conditions the federal article lists is regulated. If the list is only a minimum, nothing collides. The reading is less certain for čl. 29, which describes the group rather than counting conditions; 'godinama života' may also be read as leaving an age limit to the canton. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4416",
+    "title": "Price of a place in a home not founded by Kanton 10 for a resident placed by the centre: not above the price set for the canton's own homes (Zakon o socijalnoj skrbi čl. 212) vs set by the founder of the institution (FBiH Zakon o osnovama socijalne zaštite čl. 45 st. 1)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 212",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "za korisnika koji je rješenjem centra za socijalnu skrb smješten u domu kojeg osnivač nije Županija ne može biti veća od cijene iz članka 210. ovoga Zakona"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 210",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Cijenu usluga doma kojeg je osnivač Županija utvrđuje ministarstvo nadležno za poslove socijalne skrbi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 45 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Cijenu usluge koju pruža ustanova utvrđuje osnivač ustanove."
+      }
+    ],
+    "explanation": "Witness: an association runs a home with a price of 1.500 KM; the ministry's price for the canton's homes is 1.200 KM; the centre places a person by decision, and the home may not refuse while it has room (čl. 95 st. 2, 3). Under the federal law the founder fixes the price, with no limit named; under čl. 212 the home may not charge more than 1.200 KM for this resident. Čl. 211 repeats the founder's power for other residents. Doubts: (1) federal čl. 45 st. 1 may only say who sets the price, not that it is free of limits, and čl. 49 st. 1 leaves the work of institutions to the canton; then nothing collides; (2) where the canton has no home of its own there is no price of čl. 210 and the limit has no content; whether it has one was not checked. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4417",
+    "title": "Home in Kanton 10 whose founder closes it and has more than ten residents left after six months: the ministry takes over the building and equipment without compensation (Zakon o socijalnoj skrbi čl. 117 st. 4) vs ownership may be taken or limited in the public interest with compensation (FBiH Zakon o stvarnim pravima čl. 20)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 117 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "objekt i opremu preuzima, bez naknade osnivaču, Ministarstvo nadležno za poslove socijalne skrbi koje će skrbiti o korisnicima dok se njihov smještaj ne riješi"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 115 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "trgovačko društvo, udruga i druga domaća i strana pravna i fizička osoba može osnovati dom socijalne skrbi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o stvarnim pravima",
+        "gazette": "Službene novine Federacije BiH 66/13, 100/13, 32/19 (presuda Ustavnog suda FBiH)",
+        "article": "čl. 20",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2013/zakoni/26bos.html",
+        "quote": "Pravo vlasništva može u javnom interesu biti oduzeto ili ograničeno uz naknadu, u skladu sa zakonom."
+      }
+    ],
+    "explanation": "Addressee: the ministry. Witness: a company closes its home; after the six months of st. 1 twelve residents are still there, and the ministry takes over the company's building for up to six months. The cantonal law has it do so without compensation; the federal law ties a limitation of ownership in the public interest to compensation. Doubts: (1) 'u skladu sa zakonom' may let a special law decide whether compensation is due, and čl. 8 st. 4 of the same law leaves that to special laws for goods of general interest; (2) the founder caused the situation by not finding other places (st. 2, 3), so the takeover may be seen as making good a duty rather than a limitation in the public interest; (3) the founder may not own the building. Priority: two legal orders, no clause of either settles the pair; the federal law is the later one (66/13). The FBiH law on expropriation is not in the corpus and was not read. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4418",
+    "title": "Convicted person who wants to provide counselling or home care independently in Kanton 10: barred without a limit of time (Zakon o socijalnoj skrbi čl. 143 st. 2) vs bars from a conviction last at most ten years after the punishment and never follow a fine or a suspended sentence (FBiH Krivični zakon čl. 119 st. 2, čl. 121 st. 1, čl. 117 st. 2)",
+    "kind": "permission_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 143 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "je pravomoćno osuđena za kazneno djelo protiv života i tijela, protiv slobode i prava čovjeka i građanina"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 151 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "bude pravomoćnom sudskom presudom osuđen za kazneno djelo koje predstavlja zapreku za samostalno obavljanje socijalne skrbi kao profesionalne djelatnosti"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 121 st. 1",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "osuđene osobe uživaju sva prava utvrđena ustavom, zakonom i drugim propisima i mogu sticati sva prava, osim onih koja su im ograničena sigurnosnom mjerom ili nastupanjem pravne posljedice osude"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 119 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Pravne posljedice osude koje se sastoje u zabrani sticanja određenih prava traju najduže deset godina od dana izdržane, oproštene ili zastarjele kazne, ako za pojedine pravne posljedice nije zakonom propisano kraće trajanje"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 117 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      }
+    ],
+    "explanation": "Shape of the certified BIH-2176 (preschool staff in Kanton 10). Addressee: the ministry that decides on the approval (čl. 144). Witness: a person fined last year for light bodily injury, not yet erased from the record, meets every condition of čl. 143 st. 1. The cantonal law bars them by the conviction alone; the Krivični zakon says that no legal consequence follows a fine, and a ban on acquiring approvals is one of them (čl. 118 st. 2 tač. c). Second witness: six years of prison served eleven years ago, erased only after fifteen. Čl. 151 st. 1 ends an approval already given in the same way (KZ čl. 118 st. 1 tač. c). Doubts, as decided for the siblings: the bar may be read as a condition of fitness and not as a consequence of the conviction; whether the federal general part binds the canton is a question of competence; convictions under the codes of BiH, RS and Brčko are not covered. Priority: two legal orders, no clause settles the pair. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4419",
+    "title": "Person charged with an offence punishable by up to five years who wants to provide counselling or home care independently in Kanton 10: barred once an investigation or criminal proceedings run (Zakon o socijalnoj skrbi čl. 143 st. 2) vs consequences of proceedings begin only with the convicting judgment (FBiH Zakon o krivičnom postupku čl. 19)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 143 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "ne može obavljati osoba protiv koje se vodi istražni ili kazneni postupak"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Kad je propisano da pokretanje krivičnog postupka ima za posljedicu ograničenje određenih prava, ove posljedice, ako ovim zakonom nije drugačije određeno, nastupaju potvrđivanjem optužnice."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o krivičnom postupku Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 35/03, 37/03 (ispr.), 56/03 (ispr.), 78/04, 28/05, 55/06, 27/07, 53/07, 9/09, 12/10, 8/13, 59/14, 74/20",
+        "article": "čl. 19",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/46bos.htm",
+        "quote": "Ako se radi o krivičnim djelima s propisanom kaznom zatvora do pet godina ili novčanom kaznom kao glavnom kaznom, ove posljedice nastupaju od dana kad je donesena osuđujuća presuda, bez obzira na to je li postala pravomoćna."
+      }
+    ],
+    "explanation": "Shape of BIH-3435 (civil service of Kanton 10) and the certified BIH-3302. Addressee: the ministry that decides on the approval (čl. 144). Witness: an investigation is opened against an applicant for an offence punishable by up to three years; there is no indictment and no judgment. The cantonal law bars the person from that moment, earlier still than the indictment; under the federal law the consequence begins with the convicting judgment, and for graver offences with the confirmation of the indictment. Doubts as in the siblings: čl. 19 may speak only of rights a person already has, or the bar may be a condition of the activity; then nothing collides. Priority: two legal orders, no clause settles the pair. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4420",
+    "title": "Director of a centre for social care in Kanton 10 who was fined or given a suspended sentence for a listed offence: must be dismissed (Zakon o socijalnoj skrbi čl. 104) vs no legal consequence can follow a fine or a suspended sentence (FBiH Krivični zakon čl. 117 st. 2)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 104",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Ravnatelja centra za socijalnu skrb razrješuje osnivač na način utvrđen Zakonom o ustanovama, te ako je: • pravomoćno osuđen za kazneno djelo protiv života i tijela"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 118 st. 1 tač. a",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "prestanak vršenja određenih poslova ili funkcija u organima vlasti, trgovačkim društvima ili u drugim pravnim osobama"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Krivični zakon Federacije Bosne i Hercegovine",
+        "gazette": "Službene novine Federacije BiH 36/03, 37/03 (ispr.), 21/04 (ispr.), 69/04, 18/05, 42/10, 42/11, 59/14, 76/14, 46/16, 75/17, 31/23, 58/25",
+        "article": "čl. 117 st. 2",
+        "url": "https://fbihvlada.gov.ba/bosanski/zakoni/2003/zakoni/47bos.htm",
+        "quote": "Pravne posljedice osude ne mogu nastupiti kad je za krivično djelo učinitelju izrečena novčana kazna, sudska opomena ili uvjetna osuda ili kad je učinitelj oslobođen kazne"
+      }
+    ],
+    "explanation": "Shape of the certified BIH-2665. Addressee: the municipality as founder. Witness: a director is given a suspended sentence for causing bodily injury through negligence. Čl. 104, in the paragraph on dismissal (the sixth of the article), has the founder dismiss a director finally convicted of an offence against life and body and names no sentence. Losing a function in a legal person is a legal consequence of a conviction (KZ čl. 118 st. 1 tač. a), and none can follow a suspended sentence. Doubts: (1) 'razrješuje' may be a power, as in čl. 42 of the cantonal Zakon o ustanovama ('može razriješiti'); then the founder can honour both by keeping the director; (2) the dismissal may be read as loss of trust, not a consequence of the conviction; (3) the competence of the federal general part over the canton. Priority: two legal orders, no clause settles the pair. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4421",
+    "title": "Appeal against a decision of the social care inspector in Kanton 10: 15 days (FBiH Zakon o upravnom postupku čl. 227 st. 1) vs eight days (Zakon o socijalnoj skrbi čl. 204 st. 1)",
+    "kind": "duty_conflict",
+    "scope": "cross_jurisdiction",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 227 st. 1",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Žalba protiv rješenja se podnosi u roku od 15 dana, ako zakonom nije drugačije određeno."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 204 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "može se u roku od osam dana od dana dostave rješenja izjaviti žalba ministru nadležnom za poslove socijalne skrbi"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pojedina pitanja postupka za određenu upravnu oblast mogu se samo izuzetno, posebnim federalnim zakonom, urediti drukčije nego što su uređena ovim zakonom"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o upravnom postupku",
+        "gazette": "Službene novine Federacije BiH 2/98, 48/99, 61/22",
+        "article": "čl. 222 st. 2",
+        "url": "https://www.centar.ba/upload/modules/documents/2023/f1951f7fef1637b7b5df5209a0870f83.pdf",
+        "quote": "Pravo žalbe protiv prvostepenog rješenja kantonalnih organa uprave i ustanova koja se donose na osnovu zakona kantona uređuje se zakonom kantona iz odgovarajuće upravne oblasti."
+      }
+    ],
+    "explanation": "The question of BIH-0381, BIH-0606 and BIH-4020; see docs/method/conflicts.md, 'Another appeal period in a cantonal law'. Addressee: the minister, who decides the appeal. Witness: the inspector's order is delivered on day 0 and the home appeals on day 10: late under the cantonal law, in time under the ZUP. Whole doubt: whether 'zakonom' in čl. 227 st. 1 includes a cantonal law. For: čl. 222 st. 2; 48/99 added 'federalnim' to čl. 2 and 3 but not here. Against: čl. 2. If it does, the express clause settles the pair and the finding is to be rejected; if not, the conflict is genuine. Not for a certify batch until a judgment or a lawyer's reading decides the question. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4422",
+    "title": "Entry into force of the Kanton 10 decision on the base of the maintenance aid: on the day it is adopted, 12 October 2023, almost two months before its publication (10/23 točka IV) vs regulations of the canton enter into force not before they are published in its gazette (Constitution of the canton čl. 29)",
+    "kind": "duty_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "medium",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Odluka o visini osnovice pomoći za uzdržavanje",
+        "gazette": "Narodne novine Hercegbosanske županije 10/23",
+        "article": "čl. IV",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Odluka-o-visini-osnovice-pomoci-za-uzdrzavanje-NN-10-23.pdf",
+        "quote": "Ova Odluka stupa na snagu danom donošenja, a objavit će se u «Narodnim novinama Hercegbosanske županije»."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "constitution",
+        "act": "Ustav Hercegbosanske županije",
+        "gazette": "Narodne novine Hercegbosanske županije 3/96 (pročišćen tekst; first published in 1/96), 9/00, 9/04, 10/05; Službene novine Federacije BiH 24/98 (presuda Ustavnog suda FBiH U-11/97)",
+        "article": "čl. 29",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/narodne-novine/1996/NN_03_1996.pdf",
+        "quote": "Propisi Županije stupaju na snagu kao što je u njima određeno, ali ne prije nego što budu objavljeni u službenom glasilu Županije."
+      }
+    ],
+    "explanation": "Shape of the certified BIH-3270. Witness: on 1 November 2023 a centre for social care works out a maintenance aid. The decision of the Government, adopted on 12 October 2023, puts the base of 130 KM into force and ends the decision of 2008 that day; issue 10/23 that publishes it is of 5 December 2023. Until then the Constitution keeps it out of force. Priority: the Constitution is the higher act; it names the norm to apply and makes točka IV unlawful for those days without removing the clash. Doubts: (1) 'propisi' must cover a Government decision that applies to everyone who claims the aid, which it does by its content; (2) the days are over. Temporal: MH-3194 found a decision in 3/25 of 14 February 2025 (145 KM) that repeals this one and is also in force from the day it was adopted, 27 January 2025; it is not in the corpus yet and was not read here. MH-3512 is to ingest it: then check whether the finding carries over to it and keep the dates apart. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4423",
+    "title": "Maintenance aid in Kanton 10 for an applicant under 65 (60 for a woman) who is fit for work but prevented from working, such as a carer of a gravely ill relative: proof of unfitness for work by the commission is required (Naputak za primjenu Zakona o socijalnoj skrbi čl. 3 st. 1 tač. 7) vs the right does not depend on unfitness (Zakon o socijalnoj skrbi čl. 19, 28; FBiH Zakon o osnovama socijalne zaštite čl. 22, 23)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Naputak za primjenu Zakona o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 3/21, 8/21",
+        "article": "čl. 3 st. 1 tač. 7",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf",
+        "quote": "dokaz o nesposobnosti za rad za osobe mlađe od 65 godina (muškarac) i 60 godina (žena), (rješenje, nalaz i mišljenje o nesposobnosti mjerodavnog povjerenstva)"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Naputak za primjenu Zakona o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 3/21, 8/21",
+        "article": "čl. 3 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf",
+        "quote": "Za ostvarivanje prava na pomoć za uzdržavanje potrebna je sljedeća dokumentacija:"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 19",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Pravo na pomoć za uzdržavanje može ostvariti samac, član obitelji ili obitelj na način i pod uvijetima propisanim ovim i Federalnim Zakonom i to ako nemaju sredstava za uzdržavanje u visini utvrđenoj u članku 20. ovoga Zakona, a nisu ih u mogućnosti ostvariti svojim radom ili prihodom od imovine ili na drugi način."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 28",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "osobu koja u obitelji čuva invalidnu ili teško oboljelu osobu, ukoliko je utvrđeno da je istoj potrebna tuđa pomoć i njega"
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 22 st. 1",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "Pravo na stalnu novčanu i drugu materijalnu pomoć imaju lica i porodice, pod sljedećim uvjetima: 1) da su nesposobni za rad, odnosno spriječeni u ostvarivanju prava na rad, 2) da nemaju dovoljno prihoda za izdržavanje, 3) da nemaju članova porodice koji su po zakonu obavezni da ih izdržavaju ili ako ih imaju, da ta lica nisu u mogućnosti da izvršavaju obavezu izdržavanja."
+      },
+      {
+        "jurisdiction": "fbih",
+        "rank": "law",
+        "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+        "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+        "article": "čl. 23 tač. 7",
+        "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+        "quote": "lice koje u porodici njeguje lice sa invaliditetom ili teško oboljelo lice, ukoliko je utvrđeno da je tom licu prijeko potrebna pomoć i njega od strane drugog lica"
+      }
+    ],
+    "explanation": "Witness: a healthy man of 45 without income cares at home for his gravely ill wife, who needs another person's care; no relative can maintain them. He cannot earn by work, čl. 28 frees him from the rule on refused jobs, and federal čl. 23 item 7 counts him as prevented from working. He has the right; but the instruction makes a commission's finding of his unfitness for work a required document for everyone under 65, and no commission can find him unfit, because čl. 30 and 31 know only health and age. The same meets the parent of a baby and the pregnant woman (federal čl. 23 items 3, 4) and, on the cantonal law alone, a person who seeks work in vain. Priority: the instruction is a bylaw of the minister under the cantonal law; the law prevails, which makes the item unlawful and does not remove the clash. It was written before 6/23, which left čl. 19, 25, 27 and 28 in this point as they were, and no act adapting it was found. Doubts: (1) the list may be read as 'whatever applies to the applicant', as items 3 and 8 must be; item 7 names its own group, all persons under 65 or 60; (2) 'nesposobnost' may be read widely, as the federal law's 'nesposobni …, odnosno spriječeni', but the brackets ask for the commission's finding. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4424",
+    "title": "Exceptional aid in Kanton 10 that the founder of the centre agrees to: the centre may grant it with the prior consent of the ministry or of the founder (Zakon o socijalnoj skrbi čl. 49) vs the file must always go to the ministry for consent (Naputak za primjenu Zakona o socijalnoj skrbi čl. 4 st. 4)",
+    "kind": "permission_conflict",
+    "scope": "law_vs_bylaw",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 49 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "O dodjeli izuzetne pomoći odlučuje centar za socijalnu skrb uz prethodnu suglasnost ministarstva ili osnivača."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "bylaw",
+        "act": "Naputak za primjenu Zakona o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 3/21, 8/21",
+        "article": "čl. 4 st. 4",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf",
+        "quote": "koji po kompletiranju predmeta i izradi socijalne anamneze spis dostavlja Ministarstvu na suglasnost"
+      }
+    ],
+    "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. Priority: the law is higher and later, which names it as the norm to apply; the instruction was not adapted to 6/23. Doubts: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone; then nothing collides; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
+    "id": "BIH-4425",
+    "title": "Social care trainee in Kanton 10 who passes the professional exam before a year of traineeship is over may stay a trainee until then (Zakon o socijalnoj skrbi čl. 186 st. 2), but the right to sit the exam arises only after that year (čl. 186 st. 1)",
+    "kind": "dead_rule",
+    "scope": "intra_act",
+    "status": "candidate",
+    "severity": "low",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 186 st. 2",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Ako vježbenik položi stručni ispit prije isteka roka iz stavka 1. ovoga članka može ostati u svojstvu vježbenika do isteka toga roka."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 186 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "Nakon isteka godine dana obavljenog vježbeničkog staža stručni djelatnici stječu pravo polaganja stručnog ispita pred ispitnim povjerenstvom ministarstva nadležnog za poslove socijalne skrbi."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 185 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "Vježbenički staž za djelatnike s visokom i višom stručnom spremom traje 12 mjeseci, a za djelatnike srednje stručne spreme 6 mjeseci."
+      }
+    ],
+    "explanation": "St. 2 supposes an exam passed before the year of st. 1 has run; st. 1 lets nobody sit it before. So the condition of st. 2 cannot be met. With čl. 185 st. 1 st. 1 also puts the exam of staff with secondary education, whose traineeship lasts six months, out of reach, unless the traineeship is extended (čl. 185 st. 2): they never complete a year of it. Doubts: (1) a commission might let a trainee sit the exam early although the trainee has no right to it; then st. 2 has a case; (2) 'roka iz stavka 1.' may have been meant for the traineeship of čl. 185 st. 1, and the exam in another field (čl. 189) is another exam. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02",
+    "defect": {
+      "rule_norm": 1,
+      "condition": "položi stručni ispit prije isteka roka iz stavka 1. ovoga članka",
+      "why_unsatisfiable": "Under st. 1 the right to sit the exam before the ministry's commission arises only after a year of completed traineeship, and that year is the period st. 2 names, so no trainee can have passed the exam before it runs out."
+    }
+  },
+  {
+    "id": "BIH-4426",
+    "title": "Urgent placement or aid ordered by a centre for social care in Kanton 10 to avert danger to life: may be enforced without delay (Zakon o socijalnoj skrbi čl. 174 st. 1) vs review ex officio of every decision that grants a right, one-off aid aside, postpones enforcement (čl. 174a)",
+    "kind": "permission_conflict",
+    "scope": "amendment",
+    "status": "candidate",
+    "severity": "high",
+    "norms": [
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 174 st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+        "quote": "centar za socijalnu skrb može donijeti rješenje i usmeno i narediti izvršenje rješenja bez odgode"
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 174a st. 5",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "Revizija odgađa izvršenje rješenja."
+      },
+      {
+        "jurisdiction": "canton:10",
+        "rank": "law",
+        "act": "Zakon o socijalnoj skrbi",
+        "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+        "article": "čl. 174a st. 1",
+        "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+        "quote": "Rješenje doneseno u prvome stupnju, kojim je priznato pravo na temelju ovoga zakona, podliježe reviziji osim prava na jednokratnu pomoć."
+      }
+    ],
+    "explanation": "Addressee: the centre. Witness: at night the centre grants a neglected child emergency care outside the family by an oral decision and orders immediate enforcement. The decision grants a right of this law other than the one-off aid, so since 6/23 it is subject to review ex officio, and the review postpones enforcement; čl. 174a names no exception for urgent cases and no time within which the review must end. Main doubt, the priority rule: čl. 174 covers only extremely urgent cases and is special and earlier; čl. 174a is later. Compared whole, the conditions cross (čl. 174 also covers the one-off aid and measures that grant no right), so the later article would prevail and the pair would be settled; compared on decisions that grant a reviewed right, čl. 174 is the narrower rule, and special and later point opposite ways. No words decide. Second doubt: the review may postpone only once it has begun, when the file arrives after the time for appeal (st. 4), and the placement is long carried out by then. An appeal too postpones enforcement only where the law does not say otherwise (čl. 180 st. 3); čl. 174a has no such words. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+    "found_in": "MH-3305",
+    "found_at": "2027-01-02"
+  },
+  {
     "id": "BIH-4427",
     "title": "Unemployment benefit in Kanton 10 claimed after the 30 days without a justified reason: the right is gained only on a claim within 30 days (K10 law on employment mediation čl. 32 st. 1) vs the benefit is due from the day of the claim for the rest of its time (FBiH law on employment mediation čl. 33 st. 5)",
     "kind": "duty_conflict",

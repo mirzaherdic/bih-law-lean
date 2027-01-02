@@ -222612,6 +222612,165 @@
       }
     }
   },
+  "k10-zss-68": {
+    "text": {
+      "overlaps": [
+        {
+          "result": "none"
+        },
+        {
+          "result": "found",
+          "entries": [
+            [
+              [
+                15
+              ],
+              "čl. 68 st. 1",
+              "čl. 69 st. 1"
+            ],
+            [
+              [
+                15
+              ],
+              "čl. 69 st. 1",
+              "čl. 68 st. 1"
+            ]
+          ]
+        }
+      ],
+      "reach": {
+        "c68_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c68_2": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c69_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      "incl": {
+        "c68_1 c68_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c68_1 c69_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          }
+        ],
+        "c68_2 c68_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c68_2 c69_1": [
+          {
+            "result": "found",
+            "points": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "result": "none"
+          }
+        ],
+        "c69_1 c68_1": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                16
+              ]
+            ]
+          }
+        ],
+        "c69_1 c68_2": [
+          {
+            "result": "none"
+          },
+          {
+            "result": "found",
+            "points": [
+              [
+                15
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
   "k10-zpkp-33": {
     "text": {
       "overlaps": [

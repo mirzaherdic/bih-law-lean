@@ -34334,6 +34334,84 @@
       "known": []
     },
     {
+      "id": "k10-zss-68",
+      "title": "Kanton 10 social protection law čl. 68 st. 1, 2 and čl. 69 st. 1: the school through which a child is trained for life and work, by age and by finished primary education",
+      "module": "BihLaw.Discovery.K10Zss68",
+      "rules": 3,
+      "features": [
+        {
+          "field": "finishedPrimary",
+          "kind": "bool",
+          "values": [
+            false,
+            true
+          ],
+          "article": "čl. 69 st. 1"
+        }
+      ],
+      "assignments": 2,
+      "exceptions": [],
+      "outside": [
+        {
+          "article": "čl. 69 st. 1",
+          "status": "unsupported",
+          "why": "The likelihood of training within four years is a forecast by the professional commission, an open term."
+        }
+      ],
+      "variants": [
+        {
+          "name": "text",
+          "kind": "text",
+          "overlaps": "found",
+          "gaps": "not searched",
+          "gap_points": [],
+          "unreachable": [],
+          "collisions": [
+            {
+              "pair": [
+                "čl. 68 st. 1",
+                "čl. 69 st. 1"
+              ],
+              "witness": {
+                "assignment": 1,
+                "features": {
+                  "finishedPrimary": true
+                },
+                "point": [
+                  15
+                ]
+              },
+              "verdict": "genuine",
+              "more_specific": null,
+              "x_not_y": {
+                "assignment": 0,
+                "features": {
+                  "finishedPrimary": false
+                },
+                "point": [
+                  0
+                ]
+              },
+              "y_not_x": {
+                "assignment": 1,
+                "features": {
+                  "finishedPrimary": true
+                },
+                "point": [
+                  16
+                ]
+              },
+              "constraints_broken": [],
+              "duplicates": [],
+              "related": []
+            }
+          ]
+        }
+      ],
+      "removed_by_exceptions": [],
+      "known": []
+    },
+    {
       "id": "k10-zup-22",
       "title": "Kanton 10 Zakon o unutarnjim poslovima čl. 22: who performs the duty of the minister when the minister is prevented, by the length of the absence",
       "module": "BihLaw.Discovery.K10Zup22",

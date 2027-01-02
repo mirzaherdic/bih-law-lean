@@ -1039,6 +1039,7 @@ class Answers(unittest.TestCase):
         ("k10-uredba-4", "čl. 4 st. 2", "čl. 5 tač. b"): "MH-1004: čl. 5 is an express exception to the whole of čl. 4 ('Iznimno od odredbe članka 4.')",
         ("k10-uredba-4", "čl. 4 st. 2", "čl. 5 tač. d"): "MH-1004: čl. 5 is an express exception to the whole of čl. 4 ('Iznimno od odredbe članka 4.')",
         ("k10-uredba-4", "čl. 4 st. 3", "čl. 16"): "MH-1004: the extended contract followed a notice, as čl. 16 asks of a trainee's admission; čl. 16 says nothing on extending it",
+        ("k10-zss-68", "čl. 68 st. 1", "čl. 69 st. 1"): "MH-3305: both articles give a right, neither forbids the other school, and they meet only if 'do navršenih 15' includes the birthday (documentation/leads/mh-3305-k10-social-protection.md)",
         ("ks-zps-97", "čl. 97 st. 2 tač. b", "čl. 97 st. 2 tač. c"): "MH-824: recorded as BIH-0853, which also cites the police collective agreement čl. 3 st. 3 (another act), so it is matched as related, not as a duplicate",
         ("ks-zps-97", "čl. 97 st. 2 tač. c", "čl. 97 st. 2 tač. d"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 7 years; recorded in its explanation, not one by one",
         ("ks-zps-97", "čl. 97 st. 2 tač. d", "čl. 97 st. 2 tač. e"): "MH-225: the boundary question of BIH-0853 (tač. b/c at 5 years), at 10 years; recorded in its explanation, not one by one",

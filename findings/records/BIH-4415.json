@@ -1,0 +1,49 @@
+{
+  "id": "BIH-4415",
+  "title": "Training for life and work in Kanton 10 of an adult of 42 who became disabled at 41, or of a child who would need more than four years: no right (Zakon o socijalnoj skrbi čl. 69) vs a right of every child and adult whose abilities and age allow training (FBiH Zakon o osnovama socijalne zaštite čl. 29 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 69 st. 3",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "ako to pravo ne mogu ostvariti po nekom drugom osnovu a najkasnije do navršenih 40 godina života"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 69 st. 1",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "da postoji vjerojatnost da se osposobljavanje djeteta može postići u trajanju od četiri godine"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 29 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Osposobljavanje za život i rad ostvaruju djeca ometena u psihofizičkom razvoju i odrasla lica sa umanjenim psihofizičkim sposobnostima bez obzira na uzrok nastanka invalidnosti odnosno radne sposobnosti, ako to pravo ne mogu ostvariti po nekom drugom osnovu, a koja se prema psihofizičkim sposobnostima i godinama života, mogu osposobiti za rad."
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 19 st. 2",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Propisom kantona utvrđuju se iznosi novčanih i drugih davanja, iz stava 1. ovog člana, uvjeti i postupak za sticanje tih prava i njihovo korištenje, ukoliko to nije uređeno ovim zakonom."
+    }
+  ],
+  "explanation": "Sibling of BIH-2132 (Kanton Sarajevo, the four years). Witness: a person of 42 lost a hand at 41, has no such right from insurance, and the professional institution finds that the person can be trained for another job. Federal čl. 29 gives the right to adults too and asks whether ability and age allow training; the canton ends it at 40 whatever the finding. Second case: a child of 16 with finished primary school who can be trained, but in five years. Main doubt: federal čl. 19 st. 2 leaves the conditions of these rights to the canton, but only 'ukoliko to nije uređeno ovim zakonom'; the reading taken for BIH-2125, 2126, 2127 and 2132 is that a right whose conditions the federal article lists is regulated. If the list is only a minimum, nothing collides. The reading is less certain for čl. 29, which describes the group rather than counting conditions; 'godinama života' may also be read as leaving an age limit to the canton. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3305 · Kanton 10 social protection law, instruction and decision on the base searched with every technique: 16 candidates, BIH-4411 to 4426; certify issues MH-3757 to 3760
 - 2027-01-02 · MH-3440 · RS law on payment services (67/26): all norms extracted (1,074 norms, 179 articles, no unread unit); conventions for payment laws; leads for MH-3442 in the notes.
 - 2027-01-02 · MH-3474 · Searched the two Western Balkans agreements on higher education against the recognition and admission laws: 20 candidates (BIH-4515 to 4529, 4531 to 4535), dropped pairs and leads in documentation/leads/mh-3474-western-balkans-agreements.md; certify batches filed
 - 2027-01-02 · MH-3473 · Lisbon and Global Convention compared with the recognition laws of five cantons and the rules of RS, Brčko and the state: nine candidates BIH-4506 to 4514 (no appeal, who may ask, match of conditions, certificates of completion); certify MH-3815 to 3817, three more cantons MH-3818

@@ -1,0 +1,40 @@
+{
+  "id": "BIH-4416",
+  "title": "Price of a place in a home not founded by Kanton 10 for a resident placed by the centre: not above the price set for the canton's own homes (Zakon o socijalnoj skrbi čl. 212) vs set by the founder of the institution (FBiH Zakon o osnovama socijalne zaštite čl. 45 st. 1)",
+  "kind": "permission_conflict",
+  "scope": "cross_jurisdiction",
+  "status": "candidate",
+  "severity": "medium",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 212",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "za korisnika koji je rješenjem centra za socijalnu skrb smješten u domu kojeg osnivač nije Županija ne može biti veća od cijene iz članka 210. ovoga Zakona"
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 210",
+      "url": "https://www.vladahbz.com/sadrzaj/dokumenti/ministarstvo-rada-zdravstva-socijalne-skrbi-i-prognanih/2021/Zakon%20o%20socijalnoj%20skrbi%20HB%C5%BD%205-98.pdf",
+      "quote": "Cijenu usluga doma kojeg je osnivač Županija utvrđuje ministarstvo nadležno za poslove socijalne skrbi"
+    },
+    {
+      "jurisdiction": "fbih",
+      "rank": "law",
+      "act": "Zakon o osnovama socijalne zaštite, zaštite civilnih žrtava rata i zaštite porodice sa djecom",
+      "gazette": "Službene novine Federacije BiH 36/99, 54/04, 39/06, 14/09, 45/16, 40/18, 16/23",
+      "article": "čl. 45 st. 1",
+      "url": "https://web.archive.org/web/20090501073421id_/http://www.fbihvlada.gov.ba/bosanski/zakoni/1999/zakoni/zakoni%20x/zak%20o%20osnovama%20soc%20zastite.htm",
+      "quote": "Cijenu usluge koju pruža ustanova utvrđuje osnivač ustanove."
+    }
+  ],
+  "explanation": "Witness: an association runs a home with a price of 1.500 KM; the ministry's price for the canton's homes is 1.200 KM; the centre places a person by decision, and the home may not refuse while it has room (čl. 95 st. 2, 3). Under the federal law the founder fixes the price, with no limit named; under čl. 212 the home may not charge more than 1.200 KM for this resident. Čl. 211 repeats the founder's power for other residents. Doubts: (1) federal čl. 45 st. 1 may only say who sets the price, not that it is free of limits, and čl. 49 st. 1 leaves the work of institutions to the canton; then nothing collides; (2) where the canton has no home of its own there is no price of čl. 210 and the limit has no content; whether it has one was not checked. Priority: social policy is a shared competence (Ustav FBiH čl. III.2 e), čl. III.4 j)) and the canton regulates 'u skladu sa ustavom i ovim zakonom' (federal law čl. 8), which names the norm to apply but does not settle a pair of two legal orders. Cantonal čl. 243 promises alignment with the federal law of 1999; 6/23 did not change this rule. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}

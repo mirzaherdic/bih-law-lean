@@ -1,0 +1,31 @@
+{
+  "id": "BIH-4424",
+  "title": "Exceptional aid in Kanton 10 that the founder of the centre agrees to: the centre may grant it with the prior consent of the ministry or of the founder (Zakon o socijalnoj skrbi čl. 49) vs the file must always go to the ministry for consent (Naputak za primjenu Zakona o socijalnoj skrbi čl. 4 st. 4)",
+  "kind": "permission_conflict",
+  "scope": "law_vs_bylaw",
+  "status": "candidate",
+  "severity": "low",
+  "norms": [
+    {
+      "jurisdiction": "canton:10",
+      "rank": "law",
+      "act": "Zakon o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 5/98, 6/23",
+      "article": "čl. 49 st. 2",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Izmjene-Zakona-o-soc.skrbi-NN-6-23.pdf",
+      "quote": "O dodjeli izuzetne pomoći odlučuje centar za socijalnu skrb uz prethodnu suglasnost ministarstva ili osnivača."
+    },
+    {
+      "jurisdiction": "canton:10",
+      "rank": "bylaw",
+      "act": "Naputak za primjenu Zakona o socijalnoj skrbi",
+      "gazette": "Narodne novine Hercegbosanske županije 3/21, 8/21",
+      "article": "čl. 4 st. 4",
+      "url": "https://www.vladahbz.com/sadrzaj/slike/objave/2024/10/Naputak-za-primjenu-Zakona-NN-3-21.pdf",
+      "quote": "koji po kompletiranju predmeta i izradi socijalne anamneze spis dostavlja Ministarstvu na suglasnost"
+    }
+  ],
+  "explanation": "Witness: a centre founded by a municipality has the municipality's prior consent to an exceptional aid paid from the municipal budget and grants it. The law, in the text of 6/23, allows that; the instruction of 2021 has every such file sent to the ministry for consent. Priority: the law is higher and later, which names it as the norm to apply; the instruction was not adapted to 6/23. Doubts: (1) 'ministarstva ili osnivača' may mean whoever pays, and the instruction may be meant only for aid from the canton's budget, though its čl. 4 st. 1 says so for the one-off aid alone; then nothing collides; (2) the centre can honour both by asking the ministry as well, so the clash is only with the freedom the law gives. Texts: both laws with their amendments applied by the project; neither has an official consolidated text read here. Found in MH-3305 (documentation/leads/mh-3305-k10-social-protection.md).",
+  "found_in": "MH-3305",
+  "found_at": "2027-01-02"
+}
