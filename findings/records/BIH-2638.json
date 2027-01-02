@@ -3,7 +3,7 @@
   "title": "Appeal of a police officer in the institutions of BiH against an order of internal transfer: does not postpone it (state Zakon o policijskim službenicima BiH čl. 64 st. 5) vs an appeal to the Police Officers' Appeals Board postpones the decision of the police body, except an appeal against suspension (čl. 121 st. 5)",
   "kind": "duty_conflict",
   "scope": "intra_act",
-  "status": "candidate",
+  "status": "rejected",
   "severity": "high",
   "norms": [
     {
@@ -27,5 +27,6 @@
   ],
   "explanation": "Found in MH-1906. Addressee: the head of the police body, who carries out the transfer, and the officer, who must comply with the order (čl. 64 st. 6). Witness: an officer ordered to a post in another town appeals to the Appeals Board in time. By čl. 64 the transfer goes ahead at once; by čl. 121 it waits for the Board's decision. The transfer order is a decision of the police body on the officer's status, and the appeal goes to the same Board in both articles. Priority: both are in one law, and 35/09 touched both: in čl. 64 st. 5 it changed only the name of the body and left the sentence on the effect, which is of 27/04; čl. 121 it wrote anew, with a single exception, suspension. čl. 64 is the special rule for transfers; čl. 121 names its exceptions itself and the transfer is not among them. Doubts: (1) čl. 64 st. 5 may be read as lex specialis, which would settle the pair; against that stands the closed exception of čl. 121 st. 5; (2) an order of transfer may be read as not being a decision 'u pogledu statusa' (čl. 121 st. 2), but st. 5 covers every appeal filed with the Board.",
   "found_in": "MH-1906",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "rejected_reason": "Proved in Lean (MH-1922): BihLaw.Findings.Bih2638.settled (Settled čl. 64 st. 5 over čl. 121 st. 5, lex specialis within one act) and not_genuine; the literal collision is collide. The rule on transfers is strictly narrower than the rule on all decisions. The amending law 35/09, which wrote čl. 121 anew (čl. 19), also amended čl. 64 st. 5 (čl. 11, the name of the body) and left its sentence 'Žalba ne odgađa izvršenje'; if čl. 121 st. 5 prevailed, that sentence would never apply, while čl. 121 st. 5 keeps all other decisions. This is an inference, and there is a serious sign against it: in 27/04 the general rule was the opposite one (čl. 121 st. 6: an appeal does not postpone the decision unless the law says otherwise), so čl. 64 st. 5 only repeated it; 35/09 turned the general rule round and named one exception, suspension, although čl. 112 st. 5 said the same of it. Read as a closed list, that exception would override čl. 64 st. 5 and the conflict would be genuine (conflict_if_exception_closed). 27/04 and 35/09 were read in the Ministry of Security's Word copies (Wayback Machine). A judgment that applies čl. 121 st. 5 to a transfer would reopen the finding."
 }

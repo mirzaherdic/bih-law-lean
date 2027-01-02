@@ -26,6 +26,15 @@
     },
     {
       "jurisdiction": "state",
+      "rank": "bylaw",
+      "act": "Kolektivni ugovor za zaposlene u institucijama Bosne i Hercegovine",
+      "gazette": "Službeni glasnik BiH 14/25",
+      "url": "https://www.sluzbenilist.ba/page/akt/QVkSHNe4JDA=",
+      "article": "čl. 5 st. 1",
+      "quote": "Odredbe Ugovora primjenjuju se na sva pitanja iz radnih odnosa koja nisu uređena posebnim propisima."
+    },
+    {
+      "jurisdiction": "state",
       "rank": "law",
       "act": "Zakon o policijskim službenicima Bosne i Hercegovine",
       "gazette": "Službeni glasnik BiH 27/04, 63/04, 5/06, 33/06, 58/06, 15/08, 63/08, 35/09, 7/12",
@@ -43,7 +52,11 @@
       "quote": "u slučaju smrti policijskog službenika primjenjuju se odgovarajuće odredbe člana 92. Zakona o policijskim službenicima Bosne i Hercegovine"
     }
   ],
-  "explanation": "Found in MH-1906. Addressee: the police body that pays the aid. Witness: an officer whose last net salary was above the average net salary in BiH dies and leaves a spouse and children the officer supported. The law gives them six times that salary; the agreement six average salaries, a different sum of one one-time aid. For other employees the pay law has the agreement's amount (čl. 43 st. 1), but its st. 3 takes police officers out of it. The receivers differ too: members of the closest household against the family the officer supported. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law; (2) if both sums were owed side by side nothing would collide, but each act speaks of one one-time aid for the same death; (3) čl. 92 st. 1 and 2 speak of death on duty; if st. 3 is read with them, a death off duty leaves only the words of the pay law čl. 43 st. 3, and the witness should be a death on duty.",
+  "explanation": "Found in MH-1906. Addressee: the police body that pays the aid. Witness: an officer whose last net salary was above the average net salary in BiH dies and leaves a spouse and children the officer supported. The law gives them six times that salary; the agreement six average salaries, a different sum of one one-time aid. For other employees the pay law has the agreement's amount (čl. 43 st. 1), but its st. 3 takes police officers out of it. The receivers differ too: members of the closest household against the family the officer supported. Priority: a collective agreement is concluded 'u skladu sa zakonom i drugim propisima' (Zakon o radu u institucijama BiH čl. 91 st. 1), so it stands below the law; a lower act against a law stays a conflict while both are in force. Doubts: (1) the agreement applies to matters 'koja nisu uređena posebnim propisima' (čl. 5 st. 1), which may be read as yielding to the law; (2) if both sums were owed side by side nothing would collide, but each act speaks of one one-time aid for the same death; (3) čl. 92 st. 1 and 2 speak of death on duty; if st. 3 is read with them, a death off duty leaves only the words of the pay law čl. 43 st. 3, and the witness should be a death on duty. Proved in Lean (MH-1922; conflict, without an open term) for a claimant who is both of the closest household and of the family the officer supported, whenever the last net salary was not exactly the average one (collide_of_ne). The readings are inferences, each with the other one as a control. (1) Čl. 5 st. 1 of the agreement is not read as giving way. This is the main doubt and is left open: the police law and čl. 43 st. 3 of the pay law are special rules on this very aid, and čl. 31 would keep the other employees; against it, čl. 1 counts police officers among the 'zaposleni' and čl. 30 sends only the other allowances to the pay law. Read as giving way, the pair is settled for the law (settled_if_yields). (2) One aid, 'jednokratna', not two side by side (no_collision_if_two_aids). (3) An amount, not a least amount (no_collision_if_minimum): each text names a sum, and the pay law fines a head who approves an allowance contrary to its čl. 30 to 48 (čl. 56 st. 2). Doubt (3) above does not matter: with čl. 92 st. 3 read for death on duty only, the conflict is the same (conflict_if_only_on_duty).",
   "found_in": "MH-1906",
-  "found_at": "2026-12-25"
+  "found_at": "2026-12-25",
+  "lean": {
+    "module": "BihLaw.Findings.Bih2636",
+    "theorem": "BihLaw.Findings.Bih2636.conflict"
+  }
 }

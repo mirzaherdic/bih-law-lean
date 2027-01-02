@@ -63,4 +63,5 @@ a month); čl. 108 st. 1 (members of the commission); čl. 112 st. 1 vs čl. 114
 - **Dates**: PS ends with 7/12, the strike law is of 41/16, KU of 26. 2. 2025. PL čl. 60 is of 1. 7. 2008.
 - **Tables and thresholds, dead rules, gaps**: MH-1923.
 
-Certify: MH-1922.
+Certify: MH-1922. BIH-2635, 2636 and 2639 are proved once and go to a cross-check; BIH-2637 (the police law sends to the pay law, čl. 84 st. 2) and BIH-2638 (*lex specialis*) are rejected with a theorem.
+Read there too: 27/04 čl. 121 st. 6 had the opposite general rule on the effect of an appeal; 35/09 čl. 19 turned it round.
