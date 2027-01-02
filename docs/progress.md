@@ -2,6 +2,7 @@
 
 One line per finished issue, newest first: date, issue, what changed.
 
+- 2027-01-02 · MH-3687 · Certify, Tier 2 personal data: BIH-4250 to 4253 (Kanton Sarajevo officials' property: fines, limitation, delivery, electronic form) proved once; BIH-4252 narrowed to a day of receipt not proved, after U-18/22
 - 2027-01-02 · MH-3684 · Prison house rules of Sarajevo and Zenica against the FBiH law on the execution of sanctions: BIH-4237, 4238, 4239 and 4241 proved once, BIH-4240 rejected (the patients' law has the same duty to follow a therapy)
 - 2027-01-02 · MH-3676 · RS confiscated property rulebooks: BIH-4201 and BIH-4203 proved once; BIH-4200 and BIH-4202 rejected with theorems
 - 2027-01-02 · MH-3121 · Certify: BIH-3287, 3288 and 3290 (FBiH private practice rulebook against the health care law) proved once, BIH-3289 (former employees, procurement notice) rejected with a theorem; blind cross-check filed.

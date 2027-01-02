@@ -28,6 +28,10 @@ zakoni u Federaciji u suprotnosti sa ovim zakonom primjenjivat će se ovaj zakon
   as a control.
 - **A cantonal ban on the activity that 'izriče se', without 'obavezno', against čl. 32 st. 3 and 4** ('Sud može'; MH-2746, MH-2763, BIH-2941, 2943, certified): read as an order also where other articles of the same law write 'obavezno se izriče'. An
   inference: prove 'izriče se' as a power as a control, and against čl. 32 st. 3 as a limit too: a ban on a natural person for whom no danger was found collides on that reading as well.
+- **A cantonal period for starting proceedings longer than čl. 50** (officials' property, 'obavezno se pokreće … najkasnije u roku od pet godina'; MH-3687, BIH-4251, proved once; the same text in BIH-4262): read as a duty to start, it meets the federal bar. Prove as
+  controls the outer limit that orders nothing, and the law's own 'u skladu sa Zakonom o prekršajima' as bringing in čl. 50: see whether that would leave the longer period a case (a crime of the same law).
+- **Delivery deemed some days after posting** (a cantonal decree; MH-3687, BIH-4252, proved once): the Constitutional Court read the same words of the old čl. 56 st. 3 as a presumption that can be disproved (U-18/22, §§ 25, 26). Write disproof as an exception and take a
+  letter whose day of receipt is not proved; before 22. 3. 2025 (19/25) nothing collides.
 - **'Vratit će se vlasniku' against confiscation without a finding of liability** (čl. 31 st. 4; criminal procedure law čl. 412; MH-2684, BIH-2927, rejected): where the same cantonal law has weapons taken in final proceedings dealt with as the court decides, the return is for
   the cases without such a ruling. An inference: prove the return article alone as a control. Look for that second article before filing.
 
